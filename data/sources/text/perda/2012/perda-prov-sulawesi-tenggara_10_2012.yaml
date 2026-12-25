@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-tenggara_10_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-prov-sulawesi-tenggara_10_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/326920/PERDA%20NO%2010%20TAHUN%202012.pdf
+sha256: 38cb430fad50c09425a4480929a463e7107c9062a71abc3abf238602ff412698
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1840
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
