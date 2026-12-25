@@ -1,0 +1,27 @@
+id: perda-kab-kotawaringin-timur_1_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-kotawaringin-timur_1_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/226240/Perda%20No.1%20Thn%202016%20ttg%20Perubahan%20atas%20Perda%20Kota%20Waringin%20Timur%20No.8%20Thn%202012%20ttg%20Retribusi%20Layanan%20Kesehatan%20Puskesmas%20.pdf
+sha256: 0bc11613e9ff53ad8e9caaf6d9deeff45db6bfbef191c3d6326f4cf448d18415
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2409
+  known: 0.882
+  low_pages: [11, 15]
+  doubtful_pages: [6, 7, 8, 10, 11, 12, 14, 15, 17]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known, 'page 11: under 70% of its words known', 'page 15: under 70% of
+    its words known']
