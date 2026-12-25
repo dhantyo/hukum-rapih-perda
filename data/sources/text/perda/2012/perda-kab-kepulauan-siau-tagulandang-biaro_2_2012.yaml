@@ -1,0 +1,26 @@
+id: perda-kab-kepulauan-siau-tagulandang-biaro_2_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-kepulauan-siau-tagulandang-biaro_2_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/280103/Perda%20No.%202%20Tahun%202012.pdf
+sha256: 260aab1e88e940f7e87f7e5699f73164e405342c73ca3af634a386e30e624440
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2063
+  known: 0.975
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-pekalongan_7_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-pekalongan_7_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/425082/Perbup%20Pekalongan%20Tahun%202026%20No%207.pdf
+sha256: ab17cd046c58b3b45b298d06418349d0db60159dea5492e59eee23cb895c3cec
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 920
+  known: 0.97
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-bandar-lampung_11_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-bandar-lampung_11_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/378832/Peraturan%20Daerah%20Kota%20Bandar%20Lampung%20Nomor%2011%20Tahun%202012%20Tentang%20Penyertaan%20Modal%20Pada%20PT%20Bank%20Lampung.pdf
+sha256: 68299991e0f13a2ea472de81e92e2b0bfcf3d9a7b1df41eb1dc859d82f949f1d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+quality:
+  words: 1233
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

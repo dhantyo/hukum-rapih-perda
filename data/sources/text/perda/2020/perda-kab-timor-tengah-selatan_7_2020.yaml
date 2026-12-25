@@ -1,0 +1,26 @@
+id: perda-kab-timor-tengah-selatan_7_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-timor-tengah-selatan_7_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/257485/Perda%20Kab%20TTS%20Nomor%20%207%20Tahun%202020.pdf
+sha256: 751147bfa02593f39ad94a2c40e3b5829c1d72ed70d8076b2c35938c59a21bbc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1211
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

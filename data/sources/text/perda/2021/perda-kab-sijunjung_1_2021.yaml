@@ -1,0 +1,27 @@
+id: perda-kab-sijunjung_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-sijunjung_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/312850/perda%20nomor%201%20tahun%202021%20tentang%20pertanggungjawaban%20pelaksanaan%20apbd%20kab%20sijunjung%20tahun%20anggaran%202020.pdf
+sha256: 903d34a64f4e01a929abfad082cab7aaecf93804da9e406cc6c55080388f961a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 47
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5684
+  known: 0.944
+  low_pages: []
+  doubtful_pages: [12, 13, 19, 30, 31, 33, 35, 36, 41, 45]
+  blank_pages: [42]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 42: a picture and no text']

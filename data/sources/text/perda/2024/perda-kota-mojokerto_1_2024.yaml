@@ -1,0 +1,20 @@
+id: perda-kota-mojokerto_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kota-mojokerto_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/356354/PROKUM_DAERAH_PERDA%20NOMOR%201.pdf
+sha256: 680acb2d70c099e88a7f8a6d2b5834304417b80d059af0f0e01a796fc12302f3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 887
+quality:
+  words: 228111
+  known: 0.974
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
