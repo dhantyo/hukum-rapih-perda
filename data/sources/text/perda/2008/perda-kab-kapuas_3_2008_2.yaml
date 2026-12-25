@@ -1,0 +1,26 @@
+id: perda-kab-kapuas_3_2008_2
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-kapuas_3_2008_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/234201/Lamp%203%20tahun%202008%20Bagan%20struktur%20organisasi%20sekretariat%20DPRD.pdf
+sha256: 89526fb9b343997a9a90b6b4bd9b76688ffa9783ac652510c701a86bdc458027
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 97
+  known: 0.938
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

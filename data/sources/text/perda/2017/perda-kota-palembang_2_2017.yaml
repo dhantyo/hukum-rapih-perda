@@ -1,0 +1,26 @@
+id: perda-kota-palembang_2_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-palembang_2_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/228118/PERDA-2-2017.pdf
+sha256: faa02deda2196579772fce94d2f261bb64bf9cac3e0ff58451b875355b4a7515
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1863
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-padang-lawas-utara_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-padang-lawas-utara_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/366328/perda%20no%201%20tahun%202021.pdf
+sha256: 338db0841315dccab9804dcd54debca0c35a2b5b76203e0a5086a27774ac6b4d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1262
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

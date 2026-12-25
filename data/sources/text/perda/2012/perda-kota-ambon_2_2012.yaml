@@ -1,0 +1,20 @@
+id: perda-kota-ambon_2_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-ambon_2_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/23609/Perda%20Pajak%20RESTORAN.pdf
+sha256: db47f20aa744ee79dd6c1b7ababfb329c2df9d19ce60aedb36b620d07d749bba
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 31
+quality:
+  words: 5301
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

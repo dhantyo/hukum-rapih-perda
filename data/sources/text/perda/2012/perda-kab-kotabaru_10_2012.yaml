@@ -1,0 +1,26 @@
+id: perda-kab-kotabaru_10_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-kotabaru_10_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12420/kotabaru_2012_10_PAJAK%20BUMI%20DAN%20BANGUNAN%20PERDESAAN%20DAN%20PERKOTAAN.pdf
+sha256: 25b68165c2d64ddff7fac0a09bdce8e0876137fad5c661b447f8373af2268429
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 26
+ocr:
+  engine: indra
+  version: 1
+  pages: [26]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5203
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

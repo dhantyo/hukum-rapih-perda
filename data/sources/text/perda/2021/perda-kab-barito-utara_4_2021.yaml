@@ -1,0 +1,26 @@
+id: perda-kab-barito-utara_4_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-barito-utara_4_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/175413/PERATURAN%20DAERAH%20KABUPATEN%20BARITO%20UTARA%20NOMOR%204%20TAHUN%202021%20TENTANG%20PERUBAHAN%20KEDUA%20ATAS%20PERATURAN%20DAERAH%20NOMOR%209%20TAHUN%202011%20TENTANG%20RETRIBUSI%20JASA%20USAHA.pdf
+sha256: c0d7eb822941a4d2fc94c040855964494ba09c5a51934cf681b85480a84fa523
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2273
+  known: 0.995
+  low_pages: []
+  doubtful_pages: [8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

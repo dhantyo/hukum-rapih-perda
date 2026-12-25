@@ -1,0 +1,27 @@
+id: perda-kab-pemalang_5_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-pemalang_5_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/374749/Perda_No_5_Tahun_2024_tentang_Produk_Makanan_Halal_(Pertanian).pdf
+sha256: 118ae95302a4a6939444b821081d21748b6ad341a93f7220aba68a71b79a3d99
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 28
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 23, 24, 25, 26, 27,
+    28]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4753
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
