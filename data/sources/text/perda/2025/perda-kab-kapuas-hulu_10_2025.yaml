@@ -1,0 +1,26 @@
+id: perda-kab-kapuas-hulu_10_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-kapuas-hulu_10_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/418383/Kabupaten%20kapuas%20Hulu_NO%2010%20TH%202025.pdf
+sha256: 8cef29213ec27345c0c806bd109a5f6f06168f414e98ed844960923cc70a57cb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2714
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

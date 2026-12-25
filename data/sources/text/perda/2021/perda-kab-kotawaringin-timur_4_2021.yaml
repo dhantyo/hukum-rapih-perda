@@ -1,0 +1,28 @@
+id: perda-kab-kotawaringin-timur_4_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-kotawaringin-timur_4_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/207979/Perda%20No.%204%20Tahun%202021%20RPJMD%20Kab.%20Kotim%20Tahun%202021-2026.pdf
+sha256: db83c42d311b30b39c579a5b020e4f4e0d772fb2ce82244efe3df97a2f96132b
+bpk_sha256: 518007d0f66c2e92b2c0b74c331e4fadfccdc70645719da5912f65003b12f9a1
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 394
+ocr:
+  engine: indra
+  version: 1
+  pages: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 39, 41, 47, 50, 51, 54, 57, 59, 132, 394]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 77690
+  known: 0.971
+  low_pages: []
+  doubtful_pages: [39, 41, 47, 50, 51, 54, 57, 59, 132]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

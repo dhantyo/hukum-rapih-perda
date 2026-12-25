@@ -1,0 +1,20 @@
+id: perda-kab-ciamis_13_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-ciamis_13_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/328671/13%20Tahun%202012%20PEMBENTUKAN%20DESA%20TANJUNGSARI-BUNGURRAYA-MEKARBUANA-NAGARAWANGI-NATANEGARA.pdf
+sha256: 90da28f8c842bf046ad4c25e5961aaf22f2e9812ed47ce3aa43b9ef7adaca9b1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+quality:
+  words: 3039
+  known: 0.878
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known]

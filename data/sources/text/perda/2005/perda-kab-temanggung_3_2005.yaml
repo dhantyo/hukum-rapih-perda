@@ -1,0 +1,27 @@
+id: perda-kab-temanggung_3_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kab-temanggung_3_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/333965/PERDA_kab__No_3_Tahun_2005_tentang_ANGGARAN_PENDAPATAN_DAN_BELANJA_DAERAH_KABUPATEN_TEMANGGUNG_TAHUN_ANGGARAN_2005_compressed_ocr.pdf
+sha256: 14584dc60f31d47282c87705bcbe4b5d1e430ed00584fd581551a4474eda5d2e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1811
+  known: 0.882
+  low_pages: [12, 14, 15]
+  doubtful_pages: [5, 10, 11, 12, 13, 14, 15, 17, 18]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known, 'page 12: under 70% of its words known', 'page 14: under 70% of
+    its words known', 'page 15: under 70% of its words known']

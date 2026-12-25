@@ -1,0 +1,26 @@
+id: perda-kota-malang_15_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-malang_15_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/9527/PERDA-NO-15-TAHUN-2014.pdf
+sha256: 3cdce61dedd4e12645c43e3efc7a147d58a3ff6ef1827ea4a420f07725338286
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1333
+  known: 0.969
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

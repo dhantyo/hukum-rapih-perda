@@ -1,0 +1,26 @@
+id: perda-kab-rokan-hilir_2_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-rokan-hilir_2_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/227087/Perda%20No.%202%20Tahun%202014.pdf
+sha256: 3b906a0ff9960786c1bb68b15a81ea0152c550e59ebd237d5e7715dc83360ad2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3329
+  known: 0.99
+  low_pages: []
+  doubtful_pages: [13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kota-pematang-siantar_1_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-pematang-siantar_1_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/246384/PERDA%20KOTA%20PEMATANG%20SIANTAR%20NO.%201%20TAHUN%202017_ok.pdf
+sha256: 95e3324e5d935afa19b955219ccfdfb1458869e824c74262f7be41031555f9e6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2460
+  known: 0.959
+  low_pages: []
+  doubtful_pages: [7, 12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

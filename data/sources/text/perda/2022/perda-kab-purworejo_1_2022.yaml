@@ -1,0 +1,20 @@
+id: perda-kab-purworejo_1_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-purworejo_1_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/207921/1%20TAHUN%202022.pdf
+sha256: 6d979d5bb8ddfa3f81d430ef84ba5fc6297d301fec551a4945a08596963d1b41
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+quality:
+  words: 2835
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

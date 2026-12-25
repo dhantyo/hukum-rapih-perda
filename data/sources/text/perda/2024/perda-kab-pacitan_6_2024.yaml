@@ -1,0 +1,26 @@
+id: perda-kab-pacitan_6_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-pacitan_6_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/407383/Perda_Pacitan_No.6_2024_Rencana%20Pembangunan%20Daerah.pdf
+sha256: b0eafe71c378eb716a4e2799b75f2f5f36aed1ff22331354cd2f841ece2fa38c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1472
+  known: 0.965
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

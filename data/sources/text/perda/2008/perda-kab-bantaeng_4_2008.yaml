@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_4_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-bantaeng_4_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/389918/PERDA%20NO%204%20TAHUN%202008.pdf
+sha256: 50903ddce9bfbb0ae4705700d005f32ad779ac4a3874bbb29426db1baffe5269
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 902
+  known: 0.955
+  low_pages: []
+  doubtful_pages: [8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

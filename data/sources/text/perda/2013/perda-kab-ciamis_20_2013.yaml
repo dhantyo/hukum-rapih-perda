@@ -1,0 +1,20 @@
+id: perda-kab-ciamis_20_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-ciamis_20_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/325726/PERDA%2020%20TAHUN%202013%20STANDARISASI%20BANGUNAN%20GEDUNG.pdf
+sha256: 8c726ec80af703eb6094ef0b8000f9b495fc1d22641f3aa348cf6cd4fc224ab6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 239
+quality:
+  words: 30999
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
