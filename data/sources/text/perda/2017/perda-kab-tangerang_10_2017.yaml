@@ -1,0 +1,26 @@
+id: perda-kab-tangerang_10_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-tangerang_10_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/61038/Perda%20%2010%20Tahun%202017%20-%20Copy.pdf
+sha256: dc57110baf0a621f39483df5fba7c937d5f4b7faad58848d9eda52244c03b530
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1452
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

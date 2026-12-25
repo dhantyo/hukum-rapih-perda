@@ -1,0 +1,27 @@
+id: perda-kab-dompu_8_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-dompu_8_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/362860/Perda%20Kabupaten%20Dompu%20Nomor%208%20Tahun%202023.pdf
+sha256: bd842db0dadd9919c7910953077a6bcbd7662eb53a9a2e71c636e4ab8b6be829
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 142
+ocr:
+  engine: indra
+  version: 1
+  pages: [67, 127, 134, 142]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 28906
+  known: 0.948
+  low_pages: [120, 123, 124, 125]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 120: under 70% of its words known', 'page 123: under 70% of its words known', 'page 124:
+    under 70% of its words known', 'page 125: under 70% of its words known']
