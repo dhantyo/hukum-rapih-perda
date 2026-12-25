@@ -1,0 +1,25 @@
+id: perda-kab-tanah-bumbu_4_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-tanah-bumbu_4_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/353153/Perda%20No%204%20tahun%202023%20ttg%20Perubahan%20Anggaran%20Pendapatan%20Dan%20Belanja%20Daerah%20Tahun%20Anggaran%202023.pdf
+sha256: 514fcf8540fd62fd0e93b65453e5aed423633cd6ec811fabd570f5f715d57c24
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2706
+  known: 0.99
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

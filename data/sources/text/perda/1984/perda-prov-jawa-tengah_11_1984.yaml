@@ -1,0 +1,25 @@
+id: perda-prov-jawa-tengah_11_1984
+jenis: perda
+tahun: '1984'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1984/perda-prov-jawa-tengah_11_1984.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/360332/Perda%20Prov%20Jateng%20Tahun%201984%20No%2011_ocr.pdf
+sha256: 4ea1485b201bce3a410d80d99ef901c0c3e87607ef829352ac5b6fe9e282d3f9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 679
+  known: 0.976
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

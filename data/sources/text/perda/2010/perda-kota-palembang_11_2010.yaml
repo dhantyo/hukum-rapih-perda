@@ -1,0 +1,25 @@
+id: perda-kota-palembang_11_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-palembang_11_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/226933/Peraturan-Daerah-Kota-Palembang-Nomor-11-Tahun-2010-tentang-Pajak-Hotel.pdf
+sha256: 8482bd9df069c79f19f13b95a7bc75959482a1a0d71bb7c255d587151df02be8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3669
+  known: 0.989
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

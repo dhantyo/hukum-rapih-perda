@@ -1,0 +1,25 @@
+id: perda-kab-temanggung_1_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-temanggung_1_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/333883/PERDA_kab__No_1_Tahun_2000_tentang_ANGGARAN_PENDAPATAN_DAN_BELANJA_DAERAH_TAHUN_ANGGARAN_20001_ocr.pdf
+sha256: a74e42f726a70ba1df55676edf774113eaeb9d52603ac1c2ae99f5b03ec89379
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1291
+  known: 0.985
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

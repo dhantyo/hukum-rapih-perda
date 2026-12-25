@@ -1,0 +1,25 @@
+id: perda-prov-lampung_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-prov-lampung_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/358303/Perda%20Nomor%201%20Tahun%202023.pdf
+sha256: fed7108685c708860f0ad9a6307aac03d09af98cb7844122a61c3b1c7a56c4f8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2461
+  known: 0.988
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

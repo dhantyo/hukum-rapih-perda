@@ -1,0 +1,25 @@
+id: perda-kota-cirebon_2_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-cirebon_2_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382468/Perda%20Kota%20Cirebon%20Nomor%202%20Tahun%202010%20(1).pdf
+sha256: 63d8930d2c141538c8099c96737abd60b0d58c3a118a2aa41fbcedfc69e21139
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2199
+  known: 0.99
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

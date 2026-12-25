@@ -1,0 +1,21 @@
+id: perda-kota-makassar_5_1988
+jenis: perda
+tahun: '1988'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1988/perda-kota-makassar_5_1988.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/37917/PERDA-NO.-5-1988-RENC.-BAG.-WILAYAH-KAWASAN-GKL-DAN-HI.pdf
+sha256: 4c5b9010a2ccebf0e60ba41a7b737bf18f9c3c28a5175e11562790f2f21f3946
+bpk_sha256: fec0b285a292a8979120762ef77f6866a93e7ef431d5a0e7201dcaa8c7beef13
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+quality:
+  words: 1675
+  known: 0.977
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
