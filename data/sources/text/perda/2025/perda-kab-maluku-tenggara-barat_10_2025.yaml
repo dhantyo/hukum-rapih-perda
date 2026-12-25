@@ -1,0 +1,26 @@
+id: perda-kab-maluku-tenggara-barat_10_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-maluku-tenggara-barat_10_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/426316/Peraturan%20Darah%20No.%2010.pdf
+sha256: ca0b5b9c684a6e26c05bd09d25d827dee79c238f4490753d895d814c776ac32d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1440
+  known: 0.951
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

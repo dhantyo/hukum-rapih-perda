@@ -1,0 +1,26 @@
+id: perda-kab-lampung-timur_08_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-lampung-timur_08_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/262841/Peraturan%20Daerah%20(PERDA)%20Kabupaten%20Lampung%20Timur%20No%2008%20Tahun%202010.pdf
+sha256: 402e734223d135cf7f20e7769a6e5aa4977e2d0412e8b419a49d68d099f5ba40
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1791
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

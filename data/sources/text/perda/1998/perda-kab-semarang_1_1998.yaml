@@ -1,0 +1,26 @@
+id: perda-kab-semarang_1_1998
+jenis: perda
+tahun: '1998'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1998/perda-kab-semarang_1_1998.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/363591/Perda%20Kab.%20Semarang%201998%20No%201_ocr.pdf
+sha256: 570607b2bf0025aa0c4034c1141ab4f7a2ee538483ab454fbf4b83d782a938d0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2831
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

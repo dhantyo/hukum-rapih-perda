@@ -1,0 +1,27 @@
+id: perda-kab-jepara_3_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-jepara_3_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/233026/Peraturan%20Daerah%20Nomor%203%20Tahun%202020.pdf
+sha256: 34ff3bb609c1f33184dc92b95f62f56b1a469bb8bf841a93dc73ba2245fc3088
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 47
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 7669
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
