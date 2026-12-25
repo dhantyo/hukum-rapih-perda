@@ -1,0 +1,26 @@
+id: perda-kab-luwu-timur_4_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-luwu-timur_4_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/404496/PERDA%20NO.4%20TAHUN%202020%20TTG%20PERUBAHAN%20PERDA%20%20NO.8%20THN%202018%20TENTANG%20PENAMBAHAN%20MODAL%20PMRINTH%20AIR%20MNUM_01.pdf
+sha256: 80636f5bd39c6109b1376affd1d996afff1ea90ea6cb7bb0a6767ec190a2c361
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1552
+  known: 0.99
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-depok_15_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-depok_15_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/416627/perda%20Depok%20no.15%202021.pdf
+sha256: 32dc4e7053e24d12abc4d12d172916397c181977894a422964b1d2c800e95437
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+quality:
+  words: 3039
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

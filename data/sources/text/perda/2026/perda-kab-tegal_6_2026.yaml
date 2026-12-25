@@ -1,0 +1,27 @@
+id: perda-kab-tegal_6_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-tegal_6_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/421608/Perda%20Tgl%206_2026.pdf
+sha256: 72a9bf6a55a6e825f4b79d9272db7b7dfebba9aa4253538489ea7120f66b1327
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 542
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 10, 26, 45, 270, 357, 358, 359, 360, 362, 364, 511, 529, 530, 531, 532, 533, 534, 535, 536,
+    537, 538, 539, 540, 541, 542]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 124762
+  known: 0.985
+  low_pages: [442]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 442: under 70% of its words known']

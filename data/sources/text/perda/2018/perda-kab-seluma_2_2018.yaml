@@ -1,0 +1,26 @@
+id: perda-kab-seluma_2_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-seluma_2_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/268481/PERDA%20NO%2002%20TH%202018.pdf
+sha256: 7c9d855d6064df0a3adae2a7d662d50e37059eab9cc937519a2184bbe8848af6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2292
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

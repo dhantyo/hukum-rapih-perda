@@ -1,0 +1,26 @@
+id: perda-kab-lamongan_3_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-lamongan_3_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/233699/PERDA%20NO.%203%20TAHUN%202017%20TENTANG%20PENCABUTAN%20ATAS%20PERDA%20NO%2015%20TAHUN%202008%20TENTANG%20PENATAUSAHAAN%20HASIL%20HUTAN%20HAK%20DI%20KABUPATEN%20LAMONGAN.pdf
+sha256: 19b06f2bc9c4b43a7362a6c57450ed3b80d20fcd63846e042eb700c506a2d38a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 653
+  known: 0.93
+  low_pages: []
+  doubtful_pages: [3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

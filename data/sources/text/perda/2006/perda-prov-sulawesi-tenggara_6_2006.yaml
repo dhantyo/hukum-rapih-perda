@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-tenggara_6_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-prov-sulawesi-tenggara_6_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/3205/Perda%20Provinsi%20Sultra%20No.06%20Tahun%202006.pdf
+sha256: b2189ed362856d5828af1eb82b17a324eea5637d4785b51e3aeaf086a0c9956c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1555
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

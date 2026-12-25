@@ -1,0 +1,26 @@
+id: perda-kab-penukal-abab-lematang-ilir_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-penukal-abab-lematang-ilir_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/337038/PERDA%20NO%202%20THN%202023.pdf
+sha256: ab66a6fdab881a1f8097fb52c45051691079c74606d1dc89b06ab6f7d7917147
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3974
+  known: 0.987
+  low_pages: []
+  doubtful_pages: [17]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

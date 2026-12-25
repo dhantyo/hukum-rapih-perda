@@ -1,0 +1,20 @@
+id: perda-prov-bali_1_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-prov-bali_1_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/11127/Perda_2010_1.pdf
+sha256: 4ce512325a94deaee56c8d99ac151b65eac8bb044b9a9f0220740716065184bb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+quality:
+  words: 2614
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
