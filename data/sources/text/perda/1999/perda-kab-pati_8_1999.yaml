@@ -1,0 +1,26 @@
+id: perda-kab-pati_8_1999
+jenis: perda
+tahun: '1999'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1999/perda-kab-pati_8_1999.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/277670/PERDA%20NO%208%20TH%201999_RETRIBUSI_PARKIR_DI_TEPI_JALAN_UMUM.pdf
+sha256: 8f4fd44314350acdac6254910d9a23b8e311d08b416fc907c743e29343537d15
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2338
+  known: 0.972
+  low_pages: [14]
+  doubtful_pages: [14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 14: under 70% of its words known']

@@ -1,0 +1,26 @@
+id: perda-kab-manggarai_9_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-manggarai_9_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/254901/Perda%20Manggarai%20No.%209%20Tahun%202015.pdf
+sha256: 52637e95331b95bd9fcfc3c72f843e52e4d5f1431e7b6c4fabf847d5ede5216d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 805
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
