@@ -1,0 +1,26 @@
+id: perda-kab-lombok-utara_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-lombok-utara_5_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/130788/PERDA%20NOMOR%20%205%20TAHUN%202020%20TTG%20PECABUTAN%20PERDA%20%20NO%207%20TAHUN%202013%20TTG%20IZIN%20GANGGUAN%20(HO).pdf
+sha256: 6f65ecc8fc7ec1c3d6f91422dbe238ffded772bc38aab91f6409b4203d0bc5f7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 482
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

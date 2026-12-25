@@ -1,0 +1,20 @@
+id: perda-kab-purworejo_10_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-purworejo_10_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/193283/PERDA%2010%20TAHUN%202020.pdf
+sha256: 39edcea579ee62ff3cfda442c285d6301a5a54bb79a7e7ce30e0d500c6216f52
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+quality:
+  words: 2162
+  known: 0.975
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

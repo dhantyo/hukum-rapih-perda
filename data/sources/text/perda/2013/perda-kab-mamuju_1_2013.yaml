@@ -1,0 +1,26 @@
+id: perda-kab-mamuju_1_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-mamuju_1_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/231336/Mamuju_Perda%20No%201%20Th%202013.pdf
+sha256: 4b24dd25fa5b008aa9169887a7df89b1e22522661269cdcce925c215c94f303d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 7111
+  known: 0.948
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

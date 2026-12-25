@@ -1,0 +1,20 @@
+id: perda-prov-jawa-timur_4_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-prov-jawa-timur_4_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/14589/82.pdf
+sha256: 630ec7f4928dc7b163b31dbcbe730e6a764627b06c9627d1048fb5d2e5d774ef
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 31
+quality:
+  words: 5085
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
