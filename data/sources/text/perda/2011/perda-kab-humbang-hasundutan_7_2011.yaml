@@ -1,0 +1,26 @@
+id: perda-kab-humbang-hasundutan_7_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-humbang-hasundutan_7_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/251210/PERDA%20KAB.%20HUMBANG%20HASUNDUTAN%20NO.7%20TAHUN%202011.pdf
+sha256: 55e2a30caac8fde984b4a1bf3cf2f8550cb4809ce82f93047e2e422b09b7da25
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2706
+  known: 0.976
+  low_pages: []
+  doubtful_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

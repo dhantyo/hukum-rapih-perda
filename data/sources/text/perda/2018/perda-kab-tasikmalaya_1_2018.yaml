@@ -1,0 +1,20 @@
+id: perda-kab-tasikmalaya_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-tasikmalaya_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/133686/PERDA%20NOMOR%201%20TAHUN%202018.pdf
+sha256: 26e0bb73f36a7931d8217f9c2baa490b35a3cbee0a8e6641d1695ea6275bd426
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+quality:
+  words: 4462
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-prov-maluku_14_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-prov-maluku_14_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/423176/PERGUB%20NO.14%20TAHUN%202026.pdf
+sha256: 3756e3506985b8ea44147610992cd6a4bf0f81b9c22638fcd30f7e822755f07e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2914
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

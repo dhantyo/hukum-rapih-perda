@@ -1,0 +1,13 @@
+id: perda-prov-kalimantan-selatan_4_2018_20
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-kalimantan-selatan_4_2018_20.xls
+bpk_url: https://peraturan.bpk.go.id/Download/93434/LAMPIRAN%20XXI%20FIX.xls
+sha256: 7e12477d9054fd263010cf903543f1eb368a258e0aeb0dfdcf3419adf43e982e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 0
+verdict: failed
+problems: ['RuntimeError: pymupdf.FileDataError: Failed to open file ''/tmp/tmpp96tnnfq/perda-prov-kalimantan-selatan_4_2018_20.pdf''
+    as type pdf.']

@@ -1,0 +1,20 @@
+id: perda-kota-pasuruan_20_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-pasuruan_20_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/36296/Perda%20No%2020%20Thn%202015%20ttg%20Kepariwisataan.pdf
+sha256: 578d96301c3977946d39fb0e5381647d81a7d091c23f125bfa41e08431e8ea6c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 31
+quality:
+  words: 4143
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
