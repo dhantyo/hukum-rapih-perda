@@ -1,0 +1,34 @@
+id: perda-kab-belu_2_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-belu_2_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/408638/Perda.%20Kab.%20Belu%20No.%202%20Tahun%202025.pdf
+sha256: 05da44f626db618a698f684b8cf19af3c87abfbecf6bdd8165ab05053f2dd79a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 590
+ocr:
+  engine: indra
+  version: 1
+  pages: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 33, 188, 191, 192, 193, 194, 195, 196, 197, 198,
+    575, 576, 577, 578, 579, 580, 581, 582, 583, 584, 585, 586, 587, 588, 589, 590]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 105592
+  known: 0.97
+  low_pages: [351, 379, 399, 407, 408, 411, 413, 419, 421, 439, 450, 451, 452, 453, 454, 455, 482]
+  doubtful_pages: [193, 588]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 351: under 70% of its words known', 'page 379: under 70% of its words known', 'page 399:
+    under 70% of its words known', 'page 407: under 70% of its words known', 'page 408: under 70% of its
+    words known', 'page 411: under 70% of its words known', 'page 413: under 70% of its words known',
+  'page 419: under 70% of its words known', 'page 421: under 70% of its words known', 'page 439: under
+    70% of its words known', 'page 450: under 70% of its words known', 'page 451: under 70% of its words
+    known', 'page 452: under 70% of its words known', 'page 453: under 70% of its words known', 'page
+    454: under 70% of its words known', 'page 455: under 70% of its words known', 'page 482: under 70%
+    of its words known']

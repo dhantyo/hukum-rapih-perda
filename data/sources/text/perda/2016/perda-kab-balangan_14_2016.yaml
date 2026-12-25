@@ -1,0 +1,26 @@
+id: perda-kab-balangan_14_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-balangan_14_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/274640/PERDA_NO_14%20edit.pdf
+sha256: 2a5b5ea638cb01a98a0f07fd029b7e8ae26d7db52d0dbc11edd2d5368fccd382
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2308
+  known: 0.973
+  low_pages: []
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

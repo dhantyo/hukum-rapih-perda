@@ -1,0 +1,26 @@
+id: perda-kab-deli-serdang_7_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-deli-serdang_7_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/167309/Perda_No.%207%20Tahun%202020.pdf
+sha256: 5e6448e905a0f145bbe0604d8792001a6498373b329a2997520fa9d86289fc85
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3021
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
