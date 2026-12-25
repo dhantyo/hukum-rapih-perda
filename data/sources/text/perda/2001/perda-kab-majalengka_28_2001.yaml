@@ -1,0 +1,25 @@
+id: perda-kab-majalengka_28_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-majalengka_28_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/342454/Peraturan%20Daerah%20Nomor%2028%20Tahun%202001%20tentang%20Propeda%20Tahun%202002-2006.pdf
+sha256: ce402fc2f51ceac3a692bbd08b6320bb894b0c318eb64be73fc48ea6903ffbc9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 536
+  known: 0.899
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [90% of the words are known]
