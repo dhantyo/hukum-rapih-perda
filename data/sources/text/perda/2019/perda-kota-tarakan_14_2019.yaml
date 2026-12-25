@@ -1,0 +1,26 @@
+id: perda-kota-tarakan_14_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-tarakan_14_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/132184/KOTA%20TARAKAN_14_2019%20TTG%20PERUBAHAN%20ATAS%20PERDA%20NO%2014%20TH%202010%20TTG%20IZIN%20USAHA%20PERIKANAN.pdf
+sha256: c74b1736fb201de89000b94e3dfc40137cc8c3dcac6593bb6489ddb61e1f987d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1887
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

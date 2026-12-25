@@ -1,0 +1,20 @@
+id: perda-kab-poso_1_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-poso_1_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/63168/Perda%20No%201%20Tahun%202014%20ttg%20Sekretariat.pdf
+sha256: d39d3c27e1eff79efb183958261758bff25593e9a17a94f238c9af6d9ded0fe7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 1921
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

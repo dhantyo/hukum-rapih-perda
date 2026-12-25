@@ -1,0 +1,20 @@
+id: perda-kota-bogor_2_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-bogor_2_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/53336/PERDA%20NO%202%20TH%202014%20TTG%20PELAYANAN%20AIR%20MINUM%20PDAM%20TIRTA%20PAKUAN.pdf
+sha256: 6a348cc09a36c48f1eb5ebe8a68356033fcb9fa2d4cd212d665fcca7398bc271
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 51
+quality:
+  words: 8124
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

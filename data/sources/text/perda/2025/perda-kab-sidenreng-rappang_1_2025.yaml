@@ -1,0 +1,27 @@
+id: perda-kab-sidenreng-rappang_1_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-sidenreng-rappang_1_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/393920/PERDA%20NO.%201%20TAHUN%202025%20TENTANG%20PERUSAHAAN%20UMUM%20DAERAH%20TIRTA%20SAROMASE%20SIDENRENG%20RAPPANG.pdf
+sha256: c415361659cb49865737efac2b3b13385fb3cdd3a43a9f015ab5868d324a6f27
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 29
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 7149
+  known: 0.957
+  low_pages: []
+  doubtful_pages: [6, 14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
