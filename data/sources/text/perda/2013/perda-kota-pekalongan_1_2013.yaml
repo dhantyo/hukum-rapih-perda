@@ -1,0 +1,26 @@
+id: perda-kota-pekalongan_1_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kota-pekalongan_1_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/270985/2013perda3375001.pdf
+sha256: 78efb585f233013e2f662b4b5abd8bff25eb0a3f5a25b2c823280fc5e6205a97
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4771
+  known: 0.973
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

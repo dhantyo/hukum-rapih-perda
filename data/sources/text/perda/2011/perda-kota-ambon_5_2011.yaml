@@ -1,0 +1,20 @@
+id: perda-kota-ambon_5_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-ambon_5_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/23842/Perda%20Nomor%2005%20Tahun%202011.pdf
+sha256: 4676d32f19b60ec771a80928c2fa362299d12261968c6c1b2bb8f6d8927fa69c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 47
+quality:
+  words: 10075
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
