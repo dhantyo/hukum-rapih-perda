@@ -1,0 +1,26 @@
+id: perda-kota-mojokerto_3_2020_2
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-mojokerto_3_2020_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/225302/PERDA-2020-3-Pertanggungjawaban_APBD_TA_2019-asli-lampiran_Bagian_II_opt.pdf
+sha256: 39f04ca3a33bd82d82652e1323b10c1e41728a536d4bf40d5e2ffa5b126d8e75
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 266
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 20, 85, 253, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265, 266]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 34059
+  known: 0.987
+  low_pages: []
+  doubtful_pages: [258, 261, 262]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

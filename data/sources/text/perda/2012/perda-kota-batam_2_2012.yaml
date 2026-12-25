@@ -1,0 +1,20 @@
+id: perda-kota-batam_2_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-batam_2_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/165389/perda_no_02_thn_2012.pdf
+sha256: 0ca78ed94f1920fada8bef8926a0a8fd97cd116fd59388e5e7ed546e08afb938
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+quality:
+  words: 3172
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
