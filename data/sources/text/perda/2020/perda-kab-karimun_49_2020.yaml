@@ -1,0 +1,26 @@
+id: perda-kab-karimun_49_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-karimun_49_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/164551/4-49-2020-Peraturan(293).pdf
+sha256: 0198b5a3e4c0b6b78ddcc17daee448edef7d915da17ed51d724b9d9d84c16d6c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2100
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

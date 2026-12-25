@@ -1,0 +1,26 @@
+id: perda-kab-bener-meriah_8_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-bener-meriah_8_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/223112/Qanun%20No%208%20Tahun%202021%20APBK%20Perubahan%20TA%202021.pdf
+sha256: 2fdeaae75a8efdd824455392a184599e77846f143235e721e81845fbc35a3066
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 226
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 13, 15, 19, 87, 155, 161, 169, 178, 222, 223, 225, 226]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 43409
+  known: 0.992
+  low_pages: []
+  doubtful_pages: [19, 155, 161]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

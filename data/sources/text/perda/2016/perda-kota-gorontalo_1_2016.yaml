@@ -1,0 +1,26 @@
+id: perda-kota-gorontalo_1_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-gorontalo_1_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/228784/PERDA%20No%201%20TH%202016%20TTG%20Pendirian%20Perusahaan%20Umum%20Daerah%20Pasar.pdf
+sha256: b842a19f6e03788b05675da0e273c998f063a345e3a40f95168900c14214b3af
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 23
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3150
+  known: 0.996
+  low_pages: []
+  doubtful_pages: [18]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

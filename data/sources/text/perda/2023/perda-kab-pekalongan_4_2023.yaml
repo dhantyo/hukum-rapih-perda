@@ -1,0 +1,26 @@
+id: perda-kab-pekalongan_4_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-pekalongan_4_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/330765/Perda%20Kab.%20Pekalongan%20Tahun%202023%20No%204_ocr.pdf
+sha256: 6f184c6c6ecfb0c6b39f8f05e3368f310829a941ca417941861814d3b1351991
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 922
+quality:
+  words: 172324
+  known: 0.98
+  low_pages: [849, 851, 852, 853, 856, 859, 860, 863, 864, 865, 866, 867, 868, 869, 875, 876]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 849: under 70% of its words known', 'page 851: under 70% of its words known', 'page 852:
+    under 70% of its words known', 'page 853: under 70% of its words known', 'page 856: under 70% of its
+    words known', 'page 859: under 70% of its words known', 'page 860: under 70% of its words known',
+  'page 863: under 70% of its words known', 'page 864: under 70% of its words known', 'page 865: under
+    70% of its words known', 'page 866: under 70% of its words known', 'page 867: under 70% of its words
+    known', 'page 868: under 70% of its words known', 'page 869: under 70% of its words known', 'page
+    875: under 70% of its words known', 'page 876: under 70% of its words known']
