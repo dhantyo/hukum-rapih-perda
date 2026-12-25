@@ -1,0 +1,27 @@
+id: perda-kab-buton_4_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-buton_4_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/268296/Perda%20Buton%20No.04%20Tahun%202018.pdf
+sha256: 8abfeaec99facb3f6a70f019f55267ff0f5c637596b7a1c624626d8bad19d654
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 29
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4601
+  known: 0.969
+  low_pages: []
+  doubtful_pages: [14, 15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
