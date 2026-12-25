@@ -1,0 +1,28 @@
+id: perda-kab-temanggung_14_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-temanggung_14_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/363373/2024pd3323014.pdf
+sha256: 04a6d62b37174f84d6720e8d086309c0c7c85c3d5f4f47af26c1102e3f361c85
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 228
+ocr:
+  engine: indra
+  version: 1
+  pages: [18, 26, 146, 177, 187, 226]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 40933
+  known: 0.968
+  low_pages: [36, 46, 133, 134, 135, 137]
+  doubtful_pages: [18]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 36: under 70% of its words known', 'page 46: under 70% of its words known', 'page 133:
+    under 70% of its words known', 'page 134: under 70% of its words known', 'page 135: under 70% of its
+    words known', 'page 137: under 70% of its words known']
