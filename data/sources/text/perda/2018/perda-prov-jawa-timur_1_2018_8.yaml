@@ -1,0 +1,20 @@
+id: perda-prov-jawa-timur_1_2018_8
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-jawa-timur_1_2018_8.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/76038/Lampiran%20III-e%20Matriks%20Zona%20%20Industri.pdf
+sha256: 5433d40db670266b241ac4eae9dff76ae06efef5389fe9558fec895dce42bd72
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 2789
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

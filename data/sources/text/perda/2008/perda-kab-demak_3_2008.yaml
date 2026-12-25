@@ -1,0 +1,22 @@
+id: perda-kab-demak_3_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-demak_3_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/347864/perda-no-3-tahun-2008-OCR.pdf
+sha256: 2cecd3b3cd95ea531983a23523aa4dc08d9352ec019615e0a0f29ba7a8af1cd3
+bpk_sha256: c0f79c863e5d292aefb8f419b515da7e46594643c40f0fa799e998bf691ee49c
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 30
+quality:
+  words: 3828
+  known: 0.965
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

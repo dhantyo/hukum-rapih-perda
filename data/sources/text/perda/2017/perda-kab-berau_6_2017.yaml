@@ -1,0 +1,26 @@
+id: perda-kab-berau_6_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-berau_6_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/74582/PERDA%20NOMOR%206%20TAHUN%202017%20TENTANG%20HAK%20KEUANGAN%20DAN%20ADMINISTRASI%20PIMPINAN%20%26%20ANGGOTA%20DPRD.pdf
+sha256: f1b700d1299b63044fc879104108e40437ddd77d8e0c2bca3c8d6e13f42bbba1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3956
+  known: 0.996
+  low_pages: []
+  doubtful_pages: [14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-utara_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-kalimantan-utara_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/254513/PERDA-01-2018.pdf
+sha256: 9f98f1c46cf2c67c7a6747a95d34f3d58fc5e40a4beb9f8da3ca457050f9100b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2164
+  known: 0.951
+  low_pages: []
+  doubtful_pages: [12, 16, 17, 18, 19, 20]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

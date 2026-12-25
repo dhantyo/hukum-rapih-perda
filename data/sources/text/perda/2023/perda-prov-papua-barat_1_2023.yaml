@@ -1,0 +1,26 @@
+id: perda-prov-papua-barat_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-prov-papua-barat_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/334541/PERDA%20PAPUA%20BARAT%20No%201%20Tahun%202023%20Tentang%20MANAJEMEN%20APARATUR%20SIPIL%20NEGARA.pdf
+sha256: 9a79f6611c061c13c495b4c4e1d557e6858836227978c53ae8b32c87f0e1986d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3148
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

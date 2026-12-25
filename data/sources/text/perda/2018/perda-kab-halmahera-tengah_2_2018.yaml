@@ -1,0 +1,26 @@
+id: perda-kab-halmahera-tengah_2_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-halmahera-tengah_2_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/254010/Perda%20Halteng%20No.%202%20Tahun%202018%20tentang%20Pengelolaan%20dan%20Pelestarian%20Sagu.pdf
+sha256: e6d2de914b6e28c6dea3976e9e2ec94c99c163f465c4c4f42948d1555c8fcacb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2086
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

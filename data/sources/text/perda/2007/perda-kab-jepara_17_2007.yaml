@@ -1,0 +1,26 @@
+id: perda-kab-jepara_17_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-jepara_17_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/325705/Perda%20Jepara%20Tahun%202007%20No%2017.pdf
+sha256: 991f1a37f94c54c73d1120c6fa72b4edbcdd5e8408857f614a005d21d3849bc6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1049
+  known: 0.896
+  low_pages: []
+  doubtful_pages: [3, 5, 6, 7, 8, 9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [90% of the words are known]

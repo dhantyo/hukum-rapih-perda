@@ -1,0 +1,20 @@
+id: perda-kota-depok_6_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-depok_6_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/341219/6.%20PERUBAHAN%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TAHUN%20ANGGARAN%202020.pdf
+sha256: 16ebacd7d96e1a005d0abd28865f1b5754a7863e1a3b5072e2d8905126668b0d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+quality:
+  words: 3070
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

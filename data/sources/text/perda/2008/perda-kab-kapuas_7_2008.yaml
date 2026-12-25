@@ -1,0 +1,26 @@
+id: perda-kab-kapuas_7_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-kapuas_7_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/234352/Perda%20no.%207%20tahun%202008%20Tentang%20Organisasi%20dan%20Tatakerja%20Kecamatan%20dan%20Kelurahan%20di%20Kab.%20Kapuas.pdf
+sha256: 4311fda7ca904d682eaa98ead3480a52f05baa8cd457d423a14481226f83ec36
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2548
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

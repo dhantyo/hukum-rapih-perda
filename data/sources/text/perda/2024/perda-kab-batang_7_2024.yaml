@@ -1,0 +1,26 @@
+id: perda-kab-batang_7_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-batang_7_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/354918/ph001431-peraturan-daerah-no-7-tahun-2024.pdf
+sha256: 60462d7e704558bb81b44c79377015a2cd1b15cddc5c9123e0ce0bba611f7b95
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 28
+ocr:
+  engine: indra
+  version: 1
+  pages: [24]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 8038
+  known: 0.963
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
