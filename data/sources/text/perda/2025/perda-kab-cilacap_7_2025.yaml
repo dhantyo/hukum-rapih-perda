@@ -1,0 +1,26 @@
+id: perda-kab-cilacap_7_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-cilacap_7_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/413151/Perda%20Kabupaten%20Cilacap%20Tahun%202025%20No%207.pdf
+sha256: f7be63db3490df47d088bd1798ac1c460aea873a3c43095c0682d5afdf563458
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1211
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 265040
+  known: 0.981
+  low_pages: [15, 21]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 15: under 70% of its words known', 'page 21: under 70% of its words known']
