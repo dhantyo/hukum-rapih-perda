@@ -1,0 +1,20 @@
+id: perda-kab-sragen_1_2012_2
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-sragen_1_2012_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/205691/Lampiran%20JUM.pdf
+sha256: a76f5c7d93a67ab3cbc66f90f253ffab15fa77e5224d55a5c8e7a4b0d2d3a68f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+quality:
+  words: 1671
+  known: 0.943
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

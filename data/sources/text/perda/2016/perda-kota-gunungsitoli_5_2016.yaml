@@ -1,0 +1,26 @@
+id: perda-kota-gunungsitoli_5_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-gunungsitoli_5_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/245966/Perda%20Nomor%205%20Tahun%202016.pdf
+sha256: b3490b1bba3dcf29f8ce4f616b97982547e6c57b17d46f6f9a3330b8e85d8367
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1602
+  known: 0.883
+  low_pages: []
+  doubtful_pages: [1, 4, 5, 7, 9, 10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known]

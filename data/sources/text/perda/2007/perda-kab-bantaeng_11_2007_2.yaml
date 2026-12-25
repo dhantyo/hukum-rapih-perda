@@ -1,0 +1,20 @@
+id: perda-kab-bantaeng_11_2007_2
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-bantaeng_11_2007_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/389650/PERDA%20NO%2011%20TAHUN%202007%20LAMPIRAN.pdf
+sha256: d7b02f325f660dcc0458e149feafa35fcfa788458601d0add02fdd8cf708d2cd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1
+quality:
+  words: 20
+  known: 0.7
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [70% of the words are known]
