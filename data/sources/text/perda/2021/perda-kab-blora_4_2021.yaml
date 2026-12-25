@@ -1,0 +1,20 @@
+id: perda-kab-blora_4_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-blora_4_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/169415/PERDA-4-2021-CABUT-PERDA-4-2011-PENGELOLAAN-HUTAN.pdf
+sha256: c7b527ce088962d58edb41f8bd5a8925ee376f6b0c2cba844e55e65f7e384427
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+quality:
+  words: 341
+  known: 0.921
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

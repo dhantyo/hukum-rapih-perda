@@ -1,0 +1,20 @@
+id: perda-prov-jawa-timur_1_2018_19
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-jawa-timur_1_2018_19.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/76051/Lampiran%20IV%20Indikasi%20Program.pdf
+sha256: 38847f69245da8e282ad579a1b006faf2b7fff74856e1722d590dad601baa365
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+quality:
+  words: 2502
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
