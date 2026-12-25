@@ -15,11 +15,19 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 1291
-  known: 0.985
+  words: 1292
+  known: 0.989
   low_pages: []
   blank_pages: []
   maps: []
   languages: {}
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-25'
+  same: []
+  read: [6]
+  unreadable: []
+  edge_rows:
+    6: [0]
 verdict: ok
 problems: []

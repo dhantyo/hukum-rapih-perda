@@ -18,5 +18,6 @@ The code is in hukum-rapih (`pipeline/`, `hukum-rapih text-store --jenis perda`)
 kept apart is its decision 0085. Pushing a list to `runs/` starts `read.yml`, which reads the files in
 it that are not stored yet.
 
-Rows are kept as printed: old spelling and the source's typos stay, and an unreadable page is marked
-unreadable, never filled in.
+Rows are kept as printed: old spelling and the source's typos stay, and what cannot be read is
+never filled in: `⟦?⟧` stands for one word or number a model could not read on a page it copied from
+the picture (`checked.read` in the `.yaml`).

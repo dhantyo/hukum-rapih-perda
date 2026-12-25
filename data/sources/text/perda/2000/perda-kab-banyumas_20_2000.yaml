@@ -17,11 +17,21 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 7146
-  known: 0.905
+  words: 7025
+  known: 0.916
   low_pages: []
   blank_pages: []
   maps: []
   languages: {}
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-25'
+  same: []
+  read: [10, 31, 37]
+  unreadable: []
+  edge_rows:
+    10: [33, 34]
+    31: [34, 35]
+    37: [34, 35]
 verdict: ok
 problems: []
