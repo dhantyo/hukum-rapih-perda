@@ -1,0 +1,26 @@
+id: perda-kota-mojokerto_7_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-mojokerto_7_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/170588/PERDA-2020-7-Perubahan%20Keempat%20%20Perda%20nomor%208%20Tahun%202011%20RETRIBUSI%20JASA%20UMUM-ttd%20aseli_opt.pdf
+sha256: b8e4eb3eb31ecf9953a2d192f0a69680f2009bc35f27cab05babe9f1bb746a8d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 58
+ocr:
+  engine: indra
+  version: 1
+  pages: [19, 30, 55, 56, 58]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 8260
+  known: 0.974
+  low_pages: []
+  doubtful_pages: [19]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

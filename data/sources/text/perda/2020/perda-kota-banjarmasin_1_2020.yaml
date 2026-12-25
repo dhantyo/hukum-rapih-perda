@@ -1,0 +1,20 @@
+id: perda-kota-banjarmasin_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-banjarmasin_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/282279/PERDA%20NO%201%20TAHUN%202020%20edit%20searchable.pdf
+sha256: c0a654cd3a45d30b185c0f9a6488d06923240e793083b7025aafb31488bc2fde
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+quality:
+  words: 4649
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
