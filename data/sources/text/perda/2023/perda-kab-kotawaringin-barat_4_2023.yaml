@@ -1,0 +1,26 @@
+id: perda-kab-kotawaringin-barat_4_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-kotawaringin-barat_4_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/319299/Perda%20Kobar%20No.%204%20Tahun%202023.pdf
+sha256: fe31cfd9162df1f855797c030320978cd3ca40c8f0c8a3e1768eadf0f5ef4d9e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 852
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 528]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 179154
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

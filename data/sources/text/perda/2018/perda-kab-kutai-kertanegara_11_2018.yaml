@@ -1,0 +1,26 @@
+id: perda-kab-kutai-kertanegara_11_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-kutai-kertanegara_11_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/247885/PERDA%20NO.%2011%20TAHUN%202018%20TENTANG%20PERUBAHAN%20ATAS%20PERDA%20KAB%20KUKAR%20NO%2012%20TAHUN%202017%20TENTANG%20PEMBENTUKAN%20BADAN%20USAHA%20MILIK%20DAE~1.pdf
+sha256: a5b2c97a4e1af439908842bce114c7736f72b16f2849c5cac03a8242ebffb398
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 594
+  known: 0.941
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-sumbawa_114_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-sumbawa_114_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/288877/PERBUP%20Sumbawa%20No%20114%20Tahun%202021.pdf
+sha256: 6be2ee4534ea3a8df02d64e965266377ab26bc1faea56e762d6dbea7f3c01e16
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 25
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5524
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
