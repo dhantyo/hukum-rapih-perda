@@ -1,0 +1,20 @@
+id: perda-kab-sukabumi_2_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-sukabumi_2_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/125458/62perda-nomor-2-tahun-2019.pdf
+sha256: 5a1dbbd7769a953537fa43c599b4e1f07a30f2d549cb59f31b62e60504ffb56e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 48
+quality:
+  words: 8385
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

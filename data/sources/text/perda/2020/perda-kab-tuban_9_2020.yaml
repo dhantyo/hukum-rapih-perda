@@ -1,0 +1,20 @@
+id: perda-kab-tuban_9_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-tuban_9_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/199166/9%202020%20pajak%20daerah.pdf
+sha256: 94b06cdc8bf3cc0361fc406335561e8986c65446cc1dedb8182e91fd4496ea43
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 84
+quality:
+  words: 15152
+  known: 0.961
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

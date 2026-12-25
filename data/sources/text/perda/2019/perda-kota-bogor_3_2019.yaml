@@ -1,0 +1,20 @@
+id: perda-kota-bogor_3_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-bogor_3_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/126351/Perda%203%202019%20Bogor.pdf
+sha256: 4ff36bb987da3c443338dce6812012c4bb12370ed911a157764bb027a11e591a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+quality:
+  words: 1230
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

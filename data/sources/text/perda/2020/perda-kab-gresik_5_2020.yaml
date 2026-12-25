@@ -1,0 +1,20 @@
+id: perda-kab-gresik_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-gresik_5_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/282675/PERDA_5_2020%20Pencabutan%20Perda%2031%20Th%202011%20Retribusi%20Rusunawa.pdf
+sha256: f31a5693359e2d48077defb073321f1f416392c1aef614c521d01e2aa642877b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+quality:
+  words: 1090
+  known: 0.96
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

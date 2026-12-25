@@ -1,0 +1,20 @@
+id: perda-kota-bogor_15_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kota-bogor_15_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/212894/2008_15.pdf
+sha256: f56970f10a3c9704c26894edd54d9d0f0e48717dbf5a19e598aaf7e397975945
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+quality:
+  words: 1554
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

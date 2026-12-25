@@ -1,0 +1,26 @@
+id: perda-kota-depok_19_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-depok_19_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/87489/PERDA%20NO%2019%20TAHUN%202017%20PERUBAHAN%20ATAS%20PERATURAN%20DAERAH%20KOTA%20DEPOK%20NOMOR%204%20TAHUN%202016%20TENTANG%20PENYERTAAN%20MODAL%20MELALUI%20PENAMBAHAN%20KEPEMILIKAN%20MODAL%20SAHAM%20PEMERINTAH%20KOTA%20DEPOK.pdf
+sha256: 45563f521d56a5d32cd393175ecfa6bc2932e260b0d084fde3e0d4111dfe08c9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 987
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

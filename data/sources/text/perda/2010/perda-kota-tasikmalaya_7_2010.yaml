@@ -1,0 +1,20 @@
+id: perda-kota-tasikmalaya_7_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-tasikmalaya_7_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/160087/PERDA%20NO%207%20TH%202010.pdf
+sha256: c9dcc5b76890976002d560d94a9c8e731e82a65c06c3ec713555be592215c061
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+quality:
+  words: 1147
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

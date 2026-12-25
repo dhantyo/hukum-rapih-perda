@@ -1,0 +1,26 @@
+id: perda-kab-mempawah_4_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-mempawah_4_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/413450/2024pd610204.pdf
+sha256: ca055cd0f79eed83dfd6e7eb291db7fed920dc489bebee5b536fd283a70797df
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1665
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

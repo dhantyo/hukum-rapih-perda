@@ -1,0 +1,26 @@
+id: perda-kota-cimahi_6_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kota-cimahi_6_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/416562/PERDA%20NOMOR%206%20TAHUN%202025%20Tentang%20APBD%202026.pdf
+sha256: 2c6122a913cbfe984d5d3c4ab8f2c61113fda6532a6cb0634a5ea8eeb06b7655
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1070
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 12, 16, 24, 448, 870, 874, 881, 888, 1054, 1061, 1062, 1063, 1064, 1066, 1068, 1069, 1070]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 228024
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
