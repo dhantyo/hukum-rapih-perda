@@ -1,0 +1,20 @@
+id: perda-kab-klaten_3_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-klaten_3_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/10590/PERDA%203%20TAHUN%202016%20PDAM%20KLATEN.pdf
+sha256: 558050dd26851fd27d3a14908fb9f5c7d22136504f72e77e65f7adf24398a4f0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 27
+quality:
+  words: 4386
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

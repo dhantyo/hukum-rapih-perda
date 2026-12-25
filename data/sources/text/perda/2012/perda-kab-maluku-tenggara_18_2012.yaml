@@ -1,0 +1,22 @@
+id: perda-kab-maluku-tenggara_18_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-maluku-tenggara_18_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/22604/Perda%2018-2012%20TTG%20RETRIBUSI%20PELAYANAN%20KESEHATAN.pdf
+sha256: 1929995686cc9b6ab81bd8c41a29ee89ab3b67838cfae21e0379c0cfbc06141b
+bpk_sha256: 3162aab9a641614dbffd74528f60870625359d7eadc1defda08817f333a6bc2a
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 29
+quality:
+  words: 4725
+  known: 0.923
+  low_pages: [27]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 27: under 70% of its words known']

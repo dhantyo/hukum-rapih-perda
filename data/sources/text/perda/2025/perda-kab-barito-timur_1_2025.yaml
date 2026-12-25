@@ -1,0 +1,26 @@
+id: perda-kab-barito-timur_1_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-barito-timur_1_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/380861/Perda%20Bartim%20No.%201%20Tahun%202025.pdf
+sha256: aff03be38753e827aa7dcd690afdc337637227a367e40a91aa6b17bca16cb269
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3315
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

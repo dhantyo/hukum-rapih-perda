@@ -1,0 +1,20 @@
+id: perda-kota-tasikmalaya_8_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-tasikmalaya_8_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/205616/8%20PERUBAHAN%20APBD%20TAHUN%202012.pdf
+sha256: a936932030caad9d4af9a61c1ae23f101f6e36fffeb7db43a885e7c5bd097b63
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+quality:
+  words: 2895
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

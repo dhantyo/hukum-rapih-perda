@@ -1,0 +1,26 @@
+id: perda-kab-tana-toraja_3_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-tana-toraja_3_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/398448/PERDA%20NO%203%20TAHUN%202024.pdf
+sha256: f2dd7c95881ca0768c341657c665194bd68f0d89dbda1641eeb29ac1c71a6c5f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1854
+  known: 0.977
+  low_pages: []
+  doubtful_pages: [13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

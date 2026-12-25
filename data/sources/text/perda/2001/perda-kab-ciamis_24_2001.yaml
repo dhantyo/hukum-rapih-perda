@@ -1,0 +1,26 @@
+id: perda-kab-ciamis_24_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-ciamis_24_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/357842/PERDA%2024%20TAHUN%202001%20RETRIBUSI%20DOKUMEN%20LELANG.pdf
+sha256: f44ad148299204ebb33fe0ca7b35e5b4a51eca0405fa557dcb57441a4e8a5b30
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2273
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

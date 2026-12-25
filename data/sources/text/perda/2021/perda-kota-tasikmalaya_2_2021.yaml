@@ -1,0 +1,20 @@
+id: perda-kota-tasikmalaya_2_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-tasikmalaya_2_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/203248/NOMOR%202%20TAHUN%202021%20PENGELOLAAN%20AIR%20LIMBAH%20DOMESTIK.pdf
+sha256: 1f96f85bab25b0267a9e24c9a5ce671249ed46fa18e81c36519d7323d84b8630
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 25
+quality:
+  words: 4706
+  known: 0.978
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

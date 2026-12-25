@@ -1,0 +1,26 @@
+id: perda-kab-konawe-selatan_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-konawe-selatan_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/95451/PERDA%20NOMOR%201%20TAHUN%202018.pdf
+sha256: 6794b184ae84f6f7768be17b53cee3c4c8f0aad5fc89b9e806e8c394c79bf0ef
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 862
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

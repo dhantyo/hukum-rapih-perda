@@ -1,0 +1,26 @@
+id: perda-kota-binjai_21_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kota-binjai_21_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/249992/Perda%20binjai%20no.%2021%20thn%202008.pdf
+sha256: 21715fff80cadf7515a76c415ccdb9ca558c07b4b2219ffb0963e33e5651894b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1155
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kota-depok_10_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-depok_10_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/261886/PERDA%20KOTA%20DEPOK%20THN%202014%20NO%2010%20Tahun%202014%20tentang%20PKWT%20dan%20PKHL.pdf
+sha256: 5529e26084dbfefbaa06167526c9e36161e22d9fefa45009864e0250c66b1859
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1954
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

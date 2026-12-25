@@ -1,0 +1,28 @@
+id: perda-kab-bantaeng_14_1992
+jenis: perda
+tahun: '1992'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1992/perda-kab-bantaeng_14_1992.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401508/PERDA%20NOMOR%2014%20TAHUN%201992%20TENTANG%20PENETAPAN%20PERUBAHAN%20APBD%20KABUPATEN%20DAERAH%20TK%20II%20BANTAENG%20TA%201992-1993.pdf
+sha256: 1f109ae8ba4ddb27d826fa2e7b7d346420f8e4ee3822b08626b1c82ba2b815d6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 786
+  known: 0.565
+  low_pages: [2, 3, 4, 5, 6]
+  doubtful_pages: [1, 2, 3, 4, 5, 6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [56% of the words are known, 'page 2: under 70% of its words known', 'page 3: under 70% of its
+    words known', 'page 4: under 70% of its words known', 'page 5: under 70% of its words known', 'page
+    6: under 70% of its words known']

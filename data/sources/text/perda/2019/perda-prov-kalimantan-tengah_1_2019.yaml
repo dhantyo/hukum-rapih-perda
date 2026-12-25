@@ -1,0 +1,33 @@
+id: perda-prov-kalimantan-tengah_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-prov-kalimantan-tengah_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/306187/Perda%20Provinsi%20No%201%20Tahun%202019%20Rencana%20Zonasi%20Wilayah%20Pesisir%20dan%20Pulau-Pulau%20Kecil.pdf
+sha256: ad31ff89566cf00a03d1f842a12875cbec3922630edb31e6c58b3d56ca707fb9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 108
+ocr:
+  engine: indra
+  version: 1
+  pages: [56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78,
+    79, 80, 81, 82, 83, 84, 85, 86, 87]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 23725
+  known: 0.887
+  low_pages: [57, 60, 61, 62, 65, 67, 69, 73, 74, 75, 80, 81, 83, 86]
+  doubtful_pages: [57, 60, 61, 62, 63, 64, 65, 66, 67, 69, 70, 72, 73, 74, 75, 76, 77, 78, 80, 81, 83,
+    84, 85, 86, 87]
+  blank_pages: []
+  maps: [56, 58, 59, 68, 71, 79, 82]
+  languages: {}
+verdict: poor
+problems: [89% of the words are known, 'page 57: under 70% of its words known', 'page 60: under 70% of
+    its words known', 'page 61: under 70% of its words known', 'page 62: under 70% of its words known',
+  'page 65: under 70% of its words known', 'page 67: under 70% of its words known', 'page 69: under 70%
+    of its words known', 'page 73: under 70% of its words known', 'page 74: under 70% of its words known',
+  'page 75: under 70% of its words known', 'page 80: under 70% of its words known', 'page 81: under 70%
+    of its words known', 'page 83: under 70% of its words known', 'page 86: under 70% of its words known']

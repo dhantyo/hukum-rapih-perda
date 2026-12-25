@@ -1,0 +1,20 @@
+id: perda-kab-ciamis_16_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-ciamis_16_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/314991/PERDA%20No%2016%20Tahun%202022%20,%20Kab%20Ciamis.pdf
+sha256: 582e8b672e1b6f0dac15e18b4ecd17e2e9101e6559260c9f3003d784fb01b9b7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 200
+quality:
+  words: 45675
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
