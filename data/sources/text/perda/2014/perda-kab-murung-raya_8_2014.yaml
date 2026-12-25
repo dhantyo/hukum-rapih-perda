@@ -1,0 +1,20 @@
+id: perda-kab-murung-raya_8_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-murung-raya_8_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/11212/PERDA%20NO%208%20TAHUN%202014%20tentang%20Penetapan%20Desa.pdf
+sha256: 4de999ae0b71a335784778c0c18d2ec3a642004736191a642efb38ea087ccfc0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 49
+quality:
+  words: 8331
+  known: 0.892
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [89% of the words are known]

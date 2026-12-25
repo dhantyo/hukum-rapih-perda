@@ -1,0 +1,20 @@
+id: perda-kab-gresik_5_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-gresik_5_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/42615/PERDA_5_2017%20pengelolaan%20sampah.pdf
+sha256: 2af3dca9d05ae8080ac28c84232ab1b329a9ea28615898965dabe09ffc05913a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+quality:
+  words: 2987
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

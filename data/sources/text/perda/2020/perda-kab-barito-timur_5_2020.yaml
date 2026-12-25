@@ -1,0 +1,27 @@
+id: perda-kab-barito-timur_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-barito-timur_5_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/167115/Perda%20No%205%20Tahun%202020%20ttg%20Pembentukan%20Produk%20Hukum%20Desa.pdf
+sha256: fce4db13d7a69607d6ee6b33f746266bf0a7b43e6df0e02b8285c027d58240e0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 51
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 8850
+  known: 0.968
+  low_pages: []
+  doubtful_pages: [22, 31, 44]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

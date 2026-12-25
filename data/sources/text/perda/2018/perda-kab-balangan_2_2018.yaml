@@ -1,0 +1,26 @@
+id: perda-kab-balangan_2_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-balangan_2_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/114742/PERDA%20NO%202-2018%20REVISI%20RPJPD%20BALANGAN%202005-2025.pdf
+sha256: 0e4aac670a60071008da87147f244fe5fa7429bbbe87e0ece8d6a80f95c0ee5e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 92
+ocr:
+  engine: indra
+  version: 1
+  pages: [2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 18505
+  known: 0.947
+  low_pages: []
+  doubtful_pages: [8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

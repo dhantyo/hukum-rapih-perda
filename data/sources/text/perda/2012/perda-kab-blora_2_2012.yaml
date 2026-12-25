@@ -1,0 +1,20 @@
+id: perda-kab-blora_2_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-blora_2_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/203397/PERDA-2-2012-PENATAA-%20PASAR.pdf
+sha256: b4b1a64f0c7658bcad14d4a7f685a2a27a22e58a727829faa469db546dbf7094
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 31
+quality:
+  words: 6560
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

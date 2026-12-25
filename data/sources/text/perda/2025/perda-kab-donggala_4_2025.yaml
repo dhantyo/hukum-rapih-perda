@@ -1,0 +1,26 @@
+id: perda-kab-donggala_4_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-donggala_4_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/406610/Perda%20Donggala_04_2025_Perubahan%20atas%20Perda%20Donggala%2012%202016%20tentang%20Pembentukan%20dan%20Susunan%20Perangkat%20Daerah%20Donggala.pdf
+sha256: 6408a6cb9f74cd046539cf6280bacef751acc080a56ef2af97f59dbc0fd4993c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1369
+  known: 0.983
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,39 @@
+id: perda-prov-maluku-utara_2_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-prov-maluku-utara_2_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/250035/Perda-Prov.-Maluku-Utara-No-2-Tahun-2013.pdf
+sha256: 995c00a5d9fa60e382f196c46bcdf960045f928a13f41d9bb1b73d654b824cb4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 109
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76,
+    77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101,
+    102, 103, 104, 105, 106, 107, 108, 109]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 22611
+  known: 0.924
+  low_pages: [75, 76, 77, 78, 84, 86, 87, 88, 89, 93, 95, 96, 102, 103, 104, 105, 108, 109]
+  doubtful_pages: [73, 74, 75, 76, 77, 78, 79, 80, 81, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95,
+    96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109]
+  blank_pages: []
+  maps: []
+  languages:
+    pt: [82, 83]
+verdict: poor
+problems: ['page 75: under 70% of its words known', 'page 76: under 70% of its words known', 'page 77:
+    under 70% of its words known', 'page 78: under 70% of its words known', 'page 84: under 70% of its
+    words known', 'page 86: under 70% of its words known', 'page 87: under 70% of its words known', 'page
+    88: under 70% of its words known', 'page 89: under 70% of its words known', 'page 93: under 70% of
+    its words known', 'page 95: under 70% of its words known', 'page 96: under 70% of its words known',
+  'page 102: under 70% of its words known', 'page 103: under 70% of its words known', 'page 104: under
+    70% of its words known', 'page 105: under 70% of its words known', 'page 108: under 70% of its words
+    known', 'page 109: under 70% of its words known']

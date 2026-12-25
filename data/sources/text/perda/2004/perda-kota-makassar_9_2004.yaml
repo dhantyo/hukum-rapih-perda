@@ -1,0 +1,22 @@
+id: perda-kota-makassar_9_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kota-makassar_9_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/37864/PERDA-NO-9-TAHUN-2004.pdf
+sha256: 40cf221a7c4a33de18db39a5d63c49369b540ba036188a07a2afa64e1a6c5988
+bpk_sha256: 6a3206d36af696d4ac25d77b5eaca110a3b046c4453e5ee051331de86c3ffd55
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 33
+quality:
+  words: 5816
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

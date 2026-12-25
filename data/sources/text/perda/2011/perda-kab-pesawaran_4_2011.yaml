@@ -1,0 +1,20 @@
+id: perda-kab-pesawaran_4_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-pesawaran_4_2011.doc
+bpk_url: https://peraturan.bpk.go.id/Download/105361/Persa%20Nomor%204%20Tahun%202011.doc
+sha256: 9ba597e8ffb5c13a6bc0d7bdfc98d4aa23361839fd86c3018ad4aef09a6e40d5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+quality:
+  words: 2501
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

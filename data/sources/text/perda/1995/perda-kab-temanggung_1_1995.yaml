@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_1_1995
+jenis: perda
+tahun: '1995'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1995/perda-kab-temanggung_1_1995.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/332944/PERDA%20kab.%20No%201%20Tahun%201995%20tentang%20PERIZINAN%20PEMBUATAN%20JALAN%20MASUK_ocr.pdf
+sha256: 05674e1a3b7c093cc1f1ae658464dc433e2276d0410509699b3c446c0c9b0f5d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1254
+  known: 0.947
+  low_pages: []
+  doubtful_pages: [2]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

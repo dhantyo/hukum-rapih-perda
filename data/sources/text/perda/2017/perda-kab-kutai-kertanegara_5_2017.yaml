@@ -1,0 +1,27 @@
+id: perda-kab-kutai-kertanegara_5_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-kutai-kertanegara_5_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/361332/Perda%20Kukar%205-2017%20ttg%20Pembentukan%20Lembaga%20Penyiaran%20Publik%20Lokal%20Radio.pdf
+sha256: 5c4ac5302939ed50180250dcd157e58325548b6bde00176499b83147c03313fa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 30
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6322
+  known: 0.984
+  low_pages: []
+  doubtful_pages: [23]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

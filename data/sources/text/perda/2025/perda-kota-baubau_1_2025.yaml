@@ -1,0 +1,27 @@
+id: perda-kota-baubau_1_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kota-baubau_1_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/407565/Perda%20Baubau%201%20-%202025.pdf
+sha256: bbda891d023f7e195a81afd72875ebb30a683399eae7fd1e81f5ec7933716252
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 33
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6955
+  known: 0.937
+  low_pages: []
+  doubtful_pages: [4, 5, 12, 16, 17, 19, 24]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

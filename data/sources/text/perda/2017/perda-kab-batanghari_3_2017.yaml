@@ -1,0 +1,26 @@
+id: perda-kab-batanghari_3_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-batanghari_3_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/257765/600.%20PERDA%20NOMOR%203%20TAHUN%202017.pdf
+sha256: dbe7fba925ed1c0228885eca1704fdc50b77bfc67ea049896896d2c3a737d0b7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1803
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

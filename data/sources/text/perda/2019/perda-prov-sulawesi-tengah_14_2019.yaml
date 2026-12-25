@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-tengah_14_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-prov-sulawesi-tengah_14_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/130565/Perda%20_14%20_2019.pdf
+sha256: 3e8be60856963a052a05d1fa6125143f65f97aac158b1c3ee8441b416813ff69
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 25
+ocr:
+  engine: indra
+  version: 1
+  pages: [20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4904
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

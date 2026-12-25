@@ -1,0 +1,26 @@
+id: perda-kab-kebumen_7_1978
+jenis: perda
+tahun: '1978'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1978/perda-kab-kebumen_7_1978.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/364858/Perda%20Kab%20Kebumen%20Tahun%201978%20No%207_ocr.pdf
+sha256: b6e4972f267bed48c5d23a413bfe4483cac6396a103fb6a82ac0954104532393
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 672
+  known: 0.702
+  low_pages: [2]
+  doubtful_pages: [1, 2, 3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [70% of the words are known, 'page 2: under 70% of its words known']

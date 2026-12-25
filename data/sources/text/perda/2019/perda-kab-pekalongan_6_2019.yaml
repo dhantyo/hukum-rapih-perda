@@ -1,0 +1,26 @@
+id: perda-kab-pekalongan_6_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-pekalongan_6_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/144376/PD2019-6.pdf
+sha256: 8020800806399d54f66db8891663cdc93dea5eae5b0e9af1026f981d5aefeccd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 418
+ocr:
+  engine: indra
+  version: 1
+  pages: [18, 21, 28, 305, 412, 415, 416, 417, 418]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 52504
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

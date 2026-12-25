@@ -1,0 +1,26 @@
+id: perda-kab-sekadau_7_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-sekadau_7_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/276671/PERDA%20NO%207%20TAHUN%202017%20ocr.pdf
+sha256: 6afccdf0b192a32e1d66eec25853a5da5fb6034819a9c03606fac7e9c5f75d07
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2127
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

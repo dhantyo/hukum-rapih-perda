@@ -1,0 +1,20 @@
+id: perda-kota-metro_10_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kota-metro_10_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382569/Perda%20No.%2010%20Tahun%202006%20ttg%20Sertifikasi%20Laik%20Sehat.pdf
+sha256: 83ee9ac4d2da5dc37fa47c4523909986a9dac559c565da0646e4ff5dcae500c0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+quality:
+  words: 2248
+  known: 0.971
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

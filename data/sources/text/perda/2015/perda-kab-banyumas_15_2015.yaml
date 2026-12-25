@@ -1,0 +1,26 @@
+id: perda-kab-banyumas_15_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-banyumas_15_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/225201/PD%20Banyumas%2015-2015.pdf
+sha256: 3e6b204f58015bd6bad8118e2e0a19c9e7c2abf1b326aa9e49510f3ccea48b12
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3490
+  known: 0.988
+  low_pages: []
+  doubtful_pages: [13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

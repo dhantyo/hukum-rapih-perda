@@ -1,0 +1,22 @@
+id: perda-kab-tanah-laut_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-tanah-laut_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/336407/Perda%20Tanah%20Laut%20no%201%20Tahun%202024.pdf
+sha256: c3a9f9b2c4500e9e750aa33a8d9643593143b341918a4a1e705cdbc0bd9adb0f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 242
+quality:
+  words: 38608
+  known: 0.954
+  low_pages: [110, 112, 115, 127, 144, 166]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 110: under 70% of its words known', 'page 112: under 70% of its words known', 'page 115:
+    under 70% of its words known', 'page 127: under 70% of its words known', 'page 144: under 70% of its
+    words known', 'page 166: under 70% of its words known']

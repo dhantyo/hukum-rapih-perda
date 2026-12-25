@@ -1,0 +1,20 @@
+id: perda-kab-blora_3_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-blora_3_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/104030/PERDA-3-2019-RETRIBUSI%20JASPROD-IB.pdf
+sha256: 0d90a8aea8e97072320b568810c54679cd99add5e8bb8e9b6227db9eeed46717
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+quality:
+  words: 3319
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

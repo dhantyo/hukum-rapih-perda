@@ -1,0 +1,20 @@
+id: perda-kab-gresik_3_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-gresik_3_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/279949/PERDA_3_2020%20Penyelenggaraan%20dan%20Retribusi%20Parkir.pdf
+sha256: cf4a2c4c2b35c7097997989e883bd9f213b0470f9885c2956ff7460eb8c59781
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 44
+quality:
+  words: 6877
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

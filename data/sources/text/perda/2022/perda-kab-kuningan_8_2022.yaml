@@ -1,0 +1,26 @@
+id: perda-kab-kuningan_8_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-kuningan_8_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/311986/peraturan-daerah-kabkuningan-nomor-8-tahun-2022.pdf
+sha256: ac2f4748d37a109b34cfa617d30dd5bdff2d43365a953f3849ca22e33396689f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2274
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

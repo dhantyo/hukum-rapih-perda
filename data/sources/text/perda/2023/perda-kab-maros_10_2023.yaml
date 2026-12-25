@@ -1,0 +1,30 @@
+id: perda-kab-maros_10_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-maros_10_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/338857/PERBUP%2010%20TAHUN%202023%20PENYELENGGARAAN%20SISTEM%20PENGELOLAAN%20AIR%20LIMBAH%20DOMESTIK%20DENGAN%20RAHMAT%20TUHAN%20YANG%20MAHA%20KUASA.pdf
+sha256: e541cf2b08e52f709798ec60833c64bb1bc4e345141c55c02defa245b5aba924
+bpk_sha256: 72b57f95c715329b09a58fac75b11763e5989940b9a5c7de4d58752bee9c9019
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 54
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 8236
+  known: 0.973
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

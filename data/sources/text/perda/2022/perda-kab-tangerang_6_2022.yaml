@@ -1,0 +1,28 @@
+id: perda-kab-tangerang_6_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-tangerang_6_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/331862/Perda%206%20tahun%202022.pdf
+sha256: de5fc92d7a4452dba2ffaf5f82c7d6aa7bf53206e1de175e3fbd22cd146923f2
+bpk_sha256: 327c3f5ebe240d3133e210390cb5a8de8488b33038e3d40bd97a076bc1cf25a0
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2164
+  known: 0.976
+  low_pages: [9]
+  doubtful_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 9: under 70% of its words known']

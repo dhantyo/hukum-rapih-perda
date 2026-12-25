@@ -1,0 +1,26 @@
+id: perda-kab-mimika_8_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-mimika_8_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/417196/Perda%20No.%208%20Tahun%202025.pdf
+sha256: 8daae6bf57cb089f501578e260a8e37f36b2cf2189d436b6db8e95a0d0c78402
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2145
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

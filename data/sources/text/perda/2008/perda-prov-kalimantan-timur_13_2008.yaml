@@ -1,0 +1,27 @@
+id: perda-prov-kalimantan-timur_13_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-prov-kalimantan-timur_13_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/239326/PERDA.13.2008%20ttg%20POKOK%20POKOK%20PENGELOLAAN%20KEUANGAN%20DAERAH.pdf
+sha256: fe02c2677d41a3c780feb101dafa9fcb2db459710f83a0dfc6fe41645e51fef1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 46
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 10685
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
