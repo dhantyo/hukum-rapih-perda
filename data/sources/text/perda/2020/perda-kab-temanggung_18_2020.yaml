@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_18_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-temanggung_18_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/163687/PERDA_NO_18_TAHUN_2020_TENTANG_TATA_CARA_PENYUSUNAN_RENCANA_PEMBANGUNANJANGKA_PANJANG_DAERAH.pdf
+sha256: 573d064bdb4f32c1153140f7339b17b129bdb002cae89581b63ac699ad4975f4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 27
+ocr:
+  engine: indra
+  version: 1
+  pages: [22]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6152
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
