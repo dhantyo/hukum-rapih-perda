@@ -1,0 +1,26 @@
+id: perda-kab-buru-selatan_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-buru-selatan_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/232488/PERDA%20BURSEL%20NO%201%20TAHUN%202018%20(ekstrak).pdf
+sha256: 37c71c10b8c8739e016e21b9007418a8bd39c56f44779f18481ff3f688a08a8e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1141
+  known: 0.947
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

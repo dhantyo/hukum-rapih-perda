@@ -1,0 +1,26 @@
+id: perda-kab-gianyar_7_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-gianyar_7_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/252780/Perda%20no%207%20Th%202011.pdf
+sha256: 4c04c5ce9d8fb75a1d083e7419dd2a9543a81d67eebe7a21448ad44ba82c1ae4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2974
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

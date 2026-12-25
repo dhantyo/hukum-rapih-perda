@@ -1,0 +1,26 @@
+id: perda-kab-penukal-abab-lematang-ilir_28_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-penukal-abab-lematang-ilir_28_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/244263/PERBUP%20NO%20%2028%20THN%202020%20(1).pdf
+sha256: eb9c88b21848da606710eabeb2510cac8d4e6889ed086d76d97cde6cbb1a55e3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1043
+  known: 0.95
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-purworejo_2_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-purworejo_2_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/85793/NOMOR%202%20TAHUN%202018.pdf
+sha256: a014fe8b7bc0a5b79644da1a404949626560e8bec124a9dbb069318887d59a17
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+quality:
+  words: 3011
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
