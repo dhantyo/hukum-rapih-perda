@@ -1,0 +1,26 @@
+id: perda-kab-gorontalo_45_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-gorontalo_45_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/234065/PERBUP%20No.%2045%20th%202019%20ttg%20RKPD%20Pemkab%20Gto%20th%202020.pdf
+sha256: 74e9d5d38d6507ed01fe5f4b05b9f6967c6d27080148af343c5e2ed3478ad7fc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 883
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

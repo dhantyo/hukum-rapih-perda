@@ -1,0 +1,20 @@
+id: perda-kota-malang_2_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-malang_2_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/39433/PERDA%20NOMOR%202%20TAHUN%202010%20TENTANG%20PERUBAHAN%20ATAS%20PERDA%20NOMOR%2019%20TAHUN%202008%20TENTANG%20RETIBUSI%20PELAYA.pdf
+sha256: 59b15757b9fb18b23de733025de5fc90ed94e39d78e59e0d739fb1b4a6845c40
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+quality:
+  words: 1540
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

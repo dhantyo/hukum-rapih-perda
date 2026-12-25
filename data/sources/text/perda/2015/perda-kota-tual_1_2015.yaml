@@ -1,0 +1,20 @@
+id: perda-kota-tual_1_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-tual_1_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/22381/PERDA%20NO.%201%20TAHUN%202015_OPD%20INSPEKTORAT%20KESBANGPOL.pdf
+sha256: 28901cba147de74f597b9bc5c7e7fb65a5dfecf501fbb48cd5b353e6bcda2b5f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+quality:
+  words: 2330
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

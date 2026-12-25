@@ -1,0 +1,26 @@
+id: perda-kota-sungai-penuh_2_2020_2
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-sungai-penuh_2_2020_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/147438/Lampiran%20I%20RANPERDA%20RIPPARDA%20-%20edit.pdf
+sha256: 06dcc08f8d2366d33dbf27ce0fa24fb2de6316ae82eea63855fd494347c8d1c0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 317
+  known: 0.814
+  low_pages: []
+  doubtful_pages: [2, 3]
+  blank_pages: [4]
+  maps: []
+  languages: {}
+verdict: poor
+problems: [81% of the words are known, 'page 4: a picture and no text']

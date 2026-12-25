@@ -1,0 +1,20 @@
+id: perda-prov-jambi_3_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-prov-jambi_3_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/216620/PERDA%203%20TAHUN%202022.pdf
+sha256: b9fb9bf06516cba06bc0d9233ddaa79d8612dbc4784fb2c9469f8402cbf37c7b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 64
+quality:
+  words: 10537
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

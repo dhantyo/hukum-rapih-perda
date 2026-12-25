@@ -1,0 +1,20 @@
+id: perda-kota-batu_3_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-batu_3_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/141420/3.%20RAPERDA%20BMD%20FINAL.pdf
+sha256: a1f1ef4c0395d26d405689e14609ca9e553afa1502edaf61e78f22ce20b1ec9e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 268
+quality:
+  words: 51124
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

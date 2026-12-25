@@ -1,0 +1,26 @@
+id: perda-kab-konawe_7_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-konawe_7_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/4867/Perda%20Konawe%20No.07%20Tahun%202010.pdf
+sha256: a33420c7e20c541c0386eb77fbaf4ddf3cb1b130951aabf458de81741031ca19
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1343
+  known: 0.978
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

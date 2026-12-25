@@ -1,0 +1,20 @@
+id: perda-kota-ternate_3_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-ternate_3_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/89658/PERDA%20NOMOR%203%20TAHUN%202018%20TENTANG%20RETRIBUSI%20PELAYANAN%20PARKIR%20TEPI%20JALAN%20UMUM.pdf
+sha256: 83c34e56d5812b59b8a3d239c0954cf041b0240a12553bc18721c66ebe45af6b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+quality:
+  words: 390
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

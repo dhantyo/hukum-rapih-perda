@@ -1,0 +1,26 @@
+id: perda-kota-dumai_3_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-dumai_3_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/371276/3_prd_2023.pdf
+sha256: 1abe843968543446bb06e298f7d784894f711c6f5c6c82ff593bc68e2bf7dcf7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3046
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,28 @@
+id: perda-kab-manggarai_3_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-manggarai_3_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/421866/Perda.%20Kab.%20Manggarai%20No.%203%20Tahun%202026.pdf
+sha256: 0273129dd9338b0c639717b4d0dd567802418c009f6bcb7e0a99381852b179fb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 597
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 452, 471, 476, 477, 478, 479, 480, 481, 532, 533, 534, 535, 557, 562, 563, 564, 565, 597]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 140417
+  known: 0.986
+  low_pages: [591, 592, 593, 594]
+  doubtful_pages: []
+  blank_pages: [597]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 591: under 70% of its words known', 'page 592: under 70% of its words known', 'page 593:
+    under 70% of its words known', 'page 594: under 70% of its words known', 'page 597: a picture and
+    no text']

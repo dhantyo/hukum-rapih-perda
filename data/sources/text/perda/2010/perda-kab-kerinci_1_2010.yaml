@@ -1,0 +1,26 @@
+id: perda-kab-kerinci_1_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-kerinci_1_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/28855/Perda-Kab.-Kerinci-No.1-Th-2010-ttg-APBD-TA-2010.pdf
+sha256: f30dd41d0e086ae1fdf988adec8510bdf0ba205ac95716cc15005069e4f0eb84
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1487
+  known: 0.962
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-buton_1_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-buton_1_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/1812/Perda%20Buton%20No.01%20Tahun%202012.pdf
+sha256: e48e48c6d6471ac058bcab129f13ade115d031e95bbfcc69b4e7c1fa68e69893
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+quality:
+  words: 4511
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
