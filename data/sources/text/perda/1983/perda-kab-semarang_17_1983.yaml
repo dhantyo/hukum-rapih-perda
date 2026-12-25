@@ -1,0 +1,26 @@
+id: perda-kab-semarang_17_1983
+jenis: perda
+tahun: '1983'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1983/perda-kab-semarang_17_1983.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/363442/Perda%20Kab.%20Semarang%201983%20No%2017_ocr.pdf
+sha256: b6ca94f293f7d360dce90f0ed4187b11063c375ab245c3a7e3058306f025bdc9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 612
+  known: 0.91
+  low_pages: []
+  doubtful_pages: [2, 3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

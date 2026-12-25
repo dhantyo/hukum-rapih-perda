@@ -1,0 +1,26 @@
+id: perda-kota-mataram_9_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-mataram_9_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/352581/PERDA%20KOTA%20MATARAM%20NOMOR%209%20TAHUN%202023%20tentang%20Perlindungan%20Produk%20Lokal.pdf
+sha256: efce10ddb668bcf60117d31da5030cfccd2a38fbdeb160b4a5be7bcd9ccbad33
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3127
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

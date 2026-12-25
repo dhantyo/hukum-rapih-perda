@@ -1,0 +1,20 @@
+id: perda-prov-jawa-tengah_1_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-prov-jawa-tengah_1_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/207581/perda_1_th_2022.pdf
+sha256: c75310b1de2a18e15ccf7ced07d100e260300a04e70d40fb9ea66825c8455793
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 28
+quality:
+  words: 4697
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

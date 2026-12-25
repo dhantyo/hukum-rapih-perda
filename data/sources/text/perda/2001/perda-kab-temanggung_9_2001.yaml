@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_9_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-temanggung_9_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/334120/PERDA_kab__No_9_Tahun_2001_tentang_TATA_CARAPENCALONAN_ocr.pdf
+sha256: 41d59c1e7c186ec2e072d30fe2f6be82cafe62ce934cf9b88d93a8ea0ec39d29
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3634
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

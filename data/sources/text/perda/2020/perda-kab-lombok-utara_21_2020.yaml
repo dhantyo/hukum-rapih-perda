@@ -1,0 +1,26 @@
+id: perda-kab-lombok-utara_21_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-lombok-utara_21_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/180489/2.%20PERDA%20NO%2021%20TH%202020%20TTG%20PERUBAHAN%20ATAS%20PERATURAN%20DAERAH%20NOMOR%2015%20TH%202016%20TTGG%20PEMBENTUKAN%20DAN%20SUSUNAN%20PERANGKAT%20DAERAH%20KLU.pdf
+sha256: 4d69bf344c75cc942e3d69885ad7b351e91273aacad3391f255bf2797cdea4d9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1913
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

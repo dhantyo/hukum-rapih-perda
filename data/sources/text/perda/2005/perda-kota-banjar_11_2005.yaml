@@ -1,0 +1,20 @@
+id: perda-kota-banjar_11_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kota-banjar_11_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/285420/Lemda%2011%20Perubahan%20APBD%20Tahun%202005.pdf
+sha256: 0b885cc1c505963cb5c1414b62e4ef08b7c814e107445338f04c0603db939c00
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+quality:
+  words: 1207
+  known: 0.962
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

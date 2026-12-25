@@ -1,0 +1,20 @@
+id: perda-prov-riau_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-prov-riau_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/315395/PERDA%20NOMOR%202%20TAHUN%202023%20Salin.pdf
+sha256: 894b20a0c57a150a938defe6ba8686aad0e01e4be096fbba2f7921805175b03a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+quality:
+  words: 2976
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
