@@ -1,0 +1,25 @@
+id: perda-kab-majalengka_28_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-majalengka_28_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/338208/Peraturan%20Daerah%20Nomor%2028%20Tahun%202000%20tentang%20Retribusi%20Kekayaan%20Daerah.pdf
+sha256: 0436ea4407989460b16adf657ac2369863407c94b05c90b972e466cc09affa3e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2554
+  known: 0.955
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
