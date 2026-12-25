@@ -1,0 +1,20 @@
+id: perda-kab-cilacap_2_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-cilacap_2_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/404701/Perda%20Cilacap%20Tahun%202008%20Nomor%202_ocr.pdf
+sha256: 790a2b2e0026cf3e47557f62ab05a760f49dd709eafe8e64f869cf086c67be08
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+quality:
+  words: 3701
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

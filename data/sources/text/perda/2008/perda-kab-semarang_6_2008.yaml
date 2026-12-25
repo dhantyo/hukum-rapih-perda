@@ -1,0 +1,27 @@
+id: perda-kab-semarang_6_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-semarang_6_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/355758/Perda%20Kab.%20Semarang%202008%20No%206_ocr.pdf
+sha256: 177fc3831db8c4c17d298ebe0ed35268b900b43950552ea1b214cde61d70fb6c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 45
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6209
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

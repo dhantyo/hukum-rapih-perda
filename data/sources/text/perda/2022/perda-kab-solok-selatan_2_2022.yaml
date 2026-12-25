@@ -1,0 +1,26 @@
+id: perda-kab-solok-selatan_2_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-solok-selatan_2_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/367406/2-PERDA%20NOMOR%202%20TAHUN%202022.pdf
+sha256: d1a58071f692ba20cac7c936c585eeae86e69be49d000a1d936481bc23923794
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1184
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

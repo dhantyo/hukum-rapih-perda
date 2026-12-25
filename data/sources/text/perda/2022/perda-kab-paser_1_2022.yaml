@@ -1,0 +1,26 @@
+id: perda-kab-paser_1_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-paser_1_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/214382/Perda%20Paser%201-2020%20ttg%20Penambahan%20Penyertaan%20Modal%20Pemerintah%20Daerah%20Pada%20BMD.pdf
+sha256: 89583d90a7afcea5c701e8a157173d1c7dc9bc6e59723d83a5f4ca19cb860fc4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1079
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
