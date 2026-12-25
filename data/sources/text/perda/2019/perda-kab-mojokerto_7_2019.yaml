@@ -1,0 +1,26 @@
+id: perda-kab-mojokerto_7_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-mojokerto_7_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/235076/Perda%20No%207%202019%20ttg%20Perubahan%20atas%20perda%20No%207%20thn%202016%20ttg%20Rencana%20pembangunan%20jangka%20menengah%20da.pdf
+sha256: 7b8541ddfed9d272f6827386984b4a96d21b196337a1370b892f22cf9acd3587
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1367
+  known: 0.951
+  low_pages: []
+  doubtful_pages: [4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

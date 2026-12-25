@@ -1,0 +1,20 @@
+id: perda-kab-blitar_6_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-blitar_6_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/158397/PERDA_NOMOR_6_TAHUN_2020.pdf
+sha256: d0ed901b0926eb5059babf1d1f9f5ebe93d3a8b3cdb17eb8867f476869b7d22f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 86
+quality:
+  words: 17100
+  known: 0.918
+  low_pages: [62, 68]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 62: under 70% of its words known', 'page 68: under 70% of its words known']

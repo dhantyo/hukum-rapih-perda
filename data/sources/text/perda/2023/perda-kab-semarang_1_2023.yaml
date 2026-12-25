@@ -1,0 +1,20 @@
+id: perda-kab-semarang_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-semarang_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/302118/2023pd3322001.pdf
+sha256: 41cccdf98564bfb7f5a19ce7d8b063d642b5e3c9d88e16cc51dc61558f54913c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 152
+quality:
+  words: 30863
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

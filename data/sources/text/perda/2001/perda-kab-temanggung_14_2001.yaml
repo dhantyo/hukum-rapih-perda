@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_14_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-temanggung_14_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/336702/PERDA_kab__No_14_Tahun_2001_tentang_PEMBENTUKAN_LEMBAGA_KEMASYARAKATAN_DI_DESA.pdf
+sha256: 0bdc6d49dd5a2b9f4121322c74da60b95fcb04ef37e389003006f893c2f4d6c2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 935
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

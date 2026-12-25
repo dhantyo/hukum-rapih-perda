@@ -1,0 +1,26 @@
+id: perda-kab-gowa_10_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-gowa_10_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/33996/PERDA-NOMOR-10-TAHUN-2013-TTG-SISTEM-KELAS-TUNTAS-BERKELANJUTAN.pdf
+sha256: 27e96cb792b4f39f87a3c4b6307f407a7b4343263a8019783d1697d1f5cffde6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2455
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [1]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1: a picture and no text']

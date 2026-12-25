@@ -1,0 +1,20 @@
+id: perda-kab-majalengka_1_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-majalengka_1_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/52830/Peraturan-Daerah-Nomor-1-Tahun-2014-tentang-RPJMD.pdf
+sha256: c40790c1f84a03558f600e61c71b9edfe7373ab84e4d951ebf9328b88c65e0ba
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+quality:
+  words: 2712
+  known: 0.973
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
