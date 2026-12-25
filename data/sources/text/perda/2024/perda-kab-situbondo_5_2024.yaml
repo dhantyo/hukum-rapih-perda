@@ -1,0 +1,26 @@
+id: perda-kab-situbondo_5_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-situbondo_5_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/362700/2024perdasitubondo005.pdf.pdf
+sha256: ebeedbf1a5935d4a5f67027807d5d92f02db0177ccacd80cbd22874401f3d221
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 312
+ocr:
+  engine: indra
+  version: 1
+  pages: [16, 23, 232, 260, 280, 309]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 78506
+  known: 0.962
+  low_pages: [230]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 230: under 70% of its words known']
