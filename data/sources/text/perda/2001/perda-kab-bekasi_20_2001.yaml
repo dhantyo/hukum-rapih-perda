@@ -1,0 +1,20 @@
+id: perda-kab-bekasi_20_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-bekasi_20_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/344475/Perda%20Nomor%2020%20Tahun%202001%20ttg%20PELAKSANAAN%20PENDAFTARAN%20PENDUDUK.pdf
+sha256: 61aecb1b6a52509bdd780bb46a74b93e6489fe9844636e4cafd687c77db497f4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+quality:
+  words: 2641
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

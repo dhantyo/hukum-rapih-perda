@@ -1,0 +1,26 @@
+id: perda-kab-bireuen_7_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-bireuen_7_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/296749/QANUN_NO_7_TH_2021.pdf
+sha256: 308e4c2f51f1f9d48ee342f2d15c5516780f8a23d968b9a80c8e7d97560b6e87
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2697
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [5]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 5: a picture and no text']
