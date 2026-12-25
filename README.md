@@ -15,8 +15,8 @@ not yet parsed, and not an official text.
 keep the archive's id here.
 
 The code is in hukum-rapih (`pipeline/`, `hukum-rapih text-store --jenis perda`); why the texts are
-kept apart is its decision 0085. Pushing a list to `runs/` starts `read.yml`, which reads the files in
-it that are not stored yet.
+kept apart is its decision 0085. `read.yml` (started by hand) reads the files of a list that are not
+stored yet. How a model reads the pages OCR could not: [docs/reading-pages.md](docs/reading-pages.md).
 
 Rows are kept as printed: old spelling and the source's typos stay, and what cannot be read is
 never filled in: `⟦?⟧` stands for one word or number a model could not read on a page it copied from

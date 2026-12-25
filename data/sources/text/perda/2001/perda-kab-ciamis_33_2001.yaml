@@ -19,6 +19,7 @@ quality:
   words: 5937
   known: 0.969
   low_pages: []
+  doubtful_pages: [33, 42]
   blank_pages: []
   maps: []
   languages: {}

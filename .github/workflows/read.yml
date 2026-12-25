@@ -2,29 +2,37 @@ name: Read Perda
 
 # Reads the PDFs named in runs/<list>.txt from archive.org into data/sources/text/perda, with
 # hukum-rapih's text store (its decisions 0033 and 0085). Files already stored are skipped, so a
-# run can be repeated. The list is dealt out to the jobs line by line; each commits its own files.
+# run can be repeated. The list is dealt out to the jobs line by line; each commits its own files. A
+# run out of time with files left starts the next one. Started by hand only: 45,000 files take about
+# 85 hours of jobs, free only while this repository is public.
 on:
-  push:
-    branches: [main]
-    paths: ["runs/*.txt"]
   workflow_dispatch:
     inputs:
       list:
-        description: "The list to read, e.g. runs/pilot-2026-12.txt (empty: the newest changed)"
+        description: "The list to read, e.g. runs/2026-12-all.txt"
         type: string
-        default: ""
+        required: true
+      code_ref:
+        description: "hukum-rapih's branch or commit to read with"
+        type: string
+        default: main
+      chain:
+        description: "Start the next run when this one ends with files left"
+        type: boolean
+        default: true
 
 permissions:
   contents: write
+  actions: write # to start the next run
 
 concurrency:
   group: read
   cancel-in-progress: false
 
 env:
-  CODE_REF: claude/sweet-carson-36q5ga # hukum-rapih's branch with --jenis perda; main once merged
-  JOBS: 4 # as many as matrix.part has
-  BATCH: 25
+  JOBS: 12 # as many as matrix.part has; leaves some of the account's 20 jobs to hukum-rapih
+  BATCH: 75 # about 8 minutes
+  MINUTES: 300 # no batch starts later than this into the job
 
 jobs:
   read:
@@ -33,16 +41,15 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        part: [0, 1, 2, 3]
+        part: [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
     steps:
       - uses: actions/checkout@v5
         with:
           path: perda
-          fetch-depth: 2 # the push's own change names the list
       - uses: actions/checkout@v5
         with:
           repository: dhantyo/hukum-rapih
-          ref: ${{ env.CODE_REF }}
+          ref: ${{ inputs.code_ref }}
           path: code
           sparse-checkout: pipeline
       - uses: astral-sh/setup-uv@v7
@@ -62,13 +69,18 @@ jobs:
           cd perda
           git config user.name "hukum-rapih bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          [ -n "$LIST" ] || LIST=$(git diff --name-only --diff-filter=AM HEAD^ HEAD -- 'runs/*.txt' | tail -1)
-          [ -f "$LIST" ] || { echo "::error::no list to read"; exit 1; }
-          awk -v n="$JOBS" -v p="$PART" 'NF && (NR - 1) % n == p' "$LIST" > "$RUNNER_TEMP/ids.txt"
-          split -l "$BATCH" "$RUNNER_TEMP/ids.txt" "$RUNNER_TEMP/batch."
+          [ -f "$LIST" ] || { echo "::error::no list $LIST"; exit 1; }
+          end=$(( $(date +%s) + MINUTES * 60 ))
+          find data -name '*.yaml' -printf '%f\n' 2>/dev/null | sed 's/\.yaml$//' > "$RUNNER_TEMP/stored.txt" || true
+          awk -v n="$JOBS" -v p="$PART" 'NF && (FNR - 1) % n == p' "$LIST" \
+            | awk 'NR == FNR { stored[$1]; next } !($1 in stored)' "$RUNNER_TEMP/stored.txt" - > "$RUNNER_TEMP/ids.txt"
+          echo "$(wc -l < "$RUNNER_TEMP/ids.txt") file(s) to read" | tee -a "$GITHUB_STEP_SUMMARY"
+          [ -s "$RUNNER_TEMP/ids.txt" ] || exit 0
+          split -a 4 -l "$BATCH" "$RUNNER_TEMP/ids.txt" "$RUNNER_TEMP/batch."
           status=0
           for ids in "$RUNNER_TEMP"/batch.*; do
             started=$(date +%s)
+            [ "$started" -lt "$end" ] || break
             (cd ../code/pipeline && uv run hukum-rapih --data-dir "$GITHUB_WORKSPACE/perda/data" \
               text-store --jenis perda --only "$(paste -sd, "$ids")") 2>&1 | tee "$RUNNER_TEMP/out.log" || status=1
             grep -E '^(FAIL|STOP|skip)' "$RUNNER_TEMP/out.log" >> "$GITHUB_STEP_SUMMARY" || true
@@ -77,10 +89,33 @@ jobs:
             git diff --cached --quiet && continue
             git commit -qm "chore(data): store the text of $(git diff --cached --name-only -- '*.yaml' | wc -l) perda file(s)"
             pushed=no
-            for i in 1 2 3 4 5; do
+            for i in 1 2 3 4 5 6 7 8; do
               git pull -q --no-rebase --no-edit origin "$GITHUB_REF_NAME" && git push -q && { pushed=yes; break; }
               sleep $((i * 5 + PART * 3))
             done
             [ "$pushed" = yes ] || { echo "::error::could not push the batch"; exit 1; }
           done
           exit "$status"
+
+  next:
+    needs: read
+    if: ${{ !cancelled() && inputs.chain }}
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: ${{ github.ref_name }} # what the jobs stored, not the commit the run started from
+      - name: Start the next run while files are left
+        env:
+          GH_TOKEN: ${{ github.token }}
+          LIST: ${{ inputs.list }}
+          CODE_REF: ${{ inputs.code_ref }}
+          BEFORE: ${{ github.sha }}
+        run: |
+          find data -name '*.yaml' -printf '%f\n' | sed 's/\.yaml$//' > "$RUNNER_TEMP/stored.txt"
+          left=$(awk 'NR == FNR { stored[$1]; next } NF && !($1 in stored)' "$RUNNER_TEMP/stored.txt" "$LIST" | wc -l)
+          echo "$left file(s) left" | tee -a "$GITHUB_STEP_SUMMARY"
+          [ "$left" -gt 0 ] || exit 0
+          # nothing stored in a whole run: what is left cannot be read now, so stop
+          [ "$(git rev-parse HEAD)" != "$BEFORE" ] || { echo "::warning::nothing stored in this run"; exit 0; }
+          gh workflow run read.yml --ref "$GITHUB_REF_NAME" -f list="$LIST" -f code_ref="$CODE_REF" -f chain=true
