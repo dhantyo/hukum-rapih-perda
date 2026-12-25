@@ -1,0 +1,20 @@
+id: perda-kota-bogor_9_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-bogor_9_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/33097/PERDA%20NO%209%20TH%202016%20TTG%20RENCANA%20INDUK%20PEMBANGUNAN%20KEPARIWISATAAN%20DAERAH%20TAHUN%202016-2025.pdf
+sha256: df8c73b9e5624c9eab4e958a7e48991053d4a4426916245fe3843f13b1c84205
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 26
+quality:
+  words: 3426
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

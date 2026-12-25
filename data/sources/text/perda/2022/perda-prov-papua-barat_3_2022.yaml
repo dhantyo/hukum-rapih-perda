@@ -1,0 +1,60 @@
+id: perda-prov-papua-barat_3_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-prov-papua-barat_3_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/334611/PERDA%20PAPUA%20BARAT%20No%203%20Tahun%202022%20Tentang%20RENCANA%20TATA%20RUANG%20WILAYAH%20PROVINSI%20PAPUA%20BARAT%20TAHUN%202022-2041.pdf
+sha256: 586a272960e9b27a3fa4de32e0dd0049c30350c59cf3145919d6227a0a454d98
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 374
+ocr:
+  engine: indra
+  version: 1
+  pages: [134, 135, 136, 161, 164, 165, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193,
+    194, 195, 196, 197, 198, 199, 200, 201, 202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213,
+    214, 215, 216, 217, 218, 219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233,
+    234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253,
+    254, 255, 256, 257, 258, 259, 260, 261, 360, 361, 362, 363, 364, 365, 366, 367, 368, 369, 370, 371,
+    372, 373, 374]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 69558
+  known: 0.916
+  low_pages: [24, 35, 137, 138, 139, 140, 141, 142, 143, 144, 145, 147, 181, 183, 184, 185, 186, 190,
+    191, 193, 194, 195, 196, 197, 200, 202, 205, 206, 207, 209, 210, 212, 213, 215, 216, 217, 221, 223,
+    224, 226, 228, 229, 230, 231, 232, 234, 240, 241, 245, 248, 251, 253, 254, 255, 257, 261]
+  doubtful_pages: [135, 161, 164, 165, 181, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194,
+    195, 196, 197, 200, 201, 202, 203, 204, 205, 206, 207, 209, 210, 211, 212, 213, 215, 216, 217, 218,
+    219, 220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 237, 238, 239,
+    240, 241, 242, 245, 247, 248, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 360, 361,
+    362, 366, 367, 368, 369, 370, 371, 372, 373, 374]
+  blank_pages: []
+  maps: [167, 168, 169, 182, 198, 199, 208, 214, 236, 243, 244, 246, 249, 363, 364, 365]
+  languages: {}
+verdict: poor
+problems: ['page 24: under 70% of its words known', 'page 35: under 70% of its words known', 'page 137:
+    under 70% of its words known', 'page 138: under 70% of its words known', 'page 139: under 70% of its
+    words known', 'page 140: under 70% of its words known', 'page 141: under 70% of its words known',
+  'page 142: under 70% of its words known', 'page 143: under 70% of its words known', 'page 144: under
+    70% of its words known', 'page 145: under 70% of its words known', 'page 147: under 70% of its words
+    known', 'page 181: under 70% of its words known', 'page 183: under 70% of its words known', 'page
+    184: under 70% of its words known', 'page 185: under 70% of its words known', 'page 186: under 70%
+    of its words known', 'page 190: under 70% of its words known', 'page 191: under 70% of its words known',
+  'page 193: under 70% of its words known', 'page 194: under 70% of its words known', 'page 195: under
+    70% of its words known', 'page 196: under 70% of its words known', 'page 197: under 70% of its words
+    known', 'page 200: under 70% of its words known', 'page 202: under 70% of its words known', 'page
+    205: under 70% of its words known', 'page 206: under 70% of its words known', 'page 207: under 70%
+    of its words known', 'page 209: under 70% of its words known', 'page 210: under 70% of its words known',
+  'page 212: under 70% of its words known', 'page 213: under 70% of its words known', 'page 215: under
+    70% of its words known', 'page 216: under 70% of its words known', 'page 217: under 70% of its words
+    known', 'page 221: under 70% of its words known', 'page 223: under 70% of its words known', 'page
+    224: under 70% of its words known', 'page 226: under 70% of its words known', 'page 228: under 70%
+    of its words known', 'page 229: under 70% of its words known', 'page 230: under 70% of its words known',
+  'page 231: under 70% of its words known', 'page 232: under 70% of its words known', 'page 234: under
+    70% of its words known', 'page 240: under 70% of its words known', 'page 241: under 70% of its words
+    known', 'page 245: under 70% of its words known', 'page 248: under 70% of its words known', 'page
+    251: under 70% of its words known', 'page 253: under 70% of its words known', 'page 254: under 70%
+    of its words known', 'page 255: under 70% of its words known', 'page 257: under 70% of its words known',
+  'page 261: under 70% of its words known']
