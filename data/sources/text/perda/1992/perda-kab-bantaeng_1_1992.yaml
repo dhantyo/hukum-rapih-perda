@@ -1,0 +1,28 @@
+id: perda-kab-bantaeng_1_1992
+jenis: perda
+tahun: '1992'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1992/perda-kab-bantaeng_1_1992.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/396236/PERDA%20NOMOR%2001%20TAHUN%201992%20TETANG%20PERUBAHAN%20PERTAMA%20PERDA%20KAB%20BANTAENG%20NOMOR%2017%20TAHUN%201980...%20DAN%20NON%20BUS.pdf
+sha256: 8e04edf4ac98fe20791f5842aee89b04828c2a53b93858614207ce2837361535
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 854
+  known: 0.604
+  low_pages: [1, 2, 3, 4, 5, 6]
+  doubtful_pages: [1, 2, 3, 4, 5, 6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [60% of the words are known, 'page 1: under 70% of its words known', 'page 2: under 70% of its
+    words known', 'page 3: under 70% of its words known', 'page 4: under 70% of its words known', 'page
+    5: under 70% of its words known', 'page 6: under 70% of its words known']

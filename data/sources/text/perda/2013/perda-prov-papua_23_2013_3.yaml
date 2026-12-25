@@ -1,0 +1,22 @@
+id: perda-prov-papua_23_2013_3
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-prov-papua_23_2013_3.xlsx
+bpk_url: https://peraturan.bpk.go.id/Download/116389/LAMPIRAN%20III%20.xlsx
+sha256: 88496ead495fc0dd029ff2fba5c3f13766d8b1d8eb6345b6e9276089b52862e3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+quality:
+  words: 459
+  known: 0.614
+  low_pages: [2, 3, 4, 5, 6, 9]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [61% of the words are known, 'page 2: under 70% of its words known', 'page 3: under 70% of its
+    words known', 'page 4: under 70% of its words known', 'page 5: under 70% of its words known', 'page
+    6: under 70% of its words known', 'page 9: under 70% of its words known']

@@ -1,0 +1,26 @@
+id: perda-kab-kubu-raya_1_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-kubu-raya_1_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/277793/PERDA-NO-1-TAHUN-2009-ocr.pdf
+sha256: cff80250267f610d0cd6c1a0036b8e05e5fb6aa5db20949401fc5fddb7b7f820
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4049
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

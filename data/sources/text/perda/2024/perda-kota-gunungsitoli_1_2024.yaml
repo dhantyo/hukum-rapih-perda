@@ -1,0 +1,26 @@
+id: perda-kota-gunungsitoli_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kota-gunungsitoli_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/363367/Perda%20Gusit%20no%201%20tahun%202024.pdf
+sha256: b2a0ce0519ebd9b95e5c65276bbbde1c6b93af077a0fca41fbe4ce18b8cb82ae
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 117
+  known: 0.778
+  low_pages: [20]
+  doubtful_pages: [14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [78% of the words are known, 'page 20: under 70% of its words known']

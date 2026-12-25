@@ -1,0 +1,20 @@
+id: perda-kota-pekalongan_10_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-pekalongan_10_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/206674/99perda-no10-th-2015.pdf
+sha256: ac736a718c6d887ddabe6bfff61b63dcb5f4ac563a85d7200b8234cd09917e90
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 33
+quality:
+  words: 6255
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
