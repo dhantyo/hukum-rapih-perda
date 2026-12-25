@@ -1,0 +1,26 @@
+id: perda-kab-magelang_5_1984
+jenis: perda
+tahun: '1984'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1984/perda-kab-magelang_5_1984.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/415769/Perda%205%20Th%201984.pdf
+sha256: 711df53fde3cdc1757460a8a64f2cd35865aece2bed79ca9f8327d124162f49f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 666
+  known: 0.85
+  low_pages: []
+  doubtful_pages: [1, 4, 5, 6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [85% of the words are known]

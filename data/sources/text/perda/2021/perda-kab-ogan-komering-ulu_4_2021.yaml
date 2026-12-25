@@ -1,0 +1,26 @@
+id: perda-kab-ogan-komering-ulu_4_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-ogan-komering-ulu_4_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/167826/PERDA%20NO.%204%20TAHUN%202021%20TENTANG%20PENYELENGARAAN%20KEOLAHRAGAAN.pdf
+sha256: c67cf46b470c9cb2288386826fa1b84ef642589f57d8daa487e241c857b82ce4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 33
+ocr:
+  engine: indra
+  version: 1
+  pages: [27]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5363
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

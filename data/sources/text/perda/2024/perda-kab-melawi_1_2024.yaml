@@ -1,0 +1,35 @@
+id: perda-kab-melawi_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-melawi_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/392576/Perda%20Kab.Melawi%20Nomor%20%201%20Tahun%202024.pdf
+sha256: 6f4a44688a01450d26fea911a1971b144d22d7ac7d7302d752373d4cc5de8848
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 178
+ocr:
+  engine: indra
+  version: 1
+  pages: [39, 158, 170]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 33849
+  known: 0.927
+  low_pages: [67, 68, 93, 94, 96, 99, 100, 101, 103, 104, 105, 135, 136, 137, 139, 142, 143, 144, 146,
+    148]
+  doubtful_pages: [39]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 67: under 70% of its words known', 'page 68: under 70% of its words known', 'page 93:
+    under 70% of its words known', 'page 94: under 70% of its words known', 'page 96: under 70% of its
+    words known', 'page 99: under 70% of its words known', 'page 100: under 70% of its words known', 'page
+    101: under 70% of its words known', 'page 103: under 70% of its words known', 'page 104: under 70%
+    of its words known', 'page 105: under 70% of its words known', 'page 135: under 70% of its words known',
+  'page 136: under 70% of its words known', 'page 137: under 70% of its words known', 'page 139: under
+    70% of its words known', 'page 142: under 70% of its words known', 'page 143: under 70% of its words
+    known', 'page 144: under 70% of its words known', 'page 146: under 70% of its words known', 'page
+    148: under 70% of its words known']

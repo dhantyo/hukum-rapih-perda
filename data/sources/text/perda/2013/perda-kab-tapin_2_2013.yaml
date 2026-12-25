@@ -1,0 +1,26 @@
+id: perda-kab-tapin_2_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-tapin_2_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/1406/02%20TAHUN%202013.pdf
+sha256: 52f72a2e5a220830e645d290a52dde7d82a027e35686d00cedf1a9b17d70900e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1397
+  known: 0.976
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

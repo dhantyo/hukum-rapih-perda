@@ -1,0 +1,22 @@
+id: perda-kota-gorontalo_14_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-gorontalo_14_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/5051/perda%20no%2014%20tahun%202011%20tentang%20retribusi%20penyediaan%20atau%20penyedotan%20kakus.pdf
+sha256: 2abbdc4e8fd9673e44604624f2b948b107d36862c7f54cb341363d73982413a2
+bpk_sha256: a62fd49832bb457c978633083120dc5515c0bc35cbec508b7aa47f33d600bbff
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+quality:
+  words: 3004
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-lebak_6_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-lebak_6_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/327609/PerDa%20Nomor%206%20Tahun%202022.pdf
+sha256: 89b6dd6e556c81fae04421190b0ac371ff8b79c77fc70725f8fd8ab88f50f6ef
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 916
+  known: 0.893
+  low_pages: [4]
+  doubtful_pages: [4, 5, 6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [89% of the words are known, 'page 4: under 70% of its words known']
