@@ -1,0 +1,20 @@
+id: perda-kab-badung_3_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-badung_3_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/5505/Perda.%20No.%203%20Tahun%202016.pdf
+sha256: d94dc3f42fb8724b28dc4c4c5c47dddbe83306e89a679435866bbab8339881d7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 104
+quality:
+  words: 27578
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

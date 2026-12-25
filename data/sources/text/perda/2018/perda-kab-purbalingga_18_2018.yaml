@@ -1,0 +1,27 @@
+id: perda-kab-purbalingga_18_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-purbalingga_18_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/311503/PERDA%20NO%2018%20TH%202018%20ocr.pdf
+sha256: 7522a1e878bd40b73f7fe7b33077d1df54b57bdecae48d03a1ee4d993b4212eb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 41
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5471
+  known: 0.931
+  low_pages: []
+  doubtful_pages: [7, 10, 12, 14, 18, 21, 22, 26, 28, 30, 31, 32, 33, 35, 36, 37, 38, 39, 40, 41]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

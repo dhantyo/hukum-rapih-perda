@@ -1,0 +1,27 @@
+id: perda-kab-buol_6_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-buol_6_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/112199/PERDA%20NOMOR%206%20TAHUN%202019%20TENTANG%20PENGELOLAAN%20PASAR.pdf
+sha256: d4bd9295d212cc592ef0573eef2c93dce396c5b0ea9c37f51322e5fc597a9ea7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 28
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6800
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

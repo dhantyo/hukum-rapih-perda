@@ -1,0 +1,26 @@
+id: perda-kota-metro_3_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-metro_3_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382480/Perda%20No.%2003%20Tahun%202010%20ttg%20Pencabutan%20Perda%20Kota%20Metro%20No.%2005%20tahun%202002%20Tentang%20Retribusi%20Perkoperasian.pdf
+sha256: 4702b2eb643d9552818a67e2cfa447247a101dc36b7feb2265275990dc534679
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1218
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

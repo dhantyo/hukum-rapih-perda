@@ -1,0 +1,26 @@
+id: perda-kab-banyumas_13_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-banyumas_13_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/350064/Peraturan-Nomor-13-Tahun-2001-tentang-peraturan-daerah-tingkat-ii-kabupaten-banyumas-tentang-pengendalian-dan-pengawasan-minuman-keras-OCR.pdf
+sha256: 13762d0d085fa3df6272b776bede7e2e77de2480d7d81030df972b2817f3072b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1239
+  known: 0.97
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

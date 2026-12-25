@@ -1,0 +1,26 @@
+id: perda-kab-luwu-timur_3_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-luwu-timur_3_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/394318/perda-no-3-tahun-2017.pdf
+sha256: 9c11c27430f826ed79c2c31d843e90ed8f20f1c9640693ed99b95c498c7c7551
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4265
+  known: 0.981
+  low_pages: []
+  doubtful_pages: [17]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

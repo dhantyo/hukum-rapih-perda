@@ -1,0 +1,26 @@
+id: perda-kab-kubu-raya_5_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-kubu-raya_5_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/22863/PerdaNo5-tahun%202013.pdf
+sha256: da9cfa67dd4fd1294fd11eb4f74d664de6563a75363bc883a9d45cf31e9aec53
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1981
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

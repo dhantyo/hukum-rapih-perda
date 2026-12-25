@@ -1,0 +1,26 @@
+id: perda-kab-ciamis_2_2003
+jenis: perda
+tahun: '2003'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2003/perda-kab-ciamis_2_2003.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/356791/PERDA%202%20TAHUN%202003%20IZIN%20PENYELENGGARAAN%20KOPERASI.pdf
+sha256: b525fda9f5f95222fab6a7cf31f366a309040c3c1454135ef8301e9edc3378c9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 23
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2495
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

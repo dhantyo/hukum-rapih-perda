@@ -1,0 +1,20 @@
+id: perda-kota-depok_09_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-depok_09_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/337053/9.%20PERUBAHAN%20APBD%20TA%202023.pdf
+sha256: aab303a06c0cc654bc257cad9f98b6b5028d2e0e06bab240fa82f8ede7804618
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+quality:
+  words: 2981
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

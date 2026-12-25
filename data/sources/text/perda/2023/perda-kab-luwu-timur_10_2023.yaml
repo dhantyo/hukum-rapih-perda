@@ -1,0 +1,26 @@
+id: perda-kab-luwu-timur_10_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-luwu-timur_10_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/393931/PERDA%20NO.10%20TAHUN%202023%20TTG%20PERUBAHAN%20%20PEMBENTUKAN%20%26%20SUSUNAN%20ORGANISASI%20PD_01.pdf
+sha256: 6d68a1230b6750ee240be1da16f60f16a09836d61709a91ed2a531f5a964f4fd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1633
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
