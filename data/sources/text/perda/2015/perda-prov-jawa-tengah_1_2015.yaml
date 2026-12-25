@@ -1,0 +1,20 @@
+id: perda-prov-jawa-tengah_1_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-prov-jawa-tengah_1_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/214705/perda_1_th_2015.pdf
+sha256: 312a8eec6877b104990f605a16829ec829a7ec0fa2279ffe9333c6bd6b997839
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 39
+quality:
+  words: 7648
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

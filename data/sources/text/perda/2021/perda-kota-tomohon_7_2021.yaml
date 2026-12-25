@@ -1,0 +1,20 @@
+id: perda-kota-tomohon_7_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-tomohon_7_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/298032/PERDA%20NOMOR%207%20TAHUN%202021.pdf
+sha256: edd8af3b08305a668b1de580f563292def0fc57d58be3bc42ddd65a1172b78b1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+quality:
+  words: 2170
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

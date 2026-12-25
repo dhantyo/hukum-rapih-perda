@@ -1,0 +1,22 @@
+id: perda-kab-agam_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-agam_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/413807/1727234958_PERDANO1TH2024%20(2)_ocred.pdf
+sha256: ca154da507417efc85ea45b88c52319652ae74f985e32e7b49ae86dcd0166a0e
+bpk_sha256: 55bfddc2947c2079e14f46e61c44b15bb5b1d032e8e067a09f8af471a0d52655
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 181
+quality:
+  words: 32183
+  known: 0.948
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

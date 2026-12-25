@@ -1,0 +1,26 @@
+id: perda-kab-musi-banyuasin_6_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-musi-banyuasin_6_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/166133/NOMOR%206-PERTANGGUNG%20JAWABAN%20PELAKSANAAN%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TAHUN%202020.pdf
+sha256: 765b86b4ad002adfe1fee8b4af5fa60fa8e8f5b1073ebf527fddd736d36eaa05
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1390
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

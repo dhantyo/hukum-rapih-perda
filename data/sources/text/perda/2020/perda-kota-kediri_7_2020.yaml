@@ -1,0 +1,20 @@
+id: perda-kota-kediri_7_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-kediri_7_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/157518/PERDA_7_Fasilitasi_Penyelenggaraan_Ponpes_NOREG.pdf
+sha256: 161bba019f8547c1c914ee386fa728d30ee7dbe1419013ef205c363aa0e11e17
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+quality:
+  words: 1863
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

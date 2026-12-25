@@ -1,0 +1,20 @@
+id: perda-kota-samarinda_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-samarinda_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/305640/LD.20%20Perda%20No.1%20Th.2021%20Ttg%20Penyelenggaraan%20Ketahanan%20Pangan%20dan%20Gizi.pdf
+sha256: 4d423cf0fdfd87fd12ed7cbbc4435ea46344cb010660179730a8399da98ae1bb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 39
+quality:
+  words: 5893
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

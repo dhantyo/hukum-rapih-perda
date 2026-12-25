@@ -1,0 +1,22 @@
+id: perda-kab-purwakarta_24_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-purwakarta_24_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/347582/PERDA%20NOMOR%2024%20TAHUN%202007%20TTG%20RETRIBUSI%20PELAYANAN%20KESEHATAN%20PADA%20RUMAH%20SAKIT%20UMUM%20DAERAH%20BAYU%20ASIH%20KABUPATEN%20PURWAKARTA.pdf
+sha256: e107393543996d2a79e3c1868ce718479f6a6d1b259bdd010861dc200c5f1cfa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 88
+quality:
+  words: 9184
+  known: 0.944
+  low_pages: [51, 63, 66, 67, 68, 69]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 51: under 70% of its words known', 'page 63: under 70% of its words known', 'page 66:
+    under 70% of its words known', 'page 67: under 70% of its words known', 'page 68: under 70% of its
+    words known', 'page 69: under 70% of its words known']
