@@ -1,0 +1,26 @@
+id: perda-kab-seram-bagian-timur_2_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-seram-bagian-timur_2_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/146047/PERDA%20NO.%202%20TAHUN%202019_KAWASAN%20TANPA%20ROKOK.pdf
+sha256: efd94e0d4a551ca82ebc97be675df4213601def346ef28836104aaa1ebcf5d82
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2762
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

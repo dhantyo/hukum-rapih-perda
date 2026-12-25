@@ -1,0 +1,26 @@
+id: perda-kab-lamongan_5_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-lamongan_5_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/233737/PERDA%20NO.%205%20TAHUN%202017%20TENTANGT%20PENCABUTAN%20ATAS%20PERDA%20NO%203%20TAHUN%202010%20TENTANG%20IZIN%20USAHA%20KETENAGALISTRIKAN.pdf
+sha256: d34ceaff552ae1745bddc5bf0592836da47e481c824b634cc9c40f09dfa26b99
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 649
+  known: 0.949
+  low_pages: []
+  doubtful_pages: [3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

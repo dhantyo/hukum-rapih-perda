@@ -1,0 +1,20 @@
+id: perda-kab-cilacap_9_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-cilacap_9_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/372766/Peraturan%20Daerah%20Kab%20Cilacap%20Nomor%209%20Tahun%202016_ocr.pdf
+sha256: e8392fab26caa7e7c6dde4be8162df17979a859b5790b0e3c6e297d742aea3a7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+quality:
+  words: 3347
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

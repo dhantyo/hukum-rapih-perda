@@ -1,0 +1,26 @@
+id: perda-kab-batanghari_5_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-batanghari_5_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/269533/1006.%20PERDA%20NOMOR%205%20TAHUN%202007.pdf
+sha256: 3052abe153c96f23564f401cf30a0f689c4e35811460fbac8f8b058f64fb766e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4000
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

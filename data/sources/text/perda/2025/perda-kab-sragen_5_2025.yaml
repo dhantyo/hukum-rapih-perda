@@ -1,0 +1,26 @@
+id: perda-kab-sragen_5_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-sragen_5_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/389951/Perda%20No%205%20Tahun%202025.pdf
+sha256: d4230f545278e2ca2759aaded2cf50b79a66cfd9c2731819e7167caee4f72c9f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 41
+ocr:
+  engine: indra
+  version: 1
+  pages: [7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4982
+  known: 0.946
+  low_pages: [32]
+  doubtful_pages: [7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 32: under 70% of its words known']
