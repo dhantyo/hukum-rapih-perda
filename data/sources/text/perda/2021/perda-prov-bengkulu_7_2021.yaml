@@ -1,0 +1,26 @@
+id: perda-prov-bengkulu_7_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-prov-bengkulu_7_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/379219/2021pd0017007.PDF
+sha256: 911f5d35f5be2660d39536e0dbe458da3cfd83e46fd725039dc602ff96b7f562
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1862
+  known: 0.976
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
