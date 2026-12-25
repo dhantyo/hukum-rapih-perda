@@ -1,0 +1,20 @@
+id: perda-kota-kediri_3_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-kediri_3_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/77467/3%20PERDA%202018%20%20ttg%20PENYELENGGARAAN%20PENANGGULANGAN%20BENCANA%20DAERAH_bpbd.pdf
+sha256: 0b83bd94b0d4a33085d31877dace05f2dd2bf50b1a9eb938f144f7f096b9f7ad
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 61
+quality:
+  words: 10801
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

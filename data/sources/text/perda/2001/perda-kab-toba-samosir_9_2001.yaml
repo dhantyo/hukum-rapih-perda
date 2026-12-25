@@ -1,0 +1,26 @@
+id: perda-kab-toba-samosir_9_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-toba-samosir_9_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/251913/perda%20toba%20samosir%20no.9%20thn%202001.pdf
+sha256: c7925dbfa7cf31ff1a249bf69f3f1be211aeb25efde418974522983490bbb8c8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2000
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

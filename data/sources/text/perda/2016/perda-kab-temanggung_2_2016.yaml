@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-temanggung_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/233209/Perda%20Nomor%202%20Tahun%202016.pdf
+sha256: e54f5eed4871b282e9e53b92fb29650618bb7acc0886a5f5658ae32f8de3c2f6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1704
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

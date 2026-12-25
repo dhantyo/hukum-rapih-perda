@@ -1,0 +1,26 @@
+id: perda-kab-serang_3_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-serang_3_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/331885/perdanomor3tahun2023tentangperubahanatasperdanomor3tahun2016tentangpenetapandesa.pdf
+sha256: 4471676a24d810345dd1cade3fa408e379497cbfbbd3d4bddf2b38a3230b263d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1073
+  known: 0.955
+  low_pages: [8]
+  doubtful_pages: [8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 8: under 70% of its words known']

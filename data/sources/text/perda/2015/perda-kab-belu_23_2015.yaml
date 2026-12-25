@@ -1,0 +1,26 @@
+id: perda-kab-belu_23_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-belu_23_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/251875/Perda%20Belu%20No.23%20Tahun%202015.pdf
+sha256: 5aa42ea71347ff9c71e123b5b194f57866d5cc98fe886a4630ed82b296404182
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 507
+  known: 0.974
+  low_pages: []
+  doubtful_pages: [3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

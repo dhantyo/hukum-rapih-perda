@@ -1,0 +1,26 @@
+id: perda-kab-luwu-timur_2_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-luwu-timur_2_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/243715/Perda%20No.2%20Tahun%202022%20Ttg%20PBB%20Perdesaan%20%26%20Perkotaan_01_1647830687.pdf
+sha256: a168340a35e8bff7dcaa8bd739b4a226bb84989ba760ad2fac0a6d3d24d50426
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2526
+  known: 0.953
+  low_pages: []
+  doubtful_pages: [6, 8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,36 @@
+id: perda-kab-pamekasan_1_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-pamekasan_1_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/225061/PERDA_NOMOR_1_TAHUN_2022-Perubahan_atas_Peraturan__d.pdf
+sha256: 9a0e0ae8513627a8bd523edd41814359cb973acbf37d3b7fc00fc739dcb40113
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 751
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 43, 45, 80, 81, 82, 83, 84, 90, 91, 95,
+    96, 103, 109, 115, 134, 187, 193, 199, 216, 237, 239, 250, 257, 271, 288, 303, 304, 305, 306, 310,
+    313, 315, 316, 319, 322, 323, 325, 326, 328, 329, 330, 336, 337, 349, 350, 351, 360, 361, 362, 366,
+    367, 368, 371, 374, 376, 377, 383, 395, 397, 398, 399, 400, 401, 402, 403, 404, 405, 406, 407, 408,
+    409, 410, 411, 445, 446, 449, 462, 476, 493, 494, 495, 496, 497, 501, 502, 503, 504, 505, 506, 507,
+    508, 515, 516, 533, 540, 655, 656, 694, 747, 748, 749, 750, 751]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 124252
+  known: 0.972
+  low_pages: [417, 418, 419, 420, 421, 423, 427, 428, 429, 434]
+  doubtful_pages: [90, 96]
+  blank_pages: [6]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 417: under 70% of its words known', 'page 418: under 70% of its words known', 'page 419:
+    under 70% of its words known', 'page 420: under 70% of its words known', 'page 421: under 70% of its
+    words known', 'page 423: under 70% of its words known', 'page 427: under 70% of its words known',
+  'page 428: under 70% of its words known', 'page 429: under 70% of its words known', 'page 434: under
+    70% of its words known', 'page 6: a picture and no text']

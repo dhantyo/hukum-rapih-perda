@@ -1,0 +1,26 @@
+id: perda-kab-pati_2_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kab-pati_2_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/279720/PERDA%20NO%202%20TH%202005%20ANGGARAN_PENDAPATAN_DAN_BELANJA_DAERAH_KABUPATEN_PATI_TAHUN_ANGGARAN_2OO5.pdf
+sha256: b3c5c0d8e5aeb85c0e648fc238dbaab1258933f321944457b11aa425d009ce5b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2360
+  known: 0.962
+  low_pages: [15]
+  doubtful_pages: [15, 16]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 15: under 70% of its words known']

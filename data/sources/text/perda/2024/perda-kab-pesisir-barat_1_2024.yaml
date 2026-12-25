@@ -1,0 +1,22 @@
+id: perda-kab-pesisir-barat_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-pesisir-barat_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/350617/PERDA%20Pesisir%20Barat%20Nomor%201%20Tahun%202024.pdf
+sha256: 002e94174be95659c9da823607bc7190b93843b4852050bdbb2e5125ead93815
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 124
+quality:
+  words: 21200
+  known: 0.959
+  low_pages: [83, 84, 86, 87, 88, 89]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 83: under 70% of its words known', 'page 84: under 70% of its words known', 'page 86:
+    under 70% of its words known', 'page 87: under 70% of its words known', 'page 88: under 70% of its
+    words known', 'page 89: under 70% of its words known']

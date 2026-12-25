@@ -1,0 +1,26 @@
+id: perda-kota-gorontalo_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-gorontalo_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/331963/PERDA%20NOMOR%201%20TAHUN%202023%20TTG%20PERTANGGUNGJAWABAN%20PELAKSANAAN%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TAHUN%20ANGGARAN%202022.pdf
+sha256: 09c377a555fae36ce74363217c858fd7ee0fe85b74b0034ce15fc6c1173fd11d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1630
+  known: 0.987
+  low_pages: []
+  doubtful_pages: [14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

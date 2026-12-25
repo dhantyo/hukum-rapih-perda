@@ -1,0 +1,27 @@
+id: perda-kota-lubuk-linggau_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-lubuk-linggau_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/336124/Perda%20LubukLinggau%20No%202%20Tahun%202023.pdf
+sha256: 0b712b774161b8d309d8da17ff8cc649364f4370e34af6ea853e6277e1f214a8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 37
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5260
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

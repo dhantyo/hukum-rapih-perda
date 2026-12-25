@@ -1,0 +1,26 @@
+id: perda-kota-metro_16_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-metro_16_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/149249/Pw%20No.%2016%20Tahun%202020%20ttg%20Petunjuk%20Pelaksanaan%20Pendaftaran,%20Pendataan%20dan%20Penilaian%20Objek%20dan%20Subjek%20PBB.pdf
+sha256: facf297af7b6e716e0cab89f54357a034cc350b59912dedf1579e830d4f19192
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1792
+  known: 0.952
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-nias-selatan_109_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-nias-selatan_109_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/243680/PERDA%20KAB.%20NIAS%20SELATAN%20NO.109%20TAHUN%202015_compare.pdf
+sha256: 696678784e90286bc9ede914b18a2a5b142ae26daf1141631eee7e62595e48aa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3453
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

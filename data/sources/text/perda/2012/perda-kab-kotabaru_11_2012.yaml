@@ -1,0 +1,26 @@
+id: perda-kab-kotabaru_11_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-kotabaru_11_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12422/kotabaru_2012_11_RENCANA%20TATA%20RUANG%20WILAYAH%20KAB%20KOTABARU%20TAHUN%202012-2032.pdf
+sha256: fbe5f1a3457d5e4c624f2f6952424593555fe4be4ecfbc4da8a7267e5ef59482
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 79
+ocr:
+  engine: indra
+  version: 1
+  pages: [69]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 15480
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
