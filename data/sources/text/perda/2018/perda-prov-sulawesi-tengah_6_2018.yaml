@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-tengah_6_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-sulawesi-tengah_6_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/90653/PERDA%206%20TAHUN%202018.pdf
+sha256: 3c34ec368327ff466ffd6008d533e035270f9d8763c3bf6087b235cbaad46543
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 130
+ocr:
+  engine: indra
+  version: 1
+  pages: [6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 26770
+  known: 0.955
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

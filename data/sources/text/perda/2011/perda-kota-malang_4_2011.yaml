@@ -1,0 +1,20 @@
+id: perda-kota-malang_4_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-malang_4_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/39927/PERDA%20NOMOR%204%20TAHUN%202011%20TENTANG%20RTRW.pdf
+sha256: 18d7bef579480f127d35e52447e2d757cfe0f23ba76ce3760d1732472b7b0030
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 84
+quality:
+  words: 17682
+  known: 0.975
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

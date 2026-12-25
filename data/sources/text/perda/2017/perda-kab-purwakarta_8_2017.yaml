@@ -1,0 +1,26 @@
+id: perda-kab-purwakarta_8_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-purwakarta_8_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/265376/Perda%20no%208%202017%20%20TTG%20PENAMBAHAN%20PENYERTAAN%20MODAL%20PEMERINTAH%20PADA%20PERSEROAN%20TERBATAS%20LEMBAGA%20KEUANGAN%20MIKRO%20MEKAR%20ASIH%20PURWAKARTA.pdf
+sha256: 793b49471a4c80cf54d2ba101571e94bcb599b1a18d39d126b44d76d143191a1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1722
+  known: 0.984
+  low_pages: []
+  doubtful_pages: [9, 10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

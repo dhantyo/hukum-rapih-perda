@@ -1,0 +1,22 @@
+id: perda-kab-demak_5_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-demak_5_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/347884/perda-no-5-tahun-2009-OCR.pdf
+sha256: 8e700eb168d2fef10a2d56b9a7762b6bd65ec729bca7c25fd2a991fb1e6c789d
+bpk_sha256: 1fa8605b78ef979cddbb0848b9ffa1740fedb2c9b4ed97d4b17e7fae03c528f9
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 39
+quality:
+  words: 9484
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-balangan_8_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-balangan_8_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12962/Peraturan%20Daerah%20Nomor%208%20Tahun%202010.pdf
+sha256: 2ed59bbf39841f9d9e5089a5d1418b2a02550a1115e887410b0a9d287f1ed1b8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2517
+  known: 0.97
+  low_pages: []
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

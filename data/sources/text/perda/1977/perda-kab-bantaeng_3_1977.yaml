@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_3_1977
+jenis: perda
+tahun: '1977'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1977/perda-kab-bantaeng_3_1977.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/395994/PERDA%20NOMOR%2002%20TAHUN%201975%20TENTANG%20PAJAK%20PENERANGAN%20JALAN.pdf
+sha256: 03c51c399d561cc964d5e77d653218fe44d5f5260ef61526aeb6c37bbdae392c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 641
+  known: 0.683
+  low_pages: [4]
+  doubtful_pages: [1, 2, 4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [68% of the words are known, 'page 4: under 70% of its words known']

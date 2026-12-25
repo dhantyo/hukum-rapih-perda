@@ -1,0 +1,26 @@
+id: perda-kab-kebumen_5_1988
+jenis: perda
+tahun: '1988'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1988/perda-kab-kebumen_5_1988.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/365496/Perda%20Kab%20Kebumen%20Tahun%201988%20No%205_ocr.pdf
+sha256: afc6e58297f21d4638fc4c01b179b9cc041aa57cadf04d876dc1578df8880c81
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2113
+  known: 0.897
+  low_pages: [6]
+  doubtful_pages: [6, 7, 8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [90% of the words are known, 'page 6: under 70% of its words known']
