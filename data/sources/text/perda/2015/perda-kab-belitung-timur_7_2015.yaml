@@ -1,0 +1,20 @@
+id: perda-kab-belitung-timur_7_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-belitung-timur_7_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/10504/7.%20PERUBAHAN%20PERDA%202%20TAHUN%202012.pdf
+sha256: 00b0a5011ede7d9888e1b5a9c3ab05fb2fe8d82e9c30eeb376e3421552b45dba
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 48
+quality:
+  words: 8661
+  known: 0.896
+  low_pages: [37]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [90% of the words are known, 'page 37: under 70% of its words known']

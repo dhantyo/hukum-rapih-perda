@@ -1,0 +1,26 @@
+id: perda-kab-belitung-timur_6_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-belitung-timur_6_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/395107/PERDA%206_2025.pdf
+sha256: ef01b4dbe28fe7af007e380dc6764fb48a9e6cc87def82601b742e8596d40627
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 46
+ocr:
+  engine: indra
+  version: 1
+  pages: [36]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6684
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

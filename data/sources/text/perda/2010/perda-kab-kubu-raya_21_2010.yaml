@@ -1,0 +1,26 @@
+id: perda-kab-kubu-raya_21_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-kubu-raya_21_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/277826/PERDA-NO-21-TAHUN-2010-TTG-ocr.pdf
+sha256: 2c2eb94c0127978e4b451933d94dad87c1203d9c4a2266752d7e850080c778eb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1890
+  known: 0.99
+  low_pages: []
+  doubtful_pages: [7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

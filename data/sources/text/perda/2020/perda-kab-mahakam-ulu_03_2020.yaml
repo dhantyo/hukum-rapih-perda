@@ -1,0 +1,27 @@
+id: perda-kab-mahakam-ulu_03_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-mahakam-ulu_03_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/239702/Perda%20Mahulu%2003-2020%20ttg%20Penyelenggaraan%20Kearsipan.pdf
+sha256: d95da6b5070e0aba72bcb2442dbc09008f85f4c3ee772b1ebe123b593d9f20c5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 33
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6640
+  known: 0.981
+  low_pages: []
+  doubtful_pages: [27]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

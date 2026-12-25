@@ -1,0 +1,27 @@
+id: perda-prov-sulawesi-utara_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-prov-sulawesi-utara_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/372043/Perda%20No.%201%20Tahun%202024.pdf
+sha256: ba8d39c69d7c05c184db3c62c809ca7a6e89e5a02b4523f5f96fe4564ee15ac5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 648
+quality:
+  words: 87329
+  known: 0.882
+  low_pages: [99, 102, 124, 148, 199, 207, 213, 218, 219, 226, 346, 347, 348, 363, 369, 444, 573]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known, 'page 99: under 70% of its words known', 'page 102: under 70% of
+    its words known', 'page 124: under 70% of its words known', 'page 148: under 70% of its words known',
+  'page 199: under 70% of its words known', 'page 207: under 70% of its words known', 'page 213: under
+    70% of its words known', 'page 218: under 70% of its words known', 'page 219: under 70% of its words
+    known', 'page 226: under 70% of its words known', 'page 346: under 70% of its words known', 'page
+    347: under 70% of its words known', 'page 348: under 70% of its words known', 'page 363: under 70%
+    of its words known', 'page 369: under 70% of its words known', 'page 444: under 70% of its words known',
+  'page 573: under 70% of its words known']

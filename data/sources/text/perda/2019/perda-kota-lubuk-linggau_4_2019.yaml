@@ -1,0 +1,26 @@
+id: perda-kota-lubuk-linggau_4_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-lubuk-linggau_4_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/247668/Perda%20Nomor%204%20Tahun%202019.pdf
+sha256: 5df0ce285e59b5e5178c9ec0d1bd2d6b9c9a5ecd0ac415351d52bcca73658e89
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2454
+  known: 0.96
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

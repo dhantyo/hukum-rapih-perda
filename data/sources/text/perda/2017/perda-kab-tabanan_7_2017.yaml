@@ -1,0 +1,20 @@
+id: perda-kab-tabanan_7_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-tabanan_7_2017.doc
+bpk_url: https://peraturan.bpk.go.id/Download/77376/Perda%20Kumuh%20final.doc
+sha256: 9cf7dbd30d94b4155c0f2b96f35ee41c158b7385b77cdc33df83c18f692ac974
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 68
+quality:
+  words: 13809
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [68]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 68: a picture and no text']

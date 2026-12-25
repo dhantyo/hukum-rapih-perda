@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_16_1994
+jenis: perda
+tahun: '1994'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1994/perda-kab-temanggung_16_1994.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/333131/PERDA%20kab.%20No%2016%20Tahun%201994%20tentang%20PERUBAHAN%20PERTAMA%20PERDA%20KABUPATEN%20DATI%20II%20TEMANGGUNG%20NOMOR%2011%20A%20TAHUN%201990%20TENTANG%20_ocr.pdf
+sha256: 3b6a9e59fbb5ae096e78f2e0fb6f3f483d948013199bb6666ad00319b9128254
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 602
+  known: 0.949
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
