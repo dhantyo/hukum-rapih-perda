@@ -1,0 +1,20 @@
+id: perda-kab-batang_1_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-batang_1_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/317557/ph000739-peraturan-daerah-no-1-tahun-2009.pdf
+sha256: 8010576b328fb6539dc1eb6e071e93ad386db6791c96a885cfc11bca1cd2b3c4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 1540
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

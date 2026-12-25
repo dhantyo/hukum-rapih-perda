@@ -1,0 +1,20 @@
+id: perda-kota-banjar_4_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-banjar_4_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/162015/PERATURAN%20DAERAH%20NOMOR%204%20TAHUN%202011%20TENTANG%20RETRIBUSI%20PENGGANTIAN%20BIAYA%20CETAK%20KTP%20DAN%20AKTA%20CATATAN%20SIPIL%20(REVISI%20MENTERI%20KEUANGAN).pdf
+sha256: ee15d6a260e4dcd953d05d69cb9095299ce723b31900b0ec534b04d62be13ef0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+quality:
+  words: 3131
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

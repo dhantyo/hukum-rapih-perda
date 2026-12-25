@@ -1,0 +1,25 @@
+id: perda-prov-kalimantan-tengah_2_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-prov-kalimantan-tengah_2_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/1101/Perda%20No.2%20Thn%202015%20ttg%20Perubahan%20atas%20Perda%20No.6%20Thn%202010%20ttg%20Retribusi%20Jasa%20Umum.pdf
+sha256: 91654c85d18ee4959d74d33d12137cfc86b5fffba17902d4496ac0cb94bb1fee
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 61
+quality:
+  words: 7155
+  known: 0.896
+  low_pages: [23, 25, 26, 27, 28, 33, 34, 40, 41, 42, 43, 44, 45]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [90% of the words are known, 'page 23: under 70% of its words known', 'page 25: under 70% of
+    its words known', 'page 26: under 70% of its words known', 'page 27: under 70% of its words known',
+  'page 28: under 70% of its words known', 'page 33: under 70% of its words known', 'page 34: under 70%
+    of its words known', 'page 40: under 70% of its words known', 'page 41: under 70% of its words known',
+  'page 42: under 70% of its words known', 'page 43: under 70% of its words known', 'page 44: under 70%
+    of its words known', 'page 45: under 70% of its words known']

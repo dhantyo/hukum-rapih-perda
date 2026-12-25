@@ -1,0 +1,13 @@
+id: perda-kab-kotabaru_17_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-kotabaru_17_2008.xls
+bpk_url: https://peraturan.bpk.go.id/Download/24748/Lampiran%20Peraturan%20Daerah%20Nomor%2017%20Tahun%202008.xls
+sha256: 8455116fde9e354a7ccacc60254373f4046c12e3ad8066ec59a561800ebf6d46
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 0
+verdict: failed
+problems: ['RuntimeError: pymupdf.FileDataError: Failed to open file ''/tmp/tmpcwj4o57_/perda-kab-kotabaru_17_2008.pdf''
+    as type pdf.']

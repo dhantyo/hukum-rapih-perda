@@ -1,0 +1,26 @@
+id: perda-prov-sumatera-selatan_10_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-prov-sumatera-selatan_10_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/226575/Perda-No.-10-Tahun-2012.pdf
+sha256: 639486b4813df7c3124271469840be0a95a8200dea8caeabce83742e26ff4ad9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 459
+  known: 0.891
+  low_pages: []
+  doubtful_pages: [1, 3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [89% of the words are known]

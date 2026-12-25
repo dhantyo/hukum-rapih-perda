@@ -1,0 +1,26 @@
+id: perda-kab-pacitan_7_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-pacitan_7_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/140755/PERDA%20NO%2007%20TAHUN%202019%20PENYIMPANAN%20DAN%20PENGUMPULAN%20SEMENTARA%20LIMBAH%20BAHAN%20BERBAHAYA%20DAN%20BERACUN.pdf
+sha256: ae14362d61ebc1c062145b0ae14a917180ef2fed7530cc9ec10161047a06989f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3365
+  known: 0.986
+  low_pages: []
+  doubtful_pages: [12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

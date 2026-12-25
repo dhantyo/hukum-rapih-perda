@@ -1,0 +1,26 @@
+id: perda-kab-tulungagung_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-tulungagung_5_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/158811/PERDA%20NOMOR%205%20TAHUN%202020%20TENTANG%20PEMOTONGAN%20HEWAN%20TERNAK%20DAN%20PEMERIKSAAN%20DAGING.pdf
+sha256: d1146546b810874fa9334af6af75885fcb6fa40a1a1150d7de098d0b137c942e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2523
+  known: 0.981
+  low_pages: []
+  doubtful_pages: [12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
