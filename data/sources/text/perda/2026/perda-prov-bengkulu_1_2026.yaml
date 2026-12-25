@@ -1,0 +1,31 @@
+id: perda-prov-bengkulu_1_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-prov-bengkulu_1_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/414172/2026pd0017001.pdf
+sha256: 9786e2ae34ff20389dac6ef665f43f04c67927df416cf2c59fe6c017d2d7b688
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 309
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 309]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 79194
+  known: 0.891
+  low_pages: [25, 64, 65, 72, 73, 90, 91, 95, 102, 103, 104, 114, 142]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [89% of the words are known, 'page 25: under 70% of its words known', 'page 64: under 70% of
+    its words known', 'page 65: under 70% of its words known', 'page 72: under 70% of its words known',
+  'page 73: under 70% of its words known', 'page 90: under 70% of its words known', 'page 91: under 70%
+    of its words known', 'page 95: under 70% of its words known', 'page 102: under 70% of its words known',
+  'page 103: under 70% of its words known', 'page 104: under 70% of its words known', 'page 114: under
+    70% of its words known', 'page 142: under 70% of its words known']

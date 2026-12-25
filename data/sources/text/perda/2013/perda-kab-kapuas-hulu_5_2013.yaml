@@ -1,0 +1,26 @@
+id: perda-kab-kapuas-hulu_5_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-kapuas-hulu_5_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/96912/perda-no-5%20tahun%202013%20RPJMD%202011-2015.pdf
+sha256: b5902966dbce469e0a94026e25702d51ef4ef4e7e2595740afc2738ed0927fba
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 862
+  known: 0.993
+  low_pages: []
+  doubtful_pages: [4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

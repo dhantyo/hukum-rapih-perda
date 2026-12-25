@@ -1,0 +1,20 @@
+id: perda-kab-bekasi_12_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-bekasi_12_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/341430/PERDA%20No.12%20Tahun%202011%20tentang%20RTRW%20KAB.BEKASI%202011-2031.pdf
+sha256: 68ed9c1d4c087aefd7cb1f450e989fe8b2e46d2928459709d9508873b0c75a96
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 73
+quality:
+  words: 18864
+  known: 0.967
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

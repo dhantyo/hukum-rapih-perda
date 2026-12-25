@@ -1,0 +1,20 @@
+id: perda-kab-wajo_7_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-wajo_7_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401376/PERDA%20NOMOR%207%20TAHUN%202020%20TENTANG%20PENYELENGGARAAN%20SISTEM%20ELEKTRONIK.pdf
+sha256: 01f455c822e54123ee532110f7ae92cafe984029f74a90ed5ca07e3e550889b9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 36
+quality:
+  words: 6387
+  known: 0.975
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

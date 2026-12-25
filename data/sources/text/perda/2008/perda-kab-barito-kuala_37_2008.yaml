@@ -1,0 +1,20 @@
+id: perda-kab-barito-kuala_37_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-barito-kuala_37_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/28264/PERDA%2037%20Tahun%202008%20BUMDes.pdf
+sha256: ede8a35b7cfc258fdf8b0baad6c73556165fc16cbe42977c90233d085aa84f0d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+quality:
+  words: 3618
+  known: 0.971
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [18]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 18: a picture and no text']

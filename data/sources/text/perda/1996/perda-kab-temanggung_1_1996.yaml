@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_1_1996
+jenis: perda
+tahun: '1996'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1996/perda-kab-temanggung_1_1996.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/332865/PERDA%20kab.%20No%201%20Tahun%201996%20tentang%20ORGANISASI%20DAN%20TATA%20KERJA%20DINAS%20PETERNAKAN%20KABUPATEN%20DAERAH%20TINGKAT%20II%20TEMANGGUNG_ocr.pdf
+sha256: 5a921f0b20175b0ab3395379c47f88723f3aa8ea7e6c7105ebc3b9b63583a29f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2901
+  known: 0.953
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

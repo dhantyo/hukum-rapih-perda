@@ -1,0 +1,20 @@
+id: perda-kota-sungai-penuh_5_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-sungai-penuh_5_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/63755/APBD-P%202014.pdf
+sha256: a18730b05f80680631d7c4e27c75d283a0e63abaeeb7f49a5b14497e6f6b151d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+quality:
+  words: 1812
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

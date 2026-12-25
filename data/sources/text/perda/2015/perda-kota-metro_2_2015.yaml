@@ -1,0 +1,26 @@
+id: perda-kota-metro_2_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-metro_2_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382437/Perda%20No.%2002%202015%20ttg%20Penyelenggaraan%20Kesejahteraan%20Sosial.pdf
+sha256: 1ef16a2f884cd31e1e3b4c0fb19dac4de311cc00ae5fa4267e371e57bdb90e03
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 24
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5579
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

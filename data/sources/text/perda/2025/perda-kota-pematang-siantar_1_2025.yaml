@@ -1,0 +1,20 @@
+id: perda-kota-pematang-siantar_1_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kota-pematang-siantar_1_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/395878/Perda%20Siantar%20No%201%20Tahun%202025.pdf
+sha256: 75e77f586ea2f211c41e63e92eda2050aeed1352e362363a592d96edd68e5168
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 247
+quality:
+  words: 65630
+  known: 0.963
+  low_pages: [87]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 87: under 70% of its words known']

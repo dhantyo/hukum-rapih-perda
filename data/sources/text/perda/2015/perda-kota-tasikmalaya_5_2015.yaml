@@ -1,0 +1,20 @@
+id: perda-kota-tasikmalaya_5_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-tasikmalaya_5_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/52529/PENYELENGGARAAN%20KEARSIPAN.pdf
+sha256: eddffd0d592daafa9e575e8de70f4c0dfa15616653ab96e33bfc6e6faf178c39
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 48
+quality:
+  words: 8149
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
