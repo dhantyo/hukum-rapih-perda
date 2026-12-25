@@ -1,0 +1,26 @@
+id: perda-kab-mahakam-ulu_06_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-mahakam-ulu_06_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/239552/Perda%20Mahulu%2006-2018%20ttg%20Perubahan%20PERDA%2018-2016%20ttg%20Administrasi%20Kependudukan.pdf
+sha256: 6dbe95cfb4cf35053548360f1dd8b28a5f0d46ffdc7cf02a5ccd4b8660fa68bf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3710
+  known: 0.981
+  low_pages: []
+  doubtful_pages: [19]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

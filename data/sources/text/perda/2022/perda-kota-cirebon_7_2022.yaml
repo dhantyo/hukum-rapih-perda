@@ -1,0 +1,20 @@
+id: perda-kota-cirebon_7_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-cirebon_7_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/315080/PERDA%207%20TAHUN%202022.pdf
+sha256: 92038a70259f6a2f82ab14d318cd8d8064d8b0f8f472f9c79422eacf715ca027
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+quality:
+  words: 1684
+  known: 0.971
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-gayo-lues_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-gayo-lues_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/275700/QANUN_NOMOR_2_TAHUN_2016.pdf
+sha256: 343d1192d9ba665390f38202ea3467995c9a6469e9057f4ba99d1af49fbb46ea
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 23
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4954
+  known: 0.989
+  low_pages: []
+  doubtful_pages: [20]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

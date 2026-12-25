@@ -1,0 +1,20 @@
+id: perda-prov-maluku_20_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-prov-maluku_20_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/21503/20.PERDA%20IMTA%20KLARIFIKASI.pdf
+sha256: 4624d8da80134283f7c872aa2c486d81690d710f5253f927f17472bd1770fae2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+quality:
+  words: 3078
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

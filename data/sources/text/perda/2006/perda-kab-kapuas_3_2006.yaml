@@ -1,0 +1,26 @@
+id: perda-kab-kapuas_3_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kab-kapuas_3_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/234121/PERATURAN%20DAERAH%20NO.3%202006%20TENTANG%20%20PERUBAHAN%20ATAS%20PERDA%20KAB%20KAPUAS%20NO.2%202006.pdf
+sha256: 3d32e40f6597638df8db403e6517f9f44bb8bface970120a31f6611bdbb3f6c1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1372
+  known: 0.988
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
