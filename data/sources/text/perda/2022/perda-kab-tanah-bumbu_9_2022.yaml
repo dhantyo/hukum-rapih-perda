@@ -1,0 +1,26 @@
+id: perda-kab-tanah-bumbu_9_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-tanah-bumbu_9_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/285770/batangtubuhperdaapbd-p2022.pdf
+sha256: 7d823ec28d562b4087226654ccf08d3c4abff251a271e967386c770af2089059
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2728
+  known: 0.992
+  low_pages: []
+  doubtful_pages: [16]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
