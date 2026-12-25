@@ -1,0 +1,26 @@
+id: perda-kab-merangin_8_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-merangin_8_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/248356/235.%20Perda%20No%208%20Tahun%202015.pdf
+sha256: 1b4c31c6fd861ac07dd18993f8e2b831d3be4a4dcee9c9d7fc6b65069759f75b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 802
+  known: 0.955
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kota-ambon_8_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-ambon_8_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/326757/PERDA%20NO.%208%20TAHUN%202014.PDF
+sha256: 011f06cb2ec83f9e13cc4f1791cae865f2a69707acdbb56ff2426ae5afcb6881
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1268
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

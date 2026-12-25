@@ -1,0 +1,26 @@
+id: perda-kab-kutai-kertanegara_24_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-kutai-kertanegara_24_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/248328/PERDA%20NO%2024%20TAHUN%202016%20TENTANG%20BIAYA%20TRANSPORTASI,%20OPERASIONAL%20JEMAAH%20DAN%20PETUGAS%20HAJI%20DAERAH.pdf
+sha256: 1ad5ab4e33f89c4db33bf772afdd8056b87ff76d44bd48ee4b709036c11e9b07
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1231
+  known: 0.97
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

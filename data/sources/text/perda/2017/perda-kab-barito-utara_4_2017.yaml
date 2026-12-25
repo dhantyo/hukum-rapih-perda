@@ -1,0 +1,26 @@
+id: perda-kab-barito-utara_4_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-barito-utara_4_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/53929/PERDA%20NO%204%20TAHUN%202017%20TENTANG%20HAK%20KEUANGAN%20%20DAN%20ADMINISTRATIF%20PIMPINAN%20DAN%20ANGGOTA%20DPRD.pdf
+sha256: adabd43dab6c69f7bc0f1e9578fe0388432fe9c3e708f272fe85f13e691a0852
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 25
+ocr:
+  engine: indra
+  version: 1
+  pages: [20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4742
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

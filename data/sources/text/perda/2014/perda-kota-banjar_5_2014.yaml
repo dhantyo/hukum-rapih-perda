@@ -1,0 +1,20 @@
+id: perda-kota-banjar_5_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-banjar_5_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/52760/LEMDA%20NOMOR%205%20TAHUN%202014%20TTG%20PENGELOLAAN,%20PENATAAN%20DAN%20PEMBINAAN%20PASAR%20TRADISIONAL%20DAN%20TOKO%20MODERN.pdf
+sha256: 098d1dde1a9cef2ae033fba5ee87eb66a965759bd67b3b10f8b34cf912ebf9a7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 71
+quality:
+  words: 8040
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

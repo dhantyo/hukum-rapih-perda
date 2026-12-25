@@ -1,0 +1,26 @@
+id: perda-kab-sumbawa-barat_4_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-sumbawa-barat_4_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/415221/PERDA%20KSB%20NOMOR%204%20TAHUN%202025%20TENTANG%20RENCANA%20PEMBANGUNAN%20JANGKA%20MENENGAH%20(%20RPJMD%20)%20KSB%20TAHUN%202025-2029.pdf
+sha256: 81c0e9ab8fc1e3eb0411501969ac1f22a0700774c8617a4accd57f5a35d04e58
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1392
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
