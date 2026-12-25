@@ -1,0 +1,26 @@
+id: perda-kab-sarolangun_14_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-sarolangun_14_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/269372/381.%20perda%20no-14-tahun%202010.pdf
+sha256: b3bc0d0be2417993d6867e27a802372e8cf35375dfdee300d4e7ba229221baa7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4717
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

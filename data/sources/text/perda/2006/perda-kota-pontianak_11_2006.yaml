@@ -1,0 +1,26 @@
+id: perda-kota-pontianak_11_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kota-pontianak_11_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/365455/2006perda011.pdf
+sha256: abc9a36c0aea0bc560848e33cdb76382e52148dbaf778933bb0f5c55cf237283
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1533
+  known: 0.961
+  low_pages: []
+  doubtful_pages: [7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
