@@ -1,0 +1,32 @@
+id: perda-kab-luwu-timur_1_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-luwu-timur_1_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/14315/perda-no-1-tahun-201508102016091622.pdf
+sha256: 3557ef3e3372f1aba4704bf5bd53ed0688cd356a69f6a6b3fb43de136581dd35
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 37
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4334
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [2, 4, 6, 8, 10, 12, 18, 20, 22, 24, 26, 28, 31, 33, 35, 37]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 2: a picture and no text', 'page 4: a picture and no text', 'page 6: a picture and no
+    text', 'page 8: a picture and no text', 'page 10: a picture and no text', 'page 12: a picture and
+    no text', 'page 18: a picture and no text', 'page 20: a picture and no text', 'page 22: a picture
+    and no text', 'page 24: a picture and no text', 'page 26: a picture and no text', 'page 28: a picture
+    and no text', 'page 31: a picture and no text', 'page 33: a picture and no text', 'page 35: a picture
+    and no text', 'page 37: a picture and no text']

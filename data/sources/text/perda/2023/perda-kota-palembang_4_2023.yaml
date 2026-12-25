@@ -1,0 +1,25 @@
+id: perda-kota-palembang_4_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-palembang_4_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/338949/PERATURAN%20DAERAH%20NOMOR%204%20TAHUN%202023%20TENTANG%20PAJAK%20.pdf
+sha256: 9a344e97015575e9353048c5db5460fac9b1ea6c4101d912bbe8913f194a4df5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 293
+quality:
+  words: 49260
+  known: 0.922
+  low_pages: [105, 112, 114, 115, 117, 118, 130, 135, 206, 208, 209, 211, 213, 232]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 105: under 70% of its words known', 'page 112: under 70% of its words known', 'page 114:
+    under 70% of its words known', 'page 115: under 70% of its words known', 'page 117: under 70% of its
+    words known', 'page 118: under 70% of its words known', 'page 130: under 70% of its words known',
+  'page 135: under 70% of its words known', 'page 206: under 70% of its words known', 'page 208: under
+    70% of its words known', 'page 209: under 70% of its words known', 'page 211: under 70% of its words
+    known', 'page 213: under 70% of its words known', 'page 232: under 70% of its words known']

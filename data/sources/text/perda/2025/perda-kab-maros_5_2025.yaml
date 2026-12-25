@@ -1,0 +1,26 @@
+id: perda-kab-maros_5_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-maros_5_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/403838/PERDA%20RPJMD%20NOMOR%205%20TAHUN%202025%20241125%20(1).pdf
+sha256: dd117262939a14cc290e4e3c28cf452876135b9dedaefa9ee848c0697eeac469
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 898
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 898]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 173574
+  known: 0.981
+  low_pages: [44, 61]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 44: under 70% of its words known', 'page 61: under 70% of its words known']

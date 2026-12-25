@@ -1,0 +1,30 @@
+id: perda-kab-tana-tidung_7_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-tana-tidung_7_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/362923/Perda%20KTT%2007-2023.pdf
+sha256: 2fff60d6da70e32a73166d0f7fda0de093c90cfb25f8a2f1f1aa27955cb94e5d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 108
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76,
+    77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101,
+    102, 103, 104, 105, 106, 107, 108]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 21768
+  known: 0.978
+  low_pages: [69]
+  doubtful_pages: [68, 69, 70, 83, 84, 92, 93, 105, 106, 107]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 69: under 70% of its words known']
