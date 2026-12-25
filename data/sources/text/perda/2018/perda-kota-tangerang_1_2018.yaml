@@ -1,0 +1,26 @@
+id: perda-kota-tangerang_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-tangerang_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/228731/Perda%20No.1%20Tahun%202018.pdf
+sha256: c245f4899fd9892e412b172d2fc635129eb54de21b967d0da3290cb8de495ba5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1267
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

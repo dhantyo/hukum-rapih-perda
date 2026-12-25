@@ -1,0 +1,26 @@
+id: perda-prov-sumatera-utara_12_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-prov-sumatera-utara_12_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/395789/PERDA_%20SUMUT%20NOMOR_12_TAHUN_2023%20(1).pdf
+sha256: f2afa4c51dbcf8f973dbac1c6ed6b29c6265b832a8daf72c859279eee78b28ea
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2033
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

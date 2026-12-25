@@ -1,0 +1,26 @@
+id: perda-kab-raja-ampat_4_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-raja-ampat_4_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/43165/PERDA-NOMOR-4-TAHUN-2012-TENTANG-RENCANA-PEMBANGUNAN-JANGKA-MENENGAH-DAERAH-KABUPATEN-RAJA-AMPAT-TAHUN-2011-20151.pdf
+sha256: 7ee9848c46d2ac30ef35777f7e1dbcfffffc27ec06452ffc48911fa5f6e808bf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 247
+ocr:
+  engine: indra
+  version: 1
+  pages: [132, 133, 135, 136, 180, 181, 182, 183, 184, 185, 187, 188, 189, 190, 191, 192, 222]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 42618
+  known: 0.972
+  low_pages: []
+  doubtful_pages: [181]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

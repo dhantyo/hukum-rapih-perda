@@ -1,0 +1,26 @@
+id: perda-kab-gianyar_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-gianyar_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/349077/2024pd5104001Gianyar.pdf
+sha256: 4f403c94a34d473393f6097d0f6388d976daba54cc318dc5434759a212b48b9a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1347
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

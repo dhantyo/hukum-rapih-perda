@@ -1,0 +1,20 @@
+id: perda-kota-pasuruan_10_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-pasuruan_10_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/17795/Perda.10-2015.Penyelenggaraan%20Penanggulangan%20Bencana.pdf
+sha256: 2b7fa4221ac210def1cb60b6671f7e69c54c77362d34c4cfed1bafa3edd06975
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 54
+quality:
+  words: 7912
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

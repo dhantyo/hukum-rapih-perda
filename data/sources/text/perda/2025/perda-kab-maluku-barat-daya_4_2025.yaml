@@ -1,0 +1,26 @@
+id: perda-kab-maluku-barat-daya_4_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-maluku-barat-daya_4_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/378945/PERBUP%20NO.%204%20TAHUN%202025.pdf
+sha256: 832da0a438df0b1151acc128e21c96cdd3dc3455f66bed23d13052316c1eda42
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1303
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

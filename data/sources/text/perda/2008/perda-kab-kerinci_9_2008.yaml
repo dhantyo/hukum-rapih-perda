@@ -1,0 +1,26 @@
+id: perda-kab-kerinci_9_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-kerinci_9_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/29212/Perda-Kab.-Kerinci-No.9-Th-2008-ttg-Izin-Usaha-Ketenagalistrikan.pdf
+sha256: df1b09859766e1a543395226f45f94cc90931f24997c6438dcf15dcdbf450d01
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4286
+  known: 0.96
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

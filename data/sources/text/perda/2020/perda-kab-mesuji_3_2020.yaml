@@ -1,0 +1,26 @@
+id: perda-kab-mesuji_3_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-mesuji_3_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/179200/PD%20MSJ%2003%202020.pdf
+sha256: db91b1f8d40547375c8b3e427741cbd7f48caf629d082a92c1fe5b0919a34a3d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 866
+  known: 0.973
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

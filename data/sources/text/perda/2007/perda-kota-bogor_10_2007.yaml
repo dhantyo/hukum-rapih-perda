@@ -1,0 +1,20 @@
+id: perda-kota-bogor_10_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kota-bogor_10_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/351171/10.%20PERATURAN%20DAERAH%20NO%2010%20TAHUN%202007%20TENTANG%20PERTANGGUNGJAWABAN%20PELAKSANAAN%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TAHUN%20ANGGARAN%202006.pdf
+sha256: bacce99808af062f934341def60307fc2f087041138f31e5f56fe0ccac29786c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+quality:
+  words: 1229
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
