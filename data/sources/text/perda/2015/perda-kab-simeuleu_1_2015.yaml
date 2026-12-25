@@ -1,0 +1,26 @@
+id: perda-kab-simeuleu_1_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-simeuleu_1_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/274839/QANUN%202015%20NO%201.pdf
+sha256: c2b5561d2d01195ce952ec75c45afeebe2b6e6bd67559ace6468b15568c78674
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1182
+  known: 0.993
+  low_pages: []
+  doubtful_pages: [7]
+  blank_pages: [8]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 8: a picture and no text']

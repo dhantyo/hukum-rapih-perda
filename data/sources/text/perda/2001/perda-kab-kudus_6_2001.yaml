@@ -1,0 +1,26 @@
+id: perda-kab-kudus_6_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-kudus_6_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/294982/perda_nomor_6_tahun_2001.pdf
+sha256: 20f718d5e2e2283373cd58c7192857ac308bedc20c3390d6f9af51869e6bf01d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1028
+  known: 0.953
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

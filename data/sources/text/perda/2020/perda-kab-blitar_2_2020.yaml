@@ -1,0 +1,27 @@
+id: perda-kab-blitar_2_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-blitar_2_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/158391/PERDA_NOMOR_2_TAHUN_2020.pdf
+sha256: 5ebc1560b810f4bd4fead41befd558c2d93be7ab0682c04b8597b023d3060cda
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 602
+ocr:
+  engine: indra
+  version: 1
+  pages: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 371, 372, 373, 374, 375, 376, 377, 378, 379, 380, 584]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 92685
+  known: 0.975
+  low_pages: [599, 600, 601]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 599: under 70% of its words known', 'page 600: under 70% of its words known', 'page 601:
+    under 70% of its words known']

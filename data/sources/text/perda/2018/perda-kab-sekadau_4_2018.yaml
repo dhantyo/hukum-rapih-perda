@@ -1,0 +1,26 @@
+id: perda-kab-sekadau_4_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-sekadau_4_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/276655/PERDA%20NO%204%20TAHUN%202018%20ocr.pdf
+sha256: 5c806d35232fd23a6c03fa2deccfd083add17e3ea352d3c148d214e85c829acc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1671
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

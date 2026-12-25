@@ -1,0 +1,30 @@
+id: perda-kab-pasangkayu_5_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-pasangkayu_5_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/390583/Perda%20Pasangkayu%20Nomor%205%20Tahun%202025.pdf
+sha256: 20dafcbb096bb698a878abd42bb48830c0d8e5fe727136c71e981228f4251e24
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 360
+ocr:
+  engine: indra
+  version: 1
+  pages: [109]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 52838
+  known: 0.954
+  low_pages: [157, 160, 175, 189, 205, 210, 240, 267, 277, 336]
+  doubtful_pages: []
+  blank_pages: [11, 360]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 157: under 70% of its words known', 'page 160: under 70% of its words known', 'page 175:
+    under 70% of its words known', 'page 189: under 70% of its words known', 'page 205: under 70% of its
+    words known', 'page 210: under 70% of its words known', 'page 240: under 70% of its words known',
+  'page 267: under 70% of its words known', 'page 277: under 70% of its words known', 'page 336: under
+    70% of its words known', 'page 11: a picture and no text', 'page 360: a picture and no text']
