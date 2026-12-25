@@ -1,0 +1,22 @@
+id: perda-kota-surabaya_6_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-surabaya_6_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/11700/perda_189.pdf
+sha256: 5e8d36ee9750c6d1a060c5ccec3ca3def53c2d71e7350bbdc7e0731cd7dba2f8
+bpk_sha256: 6f9c69505c6370d6f1f3013a3fa984ff233bb565e29e19e77452c869557a9773
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 23
+quality:
+  words: 4111
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
