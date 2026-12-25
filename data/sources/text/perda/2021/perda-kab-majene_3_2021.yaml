@@ -1,0 +1,31 @@
+id: perda-kab-majene_3_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-majene_3_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/216544/SALINAN%20PERDA%20NO.%203%20TAHUN%202021%20TTG%20RPJMD_Kabupaten%20Majene%20DAN%20LAMPIRAN.pdf
+sha256: 242b79ba01474274e81562ab65808d2f2440ac611290aaed1e3c193abb90f532
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 686
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 121843
+  known: 0.973
+  low_pages: [66, 92, 98, 99, 271]
+  doubtful_pages: []
+  blank_pages: [32, 55, 386, 440, 497, 515, 570, 612, 683]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 66: under 70% of its words known', 'page 92: under 70% of its words known', 'page 98:
+    under 70% of its words known', 'page 99: under 70% of its words known', 'page 271: under 70% of its
+    words known', 'page 32: a picture and no text', 'page 55: a picture and no text', 'page 386: a picture
+    and no text', 'page 440: a picture and no text', 'page 497: a picture and no text', 'page 515: a picture
+    and no text', 'page 570: a picture and no text', 'page 612: a picture and no text', 'page 683: a picture
+    and no text']
