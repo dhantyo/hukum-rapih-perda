@@ -1,0 +1,26 @@
+id: perda-kab-aceh-tengah_29_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-aceh-tengah_29_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/418624/Peraturan%20Bupati%20Aceh%20Tengah%20No%2029%20Tahun%202025.pdf
+sha256: 85025ef358babc0c5bdf0a40d156ddb325bb6eb1e4a745f8899a52d81f22aa60
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1729
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
