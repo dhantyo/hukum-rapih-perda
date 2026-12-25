@@ -1,0 +1,22 @@
+id: perda-kab-jepara_8_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-jepara_8_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/411033/Perda%20Jepara%20Tahun%202025%20No%208.pdf
+sha256: 036ed60693bda038ad1dfb932fddd0f56fef41fccb7f5180d7c6afc0320c7b2c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 439
+quality:
+  words: 81987
+  known: 0.844
+  low_pages: [47, 52, 261, 372, 373, 376]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [84% of the words are known, 'page 47: under 70% of its words known', 'page 52: under 70% of
+    its words known', 'page 261: under 70% of its words known', 'page 372: under 70% of its words known',
+  'page 373: under 70% of its words known', 'page 376: under 70% of its words known']

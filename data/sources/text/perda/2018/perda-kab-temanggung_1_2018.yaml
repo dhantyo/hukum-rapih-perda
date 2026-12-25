@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-temanggung_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/236426/PERDA%20kab.%20No%201%20Tahun%202018%20tentang%20PENYELENGGARAAN%20PELAYANAN%20METROLOGI%20LEGAL.pdf
+sha256: b9c1179023efea1aa1dfd7f4addad2d95522a19f3069867875409d162d199947
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2755
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

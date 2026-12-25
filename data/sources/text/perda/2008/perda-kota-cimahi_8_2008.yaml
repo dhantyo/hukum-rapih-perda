@@ -1,0 +1,20 @@
+id: perda-kota-cimahi_8_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kota-cimahi_8_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/197803/089_Nomor%208%20Tahun%202008_Peraturan%20Daerah%20Kota%20Cimahi%20tentang%20.pdf
+sha256: a0ffb0946242bd887c512b56c347bc10c8387334a0a5f45f268f87fdc72b135e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 40
+quality:
+  words: 3185
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

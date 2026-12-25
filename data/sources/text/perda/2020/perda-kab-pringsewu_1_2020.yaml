@@ -1,0 +1,26 @@
+id: perda-kab-pringsewu_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-pringsewu_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/278389/Peraturan%20Daerah%20(PERDA)%20Kabupaten%20Pringsewu%20No%201%20Tahun%202020.pdf
+sha256: 16f87641ee9939ead34e21782ce5563d899769787af716eb4ad6c5d813058570
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 950
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

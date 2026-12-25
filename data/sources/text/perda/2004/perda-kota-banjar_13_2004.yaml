@@ -1,0 +1,20 @@
+id: perda-kota-banjar_13_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kota-banjar_13_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/286028/Lemda%20No.13-2004%20(Ketentuan%20Pendaftaran%20Gudang-Dinas%20Perindakop).pdf
+sha256: 160ac4225f77f000bbbac315a22a6753583e9ce557c455afa59000137aae68d8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+quality:
+  words: 1874
+  known: 0.973
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

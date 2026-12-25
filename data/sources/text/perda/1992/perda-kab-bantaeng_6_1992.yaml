@@ -1,0 +1,30 @@
+id: perda-kab-bantaeng_6_1992
+jenis: perda
+tahun: '1992'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1992/perda-kab-bantaeng_6_1992.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401473/PERDA%20NOMOR%2006%20TAHUN%201992%20TENTANG%20KARTU%20KELUARGA%20KTP%20DN%20PERUBAHAN%20DALAM%20RANGKA%20PELAKSANAAN%20PENDAFTARAN%20PENDUDUK.pdf
+sha256: 9aa96d9591c8c35418b6e1ccc35a1e6851bd0fa3762fe4e483d9a5447cccec7d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1951
+  known: 0.552
+  low_pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  doubtful_pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [55% of the words are known, 'page 1: under 70% of its words known', 'page 2: under 70% of its
+    words known', 'page 3: under 70% of its words known', 'page 4: under 70% of its words known', 'page
+    5: under 70% of its words known', 'page 6: under 70% of its words known', 'page 7: under 70% of its
+    words known', 'page 8: under 70% of its words known', 'page 9: under 70% of its words known', 'page
+    10: under 70% of its words known', 'page 11: under 70% of its words known']

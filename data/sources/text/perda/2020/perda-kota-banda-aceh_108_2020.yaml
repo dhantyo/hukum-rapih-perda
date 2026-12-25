@@ -1,0 +1,26 @@
+id: perda-kota-banda-aceh_108_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-banda-aceh_108_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/286010/Perwal%20Kota%20Banda%20Aceh%20No%20108%20Tahun%202020.pdf
+sha256: 39b56575b01a49b0d899cc7661a4d755aa6bd18d5618cfacdf5ae555d9a6a4be
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1073
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
