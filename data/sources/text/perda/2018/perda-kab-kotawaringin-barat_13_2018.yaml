@@ -1,0 +1,26 @@
+id: perda-kab-kotawaringin-barat_13_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-kotawaringin-barat_13_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/205652/Perda%20Kobar%20No.%2013%20Tahun%202018%20ttg%20Perubahan%20Ketiga%20atas%20Perda%20No.%2013%20Tahun%202012%20ttg%20Retribusi%20Pemakaian%20Kekayaan%20Daerah.pdf
+sha256: 60d752bd0da3dcb24ff0d88d02b2c0f1fd8ba098122cc112b11906716933f162
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3212
+  known: 0.929
+  low_pages: []
+  doubtful_pages: [9, 10, 11, 12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

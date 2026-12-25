@@ -1,0 +1,27 @@
+id: perda-prov-jambi_7_1999
+jenis: perda
+tahun: '1999'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1999/perda-prov-jambi_7_1999.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/25682/Perda-Prov.-Jambi-No.7-Th-1999-ttg-Retribusi-Izin-Trayek.pdf
+sha256: 4b8656faa0550b422682079f133c1eb863018e656d29052319014a5d6fa438e9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2955
+  known: 0.777
+  low_pages: [6, 7, 11, 15]
+  doubtful_pages: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 14, 15, 17, 18, 19]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [78% of the words are known, 'page 6: under 70% of its words known', 'page 7: under 70% of its
+    words known', 'page 11: under 70% of its words known', 'page 15: under 70% of its words known']

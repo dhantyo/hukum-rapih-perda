@@ -1,0 +1,20 @@
+id: perda-kota-sungai-penuh_2_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-sungai-penuh_2_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/147437/Perda%202%20-%202020.pdf
+sha256: fba75ede1698115a1c4e348ebd6c6999bd278583115541d060910f721f97a296
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+quality:
+  words: 5274
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

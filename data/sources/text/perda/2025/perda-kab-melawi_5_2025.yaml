@@ -1,0 +1,26 @@
+id: perda-kab-melawi_5_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-melawi_5_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/420539/Kabupaten%20Melawi_NO%205.%20TH%202025.pdf
+sha256: 57501da4292ad8aa0aa7641fdc62c7738505ad6698dc55d00e73998785abf1dc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 337
+ocr:
+  engine: indra
+  version: 1
+  pages: [4, 16, 31, 165, 246, 333, 337]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 53757
+  known: 0.962
+  low_pages: []
+  doubtful_pages: [4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

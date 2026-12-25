@@ -1,0 +1,20 @@
+id: perda-kab-seluma_2_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kab-seluma_2_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/48415/2005%202%20Perda.pdf
+sha256: 8b9ceaf82a1cb3e85efce5af4c6fd4a68a543c702db3fcb45c86f89b89f96277
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+quality:
+  words: 2792
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-kutai-kertanegara_6_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-kutai-kertanegara_6_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/246956/PERDA%20NO%20%206%20%20TAHUN%202020%20TENTANG%20PEMBENTUKAN%20KECAMATAN%20SAMBOJA%20DARAT.pdf
+sha256: 22645e066d83c05333f34c3ba9142601bd48eba839358b67671c00042b0a7fa9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1128
+  known: 0.934
+  low_pages: []
+  doubtful_pages: [4, 5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

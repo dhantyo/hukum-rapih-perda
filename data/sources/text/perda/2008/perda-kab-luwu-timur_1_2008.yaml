@@ -1,0 +1,26 @@
+id: perda-kab-luwu-timur_1_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-luwu-timur_1_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/395298/PERDA%20NO.1%20TAHUN%202008%20TTG%20URUSAN%20PEMERINTAHAN%20YG%20MENJADI%20KEWENANGAN%20KABUPATEN%20LUWU%20TIMUR_01.pdf
+sha256: 4c4e2af024bb717505b0870e314505f774afb620cc3727e8b9255524f18af2b0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 774
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

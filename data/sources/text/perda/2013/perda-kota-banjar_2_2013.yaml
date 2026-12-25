@@ -1,0 +1,20 @@
+id: perda-kota-banjar_2_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kota-banjar_2_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/160906/PERATURAN%20DAERAH%20NOMOR%202%20TAHUN%202013%20TTG%20Perpustakaan%20Finalisasi.pdf
+sha256: e71eca644e9f9233aa28daa29c9d876bb44d99da775c31337027e3ccc174afff
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 27
+quality:
+  words: 5341
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
