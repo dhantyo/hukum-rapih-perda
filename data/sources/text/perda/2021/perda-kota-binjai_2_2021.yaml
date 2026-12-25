@@ -1,0 +1,20 @@
+id: perda-kota-binjai_2_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-binjai_2_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/190935/Perda_No_2.pdf
+sha256: 997a3a1e4b3ab3dea6f4c07f410a48032b53270c4a6ead26126b40dce11cc8e0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+quality:
+  words: 1444
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

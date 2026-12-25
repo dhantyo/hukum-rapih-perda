@@ -1,0 +1,20 @@
+id: perda-kota-madiun_32_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-madiun_32_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/85302/Perda%20No%2032%20tentang%20Perlindungan%20Fakir%20Miskin%20dan%20Anak%20Terlantar.pdf
+sha256: 939a2aeb7c6a4c482e717373373fa336d25b3cffb727e2b2f8d8960b45de3054
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 22
+quality:
+  words: 3094
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-teluk-bintuni_4_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-teluk-bintuni_4_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/111765/Peraturan%20Daerah%20Teluk%20Bintuni%20No%204%20Tahun%202017.pdf
+sha256: a572eddd7a5beb423372c8781ccb2f40e3d60243deb9c158e2645a51b6bd7b04
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1458
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

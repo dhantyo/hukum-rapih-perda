@@ -1,0 +1,26 @@
+id: perda-kab-pesisir-barat_06_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-pesisir-barat_06_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/94958/PERDA%20PESIBAR%2006%20TAHUN%202018%20PERLINDUNGAN%20BAHASA%20DAERAH.pdf
+sha256: 33aaf3574535a54881054930f0527f105d913e805f363a7f2a0eceeebc9460e9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1781
+  known: 0.946
+  low_pages: []
+  doubtful_pages: [8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-melawi_2_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kab-melawi_2_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/279552/Peraturan%20Daerah_No.%202%20Tahun%202006%20ocr.pdf
+sha256: 977d407b8f16256a98dfe5be2a26da5446d92bbaf566741bff7b44feac14ed88
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1648
+  known: 0.965
+  low_pages: []
+  doubtful_pages: [1, 9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
