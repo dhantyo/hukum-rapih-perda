@@ -1,0 +1,26 @@
+id: perda-kab-tulang-bawang-barat_12_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-tulang-bawang-barat_12_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/64408/PERATURAN%20DAERAH%20KABUPATEN%20TULANG%20BAWANG%20BARAT%20NOMOR%2012%20TAHUN%202011%20PEMBENTUKAN%20KAMPUNG%20MARGA%20JAYA%20INDAH%20KECAMATAN%20PAGAR%20DEWA%20KAB.%20TUBABA.pdf
+sha256: 640f8be8267356064836751e29937bc9e6b7288fa088fa31917d690a510c45c5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1050
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
