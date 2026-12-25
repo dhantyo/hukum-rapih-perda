@@ -1,0 +1,26 @@
+id: perda-kab-majalengka_3_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-majalengka_3_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/197653/Peraturan%20Daerah%20Nomor%203%20Tahun%202010%20%20Pertanggungjawab%20APBD%20TA.%202009.pdf
+sha256: 137bac107f26b6ee10cb2486ffa5800643f435c2e5035bb6e31b51a0ce627f5c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2038
+  known: 0.972
+  low_pages: [15]
+  doubtful_pages: [15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 15: under 70% of its words known']

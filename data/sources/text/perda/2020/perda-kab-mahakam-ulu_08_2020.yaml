@@ -1,0 +1,26 @@
+id: perda-kab-mahakam-ulu_08_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-mahakam-ulu_08_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/239738/Perda%20Mahulu%2008-2020%20ttg%20Perubahan%20atas%20PERDA%2009-2017%20ttg%20Pemilihan,%20Pengangkatan%20%26%20Pemberhentian%20Petinggi.pdf
+sha256: fb668d490cfcb991b9e1fc88dcde3d97aa504e0c538f404797deeb48a9170122
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4635
+  known: 0.991
+  low_pages: []
+  doubtful_pages: [18]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

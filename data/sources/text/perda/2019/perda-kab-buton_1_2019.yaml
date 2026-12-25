@@ -1,0 +1,26 @@
+id: perda-kab-buton_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-buton_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/286334/PERDA%20NOMOR%201%20TAHUN%202019%20PERUBAHAN%20ATAS%20PERATURAN%20DAERAH%20KABUPATEN%20BUTON%20NOMOR%2013%20TAHUN%202013%20TENTANG%20RETRIBUSI%20TEMPAT%20REKREASI%20DAN%20OLAH%20RAGA.pdf
+sha256: d5f1ee8d9e2a057eb524ebc1a8e86665a3c520e0062cb8e17637f7317cf41902
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1992
+  known: 0.944
+  low_pages: []
+  doubtful_pages: [8, 12, 13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

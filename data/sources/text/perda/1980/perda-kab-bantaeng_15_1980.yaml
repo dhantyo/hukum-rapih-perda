@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_15_1980
+jenis: perda
+tahun: '1980'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1980/perda-kab-bantaeng_15_1980.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/396172/PERDA%20NO%2015%20TH%201980%20TTG%20PAJAK%20PERTUNJUKAN%20DAN%20KERAMAIAN%20UMUM.pdf
+sha256: 34dc797754bba6ea5ecad8f9803c8d14481a73a4d8adaa64bff0c40dea1d99f8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 728
+  known: 0.846
+  low_pages: []
+  doubtful_pages: [1, 2, 4, 5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [85% of the words are known]

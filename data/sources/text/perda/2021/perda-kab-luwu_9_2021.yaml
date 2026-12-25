@@ -1,0 +1,27 @@
+id: perda-kab-luwu_9_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-luwu_9_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/298798/2021pd7317009.pdf
+sha256: a3b2e083ac8bfeac1f90bd00fe1090dbb3401f38edbf8ab1a91983392c4bfcbb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 27
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4446
+  known: 0.988
+  low_pages: []
+  doubtful_pages: [21]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,34 @@
+id: perda-kab-sukabumi_10_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-sukabumi_10_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/358318/Perda%20No.%2010%20Tahun%202023%20RTRW.pdf
+sha256: d31e60c85e7b9e966e3ccd1a4d16986f8225adc435ba4567c100b590c574391c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 295
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 184, 185, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260,
+    261, 262, 263, 264, 265, 266, 267, 268, 269, 270, 271, 272, 273, 274, 275, 276, 277, 278, 279, 280,
+    281, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294, 295]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 82776
+  known: 0.948
+  low_pages: [26, 29, 31, 33, 34, 43, 242, 246, 249, 250, 251, 252]
+  doubtful_pages: [246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 261, 262, 263, 264,
+    268, 269, 270, 271, 272, 276, 279, 282, 283, 284, 285, 286, 287, 288, 289, 290, 291, 292, 293, 294,
+    295]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 26: under 70% of its words known', 'page 29: under 70% of its words known', 'page 31:
+    under 70% of its words known', 'page 33: under 70% of its words known', 'page 34: under 70% of its
+    words known', 'page 43: under 70% of its words known', 'page 242: under 70% of its words known', 'page
+    246: under 70% of its words known', 'page 249: under 70% of its words known', 'page 250: under 70%
+    of its words known', 'page 251: under 70% of its words known', 'page 252: under 70% of its words known']

@@ -1,0 +1,27 @@
+id: perda-kab-kolaka-timur_3_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-kolaka-timur_3_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/409011/perda%20no%203%20tahun%202025.pdf
+sha256: bf64417a1755b0461b5aa8e4b41d336e0b20d4d33f4415932f6515985979bf91
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1102
+ocr:
+  engine: indra
+  version: 1
+  pages: [3, 4, 5, 6, 7, 8, 9, 10, 11, 14, 15, 22, 576, 887, 892, 898, 915, 1088, 1091, 1093, 1094, 1095,
+    1098, 1099, 1100, 1101, 1102]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 231441
+  known: 0.995
+  low_pages: [1093]
+  doubtful_pages: [11, 15, 22, 892, 898, 915, 1088, 1093, 1095, 1098, 1099, 1101, 1102]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1093: under 70% of its words known']

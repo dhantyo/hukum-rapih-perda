@@ -1,0 +1,26 @@
+id: perda-kab-banyumas_9_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-banyumas_9_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/351644/Peraturan-Nomor-9-Tahun-2015-tentang-penyertaan-modal-daerah-pada-perusahaan-daerah-air-minum-tirta-satria-OCR.pdf
+sha256: 1d7781aede6b8e22f17088dedf901b4f9b366c741531dd3e9104863293a7c2f6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1491
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-belu_7_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-belu_7_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/347037/Perda.%20Kab.%20Belu%20No.%207%20Tahun%202022.pdf
+sha256: 5154f030dbf398d612434a5162a759f66ef18e3891c68cf7959b185a92f75fa4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1757
+  known: 0.958
+  low_pages: []
+  doubtful_pages: [7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

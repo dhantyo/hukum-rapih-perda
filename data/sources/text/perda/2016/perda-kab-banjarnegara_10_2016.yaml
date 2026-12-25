@@ -1,0 +1,20 @@
+id: perda-kab-banjarnegara_10_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-banjarnegara_10_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/9249/LD%2018%20(PERUBAHAN%202%20ADMINISTRASI%20KEPENDUDUKAN)(1).pdf
+sha256: 508b186f7680874be8cb8eef5e9f2225fe41ebd26c5d9a34d3bcd81c4dd7f2c9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 1033
+  known: 0.941
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
