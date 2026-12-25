@@ -1,0 +1,26 @@
+id: perda-kab-buol_7_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-buol_7_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/61305/PERDA%20NO.7%20THN%202007.pdf
+sha256: 75f8229858033dbd14e957201f8b44c0c470a7ae5dce02b56a634e014f74559a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1091
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

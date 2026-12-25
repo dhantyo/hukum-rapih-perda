@@ -1,0 +1,26 @@
+id: perda-kab-toba-samosir_7_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-toba-samosir_7_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/244856/PERDA%20KABUPATEN%20TOBA%20SMOSIR%20NO.7%20TAHUN%202012_compare.pdf
+sha256: 8bc97dda9b34923913381d90d07963fd0d4bc31e01c9f0bf63eda11898d0e98b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3396
+  known: 0.993
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

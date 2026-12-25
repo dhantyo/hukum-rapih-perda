@@ -1,0 +1,20 @@
+id: perda-kota-tual_2_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kota-tual_2_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/366650/PERDA%20NO.%202%20TAHUN%202024.pdf
+sha256: 2fe1619f830790eb2e8e7cc2f990bd4fdbcf9233906f59c69db85152db2225a3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 64
+quality:
+  words: 10353
+  known: 0.958
+  low_pages: [28, 31]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 28: under 70% of its words known', 'page 31: under 70% of its words known']

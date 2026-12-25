@@ -1,0 +1,26 @@
+id: perda-kab-sarolangun_10_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-sarolangun_10_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/256057/507.%20Perda-no-10-tahun-2008.pdf
+sha256: 2fd35d8ffd3c4dcb1a139293df239037658c114000485bb406e93d5c9bef5357
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1179
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
