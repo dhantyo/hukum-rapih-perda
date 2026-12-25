@@ -1,0 +1,20 @@
+id: perda-kab-bone_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-bone_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/202600/PERDA%20NO.%201%20TAHUN%202021%20TENTANG%20RENCANA%20PEMBANGUNAN%20INDUSTRI%20KABUPATEN%20TAHUN%202020-2040%20(RPIK).pdf
+sha256: 0167414591899f1c026b3087d6134bac07aa9221a620c2d1cc2e4f2fdcdb1943
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+quality:
+  words: 2926
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
