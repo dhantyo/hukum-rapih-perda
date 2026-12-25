@@ -1,0 +1,26 @@
+id: perda-kab-serdang-bedagai_6_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-serdang-bedagai_6_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/28949/PERDA%20NO.%20%206%202016%20TAHUN%20TENTANG%20PERANGKAT%20DAERAH.pdf
+sha256: 918436b94e05c6abb06b5c9119c3bce499a78f5cd99426bc67f09fdf3774fdb7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3496
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

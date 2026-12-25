@@ -1,0 +1,26 @@
+id: perda-kab-gowa_8_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-gowa_8_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/34006/PERDA-NOMOR-08-TAHUN-2013-TTG-PERUBAHAN-ATAS-PERDA-NOMOR-4-TAHUN-2008-TTG-PENDIDIKAN-GRATIS.pdf
+sha256: 276205bdf5c22852a502e1148f02a91d11a3aa47acfaba656ba57ee43b331c31
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1050
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

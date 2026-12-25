@@ -1,0 +1,26 @@
+id: perda-kota-baubau_15_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kota-baubau_15_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/424603/Perwali%20Baubau%20Nomor%2015%20Tahun%202026.pdf
+sha256: 5b9a5d4ad2cb854adce6b12425968f5fbacdb8e1fdeb3d688dd8113497f45f19
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1036
+  known: 0.97
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,21 @@
+id: perda-kab-kulon-progo_4_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-kulon-progo_4_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/112307/Perda%20Kab.%20Kulon%20Progo%20No%204%20Tahun%202019%20ttg%20Penetapan%20Kalurahan.pdf
+sha256: 263ee4985a2f5b47c60e75070cc3c574af0c4d22ab740a7983108a4e2b9d3319
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+quality:
+  words: 1664
+  known: 0.906
+  low_pages: [13, 14, 15]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 13: under 70% of its words known', 'page 14: under 70% of its words known', 'page 15:
+    under 70% of its words known']

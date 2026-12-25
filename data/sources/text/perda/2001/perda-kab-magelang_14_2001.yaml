@@ -1,0 +1,26 @@
+id: perda-kab-magelang_14_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-magelang_14_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/406004/Perda%2014%202001-OCR.pdf
+sha256: 6e71480c056cc61ee01323ea77e492a9286adc00bdb83e4f1b7667fb76073105
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2523
+  known: 0.955
+  low_pages: []
+  doubtful_pages: [15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

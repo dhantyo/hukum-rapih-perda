@@ -1,0 +1,20 @@
+id: perda-prov-sulawesi-barat_3_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-prov-sulawesi-barat_3_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/62370/P_SULBAR_3_2010.pdf
+sha256: 939ec0b8ad9ff3e4c5ce3c2a43f14cf9b113feaee4403e458e28a8e8040a8616
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 23
+quality:
+  words: 6765
+  known: 0.959
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
