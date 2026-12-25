@@ -1,0 +1,22 @@
+id: perda-kab-kuningan_20_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-kuningan_20_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/53407/20%20TAHUN%202015.pdf
+sha256: d43ff357987584afa911d3ae6b10334d466dd60e171811649b2f2357b85c52a5
+bpk_sha256: 417a79e9ef1f08663cb9eefd6be4dc5fbafd5edbbb7b17fbd94a7a0b56a3db4a
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+quality:
+  words: 2228
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [1]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1: a picture and no text']

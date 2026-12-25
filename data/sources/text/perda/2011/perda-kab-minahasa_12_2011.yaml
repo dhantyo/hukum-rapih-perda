@@ -1,0 +1,26 @@
+id: perda-kab-minahasa_12_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-minahasa_12_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/270360/Perda%20No.%2012%20Tahun%202011.pdf
+sha256: ee60691a756163bcae9a36807c87e97bcae9a85f426c2758e0ffe2785fa1efce
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1954
+  known: 0.958
+  low_pages: []
+  doubtful_pages: [8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

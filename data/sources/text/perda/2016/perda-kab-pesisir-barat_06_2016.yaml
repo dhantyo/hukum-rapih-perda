@@ -1,0 +1,20 @@
+id: perda-kab-pesisir-barat_06_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-pesisir-barat_06_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/105762/PERDA_6_2016_Penyertaan%20Modal%20Pemda%20pd%20PT%20Bank%20Lampung.pdf
+sha256: 41ed32c8cadde73f9ea34566f7a020eebd3bbb15428c84af98e621ad8248f2c5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+quality:
+  words: 1471
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

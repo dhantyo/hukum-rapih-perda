@@ -1,0 +1,26 @@
+id: perda-kota-dumai_9_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-dumai_9_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/315996/9_PRD_2022.pdf
+sha256: b93e75d50b17db8b7887006f68b01d6e2d956e64db3bdd8fcafda5d0ae5119ed
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2947
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

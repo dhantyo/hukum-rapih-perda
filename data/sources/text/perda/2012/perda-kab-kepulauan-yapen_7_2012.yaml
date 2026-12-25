@@ -1,0 +1,26 @@
+id: perda-kab-kepulauan-yapen_7_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-kepulauan-yapen_7_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/276064/Perda%20Kepulauan%20Yapen%20Nomor%207%202012.pdf
+sha256: 9ecacffbfc09fe9d95a065cca4a483ad3a097c7ddabbd963c40e604c6941dc77
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 25
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5769
+  known: 0.977
+  low_pages: []
+  doubtful_pages: [22]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

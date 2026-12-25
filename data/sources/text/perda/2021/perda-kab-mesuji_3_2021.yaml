@@ -1,0 +1,26 @@
+id: perda-kab-mesuji_3_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-mesuji_3_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/299071/Peraturan%20Daerah%20Kabupaten%20Mesuji%20No%203%20Tahun%202021.pdf
+sha256: c17d371b48f41ff4464d5abfefdf91535939dc9c2002ff7a0a30f0cdc1e41aae
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3073
+  known: 0.972
+  low_pages: []
+  doubtful_pages: [13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
