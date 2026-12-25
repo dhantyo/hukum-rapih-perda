@@ -1,0 +1,27 @@
+id: perda-prov-sulawesi-tengah_3_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-prov-sulawesi-tengah_3_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/245599/%20(13)%20Perda%20Sulteng%202012_03.pdf
+sha256: 723379be0b8218a5643dc627bd21a4ff12499c1c1275e3efea44a1b8ffef8039
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 40
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 9335
+  known: 0.967
+  low_pages: []
+  doubtful_pages: [28, 29, 38, 39, 40]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

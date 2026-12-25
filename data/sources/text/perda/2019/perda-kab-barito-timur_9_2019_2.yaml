@@ -1,0 +1,26 @@
+id: perda-kab-barito-timur_9_2019_2
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-barito-timur_9_2019_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/131158/PERDA%20BARTIM%20NOMOR%20%209%20TAHUN%202019%20TTG%20PEDOMAN%20PENGELOLAAN%20BMD_2.pdf
+sha256: ef3a65098336abbeecf5c8540dea5829e71537bcc1ceb14b6a370ab96b0124ed
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 24
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5615
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

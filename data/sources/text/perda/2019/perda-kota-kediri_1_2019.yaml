@@ -1,0 +1,20 @@
+id: perda-kota-kediri_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-kediri_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/114847/1%20PERDA%202019%20TENTANG%20PENYELENGGARAAN%20KETENAGAKERJAAN.pdf
+sha256: 0ed75983b39016b11ed7665c3f8df7a472967b9b95e2c5352c1db1d083296a84
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 45
+quality:
+  words: 8164
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

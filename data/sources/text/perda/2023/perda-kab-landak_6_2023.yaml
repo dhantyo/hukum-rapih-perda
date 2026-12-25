@@ -1,0 +1,26 @@
+id: perda-kab-landak_6_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-landak_6_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/391367/2023perda006.pdf
+sha256: 0941f97585e49f329d30061a2d1a420e9fe21ca12be1eace7a025ab32a3ab0fa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3921
+  known: 0.968
+  low_pages: []
+  doubtful_pages: [1, 3, 17, 18, 19, 20]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

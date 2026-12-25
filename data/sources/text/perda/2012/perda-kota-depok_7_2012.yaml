@@ -1,0 +1,20 @@
+id: perda-kota-depok_7_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-depok_7_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/155740/PERDA%20KOTA%20DEPOK%20THN%202012%20NO%2007%20TTG%20RETRIBUSI%20PENGGANTIAN%20BIAYA%20CETAK%20PETA.pdf
+sha256: 890894aff66f01a0442ce26dabb43b0c4cdfab3c04b4aa5cd09e1e60f555fcd8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 23
+quality:
+  words: 3872
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-ogan-komering-ilir_10_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-ogan-komering-ilir_10_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/234703/PERDA%20KAB%20OKI%20NO%2010%20TAHUN%202017.pdf
+sha256: bd494727816b7f3b14970e839422699770f694f5238e3aefad7ea7563e4fdf5d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1597
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

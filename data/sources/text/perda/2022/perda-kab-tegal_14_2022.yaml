@@ -1,0 +1,26 @@
+id: perda-kab-tegal_14_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-tegal_14_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/305619/2022pd332814.pdf
+sha256: 348ec084e312496183ca22c161a8c46ebaa28658d48d7c626d322939f75ff49a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2098
+  known: 0.957
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
