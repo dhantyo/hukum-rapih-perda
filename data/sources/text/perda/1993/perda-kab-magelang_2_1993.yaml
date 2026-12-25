@@ -1,0 +1,26 @@
+id: perda-kab-magelang_2_1993
+jenis: perda
+tahun: '1993'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1993/perda-kab-magelang_2_1993.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401166/Perda%202%201993_OCR.pdf
+sha256: 720ee4db0e62933075a18bdb47ef641896c1e09218fcbcdaec957eda967a2cc0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 814
+  known: 0.833
+  low_pages: [4]
+  doubtful_pages: [1, 2, 3, 4, 5, 6, 7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [83% of the words are known, 'page 4: under 70% of its words known']

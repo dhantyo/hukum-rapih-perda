@@ -1,0 +1,20 @@
+id: perda-kab-madiun_10_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-madiun_10_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/158355/Perda_Nomor010_Tahun2020.pdf
+sha256: 5acc11cea9ff355f1aba36cd3772e3e20180c1b00d7d6aecefaddfe25804333d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+quality:
+  words: 2612
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

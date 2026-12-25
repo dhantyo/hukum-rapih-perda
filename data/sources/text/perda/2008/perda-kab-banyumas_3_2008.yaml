@@ -1,0 +1,26 @@
+id: perda-kab-banyumas_3_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-banyumas_3_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/291371/KAB_BANYUMAS_3_2008.pdf
+sha256: 91f713ad5616058917d29331b129a0f9cc8c0d5c52639d851d510c782860cc41
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3881
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

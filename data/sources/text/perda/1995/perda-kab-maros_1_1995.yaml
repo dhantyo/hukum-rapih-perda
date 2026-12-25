@@ -1,0 +1,20 @@
+id: perda-kab-maros_1_1995
+jenis: perda
+tahun: '1995'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1995/perda-kab-maros_1_1995.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/403291/Perda%20No.01%20tahun%201995%20ttg%20RENCANA%20UMUM%20TATA%20RUANG%20KABUPATEN.pdf
+sha256: 662ed6205313481931b16c80cc5b78dfa903d2c0fec5840b7f30fecf914a6438
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+quality:
+  words: 2910
+  known: 0.969
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

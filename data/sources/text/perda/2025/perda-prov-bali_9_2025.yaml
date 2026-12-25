@@ -1,0 +1,12 @@
+id: perda-prov-bali_9_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-prov-bali_9_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/408057/perda9-provbali-2025.pdf
+sha256: ade70a72594fdc5542772ad69f9b6ae64d5effa76dc56590023405f642b70989
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 0
+verdict: failed
+problems: ['TimeoutError: not read in 30 min']

@@ -1,0 +1,20 @@
+id: perda-kab-purbalingga_8_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-purbalingga_8_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/335883/Perda%208%20Tahun%202023-OCR.pdf
+sha256: 7ddd85ccd15aea0ae142156662d0b79647bb0b7abb2c05b92b05c3b9c5d7ae11
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+quality:
+  words: 4439
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
