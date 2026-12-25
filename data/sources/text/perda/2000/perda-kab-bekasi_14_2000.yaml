@@ -1,0 +1,20 @@
+id: perda-kab-bekasi_14_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-bekasi_14_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/339356/Perda%20Nomor%2014%20Tahun%202000%20ttg%20PEMBENTUKAN,%20PENGHAPUSAN,%20DAN%20PENGGABUNGAN%20DESA.pdf
+sha256: cc75e1a759c951989769ea44bf5b40c287c60886d07ac1ea7d5655e5dc556508
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+quality:
+  words: 1031
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

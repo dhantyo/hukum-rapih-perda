@@ -1,0 +1,20 @@
+id: perda-kota-batu_3_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-batu_3_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/86983/PERDA%20No%203%20Thn%202016%20ttg%20%20PTJ%202015.pdf
+sha256: 11812e64211fbb56cf2cc28efdb0fc6c04ce46e738877d016a0ccd928dee0fb6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+quality:
+  words: 2510
+  known: 0.999
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

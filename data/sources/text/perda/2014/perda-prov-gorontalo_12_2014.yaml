@@ -1,0 +1,26 @@
+id: perda-prov-gorontalo_12_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-prov-gorontalo_12_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/240255/Perda%20No.%2012%20th%202014%20ttg%20Lembaga%20Penyiaran%20Publik%20Lokal%20Radio%20Suara%20Rakyat%20Hulondalo.pdf
+sha256: b7574c4b9c413e6e837a62c34a2ef17d9096a6ea42679217dc7a2cf435529481
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2573
+  known: 0.978
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
