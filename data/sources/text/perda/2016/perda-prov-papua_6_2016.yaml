@@ -1,0 +1,20 @@
+id: perda-prov-papua_6_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-prov-papua_6_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/49558/PERDA%20NOMOR%206%20THN%202016.pdf
+sha256: 96ab33eb709441e27244f399b8b839ce0dd64428fd6daf13395bfde55bcd9de4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+quality:
+  words: 753
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

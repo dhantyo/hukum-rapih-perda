@@ -1,0 +1,125 @@
+id: perda-kota-tangerang-selatan_5_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-tangerang-selatan_5_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/330286/PERDA%205%20TAHUN%202023%20GABUNG%20LAMPIRAN.pdf
+sha256: b9c96e86f3e6325b51db886ba2f905cbd9e52845c65332109a09eae8879dc243
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1062
+ocr:
+  engine: indra
+  version: 1
+  pages: [10, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642, 643, 644, 645, 646, 647,
+    648, 649, 650, 651, 652, 653, 654, 655, 656, 657, 658, 659, 660, 661, 662, 663, 664, 665, 666, 667,
+    668, 669, 670, 671, 672, 673, 674, 675, 676, 677, 678, 679, 680, 681, 682, 683, 684, 685, 686, 687,
+    688, 689, 690, 691, 692, 693, 694, 695, 696, 697, 698, 699, 700, 701, 702, 703, 704, 705, 706, 707,
+    708, 709, 710, 711, 712, 713, 714, 715, 716, 717, 718, 719, 720, 721, 722, 723, 724, 725, 726, 727,
+    728, 729, 730, 731, 732, 733, 734, 735, 736, 737, 738, 739, 740, 741, 742, 743, 744, 745, 746, 747,
+    748, 749, 750, 751, 752, 753, 754, 755, 756, 757, 758, 759, 760, 761, 762, 763, 764, 765, 766, 767,
+    768, 769, 770, 771, 772, 773, 774, 775, 776, 777, 778, 779, 780, 781, 782, 783, 784, 785, 786, 787,
+    788, 789, 790, 791, 792, 793, 794, 795, 796, 797, 798, 799, 800, 801, 802, 803, 804, 805, 806, 807,
+    808, 809, 810, 811, 812, 813, 814, 815, 816, 817, 818, 819, 820, 821, 822, 823, 824, 825, 826, 827,
+    828, 829, 830, 831, 832, 833, 834, 835, 836, 837, 838, 839, 840, 841, 842, 843, 844, 845, 846, 847,
+    848, 849, 850, 851, 852, 853, 854, 855, 856, 857, 858, 859, 860, 861, 862, 863, 864, 865, 866, 867,
+    868, 869, 870, 871, 872, 873, 874, 875, 876, 877, 878, 879, 880, 881, 882, 883, 884, 885, 886, 887,
+    888, 889, 890, 891, 892, 893, 894, 895, 896, 897, 898, 899, 900, 901, 902, 903, 904, 905, 906, 907,
+    908, 909, 910, 911, 912, 913, 914, 915, 916, 917, 918, 919, 920, 921, 922, 923, 924, 925, 926, 927,
+    928, 929, 930, 931, 932, 933, 934, 935, 936, 937, 938, 939, 940, 941, 942, 943, 944, 945, 946, 947,
+    948, 949, 950, 951, 952, 953, 954, 955, 956, 957, 958, 959, 960, 961, 962, 963, 964, 965, 966, 967,
+    968, 969, 970, 971, 972, 973, 974, 975, 976, 977, 978, 979, 980, 981, 982, 983, 984, 985, 986, 987,
+    988, 989, 990, 991, 992, 993, 994, 995, 996, 997, 998, 999, 1000, 1001, 1002, 1003, 1004, 1005, 1006,
+    1007, 1008, 1009, 1010, 1011, 1012, 1013, 1014, 1015, 1016, 1017, 1018, 1019, 1020, 1021, 1022, 1023,
+    1024, 1025, 1026, 1027, 1028, 1029, 1030, 1031, 1032, 1033, 1034, 1035, 1036]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 191989
+  known: 0.883
+  low_pages: [637, 638, 640, 642, 643, 647, 648, 649, 650, 652, 653, 654, 691, 692, 693, 694, 695, 696,
+    697, 698, 699, 700, 701, 702, 703, 704, 706, 707, 708, 709, 711, 712, 713, 714, 715, 716, 717, 719,
+    720, 722, 723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 735, 736, 741, 744, 745, 746,
+    747, 748, 749, 750, 751, 753, 754, 755, 756, 757, 833, 834, 836, 840, 850, 853, 854, 855, 856, 857,
+    858, 863, 864, 865, 873, 881, 882, 883, 884, 887, 888, 891, 892, 901, 902, 906, 909, 910, 926, 931,
+    939, 951, 997, 1020, 1021, 1022, 1023, 1024, 1025, 1026, 1027, 1028, 1029, 1030, 1031, 1032, 1033,
+    1034, 1035]
+  doubtful_pages: [631, 632, 634, 637, 638, 640, 642, 643, 645, 647, 648, 649, 650, 652, 653, 654, 655,
+    658, 659, 662, 663, 666, 667, 668, 670, 671, 672, 673, 674, 675, 676, 677, 678, 679, 680, 681, 682,
+    683, 684, 685, 686, 687, 688, 689, 690, 691, 692, 693, 694, 695, 696, 697, 698, 699, 700, 701, 702,
+    703, 704, 705, 706, 707, 708, 709, 710, 711, 712, 713, 714, 715, 716, 717, 718, 719, 720, 721, 722,
+    723, 724, 725, 726, 727, 728, 729, 730, 731, 732, 733, 734, 735, 736, 737, 739, 740, 741, 742, 743,
+    744, 745, 746, 747, 748, 749, 750, 751, 752, 753, 754, 755, 756, 757, 758, 759, 761, 762, 763, 764,
+    765, 766, 767, 768, 769, 770, 771, 772, 775, 776, 777, 778, 779, 780, 781, 782, 783, 784, 785, 786,
+    787, 788, 789, 791, 792, 793, 794, 795, 796, 797, 798, 799, 800, 801, 802, 803, 804, 805, 806, 807,
+    808, 809, 810, 811, 812, 813, 815, 816, 817, 818, 819, 820, 821, 822, 823, 825, 826, 827, 828, 829,
+    830, 831, 832, 833, 834, 835, 836, 837, 838, 839, 840, 841, 842, 843, 844, 845, 846, 847, 848, 849,
+    850, 851, 852, 853, 854, 855, 856, 857, 858, 859, 860, 861, 862, 863, 864, 865, 866, 867, 868, 869,
+    870, 871, 872, 873, 874, 875, 876, 877, 878, 879, 880, 881, 882, 883, 884, 885, 886, 887, 888, 889,
+    890, 891, 892, 893, 894, 895, 896, 897, 898, 899, 900, 901, 902, 903, 904, 905, 906, 907, 908, 909,
+    910, 911, 912, 913, 914, 915, 916, 917, 918, 919, 920, 921, 922, 923, 924, 925, 926, 927, 928, 929,
+    930, 931, 932, 933, 934, 935, 936, 937, 938, 939, 940, 941, 942, 943, 944, 945, 946, 947, 948, 949,
+    950, 951, 952, 953, 954, 955, 956, 957, 958, 959, 960, 961, 962, 963, 964, 965, 966, 968, 969, 970,
+    971, 972, 974, 975, 976, 977, 980, 982, 984, 985, 986, 987, 988, 991, 994, 996, 997, 998, 999, 1000,
+    1001, 1002, 1003, 1004, 1005, 1007, 1008, 1009, 1010, 1011, 1013, 1016, 1020, 1021, 1022, 1023, 1024,
+    1025, 1026, 1027, 1028, 1029, 1030, 1031, 1032, 1033, 1034, 1035]
+  blank_pages: [633, 636, 639, 641, 644, 646, 651, 656, 664, 738, 760, 824, 967, 973, 978, 1018, 1019]
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known, 'page 637: under 70% of its words known', 'page 638: under 70%
+    of its words known', 'page 640: under 70% of its words known', 'page 642: under 70% of its words known',
+  'page 643: under 70% of its words known', 'page 647: under 70% of its words known', 'page 648: under
+    70% of its words known', 'page 649: under 70% of its words known', 'page 650: under 70% of its words
+    known', 'page 652: under 70% of its words known', 'page 653: under 70% of its words known', 'page
+    654: under 70% of its words known', 'page 691: under 70% of its words known', 'page 692: under 70%
+    of its words known', 'page 693: under 70% of its words known', 'page 694: under 70% of its words known',
+  'page 695: under 70% of its words known', 'page 696: under 70% of its words known', 'page 697: under
+    70% of its words known', 'page 698: under 70% of its words known', 'page 699: under 70% of its words
+    known', 'page 700: under 70% of its words known', 'page 701: under 70% of its words known', 'page
+    702: under 70% of its words known', 'page 703: under 70% of its words known', 'page 704: under 70%
+    of its words known', 'page 706: under 70% of its words known', 'page 707: under 70% of its words known',
+  'page 708: under 70% of its words known', 'page 709: under 70% of its words known', 'page 711: under
+    70% of its words known', 'page 712: under 70% of its words known', 'page 713: under 70% of its words
+    known', 'page 714: under 70% of its words known', 'page 715: under 70% of its words known', 'page
+    716: under 70% of its words known', 'page 717: under 70% of its words known', 'page 719: under 70%
+    of its words known', 'page 720: under 70% of its words known', 'page 722: under 70% of its words known',
+  'page 723: under 70% of its words known', 'page 724: under 70% of its words known', 'page 725: under
+    70% of its words known', 'page 726: under 70% of its words known', 'page 727: under 70% of its words
+    known', 'page 728: under 70% of its words known', 'page 729: under 70% of its words known', 'page
+    730: under 70% of its words known', 'page 731: under 70% of its words known', 'page 732: under 70%
+    of its words known', 'page 733: under 70% of its words known', 'page 734: under 70% of its words known',
+  'page 735: under 70% of its words known', 'page 736: under 70% of its words known', 'page 741: under
+    70% of its words known', 'page 744: under 70% of its words known', 'page 745: under 70% of its words
+    known', 'page 746: under 70% of its words known', 'page 747: under 70% of its words known', 'page
+    748: under 70% of its words known', 'page 749: under 70% of its words known', 'page 750: under 70%
+    of its words known', 'page 751: under 70% of its words known', 'page 753: under 70% of its words known',
+  'page 754: under 70% of its words known', 'page 755: under 70% of its words known', 'page 756: under
+    70% of its words known', 'page 757: under 70% of its words known', 'page 833: under 70% of its words
+    known', 'page 834: under 70% of its words known', 'page 836: under 70% of its words known', 'page
+    840: under 70% of its words known', 'page 850: under 70% of its words known', 'page 853: under 70%
+    of its words known', 'page 854: under 70% of its words known', 'page 855: under 70% of its words known',
+  'page 856: under 70% of its words known', 'page 857: under 70% of its words known', 'page 858: under
+    70% of its words known', 'page 863: under 70% of its words known', 'page 864: under 70% of its words
+    known', 'page 865: under 70% of its words known', 'page 873: under 70% of its words known', 'page
+    881: under 70% of its words known', 'page 882: under 70% of its words known', 'page 883: under 70%
+    of its words known', 'page 884: under 70% of its words known', 'page 887: under 70% of its words known',
+  'page 888: under 70% of its words known', 'page 891: under 70% of its words known', 'page 892: under
+    70% of its words known', 'page 901: under 70% of its words known', 'page 902: under 70% of its words
+    known', 'page 906: under 70% of its words known', 'page 909: under 70% of its words known', 'page
+    910: under 70% of its words known', 'page 926: under 70% of its words known', 'page 931: under 70%
+    of its words known', 'page 939: under 70% of its words known', 'page 951: under 70% of its words known',
+  'page 997: under 70% of its words known', 'page 1020: under 70% of its words known', 'page 1021: under
+    70% of its words known', 'page 1022: under 70% of its words known', 'page 1023: under 70% of its words
+    known', 'page 1024: under 70% of its words known', 'page 1025: under 70% of its words known', 'page
+    1026: under 70% of its words known', 'page 1027: under 70% of its words known', 'page 1028: under
+    70% of its words known', 'page 1029: under 70% of its words known', 'page 1030: under 70% of its words
+    known', 'page 1031: under 70% of its words known', 'page 1032: under 70% of its words known', 'page
+    1033: under 70% of its words known', 'page 1034: under 70% of its words known', 'page 1035: under
+    70% of its words known', 'page 633: a picture and no text', 'page 636: a picture and no text', 'page
+    639: a picture and no text', 'page 641: a picture and no text', 'page 644: a picture and no text',
+  'page 646: a picture and no text', 'page 651: a picture and no text', 'page 656: a picture and no text',
+  'page 664: a picture and no text', 'page 738: a picture and no text', 'page 760: a picture and no text',
+  'page 824: a picture and no text', 'page 967: a picture and no text', 'page 973: a picture and no text',
+  'page 978: a picture and no text', 'page 1018: a picture and no text', 'page 1019: a picture and no
+    text']

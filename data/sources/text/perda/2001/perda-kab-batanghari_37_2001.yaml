@@ -1,0 +1,26 @@
+id: perda-kab-batanghari_37_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-batanghari_37_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/41234/Perda-Nomor-37-Tahun-2001.pdf
+sha256: e536a82665aaac56fb488571e5788682f5ac3041e584a970d2465d15ab9124ef
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2329
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

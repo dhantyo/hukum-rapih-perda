@@ -1,0 +1,20 @@
+id: perda-kota-sungai-penuh_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-sungai-penuh_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/179793/Perda%201%20Tahun%202021%20Penyelenggaraan%20Cadangan%20Pangan.pdf
+sha256: 4d399c6c45c09ca3f3f86b0bf2884fbd6b63fd19df70b2e70c5b597581b607cb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+quality:
+  words: 3955
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

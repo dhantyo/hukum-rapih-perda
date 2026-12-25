@@ -1,0 +1,27 @@
+id: perda-kab-magelang_6_1987
+jenis: perda
+tahun: '1987'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1987/perda-kab-magelang_6_1987.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/415911/Perda%206%20Th%201987.pdf
+sha256: 698536826770e19b5ad077fb3702b697fcaeb2a0a0e913d0a239cee338bd76ee
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2753
+  known: 0.754
+  low_pages: [10, 17, 18]
+  doubtful_pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [75% of the words are known, 'page 10: under 70% of its words known', 'page 17: under 70% of
+    its words known', 'page 18: under 70% of its words known']

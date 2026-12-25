@@ -1,0 +1,20 @@
+id: perda-kab-ciamis_4_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-ciamis_4_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/360035/PERDA%204%20TAHUN%202008%20Pokok-pokok%20pengelolaan%20barang%20daerah.pdf
+sha256: 5bb2aee0d834f1cc6d9df1026f2570011b9f1d53a2efd7ed3a8f09bd41d1d704
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 39
+quality:
+  words: 10581
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

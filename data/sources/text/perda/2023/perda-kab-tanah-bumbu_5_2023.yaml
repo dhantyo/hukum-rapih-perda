@@ -1,0 +1,28 @@
+id: perda-kab-tanah-bumbu_5_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-tanah-bumbu_5_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/353154/Perda%20No%205%20tahun%202023%20ttg%20RTRW.pdf
+sha256: 29e9ff5eed9de21e86db7602b92cc2cc8839162c4ba0674ec713d20c06094f69
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 278
+ocr:
+  engine: indra
+  version: 1
+  pages: [222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 233, 234, 235, 236, 237, 238, 239]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 61024
+  known: 0.973
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [223, 227, 229, 230, 232, 233, 234, 239]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 223: a picture and no text', 'page 227: a picture and no text', 'page 229: a picture
+    and no text', 'page 230: a picture and no text', 'page 232: a picture and no text', 'page 233: a picture
+    and no text', 'page 234: a picture and no text', 'page 239: a picture and no text']
