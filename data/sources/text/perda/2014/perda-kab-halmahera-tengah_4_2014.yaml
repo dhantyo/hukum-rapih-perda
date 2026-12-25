@@ -1,0 +1,34 @@
+id: perda-kab-halmahera-tengah_4_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-halmahera-tengah_4_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/113230/Perda%20No.%204%20Tahun%202014%20tentang%20BUMD%20PT.%20Haliyora%20Faisayang%20(Persero)%20Kab.%20Halteng%20Bersatu.pdf
+sha256: 861119196ee5c913bca5ca8edb6a37e0f8c77e3942dfd547bbcc85ad0c378920
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 48
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4539
+  known: 0.95
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40, 42, 44, 46]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 2: a picture and no text', 'page 4: a picture and no text', 'page 6: a picture and no
+    text', 'page 8: a picture and no text', 'page 10: a picture and no text', 'page 12: a picture and
+    no text', 'page 14: a picture and no text', 'page 16: a picture and no text', 'page 18: a picture
+    and no text', 'page 20: a picture and no text', 'page 22: a picture and no text', 'page 24: a picture
+    and no text', 'page 26: a picture and no text', 'page 28: a picture and no text', 'page 30: a picture
+    and no text', 'page 32: a picture and no text', 'page 34: a picture and no text', 'page 36: a picture
+    and no text', 'page 38: a picture and no text', 'page 40: a picture and no text', 'page 42: a picture
+    and no text', 'page 44: a picture and no text', 'page 46: a picture and no text']
