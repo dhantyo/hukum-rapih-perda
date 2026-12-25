@@ -1,0 +1,20 @@
+id: perda-kab-purbalingga_16_1998
+jenis: perda
+tahun: '1998'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1998/perda-kab-purbalingga_16_1998.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/320064/Perda%20No%2016%20tahun%201998%20ocr.pdf
+sha256: 3805ced7af61b9b80c51f604971419d93f1fe30a338e07b464145101d199ac8a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+quality:
+  words: 1996
+  known: 0.973
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

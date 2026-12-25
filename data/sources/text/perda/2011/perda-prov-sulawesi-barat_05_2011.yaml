@@ -1,0 +1,20 @@
+id: perda-prov-sulawesi-barat_05_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-prov-sulawesi-barat_05_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/67004/Perda%20No.%205%20Perubahan%20Kedua%20Perda%20No.4%20Tahun%202009.pdf
+sha256: 8430bdcd0c7cc17deb7dfaa7ef5c83012676af3882b9b500d8b048edf013f5cf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+quality:
+  words: 933
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
