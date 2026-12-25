@@ -1,0 +1,26 @@
+id: perda-kab-agam_3_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-agam_3_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/282129/PERDA%20NO%203%20Tahun%202022.pdf
+sha256: 1d6449ac82722a740132d6cc6ab6b83b5220d22de06a4341bee2a35c02b0f062
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1399
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

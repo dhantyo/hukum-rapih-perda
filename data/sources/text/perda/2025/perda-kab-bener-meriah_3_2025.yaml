@@ -1,0 +1,28 @@
+id: perda-kab-bener-meriah_3_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-bener-meriah_3_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/420301/2025_Qanun_Bener_Meriah_Nomor_3_Tahun_2025_tentang_Perubahan_RDPD.pdf
+sha256: 017aae3643c69007842bc85e6232f69c24efc90e84fa5363c78a9e4e1023e190
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 28
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5511
+  known: 0.892
+  low_pages: [18, 20]
+  doubtful_pages: [9, 10, 11, 14, 15, 16, 17, 18, 19, 20, 22, 23, 25]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [89% of the words are known, 'page 18: under 70% of its words known', 'page 20: under 70% of
+    its words known']

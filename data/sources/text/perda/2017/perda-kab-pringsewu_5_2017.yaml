@@ -1,0 +1,27 @@
+id: perda-kab-pringsewu_5_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-pringsewu_5_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/86094/perda%20nomor%2005%20tahun%202017.ok.pdf
+sha256: 760a94a086072b1ec5dcbc566534cf3305bbbd7d16853ef3552889a3793515a1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 28
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5152
+  known: 0.974
+  low_pages: []
+  doubtful_pages: [27]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

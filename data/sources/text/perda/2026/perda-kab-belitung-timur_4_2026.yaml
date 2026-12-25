@@ -1,0 +1,26 @@
+id: perda-kab-belitung-timur_4_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-belitung-timur_4_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/415767/Perda%20Beltim%204-2026.pdf
+sha256: eefe65d7b68b41af68ace1fab00c9499c59afa1c1256bd246f20a2a35474cb16
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 25
+ocr:
+  engine: indra
+  version: 1
+  pages: [21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4566
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
