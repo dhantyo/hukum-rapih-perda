@@ -1,0 +1,25 @@
+id: perda-kab-temanggung_15_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-temanggung_15_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/334022/PERDA_kab__No_15_Tahun_2000_tentang_PEMBENTUKAN_KELURAHAN_KABUPATEN_TEMANGGUNG1_ocr.pdf
+sha256: ec0dcabb65ecafff677a9292ea1a3016466579db2e2e1bb3823929edba9ee94b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 480
+  known: 0.981
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

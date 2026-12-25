@@ -1,0 +1,19 @@
+id: perda-prov-jawa-timur_9_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-prov-jawa-timur_9_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/20464/PERDA.NOMOR_9_.TAHUN_2009_.TENTANG_RETRIBUSI_PEMAKAIAN_KEKAYAAN_DAERAH_PERDA_2_2005%5BC%5D_.pdf
+sha256: f2097c65a0169650d42ce22e014af7c60a30b3e65441b062e2465f5a6d9ad954
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 85
+quality:
+  words: 19816
+  known: 0.965
+  low_pages: []
+  blank_pages: [18]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 18: a picture and no text']
