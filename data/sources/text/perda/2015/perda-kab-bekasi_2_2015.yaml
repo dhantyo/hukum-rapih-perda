@@ -1,0 +1,20 @@
+id: perda-kab-bekasi_2_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-bekasi_2_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/53138/Perda%20Kabupaten%20Bekasi%20No.%202%20Tahun%202015.pdf
+sha256: d46663b140ecb0a11739605448f0c14ddbd1dbad0443511a8605c16d1b15b5cb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+quality:
+  words: 3615
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

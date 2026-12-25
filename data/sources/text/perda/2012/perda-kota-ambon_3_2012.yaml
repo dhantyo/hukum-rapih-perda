@@ -1,0 +1,20 @@
+id: perda-kota-ambon_3_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-ambon_3_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/23493/Perda%20Pajak%20HIBURAN.pdf
+sha256: 161de89767568ad3bdb539be16a3fec70317a6d47d9b869afa7f588976545c77
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 31
+quality:
+  words: 5426
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

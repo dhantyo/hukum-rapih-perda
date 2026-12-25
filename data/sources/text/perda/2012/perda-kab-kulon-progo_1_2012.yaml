@@ -1,0 +1,20 @@
+id: perda-kab-kulon-progo_1_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-kulon-progo_1_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/5405/Perda%20Kab.Kulon%20Progo%20No.1%20Tahun%202012%20ttg%20Rencana%20Tata%20Ruang%20Wilayah%20Kabupaten%20Kulon%20Progo%20Tahun%202012%20-%202032%20Penjelasan.pdf
+sha256: a2c58beab079a2ccb604e57fbf4dbcf186b2dca1dda396dde7d193b28e900ab5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+quality:
+  words: 1722
+  known: 0.963
+  low_pages: [3]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 3: under 70% of its words known']

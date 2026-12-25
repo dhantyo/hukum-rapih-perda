@@ -1,0 +1,26 @@
+id: perda-kab-tanah-bumbu_6_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-tanah-bumbu_6_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/423109/Perda%206%20Tanah%20Bumbu%202025.pdf
+sha256: f9379876b21e1a370cab6f7d1008b6f381d2d3888a8796dc52705609789ad095
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4349
+  known: 0.978
+  low_pages: []
+  doubtful_pages: [22]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

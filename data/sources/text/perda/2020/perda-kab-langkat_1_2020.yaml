@@ -1,0 +1,27 @@
+id: perda-kab-langkat_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-langkat_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/257250/perda-no-1-tahun-2020_OCR.pdf
+sha256: b98a0cc80c093b467dbf9e42122f6b8923043c907f0e67c89d9a7a52536f3ea5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 32
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6637
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

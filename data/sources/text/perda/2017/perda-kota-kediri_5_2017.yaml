@@ -1,0 +1,20 @@
+id: perda-kota-kediri_5_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-kediri_5_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/77454/5%20PERDA%202017%20ttg%20%20PERTANGGUNGJAWABAN%20APBD%202016.pdf
+sha256: a7e27eae8100f30ebc80f900880837cdfb384e8b23a9e4a12cedbc095400d317
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+quality:
+  words: 2023
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
