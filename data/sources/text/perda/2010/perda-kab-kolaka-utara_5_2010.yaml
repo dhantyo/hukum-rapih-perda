@@ -1,0 +1,26 @@
+id: perda-kab-kolaka-utara_5_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-kolaka-utara_5_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/4582/Perda%20Kolaka%20Utara%20No.05%20Tahun%202010.pdf
+sha256: 5ceb9e4dea8440db81dc737dc1151ac91ef3077150e93e9d3d0d3a7a750e7d17
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1929
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

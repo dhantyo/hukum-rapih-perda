@@ -1,0 +1,26 @@
+id: perda-kota-prabumulih_9_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-prabumulih_9_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/235856/Perda-No.-9-Tahun-2016-tentang-APBD-TA-2017%20s.pdf
+sha256: c1cd8460c06895499e825966a0f04f774c123268b89cb9563d370f77a7578e00
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1342
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

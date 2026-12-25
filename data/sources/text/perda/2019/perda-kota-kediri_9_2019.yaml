@@ -1,0 +1,20 @@
+id: perda-kota-kediri_9_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-kediri_9_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/114912/9%20PERDA%202019%20TENTANG%20Pertanggungjawaban%20Pelaksanaan%20APBD%20TA%202018.pdf
+sha256: 21a998ed428faec827a82b9094e7e1eac89ff1fd1dd940195a88dc7617037607
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+quality:
+  words: 2209
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

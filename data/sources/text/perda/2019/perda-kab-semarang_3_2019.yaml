@@ -1,0 +1,26 @@
+id: perda-kab-semarang_3_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-semarang_3_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/205678/Perda_3_2019.pdf
+sha256: acdff7650fbbdcc677f933bc2717c3ff9f0460b8ee6f32137a2897d8c7c8e2d9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2112
+  known: 0.995
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
