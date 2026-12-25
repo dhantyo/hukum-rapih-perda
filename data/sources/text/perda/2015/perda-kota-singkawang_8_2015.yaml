@@ -1,0 +1,20 @@
+id: perda-kota-singkawang_8_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-singkawang_8_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/24318/PERDA_2015_8.pdf
+sha256: 1a7b6257cb656c9fb2b4ca591f9b9ab8748bf9ccbc474b8389a32cd99440204d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+quality:
+  words: 1838
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
