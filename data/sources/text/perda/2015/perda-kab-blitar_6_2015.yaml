@@ -1,0 +1,20 @@
+id: perda-kab-blitar_6_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-blitar_6_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/10050/Perda%20No%206%20ttg%20SOTK%20SETWAN.pdf
+sha256: 2588b699891ba82c91b6646f0c1546157cabe28ea155c2021cd25d8e0e1ee747
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+quality:
+  words: 796
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

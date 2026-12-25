@@ -1,0 +1,26 @@
+id: perda-kab-pasaman_3_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-pasaman_3_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/256335/perda%20no.%203%20tahun%202018.pdf
+sha256: 5937d43919730709700d2e02684f41ec10f7dbd8615c6f61dc3e6666cd5bddb0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1235
+  known: 0.976
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

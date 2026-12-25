@@ -1,0 +1,20 @@
+id: perda-kab-pamekasan_1_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-pamekasan_1_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/45683/PERDA%20NOMOR%201%20TAHUN%202017.pdf
+sha256: f92a04669ce6eb9736b54f6243d5e68a4bfafce77c5b22b4e07625b25faf8698
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+quality:
+  words: 2897
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

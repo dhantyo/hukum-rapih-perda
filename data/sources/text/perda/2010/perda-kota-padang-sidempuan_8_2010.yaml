@@ -1,0 +1,26 @@
+id: perda-kota-padang-sidempuan_8_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-padang-sidempuan_8_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/245885/Perda%208_2010_Penyertaan%20Modal%20Daerah%20Pada%20Badan%20Usaha%20Milik%20Daerah_ok.pdf
+sha256: ff5e1eca4e32cee7acda1ad7960b1363a762d3beb0669b7759bdd3597b4d8738
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1393
+  known: 0.944
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

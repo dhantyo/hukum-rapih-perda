@@ -1,0 +1,13 @@
+id: perda-kota-balikpapan_7_2014_2
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-balikpapan_7_2014_2.xls
+bpk_url: https://peraturan.bpk.go.id/Download/67386/STRUKTUR%20ORGANISASI%20RSUD.xls
+sha256: c844007e20dc7ac728c713af0c002142c606aec5165861d7f55311d92fd3f0c9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 0
+verdict: failed
+problems: ['RuntimeError: pymupdf.FileDataError: Failed to open file ''/tmp/tmpp288ajs8/perda-kota-balikpapan_7_2014_2.pdf''
+    as type pdf.']

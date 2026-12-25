@@ -1,0 +1,26 @@
+id: perda-kota-palembang_3_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-palembang_3_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/263543/Perda%20Kota%20Palembang%20No%203%20Tahun%202014.pdf
+sha256: 9042fe0495099cf0a9d15f41dedcc6a1b068120316a48b72fb6f058ccfc51df1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 671
+  known: 0.984
+  low_pages: []
+  doubtful_pages: [4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

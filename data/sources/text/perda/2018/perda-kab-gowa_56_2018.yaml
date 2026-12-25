@@ -1,0 +1,26 @@
+id: perda-kab-gowa_56_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-gowa_56_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/265234/Perbup.-Gowa-No.-56-tahun-2018-tentang-Mekanisme-Pendanaan-Tanggap-Darurat-Bencana-Yang-Bersumber-dari-Belanja-Tidak-terduga.pdf
+sha256: d7b6f20ff0c346cf8697f06377378f4999e682736fe0d400ae8f6fe466ad70df
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2759
+  known: 0.97
+  low_pages: []
+  doubtful_pages: [8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

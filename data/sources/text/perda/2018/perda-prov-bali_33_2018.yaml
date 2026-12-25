@@ -1,0 +1,22 @@
+id: perda-prov-bali_33_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-bali_33_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/299574/2018%20perbub.pdf
+sha256: 5d52a179e0a71dbe347ad096a898fba52a83a54943376ae93605cc8a44e3503a
+bpk_sha256: 7952a2caddefc0984c65f078495c04723c9810a6919da8218114694237797e37
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 46
+quality:
+  words: 5809
+  known: 0.964
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
