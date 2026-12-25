@@ -1,0 +1,20 @@
+id: perda-kota-banjar_19_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kota-banjar_19_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/286036/Lemda%20No.19-2004%20(Tarif%20Kesehatan%20Swasta-Dinas%20Kesehatan).pdf
+sha256: 25a490edb9ff6454fb82e752b1951b58926059b2fa835619436f08a63fe0c745
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 25
+quality:
+  words: 3785
+  known: 0.975
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

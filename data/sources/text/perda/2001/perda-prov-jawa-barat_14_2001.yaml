@@ -1,0 +1,20 @@
+id: perda-prov-jawa-barat_14_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-prov-jawa-barat_14_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/213934/Perda%20No.14%20Tahun%202001.pdf
+sha256: 78a19e211a2817ae43256fd57f9cb760c85ca4e1ac429038f0db2a45311778c9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 2
+quality:
+  words: 337
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
