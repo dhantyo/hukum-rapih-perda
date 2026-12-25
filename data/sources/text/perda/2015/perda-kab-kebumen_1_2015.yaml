@@ -1,0 +1,19 @@
+id: perda-kab-kebumen_1_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-kebumen_1_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/519/Salinan%20Perda%20No%201%20Th%202015.pdf
+sha256: e978b36003c962669e9e7ccc9fd5cde95a02ca912fa3678d1425099628814ca1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+quality:
+  words: 3741
+  known: 0.997
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
