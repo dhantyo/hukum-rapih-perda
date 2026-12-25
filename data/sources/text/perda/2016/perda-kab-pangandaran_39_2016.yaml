@@ -1,0 +1,26 @@
+id: perda-kab-pangandaran_39_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-pangandaran_39_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/233917/jDMAb2fb2ROSyT7L53LIZvU8K%20wis.pdf
+sha256: 65b374f46261313c5189dd6ba438bcf5606b8143dfdfe1cc30aaf4dfb24f752a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6099
+  known: 0.938
+  low_pages: []
+  doubtful_pages: [14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,22 @@
+id: perda-kab-ogan-komering-ulu_5_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-ogan-komering-ulu_5_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/15976/PERDA-NO.-5-TAHUN-2013-TTG-PENGELOLAAN-LIMBAH-B3-TH-2013.pdf
+sha256: d63912338db5e5ec21f3d1fd476d7fda4f13c9e8460bf8ff0d02bfaad5bc020b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 60
+quality:
+  words: 7989
+  known: 0.95
+  low_pages: [38, 40, 41, 42, 43, 44, 45]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 38: under 70% of its words known', 'page 40: under 70% of its words known', 'page 41:
+    under 70% of its words known', 'page 42: under 70% of its words known', 'page 43: under 70% of its
+    words known', 'page 44: under 70% of its words known', 'page 45: under 70% of its words known']
