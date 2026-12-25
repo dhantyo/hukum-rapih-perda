@@ -1,0 +1,26 @@
+id: perda-kota-banjarmasin_2_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-banjarmasin_2_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/281538/PERDA%20NOMOR%202%20TAHUN%202022%20edit.pdf
+sha256: 6d003ff3b99a8bb607c8e5f25cec10e62e6cb996d2a17562b5953de4fa4cd86c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2091
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
