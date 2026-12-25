@@ -1,0 +1,20 @@
+id: perda-kab-tanah-bumbu_1_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-tanah-bumbu_1_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/2950/Perda%20No%201-2013%20-%20PERDA_PBB_.pdf
+sha256: 981a0cd37d4ba9abc7cfb1be1acd5c55c3d01473f03af5ee3b697f1a0f58c024
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 22
+quality:
+  words: 5280
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
