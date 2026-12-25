@@ -1,0 +1,26 @@
+id: perda-kab-lombok-timur_4_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-lombok-timur_4_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/304190/PERDA%204%20TTG%20PERUBAHAN%20ATAS%20PERATURAN%20DAERAH%20NOMOR%203%20TAHUN%202015.pdf
+sha256: 804dc957c6b9ff6fbe8b0b47185fcafbf7dfab9b07af561963a1957974fdc109
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2251
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
