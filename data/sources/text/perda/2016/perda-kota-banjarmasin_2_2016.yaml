@@ -1,0 +1,26 @@
+id: perda-kota-banjarmasin_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-banjarmasin_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/841/PERDA%20NO%202%202016%20-%20Retribusi%20Pelayanan%20Parkir%20Di%20Tepi%20Jalan%20Umum%20dan%20Tempat%20Khusus%20Parkir.pdf
+sha256: 715f9c4490fbf8a438d9e2c51ff3a080a64ae4b9af80546dd12db5a235ada28b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 888
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

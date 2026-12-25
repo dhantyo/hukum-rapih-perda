@@ -1,0 +1,26 @@
+id: perda-kab-pamekasan_17_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-pamekasan_17_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/49983/PERDA%20NOMOR%2017%20TAHUN%202012-PERTANGGUNGJAWABAN%20PELAKSANAAN%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TA.%202011.pdf
+sha256: 4f4863ec0898bfd8ba6ef69797a394412c5e5aa99f638922b26186128c5f73ec
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1630
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

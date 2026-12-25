@@ -1,0 +1,20 @@
+id: perda-kab-buru_6_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-buru_6_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/365784/PERBUP%20NO.%206%20TAHUN%202023.pdf
+sha256: 799785ea61daae1870b5bb0261d917e6e92ac80d1ef75fce3ff24851e4d3db2f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+quality:
+  words: 2039
+  known: 0.954
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-kupang_7_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-kupang_7_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/137988/Perda%20No%207%20Tahun%202019.pdf
+sha256: 28aecf94bb1413b70b8ceb70e654dd4749680e557348ee081f764e534d8b1591
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1405
+  known: 0.964
+  low_pages: []
+  doubtful_pages: [7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

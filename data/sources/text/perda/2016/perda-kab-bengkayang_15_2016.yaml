@@ -1,0 +1,26 @@
+id: perda-kab-bengkayang_15_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-bengkayang_15_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/280151/perda%2015%202016-Penetapan%20Tarif%20Pemakaian%20Air%20Minum%20pada%20PDAM%20Kab%20Bengkayang%20ocr.pdf
+sha256: 905beab2657b09a38b2d1ee739eaca1d8e77eb65d5992b0cfe77bbbc45d8b5fa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4003
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

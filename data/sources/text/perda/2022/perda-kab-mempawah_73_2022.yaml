@@ -1,0 +1,26 @@
+id: perda-kab-mempawah_73_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-mempawah_73_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/394242/2022perbup73.pdf
+sha256: bdfd5bc1d54e8b8424840687d6aac481a538e5c004403f8590a876c82773d855
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2433
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

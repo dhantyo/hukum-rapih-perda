@@ -1,0 +1,22 @@
+id: perda-kab-pemalang_5_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-pemalang_5_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/296915/PERDA%20NO%205%20TAHUN%202013.pdf
+sha256: bc7cfbcbd4d0621ce7dc7bd95d1e853f081e2c8b062b0b4cf77e754d700cc67b
+bpk_sha256: 17378ddd31730a51339ac18b837c9a84d5ef750ab7e3c1573d618e76140d1082
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 25
+quality:
+  words: 5010
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

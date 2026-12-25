@@ -1,0 +1,27 @@
+id: perda-kota-gorontalo_7_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-gorontalo_7_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/158526/Perda%20No.%207%20th%202020%20ttg%20Retribusi%20perzinan%20tertentu.pdf
+sha256: 309312f03e3001d8e85a907a3c7fc68b0a395a5d767daae0ec346c1fcc089f03
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 35
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5476
+  known: 0.986
+  low_pages: []
+  doubtful_pages: [19]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

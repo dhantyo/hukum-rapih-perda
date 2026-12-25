@@ -1,0 +1,26 @@
+id: perda-kab-kutai-kertanegara_7_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-kutai-kertanegara_7_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/246957/PERDA%20NO%20%207%20%20TAHUN%202020%20TENTANG%20PERUBAHAN%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TAHUN%20ANGGGARAN%202020.pdf
+sha256: 4de2c2a86706289d6b76f9905c270fd68b4f3257ba905a8807c1b94fa99429c9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1353
+  known: 0.982
+  low_pages: []
+  doubtful_pages: [8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

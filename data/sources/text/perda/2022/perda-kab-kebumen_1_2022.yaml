@@ -1,0 +1,20 @@
+id: perda-kab-kebumen_1_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-kebumen_1_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/213482/Perlindungan%20dan%20Pemberdayaan%20Petani.pdf
+sha256: 4f4032354e79a6001dd2b987fdb1f17119b6eb599bdcfa02ddcac90eb68c90ad
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 52
+quality:
+  words: 7543
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

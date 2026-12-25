@@ -1,0 +1,20 @@
+id: perda-kab-konawe-utara_6_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-konawe-utara_6_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/2871/Perda%20Konawe%20Utara%20No.%206%20Tahun%202014.pdf
+sha256: 04af96fce00e23b56dbdd6e7c9124b5b00d0b03091865e3a08288fb85ee252d7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+quality:
+  words: 1645
+  known: 0.959
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [11]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 11: a picture and no text']
