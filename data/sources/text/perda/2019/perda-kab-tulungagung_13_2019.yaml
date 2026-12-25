@@ -1,0 +1,26 @@
+id: perda-kab-tulungagung_13_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-tulungagung_13_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/158359/PERDA%20NOMOR%2013%20TAHUN%202019%20TENTANG%20PENGARUSTAMAAN%20GENDER%20DALAM%20PEMBANGUNAN%20DAERAH.pdf
+sha256: b3f2fae200d331d212c9bbf134bda941b15724050f904be6fe1c9f8d09fd9a02
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3682
+  known: 0.986
+  low_pages: []
+  doubtful_pages: [13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

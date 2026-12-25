@@ -1,0 +1,26 @@
+id: perda-kab-semarang_20_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-semarang_20_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/354318/Perda%20Kab.%20Semarang%202016%20No%2020_ocr.pdf
+sha256: 4718713fb888eff04da69e682f047b2b7af497d11753bca1c23b382a331dc6ad
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2359
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
