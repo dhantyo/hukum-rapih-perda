@@ -1,0 +1,26 @@
+id: perda-kota-manado_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-manado_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/52727/Perda%20Nomor%202%20Tahun%202016,%20Pmbtkn%20dan%20Susunan%20Perangkat%20Daerah%20Kota%20Manado.pdf
+sha256: 9a3f97c94d26d3b0542ea17883806880d444a1145fd89ccbe9e25ae7fd12fae2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2315
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

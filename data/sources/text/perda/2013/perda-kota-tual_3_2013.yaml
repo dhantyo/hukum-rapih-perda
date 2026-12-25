@@ -1,0 +1,20 @@
+id: perda-kota-tual_3_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kota-tual_3_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/22034/PERDA%20KOTA%20TUAL%20NO%2003%20THN%202013_RENCANA%20TATA%20RUANG%20WILAYAH.pdf
+sha256: d34478ab947dd38c5920d67d1450526dc3eb6f8aa6ba872455ffc7635d99e5fd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 74
+quality:
+  words: 22614
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

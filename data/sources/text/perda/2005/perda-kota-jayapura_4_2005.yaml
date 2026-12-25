@@ -1,0 +1,20 @@
+id: perda-kota-jayapura_4_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kota-jayapura_4_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/81090/PERDA%204%20TAHUN%202005%20TTG%20PAJAK%20PARKIR.pdf
+sha256: 7479450194c3cb72c4a3606299b9c7ac2ebb089cd8031a6a2ee5ab19f3e6f2c9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+quality:
+  words: 3318
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

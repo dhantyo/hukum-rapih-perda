@@ -1,0 +1,26 @@
+id: perda-kab-musi-rawas_8_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-musi-rawas_8_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/7643/Perda-Kab.-Musi-Rawas-Nomor-8-Tahun-2012-Tentang-Retribusi-Tempat-Rekreasi-dan-Olahraga.pdf
+sha256: 4c0e0583fbde0207baaa89ad4c49fa3b38cb732b8a61015f1bd164177bea83ab
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2611
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

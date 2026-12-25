@@ -1,0 +1,26 @@
+id: perda-kota-tarakan_4_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-tarakan_4_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/44154/KOTA_TARAKAN_4_2017_TTG%20PERTANGGUNGJAWABAN%20PELAKSANAAN%20ANGGARAN%20PENDAPATAN%20%26%20BELANJA%20DAERAH%20TA%202016.pdf
+sha256: 0f2d006709932caae08ec3cfb9a4c4336802b9eaa32ef3c686a6d44eb7a558bf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1173
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kota-singkawang_2_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kota-singkawang_2_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/418273/Kota%20Singkawang_NO%202%20TH%202026.pdf
+sha256: 203bb3c9a51617570848a5805dadb387aa34c5d7b970dc0ef6c69b165391a23c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2563
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

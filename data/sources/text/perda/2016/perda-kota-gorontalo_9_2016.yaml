@@ -1,0 +1,26 @@
+id: perda-kota-gorontalo_9_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-gorontalo_9_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/766/PERDA%20NOMOR%20%209%20TAHUN%202016%20TENTANG%20PENGELOLAAN%20AIR%20LIMBAH.pdf
+sha256: 47b5255085fcf34beca3dda5a1f9102da03acd28c45a33ac8222063327fc15ec
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 25
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4081
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

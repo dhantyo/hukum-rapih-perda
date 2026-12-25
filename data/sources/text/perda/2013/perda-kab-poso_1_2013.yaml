@@ -1,0 +1,26 @@
+id: perda-kab-poso_1_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-poso_1_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/258917/(277)%20Perda%20Poso%20No.%201%20tahun%202013.pdf
+sha256: 8b1c152614929d4e504bb594f42eb04f301e3159767c0865899db9ca09a46fa9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1474
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

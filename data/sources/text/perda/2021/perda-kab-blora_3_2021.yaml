@@ -1,0 +1,20 @@
+id: perda-kab-blora_3_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-blora_3_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/169414/PERDA-3-2021-CABUT-3-2008-PEMBAGIAN-URUSAN-PEMDA.pdf
+sha256: 095fdf51d92932ff937062d30cbdffce86b219a7209544c849d543a559570b67
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+quality:
+  words: 375
+  known: 0.915
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

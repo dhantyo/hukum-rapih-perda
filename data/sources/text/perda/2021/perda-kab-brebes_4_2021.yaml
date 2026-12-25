@@ -1,0 +1,29 @@
+id: perda-kab-brebes_4_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-brebes_4_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/171254/Perda_Brebes%20No%204.pdf
+sha256: 8e142e80c82137fa648d240abb7aabf251ad353d0edeff467a45d78f0d5b8e20
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 82
+quality:
+  words: 10123
+  known: 0.834
+  low_pages: [22, 23, 24, 27, 28, 30, 31, 32, 33, 35, 41, 42, 45, 48, 52, 55, 59, 63, 64, 65, 66, 67]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [83% of the words are known, 'page 22: under 70% of its words known', 'page 23: under 70% of
+    its words known', 'page 24: under 70% of its words known', 'page 27: under 70% of its words known',
+  'page 28: under 70% of its words known', 'page 30: under 70% of its words known', 'page 31: under 70%
+    of its words known', 'page 32: under 70% of its words known', 'page 33: under 70% of its words known',
+  'page 35: under 70% of its words known', 'page 41: under 70% of its words known', 'page 42: under 70%
+    of its words known', 'page 45: under 70% of its words known', 'page 48: under 70% of its words known',
+  'page 52: under 70% of its words known', 'page 55: under 70% of its words known', 'page 59: under 70%
+    of its words known', 'page 63: under 70% of its words known', 'page 64: under 70% of its words known',
+  'page 65: under 70% of its words known', 'page 66: under 70% of its words known', 'page 67: under 70%
+    of its words known']

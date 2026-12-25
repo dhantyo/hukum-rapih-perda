@@ -1,0 +1,26 @@
+id: perda-kab-mojokerto_5_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-mojokerto_5_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/140961/Perda%20No%205%202019%20ttg%20Pertanggungjawaban%20APBD%202018.pdf
+sha256: 45b1ddef2e519a692631998c56ec464fe9ad5633d1b4c601f0a428b4bd8e4b5f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1873
+  known: 0.975
+  low_pages: []
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

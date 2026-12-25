@@ -1,0 +1,26 @@
+id: perda-kab-sarolangun_5_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-sarolangun_5_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/409286/Perda%20Nomor%205%20Tahun%202025.pdf
+sha256: 5c93a17aad8572598a9a689f7cb107a95beb8edd672dea2209445da20810bff4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2259
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
