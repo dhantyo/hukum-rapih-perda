@@ -1,0 +1,20 @@
+id: perda-kota-banjar_11_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-banjar_11_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/52778/LEMDA%20NOMOR%2011%20TAHUN%202016%20TTG%20PENYELENGGARAAN%20PELAYANAN%20TERPADU%20SATU%20PINTU%20PTSP%202016.pdf
+sha256: f758f0aa304c7810de90497ff5faad88030358bd91b3f01f38082b67345cdf63
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 37
+quality:
+  words: 3748
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

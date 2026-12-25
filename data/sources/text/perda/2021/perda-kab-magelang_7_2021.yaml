@@ -1,0 +1,26 @@
+id: perda-kab-magelang_7_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-magelang_7_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/219506/Perda%207%202021.pdf
+sha256: 48c08d0750f19d9e5460a6dfab062f3c1979242b6cc95000272f5ce3599fdc9e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 484
+ocr:
+  engine: indra
+  version: 1
+  pages: [3, 484]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 90621
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

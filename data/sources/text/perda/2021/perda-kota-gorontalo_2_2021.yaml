@@ -1,0 +1,27 @@
+id: perda-kota-gorontalo_2_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-gorontalo_2_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/331965/PERDA%20NOMOR%202%20TAHUN%202021%20TTG%20TUNTUTAN%20GANTI%20KERUGIAN%20DAERAH%20TERHADAP%20PEGAWAI%20NEGERI%20BUKAN%20BENDAHARA%20ATAU%20PEJABAT%20LAIN.pdf
+sha256: a497637def06d1255c81481b32956dabe7873782140ea305c402db762f01f506
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 40
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6331
+  known: 0.976
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-lampung-timur_08_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kab-lampung-timur_08_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/84872/Perda%20No%208%20Tahun%202004.pdf
+sha256: 7e11a28a5d5248096ef9827f3e451ab94430c28e45436d41ee2e1115c9f72ca7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2533
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

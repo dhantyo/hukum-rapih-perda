@@ -1,0 +1,26 @@
+id: perda-kab-buton_7_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-buton_7_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/2760/Perda%20Buton%20No.07%20Tahun%202010.pdf
+sha256: 7c5f379cb47093afa349aa179bc91a82cb84ac61858235ebe6a3ff0ed34526a2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3707
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

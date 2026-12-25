@@ -1,0 +1,26 @@
+id: perda-kab-tapanuli-selatan_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-tapanuli-selatan_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/367621/PERDA%20NO.%201%20TAHUN%202023.pdf
+sha256: b9f861e11af061657affd11c10426e173e15360d285a8c1fde4a46ccd092be89
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1534
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [2]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 2: a picture and no text']

@@ -1,0 +1,20 @@
+id: perda-kab-tasikmalaya_9_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-tasikmalaya_9_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/88356/Perda%20Nomor%209%20Tahun%202017.pdf
+sha256: 7bd515834e493ecb6e48997c08689e48d1041127c5f024dd2c62acc3bd71f415
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 53
+quality:
+  words: 11650
+  known: 0.972
+  low_pages: [32]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 32: under 70% of its words known']

@@ -1,0 +1,26 @@
+id: perda-kab-sorong_6_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-sorong_6_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/114567/Perda%20Tahun%202014%20Nomor%2006.pdf
+sha256: 25ed60bffe6bbd97d6ce3116adee0eb52fb238e7c2c83055f51da1c9d8e31877
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2318
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

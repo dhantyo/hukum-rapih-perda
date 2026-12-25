@@ -1,0 +1,26 @@
+id: perda-prov-gorontalo_7_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-prov-gorontalo_7_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/98132/PERDA%20Gorontalo%20No%207%20th%202013%20ttg%20Pembentukan%20%26%20SOTK%20RSUD%20Provinsi%20Gorontalo.pdf
+sha256: 00cc58aa5f6bb9b49117bff2530227c581924562e7185223beff84a1086fe655
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2409
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

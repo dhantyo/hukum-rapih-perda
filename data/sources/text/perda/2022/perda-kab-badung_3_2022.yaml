@@ -1,0 +1,26 @@
+id: perda-kab-badung_3_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-badung_3_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/262283/Perda__No__3_Tahun__2022.pdf
+sha256: ba184b022e44c587230906a87418e1a7783c3b5118992513fadfd24dbfb9cded
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4110
+  known: 0.896
+  low_pages: []
+  doubtful_pages: [2, 3, 4, 5, 9, 11, 12, 13, 19, 20]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [90% of the words are known]

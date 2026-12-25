@@ -1,0 +1,20 @@
+id: perda-prov-bangka-belitung_3_2020_7
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-bangka-belitung_3_2020_7.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/148802/Perda%20Prov%20Babel%203-2020%20-%20Lampiran%20II.pdf
+sha256: 7aed768492d03301da549009a6f505ce93cd5448fde90d8c3b19e54d656be4a3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+quality:
+  words: 5647
+  known: 0.877
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: [10, 11, 12]
+  languages: {}
+verdict: poor
+problems: [88% of the words are known]

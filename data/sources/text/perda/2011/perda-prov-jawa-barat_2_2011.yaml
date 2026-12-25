@@ -1,0 +1,20 @@
+id: perda-prov-jawa-barat_2_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-prov-jawa-barat_2_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/207081/Perda%20No.2%20Tahun%202011.pdf
+sha256: 1365270fc221d4fb1a90eb1b4262022e80f73559c2532a709ea700d78e0369ce
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+quality:
+  words: 2361
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

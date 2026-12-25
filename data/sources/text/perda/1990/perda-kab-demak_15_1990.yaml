@@ -1,0 +1,26 @@
+id: perda-kab-demak_15_1990
+jenis: perda
+tahun: '1990'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1990/perda-kab-demak_15_1990.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/353127/Perda%20Kab.%20Demak%20Tahun%201990%20No%2015_ocr.pdf
+sha256: 49ac05efe3c3fd5da6fdf9b498c8d40cdc0d3eecc8ee617459f4202a3126a9e8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 941
+  known: 0.838
+  low_pages: []
+  doubtful_pages: [1, 2, 3, 4, 5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [84% of the words are known]

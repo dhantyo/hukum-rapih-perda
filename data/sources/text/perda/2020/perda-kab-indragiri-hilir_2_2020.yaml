@@ -1,0 +1,27 @@
+id: perda-kab-indragiri-hilir_2_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-indragiri-hilir_2_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/228920/Perda_02_Tahun_2020.pdf
+sha256: 2540fa514ea1fb02860951fa6433824c286d939a1da97ef2987352b4fd402244
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 46
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 11092
+  known: 0.995
+  low_pages: []
+  doubtful_pages: [38]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
