@@ -1,0 +1,20 @@
+id: perda-kota-pontianak_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-pontianak_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/200792/Perda%20Kota%20Pontianak%201%20tahun%202021.pdf
+sha256: e1147c1d5676e0fe453c7c60d30cf134500c9562c6a16a0d6f049a23168c1cef
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+quality:
+  words: 2092
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

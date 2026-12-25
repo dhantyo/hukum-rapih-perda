@@ -1,0 +1,26 @@
+id: perda-kab-gowa_11_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-gowa_11_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/33978/PERDA-NOMOR-11-TAHUN-2013-TTG-PERUBAHAN-ATAS-PERDA-NOMOR-15-TAHUN-2011-TTG-RETRIBUSI-PEMAKAIAN-KEKAYAAN-NEGARA.pdf
+sha256: cf2e7e9c4f8beb75bb1e71e298371c4279708721a0cf8b6327d7b987ef6954a6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1126
+  known: 0.95
+  low_pages: []
+  doubtful_pages: [8]
+  blank_pages: [1]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1: a picture and no text']

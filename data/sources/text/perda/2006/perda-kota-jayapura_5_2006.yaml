@@ -1,0 +1,20 @@
+id: perda-kota-jayapura_5_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kota-jayapura_5_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/81104/PERDA%205%20TAHUN%202006%20%20TTG%20IZIN%20USAH%20ANGK.%20LAUT.pdf
+sha256: 33d2ab4790f0920911e13d7347db9d34f6b01c9fe91b196088f5ad29e4e2335d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+quality:
+  words: 3709
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

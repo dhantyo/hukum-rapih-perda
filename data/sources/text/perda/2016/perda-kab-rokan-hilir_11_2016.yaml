@@ -1,0 +1,26 @@
+id: perda-kab-rokan-hilir_11_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-rokan-hilir_11_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/227573/Perda%20No.%2011%20Tahun%202016.pdf
+sha256: 15e8e48c7dc1d2e1a4940af77825a1aec54713acab03e2ea595f8302f0201d40
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1944
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

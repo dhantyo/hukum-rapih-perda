@@ -1,0 +1,20 @@
+id: perda-kota-kediri_2_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-kediri_2_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/24990/Perda%20Nomor%2002%20Tahun%202011%20ttg%20Penyertaan%20Modal%20pd%20PT.%20Bank%20JATIM.pdf
+sha256: ce75bc880e56294475bd09f302bc324c78bef57d922738d0c5d472714b408e78
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+quality:
+  words: 1050
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

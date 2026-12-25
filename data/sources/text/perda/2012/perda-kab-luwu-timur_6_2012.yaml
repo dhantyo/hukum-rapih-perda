@@ -1,0 +1,28 @@
+id: perda-kab-luwu-timur_6_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-luwu-timur_6_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/14887/perda-no-6-2012.pdf
+sha256: 23d893088a5ef113465204e64992b28d18e161405516791f1e412caf1fa256ab
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1245
+  known: 0.973
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [2, 4, 6, 8, 12, 14]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 2: a picture and no text', 'page 4: a picture and no text', 'page 6: a picture and no
+    text', 'page 8: a picture and no text', 'page 12: a picture and no text', 'page 14: a picture and
+    no text']

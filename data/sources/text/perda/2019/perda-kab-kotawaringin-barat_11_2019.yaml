@@ -1,0 +1,26 @@
+id: perda-kab-kotawaringin-barat_11_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-kotawaringin-barat_11_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/116657/PERDA%20KOBAR%20NO%2011%20THN%202019%20TTG%20PENYELENGGARAAN%20CADANGAN%20PANGAN.pdf
+sha256: 0eda5f5323ec4b4ff670f250e9690edaa2b330fef11d17e64ad2d0c4eb9b60c7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3276
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-cimahi_4_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-cimahi_4_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/80403/LD%20PERDA%20NO.%204%20TAHUN%202017%20TENTANG%20PERUBAHAN%20PERHUBUNGAN.pdf
+sha256: 95f7189fb8326fc55dbb516f3115e0a2d39e6bc29bff833b3e27d3de206a4e6c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+quality:
+  words: 3883
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
