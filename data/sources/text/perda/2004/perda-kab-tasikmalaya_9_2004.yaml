@@ -1,0 +1,26 @@
+id: perda-kab-tasikmalaya_9_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kab-tasikmalaya_9_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/317683/PERDA%20NONOR%209%20TAHUN%202004.pdf
+sha256: 85368c69223f40e8b6ef717e51862ea360f6391e8c441202c07ae8e6d47e90bc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2286
+  known: 0.976
+  low_pages: [10]
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 10: under 70% of its words known']
