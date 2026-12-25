@@ -1,0 +1,20 @@
+id: perda-kota-ternate_06_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kota-ternate_06_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/24479/Perda%20No.%206%20Thn%202009%20-%20IUI%20%26%20TDI.pdf
+sha256: 2180b78bbed4e84524c996a05a8273ed6ceefc25ccf93574150fc33ddf22570f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+quality:
+  words: 3330
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [9]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 9: a picture and no text']
