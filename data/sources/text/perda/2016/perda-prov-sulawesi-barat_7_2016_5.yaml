@@ -1,0 +1,20 @@
+id: perda-prov-sulawesi-barat_7_2016_5
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-prov-sulawesi-barat_7_2016_5.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/30648/LAMPIRAN%20V.pdf
+sha256: b9f9a412aedc3b668df466d2cc53af1c5202685e78aa2ac6b2333467a48a6171
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 2
+quality:
+  words: 192
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
