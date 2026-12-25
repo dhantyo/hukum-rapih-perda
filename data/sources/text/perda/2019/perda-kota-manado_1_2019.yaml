@@ -1,0 +1,26 @@
+id: perda-kota-manado_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-manado_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/118748/1.Perubahan%20atas%20PERDA%20mdo%20Nomor%202%20tahun%202016%20ttg%20pembentukan%20dan%20susunan%20perangkat%20daerah_2.pdf
+sha256: a95bbc46089d81311160281afbf44595fef6debd65310def05126021667adfbf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1160
+  known: 0.989
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
