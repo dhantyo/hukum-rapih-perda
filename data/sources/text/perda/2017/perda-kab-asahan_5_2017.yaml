@@ -1,0 +1,26 @@
+id: perda-kab-asahan_5_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-asahan_5_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/249238/PERDA%20ASAHAN%20NO.5%20TAHUN%202017.pdf
+sha256: 34997d64f83645d92a943d58ee1a08ec99ad90e24831fd670344ae54d58d9f6c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1361
+  known: 0.905
+  low_pages: []
+  doubtful_pages: [1, 7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

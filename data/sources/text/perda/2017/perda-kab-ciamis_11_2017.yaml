@@ -1,0 +1,20 @@
+id: perda-kab-ciamis_11_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-ciamis_11_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/125800/11-Tahun-2017-Perangkat-Desa_30-Januari-2018-comp.pdf
+sha256: 11ae25ba26c76f3d372d0fd36d51dcdb992068bac17848ac0fe01975dbc31555
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 23
+quality:
+  words: 4640
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

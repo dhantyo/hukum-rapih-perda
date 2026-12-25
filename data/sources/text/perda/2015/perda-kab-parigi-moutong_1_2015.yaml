@@ -1,0 +1,20 @@
+id: perda-kab-parigi-moutong_1_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-parigi-moutong_1_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/102798/PERDA%20DESA%20PARIMO%20FIX.pdf
+sha256: 05b0e87fec76ee023cd8a2e1d32086feae2fa3b75c91dec23fb821809e55aa17
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 41
+quality:
+  words: 12038
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

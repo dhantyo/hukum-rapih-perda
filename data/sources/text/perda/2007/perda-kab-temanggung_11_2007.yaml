@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_11_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-temanggung_11_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/334131/PERDA_kab__No_11_Tahun_2007_tentang_ANGGARAN_DAN_BELANJA_DAERAH_TAHUN_ANGGARAN_2007_ocr.pdf
+sha256: 327a305b9a0867cf2f88acd1c62c5de3214705869af6deb986c410556a2d6220
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1578
+  known: 0.965
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

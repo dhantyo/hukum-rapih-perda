@@ -1,0 +1,20 @@
+id: perda-kota-pekalongan_5_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-pekalongan_5_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/99134/LD%20Perda%205_2019%20ttg%20Perubahan%20Perda%20TIBUM.pdf
+sha256: e16cb16e9dd1c97f467f253c6335919e82a956e0d88110a3f1a036cc1a28e309
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 1687
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [7]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 7: a picture and no text']

@@ -1,0 +1,26 @@
+id: perda-kota-bitung_2_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kota-bitung_2_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/410114/Perda%20No.%202%20Tahun%202025.pdf
+sha256: 5395322210d02d4ba5ca6999b17b39f3e6ccb493280d4f99d746d59135ddab86
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1277
+  known: 0.984
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

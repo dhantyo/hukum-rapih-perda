@@ -1,0 +1,26 @@
+id: perda-kab-bengkulu-tengah_3_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-bengkulu-tengah_3_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/268504/2018-3%20Perda.pdf
+sha256: 5002f2c75b45e95458b28ce1b9d8e0dca99782757df75e54009c48324cac166a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 898
+  known: 0.949
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

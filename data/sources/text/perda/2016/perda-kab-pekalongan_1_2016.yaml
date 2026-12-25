@@ -1,0 +1,20 @@
+id: perda-kab-pekalongan_1_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-pekalongan_1_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/199664/16pdpekalongankab001.pdf
+sha256: f47a469242d7049ff1f8988b1c0895247650bc6540380dec3714f77201769e09
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 54
+quality:
+  words: 10127
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
