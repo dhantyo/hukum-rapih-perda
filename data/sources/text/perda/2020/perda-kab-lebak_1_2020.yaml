@@ -1,0 +1,20 @@
+id: perda-kab-lebak_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-lebak_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/159328/PERDA%20NOMOR%201%20TAHUN%202020.pdf
+sha256: 01a7688d8201d3daa217dded7689d4a1340bb9313de5b13be9e556f2d3e4aee9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 1368
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

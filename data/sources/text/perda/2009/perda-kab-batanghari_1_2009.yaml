@@ -1,0 +1,26 @@
+id: perda-kab-batanghari_1_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-batanghari_1_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/109695/PERDA%20NOMOR%201%20TAHUN%202009.pdf
+sha256: 9f3959be169c2fe94a12f5aa209c5014e749f42a5f688834e6ad97b1a5e07550
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1479
+  known: 0.969
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

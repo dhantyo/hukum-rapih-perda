@@ -1,0 +1,26 @@
+id: perda-kab-kotawaringin-timur_7_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-kotawaringin-timur_7_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/367396/Perda%20Kotawaringin%20Timur%20No.%207%20Tahun%202023.pdf
+sha256: fbad9b24478c31bbb14e83e99a0af1ed3e9fea3c40e1214613d5b92ee803417b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1374
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 1374]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 295922
+  known: 0.983
+  low_pages: []
+  doubtful_pages: [1]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
