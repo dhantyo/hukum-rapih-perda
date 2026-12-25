@@ -1,0 +1,26 @@
+id: perda-kab-natuna_2_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-natuna_2_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/394909/Perda%20No.%202%20Tahun%202025%20Tentang%20Pencabutan%20Perda%20kab.%20Natuna%20No.%2011%20Tahun%202002.pdf
+sha256: 992ddbf12f90c9e0608617a888cc7c50d6498d9ccd6c7b8a5dc575b6327a9bef
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 599
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

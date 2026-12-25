@@ -1,0 +1,20 @@
+id: perda-kota-kediri_4_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-kediri_4_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/212614/PERDA_4_Pengelolaan_BMD_NOREG.pdf
+sha256: 445012d66af0027af488488a559561a1ffa1d67b740f470801dbeef9d6f3c9ee
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 57
+quality:
+  words: 15177
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
