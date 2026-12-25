@@ -1,0 +1,26 @@
+id: perda-kab-banjar_7_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-banjar_7_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/205659/Perda%20kab%20banjar%20no%207-2022%20(1).pdf
+sha256: aa0c1c97a376bdd25fd68be9a8d27eca9a5dcfd8f62b40fdbfb0bd45fbd5fa71
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [14, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4242
+  known: 0.976
+  low_pages: []
+  doubtful_pages: [21]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

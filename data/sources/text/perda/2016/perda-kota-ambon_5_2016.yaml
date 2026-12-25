@@ -1,0 +1,26 @@
+id: perda-kota-ambon_5_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-ambon_5_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/325015/PERDA%20NO.%205%20TAHUN%202016.PDF
+sha256: 38ea5ac265145aad296afefbf63a7888068d7ab6841a68dda0cb778c85bbfb29
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1813
+  known: 0.986
+  low_pages: []
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

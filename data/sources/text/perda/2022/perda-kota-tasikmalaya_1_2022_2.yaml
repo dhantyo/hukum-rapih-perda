@@ -1,0 +1,20 @@
+id: perda-kota-tasikmalaya_1_2022_2
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-tasikmalaya_1_2022_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/203246/NOMOR%201%20TAHUN%202022%20LAMPIRAN%20RPIK.pdf
+sha256: 7dee680cac036f8c5dcdc0bd632ab6ffa9cc7b6c887c49127e1c60163a00b846
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 124
+quality:
+  words: 17856
+  known: 0.968
+  low_pages: [34, 35]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 34: under 70% of its words known', 'page 35: under 70% of its words known']

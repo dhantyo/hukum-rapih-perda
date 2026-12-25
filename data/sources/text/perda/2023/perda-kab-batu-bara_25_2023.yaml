@@ -1,0 +1,20 @@
+id: perda-kab-batu-bara_25_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-batu-bara_25_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/312633/8.%20DRAF%20RANPERBUP%20TUPOKSI%20DINSOS%20PPPA.pdf
+sha256: 28da85b419af6f2181296ca0d5c5f3be728124aa0fdc83cd0a90d0d7c1aae2c7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+quality:
+  words: 4046
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
