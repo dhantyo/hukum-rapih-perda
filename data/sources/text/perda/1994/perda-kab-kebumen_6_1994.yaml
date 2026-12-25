@@ -1,0 +1,27 @@
+id: perda-kab-kebumen_6_1994
+jenis: perda
+tahun: '1994'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1994/perda-kab-kebumen_6_1994.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/365030/Perda%20Kab%20Kebumen%20Tahun%201994%20No%206_ocr.pdf
+sha256: 01e7d8d50d865ce14afa126983f535345f76cb1cc7ec1e42099d3fc6dcf8320b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 36
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3805
+  known: 0.938
+  low_pages: []
+  doubtful_pages: [18, 26, 27]
+  blank_pages: [28, 36]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 28: a picture and no text', 'page 36: a picture and no text']

@@ -1,0 +1,21 @@
+id: perda-prov-sulawesi-tenggara_2_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-prov-sulawesi-tenggara_2_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/326910/PERDA%202%20TAHUN%202014.pdf
+sha256: b6e9ec6523efafa89c3f0599a3419ee17a4f6710e153f344f773ead70716ab2b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 62
+quality:
+  words: 16136
+  known: 0.911
+  low_pages: [12, 28, 29]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 12: under 70% of its words known', 'page 28: under 70% of its words known', 'page 29:
+    under 70% of its words known']

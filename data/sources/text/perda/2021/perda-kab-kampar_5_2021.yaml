@@ -1,0 +1,26 @@
+id: perda-kab-kampar_5_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-kampar_5_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/189984/Perda%20Kampar%20No.5%20Tahun%202021.pdf
+sha256: 982187e911f4a5e5e62b2b79c76439a4474a26cad955393c8fea8f9f373c0b2e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 31
+ocr:
+  engine: indra
+  version: 1
+  pages: [2, 27]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4125
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

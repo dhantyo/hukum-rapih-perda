@@ -1,0 +1,26 @@
+id: perda-kab-kapuas-hulu_10_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-kapuas-hulu_10_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/96667/PERDA%20NO%2010%20TAHUN%202018%20PERUBAHAN%20RPJMND.pdf
+sha256: 6dcdce36e4f539ddabf7d978c3af9d1b7343bb1558b1b5d9caf04c47f116a07c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1347
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

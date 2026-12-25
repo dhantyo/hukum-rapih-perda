@@ -1,0 +1,20 @@
+id: perda-prov-nusa-tenggara-barat_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-nusa-tenggara-barat_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/126510/Perda%20Nomor%201%20Tahun%202020.pdf
+sha256: 07c7b31de7abdfe65eb843def2b6fdb670d474e926658ae113a8353c87c97ab5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 1701
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

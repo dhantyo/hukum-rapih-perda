@@ -1,0 +1,26 @@
+id: perda-kota-lhokseumawe_5_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-lhokseumawe_5_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/275472/Qanun%20Lhokseumawe%20Nomor%205%20Tahun%202018.pdf
+sha256: d116462ceb5a0ac02f22d140145776dd5510839dccf8f40c2df6695f7c7e68a9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2188
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-binjai_03_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-binjai_03_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/341700/PERDA_NOMOR_3_TAHUN_2023.pdf
+sha256: 54bac6af053347c20f012f91ac9bef3fa478fffa7c21817d1aa1e3b9c70b6089
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+quality:
+  words: 3732
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

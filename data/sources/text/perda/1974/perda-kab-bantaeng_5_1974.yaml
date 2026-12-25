@@ -1,0 +1,27 @@
+id: perda-kab-bantaeng_5_1974
+jenis: perda
+tahun: '1974'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1974/perda-kab-bantaeng_5_1974.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401267/PERDA%20NOMOR%2005%20TAHUN%201974%20TENTANG%20PAJAK%20KENDARAAN%20DIATAS%20AIR.pdf
+sha256: ba9163bd549df47c2de04749ff764c1eec2fc433f20a1a18cca93885a2b82d99
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 2
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 182
+  known: 0.665
+  low_pages: [1, 2]
+  doubtful_pages: [1, 2]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [66% of the words are known, 'page 1: under 70% of its words known', 'page 2: under 70% of its
+    words known']
