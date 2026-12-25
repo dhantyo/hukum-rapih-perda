@@ -1,0 +1,21 @@
+id: perda-prov-jambi_17_2019_2
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-prov-jambi_17_2019_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/129526/7581LAMPIRANPERDANo.17Tahun2019.pdf
+sha256: 282d781ef4888efbd3d7a3140ca914c5f812ec621b8abdf3fd6e64c2d939591b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 65
+quality:
+  words: 13649
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [5, 8, 21, 39]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 5: a picture and no text', 'page 8: a picture and no text', 'page 21: a picture and no
+    text', 'page 39: a picture and no text']

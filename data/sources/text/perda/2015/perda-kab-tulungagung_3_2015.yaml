@@ -1,0 +1,26 @@
+id: perda-kab-tulungagung_3_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-tulungagung_3_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/25368/PERDA%20NOMOR%203%20TH%202015.pdf
+sha256: 2b29cd7e8850be66cdda7dc2b1dc188e118a11024aed2dfce4405428cb7419d2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2351
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-bogor_5_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-bogor_5_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/351747/5.%20PERATURAN%20DAERAH%20KOTA%20BOGOR%20NOMOR%205%20TAHUN%202014%20TENTANG%20PERTANGGUNGJAWABAN%20PELAKSANAAN%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TAHUN%20ANGGARAN%202013.pdf
+sha256: f9eb96caf52fa34ec453470b4401532eee9021f8e990b9c83c00e12b0edf2562
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+quality:
+  words: 2540
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

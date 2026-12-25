@@ -1,0 +1,20 @@
+id: perda-kota-depok_8_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-depok_8_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/341224/PERDA%20NO%2008%20TAHUN%202017%20RENCANA%20INDUK%20PEMBANGUNAN%20KEPARIWISATAAN%20KOTA%20DEPOK%20TAHUN%202017-2025.pdf
+sha256: 8f45452390d7981f1af3f8bf96869a4eba4759dd658ae98f2bea8461849cc80a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 90
+quality:
+  words: 11886
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

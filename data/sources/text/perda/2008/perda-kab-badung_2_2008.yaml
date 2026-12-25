@@ -1,0 +1,20 @@
+id: perda-kab-badung_2_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-badung_2_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/77112/PERDA_2_2008.pdf
+sha256: f6958cdac21c5aa30d745debe491b8bd3eb50d2753674d802273af1824c3d311
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+quality:
+  words: 2045
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

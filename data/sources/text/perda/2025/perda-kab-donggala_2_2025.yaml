@@ -1,0 +1,26 @@
+id: perda-kab-donggala_2_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-donggala_2_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/406323/Perda%20Donggala_02_2025_Perubahan%20APBD%20Donggala%20Tahun%202025.pdf
+sha256: 179b6a08ca48aba7790c8caa990c8dbe5e3ff85a18f611fdde1c8301deb045db
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1352
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 16, 17, 18, 25, 695, 1106, 1111, 1117, 1134, 1337, 1351, 1352]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 310100
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

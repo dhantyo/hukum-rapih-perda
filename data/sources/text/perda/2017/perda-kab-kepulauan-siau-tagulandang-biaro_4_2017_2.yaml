@@ -1,0 +1,26 @@
+id: perda-kab-kepulauan-siau-tagulandang-biaro_4_2017_2
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-kepulauan-siau-tagulandang-biaro_4_2017_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/283085/Perda%20No.%204%20Tahun%202017.pdf
+sha256: 1d3c81255770f16adc75f136e0ee9acb6082e55a003c57c9bc1a980150b97243
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4107
+  known: 0.98
+  low_pages: []
+  doubtful_pages: [16, 19, 21]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

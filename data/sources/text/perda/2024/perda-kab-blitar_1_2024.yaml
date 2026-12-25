@@ -1,0 +1,26 @@
+id: perda-kab-blitar_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-blitar_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/356833/PERDA_NO_1_TH_20241.pdf
+sha256: a299c051a52e571423e9c3e6d9217d9dcf7ded8e444d7692a558014331af6d02
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2957
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

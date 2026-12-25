@@ -1,0 +1,26 @@
+id: perda-kota-bogor_6_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kota-bogor_6_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/351021/6.%20PERATURAN%20DAERAH%20KOTA%20BOGOR%20NOMOR%206%20TAHUN%202000%20TENTANG%20PENCEGAHAN%20DAN%20PENANGGULANGAN%20BAHAYA%20KEBAKARAN%20DI%20KOTA%20BOGOR.pdf
+sha256: d47c3e47af1b487c0f0ca6c3f79014b3557a8fd1a510f22d3309a1dfcea58406
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1149
+  known: 0.918
+  low_pages: [14]
+  doubtful_pages: [8, 9, 14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 14: under 70% of its words known']

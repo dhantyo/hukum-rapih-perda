@@ -1,0 +1,21 @@
+id: perda-kota-depok_1_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kota-depok_1_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/416642/perda%20Depok%20no1%202026.pdf
+sha256: f099fe578e6055d60dbfd352ff3a86586773470dc668e153bb29ac18016f43bb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 145
+quality:
+  words: 22866
+  known: 0.971
+  low_pages: [27, 88, 90]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 27: under 70% of its words known', 'page 88: under 70% of its words known', 'page 90:
+    under 70% of its words known']
