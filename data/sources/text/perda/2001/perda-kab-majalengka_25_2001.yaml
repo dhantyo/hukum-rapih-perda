@@ -1,0 +1,25 @@
+id: perda-kab-majalengka_25_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-majalengka_25_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/416611/Peraturan%20Daerah%20Nomor%2025%20Tahun%202001%20tentang%20Penomoran%20Rumah.pdf
+sha256: 280c602268dab9597415a8e328b32c49d959b1c5dd45b44b0ac4b3b9608367ac
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 674
+  known: 0.942
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
