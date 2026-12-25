@@ -1,0 +1,26 @@
+id: perda-kab-kotawaringin-barat_4_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-kotawaringin-barat_4_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/236835/Perbup%20Kotawaringin%20Barat%20Nommor%204%20Tahun%202017%20ttg%20Pembentukan%20Lembaga%20Penyiaran%20Publik%20Lokal%20Radio%20Marunting%20Batu%20Aji%20FM%20Kabupaten%20Kotawaringin%20Barat.pdf
+sha256: e3fd59b854df25dbb9ee47bf36bc99d7c1e76c4f8da5e0b10af660b935fb2610
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3004
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

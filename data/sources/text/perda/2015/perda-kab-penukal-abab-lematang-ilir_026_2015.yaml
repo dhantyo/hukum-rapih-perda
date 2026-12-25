@@ -1,0 +1,27 @@
+id: perda-kab-penukal-abab-lematang-ilir_026_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-penukal-abab-lematang-ilir_026_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/243034/No-026-Pengelolaan-Barang-Milik-Daerah-1.pdf
+sha256: 9e9dd4db1d1a859bd125fcb3905e3d1fb3b23adb0c828a7e4e576a33ef24fbd8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 34
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 7629
+  known: 0.966
+  low_pages: []
+  doubtful_pages: [8, 32, 33, 34]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
