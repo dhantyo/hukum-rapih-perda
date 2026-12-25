@@ -1,0 +1,26 @@
+id: perda-kota-tarakan_4_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-tarakan_4_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/220641/kotatarakan_4_2021tentangperubahananggaranpendapatanbelanjadaerahtahunanggaran2021.pdf
+sha256: 7ab94e1a8f4d4457ee3ef915a4f830fa99bd6af4c735808cc2cd9ea26f64eb18
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2468
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
