@@ -1,0 +1,26 @@
+id: perda-kab-tuban_14_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-tuban_14_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/245585/14%20Tahun%202015%20(1).pdf
+sha256: 4675eb47d187b016216f4c3369ec69981800eccafb83aab5ced2c9a5becf57ce
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 637
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

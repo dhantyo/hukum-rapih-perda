@@ -1,0 +1,26 @@
+id: perda-kab-deli-serdang_18_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kab-deli-serdang_18_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/250407/perda%20deli%20serdang%20no.18%20thn%202006.pdf
+sha256: 88151fe13e7eea8fcca989083249556cfe852af5ad30c08e0b2f0ffa04bcb1b0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1134
+  known: 0.967
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

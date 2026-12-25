@@ -1,0 +1,20 @@
+id: perda-kab-tanggamus_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-tanggamus_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/350645/perdano.1tahun2024.pdf
+sha256: 8603381006181eb170114eadd4142b2b67aea792b7d42c40630b8723d0c1ad3c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 135
+quality:
+  words: 19606
+  known: 0.97
+  low_pages: [107]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 107: under 70% of its words known']

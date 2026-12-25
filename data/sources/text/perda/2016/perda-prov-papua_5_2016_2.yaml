@@ -1,0 +1,20 @@
+id: perda-prov-papua_5_2016_2
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-prov-papua_5_2016_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/49550/BAB%20I,%20HAL%201-35.pdf
+sha256: 5fcbeb7af4f32d445c5677b411a1d040cf59ba41839d1c1004d8941b55e1879e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 35
+quality:
+  words: 7443
+  known: 0.936
+  low_pages: [20, 21]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 20: under 70% of its words known', 'page 21: under 70% of its words known']

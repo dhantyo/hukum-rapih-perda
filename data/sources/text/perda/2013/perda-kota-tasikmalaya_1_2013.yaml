@@ -1,0 +1,20 @@
+id: perda-kota-tasikmalaya_1_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kota-tasikmalaya_1_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/205499/1%20PENYERAHAN%20PSU.pdf
+sha256: b8d11b29b1f5f05d495132db185baf28ed7ac0583ace7d989d6c50bdaa73cefa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+quality:
+  words: 2920
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
