@@ -1,0 +1,20 @@
+id: perda-prov-bali_2_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-prov-bali_2_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/10973/perda-2-2012.pdf
+sha256: 617714663cba57678223b79ddf1d87669c28cbb04f8f14e15af9f6bed9e4a3f8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+quality:
+  words: 3867
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

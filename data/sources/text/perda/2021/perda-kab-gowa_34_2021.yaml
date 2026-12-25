@@ -1,0 +1,26 @@
+id: perda-kab-gowa_34_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-gowa_34_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/224486/Perbup.-Gowa-Nomor-34-Tahun-2021-tentang-Tata-Kelola-Penggunaan-Sertifikat-Elektronik-di-Lingkungan-Pemerintah-daerah.pdf
+sha256: 99f7288abcd4e0f848bb568a411e2b0ee2d06c4aee919f3fc39a0e5e40280727
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3005
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

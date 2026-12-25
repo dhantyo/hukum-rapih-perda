@@ -1,0 +1,20 @@
+id: perda-kab-bekasi_3_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-bekasi_3_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/341486/nomor%203%20tahun%202008%20-%20perubahan%20status%20desa%20menjadi%20kelurahan.pdf
+sha256: e5df759b8a4801337434792519b8c60b49b2aaba25cc0b00b4f9660aca327a9e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+quality:
+  words: 1096
+  known: 0.956
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

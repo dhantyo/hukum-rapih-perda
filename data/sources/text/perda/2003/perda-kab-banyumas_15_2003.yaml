@@ -1,0 +1,26 @@
+id: perda-kab-banyumas_15_2003
+jenis: perda
+tahun: '2003'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2003/perda-kab-banyumas_15_2003.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/230316/KAB_BANYUMAS_15_2003.pdf
+sha256: e02aef8d316ae4c4915ebf5b524b031e53b1f4ab4526b275baa0e49df911f0c0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 627
+  known: 0.823
+  low_pages: [1]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [82% of the words are known, 'page 1: under 70% of its words known']

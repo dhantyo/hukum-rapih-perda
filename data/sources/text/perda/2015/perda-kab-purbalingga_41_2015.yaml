@@ -1,0 +1,26 @@
+id: perda-kab-purbalingga_41_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-purbalingga_41_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/313534/Perbup%20No%2041%20Tahun%202015%20ocr.pdf
+sha256: 700cfab729fdecbcbb488fa828eefe83fa989e17b8507eecddc7b22c276b93c6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2335
+  known: 0.973
+  low_pages: []
+  doubtful_pages: [7, 10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
