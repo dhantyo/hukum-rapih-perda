@@ -1,0 +1,25 @@
+id: perda-kab-pamekasan_21_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-pamekasan_21_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/49856/PERDA%20NOMOR%2021%20TAHUN%202013-RENCANA%20PEMBANGUNAN%20JANGKA%20MENENGAH%20DAERAH%20TAHUN%202013-2018.pdf
+sha256: a31661752fc78c412b3105f56c63d36353472e2a6f7953da89d7bbd473b76334
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1922
+  known: 0.992
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
