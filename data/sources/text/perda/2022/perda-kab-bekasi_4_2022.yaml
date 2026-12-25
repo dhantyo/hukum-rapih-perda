@@ -1,0 +1,26 @@
+id: perda-kab-bekasi_4_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-bekasi_4_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/312945/4%20Peraturan%20Daerah%20Nomor%204%20Tahun%202022%20Tentang%20Kepemudaan.pdf
+sha256: 6235ad1394843e16d8324eb439269a85f7c33462338c3d6bf7733ee5dacebc24
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 26
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4172
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
