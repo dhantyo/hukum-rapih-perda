@@ -1,0 +1,26 @@
+id: perda-kab-kepulauan-talaud_1_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-kepulauan-talaud_1_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/263751/Perda%20No.%201%20Kab%20Kep%20Talaud%20Tahun%202010.pdf
+sha256: 1a2c5eb49a5074e7c192218b7e91e99d0535e3d24f1d51fc73d4a64b64abe6cb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2633
+  known: 0.89
+  low_pages: []
+  doubtful_pages: [1, 2, 3, 5, 9, 10, 12, 13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [89% of the words are known]
