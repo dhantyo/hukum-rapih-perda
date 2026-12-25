@@ -1,0 +1,26 @@
+id: perda-kab-sinjai_23_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-sinjai_23_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/177775/PERBUP%20SINJAI%20NOMOR%2023%20TAHUN%202020.pdf
+sha256: ce1b7210c1f338287e717a8fd1a55e070bca5e7f5b03311785f755bdfac665f3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2101
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_3_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-temanggung_3_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/334050/PERDA_kab__No_3_Tahun_2001_tentang_BADAN_PERWAKILAN_DESA_ocr.pdf
+sha256: f18f422cb6c45b883d704a44bcbc8cc8690c0c1b7b511fc2063740434cfc8402
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2700
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

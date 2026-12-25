@@ -1,0 +1,26 @@
+id: perda-kab-lamongan_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-lamongan_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/261773/1%20PENCABUTAN%20PERDA%207%202005%20TTG%20TRANSPARANSI%20PENYELENGGARAAN%20PEMERINTAHAN%20DAN%20PARTISIPASI%20MASYARAKAT%20DI%20KABUPATEN%20LAMONGAN.pdf
+sha256: 108882cd8d9311cd11c5322399d5c320de8caf6a52762f40046e6fdf20a3d6cd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 930
+  known: 0.956
+  low_pages: []
+  doubtful_pages: [4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,27 @@
+id: perda-kab-majalengka_5_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kab-majalengka_5_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/338179/Peraturan%20Daerah%20Nomor%205%20Tahun%202006%20tentang%20SOTK%20PDAM.pdf
+sha256: 203916f951e6324f40d9c19f6dee7f883163caa7edda02235b41435f3688ec17
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 31
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4742
+  known: 0.977
+  low_pages: []
+  doubtful_pages: [3, 30, 31]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

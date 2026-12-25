@@ -1,0 +1,26 @@
+id: perda-kab-maros_4_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-maros_4_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/238377/PERDA%204%20TAHUN%202019%20MAROS.pdf
+sha256: 728f6f12bef2e62052e85f5279e3fbb3846bcb72c5b8b0efe638a2edd3f7d9e8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 25
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6532
+  known: 0.967
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

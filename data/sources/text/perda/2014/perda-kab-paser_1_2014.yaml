@@ -1,0 +1,20 @@
+id: perda-kab-paser_1_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-paser_1_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/359507/Perda%20Paser%2001-2014%20ttg%20Penambahan%20Penyetaraan%20Modal%20Pemerintah%20Kabupaten%20Paser%20Pada%20Bank%20Pembangunan%20Daerah%20Kalimantan%20Timur.pdf
+sha256: f69c530dbe22ceaefbbeec8ba13fc9dbfc95b49a28fccc534b89d3a0f6a587df
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+quality:
+  words: 1333
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

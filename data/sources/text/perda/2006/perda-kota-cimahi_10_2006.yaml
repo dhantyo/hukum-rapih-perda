@@ -1,0 +1,20 @@
+id: perda-kota-cimahi_10_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kota-cimahi_10_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/197643/066_Nomor%2010%20Tahun%202006_Peraturan%20Daerah%20Kota%20Cimahi%20tentang.pdf
+sha256: a80a2a1c088d4d90595c6c431796ba0f3ddb9294f8219c3fa4cffe11ebd1091f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+quality:
+  words: 716
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

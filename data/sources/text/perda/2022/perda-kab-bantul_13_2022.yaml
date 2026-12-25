@@ -1,0 +1,26 @@
+id: perda-kab-bantul_13_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-bantul_13_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/304938/Perda%20No%2013%20Tahun%202022.pdf
+sha256: 7c5467d27ab20d06aa99b8fdd3ff53b2d45a4fd1f0af64f14200eb9690951604
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2567
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-gowa_02_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-gowa_02_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/333503/PERDA%20NOMOR%2002%20TAHUN%202022%20(1).pdf
+sha256: f0fbb6179feb09eb789060e027f3300c0eab44b418ade49a9dba7e034bb5e59f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3518
+  known: 0.973
+  low_pages: []
+  doubtful_pages: [13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
