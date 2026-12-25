@@ -1,0 +1,20 @@
+id: perda-prov-kalimantan-barat_2_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-prov-kalimantan-barat_2_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/64167/Perda%20no.%202-2004%20ttg%20pengelolaan%20ketenagalistrikan%20daerah.pdf
+sha256: 169d64a084eaffbb856cc6f7ac79b2b4b93b89437cd5c4f6ed47d796e5b97e6d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+quality:
+  words: 4279
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,27 @@
+id: perda-kab-lampung-tengah_16_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-lampung-tengah_16_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/113279/NOMOR%2016%20TAHUN%202018.pdf
+sha256: 3c04b96d60045a414d89a3e2ef97985c756e3f988d82951c85870133f23fdf28
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 41
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4957
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

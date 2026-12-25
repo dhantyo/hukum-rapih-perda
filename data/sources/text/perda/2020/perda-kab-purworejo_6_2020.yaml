@@ -1,0 +1,20 @@
+id: perda-kab-purworejo_6_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-purworejo_6_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/141249/PERDA%206%20TAHUN%202020.pdf
+sha256: 42ca378927ed8d1de07a231e374ec83e5acbe481c889fd2fe25b8c27b2655d18
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 27
+quality:
+  words: 5207
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

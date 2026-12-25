@@ -1,0 +1,21 @@
+id: perda-kota-batam_6_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-batam_6_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/263753/PERWAL%20Batam%2006%202019.pdf
+sha256: bba4d2981974c48dda2621b2bd9b21af9be4aae66f4effa1cfb241d071aafbad
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+quality:
+  words: 0
+  known: 0.0
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [1, 2, 3, 4, 5]
+  maps: []
+  languages: {}
+verdict: bad
+problems: [no text read, 'page 1: a picture and no text', 'page 2: a picture and no text', 'page 3: a
+    picture and no text', 'page 4: a picture and no text', 'page 5: a picture and no text']

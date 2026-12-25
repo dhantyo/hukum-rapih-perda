@@ -1,0 +1,20 @@
+id: perda-kab-pesisir-barat_4_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-pesisir-barat_4_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382994/202210004%20(Perubahan%20Anggaran%20Pendapatan%20Dan%20Belanja%20Daerah%20TA.%202022).pdf
+sha256: b8dccc709b7f05056a0d0beda250355fde2867c06f4315525a9bdb0a15f47434
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+quality:
+  words: 3032
+  known: 0.967
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

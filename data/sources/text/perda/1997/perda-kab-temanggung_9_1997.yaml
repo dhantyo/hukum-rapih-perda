@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_9_1997
+jenis: perda
+tahun: '1997'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1997/perda-kab-temanggung_9_1997.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/332930/PERDA%20kab.%20No%209%20Tahun%201997%20tentang%20PERUBAHAN%20KEDUA%20PERATURAN%20DAERAH%20KABUPATEN%20DAERAH%20TINGKAT%20II%20TEMANGGUNG%20NOMOR%205%20TAH%20-%20Copy_ocr.pdf
+sha256: ec1bb4aa2f1d01276bbe0f2c2dcaefd4f4fc6ad5f2e5e66281fc77f300c276d9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 575
+  known: 0.941
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

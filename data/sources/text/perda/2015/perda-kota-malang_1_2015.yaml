@@ -1,0 +1,20 @@
+id: perda-kota-malang_1_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-malang_1_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/9544/SALINAN-PERDA-NOMOR-1-TAHUN-2015-TENTANG-PENANAMAN-MODAL.pdf
+sha256: 358a616a289806dabff36a8dfeccfb3e57ec12df866724165e3d367b14e572b7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 34
+quality:
+  words: 6000
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

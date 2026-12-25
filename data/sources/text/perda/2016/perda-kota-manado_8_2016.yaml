@@ -1,0 +1,26 @@
+id: perda-kota-manado_8_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-manado_8_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/52731/Perda%20Nomor%208%20Tahun%202016,%20Rencana%20Induk%20Teknologi%20Informasi%20dan%20Komunikasi.pdf
+sha256: 6cb97c91625a4780b93ac0bc144b6e537a9220d4004b03c2b0b8c064b8537a6e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3615
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

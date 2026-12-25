@@ -1,0 +1,26 @@
+id: perda-kab-sekadau_7_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-sekadau_7_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/46346/PERDA-NO-7-TAHUN-2010-TTG-BANTUAN%20KEUANGAN%20KEPADA%20PARPOL.pdf
+sha256: ed77f103cd7f7d9dd65aaf9e4b9fbbe79fe518a3933b43b09a1ee0c0d2f96540
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1326
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

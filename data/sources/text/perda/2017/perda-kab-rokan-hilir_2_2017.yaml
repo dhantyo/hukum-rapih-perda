@@ -1,0 +1,26 @@
+id: perda-kab-rokan-hilir_2_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-rokan-hilir_2_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/54237/pdfjoiner.pdf
+sha256: 86ebcd600d96fcf27fe54e770f9fa0b349f3cc54f8a5f92eab7aaac055620cf4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 269
+ocr:
+  engine: indra
+  version: 1
+  pages: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 264, 265, 266, 267, 268, 269]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 54676
+  known: 0.975
+  low_pages: []
+  doubtful_pages: [267]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
