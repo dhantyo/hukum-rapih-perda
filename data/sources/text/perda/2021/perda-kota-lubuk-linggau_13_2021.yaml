@@ -1,0 +1,26 @@
+id: perda-kota-lubuk-linggau_13_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-lubuk-linggau_13_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/248602/Perda%20Nomor%2013%20Tahun%202021.pdf
+sha256: 791e6c019139c616fe2fb7dda4367eebdfad8044bb89a5ad6e406a945b9bf1ed
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 845
+  known: 0.915
+  low_pages: []
+  doubtful_pages: [3, 5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
