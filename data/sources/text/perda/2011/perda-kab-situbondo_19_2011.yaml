@@ -1,0 +1,26 @@
+id: perda-kab-situbondo_19_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-situbondo_19_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/238282/PERDA_19_2011.pdf
+sha256: 4ed67ddf65a7edc2ec934284778d4d5ae7dcb47c6cff173f9e909d49d1448468
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4479
+  known: 0.987
+  low_pages: []
+  doubtful_pages: [16]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
