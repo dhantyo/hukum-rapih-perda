@@ -1,0 +1,26 @@
+id: perda-kab-gowa_3_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-gowa_3_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/334213/PERDA%20NOMOR%203%20TAHUN%202023..pdf
+sha256: b7a1a6579c566a554423b72ecedf24f6450dc38f8a1eae6918c6fac2180ab717
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1414
+  known: 0.954
+  low_pages: []
+  doubtful_pages: [8, 9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

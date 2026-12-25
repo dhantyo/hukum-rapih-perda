@@ -1,0 +1,20 @@
+id: perda-kab-malang_1_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-malang_1_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/45274/1%20Tahun%202016%20tentang%20desa.pdf
+sha256: 038aa1b4e83775a0e9775664a58e7dd980d1e066dda30df8df5a297293c2e113
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 165
+quality:
+  words: 24459
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
