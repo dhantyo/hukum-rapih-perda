@@ -1,0 +1,20 @@
+id: perda-kab-wonosobo_2_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-wonosobo_2_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/225773/Perda%202%202022.pdf
+sha256: 4ee3d63d033d994e19dc1feb9583410ddb61fc4d973826a2d2230927678d24af
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 45
+quality:
+  words: 13275
+  known: 0.942
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [44]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 44: a picture and no text']

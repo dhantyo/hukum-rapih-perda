@@ -1,0 +1,20 @@
+id: perda-kab-sumbawa_1_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-sumbawa_1_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/15640/Perda-No.1-Tahun-2011.pdf
+sha256: ba3cbdb7d882e28843b66db9311d2c8eba02298b9860bfe321a5ef7a04a681b9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+quality:
+  words: 1383
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-depok_3_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-depok_3_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/129058/2018pd3224003.pdf
+sha256: eb77af0fb34dca8f4948ff8cce5c325a7fdfe75866f26541dc5a2769926f5819
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+quality:
+  words: 2966
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

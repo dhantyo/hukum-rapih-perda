@@ -1,0 +1,26 @@
+id: perda-kab-bangka_1_2013_2
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-bangka_1_2013_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/13834/Perda_Kab_Bangka_2013_01_Lampiran.pdf
+sha256: 75c8f70113c8e9a416e5ebf9a56c3a748aae94d3ae3f0b57263dbd27b776b5e8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3817
+  known: 0.891
+  low_pages: []
+  doubtful_pages: [2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [89% of the words are known]

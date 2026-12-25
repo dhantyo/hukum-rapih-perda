@@ -1,0 +1,26 @@
+id: perda-kab-belu_5_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-belu_5_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/251924/Perda%20Belu%20No.5%20Tahun%202014.pdf
+sha256: cef07f8a90891f0ee34c3a6f1e609ad21808deb08450e463fc40ebf5f2973c78
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 468
+  known: 0.9
+  low_pages: []
+  doubtful_pages: [1, 4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

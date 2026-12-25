@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-timur_6_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-prov-kalimantan-timur_6_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/264450/PERDA.6.2016%20Rehabilitasi%20Hutan.pdf
+sha256: 974dd7602602225bfb4d6ebc3a7321df554a08ef8b6b06d97bd70b05d5bb3ed5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3176
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

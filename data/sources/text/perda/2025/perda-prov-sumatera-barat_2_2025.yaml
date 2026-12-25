@@ -1,0 +1,20 @@
+id: perda-prov-sumatera-barat_2_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-prov-sumatera-barat_2_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/391554/Sumbar_Perda%20No%202%202025.pdf
+sha256: 2e8df8308223a99490db682a1d424d1401e85e6640b39e25114d268713461695
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 144
+quality:
+  words: 35773
+  known: 0.973
+  low_pages: [20]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 20: under 70% of its words known']

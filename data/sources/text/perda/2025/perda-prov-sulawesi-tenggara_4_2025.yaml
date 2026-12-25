@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-tenggara_4_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-prov-sulawesi-tenggara_4_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/396834/PERDA%20NO.%204%20TAHUN%202025.pdf
+sha256: 8514d34b9bb63611f9b7e6f4787f606b155e7fe1a9ba611a33183d9a82611a38
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2397
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
