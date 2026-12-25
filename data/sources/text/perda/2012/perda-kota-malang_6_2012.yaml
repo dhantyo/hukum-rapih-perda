@@ -1,0 +1,20 @@
+id: perda-kota-malang_6_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-malang_6_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/40109/SALINAN%20PERDA%20NOMOR%206%20TAHUN%202012%20TENTANG%20ORGANISASI%20DAN%20TATA%20KERJA%20DINAS%20DAERAH.pdf
+sha256: 83f01df336ec49e15f684b0279cea286f83a8a4b67223d427d1a36f0f88afc21
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 55
+quality:
+  words: 12210
+  known: 0.852
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [85% of the words are known]

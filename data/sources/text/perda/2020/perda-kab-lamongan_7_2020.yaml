@@ -1,0 +1,26 @@
+id: perda-kab-lamongan_7_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-lamongan_7_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/212470/7%20PENGUATAN%20PENDIDIKAN%20KARAKTER%20BAGI%20PESERTA%20DIDIK.pdf
+sha256: 0c06226c3d2e329c0011d1b91409898b3463ed9da51e32fb1ef9c308ede1318c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 26
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4127
+  known: 0.985
+  low_pages: []
+  doubtful_pages: [19]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

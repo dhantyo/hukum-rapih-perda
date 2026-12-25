@@ -1,0 +1,20 @@
+id: perda-kota-samarinda_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-samarinda_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/348860/Perda%20Samarinda%2002-2023%20ttg%20Pertanggungjawaban%20Pelaksanaan%20Anggaran%20Pendapatan%20dan%20Belanja%20Daerah%20Th%20Anggaran%202023.pdf
+sha256: cf5b15ea99fe6c00993e33e62662489c5c2c0b32484702b26065a4a23fe64179
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+quality:
+  words: 1363
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kota-madiun_3_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-madiun_3_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/206817/3_BT.pdf
+sha256: 19c10b23779a441ebb2c444e09e2eaab95a081a6fdd1395356e1367446797b0c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3297
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

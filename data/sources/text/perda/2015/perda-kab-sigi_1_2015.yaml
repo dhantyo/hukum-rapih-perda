@@ -1,0 +1,20 @@
+id: perda-kab-sigi_1_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-sigi_1_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/9562/Perda%20Nomor%201%20tentang%20Retribusi%20Pemakaian%20Kekayaan%20Daerah.pdf
+sha256: 129e3ab5f9bb17cf649a53a434c9bd6a1ce74748dae6c4902a870fd6057adf90
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+quality:
+  words: 2762
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

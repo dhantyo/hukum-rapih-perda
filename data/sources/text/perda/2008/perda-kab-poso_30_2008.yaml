@@ -1,0 +1,20 @@
+id: perda-kab-poso_30_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-poso_30_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/16739/perda%20no%2030%20thn%202008%20ttg%20pemilihan%20kep%20desa.pdf
+sha256: c7d445b7ae8f9328cb2740bec43180d4e84e866cc51559119f831ee828812471
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+quality:
+  words: 4679
+  known: 0.999
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

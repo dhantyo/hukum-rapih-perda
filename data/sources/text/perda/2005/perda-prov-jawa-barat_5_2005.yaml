@@ -1,0 +1,20 @@
+id: perda-prov-jawa-barat_5_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-prov-jawa-barat_5_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/245274/P_Jabar_Perda_5_2005.pdf
+sha256: 700b32b0813af49278a034beb9cb2f8736fbd4c6457b9d787ed63d972c845a84
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 33
+quality:
+  words: 3741
+  known: 0.947
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [32, 33]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 32: a picture and no text', 'page 33: a picture and no text']

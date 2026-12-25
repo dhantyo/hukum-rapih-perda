@@ -1,0 +1,20 @@
+id: perda-kab-sragen_5_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-sragen_5_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/227330/PERDA%20NO%205%20TAHUN%202000.pdf
+sha256: 0ce389b5a4610b7f314a7d8ae094a15311346ffc31c842be891177790fbe511f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+quality:
+  words: 2651
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-prov-jawa-tengah_6_1976
+jenis: perda
+tahun: '1976'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1976/perda-prov-jawa-tengah_6_1976.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/359976/Perda%20Prov%20Jateng%20Tahun%201976%20No%206_ocr.pdf
+sha256: 3961d02760f1d7708cc7b7339872b8286c9f920c75a0a69ac1fa5d50617b2f48
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1473
+  known: 0.935
+  low_pages: []
+  doubtful_pages: [8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-wonosobo_8_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kab-wonosobo_8_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/300066/20161114015117_Perda_Nomor_8.pdf
+sha256: ee44f9e710210e2c09e7b0c0b8646c52979fff071535e227b9ef3a9e8d994e42
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2770
+  known: 0.981
+  low_pages: []
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

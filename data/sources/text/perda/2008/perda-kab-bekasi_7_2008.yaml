@@ -1,0 +1,20 @@
+id: perda-kab-bekasi_7_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-bekasi_7_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/341498/nomor%207%20tahun%202008%20-%20organisasi%20perangkat%20daerah%20kabupaten%20bekasi.pdf
+sha256: 15e41c89981ad2f9a786b34e28a631376e7b4b5bc833aab40cf2291376c92c05
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 46
+quality:
+  words: 6407
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

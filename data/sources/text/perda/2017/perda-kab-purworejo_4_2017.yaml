@@ -1,0 +1,20 @@
+id: perda-kab-purworejo_4_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-purworejo_4_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/85175/PERDA%20NOMOR%204%20TAHUN%202017.pdf
+sha256: 5234f9a866931a78cda62e3fe618b5c8572c9eb505ded65f3804e1b578ed89e5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+quality:
+  words: 2645
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
