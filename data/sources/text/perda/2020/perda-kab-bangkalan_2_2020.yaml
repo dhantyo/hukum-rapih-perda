@@ -1,0 +1,26 @@
+id: perda-kab-bangkalan_2_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-bangkalan_2_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/140275/PERDA_2_2020.pdf
+sha256: ad16e7c694dea904fbe7553ece4efdfc8ff2e9c46591524ced5c9a276d709ff9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1214
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

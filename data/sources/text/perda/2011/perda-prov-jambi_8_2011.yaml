@@ -1,0 +1,20 @@
+id: perda-prov-jambi_8_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-prov-jambi_8_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/128550/P_JAMBI_8_2011.pdf
+sha256: 25b8af341a3b496478be4462ff041325943fffb2799e899ceffcc7f84a1194fe
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 1813
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

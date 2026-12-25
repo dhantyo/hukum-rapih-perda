@@ -1,0 +1,26 @@
+id: perda-prov-jambi_11_1996
+jenis: perda
+tahun: '1996'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1996/perda-prov-jambi_11_1996.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/41845/Perda-Prov.-Jambi-No.11-Th-1996-ttg-Kedudukan-Ketua-Wa-Ketua-dan-Anggota-DPRD.pdf
+sha256: e35f9fef8aa0d4cc761969b7850f8f015d03744d7daa9ad3b90ee0488619368d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1658
+  known: 0.936
+  low_pages: []
+  doubtful_pages: [6, 8]
+  blank_pages: [10]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 10: a picture and no text']

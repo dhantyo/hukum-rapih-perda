@@ -1,0 +1,20 @@
+id: perda-kab-pati_3_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-pati_3_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/280146/PERDA%20NO%203%20TH%202008%20URUSAN%20PEMERINTAH%20KABUPATEN_PATI.PDF
+sha256: dc36946db2a9829e48ccd3e75deaab538f0e6d6619edec019496d4431ec2db1a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 121
+quality:
+  words: 36297
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
