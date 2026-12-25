@@ -1,0 +1,20 @@
+id: perda-prov-sulawesi-barat_2_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-prov-sulawesi-barat_2_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/62495/P_SULBAR_2_2008.pdf
+sha256: 958aea1aaaa3bd9c1ef21d0c95aec4bdc26896a62f76d3de277aabab3e9c0281
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 53
+quality:
+  words: 17363
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
