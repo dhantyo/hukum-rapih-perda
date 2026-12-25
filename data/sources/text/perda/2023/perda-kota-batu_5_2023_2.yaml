@@ -1,0 +1,26 @@
+id: perda-kota-batu_5_2023_2
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-batu_5_2023_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/370481/PERDA%205%20Lampiran.pdf
+sha256: 150c963f971c79313875e2e8a2b2efcba1d4425d40c348f060ad5a01bb71df9e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 950
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 16, 24, 393, 943, 950]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 221132
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

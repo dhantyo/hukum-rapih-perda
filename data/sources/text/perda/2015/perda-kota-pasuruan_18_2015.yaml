@@ -1,0 +1,20 @@
+id: perda-kota-pasuruan_18_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-pasuruan_18_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/36288/Perda%20No%2018%20Thn%202015%20ttg%20Investasi%20Pemkot%20%20pd%20BPD%20Jatim,%20PBR%20Jatim%20,%20BPR%20Kota%20Pas.%20%26%20PDAM.pdf
+sha256: a0f645e9027e7d5e7a6957c881e0d844f80c869e6a30337f3cdf0c97bd27ba3a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+quality:
+  words: 2860
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

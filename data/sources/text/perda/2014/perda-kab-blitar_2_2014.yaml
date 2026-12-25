@@ -1,0 +1,20 @@
+id: perda-kab-blitar_2_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-blitar_2_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/9970/perda%20no%202.pdf
+sha256: 17c33dd616dbc272426327a190d3f0fd1d73069dbfba722ebd53becc5a4d0349
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 32
+quality:
+  words: 5062
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,28 @@
+id: perda-kab-kepulauan-sangihe_4_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-kepulauan-sangihe_4_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/405974/Perda%20No.%204%20Tahun%202025.pdf
+sha256: 2d4eaae039b05f7bad1bf281f8ca5ca55c27c2b63f7e8bce776022e14c3e73ed
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 901
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 20, 25, 33, 451, 702, 708, 712, 729, 865, 889, 891, 893, 894, 895, 896, 897, 898, 899, 900,
+    901]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 213291
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [33, 708, 865]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 33: a picture and no text', 'page 708: a picture and no text', 'page 865: a picture and
+    no text']

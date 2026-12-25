@@ -1,0 +1,20 @@
+id: perda-kab-gresik_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-gresik_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/306861/PERDA_2_2023%20tentang%20Pengelolaan%20Zakat,%20Infak,%20dan%20Sedekah.pdf
+sha256: b825757e754e1c4b170feac97c3cbfd5b5a24a7fc615659d0b40fbfd2e3714a8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+quality:
+  words: 3371
+  known: 0.976
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
