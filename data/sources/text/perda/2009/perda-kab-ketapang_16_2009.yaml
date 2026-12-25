@@ -1,0 +1,20 @@
+id: perda-kab-ketapang_16_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-ketapang_16_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/64548/PERDA%2016%202009%20TTG%20DESA%20BALAI%20PINANG.pdf
+sha256: 5c70388345f4066af5b7016a6d726ed3c9759f108f5641e297da717e4bf7394d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 1304
+  known: 0.898
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [90% of the words are known]

@@ -1,0 +1,20 @@
+id: perda-kab-buleleng_3_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-buleleng_3_2015.doc
+bpk_url: https://peraturan.bpk.go.id/Download/14920/Perda%203%20Th%202015%20ttg%20Pilkel.doc
+sha256: ff5b35fb2d4d68ec62bed156d7a63211d8af1a3153de7fe74dc9328426840348
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 41
+quality:
+  words: 6891
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [41]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 41: a picture and no text']

@@ -1,0 +1,28 @@
+id: perda-kab-maluku-tenggara_1_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-maluku-tenggara_1_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/405243/PERDA%20NO.1%20TAHUN%202025.pdf
+sha256: c3ec2389f33c0e6b6b9e098bc9ad38db44144c36b625ae0805602a7c3454e1f8
+bpk_sha256: 8a695a6757a52c249a6087427623bb932bc00c83028502df3360a76d63f3c342
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 215
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 51243
+  known: 0.974
+  low_pages: [64]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 64: under 70% of its words known']

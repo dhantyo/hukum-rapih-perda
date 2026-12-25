@@ -1,0 +1,20 @@
+id: perda-kab-dairi_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-dairi_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/346040/oUzhcihsTfYAiRsHyQid970tOwPlsCp5UMVVZ2O9.pdf
+sha256: 21031f5285f69b505bdfa61eccb25636096ec795d7d91114351217a2f7892cc7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 126
+quality:
+  words: 17474
+  known: 0.973
+  low_pages: [101, 102]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 101: under 70% of its words known', 'page 102: under 70% of its words known']

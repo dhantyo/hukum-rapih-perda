@@ -1,0 +1,26 @@
+id: perda-kab-donggala_1_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-donggala_1_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/61383/PERDA%20NO.1%20THN%202008.pdf
+sha256: 53fbc06bedd513ffec41d4f1538a11406f606301ec077b89910f5daa90917a2d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 507
+  known: 0.941
+  low_pages: []
+  doubtful_pages: [3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-padang-pariaman_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-padang-pariaman_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/168207/Perda%20Padpar%20No%201%20Tahun%202021.pdf
+sha256: 74b4f64ad57686fa1caa5043c4a5678532348e5cb91a0b923b1c13957235cff2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+quality:
+  words: 1442
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

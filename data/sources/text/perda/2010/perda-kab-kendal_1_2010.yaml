@@ -1,0 +1,20 @@
+id: perda-kab-kendal_1_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-kendal_1_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/287495/Perda%201%20Tahun%202010.pdf
+sha256: 3fec59aee850a4ef2e945e5f2066285528498ead1b4531a2bec695c4725850d1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+quality:
+  words: 2390
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

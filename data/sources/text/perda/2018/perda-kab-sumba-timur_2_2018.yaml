@@ -1,0 +1,26 @@
+id: perda-kab-sumba-timur_2_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-sumba-timur_2_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/251853/perda%20Sumba%20Timur%20no%202%20tahun%202018.pdf
+sha256: 047b559018ea79a97dd4db158f7aedde629d979e105e7c9f941b3f4a6ac816a1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2701
+  known: 0.98
+  low_pages: [10]
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 10: under 70% of its words known']

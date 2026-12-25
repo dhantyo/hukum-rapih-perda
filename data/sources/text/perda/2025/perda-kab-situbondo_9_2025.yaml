@@ -1,0 +1,22 @@
+id: perda-kab-situbondo_9_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-situbondo_9_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/407569/PERDA_SITUBONDO_NO_9_TAHUN_2025.pdf
+sha256: 90b9d28e8892f85b873dbffd9f85f459db180f767c1f90313b626080767438d9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 362
+quality:
+  words: 58211
+  known: 0.872
+  low_pages: [53, 167, 198, 205, 230]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [87% of the words are known, 'page 53: under 70% of its words known', 'page 167: under 70% of
+    its words known', 'page 198: under 70% of its words known', 'page 205: under 70% of its words known',
+  'page 230: under 70% of its words known']

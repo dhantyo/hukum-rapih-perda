@@ -1,0 +1,26 @@
+id: perda-kab-luwu_8_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-luwu_8_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/38814/PERDA-NOMOR-8-TAHUN-2015-TTNG-PENGEMBANGAN-KEAGAMAAN.pdf
+sha256: cde46536a4719d4f3fb1eb78e7a8237b25574a7f07b5a562ecb4bdff354bbb50
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1893
+  known: 0.961
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

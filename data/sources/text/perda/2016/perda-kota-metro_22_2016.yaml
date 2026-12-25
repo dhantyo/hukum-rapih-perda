@@ -1,0 +1,26 @@
+id: perda-kota-metro_22_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-metro_22_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/105259/PERDA%20METRO%2022.2016%20PERLINDUNGAN%20DAN%20PEMBERDAYAAN%20USAHA%20MIKRO,%20KECIL%20DAN%20MENENGAH.pdf
+sha256: ae9c8481b9d623885076f41bac22da14a10ae7cf83b1e9cf35a1585a5dc3a090
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4441
+  known: 0.997
+  low_pages: []
+  doubtful_pages: [16]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

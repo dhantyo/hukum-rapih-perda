@@ -1,0 +1,20 @@
+id: perda-kota-madiun_31_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-madiun_31_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12541/Perda%20No%2031%20Thn%202011%20Retribusi%20Pelayanan%20Kesehatan%20induk.pdf
+sha256: dbffe6239aeee7622e5c44e532fbec45b9d42312451818c3b7d6ae0ca1dce169
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 94
+quality:
+  words: 12789
+  known: 0.972
+  low_pages: [63, 78]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 63: under 70% of its words known', 'page 78: under 70% of its words known']

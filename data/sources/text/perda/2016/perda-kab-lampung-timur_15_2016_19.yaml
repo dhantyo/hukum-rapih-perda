@@ -1,0 +1,20 @@
+id: perda-kab-lampung-timur_15_2016_19
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-lampung-timur_15_2016_19.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/85005/Tabel%206.1%20final.pdf
+sha256: f334625b182e8625f7f9d74d8db37e8d2aa65ac34ae38761cf3d6f25b2a153af
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+quality:
+  words: 2916
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

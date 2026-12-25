@@ -1,0 +1,26 @@
+id: perda-kab-ogan-komering-ulu_1_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-ogan-komering-ulu_1_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/238615/Perda-Kab-OKU-No.-1-2015-Perub-atas-Perda-Kab-OKU-No.-16-Th-2011-Ttg-Retribusi-Jasa-Umum.pdf
+sha256: 08156cf885bdef2d1bb3ac780a17c8590ba76985176df1168753317618a8e77a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 876
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

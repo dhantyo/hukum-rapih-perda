@@ -1,0 +1,20 @@
+id: perda-kab-barito-kuala_29_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-barito-kuala_29_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/28258/Perda%2029%20Thn%202008%20SOTK%20Ktr%20Perpus%20dan%20Arsip%20Daerah.pdf
+sha256: 49ef8a60e2c3fb47360f72257207f795b9fd3d1458449d9a4055a6b045064c57
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 1704
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [8, 9]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 8: a picture and no text', 'page 9: a picture and no text']

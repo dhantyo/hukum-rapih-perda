@@ -1,0 +1,20 @@
+id: perda-kab-wajo_1_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-wajo_1_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/56831/PERDA%20NO.%201%20TTG%20PEMBENTUKAN%20DESA%20DI%20PITUMPANUA.pdf
+sha256: 8f87b16ce66e2a8767b57137eca0c29fbefaf333acf6807f9d88be69285f2d43
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+quality:
+  words: 4095
+  known: 0.889
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [89% of the words are known]

@@ -1,0 +1,22 @@
+id: perda-kab-kudus_10_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-kudus_10_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/298758/Perda_No_10_Th_2012_ttg_Ret__Pelayanan_Kesehatan_pada_RSUD-sign.pdf
+sha256: e4fa7d67b049945cfd9ef06dc5f3acda7159137c6881842ed35f0c6bca19dbb4
+bpk_sha256: bbddf718c4afc9fe7eed76b1558b5505a17a052ca79137891def5af2ebdc4f78
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 85
+quality:
+  words: 14487
+  known: 0.967
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
