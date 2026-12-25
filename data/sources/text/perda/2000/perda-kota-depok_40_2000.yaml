@@ -1,0 +1,20 @@
+id: perda-kota-depok_40_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kota-depok_40_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/337088/Perda%20Kota%20Depok%20,%20No%2040%20Tahun%202000.pdf
+sha256: 08c6b320a6bfc2ec2597dd6d3dc6bc800b6f1ea56c0c389b16751248a0b5f58a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 26
+quality:
+  words: 3891
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

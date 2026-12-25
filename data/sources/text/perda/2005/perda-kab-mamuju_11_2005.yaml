@@ -1,0 +1,27 @@
+id: perda-kab-mamuju_11_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kab-mamuju_11_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/63828/Thn%202005%20No%2011%20-%20Pajak%20Hotel.PDF
+sha256: 2e4b1e0852c801c9d1efd31ab28a5102e7d5d001ebb70a7af93f139bdc80ef32
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 27
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5909
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

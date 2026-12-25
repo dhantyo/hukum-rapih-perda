@@ -1,0 +1,20 @@
+id: perda-kab-ciamis_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-ciamis_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/322305/PERDA%20KAB%20CIAMIS%20NOMOR%201%20TAHUN%202020%20TENTANG%20PERUBAHAN%20PERDA%208%20TAHUN%202016.pdf
+sha256: 02158d7f1dd17fe4c5bf5f01ada1e3794339a290bfe3269c7e64c75fec1b1c24
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+quality:
+  words: 2056
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

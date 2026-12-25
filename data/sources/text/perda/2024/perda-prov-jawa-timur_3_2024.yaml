@@ -1,0 +1,26 @@
+id: perda-prov-jawa-timur_3_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-prov-jawa-timur_3_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/383559/Perda%20Prov%20Jawa%20Timur%20Nomor%203%20Tahun%202024.pdf
+sha256: 3072f80cf55918980d0d1c809843748105c9d04181597c83789559bb07150341
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 102
+ocr:
+  engine: indra
+  version: 1
+  pages: [24, 27, 47, 48, 49, 50]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 18444
+  known: 0.973
+  low_pages: []
+  doubtful_pages: [27]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-pesawaran_01_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-pesawaran_01_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/90747/APBD%202015.pdf
+sha256: d94882b2763dae1c6257b2fa301134f2ae0966fad1b6e25642d8a274335de34b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 1805
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

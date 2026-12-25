@@ -1,0 +1,26 @@
+id: perda-kab-banggai_4_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-banggai_4_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/392435/Perbup%20Banggai_04_2025_Teknis%20pemberian%20THR%20dan%20Gaji%2013%20yang%20bersumber%20dari%20APBD%20Tahun%202025.pdf
+sha256: 09cf1fda6c68f206496c2615b1d172f9b3360024d9ac9571601662bdabc374c9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1312
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

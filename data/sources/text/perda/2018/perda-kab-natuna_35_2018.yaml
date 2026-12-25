@@ -1,0 +1,26 @@
+id: perda-kab-natuna_35_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-natuna_35_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/95922/PERATURAN%20BUPATI%20NATUNA%20NOMOR%2035%20TAHUN%202018%20TENTANG%20SISTEM%20PERENCANAAN%20PEMBANGUNAN%20DAERAH%20BERBASIS%20ELEKTRONIK.pdf
+sha256: 76c9be45a0c0447f086a247f9a4fed345e8ad74a7f388d4b6798ad444c9f5105
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2239
+  known: 0.965
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

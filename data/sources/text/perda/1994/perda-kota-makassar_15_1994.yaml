@@ -1,0 +1,22 @@
+id: perda-kota-makassar_15_1994
+jenis: perda
+tahun: '1994'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1994/perda-kota-makassar_15_1994.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/37889/PERDA-NO.-15-1994-RUMAH-SUSUN.pdf
+sha256: 7e6650da3616a7d23094978cef8c2c559d1d29aebe603ea677797780decd4900
+bpk_sha256: 8668e7908c10b16d27353df3dc1a08a1a3b94e451f112497a824369c7dad2641
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 49
+quality:
+  words: 5384
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

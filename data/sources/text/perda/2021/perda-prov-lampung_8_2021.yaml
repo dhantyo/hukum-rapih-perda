@@ -1,0 +1,26 @@
+id: perda-prov-lampung_8_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-prov-lampung_8_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/210737/PERTANGGUNGJAWABAN%20PELAKSANAAN%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20PROVINSI%20LAMPUNG%20TAHUN%20ANGGARAN%202020%20(1).pdf
+sha256: 6104041a11fbd64e0a85820d94a820d21a8a53c6df67ca9a9b39d22ed8f57e50
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2358
+  known: 0.993
+  low_pages: []
+  doubtful_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

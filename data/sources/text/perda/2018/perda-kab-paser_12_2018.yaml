@@ -1,0 +1,20 @@
+id: perda-kab-paser_12_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-paser_12_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/184529/12.%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TAHUN%20ANGGARAN%202019.pdf
+sha256: 18092b7177c7ea0872e02aeee879da0e311608d7fb1e1e3fbbfbd1f1061599b9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+quality:
+  words: 899
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
