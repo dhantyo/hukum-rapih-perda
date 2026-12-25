@@ -1,0 +1,26 @@
+id: perda-kota-gunungsitoli_6_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kota-gunungsitoli_6_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/383076/PERDA%20NO%206%20THN%202024%20GUNUNGSITOLI.pdf
+sha256: a1df088ca177d6ac977a67b04472290af6811cd02cd999ccedeba0821584f943
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1387
+  known: 0.957
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-timor-tengah-selatan_5_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-timor-tengah-selatan_5_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/136648/PERDA%20KAB%20TTS%20NOMOR%205%20TAHUN%202019_.pdf
+sha256: 47619153ade54d168af66c95ea0c7a5f2f3f164bf1c05355d291b7810610f30f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 36
+ocr:
+  engine: indra
+  version: 1
+  pages: [3, 30]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6651
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

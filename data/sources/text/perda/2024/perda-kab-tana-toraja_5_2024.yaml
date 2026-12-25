@@ -1,0 +1,30 @@
+id: perda-kab-tana-toraja_5_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-tana-toraja_5_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/392864/PERATURAN%20DAERAH%20TANA%20TORAJA%2005%202024.pdf
+sha256: e315ce81f677c0e831d117c30a6c956a05024f9f971847160e43c72b7dbc4803
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 318
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 314, 315, 316, 317]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 62382
+  known: 0.961
+  low_pages: [1, 186, 187, 188, 189, 190, 191, 315, 316]
+  doubtful_pages: [1, 314, 315, 316]
+  blank_pages: [214, 318]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1: under 70% of its words known', 'page 186: under 70% of its words known', 'page 187:
+    under 70% of its words known', 'page 188: under 70% of its words known', 'page 189: under 70% of its
+    words known', 'page 190: under 70% of its words known', 'page 191: under 70% of its words known',
+  'page 315: under 70% of its words known', 'page 316: under 70% of its words known', 'page 214: a picture
+    and no text', 'page 318: a picture and no text']

@@ -1,0 +1,26 @@
+id: perda-kab-balangan_10_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-balangan_10_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/274661/PERDA%20NO%2010%20THN%202013%20edit.pdf
+sha256: b11d43033d54201232ca823e30a00c2ede69dc1445b36411a93b2746ac005eb2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3113
+  known: 0.989
+  low_pages: []
+  doubtful_pages: [14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

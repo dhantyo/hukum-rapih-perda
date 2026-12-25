@@ -1,0 +1,22 @@
+id: perda-kota-makassar_2_1991
+jenis: perda
+tahun: '1991'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1991/perda-kota-makassar_2_1991.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/37624/PERDA-NO-2-1991-RETRIBUSI-TERMINAL-DA-PEMBERIAN-TRAYEK.pdf
+sha256: 0741bc2c059ccda9ea9afeb8388f440c39d9ad6f3416d23e7b580a5a06151726
+bpk_sha256: 8bf3152ffadbdbfb31f98c0970b75796a127ddfc6a8df8a060c52d3533a70a0d
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 27
+quality:
+  words: 3283
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

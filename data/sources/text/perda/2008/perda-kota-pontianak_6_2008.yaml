@@ -1,0 +1,26 @@
+id: perda-kota-pontianak_6_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kota-pontianak_6_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/278521/Perda_Kota_Pontianak_Nomor_6_Tahun_2008%20ocr.pdf
+sha256: 4523da75b1869f4335ebc81ffcce55a435c766774601d19e70d983866db76e09
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3023
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
