@@ -1,0 +1,26 @@
+id: perda-kab-kutai-kertanegara_04_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-kutai-kertanegara_04_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/248398/PERDA%20NO.%2004%20TAHUN%202015%20IZIN%20USAHA%20PETERNAKAN.pdf
+sha256: cc8a4a4973cf00525b8135c3d6bc2630b55b3bb50fa18c5ce532ab823f5aa2ce
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3241
+  known: 0.986
+  low_pages: []
+  doubtful_pages: [14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
