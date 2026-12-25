@@ -1,0 +1,22 @@
+id: perda-kab-pamekasan_16_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-pamekasan_16_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/49981/PERDA%20NOMOR%2016%20TAHUN%202012-RENCANA%20TATA%20RUANG%20WILAYAH%20KABUPATEN%20PAMEKASAN%202012-2032.pdf
+sha256: e0a20ad2dcf6efd8dfa5ce21d87c1a4ca4a9455695bf44285fe186bd292acf72
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 132
+quality:
+  words: 28399
+  known: 0.927
+  low_pages: [77, 78, 86, 96, 97, 98, 103]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 77: under 70% of its words known', 'page 78: under 70% of its words known', 'page 86:
+    under 70% of its words known', 'page 96: under 70% of its words known', 'page 97: under 70% of its
+    words known', 'page 98: under 70% of its words known', 'page 103: under 70% of its words known']

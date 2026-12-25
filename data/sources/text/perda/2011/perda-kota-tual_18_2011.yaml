@@ -1,0 +1,20 @@
+id: perda-kota-tual_18_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-tual_18_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/21673/PERDA%20TUAL%20NO%2018%20THN%202011_R.%20TERMINAL.pdf
+sha256: 44f432c1855d5e62f5394b8140a4c510448c55d48ddcaefcd6a2e94f8973a696
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+quality:
+  words: 3373
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

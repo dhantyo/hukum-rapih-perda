@@ -1,0 +1,31 @@
+id: perda-kota-surabaya_3_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kota-surabaya_3_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/402048/Peraturan%20Daerah%20Kota%20Surabaya%20Nomor%203%20Tahun%202025.pdf
+sha256: d94ce3c4ba2963f6847ce3cb93dae59618d2e50c0865677a215dc5c568627e2b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 305
+quality:
+  words: 54092
+  known: 0.886
+  low_pages: [43, 65, 71, 73, 74, 204, 208, 209, 210, 213, 214, 221, 225, 233, 235, 236, 237, 238, 239,
+    240, 241, 242, 243, 244, 270]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [89% of the words are known, 'page 43: under 70% of its words known', 'page 65: under 70% of
+    its words known', 'page 71: under 70% of its words known', 'page 73: under 70% of its words known',
+  'page 74: under 70% of its words known', 'page 204: under 70% of its words known', 'page 208: under
+    70% of its words known', 'page 209: under 70% of its words known', 'page 210: under 70% of its words
+    known', 'page 213: under 70% of its words known', 'page 214: under 70% of its words known', 'page
+    221: under 70% of its words known', 'page 225: under 70% of its words known', 'page 233: under 70%
+    of its words known', 'page 235: under 70% of its words known', 'page 236: under 70% of its words known',
+  'page 237: under 70% of its words known', 'page 238: under 70% of its words known', 'page 239: under
+    70% of its words known', 'page 240: under 70% of its words known', 'page 241: under 70% of its words
+    known', 'page 242: under 70% of its words known', 'page 243: under 70% of its words known', 'page
+    244: under 70% of its words known', 'page 270: under 70% of its words known']

@@ -1,0 +1,26 @@
+id: perda-kab-majalengka_4_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-majalengka_4_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/197902/No%204%20Thn%202016%20ttg%20Perubahan%20Atas%20Perda%20No%203%20Thn%202011%20ttg%20IMB.pdf
+sha256: dba6db097627e4f8fe0094c487f5e0fc9797482d53143f7d742b5658c36b6382
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1989
+  known: 0.971
+  low_pages: []
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

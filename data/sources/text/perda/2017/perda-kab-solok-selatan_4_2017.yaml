@@ -1,0 +1,27 @@
+id: perda-kab-solok-selatan_4_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-solok-selatan_4_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/66806/PERDA%20NO%204%20TAHUN%202017%20ttg%20Perusahaan%20Daerah%20Air%20Minum%20Tirta%20Saribu%20Sungai.pdf
+sha256: edb1ff81fd9ea8dbd2a3cc24ace9619383422e4d1af35bdc7108b6bfc5b29407
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 27
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4800
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
