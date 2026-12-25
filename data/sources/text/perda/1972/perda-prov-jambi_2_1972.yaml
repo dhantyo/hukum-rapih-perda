@@ -1,0 +1,26 @@
+id: perda-prov-jambi_2_1972
+jenis: perda
+tahun: '1972'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1972/perda-prov-jambi_2_1972.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/20450/Perda-Prov.-Jambi-No.2-Th-1972-ttg-Penetapan-APBD-Th-1972-1973.pdf
+sha256: e1e39c75a62363f0c1427c623966d644899c532af5a5ebf3e567af3072b8ac23
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 459
+  known: 0.88
+  low_pages: []
+  doubtful_pages: [1, 2, 3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known]
