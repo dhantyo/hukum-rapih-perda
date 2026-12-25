@@ -1,0 +1,20 @@
+id: perda-kab-barito-timur_6_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-barito-timur_6_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/68157/Perda%20No.%206%20Tahun%202011.pdf
+sha256: 09b8831938382e4099ad985039d42290720f09abfbb96b7e33d5be0bb95a3dc1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 50
+quality:
+  words: 10440
+  known: 0.961
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
