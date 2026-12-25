@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-utara_2_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-sulawesi-utara_2_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/285160/Perda%20No.%202%20Tahun%202020.pdf
+sha256: cc65a95d84f37fd1ea8dfa8296790a7ae50cd6cb168e3a1e7ba0c1d02573825e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2006
+  known: 0.97
+  low_pages: []
+  doubtful_pages: [12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

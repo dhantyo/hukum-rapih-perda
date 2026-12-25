@@ -1,0 +1,22 @@
+id: perda-kab-majalengka_4_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-majalengka_4_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/223842/Perda%202022_4%20Perubahan%20RPJMD%202018-2023%20(1).pdf
+sha256: f2535c1e26e6b1616dc85c349bbbba3d2522de66d38e307e08909ce10c68d6ce
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 555
+quality:
+  words: 112591
+  known: 0.943
+  low_pages: [52, 69, 70, 71, 97, 128, 129]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 52: under 70% of its words known', 'page 69: under 70% of its words known', 'page 70:
+    under 70% of its words known', 'page 71: under 70% of its words known', 'page 97: under 70% of its
+    words known', 'page 128: under 70% of its words known', 'page 129: under 70% of its words known']

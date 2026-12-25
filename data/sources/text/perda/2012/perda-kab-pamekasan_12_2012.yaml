@@ -1,0 +1,26 @@
+id: perda-kab-pamekasan_12_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-pamekasan_12_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/49970/PERDA%20NOMOR%2012%20TAHUN%202012-PERUBAHAN%20ATAS%20PERDA%204-2008%20TTG%20PENYERTAAN%20MODAL%20DAERAH%20PADA%20PT.%20BANK%20PERKREDITAN%20RAKYAT%20JATIM.pdf
+sha256: 9de299caae59336baa85bf4e2efeb053cfb92bdd7823bb5cde2f57c82c13cca7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 746
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-ternate_08_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kota-ternate_08_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/23933/Perda%20Nomor%208%20Tahun%202013.pdf
+sha256: d84178bb6699a63052eb55345705db22545a822c2d7bb4e5db31db9a0eeb6118
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+quality:
+  words: 1328
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

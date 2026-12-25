@@ -1,0 +1,20 @@
+id: perda-prov-riau_5_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-prov-riau_5_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/360574/1720409778perda-nomor-5-tahun-2024-salinan.pdf
+sha256: 9de9f263c57772091af5898668ef4fbeb0f72a76549df1d7cfc1fd68e53b3ce4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+quality:
+  words: 1735
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

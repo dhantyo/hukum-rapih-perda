@@ -1,0 +1,26 @@
+id: perda-kota-pematang-siantar_1_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-pematang-siantar_1_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/248847/PERDA%20KOTA%20PEMATANG%20SIANTAR%20NO.1%20TAHUN%202012.pdf
+sha256: c0d651b1c062b5205f0b711b6a6e90903893f642b272a571e73c214103393c30
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2064
+  known: 0.96
+  low_pages: []
+  doubtful_pages: [8, 18]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

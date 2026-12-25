@@ -1,0 +1,26 @@
+id: perda-kota-depok_46_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-depok_46_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/191656/46.%20PERUBAHAN%20ATAS%20PERWAL%20NO%2084%20TAHUN%202016%20TENTANG%20KEDUDUKAN%20SUSUNAN%20ORGANISASI%20TUGAS%20DAN%20FUNGSI%20SERTA%20TATA%20KERJA%20DISKOMINFO.pdf
+sha256: c03244f4fa4f8220dcf0c2002c3ff83b769f8b4e2af040c6860768fa06c6043a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1495
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

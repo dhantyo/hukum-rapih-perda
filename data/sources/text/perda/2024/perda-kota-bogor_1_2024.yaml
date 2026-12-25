@@ -1,0 +1,20 @@
+id: perda-kota-bogor_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kota-bogor_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/367911/20240604094042.pdf
+sha256: 99ee4c66eb3948181aa625c695f01a48886d3a6ae402ce7b41e57dde1734e9b9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+quality:
+  words: 2213
+  known: 0.952
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
