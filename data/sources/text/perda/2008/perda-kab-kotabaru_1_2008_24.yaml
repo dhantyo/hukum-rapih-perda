@@ -1,0 +1,13 @@
+id: perda-kab-kotabaru_1_2008_24
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-kotabaru_1_2008_24.xls
+bpk_url: https://peraturan.bpk.go.id/Download/24575/Lampiran%20II%20Ringkasan%20APBD%202008.xls
+sha256: eedae1d3158a5feff89b2f4dcdeb174301240c406165739f979cdba4720503f7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 0
+verdict: failed
+problems: ['RuntimeError: pymupdf.FileDataError: Failed to open file ''/tmp/tmprlcdtiih/perda-kab-kotabaru_1_2008_24.pdf''
+    as type pdf.']

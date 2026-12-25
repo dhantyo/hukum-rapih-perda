@@ -1,0 +1,26 @@
+id: perda-kab-pemalang_5_1994
+jenis: perda
+tahun: '1994'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1994/perda-kab-pemalang_5_1994.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/362722/Perda%20Kab.%20Pemalang%20Tahun%201994%20No%205_ocr.pdf
+sha256: 7ccd53367b3931d05534cccd291395c98d67efe00d48668865b5ab4a4d4c7f8b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1561
+  known: 0.795
+  low_pages: [4]
+  doubtful_pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [80% of the words are known, 'page 4: under 70% of its words known']

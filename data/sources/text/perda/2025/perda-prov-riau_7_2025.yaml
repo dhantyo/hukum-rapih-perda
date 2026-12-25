@@ -1,0 +1,26 @@
+id: perda-prov-riau_7_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-prov-riau_7_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/397861/Perda%20No%207%20Tahun%202025%20Salinan.pdf
+sha256: 27a600d2e3b62f3f76ad7366788367e8795236d4167ccb0a481ac1ded21e6dcf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 937
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

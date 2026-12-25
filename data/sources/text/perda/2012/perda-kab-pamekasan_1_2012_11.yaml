@@ -1,0 +1,26 @@
+id: perda-kab-pamekasan_1_2012_11
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-pamekasan_1_2012_11.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/49895/PERDA%20NOMOR%201%20TAHUN%202012-LAMPIRAN%20III.8.Pemberdayaan%20Perempuan.pdf
+sha256: e237f23be5548d7faf70d277db7f916af15675ab79f00a01145c21479524d7ed
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 573
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,32 @@
+id: perda-kab-konawe-selatan_4_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-konawe-selatan_4_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/5355/Perda%20Konawe%20Selatan%20No.%2004%20Tahun%202010.pdf
+sha256: cf4f343b640e7f7862fcda8f34b356e1ca6cc54dbfdee389f685509d29b64353
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 25
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3175
+  known: 0.749
+  low_pages: [1, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+  doubtful_pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23,
+    24, 25]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [75% of the words are known, 'page 1: under 70% of its words known', 'page 14: under 70% of
+    its words known', 'page 15: under 70% of its words known', 'page 16: under 70% of its words known',
+  'page 17: under 70% of its words known', 'page 18: under 70% of its words known', 'page 19: under 70%
+    of its words known', 'page 20: under 70% of its words known', 'page 21: under 70% of its words known',
+  'page 22: under 70% of its words known', 'page 23: under 70% of its words known', 'page 24: under 70%
+    of its words known', 'page 25: under 70% of its words known']

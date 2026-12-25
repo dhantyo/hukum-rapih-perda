@@ -1,0 +1,27 @@
+id: perda-kota-malang_6_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kota-malang_6_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/406462/2025pd3532006%20(1).pdf
+sha256: 2e16dd70248f0166be4c0b4616aca32a94fb30ad5322dd016922fc9bcde245fc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1361
+ocr:
+  engine: indra
+  version: 1
+  pages: [12, 15, 16, 33, 34, 656, 657, 1095, 1096, 1100, 1101, 1105, 1106, 1122, 1123, 1316, 1317, 1354,
+    1355, 1356, 1357, 1358, 1359, 1360, 1361]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 340024
+  known: 0.989
+  low_pages: [32]
+  doubtful_pages: [33]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 32: under 70% of its words known']

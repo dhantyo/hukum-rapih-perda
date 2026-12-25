@@ -1,0 +1,26 @@
+id: perda-kota-denpasar_2_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-denpasar_2_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/244132/643.old.pdf
+sha256: e7567200afaf310a6a1faf5f6ea65656ee3c74b459dc6caa3c31835dc5eeaa08
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2689
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

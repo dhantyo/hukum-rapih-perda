@@ -1,0 +1,26 @@
+id: perda-kota-padang-sidempuan_22_2003
+jenis: perda
+tahun: '2003'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2003/perda-kota-padang-sidempuan_22_2003.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/252557/perda%20padangsidimpuan%20no.22%20thn%202003%20(1)_ok.pdf
+sha256: 71353bc2c3e2a74ac8689b5c0681b51073d89a3493c3f7ca46db9b2cd4070f2a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3373
+  known: 0.968
+  low_pages: []
+  doubtful_pages: [1]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-maros_22_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-maros_22_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/403443/Perda%20No.22%20tahun%202000%20TTG%20PERUBAHAN%20DESA%20MENJADI%20KELURAHAN.pdf
+sha256: 96240f872bd45de562aac340fcffd8dc20d5ede05fc5af3dcf75c9a512f5511e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+quality:
+  words: 922
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

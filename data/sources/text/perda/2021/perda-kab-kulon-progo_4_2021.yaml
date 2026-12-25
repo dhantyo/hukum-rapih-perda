@@ -1,0 +1,26 @@
+id: perda-kab-kulon-progo_4_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-kulon-progo_4_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/170204/Perda%20Kab.%20Kulon%20Progo%20No%204%20Tahun%202021%20ttg%20Perlindungan,%20Pemberian%20Insentif%20dan%20Kemudahan%20Penanaman%20Modal.pdf
+sha256: 75da054fbe219a81523c1f1463aa242ffb7e0d3791e60ab1e17384a7cdfd7e76
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1687
+  known: 0.973
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

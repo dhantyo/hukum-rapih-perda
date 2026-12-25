@@ -1,0 +1,26 @@
+id: perda-kab-dairi_20_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-dairi_20_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/252319/perda%20dairi%20no.20%20thn%202008_ok.pdf
+sha256: 2ad260d5780a3014d889077dacd3fb72db2c457aecc3a48694291d29fd84b168
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1960
+  known: 0.967
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

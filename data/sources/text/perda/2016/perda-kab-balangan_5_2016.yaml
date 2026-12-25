@@ -1,0 +1,26 @@
+id: perda-kab-balangan_5_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-balangan_5_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/721/Perda%202016.05-Pengendalian%20dan%20Pengawasan%20Minuman%20Beralkohol.pdf
+sha256: 73b7dca055d34e7c8cd8bf186bb8c3e10c47f141b6c808826bc1a207b7b0dc69
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3344
+  known: 0.986
+  low_pages: []
+  doubtful_pages: [16]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

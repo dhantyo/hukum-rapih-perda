@@ -1,0 +1,26 @@
+id: perda-kab-bangka-selatan_3_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-bangka-selatan_3_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/62681/Perda%20Basel%203-2017.pdf
+sha256: 626c899c018a51f681e9da6128128da234d8687b63f52a1d073186bb7b22b094
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3312
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
