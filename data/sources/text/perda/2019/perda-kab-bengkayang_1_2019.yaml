@@ -1,0 +1,26 @@
+id: perda-kab-bengkayang_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-bengkayang_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/276401/Perda%20No%201%20Tahun%202019%20ocr.pdf
+sha256: 4a5e78ab2a89140827aa4f73c4eb71bfaf9315ef068c450ef5f07236d2595bce
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1569
+  known: 0.973
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-pacitan_2_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-pacitan_2_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/385172/PERDA_NO_002_TAHUN_2025_-SALINAN-_PENYELENGGARAAN_.pdf
+sha256: 4b87329fcaa7cd67b22256e82289475a44bfe4854618795c06d891895e293452
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4325
+  known: 0.993
+  low_pages: []
+  doubtful_pages: [16]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
