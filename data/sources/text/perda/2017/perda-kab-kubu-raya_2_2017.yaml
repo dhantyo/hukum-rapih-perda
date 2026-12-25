@@ -1,0 +1,26 @@
+id: perda-kab-kubu-raya_2_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-kubu-raya_2_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/277368/PERDA-NO-2-TAHUN-2017-ocr.pdf
+sha256: b3a4a38aacd70db743fa1fa447bf8d3336f5a13e1a7a54e2a61215fffeda4267
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 2
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 370
+  known: 0.978
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

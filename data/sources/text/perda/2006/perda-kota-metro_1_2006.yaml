@@ -1,0 +1,26 @@
+id: perda-kota-metro_1_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kota-metro_1_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382552/Perda%20No.%2001%20Tahun%202006%20tg%20RPJMD%20Komet%20Tahun%202005-2010.pdf
+sha256: dfa6e7b6efb773a7f23c9004885fb6ff4765ba8f7a85a7f734751f2a059c6984
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1215
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

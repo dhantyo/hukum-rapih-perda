@@ -1,0 +1,20 @@
+id: perda-kab-landak_2_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-landak_2_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/74796/PERDA%20NO%202%202010%20TTG%20RENCANA%20INDUK%20PEMBANGUNAN%20KEPARIWISATAAN%20KABUPATEN%20%20LANDAK2010.pdf
+sha256: 0c70e4fd1e1aaca5f0b25bc663f7f8ab9137015c1e7f5f1ba028417e4054249b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 23
+quality:
+  words: 4640
+  known: 0.954
+  low_pages: [18, 19]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 18: under 70% of its words known', 'page 19: under 70% of its words known']

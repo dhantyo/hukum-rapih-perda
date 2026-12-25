@@ -1,0 +1,30 @@
+id: perda-kota-samarinda_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kota-samarinda_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/348836/Perda%20Samarinda%2001-2024%20ttg%20Pajak%20Daerah%20dan%20Retribusi%20Daerah.pdf
+sha256: c981c8ee9270086f6f77338dda4c907e358051f19cec38e218497052d2c2b812
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 221
+ocr:
+  engine: indra
+  version: 1
+  pages: [58, 191, 210, 220, 221]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 43835
+  known: 0.945
+  low_pages: [107, 163, 167, 172, 175, 177, 180, 181, 182, 183]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 107: under 70% of its words known', 'page 163: under 70% of its words known', 'page 167:
+    under 70% of its words known', 'page 172: under 70% of its words known', 'page 175: under 70% of its
+    words known', 'page 177: under 70% of its words known', 'page 180: under 70% of its words known',
+  'page 181: under 70% of its words known', 'page 182: under 70% of its words known', 'page 183: under
+    70% of its words known']

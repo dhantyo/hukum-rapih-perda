@@ -1,0 +1,26 @@
+id: perda-kab-kutai-kertanegara_6_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-kutai-kertanegara_6_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/239790/PERDA%20NO%20%206%20TAHUN%202021%20RENCANA%20PEMBANGUNAN%20JANGKA%20MENENGAH%20DAERAH%20TAHUN%202021-2026.pdf
+sha256: a3699b356093a2c92b03c48799e61b7a30973b5c691efcc5f3939e5e3c9721a2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1508
+  known: 0.976
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

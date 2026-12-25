@@ -1,0 +1,26 @@
+id: perda-kab-barito-timur_8_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-barito-timur_8_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/15441/PERDA%20NO.%208%20Tahun%202013%20RPJMD%20Tahun%202013%20-%202018.pdf
+sha256: e4d4e224f2d64de71264dfb5b2756754291047d8e7678b9967ab0024e714f6ad
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1462
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

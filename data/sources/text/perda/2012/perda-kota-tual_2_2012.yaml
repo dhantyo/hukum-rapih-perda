@@ -1,0 +1,26 @@
+id: perda-kota-tual_2_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-tual_2_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/22006/Perda%20No.%2002%20Tahun%202012.pdf
+sha256: 4e1c24d9d473bc361fe647cf259ae45683a939e1946b0dc805135b42d1bc6881
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1911
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
