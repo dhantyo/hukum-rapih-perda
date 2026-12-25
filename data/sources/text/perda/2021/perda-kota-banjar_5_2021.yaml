@@ -1,0 +1,20 @@
+id: perda-kota-banjar_5_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-banjar_5_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/171592/perda%20nomor%205%20tahun%202021%20ttg%20pertanggungjawaban%20apbd%202020_final%20perda.pdf
+sha256: 3ec0e1c713f7b78a68c96cbeaae5c6b82d2505249780a67117af76064d686d3a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+quality:
+  words: 2179
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-buton_13_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-buton_13_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/1761/Perda%20Buton%20No.13%20Tahun%202013.pdf
+sha256: 5dcb36459c8dd6f8aa63c16c0fed6c58fba11734458e1f91594426b11bf827fc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 23
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4284
+  known: 0.971
+  low_pages: []
+  doubtful_pages: [18, 19, 20, 21, 23]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

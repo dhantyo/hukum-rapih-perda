@@ -1,0 +1,26 @@
+id: perda-kab-sorong_13_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-sorong_13_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/114607/Perda%20Tahun%202007%20Nomor%2013.pdf
+sha256: c777bd57062e115c9d279ed28e9188078d35198de14b2ea3b42e21ee03031867
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1375
+  known: 0.914
+  low_pages: []
+  doubtful_pages: [3, 4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
