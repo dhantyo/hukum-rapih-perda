@@ -1,0 +1,26 @@
+id: perda-prov-lampung_4_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-prov-lampung_4_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/104973/Perda%204_2017%20Cabut%20Beberapa%20Ketentuan%20Perda%204_2013%20Pengelolaan%20Tambang%20Mineral%26Batubara.pdf
+sha256: 81ec5b833a2c80114aca9f299a75fa23eecd10d5c491e09f708812e4a61296cb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1189
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
