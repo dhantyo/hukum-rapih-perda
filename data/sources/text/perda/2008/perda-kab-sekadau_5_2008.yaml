@@ -1,0 +1,26 @@
+id: perda-kab-sekadau_5_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-sekadau_5_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/271490/Perda%20No%205%20Tahun%202008%20ocr.pdf
+sha256: 6a7b07f9068525b9aa2223749250e975aa143759bc82bc89e162cf58b9b9b5cf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1804
+  known: 0.949
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

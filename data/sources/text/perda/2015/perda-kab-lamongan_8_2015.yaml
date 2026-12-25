@@ -1,0 +1,26 @@
+id: perda-kab-lamongan_8_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-lamongan_8_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/241928/8%20Tahun%202015.pdf
+sha256: db2be65c7ab9452262ea9e49dd60254bf5e0541eeac85a80b6e705e12f8378cd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 718
+  known: 0.96
+  low_pages: []
+  doubtful_pages: [4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

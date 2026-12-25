@@ -1,0 +1,26 @@
+id: perda-kota-pekalongan_13_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-pekalongan_13_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/308904/3.1.%20Perda%20No%2013%20Tahun%202022%20-%20Garis%20Sempadan.pdf
+sha256: a8fce43a6f3552dda2da2ae89037d49e307421e4a751930ae353fe5e773e2e8d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 32
+ocr:
+  engine: indra
+  version: 1
+  pages: [18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5549
+  known: 0.967
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

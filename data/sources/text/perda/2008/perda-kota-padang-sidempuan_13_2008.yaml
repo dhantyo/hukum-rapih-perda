@@ -1,0 +1,26 @@
+id: perda-kota-padang-sidempuan_13_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kota-padang-sidempuan_13_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/249995/perda%20padangsidimpuan%20no%2013%20thn%202008_compare.pdf
+sha256: 0e55388b84b3829c594894f57b927ea37b580a6448a1a8c86ca7f447c1ee025a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2772
+  known: 0.962
+  low_pages: []
+  doubtful_pages: [12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
