@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_4_1970
+jenis: perda
+tahun: '1970'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1970/perda-kab-bantaeng_4_1970.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401234/PERDA%20NOMOR%2004%20TAHUN%201970%20TENTANG%20LAMBANG%20DAERAH%20KABUPATEN%20BANTAENG.pdf
+sha256: 3e27827725bac1ae57ad3a951919897cc8d36c67d72360fa541abcf416613bb9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 955
+  known: 0.791
+  low_pages: [4, 5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [79% of the words are known, 'page 4: under 70% of its words known', 'page 5: under 70% of its
+    words known']
