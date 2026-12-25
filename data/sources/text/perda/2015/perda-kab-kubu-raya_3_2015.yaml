@@ -1,0 +1,27 @@
+id: perda-kab-kubu-raya_3_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-kubu-raya_3_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/274566/PERDA-NO.-3-TAHUN-2015.pdf
+sha256: 5a8dc99d55db88399951f96a5fea8d85edb9dbfadf05b935d4eb2b97ee34fea5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 40
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 9518
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

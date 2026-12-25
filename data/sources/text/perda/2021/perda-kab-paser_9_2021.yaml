@@ -1,0 +1,20 @@
+id: perda-kab-paser_9_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-paser_9_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/214635/PERDA%209-2021%20TTG%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TA%202022.pdf
+sha256: 43ca3b18287be481ad10700ea21ba88ed0726a4fe4adbb48e6b1988baa558db5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+quality:
+  words: 2535
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-cilacap_7_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-cilacap_7_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/404542/Perda%20Cilacap%20Tahun%202007%20No%207_ocr.pdf
+sha256: 40e1deaf97dc53384617a5b76fd1a703e9343915462bfbf187cdc79fe102cc8d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 31
+quality:
+  words: 9015
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

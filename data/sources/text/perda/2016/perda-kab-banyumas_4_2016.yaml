@@ -1,0 +1,20 @@
+id: perda-kab-banyumas_4_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-banyumas_4_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/256276/perda%20no4%20th%202016.pdf
+sha256: be63d3d461061d5dfd341be060282e3885303aac4829cd6e151c590b74221e6a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+quality:
+  words: 3560
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

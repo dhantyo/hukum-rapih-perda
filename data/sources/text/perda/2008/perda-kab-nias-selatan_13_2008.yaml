@@ -1,0 +1,26 @@
+id: perda-kab-nias-selatan_13_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-nias-selatan_13_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/250565/Perda%20nias%20selatan%20no.13%20thn%202008.pdf
+sha256: 4f32f12628b1c0838a3b287b289e277127cf9cd906450e7a51044b2954885c5d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1816
+  known: 0.957
+  low_pages: []
+  doubtful_pages: [8, 12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
