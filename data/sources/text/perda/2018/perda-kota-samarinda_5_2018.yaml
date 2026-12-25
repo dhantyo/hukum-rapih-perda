@@ -1,0 +1,20 @@
+id: perda-kota-samarinda_5_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-samarinda_5_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/343051/perubahan-kedua-atas-peraturan-daerah-nomor-14-tahun-2011-tentang-retribusi-jasa-usaha05.pdf
+sha256: 59232d92c05da4e7f77439c0f0cd1ec59b649aade755e49ca2393abaa9bbffd1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+quality:
+  words: 428
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

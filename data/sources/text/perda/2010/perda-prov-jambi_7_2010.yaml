@@ -1,0 +1,20 @@
+id: perda-prov-jambi_7_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-prov-jambi_7_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/111401/2563PerdaNo.7Th2010.pdf
+sha256: 41d0211f00fa2ec9fb36f98b8efc77b90a1de5e0eb1020bf3dbde17d8a0500ba
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+quality:
+  words: 2483
+  known: 0.978
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

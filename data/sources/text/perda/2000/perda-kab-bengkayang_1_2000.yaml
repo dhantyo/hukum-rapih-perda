@@ -1,0 +1,20 @@
+id: perda-kab-bengkayang_1_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-bengkayang_1_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/70908/PERDA%20KAB.BKY%20NOMOR%201%20TAHUN%202000.pdf
+sha256: f01d5e727921a6a62caf349f66e307fe5c45ee5d3a874d110f0575aa783d37ca
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+quality:
+  words: 1961
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

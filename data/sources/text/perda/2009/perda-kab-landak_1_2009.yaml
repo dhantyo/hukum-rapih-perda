@@ -1,0 +1,20 @@
+id: perda-kab-landak_1_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-landak_1_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/74801/PERDA%20NO%201%20%202009%20TTG%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH.pdf
+sha256: 88247b13d35b303e7a9b05c0068150bd22fdd62c314f415a8f1a62b1c993f342
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+quality:
+  words: 1535
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

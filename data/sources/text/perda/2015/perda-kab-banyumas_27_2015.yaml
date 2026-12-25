@@ -1,0 +1,26 @@
+id: perda-kab-banyumas_27_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-banyumas_27_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/351653/Peraturan-Nomor-27-Tahun-2015-tentang-perubahan-atas-peraturan-bupati-banyumas-nomor-115-tahun-2010-tentang-petunjuk-pelaksanaan-peraturan-daerah-kabup-OCR.pdf
+sha256: 0146ceaeb9beafa7c91bde70597fe61674fe8a5540c4752850bdbb776bee3cff
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 2
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 428
+  known: 0.953
+  low_pages: []
+  doubtful_pages: [2]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

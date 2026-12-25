@@ -1,0 +1,26 @@
+id: perda-kab-sintang_8_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-sintang_8_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/278619/Perda%208%20Tahun%202008%20Tentang%20Perubahan%20APBD%20TA%202008%20ocr.pdf
+sha256: 206418efff2d8d4f1c2231f3cd5d92bd05a815e5085a927c31d7337ad0b899ae
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2104
+  known: 0.976
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

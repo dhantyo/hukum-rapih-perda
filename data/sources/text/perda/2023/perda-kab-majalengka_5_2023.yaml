@@ -1,0 +1,26 @@
+id: perda-kab-majalengka_5_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-majalengka_5_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/336992/perda2023_5pencegahandanpenanggulangankebakaran2-dikompresi3.pdf
+sha256: e838bcd44060717949cf4ea0b32a903befee2a02ca81bf7a2e662252a6b0e675
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4274
+  known: 0.984
+  low_pages: []
+  doubtful_pages: [18]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-musi-banyuasin_2_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-musi-banyuasin_2_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/46987/PERDA%20MUSI%20BANYUASIN%20NO%202%20TAHUN%202017.pdf
+sha256: a3bb7b1ccfcdda88572ee0b272987142ee03b00cbde41b29d8fa7e20873f62be
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1541
+  known: 0.976
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

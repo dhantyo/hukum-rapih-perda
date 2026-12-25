@@ -1,0 +1,20 @@
+id: perda-prov-jambi_5_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-prov-jambi_5_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/21096/Perda-No.5-Th-2009-final.pdf
+sha256: 2a463a8a9e4911e08f373ae4c484c950193eee7e9e9e3225ad8dd7abfe425bff
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 28
+quality:
+  words: 4317
+  known: 0.974
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

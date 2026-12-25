@@ -1,0 +1,26 @@
+id: perda-kab-musi-rawas_17_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-musi-rawas_17_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/8300/Perda-Kab.-Musi-Rawas-Nomor-17-Tahun-2011-Tentang-Retribusi-Izin-Trayek.pdf
+sha256: a1add9b8421ead823cab5099bdbe7307a1de79d3ced083bc79716fecbaf26931
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2771
+  known: 0.996
+  low_pages: []
+  doubtful_pages: [17]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

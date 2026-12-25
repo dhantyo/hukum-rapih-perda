@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-timur_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-prov-kalimantan-timur_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/327066/Perda%20Kaltim%2002-2023%20ttg%20Perubahan%20ke-2%20Perda%209-2016%20ttg%20Pembentukan%20Dan%20Susunan%20Perangkat%20Daerah%20Provinsi%20Kaltim.pdf
+sha256: 430fdd6d28b31229ca478e68ef299440942e1fa6737d94bb4b0f3abbeffc4fdb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1584
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

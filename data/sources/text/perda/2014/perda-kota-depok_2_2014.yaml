@@ -1,0 +1,26 @@
+id: perda-kota-depok_2_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-depok_2_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/155544/PERDA%20KOTA%20DEPOK%20THN%202014%20NO%2002%20TTG%20PERUBAHAN%20KEDUA%20ATAS%20PERDA%20NO%2005%20THN%202007%20TTG%20PENYELENGGARAAN%20ADMINISTRASI%20KEPENDUDUKAN.pdf
+sha256: e194bbbf0c8b7656a0c410872889acd3c0d69e8cee013bc7acf9497588faeb28
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3525
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-tulungagung_10_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-tulungagung_10_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/158224/PERDA%20NOMOR%2010%20TAHUN%202019%20TENTANG%20PERUBAHAN%20KEDUA%20ATAS%20PERDA%20NO%2020%20TH%202016%20TENTANG%20PEMBENTUKAN%20DAN%20SUSUNAN%20PERANGKAT%20DAERAH%20KABUPATEN%20TULUNGAGUNG.pdf
+sha256: 061aa4438fe3a3102dfaaae40018d9e7b1bd4257d5958417db3c1d357924f0c4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1646
+  known: 0.958
+  low_pages: []
+  doubtful_pages: [8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

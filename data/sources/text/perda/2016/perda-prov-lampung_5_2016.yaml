@@ -1,0 +1,27 @@
+id: perda-prov-lampung_5_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-prov-lampung_5_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/94805/Perda%205_2016%20Tarif%20Pelayanan%20RSJD%20Prov%20Lampung.pdf
+sha256: 1eb1fb8e612e8a8eea5b23b32bef0f213685f8ec8f220f707020d54001f7891c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 34
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6508
+  known: 0.962
+  low_pages: []
+  doubtful_pages: [22, 23, 25, 27, 28, 30, 31, 32]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-konawe_8_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-konawe_8_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/4903/Perda%20Konawe%20No%2008%20Tahun%202009.pdf
+sha256: e50209da0f19b8459b3a98411e2aabc4889e4a6e990190aeb73ffeeac8fd9936
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2436
+  known: 0.977
+  low_pages: []
+  doubtful_pages: [18]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

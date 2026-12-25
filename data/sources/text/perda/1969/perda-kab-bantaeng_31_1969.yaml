@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_31_1969
+jenis: perda
+tahun: '1969'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1969/perda-kab-bantaeng_31_1969.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401230/PERDA%20Nomor%2031%20Tahun%201969%20Tetang%20Pajak%20Radio.pdf
+sha256: 9f9e47e29dcb21bf93831895b4ff180aabfd577c0cd73cc8335ff59c433f4dd2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 877
+  known: 0.885
+  low_pages: []
+  doubtful_pages: [3, 4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known]

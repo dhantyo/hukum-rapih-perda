@@ -1,0 +1,26 @@
+id: perda-kota-depok_12_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kota-depok_12_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/385575/Perda%20No%2012%20Kota%20Depok%202024.pdf
+sha256: 7275cf35805fb9e0578c24cdb83ecea731f005a7557d927b628b2dee2be4554d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 296
+ocr:
+  engine: indra
+  version: 1
+  pages: [18, 19, 28, 29, 30, 31, 118, 163, 183, 292, 296]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 67290
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

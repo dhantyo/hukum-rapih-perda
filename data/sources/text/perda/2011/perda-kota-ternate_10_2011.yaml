@@ -1,0 +1,20 @@
+id: perda-kota-ternate_10_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-ternate_10_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/24470/3.%20ret.%20plyanan%20kesehatan%20-%20ok.pdf
+sha256: cca7dbe6a591c8808e8ce126b0363be948300b56d308938217a392e53283f92c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+quality:
+  words: 4646
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [19]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 19: a picture and no text']

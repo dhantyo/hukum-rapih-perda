@@ -1,0 +1,26 @@
+id: perda-prov-gorontalo_2_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-prov-gorontalo_2_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/240245/Perda%20No.%202%20th%202014%20ttg%20Rencana%20Induk%20Pembangunan%20Pariwisata%20Daerah%20Prov%20Gto.pdf
+sha256: f44370fa3b040fe9cdfcc1ecfe46b7223e890441dc6584366d7205c34e9c339e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3267
+  known: 0.977
+  low_pages: []
+  doubtful_pages: [15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

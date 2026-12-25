@@ -1,0 +1,26 @@
+id: perda-kota-banjarmasin_7_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-banjarmasin_7_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/69422/perda%20no%207%20th%202017%20Retribusi%20Rumah%20Potong%20Hewan.pdf
+sha256: 9e2285462d7221c3e2a2d9530b40d76ef858cd520925680a207547ba6ce7bc6c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2990
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
