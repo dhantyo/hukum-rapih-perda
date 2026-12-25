@@ -1,0 +1,20 @@
+id: perda-kota-jayapura_4_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-jayapura_4_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/80777/PERDA%20Rencana%20Induk%20Jaringan%20Jalan.pdf
+sha256: 67b45d6934000dd0d611f7f13f2acee13087684e3b87eb9895674b50becd508c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+quality:
+  words: 3526
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
