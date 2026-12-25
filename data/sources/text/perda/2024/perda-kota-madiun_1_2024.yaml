@@ -1,0 +1,20 @@
+id: perda-kota-madiun_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kota-madiun_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/356690/PERDA%20NOMOR%201%20TAHUN%202024%20TENTANG%20PERUBAHAN%20ATAS%20PERDA%20NOMOR%206%20TAHUN%202009%20TENTANG%20PERENCANAAN%20PEMBANGUNAN%20DAN%20PENGANGGARAN%20DAERAH.pdf
+sha256: b9c23a80e14cfcba23d20dd08d3320bb32d7fabe77d1a0600719d3ec9594ca97
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 36
+quality:
+  words: 6114
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-cilacap_1_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-cilacap_1_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/405012/Perda%20Cilacap%20Tahun%202012%20Nomor%201_ocr.pdf
+sha256: 02fff70fb978c10414056ab84eaf6800b9660fa6c78a5cdcda8fee81aff1d16f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 35
+quality:
+  words: 8562
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

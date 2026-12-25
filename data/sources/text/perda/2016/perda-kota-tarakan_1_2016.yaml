@@ -1,0 +1,20 @@
+id: perda-kota-tarakan_1_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-tarakan_1_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/251289/Perda%20Tarakan%201%20-%202016.pdf
+sha256: cebb82becabf152fdc0a8f896d60a95d3fc6028c80fce1899ac290c1c4e1ea90
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 122
+quality:
+  words: 28699
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [106]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 106: a picture and no text']
