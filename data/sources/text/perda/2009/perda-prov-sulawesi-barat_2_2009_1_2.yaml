@@ -1,0 +1,22 @@
+id: perda-prov-sulawesi-barat_2_2009_1_2
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-prov-sulawesi-barat_2_2009_1_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/62771/P_SULBAR_2_2009.rar
+sha256: 1352ef1172cd97062ee08e19e968a3ce396fc99fcfd9fbd130ecf5e109d0bc44
+bpk_sha256: 65480fcf67ab7544bba5a11437b29ed3f5a303dbddcae605ec2dce8a522f799c
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 1634
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

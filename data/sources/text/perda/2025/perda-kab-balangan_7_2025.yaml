@@ -1,0 +1,31 @@
+id: perda-kab-balangan_7_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-balangan_7_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/422647/peraturan-daerah-kabupaten-7-2025.pdf
+sha256: e00599ab846e74c90311d121ae8d541263011db22b7aed291c1bf35265ece22b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 180
+ocr:
+  engine: indra
+  version: 1
+  pages: [138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156,
+    157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176,
+    177, 178, 179, 180]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 42917
+  known: 0.94
+  low_pages: [16, 29, 162, 178]
+  doubtful_pages: [138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 153, 154, 155,
+    157, 158, 159, 160, 161, 162, 163, 164, 167, 168, 169, 170, 171, 172, 173, 175, 176, 177, 178, 179,
+    180]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 16: under 70% of its words known', 'page 29: under 70% of its words known', 'page 162:
+    under 70% of its words known', 'page 178: under 70% of its words known']

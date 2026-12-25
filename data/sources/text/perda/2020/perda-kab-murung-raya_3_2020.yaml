@@ -1,0 +1,26 @@
+id: perda-kab-murung-raya_3_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-murung-raya_3_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/218710/Perda%20Mura%20No%203%20thn%202020%20ttg%20Pembentukan%20dan%20Susunan%20Perangkat%20Daerah.pdf
+sha256: 8daee7071e538a4d72dcc62dffdff2e1bbb97a7242b67b0309b0448778a867d9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1655
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

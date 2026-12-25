@@ -1,0 +1,20 @@
+id: perda-prov-jawa-timur_6_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-prov-jawa-timur_6_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/20477/PERDA.NOMOR_6_.TAHUN_2009_.TENTANG_RETRIBUSI_PELAYANAN_KESEHATAN_DI_UNIT_PELAKSANA_TEKNIS_DINAS_KESEHATAN_PROVINSI_JAWA_TIMUR_.pdf
+sha256: 8b36af038b50fe5dbafe32ffa3e06fe433b526132219bf536a08b4939b97f04d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 78
+quality:
+  words: 9237
+  known: 0.923
+  low_pages: [64]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 64: under 70% of its words known']

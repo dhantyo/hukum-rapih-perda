@@ -1,0 +1,26 @@
+id: perda-kab-seluma_8_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-seluma_8_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/267664/PERDA%20NO%208%20TAHUN%202016.pdf
+sha256: 0c04b50c5bac39ae99529017497903a9eab5473bbdf42fb03556d4b65e5d4872
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1708
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

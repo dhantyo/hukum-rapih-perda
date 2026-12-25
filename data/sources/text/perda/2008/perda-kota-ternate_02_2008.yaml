@@ -1,0 +1,20 @@
+id: perda-kota-ternate_02_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kota-ternate_02_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/24526/LD%20Perda%20No.%202-2008.%20Kayu%20Olahan.pdf
+sha256: eda3f4b192a43c92717e3bdd1dccb066fda73ea2547edf3352ef03ee5a30dccb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+quality:
+  words: 1842
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

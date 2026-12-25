@@ -1,0 +1,28 @@
+id: perda-kab-tabalong_9_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-tabalong_9_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/418681/Perda%20No%209%20Th%202025%20Salinan.pdf
+sha256: ca03751a392cda060c153113f07ea68c92b9a856d23cced227e8f66173746814
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 66
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 15244
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-bitung_2_2019_2
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-bitung_2_2019_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/154174/Perda%20no.%202.pdf
+sha256: 0d9c8ac8324e9b10fc94e6e61139170d1bfc38d7e24b75d0b8a725fdd51029ee
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+quality:
+  words: 1645
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
