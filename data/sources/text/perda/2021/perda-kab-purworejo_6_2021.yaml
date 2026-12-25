@@ -1,0 +1,20 @@
+id: perda-kab-purworejo_6_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-purworejo_6_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/182834/PERDA%206%20TAHUN%202021.pdf
+sha256: 10c579781b72db1b20485c8eeddfa7160ec7c8bdb487c9995d17342a2fa8f75d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+quality:
+  words: 2489
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

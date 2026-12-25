@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-selatan_3_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-prov-sulawesi-selatan_3_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/399047/PERDA%203%20TAHUN%202024-PEMUDAHAN,%20PERLINDUNGAN,%20DAN%20PEMBERDAYAAN%20KOPERASI%20DAN%20USAHA%20KECIL.pdf
+sha256: cb55cc5c72788b636dd6e66ba259ca10d3e817179211ce513de3a1be9f98d246
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 44
+ocr:
+  engine: indra
+  version: 1
+  pages: [34]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 9597
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

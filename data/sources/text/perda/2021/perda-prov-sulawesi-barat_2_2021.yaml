@@ -1,0 +1,20 @@
+id: perda-prov-sulawesi-barat_2_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-prov-sulawesi-barat_2_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/164229/PERDA%20NOMOR%202%20TAHUN%202021.pdf
+sha256: 3e7220cdb3cec7c1b6da3956ab31caa9d337218a38af1630b4453a799b04aa48
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 72
+quality:
+  words: 13788
+  known: 0.982
+  low_pages: [20]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 20: under 70% of its words known']

@@ -1,0 +1,26 @@
+id: perda-kota-tasikmalaya_8_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-tasikmalaya_8_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/314367/NOMOR_8_TAHUN_2022_PERUBAHAN_APBD_TA__2022.pdf
+sha256: f8a3236b2e0a960679575ad409c13a1a0ec0cf1ea6e25f8b6b28bd90d3b23120
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2536
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
