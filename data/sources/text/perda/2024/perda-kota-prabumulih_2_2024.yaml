@@ -1,0 +1,28 @@
+id: perda-kota-prabumulih_2_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kota-prabumulih_2_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/366616/Peraturan%20Daerah%20Nomor%202%20Tahun%202024%20tentang%20Penyelenggaraan%20Perumahan,%20Kawasan%20Pemukiman%20dan%20Penanganan%20Kawasan%20Kumuh.pdf
+sha256: 43d0d33029ba9766d029052142558506492798143d23c6d3c9e74ce3fb2e80e3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 63
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 9632
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [61]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 61: a picture and no text']
