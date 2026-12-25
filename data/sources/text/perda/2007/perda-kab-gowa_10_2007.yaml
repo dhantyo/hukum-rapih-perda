@@ -1,0 +1,26 @@
+id: perda-kab-gowa_10_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-gowa_10_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/243903/perda-gowa-tahun-2007-nomor-10.pdf
+sha256: eda0597728c2c4902c0e1608317f6a8cf06cd6c1b9213197abe232af7e9a7139
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1628
+  known: 0.955
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kota-tangerang-selatan_6_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-tangerang-selatan_6_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/167727/Perda%20No.%206.pdf
+sha256: 556295171e9cd8b2a31fda1c3a3e236e256fdf1da9cad03abdbf0105dc45fd28
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3606
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
