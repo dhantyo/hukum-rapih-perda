@@ -1,0 +1,20 @@
+id: perda-prov-jawa-timur_1_2018_16
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-jawa-timur_1_2018_16.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/76048/Lampiran%20III-m%20Matriks%20Pipa%20%20Kabel.pdf
+sha256: 54ab7be9c4f44b82c0fa8187f2dbea6979ee9f23933d3949e8eb2e90667f1100
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+quality:
+  words: 6895
+  known: 0.974
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

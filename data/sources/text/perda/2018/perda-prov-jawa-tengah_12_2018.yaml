@@ -1,0 +1,27 @@
+id: perda-prov-jawa-tengah_12_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-jawa-tengah_12_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/188743/perda_12_th_2018.pdf
+sha256: 8d8d4b894e5719c51a116249da389efaa2fdddf892204277be7ce9e6417aa03e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 113
+ocr:
+  engine: indra
+  version: 1
+  pages: [53]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 17504
+  known: 0.957
+  low_pages: [31, 46, 47]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 31: under 70% of its words known', 'page 46: under 70% of its words known', 'page 47:
+    under 70% of its words known']

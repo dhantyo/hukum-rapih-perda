@@ -1,0 +1,26 @@
+id: perda-kab-buru_3_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-buru_3_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/143934/Perda%20No%203_Retribusi%20Tempat%20Rekreasi%20dan%20Olaraga.pdf
+sha256: 8b6e6b4e38fb227927e12b1b4545283b56ac9323a25a7bf4520f84675f71cfd7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2270
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

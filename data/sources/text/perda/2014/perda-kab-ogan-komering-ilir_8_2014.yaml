@@ -1,0 +1,26 @@
+id: perda-kab-ogan-komering-ilir_8_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-ogan-komering-ilir_8_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/233305/PERDA-08-2014-APBD-TA.-2015.pdf
+sha256: d5b77e0ebba6d573d42aac7d7a56312a5660e3f44c2eec1fc2f8487b6fc0670d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1432
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

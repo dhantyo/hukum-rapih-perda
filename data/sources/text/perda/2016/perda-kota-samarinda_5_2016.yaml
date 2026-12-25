@@ -1,0 +1,20 @@
+id: perda-kota-samarinda_5_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-samarinda_5_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/53062/LD.%20Perda%20No.5%20Th.2016%20Ttg%20RPJMD%20Kota%20Samarinda%20Th.2016%20-%202021.Salinan.pdf
+sha256: e84b95168554ff198bc1c1a31d6dd0e395e02f20b0773d19604f05b3360ef16f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+quality:
+  words: 2300
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

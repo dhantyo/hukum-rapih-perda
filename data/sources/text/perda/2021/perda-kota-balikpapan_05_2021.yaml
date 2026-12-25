@@ -1,0 +1,26 @@
+id: perda-kota-balikpapan_05_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-balikpapan_05_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/346495/Perda%20Balikpapan%2005-2021%20ttg%20Penataan%20dan%20Pemberdayaan%20Pedagang%20Kaki%20Lima.pdf
+sha256: f323fa53c9e3bfdc8d4284b55980d69e84ab860a515da40decac6e2c1e233a51
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2261
+  known: 0.988
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

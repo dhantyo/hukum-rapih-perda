@@ -1,0 +1,26 @@
+id: perda-kab-ogan-komering-ilir_14_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-ogan-komering-ilir_14_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/233441/Perda_14_2021.pdf
+sha256: f6ad50d63e5a7e9ea8999093b51c0c8fd8606a447ad11947f5cb64b706c272c4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 817
+  known: 0.967
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

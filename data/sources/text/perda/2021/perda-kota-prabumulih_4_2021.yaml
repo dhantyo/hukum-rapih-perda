@@ -1,0 +1,26 @@
+id: perda-kota-prabumulih_4_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-prabumulih_4_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/236603/Perda%20Nomor%204%20Tahun%202021%20s.pdf
+sha256: af7dd7c1c61a7251a62a1599163ba91975a1e760896c7b3e61f9ef356d1cdc64
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2563
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

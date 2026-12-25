@@ -1,0 +1,28 @@
+id: perda-prov-sumatera-selatan_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-prov-sumatera-selatan_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/250416/Perda%20Sumsel%20No%201%20Tahun%202019.pdf
+sha256: 31ed3293f4ddf4a8dec848ec2f26d483d7181a00178c419e68c78fdfe7f5299b
+bpk_sha256: 9e31ead128cfa17d288c922f4aeed8b87d8357bbb6aa5e6e32643c1950ff2a5c
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 984
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
