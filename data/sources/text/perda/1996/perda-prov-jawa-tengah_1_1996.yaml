@@ -1,0 +1,27 @@
+id: perda-prov-jawa-tengah_1_1996
+jenis: perda
+tahun: '1996'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1996/perda-prov-jawa-tengah_1_1996.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/360199/Perda%20Prov%20Jateng%20Tahun%201996%20No%201_ocr.pdf
+sha256: 92e52d08b08e3733381feb03df4900cb343509fe11a42c30e2f593a3ddfe4ab1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 29
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3592
+  known: 0.983
+  low_pages: []
+  doubtful_pages: [29]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
