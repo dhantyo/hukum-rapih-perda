@@ -1,0 +1,26 @@
+id: perda-kab-kendal_13_2013_19
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-kendal_13_2013_19.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/287490/19_PATEBON.pdf
+sha256: 2e0c88cf2225c26e906f0826956d333cbab7c372da80c84726302dc6aab27ae5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 143
+  known: 0.902
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

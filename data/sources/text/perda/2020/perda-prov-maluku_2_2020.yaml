@@ -1,0 +1,20 @@
+id: perda-prov-maluku_2_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-maluku_2_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/140347/PERDA%20NO%202%20TAHUN%202020.pdf
+sha256: 3c446ccc95471a6327e2f32943c2edd59050534f8f57139640bbf70e6c50cf35
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 48
+quality:
+  words: 7812
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
