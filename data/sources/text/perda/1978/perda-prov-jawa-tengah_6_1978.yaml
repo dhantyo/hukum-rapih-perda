@@ -1,0 +1,26 @@
+id: perda-prov-jawa-tengah_6_1978
+jenis: perda
+tahun: '1978'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1978/perda-prov-jawa-tengah_6_1978.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/360288/Perda%20Prov%20Jateng%20Tahun%201978%20No%206_ocr.pdf
+sha256: f0fc4145ab3b028b7a2007a659f5fd3be2f4ed6f5ba7d2495428d6e3c6be35bd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3117
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
