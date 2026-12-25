@@ -1,0 +1,26 @@
+id: perda-kab-bone_37_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-bone_37_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/238476/PERATURAN%20BUPATI%20NO.%2037%20TAHUN%202021%20TENTANG%20PERUBAHAN%20KETIGA%20ATAS%20PERATURAN%20BUPATI%20BONE%20NOMOR%2060%20TAHUN%202020%20TENTANG%20PENJABARAN%20ANGGARAN%20DAN%20BELANJA%20DAERAH%20TAHUN%20ANGGARAN%202021.pdf
+sha256: d334d0fa32bf202450d5d59a42ffbe1fbce8e486a7323ca797750af77a9545c3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1347
+  known: 0.982
+  low_pages: []
+  doubtful_pages: [7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

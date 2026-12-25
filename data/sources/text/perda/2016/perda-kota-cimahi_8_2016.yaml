@@ -1,0 +1,20 @@
+id: perda-kota-cimahi_8_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-cimahi_8_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/52753/Perda%20Kota%20Cimahi%20No.8%20Tahun%202016.pdf
+sha256: d0d9c08d0b9b99c2fd445e58b0eb5aea2cfbc0a50a544bb0023647ae137fff2d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 26
+quality:
+  words: 3208
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-malang_10_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kota-malang_10_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/9429/document(6).pdf
+sha256: 9e7dd08a8f81822622c5495028e73e0ec4cb3629df490d5fd0ce6f8dfbc98985
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 29
+quality:
+  words: 6333
+  known: 0.828
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [83% of the words are known]
