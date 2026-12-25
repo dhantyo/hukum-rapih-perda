@@ -1,0 +1,26 @@
+id: perda-kab-pamekasan_8_2015_7
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-pamekasan_8_2015_7.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/247771/PERDA%20NOMOR%208%20TAHUN%202015-LAMPIRAN%20III.7.pdf
+sha256: 583066fd67f14a2ae9f71fc5117193b8b8b179aadd7a2f0529bbccb423c26a13
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1371
+  known: 0.966
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

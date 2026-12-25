@@ -1,0 +1,26 @@
+id: perda-kab-konawe-selatan_5_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-konawe-selatan_5_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/5248/Perda%20Konawe%20Selatan%20No.%2005%20Tahun%202012.pdf
+sha256: b05feb9834c04eb0e0cd846f0cc2e8ed789961ee8a410c4ce94944b9b5c1d4d4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1506
+  known: 0.902
+  low_pages: [9]
+  doubtful_pages: [8, 9, 10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 9: under 70% of its words known']

@@ -1,0 +1,20 @@
+id: perda-prov-jawa-timur_10_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-prov-jawa-timur_10_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/14656/PERDA.NOMOR_10_.TAHUN_2014_.TENTANG_PERTANGGUNGJAWABAN_PELAKSANAAN_ANGGARAN_PENDAPATAN_DAN_BELANJA_DAERAH_PROVINSI_JAWA_TIMUR_TAHUN_ANGGARAN_2013_.pdf
+sha256: 3c9956efd756f89e4b9b041e2f480b31dd1295e84d6aca71844f73cb7f47c2c1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+quality:
+  words: 1784
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

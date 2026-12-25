@@ -1,0 +1,26 @@
+id: perda-kab-semarang_5_1993
+jenis: perda
+tahun: '1993'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1993/perda-kab-semarang_5_1993.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/363809/Perda%20Kab.%20Semarang%201993%20No%205_ocr.pdf
+sha256: 01807422ef20f0775479f75cf21a7a6affd81ac1fab8fa4c778de9ae83c4a8a0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 979
+  known: 0.949
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
