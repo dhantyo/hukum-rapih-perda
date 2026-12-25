@@ -1,0 +1,27 @@
+id: perda-kab-lampung-tengah_1_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-lampung-tengah_1_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/391204/Perda%20LT%20No%201%20Tahun%202025%20tentang%20Penghormatan%20perlindungan%20dan%20pemenuhan%20hak%20penyandang%20disabilitas%20ocr.pdf
+sha256: 6f015af477b6dca2c0754ee2384a455af3c454e49a8b2799e928609beccabfe1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 37
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 8058
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

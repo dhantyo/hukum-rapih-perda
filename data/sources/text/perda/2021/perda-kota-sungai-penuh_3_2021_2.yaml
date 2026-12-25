@@ -1,0 +1,21 @@
+id: perda-kota-sungai-penuh_3_2021_2
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-sungai-penuh_3_2021_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/179861/Perda%203%20Tahun%202021%20perubahan%20Nama%20Jalan-Lampiran.pdf
+sha256: 8849f94f9abff088de10a8929a96af751d1f5d219e8ff8c8e5568c1d4eea4eae
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+quality:
+  words: 1580
+  known: 0.693
+  low_pages: [2, 3, 4, 5]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [69% of the words are known, 'page 2: under 70% of its words known', 'page 3: under 70% of its
+    words known', 'page 4: under 70% of its words known', 'page 5: under 70% of its words known']
