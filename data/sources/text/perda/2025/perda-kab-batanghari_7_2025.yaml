@@ -1,0 +1,26 @@
+id: perda-kab-batanghari_7_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-batanghari_7_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/418242/PERDA%20NOMOR%207%20TAHUN%20202505052026.pdf
+sha256: 6a875a2fdd864e9f293e6be17bd04677e3babaade752e1d4c39a8acf12b35b9e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1036
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

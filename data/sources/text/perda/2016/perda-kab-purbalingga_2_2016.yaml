@@ -1,0 +1,20 @@
+id: perda-kab-purbalingga_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-purbalingga_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/10858/KAB_PURBALINGGA_2_2016.pdf.pdf
+sha256: ea7045a44ffb760a366746277376cd22a42f099afaf2039cd16e0ac1770b5674
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 37
+quality:
+  words: 8461
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

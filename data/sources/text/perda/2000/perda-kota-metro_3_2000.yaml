@@ -1,0 +1,26 @@
+id: perda-kota-metro_3_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kota-metro_3_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382177/Perda%20No.%203%20Tahun%202000%20ttg%20Pajak%20Hiburan.pdf
+sha256: 8830a4e08f054958603098eb223fcf2544189c6606b3e73493b1bcabc191e58f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 23
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3336
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

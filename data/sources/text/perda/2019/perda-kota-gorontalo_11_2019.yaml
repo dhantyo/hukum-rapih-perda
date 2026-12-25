@@ -1,0 +1,26 @@
+id: perda-kota-gorontalo_11_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-gorontalo_11_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/123474/PERDA%20No.%2011%20th%202019%20ttg%20APBD%20TA%202019.pdf
+sha256: 35e218dc21de069a9a59c7032f10fa34c792d78b1aba7eabd65a9e3291efba28
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1461
+  known: 0.993
+  low_pages: []
+  doubtful_pages: [13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

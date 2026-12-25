@@ -1,0 +1,26 @@
+id: perda-prov-papua-barat_9_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-prov-papua-barat_9_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/262495/Perda%20PB%20Nomor%209%20Tahun%202007%20ttg%20Perubahan%20Perda%20IJB%20No%203%20th%202006%20ttg%20SOTK%20Setda%20Prov%20IJB.pdf
+sha256: 9de2a36b509bf7708ea322502148cd20b37117b36ed2ff41fefc8e89a2c77552
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 885
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

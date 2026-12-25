@@ -1,0 +1,26 @@
+id: perda-kab-banyuasin_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-banyuasin_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/327905/PERDA%20NO%202%20TAHUN%202023.pdf
+sha256: 3a813b1a757f9e13c4151f34d8b4cb4228c52037ad11104dabaa02b1b38976e3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3313
+  known: 0.982
+  low_pages: []
+  doubtful_pages: [15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

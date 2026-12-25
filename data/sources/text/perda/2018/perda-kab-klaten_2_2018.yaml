@@ -1,0 +1,20 @@
+id: perda-kab-klaten_2_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-klaten_2_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/200545/Perda-no-2-Tahun-2018.pdf
+sha256: 1d8b8e9eab08c0c9a8dd05f84d662c336b816b359d82a3291345e6ee5413db44
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+quality:
+  words: 2483
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
