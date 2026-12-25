@@ -1,0 +1,26 @@
+id: perda-kab-kebumen_6_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-kebumen_6_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/314790/Perda%20No%206%20Tahun%202021%20ocr.pdf
+sha256: e649e0cc916804652b26825112d8eb84043436eab61a48c3ac6e568854333adc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1081
+ocr:
+  engine: indra
+  version: 1
+  pages: [5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 155648
+  known: 0.973
+  low_pages: [1030]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1030: under 70% of its words known']

@@ -1,0 +1,27 @@
+id: perda-kab-pemalang_10_1993
+jenis: perda
+tahun: '1993'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1993/perda-kab-pemalang_10_1993.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/362412/Perda%20Kab.%20Pemalang%20Tahun%201993%20No%2010_ocr.pdf
+sha256: 3b9132091439b6d74e3a17ba4d860ba4f89f4447713069eaa6521f816f80813f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1670
+  known: 0.781
+  low_pages: [4, 6, 7]
+  doubtful_pages: [4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [78% of the words are known, 'page 4: under 70% of its words known', 'page 6: under 70% of its
+    words known', 'page 7: under 70% of its words known']
