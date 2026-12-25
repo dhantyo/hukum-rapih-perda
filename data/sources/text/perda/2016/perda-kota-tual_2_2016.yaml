@@ -1,0 +1,26 @@
+id: perda-kota-tual_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-tual_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/241645/PERDA%20KOTA%20TUAL%20NO.%202%20TAHUN%202016%20(ekstrak).pdf
+sha256: 494ee284fd2bba2b4b3842877a90f4ea62fcf5f5de2dcfcb5a6d84d2e5bd1038
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1935
+  known: 0.966
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

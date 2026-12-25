@@ -1,0 +1,26 @@
+id: perda-kab-bone_2_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-bone_2_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/230621/PERDA%20NO.%202%20TAHUN%202018%20TENTANG%20PERTANGGUNGJAWABAN%20PELAKSANAAN%20APBD%20T.A.%202017.pdf
+sha256: 4cf795bc38687a9c116a5f5f10e53351c5e489c23fc2cc580ce9542bcc321615
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1844
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

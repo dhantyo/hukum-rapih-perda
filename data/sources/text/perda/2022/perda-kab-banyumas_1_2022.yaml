@@ -1,0 +1,20 @@
+id: perda-kab-banyumas_1_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-banyumas_1_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/204911/jdih_30052209043862942636f1472.pdf
+sha256: bd73e0cab5f62b309623b5d6cb50d9281b7bdf322d211609b0ee3b748704355f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 26
+quality:
+  words: 4491
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

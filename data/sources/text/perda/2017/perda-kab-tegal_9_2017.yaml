@@ -1,0 +1,26 @@
+id: perda-kab-tegal_9_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-tegal_9_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/91829/17pdkabtegal09.pdf
+sha256: bc9a61f4ab71a3bc37a81c0e5ea61bf45851a9e1a69bb0acefd7a65e1e67becd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1971
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

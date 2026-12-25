@@ -1,0 +1,27 @@
+id: perda-kota-sawahlunto_2_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-sawahlunto_2_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/257158/Perda%20No%202%20Th%202018.pdf
+sha256: 2837a3d7e260763e664215a27536cdb0b4e55acfffb7d12db0878913d0bbeedb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1213
+  known: 0.812
+  low_pages: [6, 7, 8]
+  doubtful_pages: [6, 7, 8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [81% of the words are known, 'page 6: under 70% of its words known', 'page 7: under 70% of its
+    words known', 'page 8: under 70% of its words known']

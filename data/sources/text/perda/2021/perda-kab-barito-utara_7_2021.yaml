@@ -1,0 +1,26 @@
+id: perda-kab-barito-utara_7_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-barito-utara_7_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/224730/Perda%20Barut%20No.%207%20Tahun%202021%20ttg%20Anggaran%20Pendapatan%20dan%20Belanja%20Daerah%20TA%202022.pdf
+sha256: b3ce20252485fac4b65d875134733a9d4c647732d010e9724d2dc474bb655c73
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2761
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
