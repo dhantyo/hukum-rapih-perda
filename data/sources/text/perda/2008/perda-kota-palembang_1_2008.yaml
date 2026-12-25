@@ -1,0 +1,20 @@
+id: perda-kota-palembang_1_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kota-palembang_1_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/1283/Perda-Nomor-1-Tahun-2008-tentang-Penyelenggaraan-dan-Retribusi-Terminal.pdf
+sha256: 8b934304f6c6a71be7c53253cc8a81e4478af5a65105c415eda841947a9ede7c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+quality:
+  words: 2987
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

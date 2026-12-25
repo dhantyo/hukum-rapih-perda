@@ -1,0 +1,20 @@
+id: perda-kota-batam_2_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kota-batam_2_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/165869/Perda_Btm_2004_N0_2.pdf
+sha256: d0605623b9b9df1a0b3e2d6d47a06a8f9141cb31d0f112cb10e5febdd226dabf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 63
+quality:
+  words: 18091
+  known: 0.976
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

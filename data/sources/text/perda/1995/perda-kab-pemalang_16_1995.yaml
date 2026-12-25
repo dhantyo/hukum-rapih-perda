@@ -1,0 +1,26 @@
+id: perda-kab-pemalang_16_1995
+jenis: perda
+tahun: '1995'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1995/perda-kab-pemalang_16_1995.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/361687/Perda%20Kab.%20Pemalang%20Tahun%201995%20No%2016_ocr.pdf
+sha256: 8aaf871d8b9902b38ca04d51862629525a7badd6213c1574df4d4692e83a0b2f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3642
+  known: 0.969
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

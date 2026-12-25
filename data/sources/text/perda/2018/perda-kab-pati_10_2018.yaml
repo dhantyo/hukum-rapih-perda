@@ -1,0 +1,20 @@
+id: perda-kab-pati_10_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-pati_10_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/109947/10.%20PERDA%20NO%2010%20TAHUN%202018%20TTG%20PERUB%20II%20PERDA%2011%20TH%202011%20TTG%20RET%20JASA%20USAHA.pdf
+sha256: 33251f17cceade7a9a36852063f6ac58d338c46deddff1f2cbae6a0b3b0d11c3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 22
+quality:
+  words: 3763
+  known: 0.97
+  low_pages: [13]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 13: under 70% of its words known']
