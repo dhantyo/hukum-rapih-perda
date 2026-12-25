@@ -1,0 +1,26 @@
+id: perda-kab-musi-banyuasin_1_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-musi-banyuasin_1_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/232517/Perda-No-1-Tahun-2014-ttg-APBD-TA-2014.pdf
+sha256: e5433029f69e5da80313c20893823cab25d35d452e5934d2739b8fa798d9bf1e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1909
+  known: 0.99
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: [12]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 12: a picture and no text']

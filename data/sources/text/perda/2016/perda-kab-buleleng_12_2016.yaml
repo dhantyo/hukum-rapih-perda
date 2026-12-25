@@ -1,0 +1,22 @@
+id: perda-kab-buleleng_12_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-buleleng_12_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/5469/PENYELENGGARAAN%20ADMINISTRASI%20KEPENDUDUKAN%20_418111.pdf
+sha256: 00fd575b1773ce7f7311a93259f00ac02f76edc836c969d1ee22ae55a7ca0841
+bpk_sha256: 42422318e724e5eb0109189a58216b415382b816d3395c65ae4397f53bd44f4a
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 48
+quality:
+  words: 7681
+  known: 0.978
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

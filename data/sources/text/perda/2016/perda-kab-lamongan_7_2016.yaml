@@ -1,0 +1,26 @@
+id: perda-kab-lamongan_7_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-lamongan_7_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/228440/7%20PERUB%20KELIMA%20ATAS%20PERDA%20NO%209%20TH%202001%20TTG%20PERUSAHAAN%20DAERAH%20BANL%20PERKREDITAN%20RAKYAT%20BANK%20DAERAH%20LAMONGAN.pdf
+sha256: bcd05de74f9d799ac26e57b46cc9abdb4a963d35771299ca66d34eb994b81422
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 936
+  known: 0.943
+  low_pages: []
+  doubtful_pages: [4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

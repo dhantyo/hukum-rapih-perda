@@ -1,0 +1,20 @@
+id: perda-kab-purbalingga_2_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-purbalingga_2_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/169395/Perda_Nomer_2_Perubahan_Perda_05_Tahun_2012_setelah_pansus.pdf
+sha256: d14866fefaac6080a291823fea1f868f8e1bbd2fd029890207311545baadf37e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 2276
+  known: 0.975
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
