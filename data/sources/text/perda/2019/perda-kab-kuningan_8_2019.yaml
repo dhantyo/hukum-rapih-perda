@@ -1,0 +1,26 @@
+id: perda-kab-kuningan_8_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-kuningan_8_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/239915/Perda%20Kuningan%208%20TAHUN%202019%20(PERTANGGUNGJAWABAN%20APBD%20TA%20200001.pdf
+sha256: ef7f4ee17832d5cc12beed4be3a68218351f23b44649530156f9da8e9c44ab31
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2692
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

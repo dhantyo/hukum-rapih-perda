@@ -1,0 +1,26 @@
+id: perda-kab-belitung-timur_2_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-belitung-timur_2_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/370542/Perda%20Belitung%20Timur%20Nomor%202%20Tahun%202024%20tentang%20Perubahan%20Atas%20Peraturan%20Daerah%20Kabupaten%20Belitung%20Timur%20Nomor%206%20Tahun%202014%20Tentang%20Pendidikan%20Baca%20Tulis%20Al-Qur%27an.pdf
+sha256: dd30d26c5bec0d78a509d4cbc2c10294a774f4bda7b87dcdf50bbb8d57396b16
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2080
+  known: 0.965
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

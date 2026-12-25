@@ -1,0 +1,20 @@
+id: perda-kab-blora_5_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-blora_5_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/402555/2025PD3316005_1.pdf
+sha256: 36fb55057a9dc83ef802573efacafe3a48664a96d4b6161212840c238cbf4d67
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 194
+quality:
+  words: 33527
+  known: 0.931
+  low_pages: [150]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 150: under 70% of its words known']

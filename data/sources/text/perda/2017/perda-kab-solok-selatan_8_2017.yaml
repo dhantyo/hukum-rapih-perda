@@ -1,0 +1,26 @@
+id: perda-kab-solok-selatan_8_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-solok-selatan_8_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/66809/PERDA%20NO%208%20TAHUN%202017%20ttg%20Anggaran%20Pendapatan%20dan%20Belanja%20Daerah%20Tahun%20Anggaran%202018.pdf
+sha256: 22c240195d1d082c651b7e40d168d9c43a8f09b4a978ac439e13d1aa76c9e8c4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1653
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

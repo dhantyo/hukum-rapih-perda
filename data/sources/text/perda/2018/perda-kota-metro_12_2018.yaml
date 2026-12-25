@@ -1,0 +1,26 @@
+id: perda-kota-metro_12_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-metro_12_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382425/Perda%20No.%2012%20Tahun%202018%20ttg%20Perubahan%20Kedua%20atas%20Peraturan%20Daerah%20Kota%20Metro%20Nomor%205%20Tahun%202011%20tentang%20Penyelenggaraan%20Pendaftaran%20Penduduk%20dan%20Pencatatan%20Sipil.pdf
+sha256: 71aa3cee96c7dcd97ea6f33926732d82e683dfe1c29b2e3447e99a785bf022dd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5112
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-gorontalo_3_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-gorontalo_3_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/235516/Perda%20No.%203%20th%202015%20ttg%20Perubahan%20ats%20Perda%20Kab.Gto%20No.%201%20th%202012%20ttg%20Retribusi%20Jasa%20Umum.pdf
+sha256: 35b8b8f2b80c126e0b5f0d8bc7df13155469082bc0aba093e55a874ab3701ade
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 578
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

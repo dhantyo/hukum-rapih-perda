@@ -1,0 +1,21 @@
+id: perda-kab-tulang-bawang-barat_15_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-tulang-bawang-barat_15_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/90981/PERDA%20NMR%2015%20TTG%20PERUBAHAN%20KAMPUNG%20MENJADI%20TIYUH.pdf
+sha256: 6aa110791848520e00906fcb75faeec41ce2cc15b20355a3f44e8c479078445c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+quality:
+  words: 1165
+  known: 0.876
+  low_pages: [6, 7, 8]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known, 'page 6: under 70% of its words known', 'page 7: under 70% of its
+    words known', 'page 8: under 70% of its words known']

@@ -1,0 +1,26 @@
+id: perda-kab-manggarai_3_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-manggarai_3_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/367879/Perda%20Manggarai%20No.%203%20Tahun%202023.pdf
+sha256: 81aecd39c36b6e7eb1439c9a6ffaf804a58c593fb989e7d2e10779d38b231428
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2784
+  known: 0.992
+  low_pages: []
+  doubtful_pages: [16]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

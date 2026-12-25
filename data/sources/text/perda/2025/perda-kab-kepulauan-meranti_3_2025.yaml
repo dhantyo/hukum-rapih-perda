@@ -1,0 +1,26 @@
+id: perda-kab-kepulauan-meranti_3_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-kepulauan-meranti_3_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/397863/PERATURAN%20DAERAH%20NOMOR%203%20TAHUN%202025%20BERSIH.pdf
+sha256: 6ab0d69da36cd8ffeead8cdc9b2990589bb831542acf1065827e6c553bb419df
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1175
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

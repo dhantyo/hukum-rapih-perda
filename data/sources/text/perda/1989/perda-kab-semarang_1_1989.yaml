@@ -1,0 +1,26 @@
+id: perda-kab-semarang_1_1989
+jenis: perda
+tahun: '1989'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1989/perda-kab-semarang_1_1989.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/363619/Perda%20Kab.%20Semarang%201989%20No%201_ocr.pdf
+sha256: 67ce23fc28c454187512834c6e6fed2b74606de6b9e88c5def05ae955607a1fc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1681
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-prov-papua-barat_1_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-prov-papua-barat_1_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/262511/Perda%20PB%20Nomor%201%20Tahun%202015%20tentang%20Pertanggungjawaban%20APBD%20Prov%20PB%20TA%202014.pdf
+sha256: 7027c7ee850b8153d94e6625a09b17a8d2479e5a040521ee5146b5c6fed247cb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1492
+  known: 0.988
+  low_pages: []
+  doubtful_pages: [16]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

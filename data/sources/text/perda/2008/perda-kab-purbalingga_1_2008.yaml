@@ -1,0 +1,22 @@
+id: perda-kab-purbalingga_1_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-purbalingga_1_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/219745/Perda-Nomor-1-Tahun-2008_tentang_Pelayanan_Publik_di_Kabupaten_Purbalingga.pdf
+sha256: 70e5bb5051467e04895a83a3bdfe94da177439637ed042ff330020a60be876dd
+bpk_sha256: dbeaed5d9d3533148a327d8504c3b5559a3e45281720ff654303c943d16b8156
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+quality:
+  words: 2880
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

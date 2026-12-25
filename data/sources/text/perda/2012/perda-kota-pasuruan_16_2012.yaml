@@ -1,0 +1,20 @@
+id: perda-kota-pasuruan_16_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-pasuruan_16_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/11926/Perda.16-2012.Perubahan%20APBD%202012.pdf
+sha256: 80944e8c8d2cdf55270f4b81dd3f3ca66f964669829fe8f420d7367513df98f8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+quality:
+  words: 3010
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

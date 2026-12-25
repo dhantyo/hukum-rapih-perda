@@ -1,0 +1,26 @@
+id: perda-kab-wajo_4_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-wajo_4_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401786/PERDA%20NOMOR%204%20TAHUN%202024%20TENTANG%20PERUBAHAN%20APBD%20TA.%202024.pdf
+sha256: ac5628bb7c748909520c5898a1b81e641718467e2a9f5a8cf90bc51d1a52a73b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1743
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

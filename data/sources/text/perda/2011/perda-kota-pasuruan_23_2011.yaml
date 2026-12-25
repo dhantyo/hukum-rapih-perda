@@ -1,0 +1,20 @@
+id: perda-kota-pasuruan_23_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-pasuruan_23_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/11511/Perda.23-2011.Cabut%20Perda%20No.7-1998.Pjk.%20Pengambilan%20%26%20Pengolahan%20Bahan%20Galian%20Gol.%20C.pdf
+sha256: 38e40c858cdb9c853ebc8e6de0dc56887d43265d4d907beba0cac044c9bcb7f7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+quality:
+  words: 490
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

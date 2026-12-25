@@ -1,0 +1,20 @@
+id: perda-prov-jawa-timur_2_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-jawa-timur_2_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/313384/Perda%20No.%202%20Tahun%202020%20tentang%20Perubahan%20Perda%20No.%201%20Tahun%202019%20ttg%20Trantibum.pdf
+sha256: e8a1ac637620f400d1cfe8f3e3a1d31f3b251d313e513c5f8a2ab5728f9edff4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 24
+quality:
+  words: 3670
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

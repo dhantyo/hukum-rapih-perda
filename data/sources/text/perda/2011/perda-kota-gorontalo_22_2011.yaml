@@ -1,0 +1,26 @@
+id: perda-kota-gorontalo_22_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-gorontalo_22_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/97373/PERDA%20Kota%20Gorontalo%20No%2022%20th%202011%20ttg%20Bantuan%20Keuangan%20Kepada%20Partai%20Politik.pdf
+sha256: b13ddf712b2c9543ad167be596fda189b5dc5ad3f39b28e648533aa59ee0b917
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1682
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

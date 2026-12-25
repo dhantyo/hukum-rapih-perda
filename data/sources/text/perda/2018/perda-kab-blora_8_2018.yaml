@@ -1,0 +1,20 @@
+id: perda-kab-blora_8_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-blora_8_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/82860/PERDA%208-2018-LKD.pdf
+sha256: f4702f1de8830de887f1ee6d208333d570383796e6438980849764736785027d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 22
+quality:
+  words: 3741
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

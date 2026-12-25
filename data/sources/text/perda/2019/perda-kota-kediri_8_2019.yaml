@@ -1,0 +1,25 @@
+id: perda-kota-kediri_8_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-kediri_8_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/114906/8%20PERDA%202019%20TENTANG%20LP2B%20Kota%20Kediri_.pdf
+sha256: 0a13d3d84b0b8792032d5c66bce45a7afcdc71bca61da28d5e2c87cae0ec6054
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 50
+quality:
+  words: 6196
+  known: 0.901
+  low_pages: [35, 37, 38, 39, 40, 41, 42, 45, 46, 47, 48, 49]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages:
+    cs: [34]
+verdict: poor
+problems: ['page 35: under 70% of its words known', 'page 37: under 70% of its words known', 'page 38:
+    under 70% of its words known', 'page 39: under 70% of its words known', 'page 40: under 70% of its
+    words known', 'page 41: under 70% of its words known', 'page 42: under 70% of its words known', 'page
+    45: under 70% of its words known', 'page 46: under 70% of its words known', 'page 47: under 70% of
+    its words known', 'page 48: under 70% of its words known', 'page 49: under 70% of its words known']

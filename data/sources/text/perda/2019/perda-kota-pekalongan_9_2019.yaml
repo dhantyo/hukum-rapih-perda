@@ -1,0 +1,26 @@
+id: perda-kota-pekalongan_9_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-pekalongan_9_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/199767/2019perda3375009.pdf
+sha256: 298b9db8fe771420910e2a31c3fc5a914d7042df1105190be6471701bb7a8f02
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2874
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

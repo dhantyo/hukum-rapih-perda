@@ -1,0 +1,20 @@
+id: perda-prov-daerah-khusus-ibukota-jakarta_4_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-prov-daerah-khusus-ibukota-jakarta_4_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/361119/2006PERDA0031004.pdf
+sha256: 0d6c07eff86b5eee4b343dd867c1fcd4dedaa6931e0eb2139c1183ec9fe53a48
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+quality:
+  words: 1552
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
