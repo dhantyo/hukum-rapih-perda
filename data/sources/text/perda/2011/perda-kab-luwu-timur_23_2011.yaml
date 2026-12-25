@@ -1,0 +1,26 @@
+id: perda-kab-luwu-timur_23_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-luwu-timur_23_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/395342/PERDA%20NO%2023%20TAHUN%202011_01.pdf
+sha256: ae2374ee9bfb52dccae2cc03639d4c2a790d16dc792c7ecff574c4c3ae93170d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 483
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

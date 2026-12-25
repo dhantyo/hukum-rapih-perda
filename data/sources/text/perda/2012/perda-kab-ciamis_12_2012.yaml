@@ -1,0 +1,20 @@
+id: perda-kab-ciamis_12_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-ciamis_12_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/328665/12%20Tahun%202012%20OPD%20Perubahan%20Kedua.pdf
+sha256: 9925dd2b4c8a25138d578054eab391ec467f837096901605244c36f6281f108b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 26
+quality:
+  words: 4687
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

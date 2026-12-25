@@ -1,0 +1,20 @@
+id: perda-prov-sulawesi-utara_2_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-prov-sulawesi-utara_2_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/287216/Perda%20No%202%20Tahun%202022.pdf
+sha256: f49c8fdb244a231dd3d048b7a533ddb26053a04041fec561159e6632354d4c7b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+quality:
+  words: 1670
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

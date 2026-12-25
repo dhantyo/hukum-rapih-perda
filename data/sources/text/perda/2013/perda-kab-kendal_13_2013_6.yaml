@@ -1,0 +1,26 @@
+id: perda-kab-kendal_13_2013_6
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-kendal_13_2013_6.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/287477/5_SINGOROJO.pdf
+sha256: 533b8e0ac185b65b3746e2de289049948a5f42844e60e071e377ac80dd837f21
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 146
+  known: 0.884
+  low_pages: []
+  doubtful_pages: [1]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known]

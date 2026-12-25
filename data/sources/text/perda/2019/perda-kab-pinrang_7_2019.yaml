@@ -1,0 +1,26 @@
+id: perda-kab-pinrang_7_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-pinrang_7_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/238418/Peraturan-Daerah-Nomor-7-Tahun-2019%20PINRANG.pdf
+sha256: 597563b62597bab5fdec173d1807185224fa0121d2d7227ec6b6b5f25beb6e30
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 579
+  known: 0.96
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
