@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-timur_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-prov-kalimantan-timur_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/118793/PERDA.1.2019.pdf
+sha256: a7e94e7e64eafee030b25e202c4dc1e8c7a2d161c7f1483e0d347ad1ff2059b8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3061
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

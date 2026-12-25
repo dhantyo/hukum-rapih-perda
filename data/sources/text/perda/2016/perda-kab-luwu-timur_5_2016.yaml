@@ -1,0 +1,26 @@
+id: perda-kab-luwu-timur_5_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-luwu-timur_5_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/393602/PERATURAN%20BUPATI%20LUWU%20TIMUR%205%202016.pdf
+sha256: d5a8aaa01e69de33c4329b6a13744714b78ed3a7dd3229c78e31aa5944f31b4e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1245
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
