@@ -1,0 +1,26 @@
+id: perda-kab-tabalong_3_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-tabalong_3_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/418685/3.pdf
+sha256: c86623b656909d643c122ade99bfab8a795943d200cb8cb59334745f1e12444d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3214
+  known: 0.966
+  low_pages: []
+  doubtful_pages: [13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-mojokerto_4_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-mojokerto_4_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/21535/4%20Tahun%202016.pdf
+sha256: f0ddc6cb27d333ccebfb9741f1201b5929e36ed7de1172b66fe9c63fa2c1a5ae
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+quality:
+  words: 4076
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

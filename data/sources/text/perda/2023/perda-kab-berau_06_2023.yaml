@@ -1,0 +1,26 @@
+id: perda-kab-berau_06_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-berau_06_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/354493/Perda%20Berau%2006-2023%20ttg%20Anggaran%20Pendapatan%20dan%20Belanja%20Daerah%20Tahun%20Anggaran%202024.pdf
+sha256: d582435b2002c60357e0fe4f5b5bda1ec9a226e742f95607a197142fefd9495c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2142
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

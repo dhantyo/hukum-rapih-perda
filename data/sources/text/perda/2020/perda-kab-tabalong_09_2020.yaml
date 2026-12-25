@@ -1,0 +1,20 @@
+id: perda-kab-tabalong_09_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-tabalong_09_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/188208/09%202020.pdf
+sha256: e8f40cfc372734b53802425fdfdd7fd1ba240221b1f2411fc0bbcfd44a586b8b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 50
+quality:
+  words: 11182
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

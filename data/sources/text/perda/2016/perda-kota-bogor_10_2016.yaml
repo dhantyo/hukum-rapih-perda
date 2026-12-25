@@ -1,0 +1,30 @@
+id: perda-kota-bogor_10_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-bogor_10_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/134294/perda_nomor_10_tahun_2016_final_1.pdf
+sha256: b25488e745cd73c3f17def3de95e386e3cd52068e7dae11300f331fedfa9f242
+bpk_sha256: d055c4017215fefff356e6c654a9db941499e6077cc7d004874352ab79e430c5
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 52
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4483
+  known: 0.995
+  low_pages: []
+  doubtful_pages: [43]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

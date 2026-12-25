@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_2_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kab-temanggung_2_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/334707/PERDA_kab__No_02_Tahun_2004_tentang_ORGANISASI_DAN_TATA_KERJA_SEKRETARIAT_DAERAH_KABUPATEN_TEMANGGUNG_ocr.pdf
+sha256: e74142021212a46ec08582c1ad278f53301bdc3c7039750611be774e3ef74286
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1453
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

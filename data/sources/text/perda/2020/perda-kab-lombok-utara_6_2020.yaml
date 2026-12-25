@@ -1,0 +1,26 @@
+id: perda-kab-lombok-utara_6_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-lombok-utara_6_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/130787/PERDA%20NOMOR%206%20TAHUN%202020%20TENTANG%20PENGAKUAN%20DAN%20PERLINDUNGAN%20MASYARAKAT%20HUKUM%20ADAT.pdf
+sha256: e016313bed422e9c4e4a5a1e7ea1d5afdbc674832932f277b7c0b4123ddcad74
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4736
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
