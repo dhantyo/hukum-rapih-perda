@@ -1,0 +1,20 @@
+id: perda-kota-tasikmalaya_1_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-tasikmalaya_1_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/167675/1%20POKOK-POKOK%20PENGELOLAAN%20KEUANGAN%20DAERAH.pdf
+sha256: c5f87d5a7d9d2eeb8ed611d803a0468a5c6a8d7b50fd9ccb68399e57b74c1c76
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 89
+quality:
+  words: 19617
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

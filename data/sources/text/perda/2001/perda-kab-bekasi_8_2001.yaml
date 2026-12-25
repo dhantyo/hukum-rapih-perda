@@ -1,0 +1,20 @@
+id: perda-kab-bekasi_8_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-bekasi_8_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/344429/Perda%20Nomor%2008%20Tahun%202001%20ttg%20PENGELOLAAN%20PASAR%20DAN%20TEMPAT%20PERBELANJAAN.pdf
+sha256: 35d64bb60b3b11ce5df97d9161c7d2f22a35a6759a0cc11da4fe0830438c2a5c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+quality:
+  words: 2796
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
