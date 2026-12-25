@@ -1,0 +1,26 @@
+id: perda-kab-konawe-selatan_7_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-konawe-selatan_7_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/5307/Perda%20Konawe%20Selatan%20No.%2007%20Tahun%202011.pdf
+sha256: 00731bf79315f2c7ecc606a25b691efbffe073e2b3772d60ebbd4aaa9adf09fc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3004
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

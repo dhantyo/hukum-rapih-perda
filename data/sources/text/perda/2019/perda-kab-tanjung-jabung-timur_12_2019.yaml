@@ -1,0 +1,26 @@
+id: perda-kab-tanjung-jabung-timur_12_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-tanjung-jabung-timur_12_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/127455/perda-no-12-tahun-2019-tentang-apbd-tahun-2020.pdf
+sha256: d1b90da7aab5c045894178b7e71898b728dfcb68881c81a01d733b91b6cf9056
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1675
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

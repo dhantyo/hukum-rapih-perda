@@ -1,0 +1,20 @@
+id: perda-kab-maros_12_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-maros_12_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/21080/PERDA-NO.12-TAHUN-2011-TTG-PAJAK-PENERANGAN-JALAN.pdf
+sha256: 0492cc328c92fd34ad919d5a88591abf5c41265cee17c10bd2cfc4ba0e4f9967
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+quality:
+  words: 4105
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
