@@ -1,0 +1,26 @@
+id: perda-kota-ambon_11_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kota-ambon_11_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/417569/PERDA%20NO%2011%20TAHUN%202025%20PERUBAHAN.pdf
+sha256: 74650787ed9e3d6916049a35744f4eaa2e19d97bfe7107a4fab0309e8dbd4be5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2394
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

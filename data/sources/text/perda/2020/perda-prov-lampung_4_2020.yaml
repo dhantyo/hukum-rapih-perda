@@ -1,0 +1,26 @@
+id: perda-prov-lampung_4_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-lampung_4_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/380129/Perda%20Nomor%204%20Tahun%202020.pdf
+sha256: dcb92f30c2e9a39577e5f019c6da74e77ae11c543e94499e9e4349a64b84fd95
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2571
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [11]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 11: a picture and no text']

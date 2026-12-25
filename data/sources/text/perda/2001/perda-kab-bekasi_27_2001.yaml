@@ -1,0 +1,20 @@
+id: perda-kab-bekasi_27_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-bekasi_27_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/344488/Perda%20Nomor%2027%20Tahun%202001%20ttg%20PAJAK%20PARKIR.pdf
+sha256: c81ee4e1879621c0ddf51f9a9b72b6df946bd58a563b2f5e0ccb9f4fae256988
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+quality:
+  words: 2915
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

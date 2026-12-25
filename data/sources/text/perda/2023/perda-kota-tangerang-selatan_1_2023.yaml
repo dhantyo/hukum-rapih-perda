@@ -1,0 +1,26 @@
+id: perda-kota-tangerang-selatan_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-tangerang-selatan_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/330284/PERDA%201%20TAHUN%202023.pdf
+sha256: 979ebf9cce6732331f4e1b93183d8fa2d677ec198e527a328f90e3d563910893
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 134
+ocr:
+  engine: indra
+  version: 1
+  pages: [9, 134]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 27644
+  known: 0.963
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

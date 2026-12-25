@@ -1,0 +1,23 @@
+id: perda-kab-pekalongan_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-pekalongan_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/330767/Perda%20Kab.%20Pekalongan%20Tahun%202021%20No%201_ocr.pdf
+sha256: b404dc16e62c351fbb9ba7e55c81d7457e646f3863821f8fc32f3f866487cf45
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 906
+quality:
+  words: 139284
+  known: 0.971
+  low_pages: [34, 786, 789, 790, 791, 795, 856, 859]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 34: under 70% of its words known', 'page 786: under 70% of its words known', 'page 789:
+    under 70% of its words known', 'page 790: under 70% of its words known', 'page 791: under 70% of its
+    words known', 'page 795: under 70% of its words known', 'page 856: under 70% of its words known',
+  'page 859: under 70% of its words known']

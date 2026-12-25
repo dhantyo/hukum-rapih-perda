@@ -1,0 +1,26 @@
+id: perda-kab-kapuas-hulu_17_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-kapuas-hulu_17_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/343302/_media_peraturan_2023_2023perbup017.pdf
+sha256: e6ed720d99fbbcdd74e60eeb4380073f227b61bea014edd9a52973bb7dcf3652
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1751
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

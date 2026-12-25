@@ -1,0 +1,20 @@
+id: perda-prov-jambi_9_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-prov-jambi_9_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/216475/PERDA%20NO%209%20TAHUN%202021.pdf
+sha256: f2c5feec1d27881e76188ef121d7fb5f0250aaad0be31e5162e82f5d61297b8b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+quality:
+  words: 2300
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

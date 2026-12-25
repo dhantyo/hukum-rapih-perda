@@ -1,0 +1,26 @@
+id: perda-kota-mataram_4_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kota-mataram_4_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/412010/PERDA%20NOMOR%204%20TAHUN%202025%20tentang%20Rumah%20Sakit%20Umum%20Daerah%20H.%20Moh.%20Ruslan%20Kota%20Mataram_OCR.pdf
+sha256: 629f38e6688ca60fb3a772acfcb59c3018691a30742eee3fbd8a30a0f88988dd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1716
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

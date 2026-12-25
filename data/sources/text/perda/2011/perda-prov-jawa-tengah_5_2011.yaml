@@ -1,0 +1,20 @@
+id: perda-prov-jawa-tengah_5_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-prov-jawa-tengah_5_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/191369/perda_5_th_2011.pdf
+sha256: 1249edb9c04427ab4dd8873679e97219e5a40c3d0c461d32502b2e9819db781a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+quality:
+  words: 611
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

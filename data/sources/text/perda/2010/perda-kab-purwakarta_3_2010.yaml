@@ -1,0 +1,20 @@
+id: perda-kab-purwakarta_3_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-purwakarta_3_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/150478/LD%20NO%203%20THN%202010%20PERDA%20PEMAKAIAN%20KEKAYAAN%20DAERAH%20BIDANG%20KESEHATAN%2017-05-2010.pdf
+sha256: cd2dc4b89089940d25cc64becacacdb6309ce742084bcefb54a2cf1a49f53c17
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 24
+quality:
+  words: 3030
+  known: 0.956
+  low_pages: [17]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 17: under 70% of its words known']

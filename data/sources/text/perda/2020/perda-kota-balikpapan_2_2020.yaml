@@ -1,0 +1,26 @@
+id: perda-kota-balikpapan_2_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-balikpapan_2_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/168271/Perda%20No.02%20Tahun%202020.pdf
+sha256: b7d147126653c7119754b6c11c1793afaf59a99b5af04b2cba322161a55ef270
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1782
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
