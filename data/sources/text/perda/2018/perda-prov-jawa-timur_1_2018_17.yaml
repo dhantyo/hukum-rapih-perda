@@ -1,0 +1,20 @@
+id: perda-prov-jawa-timur_1_2018_17
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-jawa-timur_1_2018_17.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/76049/Lampiran%20III-n%20Matriks%20Migrasi%20%20Biota.pdf
+sha256: 14d659ffd449af36b2e207c231b9cf0ded4d331e3367af07e05aced629273ea8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+quality:
+  words: 3165
+  known: 0.969
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
