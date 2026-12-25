@@ -1,0 +1,26 @@
+id: perda-kab-pidie_03_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-pidie_03_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/385884/QANUN%20NOMOR%203%20TAHUN%202024.pdf
+sha256: 72c74fe936a28f8b3cd35a1ce56f053e7dab437d772a807b7a5587f0a2fcb130
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2134
+  known: 0.993
+  low_pages: []
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

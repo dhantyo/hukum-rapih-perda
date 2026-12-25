@@ -1,0 +1,26 @@
+id: perda-kab-mentawai_19_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-mentawai_19_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/259495/Perbup%20No%2019%20Tahun%202015.pdf
+sha256: d212c2a0e09dba582ef55da655125cfc9e0e873583e05408b36ba4ee61aa8d53
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 909
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

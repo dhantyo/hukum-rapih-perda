@@ -1,0 +1,20 @@
+id: perda-kab-gunung-mas_6_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-gunung-mas_6_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/14465/PERDA%20NO%206%20TAHUN%202013%20Penyertaan%20Modal%20pada%20PT%20Bank%20Kalteng.pdf
+sha256: 67081ccd9dd78627f301847fa4a0a6a63c99733a3ce2f06ef09e9d0b6cd1e274
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+quality:
+  words: 2048
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

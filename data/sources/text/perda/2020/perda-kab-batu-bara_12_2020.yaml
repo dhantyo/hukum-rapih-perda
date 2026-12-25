@@ -1,0 +1,20 @@
+id: perda-kab-batu-bara_12_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-batu-bara_12_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/395810/PERDA_BATUBARA%20NO_12_TAHUN_2020_.pdf
+sha256: 441a89fae48bc05b9869ab7d14ed45153ab87a8be737f8ed7b49c8734622c4b2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 101
+quality:
+  words: 31108
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

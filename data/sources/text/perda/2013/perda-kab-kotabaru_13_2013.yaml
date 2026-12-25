@@ -1,0 +1,26 @@
+id: perda-kab-kotabaru_13_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-kotabaru_13_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12378/13-Perda%20pencabutan%20perda%20retribusi%20daerah%20(Paripurna).pdf
+sha256: 0b5ed315d0db11eecf226c07e80f644c9fdf69e4ab1b99c10504f8260adc90b2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1149
+  known: 0.989
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

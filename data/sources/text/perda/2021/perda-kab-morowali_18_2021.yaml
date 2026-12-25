@@ -1,0 +1,26 @@
+id: perda-kab-morowali_18_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-morowali_18_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/207976/Perda%20Nomor%2018%20Tahun%202021%20Tentang%20Retribusi%20Pengunaan%20Tenaga%20Kerja%20Asing.pdf
+sha256: 29ad86b7e1f7ee63a7fc0f5d62dc6092bd3f9e85791ade53860f819369a1bb76
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2657
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

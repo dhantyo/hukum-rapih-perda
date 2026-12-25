@@ -1,0 +1,20 @@
+id: perda-kab-tanah-bumbu_15_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-tanah-bumbu_15_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/87248/2013%20PERDA%20No.%2014%20LTD%20Perubahan%20kedua.pdf
+sha256: f73b7458614b16388d920f3d0d1cd33c060cbf0bd7da600517b81b068450393d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+quality:
+  words: 1165
+  known: 0.971
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [7]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 7: a picture and no text']

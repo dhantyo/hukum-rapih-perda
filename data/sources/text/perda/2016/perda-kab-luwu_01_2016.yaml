@@ -1,0 +1,24 @@
+id: perda-kab-luwu_01_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-luwu_01_2016.doc
+bpk_url: https://peraturan.bpk.go.id/Download/109744/LD%20NOMOR%201%20TAHUN%202016.doc
+sha256: 661d09fe96763e6a5c8bcee74ed7569abdf12dd50b376f967c79fdfc31419683
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 90
+quality:
+  words: 8288
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [40, 42, 44, 46, 58, 62, 76, 78, 80, 82, 88, 90]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 40: a picture and no text', 'page 42: a picture and no text', 'page 44: a picture and
+    no text', 'page 46: a picture and no text', 'page 58: a picture and no text', 'page 62: a picture
+    and no text', 'page 76: a picture and no text', 'page 78: a picture and no text', 'page 80: a picture
+    and no text', 'page 82: a picture and no text', 'page 88: a picture and no text', 'page 90: a picture
+    and no text']
