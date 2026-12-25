@@ -1,0 +1,26 @@
+id: perda-kota-tarakan_5_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-tarakan_5_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/44158/KOTA_TARAKAN_5_2017_TTG%20PERUBAHAN%20KEDUA%20ATAS%20PERATURAN%20DAERAH%20NOMOR%201%20TAHUN%202012%20TENTANG%20RETRIBUSI%20JASA%20UMUM.pdf
+sha256: dd2988f21b91e29df9681fd52fc4083e231fa78747612e8ba4b8d4c7dc9df05b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1105
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

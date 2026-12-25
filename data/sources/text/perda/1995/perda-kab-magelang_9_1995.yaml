@@ -1,0 +1,26 @@
+id: perda-kab-magelang_9_1995
+jenis: perda
+tahun: '1995'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1995/perda-kab-magelang_9_1995.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401412/Perda%209%201995_OCR.pdf
+sha256: 9a44ba9d224f4c1821e8ecb9a6f51ed9b998297c91a7b9e5aaa0184af87331f0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1107
+  known: 0.93
+  low_pages: []
+  doubtful_pages: [5, 6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
