@@ -1,0 +1,26 @@
+id: perda-kab-nias_9_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-nias_9_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/252527/PERDA%20NIAS%20NO.%209%20THN%202012_compare.pdf
+sha256: b1e1b763284312549b4e81e7bf2dffc36f81e4475fbffe1e56968ed1b36a5f78
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1662
+  known: 0.9
+  low_pages: [8]
+  doubtful_pages: [1, 4, 6, 8, 11, 12, 13, 15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 8: under 70% of its words known']
