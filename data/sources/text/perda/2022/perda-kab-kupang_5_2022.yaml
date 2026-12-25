@@ -1,0 +1,26 @@
+id: perda-kab-kupang_5_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-kupang_5_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/301154/PERDA%20NO%205%20TAHUN%202022%20ttg%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TAHUN%20ANGGARAN%202023..pdf
+sha256: 7d5b2666fda4bca117acacbe363914a52c7ddc5f964d7654ba0bcaf114b64eb5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2339
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

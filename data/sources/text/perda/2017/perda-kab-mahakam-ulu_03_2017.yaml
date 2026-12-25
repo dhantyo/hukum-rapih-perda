@@ -1,0 +1,26 @@
+id: perda-kab-mahakam-ulu_03_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-mahakam-ulu_03_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/223780/Perda%20Mahulu%2003-2017%20ttg%20Perubahan%20APBD%20TA%202017.pdf
+sha256: 8af119a607e9deae15c0424d5e671693598ed30defcf3a79215e5e90856f8eb5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1518
+  known: 0.98
+  low_pages: []
+  doubtful_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
