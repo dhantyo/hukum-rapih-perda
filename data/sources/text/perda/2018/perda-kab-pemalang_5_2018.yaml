@@ -1,0 +1,26 @@
+id: perda-kab-pemalang_5_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-pemalang_5_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/93331/Perda%20Nomor%205%20Tahun%202018.pdf
+sha256: 95e259759d6537b62e31f08be33e1667107e90e30778453997a83b7265ba776a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2024
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

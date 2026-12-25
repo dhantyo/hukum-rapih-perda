@@ -1,0 +1,20 @@
+id: perda-kota-tangerang_100_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-tangerang_100_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/318619/Perwal%20100%20tahun%202022.pdf
+sha256: 945ec65a4017dc2a3c207091967f892cf0391c0171cc24ba8691652256b2a3fb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+quality:
+  words: 3305
+  known: 0.964
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

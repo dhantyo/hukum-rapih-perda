@@ -1,0 +1,26 @@
+id: perda-kab-wonosobo_7_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kab-wonosobo_7_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/299288/20161114125343_Perda_Nomor_7.pdf
+sha256: a5e6ea2bffc601b8adba3ced6796c5881e3b46382f4dc68b7a4a17000859fbc3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3516
+  known: 0.969
+  low_pages: []
+  doubtful_pages: [14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

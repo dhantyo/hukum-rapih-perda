@@ -1,0 +1,26 @@
+id: perda-kota-palembang_3_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-palembang_3_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/235651/PERDA-3-2015.pdf
+sha256: cb913d01a96d7608bef84e21f00982cafb9a545ae57d7d3f22b39a9220b5765d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4444
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
