@@ -1,0 +1,26 @@
+id: perda-kab-pamekasan_18_2012_4
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-pamekasan_18_2012_4.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/49987/PERDA%20NOMOR%2018%20TAHUN%202012-LAMPIRAN%20III.3.Pekerjaan%20Umum,%20Perencanaan%20Pembangunan,%20Perhubungan.pdf
+sha256: d7818254f2fc58279213d63617e6428e69c80782eb3856900e9db948e7c69830
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2072
+  known: 0.978
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
