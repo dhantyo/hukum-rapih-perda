@@ -1,0 +1,27 @@
+id: perda-prov-daerah-khusus-ibukota-jakarta_11_1992
+jenis: perda
+tahun: '1992'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1992/perda-prov-daerah-khusus-ibukota-jakarta_11_1992.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/409581/1992PERDA003111-OCR.pdf
+sha256: 9852e798f36d48749ec572ae8a58258520ee7460b92ed5c751e8dd337d41a4ab
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 31
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6743
+  known: 0.967
+  low_pages: []
+  doubtful_pages: [18, 25]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
