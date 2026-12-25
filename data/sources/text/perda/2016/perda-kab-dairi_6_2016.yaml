@@ -1,0 +1,26 @@
+id: perda-kab-dairi_6_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-dairi_6_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/10037/Perda%20Nomor%206%20Tahun%202016.pdf
+sha256: 1eba235cc063a6756df179431dba45c7b2245acde5742de41490b67bf85783f4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1104
+  known: 0.976
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kota-baubau_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-baubau_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/279103/1%20RENCANA%20PEMBANGUNAN%20JANGKA%20PANJANG%20DAERAH%20KOTA%20BAUBAU%20TAHUN%202005-2025.pdf
+sha256: 23d8bb016d374aed649330e0972efc313cbe1032bf053dfce30854c0bf555026
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1455
+  known: 0.94
+  low_pages: []
+  doubtful_pages: [5, 7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

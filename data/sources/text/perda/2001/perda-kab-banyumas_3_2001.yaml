@@ -1,0 +1,26 @@
+id: perda-kab-banyumas_3_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-banyumas_3_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/349730/PEA1C0~1.PDF
+sha256: 4b4c602632c13e257b4b97b71f8ab1bca51cb5f4f26c28d37512b1c672097121
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1748
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

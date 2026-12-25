@@ -1,0 +1,26 @@
+id: perda-prov-bengkulu_12_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-prov-bengkulu_12_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/111904/Perda%20Provinsi%202017-12%20Perubahan%20Perda%20Provinsi%202011-10%20Retribusi%20Jasa%20Usaha.pdf
+sha256: 801e7aff6478568cc3fbdae65a294ed89d7a09c0e1e52a5b776e895c3dfb37e9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4136
+  known: 0.975
+  low_pages: []
+  doubtful_pages: [18]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

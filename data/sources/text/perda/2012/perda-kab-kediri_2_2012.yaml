@@ -1,0 +1,20 @@
+id: perda-kab-kediri_2_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-kediri_2_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/20230/KAB_KEDIRI_2_2012.pdf
+sha256: 25bf40c3d5a1e0bdba82a8c817ec86cd3bd21d0589fd8bc5687df8cc108f78ee
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+quality:
+  words: 3550
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

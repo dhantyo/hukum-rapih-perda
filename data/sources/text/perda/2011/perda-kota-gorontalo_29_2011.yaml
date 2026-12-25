@@ -1,0 +1,26 @@
+id: perda-kota-gorontalo_29_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-gorontalo_29_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/97396/PERDA%20Kota%20Gorontalo%20No%2029%20th%202011%20ttg%20Retribusi%20Pemakaian%20Kekayaan%20Daerah.pdf
+sha256: a9e68d9d4c09089421cd14c65b8b48bc49391ff6e62fb8a6ee0c76b56afc4529
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3468
+  known: 0.988
+  low_pages: []
+  doubtful_pages: [19]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

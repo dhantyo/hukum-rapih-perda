@@ -1,0 +1,26 @@
+id: perda-prov-papua-barat_21_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-prov-papua-barat_21_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/334758/PERDA%20PAPUA%20BARAT%20No%2021%20Tahun%202022%20Tentang%20TATA%20CARA%20PEMBERIAN%20PERTIMBANGAN%20GUBERNUR%20TERHADAP%20PERJANJIAN%20INTERNASIONAL.pdf
+sha256: 765c434fd19cdd072bf4bab8c10dc162a7b319905bbb8aff6497271b62483bec
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1329
+  known: 0.982
+  low_pages: []
+  doubtful_pages: [7, 10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

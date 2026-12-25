@@ -1,0 +1,26 @@
+id: perda-kab-berau_3_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-berau_3_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/73473/PERDA%20NOMOR%203%20TAHUN%202015%20TENTANG%20PEMBENTUKAN%20ORGANISASI%20DAN%20TATA%20KERJA%20LEMBAGA%20LAIN.pdf
+sha256: 505e502404215e7ebb5bef73856319f708108b3da5e8a89e8617843e367a8518
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3162
+  known: 0.971
+  low_pages: []
+  doubtful_pages: [17, 18, 19]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

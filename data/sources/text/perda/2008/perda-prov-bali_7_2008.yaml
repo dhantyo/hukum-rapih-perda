@@ -1,0 +1,20 @@
+id: perda-prov-bali_7_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-prov-bali_7_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/77117/PERDA_7_2008.pdf
+sha256: c262ee8e128de953cddf2997af06728f7e523a042c075108c339736dab0fd6a3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 33
+quality:
+  words: 6119
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

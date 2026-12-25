@@ -1,0 +1,21 @@
+id: perda-kab-halmahera-barat_4_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-halmahera-barat_4_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/302534/PERDA%20KABUPATEN%20HALBAR%20NOMOR%204%20TAHUN%202022.pdf
+sha256: 38306420e61ed8024b080cf5a5bbd535dc390afb7831a961c195dca46f57b5c2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 23
+quality:
+  words: 5687
+  known: 0.889
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [11, 15, 19]
+  maps: []
+  languages: {}
+verdict: poor
+problems: [89% of the words are known, 'page 11: a picture and no text', 'page 15: a picture and no text',
+  'page 19: a picture and no text']

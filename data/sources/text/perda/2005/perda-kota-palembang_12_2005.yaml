@@ -1,0 +1,21 @@
+id: perda-kota-palembang_12_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kota-palembang_12_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/227786/PERDA-12-2005.pdf
+sha256: 7ff02309bdce33015dca41b42497012822420ffe90863b203a01e533108f9f3a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+quality:
+  words: 1993
+  known: 0.801
+  low_pages: [6, 8]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [80% of the words are known, 'page 6: under 70% of its words known', 'page 8: under 70% of its
+    words known']
