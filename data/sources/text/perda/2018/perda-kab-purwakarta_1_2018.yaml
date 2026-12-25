@@ -1,0 +1,26 @@
+id: perda-kab-purwakarta_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-purwakarta_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/265346/NOMOR%201%20TAHUN%202018,%20Kab%20Purwakarta,%20PERDA.pdf
+sha256: 9e32d260afb69a73c6e2fbf8fd1714f5e9db27228b4d3e310a5c4545b284582e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 872
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
