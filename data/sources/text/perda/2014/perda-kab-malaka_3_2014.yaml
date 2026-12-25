@@ -1,0 +1,26 @@
+id: perda-kab-malaka_3_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-malaka_3_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/252087/Perda%20Malaka%20No.%203%20Tahun%202014.pdf
+sha256: 3192c8eec08f86785d5c278c14ffc67f1a8a5f48fee9db3113d07c3c1c4d6f7b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2658
+  known: 0.965
+  low_pages: [14]
+  doubtful_pages: [13, 14, 17]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 14: under 70% of its words known']

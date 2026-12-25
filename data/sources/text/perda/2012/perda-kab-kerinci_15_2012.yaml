@@ -1,0 +1,22 @@
+id: perda-kab-kerinci_15_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-kerinci_15_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/38762/LD_NO_15_2012_.pdf
+sha256: 3ba73a9857b8ecbbd693e1684fc0757120794123280a5383ed6285c507e319dd
+bpk_sha256: 4cd2da525029aa498e3f10ae8a0448a1afb732f48e463bf62e7cc588b8cc3e3d
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+quality:
+  words: 675
+  known: 0.97
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

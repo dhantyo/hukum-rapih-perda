@@ -1,0 +1,20 @@
+id: perda-kota-makassar_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-makassar_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/340371/PERDA%20NO%201%20TAHUN%202023.pdf
+sha256: 3d394dcbf5c1cbffbe0fb331edb19e2efcb507d885695dbce5c0a4ce99a5ab6f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 23
+quality:
+  words: 4898
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

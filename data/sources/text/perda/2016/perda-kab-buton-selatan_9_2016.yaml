@@ -1,0 +1,22 @@
+id: perda-kab-buton-selatan_9_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-buton-selatan_9_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/141018/Perda%20Nomor%209%20Tahun%202016%20ttg%20Retribusi%20Pelayanan%20Kesehatan.pdf
+sha256: 4bd6e7cfc457a67cd58f121b322a5c6981a478aed026d896a8f24b8661b33e6f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 40
+quality:
+  words: 5868
+  known: 0.906
+  low_pages: [27, 28, 29, 30, 32, 34]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 27: under 70% of its words known', 'page 28: under 70% of its words known', 'page 29:
+    under 70% of its words known', 'page 30: under 70% of its words known', 'page 32: under 70% of its
+    words known', 'page 34: under 70% of its words known']

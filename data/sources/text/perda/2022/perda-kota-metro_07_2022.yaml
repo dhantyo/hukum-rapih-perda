@@ -1,0 +1,26 @@
+id: perda-kota-metro_07_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-metro_07_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/369070/PERDA%20NO.%207%20TAHUN%202022%20TTG%20PERUBAHAN%20APBD%20TAHUN%202022.pdf
+sha256: 3adfbcabd7890979105a6280d4e927fde3f1d978bcd54053c747a8f24717266b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2455
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
