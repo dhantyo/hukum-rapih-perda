@@ -1,0 +1,26 @@
+id: perda-kota-banjarmasin_4_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kota-banjarmasin_4_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/395352/PERDA%20NO%204%20TAHUN%202024.pdf
+sha256: 94b8b086126978d69771ddcaa672619225e1dea38211e0deb0d67946c66c9f9a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2151
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
