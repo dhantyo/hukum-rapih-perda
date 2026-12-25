@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-utara_5_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-kalimantan-utara_5_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/92546/Peraturan%20Daerah%20Nomor%205%20Tahun%202018%20Tentang%20Retribusi%20Perpanjangan%20Izin%20Mempekerjakan%20Tenaga%20Kerja%20Asing.pdf
+sha256: 54fb742956bd99c9556a278abe3cdff79a0e3009c49aa3819d89c60df4fa35fd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2917
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
