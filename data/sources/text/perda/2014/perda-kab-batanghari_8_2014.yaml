@@ -1,0 +1,26 @@
+id: perda-kab-batanghari_8_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-batanghari_8_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/259834/733.%20PERDA%20NOMOR%208%20TAHUN%202014.pdf
+sha256: 054ba652e9ff9e292814b5a87ff55528fe7c5c47cdc61cab58b7fc61082122a0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1198
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-poso_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-poso_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/102038/PERDA%20NO%201%20TAHUN%202018%20TENTANG%20PENGANGKATAN%20DAN%20PEMBERHENTIAN%20PERANGKAT%20DESA.pdf
+sha256: 23954dafdc2dbff9516dd896f3c32c497770a9e3a60af9ac4f1cf5a64c05d98a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 23
+quality:
+  words: 5238
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kota-metro_9_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kota-metro_9_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382524/Perda%20No.%2009%20Tahun%202008%20ttg%20Retribusi%20Pelayanan%20Kesehatan.pdf
+sha256: ca8f12ae59dfc635938e9df738b6691fadc6b0ef4a1c230338bcfb2ec63434fe
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4196
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

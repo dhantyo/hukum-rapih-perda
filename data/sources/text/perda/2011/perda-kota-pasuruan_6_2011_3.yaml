@@ -1,0 +1,20 @@
+id: perda-kota-pasuruan_6_2011_3
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-pasuruan_6_2011_3.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/11487/Perda.06.lamp.b.pdf
+sha256: e4c72184e267198414dce0c56290d0f2e2783b0988ae5d22e1c6f42abacd552a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1
+quality:
+  words: 67
+  known: 0.851
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [85% of the words are known]
