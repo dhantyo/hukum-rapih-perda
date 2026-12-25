@@ -1,0 +1,20 @@
+id: perda-kota-banjar_32_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kota-banjar_32_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/285342/Perda%20No.32-2004%20(IMB-Dinas%20Tarkim).pdf
+sha256: 36d31b6b3348d7c44aef74442556f35e20e369e70830bbd389383ec05ffa92f4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 23
+quality:
+  words: 4565
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

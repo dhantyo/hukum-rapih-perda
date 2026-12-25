@@ -1,0 +1,20 @@
+id: perda-kota-kediri_6_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-kediri_6_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/356660/PERDA_6_Pertanggungjwban_Pelaksanaan_APBD_TA_2021_(1).pdf
+sha256: 646c9673b5d826a2b7fde6608ed0d6a3f9e4cf2d4468293e7a9edac59d6e55b6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 1671
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

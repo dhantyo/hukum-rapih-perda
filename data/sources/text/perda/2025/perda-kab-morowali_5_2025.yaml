@@ -1,0 +1,28 @@
+id: perda-kab-morowali_5_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-morowali_5_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/405995/Perda%20Morowali_05_2025_Penyelenggaraan%20Pertanian.pdf
+sha256: 03c4853c163a9d71ffe5a612d18d8e776fc79d355ad7e1c484d20ff3aafd21d9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 59
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55, 56, 57, 58, 59]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 12575
+  known: 0.989
+  low_pages: []
+  doubtful_pages: [44, 45]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

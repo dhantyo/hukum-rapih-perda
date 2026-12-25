@@ -1,0 +1,20 @@
+id: perda-kab-nias_2_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-nias_2_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/224519/Perda%20Nomor%202%20Tahun%202020_PABPD%202020.pdf
+sha256: 67afa33331d4d845b2778419b76137399020ac3cda4ee073628209278462a13e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+quality:
+  words: 2834
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,27 @@
+id: perda-kota-palembang_8_2003
+jenis: perda
+tahun: '2003'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2003/perda-kota-palembang_8_2003.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/227751/PERDA-8-2003.pdf
+sha256: d31676edc130985154401d5aedd437111076418826fd67ee8c09767bf92dca4b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [2, 4, 5, 6, 8, 9, 11, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2979
+  known: 0.877
+  low_pages: [3, 7, 10, 15]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known, 'page 3: under 70% of its words known', 'page 7: under 70% of its
+    words known', 'page 10: under 70% of its words known', 'page 15: under 70% of its words known']

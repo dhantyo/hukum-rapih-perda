@@ -1,0 +1,20 @@
+id: perda-kab-cilacap_3_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-cilacap_3_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/372893/Peraturan%20Daerah%20Kab%20Cilacap%20Nomor%203%20Tahun%202013_ocr.pdf
+sha256: 125e90fd473d64a3b2ad1329aaf424ecf93c95894aa8d7ef3fdbd148a8cbebf3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 29
+quality:
+  words: 6647
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

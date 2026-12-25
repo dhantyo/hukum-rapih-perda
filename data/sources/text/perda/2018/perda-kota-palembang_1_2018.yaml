@@ -1,0 +1,29 @@
+id: perda-kota-palembang_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-palembang_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/235479/PERDA-01-2018%20s.pdf
+sha256: 518712e8dca1ea0c213e913c8599e0daccbd03ef11c2b28e58d714b9fbfc2b54
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 78
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76,
+    77, 78]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 16527
+  known: 0.962
+  low_pages: []
+  doubtful_pages: [32, 37, 42, 50, 51, 66, 74]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
