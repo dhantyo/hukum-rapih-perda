@@ -1,0 +1,20 @@
+id: perda-kota-pontianak_3_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-pontianak_3_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/60583/Perda-No.-3-Tahun-2015-ttg-penyertaan-modal-BPR-Bank-Pasar-Kota-Pontianak.pdf
+sha256: 800c1c5172c40889151867369005694c77f58ba209b0a4855dd80c9ee0b70e3f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 1734
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

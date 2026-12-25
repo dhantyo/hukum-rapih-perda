@@ -1,0 +1,21 @@
+id: perda-kab-lebak_1_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-lebak_1_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/403089/2025pd3602001.pdf
+sha256: aeb134f4c12b56779c5db3eec217a510ed314803eee401b08416dc885f26ee1c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 268
+quality:
+  words: 23913
+  known: 0.916
+  low_pages: [110, 120, 127, 164]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 110: under 70% of its words known', 'page 120: under 70% of its words known', 'page 127:
+    under 70% of its words known', 'page 164: under 70% of its words known']

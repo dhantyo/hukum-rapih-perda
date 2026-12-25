@@ -1,0 +1,20 @@
+id: perda-kab-seluma_3_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-seluma_3_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/43858/2014%203%20Perda.pdf
+sha256: cf2dcff165b5df2a406bbfaf82a2c1640e93e8f97d95aae67059eb75f7a7fac7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+quality:
+  words: 760
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
