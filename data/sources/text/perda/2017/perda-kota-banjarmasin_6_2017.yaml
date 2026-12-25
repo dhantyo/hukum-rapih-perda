@@ -1,0 +1,26 @@
+id: perda-kota-banjarmasin_6_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-banjarmasin_6_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/69417/perda%20no%206%20th%202017%20Perlindungan%20Anak%20Terlantar.pdf
+sha256: 3852c8f3fe4a78cc4d26732f2505b7d77eaa6ec31e94f93ab8ff004eef720ecf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2898
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

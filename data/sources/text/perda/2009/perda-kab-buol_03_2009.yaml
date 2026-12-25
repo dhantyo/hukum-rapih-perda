@@ -1,0 +1,26 @@
+id: perda-kab-buol_03_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-buol_03_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/64641/Perda%20Buol%20Nomor%203%20Tahun%202009%20Pengelolaan%20Zakat.pdf
+sha256: 27c815e13f5d2af38624883b846003d08eebc24e02faca8fa64d3b176a5af950
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2691
+  known: 0.962
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

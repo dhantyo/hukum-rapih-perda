@@ -1,0 +1,26 @@
+id: perda-kab-donggala_4_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-donggala_4_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/371745/Perda%20Donggala_04_2024_Tanggung%20Jawab%20Sosial%20dan%20Lingkungan%20Perusahaan.pdf
+sha256: 79799e72f2c5c9cc169cb7db571ef391ef68eda98bb2e91e86f20a1275c84e8e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3768
+  known: 0.971
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

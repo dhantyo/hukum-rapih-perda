@@ -1,0 +1,31 @@
+id: perda-kota-tangerang-selatan_3_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kota-tangerang-selatan_3_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/368098/PERDA%203%20TAHUN%202024.pdf
+sha256: a12664c1686636acc4e8dcab65c531b3798dff297bb6e8fa0d8bbbd412ff7c60
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1688
+ocr:
+  engine: indra
+  version: 1
+  pages: [19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 397699
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [24, 39, 800, 1399, 1405, 1415, 1425, 1646, 1675, 1677, 1679, 1681, 1683, 1685, 1687]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 24: a picture and no text', 'page 39: a picture and no text', 'page 800: a picture and
+    no text', 'page 1399: a picture and no text', 'page 1405: a picture and no text', 'page 1415: a picture
+    and no text', 'page 1425: a picture and no text', 'page 1646: a picture and no text', 'page 1675:
+    a picture and no text', 'page 1677: a picture and no text', 'page 1679: a picture and no text', 'page
+    1681: a picture and no text', 'page 1683: a picture and no text', 'page 1685: a picture and no text',
+  'page 1687: a picture and no text']
