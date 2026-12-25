@@ -1,0 +1,86 @@
+name: Read Perda
+
+# Reads the PDFs named in runs/<list>.txt from archive.org into data/sources/text/perda, with
+# hukum-rapih's text store (its decisions 0033 and 0085). Files already stored are skipped, so a
+# run can be repeated. The list is dealt out to the jobs line by line; each commits its own files.
+on:
+  push:
+    branches: [main]
+    paths: ["runs/*.txt"]
+  workflow_dispatch:
+    inputs:
+      list:
+        description: "The list to read, e.g. runs/pilot-2026-12.txt (empty: the newest changed)"
+        type: string
+        default: ""
+
+permissions:
+  contents: write
+
+concurrency:
+  group: read
+  cancel-in-progress: false
+
+env:
+  CODE_REF: claude/sweet-carson-36q5ga # hukum-rapih's branch with --jenis perda; main once merged
+  JOBS: 4 # as many as matrix.part has
+  BATCH: 25
+
+jobs:
+  read:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 340
+    strategy:
+      fail-fast: false
+      matrix:
+        part: [0, 1, 2, 3]
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          path: perda
+          fetch-depth: 2 # the push's own change names the list
+      - uses: actions/checkout@v5
+        with:
+          repository: dhantyo/hukum-rapih
+          ref: ${{ env.CODE_REF }}
+          path: code
+          sparse-checkout: pipeline
+      - uses: astral-sh/setup-uv@v7
+      - name: "Install (as hukum-rapih's text-store.yml)"
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq tesseract-ocr tesseract-ocr-ind hunspell hunspell-id hunspell-en-us \
+            hunspell-nl hunspell-pt-pt hunspell-pt-br hunspell-fr hunspell-es hunspell-de-de hunspell-cs libreoffice-writer-nogui >/dev/null
+          cd code/pipeline && uv sync --extra ocr
+          uv run python -c 'import indra_ocr; indra_ocr.load()'
+      - name: Read in batches
+        env:
+          LIST: ${{ inputs.list }}
+          PART: ${{ matrix.part }}
+        run: |
+          set -o pipefail
+          cd perda
+          git config user.name "hukum-rapih bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          [ -n "$LIST" ] || LIST=$(git diff --name-only --diff-filter=AM HEAD^ HEAD -- 'runs/*.txt' | tail -1)
+          [ -f "$LIST" ] || { echo "::error::no list to read"; exit 1; }
+          awk -v n="$JOBS" -v p="$PART" 'NF && (NR - 1) % n == p' "$LIST" > "$RUNNER_TEMP/ids.txt"
+          split -l "$BATCH" "$RUNNER_TEMP/ids.txt" "$RUNNER_TEMP/batch."
+          status=0
+          for ids in "$RUNNER_TEMP"/batch.*; do
+            started=$(date +%s)
+            (cd ../code/pipeline && uv run hukum-rapih --data-dir "$GITHUB_WORKSPACE/perda/data" \
+              text-store --jenis perda --only "$(paste -sd, "$ids")") 2>&1 | tee "$RUNNER_TEMP/out.log" || status=1
+            grep -E '^(FAIL|STOP|skip)' "$RUNNER_TEMP/out.log" >> "$GITHUB_STEP_SUMMARY" || true
+            echo "batch: $(( $(date +%s) - started )) s"
+            mkdir -p data && git add data
+            git diff --cached --quiet && continue
+            git commit -qm "chore(data): store the text of $(git diff --cached --name-only -- '*.yaml' | wc -l) perda file(s)"
+            pushed=no
+            for i in 1 2 3 4 5; do
+              git pull -q --no-rebase --no-edit origin "$GITHUB_REF_NAME" && git push -q && { pushed=yes; break; }
+              sleep $((i * 5 + PART * 3))
+            done
+            [ "$pushed" = yes ] || { echo "::error::could not push the batch"; exit 1; }
+          done
+          exit "$status"
