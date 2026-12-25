@@ -1,0 +1,27 @@
+id: perda-kab-enrekang_1_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-enrekang_1_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/296469/Peraturan%20Daerah%20Kab%20Enrekang%20No%201%20Tahun%202022.pdf
+sha256: 5fe9c4b559a4e99cc61d9eb3cdde618d6fb603e87c464ab9c14773f44de61808
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 36
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5757
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

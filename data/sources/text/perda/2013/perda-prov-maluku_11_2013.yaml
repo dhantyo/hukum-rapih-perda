@@ -1,0 +1,20 @@
+id: perda-prov-maluku_11_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-prov-maluku_11_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/21463/11.Perda%20Pengelolaan%20Perikanan.pdf
+sha256: 4e9aacda37a6c3d42e3eacb7a8df767d5cafa5dc2aedb9c3089cf6ded5697731
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 30
+quality:
+  words: 7239
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

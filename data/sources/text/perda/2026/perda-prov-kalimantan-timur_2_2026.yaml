@@ -1,0 +1,29 @@
+id: perda-prov-kalimantan-timur_2_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-prov-kalimantan-timur_2_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/414934/PERATURAN%20DAERAH%20PROVINSI%20NOMOR%202.%20PERUBAHAN%20ATAS%20PERATURAN%20DAERAH%20NOMOR%201%20TAHUN%202024%20TENTANG%20PAJAK%20DAERAH%20DAN%20RETRIBUSI%20DAERAH.pdf
+sha256: 540a5857a696c58764cf7dcf5fbe06fe091e00caa451d02a0a27f92b260fc0ff
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 908
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 588, 593, 607, 613, 628, 630, 804, 830, 907,
+    908]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 153451
+  known: 0.935
+  low_pages: [575, 578, 579, 580, 581]
+  doubtful_pages: [15, 588, 607, 630]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 575: under 70% of its words known', 'page 578: under 70% of its words known', 'page 579:
+    under 70% of its words known', 'page 580: under 70% of its words known', 'page 581: under 70% of its
+    words known']

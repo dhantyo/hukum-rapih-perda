@@ -1,0 +1,20 @@
+id: perda-kab-gunung-mas_4_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-gunung-mas_4_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/423303/Perda%20Gunmas%20No.%204%20Tahun%202015.pdf
+sha256: 74e125ac61bf431f069eb4231c451e53761817293f7ea53fbdfe03642b51159d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 23
+quality:
+  words: 3847
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-barito-kuala_10_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-barito-kuala_10_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/28050/Perda%2010%20Thn%202008%20SOTK%20Dinas%20Kesehatan.pdf
+sha256: 8ad22833fd8eb6c07e4890dae39f9c991eb78f719b20391fce2b6a34f8d9177e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 1965
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [9]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 9: a picture and no text']

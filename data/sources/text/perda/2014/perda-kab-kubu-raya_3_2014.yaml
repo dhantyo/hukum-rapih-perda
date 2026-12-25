@@ -1,0 +1,28 @@
+id: perda-kab-kubu-raya_3_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-kubu-raya_3_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/274577/PERDA-NO.3-TAHUN-2014-TTG-SUSUNAN%20ORGANISASI%20PERANGKAT%20DAERAH%20KUBU%20RAYA.pdf
+sha256: 9a3133a96017673ca62717369466478d2fb6d89ab2188518e553fd5e7d55e328
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 25
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3687
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [19, 20, 21, 22, 23, 24, 25]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 19: a picture and no text', 'page 20: a picture and no text', 'page 21: a picture and
+    no text', 'page 22: a picture and no text', 'page 23: a picture and no text', 'page 24: a picture
+    and no text', 'page 25: a picture and no text']

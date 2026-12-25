@@ -1,0 +1,26 @@
+id: perda-kab-tulungagung_14_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-tulungagung_14_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/264987/PERDA%20NOMOR%2014%20TAHUN%202017%20TENTANG%20PERUBAHAN%20KEDUA%20ATAS%20PERDA%20NO%209%20TH%202012%20TTG%20PENYERTAAN%20MODAL%20PE.pdf
+sha256: 42a31f111846cef9cac834493d8ee9709bddcbd1ea2ef28854845eb98d0f6a73
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1480
+  known: 0.957
+  low_pages: []
+  doubtful_pages: [3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
