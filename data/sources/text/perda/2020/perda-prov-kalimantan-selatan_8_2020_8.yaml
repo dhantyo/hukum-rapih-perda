@@ -1,0 +1,20 @@
+id: perda-prov-kalimantan-selatan_8_2020_8
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-kalimantan-selatan_8_2020_8.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/286706/9%20LAMPIRAN%20%20IX%20%20LAB%20KALIBRASI%20PENGUJIAN%20DAN%20SERTIFIKASI%20MUTU%20BARANG%20fix.pdf
+sha256: 9fbfad5c471e9539be9335504afa76ac7101c1d8ba813fca4e33fdbb08c1908a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1
+quality:
+  words: 217
+  known: 0.894
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [89% of the words are known]

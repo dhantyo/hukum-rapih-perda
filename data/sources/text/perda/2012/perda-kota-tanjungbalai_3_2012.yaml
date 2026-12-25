@@ -1,0 +1,20 @@
+id: perda-kota-tanjungbalai_3_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-tanjungbalai_3_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/19321/Perda%203_2012_Retribusi%20Daerah.pdf
+sha256: 9d71760cdfa865484cdf5dd0f39e0300fda25d65853130ea90405609b4e1cef5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 114
+quality:
+  words: 16985
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
