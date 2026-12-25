@@ -1,0 +1,20 @@
+id: perda-kab-semarang_13_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-semarang_13_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/102010/perda_13_2018.pdf
+sha256: 4b76dac6f5abfa9848ec663f29631ff0586df4fb82c3327b0bc389c2793fa2f7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 176
+quality:
+  words: 23732
+  known: 0.927
+  low_pages: [69, 71]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 69: under 70% of its words known', 'page 71: under 70% of its words known']

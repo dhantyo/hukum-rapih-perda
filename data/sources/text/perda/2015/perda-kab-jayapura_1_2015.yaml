@@ -1,0 +1,20 @@
+id: perda-kab-jayapura_1_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-jayapura_1_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/61503/Peraturan-Daerah-Kabupaten-Jayapura-Nomor-1-Tahun-2015.pdf
+sha256: 313308343462d7ab1b62ebac3ac717de8ad381f2e258fb9dac2ecdcca3d7249b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 110
+quality:
+  words: 25198
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

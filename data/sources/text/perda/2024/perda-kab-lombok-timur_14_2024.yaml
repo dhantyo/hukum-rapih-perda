@@ -1,0 +1,26 @@
+id: perda-kab-lombok-timur_14_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-lombok-timur_14_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/370743/Perbup%20Lombok%20Timur%20Nomor%2014%20Tahun%202024.pdf
+sha256: 194806998cc3dee42db9ff785865bf43a47faddf67be6cc3292df0950133b71a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3885
+  known: 0.99
+  low_pages: [2]
+  doubtful_pages: [2]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 2: under 70% of its words known']
