@@ -1,0 +1,26 @@
+id: perda-kab-donggala_1_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-donggala_1_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/59455/PERDA%20NO.1%20THN%202014.pdf
+sha256: 7af8ddab1cbd929c0ecb25c685defcc817bdc8121c186e75bf44a5b9eed05fd2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1280
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

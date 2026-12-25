@@ -1,0 +1,20 @@
+id: perda-kota-banjar_3_2003
+jenis: perda
+tahun: '2003'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2003/perda-kota-banjar_3_2003.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/285993/Lemda%20No.%203-2003%20(Tata%20Cara%20Pembuatan,%20Perubahan%20%26%20Pengundangan).pdf
+sha256: 2ef0b35984f012c8ae77ce468e5c1898f5a4df0862e056f1f572f555f10ee465
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 50
+quality:
+  words: 7354
+  known: 0.965
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

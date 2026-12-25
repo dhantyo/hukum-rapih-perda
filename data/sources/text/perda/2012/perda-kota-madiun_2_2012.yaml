@@ -1,0 +1,20 @@
+id: perda-kota-madiun_2_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-madiun_2_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12549/Perda%20No%2002%20Thn%202012%20Retribusi%20Tempat%20Penjualan%20Minol.pdf
+sha256: af7e9fe21fc6cab7632a9dd48bdd32d36aaed1d92a6e2163f175ded0ec37c430
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 31
+quality:
+  words: 5633
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

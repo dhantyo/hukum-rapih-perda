@@ -1,0 +1,20 @@
+id: perda-kab-bantul_18_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-bantul_18_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/847/Perda%20Bantul%20No.%2018%20Tahun%202015%20ttg%20Rencana%20Induk%20Pembangunan%20Kepariwisataan%20Daerah%20Tahun%202015-2025.pdf
+sha256: 82c576ffded6aecfe7411b724f87c99ad6d175f9d836cfcf1411cb227cae38d2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 69
+quality:
+  words: 14172
+  known: 0.979
+  low_pages: [39]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 39: under 70% of its words known']

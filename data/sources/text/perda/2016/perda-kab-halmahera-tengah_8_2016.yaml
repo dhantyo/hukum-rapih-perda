@@ -1,0 +1,26 @@
+id: perda-kab-halmahera-tengah_8_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-halmahera-tengah_8_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/15193/PERDA%20KAB.%20HALTENG%20NO.%208%20TAHUN%202016.pdf
+sha256: 3d193afb41b07f84ef7b22175ad8d10faa9e683f786a9d63df0d85a9d77defc3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4686
+  known: 0.965
+  low_pages: []
+  doubtful_pages: [20]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

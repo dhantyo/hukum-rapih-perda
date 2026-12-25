@@ -1,0 +1,26 @@
+id: perda-prov-bengkulu_9_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-prov-bengkulu_9_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/111900/Perda%20Provinsi%202017-9%20Pembentukan%20Produk%20Hukum%20Daerah.pdf
+sha256: a41dd2e62cb8938edff51551ee034813f1148ee8590b02e59bd34c48d19bbfed
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 81
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 43, 59, 70, 81]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 12542
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

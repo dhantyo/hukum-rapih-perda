@@ -1,0 +1,20 @@
+id: perda-kota-bandar-lampung_10_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-bandar-lampung_10_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/85203/PERDA%20Nomor%2010%20Tahun%202017.pdf
+sha256: bbc9b8f7161c9f8ad320e738af1999c315dac6e445c98854d47e3e2cd2154cb9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 39
+quality:
+  words: 8456
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

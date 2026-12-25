@@ -1,0 +1,26 @@
+id: perda-kab-boalemo_2_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-boalemo_2_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/241266/PERDA%20No.%202%20th%202020%20ttg%20Pertanggungjawaban%20Pelaksanaan%20APBD%202019.pdf
+sha256: 744465c5e3b6a10cbd2c87dc68a0f493844f79f4fa3f10b40d4c0b2edbef46e5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2113
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

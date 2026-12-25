@@ -1,0 +1,21 @@
+id: perda-kab-balangan_9_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-balangan_9_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/355072/2023%20PD%20NO.%209%20PAJAK%20DAERAH%20DAN%20RETRIBUSI%20DAERAH.pdf
+sha256: 2e8c4663373b1901ded2bcdea1424dde184148a18cdfdccb788d74aca6dbed51
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 140
+quality:
+  words: 22962
+  known: 0.95
+  low_pages: [70, 81, 117, 138]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 70: under 70% of its words known', 'page 81: under 70% of its words known', 'page 117:
+    under 70% of its words known', 'page 138: under 70% of its words known']

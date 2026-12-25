@@ -1,0 +1,26 @@
+id: perda-kab-bintan_1_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-bintan_1_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/58519/Perda%20Kab.%20Bintan%20No.%201%20Tahun%202010.pdf
+sha256: c211bb9eadc9a4a428c561d40dba68ebecfda8e032a13f04be565b6229b8f08b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1337
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
