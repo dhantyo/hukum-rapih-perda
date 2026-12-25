@@ -1,0 +1,26 @@
+id: perda-kab-tana-tidung_1_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-tana-tidung_1_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/425921/Perda%20KTT%2001-2015.pdf
+sha256: c6f1ea7f8476be5dce34ecbbc0e189e30ad5b16950f24143f94db088fb7d9794
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1183
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

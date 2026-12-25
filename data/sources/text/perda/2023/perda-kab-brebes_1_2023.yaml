@@ -1,0 +1,20 @@
+id: perda-kab-brebes_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-brebes_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/320650/Perda%20Brb%201_2023.pdf
+sha256: c6b4fd30c77e27821d67b7461330f93a0e35a26cf6e2b2c11c5b1503762d61a3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+quality:
+  words: 1144
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-madiun_13_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-madiun_13_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/85264/Perda%20No%2013%20tentang%20Penataan%20dan%20Pembinaan%20Toko%20Swalayan%20dan%20Pusat%20Perbelanjaan%20serta%20Pasar%20Rakyat.pdf
+sha256: 1454d503661325963e3de5b4568fb5f2e2ce67015af54cd794ae509b34cac99c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 55
+quality:
+  words: 9244
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
