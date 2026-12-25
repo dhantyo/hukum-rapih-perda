@@ -1,0 +1,20 @@
+id: perda-kab-bangka_8_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-bangka_8_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/11024/Perda_Kab_Bangka_2014_08.pdf
+sha256: 2f421bde539a0dc7ae37d0884c963203ac7b16710457ce1cd2b41e9f497b1f90
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+quality:
+  words: 1370
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

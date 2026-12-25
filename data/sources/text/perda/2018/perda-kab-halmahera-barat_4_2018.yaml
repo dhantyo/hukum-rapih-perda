@@ -1,0 +1,26 @@
+id: perda-kab-halmahera-barat_4_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-halmahera-barat_4_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/267039/Perda%204%202018%20PENYERTAAN%20MODAL%20DAERAH%20KEPADA%20PIHAK%20KETIGA.pdf
+sha256: c6490d6f0044bde0303fc2264e38a4631045afa811b50bd41b0d06ce7b45f40e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3725
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

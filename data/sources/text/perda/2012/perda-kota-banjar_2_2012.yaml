@@ -1,0 +1,20 @@
+id: perda-kota-banjar_2_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-banjar_2_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/29932/LEMDA%20NOMOR%202%20TAHUN%202012%20TENTANG%20PAJAK%20DAERAH%20(ditetapkan)%201.pdf
+sha256: 18ca53294b6204e20084899d5bb10afac7608bc49ed26d50121fcd5a79b7da68
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 90
+quality:
+  words: 10226
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

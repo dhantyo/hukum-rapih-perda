@@ -1,0 +1,27 @@
+id: perda-kab-kolaka-timur_5_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-kolaka-timur_5_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/408987/perda%20no%205%20tahun%202024.pdf
+sha256: eddeb1d8c8b5783350148d67e71bb4328746da4b096033dd09e2a2fe41afee30
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1169
+ocr:
+  engine: indra
+  version: 1
+  pages: [7, 11, 19, 500, 962, 966, 971, 978, 1157, 1159, 1160, 1161, 1162, 1164, 1165, 1166, 1167, 1168,
+    1169]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 236900
+  known: 0.98
+  low_pages: []
+  doubtful_pages: [11, 19, 966, 1162, 1168, 1169]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

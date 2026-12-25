@@ -1,0 +1,22 @@
+id: perda-kab-musi-rawas_1_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-musi-rawas_1_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/233910/Perda-No.1-Tahun-2010-ttg-APBD-TA.20101.pdf
+sha256: dc698c3b19468590b5b9b4b495356b13b8c2b2fe494b61999915fb48ab0e7533
+bpk_sha256: ca917a8c0c2e2350706c2c53583fc44185a74dbfd13c5af46b8de5f8eefcf01c
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+quality:
+  words: 1917
+  known: 0.962
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-ternate_2_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-ternate_2_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/302535/PERDA%20KOTA%20TERNATE%20NOMOR%202%20TAHUN%202022.pdf
+sha256: d97ee6fb177d1fd4271ce268b0632e60c5007c05d048d6da02fe782f00ffaf70
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+quality:
+  words: 1794
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

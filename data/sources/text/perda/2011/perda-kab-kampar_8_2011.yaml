@@ -1,0 +1,26 @@
+id: perda-kab-kampar_8_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-kampar_8_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/371420/Perda%20Kampar%208_2011%20Pajak%20Mineral%20Bukan%20Logam%20dan%20Batuan%20(MBLB)-1.pdf
+sha256: 496d1a6b7aa633322929a1b80f5e00dd550c6ebf57dc777b37e735cb77dd86de
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4311
+  known: 0.937
+  low_pages: []
+  doubtful_pages: [6, 8, 9, 16, 17]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

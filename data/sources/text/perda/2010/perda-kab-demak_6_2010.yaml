@@ -1,0 +1,22 @@
+id: perda-kab-demak_6_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-demak_6_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/347828/perda-no-6-tahun-2010-OCR.pdf
+sha256: 7aac26be5c193c0ef6ddf74cc69df85950168d279a3fbc5afcc2575c9cacd2a6
+bpk_sha256: 670e38c54bf27f9d62602585eb9ab3ed145e238e04bb4f27fd3c7f8220e11eaa
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+quality:
+  words: 2147
+  known: 0.966
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

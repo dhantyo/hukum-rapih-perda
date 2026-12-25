@@ -1,0 +1,26 @@
+id: perda-kab-karo_02_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-karo_02_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/395782/PERATURAN%20DAERAH%20KARO%20NO%202%20TAHUN%202025.pdf
+sha256: 7d9272009616fd3af5281c5141a6bd65cdb9aa54dc863124636775f0a3eb8ab4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3835
+  known: 0.994
+  low_pages: []
+  doubtful_pages: [13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

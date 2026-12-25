@@ -1,0 +1,20 @@
+id: perda-kota-bandar-lampung_12_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-bandar-lampung_12_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/105495/Perda%20BALAM%2012%202016.pdf
+sha256: c09b0ff2f21a76ee5bc28e892584b4386f42dbaddbaa2d6c465d1c888f8e0e7a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 44
+quality:
+  words: 4723
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [44]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 44: a picture and no text']

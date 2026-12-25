@@ -1,0 +1,26 @@
+id: perda-kab-banyumas_13_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-banyumas_13_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/349855/Peraturan-Nomor-13-Tahun-2009-tentang-pendirian-perseroan-terbatas-banyumas-investama-jaya-OCR.pdf
+sha256: a868fc11d0230e9b61d132e45503f6f6bc6145315c370258ae3a63328305e58e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2129
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

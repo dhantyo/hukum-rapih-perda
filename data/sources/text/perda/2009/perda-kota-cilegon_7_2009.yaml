@@ -1,0 +1,20 @@
+id: perda-kota-cilegon_7_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kota-cilegon_7_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/8241/7-2009.pdf
+sha256: ee222071661e6c0b16d358ab5fcc6b3795e27b85dfa5dfbfb1ce0883f8532e99
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+quality:
+  words: 2075
+  known: 0.999
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

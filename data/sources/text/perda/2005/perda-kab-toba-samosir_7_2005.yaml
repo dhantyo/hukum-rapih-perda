@@ -1,0 +1,26 @@
+id: perda-kab-toba-samosir_7_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kab-toba-samosir_7_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/252575/perda%20toba%20samosir%20no.7%20thn%202005.pdf
+sha256: fa0d223bbc5fc4c96f40d72c0e69d0f83776798f243f7363bed6a402352713fb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1347
+  known: 0.953
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
