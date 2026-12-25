@@ -1,0 +1,20 @@
+id: perda-kab-banjarnegara_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-banjarnegara_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/80997/LD%201%20(JAMINAN%20BEASISWA).pdf
+sha256: ffb0c0cc119b4866cebf140d714bac54c99a4d7710f10cdd593642e3c29362ba
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 1731
+  known: 0.976
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

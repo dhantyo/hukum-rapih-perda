@@ -1,0 +1,29 @@
+id: perda-kab-bantaeng_4_1992
+jenis: perda
+tahun: '1992'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1992/perda-kab-bantaeng_4_1992.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/396228/PERDA%20NOMOR%2004%20TAHUN%201992%20TENTANG%20RETRBUSI%20PANGKALAN%20HASIL%20BUMI%20DN%20LAUT%20DLM%20WIL%20KAB%20DAERAH%20TK%20II%20BANTAENG.pdf
+sha256: c941857cb5503b9a1009e55179d0cd1722075085eadce1b4a41f046a8c87bf86
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1306
+  known: 0.541
+  low_pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  doubtful_pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [54% of the words are known, 'page 1: under 70% of its words known', 'page 2: under 70% of its
+    words known', 'page 3: under 70% of its words known', 'page 4: under 70% of its words known', 'page
+    5: under 70% of its words known', 'page 6: under 70% of its words known', 'page 7: under 70% of its
+    words known', 'page 8: under 70% of its words known', 'page 9: under 70% of its words known']

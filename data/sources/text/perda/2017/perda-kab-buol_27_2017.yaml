@@ -1,0 +1,26 @@
+id: perda-kab-buol_27_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-buol_27_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/62220/PERBUP%20NO.27%20THN%202017.pdf
+sha256: 05d926905a53cc9b6949ac773ee1824cac74d7cf5cff02bd653425979d3e4566
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 523
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

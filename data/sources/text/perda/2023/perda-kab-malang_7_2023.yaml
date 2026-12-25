@@ -1,0 +1,33 @@
+id: perda-kab-malang_7_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-malang_7_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/345318/Perda%20Kab.%20Malang%20Nomor%207%20Tahun%202023.pdf
+sha256: d50fbcd6862642b6c185c2f817cb1e5d771ca64402b69542d32bb85d7ec4d2b3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 521
+quality:
+  words: 71408
+  known: 0.925
+  low_pages: [296, 297, 298, 310, 312, 313, 314, 316, 317, 319, 328, 357, 372, 373, 374, 375, 376, 377,
+    379, 380, 381, 386, 411, 426, 427, 428, 429, 430, 432, 433]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 296: under 70% of its words known', 'page 297: under 70% of its words known', 'page 298:
+    under 70% of its words known', 'page 310: under 70% of its words known', 'page 312: under 70% of its
+    words known', 'page 313: under 70% of its words known', 'page 314: under 70% of its words known',
+  'page 316: under 70% of its words known', 'page 317: under 70% of its words known', 'page 319: under
+    70% of its words known', 'page 328: under 70% of its words known', 'page 357: under 70% of its words
+    known', 'page 372: under 70% of its words known', 'page 373: under 70% of its words known', 'page
+    374: under 70% of its words known', 'page 375: under 70% of its words known', 'page 376: under 70%
+    of its words known', 'page 377: under 70% of its words known', 'page 379: under 70% of its words known',
+  'page 380: under 70% of its words known', 'page 381: under 70% of its words known', 'page 386: under
+    70% of its words known', 'page 411: under 70% of its words known', 'page 426: under 70% of its words
+    known', 'page 427: under 70% of its words known', 'page 428: under 70% of its words known', 'page
+    429: under 70% of its words known', 'page 430: under 70% of its words known', 'page 432: under 70%
+    of its words known', 'page 433: under 70% of its words known']

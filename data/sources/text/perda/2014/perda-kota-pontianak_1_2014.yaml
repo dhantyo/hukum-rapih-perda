@@ -1,0 +1,20 @@
+id: perda-kota-pontianak_1_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-pontianak_1_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/33059/PERDA-NO-1-TAHUN-2014-TTG-PDAM%20TIRTA%20KHATULISTIWA.pdf
+sha256: 68d628fd2a3ff9fb737d6d1b12d04a654d72c6e5dfed603cd7125e466e24085d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+quality:
+  words: 4701
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,28 @@
+id: perda-kab-bantaeng_3_1989
+jenis: perda
+tahun: '1989'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1989/perda-kab-bantaeng_3_1989.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401426/PERDA%20NOMOR%2003%20TAHUN%201989%20TENTANG%20PENETAPAN%20APBD%20TH%20ANGGARAN%201989%201990.pdf
+sha256: ec65f17853cf911bf01888fa2091d367d2c22b1691302edc996840b71f8abc30
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 653
+  known: 0.502
+  low_pages: [1, 2, 3, 4, 5]
+  doubtful_pages: [1, 2, 3, 4, 5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [50% of the words are known, 'page 1: under 70% of its words known', 'page 2: under 70% of its
+    words known', 'page 3: under 70% of its words known', 'page 4: under 70% of its words known', 'page
+    5: under 70% of its words known']

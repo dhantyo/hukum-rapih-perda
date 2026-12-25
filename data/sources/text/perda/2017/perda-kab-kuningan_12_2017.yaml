@@ -1,0 +1,27 @@
+id: perda-kab-kuningan_12_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-kuningan_12_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/239688/Perda-kab-kuningan-12-2017-Penyelenggaraan-dan-Retribusi-Pelayanan-Tera-Ulang%20(1).pdf
+sha256: 042607fc26c2faf1f3d1af0078f3d69b580077d296583cbc83310b4e41ac7bec
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 36
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 8389
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
