@@ -1,0 +1,26 @@
+id: perda-kab-bangkalan_7_2015_2
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-bangkalan_7_2015_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/36784/LAMPIRAN%20I%20A.pdf
+sha256: 29a7c9bd9ff7cbb28cc3a756501b9bb4ac442a36a82e5caca27ef89e69cfbc0d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 58
+quality:
+  words: 6665
+  known: 0.832
+  low_pages: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [83% of the words are known, 'page 3: under 70% of its words known', 'page 4: under 70% of its
+    words known', 'page 5: under 70% of its words known', 'page 6: under 70% of its words known', 'page
+    7: under 70% of its words known', 'page 8: under 70% of its words known', 'page 9: under 70% of its
+    words known', 'page 10: under 70% of its words known', 'page 11: under 70% of its words known', 'page
+    12: under 70% of its words known', 'page 13: under 70% of its words known', 'page 14: under 70% of
+    its words known', 'page 15: under 70% of its words known', 'page 16: under 70% of its words known',
+  'page 17: under 70% of its words known']
