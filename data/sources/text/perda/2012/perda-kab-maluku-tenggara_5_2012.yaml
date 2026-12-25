@@ -1,0 +1,22 @@
+id: perda-kab-maluku-tenggara_5_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-maluku-tenggara_5_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/22600/Perda%205-2012%20TTG%20PAJAK%20HOTEL%20DAN%20RESTORAN.pdf
+sha256: 9c2860608b281dacbc3019c1e25f6cc6ddb8b1c5cbb7be8dbf0dd969aaac7691
+bpk_sha256: 37b8b311f7940190177a7cd72ea8baf8998e1715177d5c7bdf502d4947c785ad
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+quality:
+  words: 3995
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

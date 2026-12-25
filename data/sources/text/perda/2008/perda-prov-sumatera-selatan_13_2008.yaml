@@ -1,0 +1,30 @@
+id: perda-prov-sumatera-selatan_13_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-prov-sumatera-selatan_13_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/249875/Perda%20Sumsel%20No%2013%20Tahun%202008.pdf
+sha256: b9abfb3aa869fd87919d427be4d58c2e450cf6df4cefe4c575f18122662a8ac6
+bpk_sha256: 07f90ed41cd8dd5b2118ab0575909c38512c1a48d0384e1be56655f6691a63ae
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2967
+  known: 0.824
+  low_pages: [11, 12, 13, 14, 15, 16]
+  doubtful_pages: [11, 12, 13, 14, 15, 16]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [82% of the words are known, 'page 11: under 70% of its words known', 'page 12: under 70% of
+    its words known', 'page 13: under 70% of its words known', 'page 14: under 70% of its words known',
+  'page 15: under 70% of its words known', 'page 16: under 70% of its words known']

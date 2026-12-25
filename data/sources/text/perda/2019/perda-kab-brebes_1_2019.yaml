@@ -1,0 +1,20 @@
+id: perda-kab-brebes_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-brebes_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/174503/Perda%20Brebes%20No.%201.pdf
+sha256: 5887ea8fe52ca0f1aa165a83a8c4e5ebf323444e50382896e75211c67a3b2679
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 35
+quality:
+  words: 6326
+  known: 0.957
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

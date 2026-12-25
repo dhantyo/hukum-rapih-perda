@@ -1,0 +1,22 @@
+id: perda-kab-purwakarta_5_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-purwakarta_5_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/196690/PERDA%20NO%205%20THN%202015%20TTG%20TAWURAN%20PESERTA%20DIDIK.pdf
+sha256: 5a8c2285748d2e175ccc1987db31adade03f4532c0233dcb73472b015b2644be
+bpk_sha256: f5a0f6d800b407eea1a535b7cff05238c498e2e6639073b941234d8aefd00405
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 1951
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

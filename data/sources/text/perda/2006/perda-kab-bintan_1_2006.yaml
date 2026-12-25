@@ -1,0 +1,26 @@
+id: perda-kab-bintan_1_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kab-bintan_1_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/58238/Perda%20Kab.%20Bintan%20No.1%20Tahun%202006.pdf
+sha256: 591bebf4f79ccd80263390dd5d7adfcf8945048a645be5a7b6a6a496526feeb7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 766
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

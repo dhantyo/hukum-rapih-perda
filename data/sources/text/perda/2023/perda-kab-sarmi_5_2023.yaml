@@ -1,0 +1,26 @@
+id: perda-kab-sarmi_5_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-sarmi_5_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/355350/Perda%20Nomor%205%20Tahun%202023.pdf
+sha256: 2c277771b001f0b585c4abe07460efb8ad1e9deacc32963320a9bc92275480b3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 92
+ocr:
+  engine: indra
+  version: 1
+  pages: [56, 75, 83, 92]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 16088
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

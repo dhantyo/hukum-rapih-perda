@@ -1,0 +1,20 @@
+id: perda-kab-tasikmalaya_2_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-tasikmalaya_2_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/212676/PERDA%20NOMOR%202%20TAHUN%202007.pdf
+sha256: 49ff9dfb4bd64f05eb12f3cbfe775b116d9ec1ffb202395f423dde937cc5cf7f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+quality:
+  words: 1584
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
