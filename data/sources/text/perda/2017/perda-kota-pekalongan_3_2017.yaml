@@ -1,0 +1,20 @@
+id: perda-kota-pekalongan_3_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-pekalongan_3_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/83488/3.pdf
+sha256: f6bc8bae22be82de2491f3bde42a22f75d0fbc7ddfc9be54d45e3eee7c0e7801
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+quality:
+  words: 2951
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [19]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 19: a picture and no text']

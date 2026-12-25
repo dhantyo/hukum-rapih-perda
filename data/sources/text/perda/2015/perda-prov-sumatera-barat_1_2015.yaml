@@ -1,0 +1,20 @@
+id: perda-prov-sumatera-barat_1_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-prov-sumatera-barat_1_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/34305/Perda%20no%201%20Tahun%202015.pdf
+sha256: d8ddbf8ca05bc4fcc8bb954b53e57027b9430e204612ac9f8c0b8626a6cb3b70
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 27
+quality:
+  words: 4755
+  known: 0.958
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
