@@ -1,0 +1,26 @@
+id: perda-kab-lombok-utara_8_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-lombok-utara_8_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/178645/PERDA%20NO%208%20THN%202021%20TTG%20RENCANA%20PEMBANGUNAN%20JANGKA%20MENENGAH%20DAERAH%20KABUPATEN%20LOMBOK%20UTARA%20TAHUN%202021-2026.pdf
+sha256: bb7818db21581dd0ab1ff1e0d8e75d070f6b4c5a649275180071defde13dd7b5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1470
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

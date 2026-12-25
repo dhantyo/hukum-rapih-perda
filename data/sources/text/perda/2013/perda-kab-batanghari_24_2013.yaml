@@ -1,0 +1,26 @@
+id: perda-kab-batanghari_24_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-batanghari_24_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/244738/81.%20Perda-Nomor-24-Tahun-2013.pdf
+sha256: d6f17b7fbc313c9146d744e68521f2e8ee0e678cffac7b5ab1c42a44ee4bfa5c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1143
+  known: 0.96
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

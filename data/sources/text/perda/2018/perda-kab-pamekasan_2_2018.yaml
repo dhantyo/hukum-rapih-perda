@@ -1,0 +1,26 @@
+id: perda-kab-pamekasan_2_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-pamekasan_2_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/77349/Perda%20Nomor%202%20Kab%20Pamekasan%20tahun%202018.pdf
+sha256: b8a83e49970c66c71f15d110afb3153fa55affb49ca14718fcc41922ff31f64f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 527
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

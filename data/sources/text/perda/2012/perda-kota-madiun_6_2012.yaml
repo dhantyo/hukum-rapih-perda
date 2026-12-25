@@ -1,0 +1,20 @@
+id: perda-kota-madiun_6_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-madiun_6_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12564/Perda%20No%2006%20Tahun%202012%20tentang%20Penatausahaan%20Hasil%20Hutan%20(Induk).pdf
+sha256: 4268655970686cce8dff0e675b2fd3f07a5106b7a72c79e60443d33607300eba
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 23
+quality:
+  words: 4042
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

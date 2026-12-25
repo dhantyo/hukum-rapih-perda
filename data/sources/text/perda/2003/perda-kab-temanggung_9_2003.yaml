@@ -1,0 +1,27 @@
+id: perda-kab-temanggung_9_2003
+jenis: perda
+tahun: '2003'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2003/perda-kab-temanggung_9_2003.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/334686/PERDA_kab__No_9_Tahun_2003_tentang_PERUSAHAAN_DAERAH_AIR_MINUM_KABUPATEN_TEMANGGUNG_compressed_ocr.pdf
+sha256: 7d3ee41dbdbadc0dcd6b11fed77320a57bb75e701a77e6af855d3d5f738cb09d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 27
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3561
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

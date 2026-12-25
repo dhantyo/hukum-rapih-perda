@@ -1,0 +1,26 @@
+id: perda-kab-donggala_13_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-donggala_13_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/60116/PERDA%20NO.13%20THN%202010.pdf
+sha256: cb23cff27d179dc7fad559b875615bf2f8159f74794f82d3e35b298ffdf90412
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1502
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

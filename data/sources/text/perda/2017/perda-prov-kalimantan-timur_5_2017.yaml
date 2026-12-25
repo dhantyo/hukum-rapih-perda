@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-timur_5_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-prov-kalimantan-timur_5_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/238967/Perda%20Kaltim%2005-2017%20ttg%20Kawasan%20Tanpa%20Rokok.pdf
+sha256: 13a280a57dba306d7e5d598f3a1ddb75cbced9c0ea2a74d64caf2b9d086263d3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2551
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

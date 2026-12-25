@@ -1,0 +1,26 @@
+id: perda-kab-natuna_1_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-natuna_1_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/422766/Perda%20Natuna%20No%201%20Tahun%202026.pdf
+sha256: 8afca6a373a621ff1a5f8fcc7c6173c83275061b403a6a4bb3f7cbeeeb830d8a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2037
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

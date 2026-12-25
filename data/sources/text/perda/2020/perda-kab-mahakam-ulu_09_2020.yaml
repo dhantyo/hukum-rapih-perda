@@ -1,0 +1,26 @@
+id: perda-kab-mahakam-ulu_09_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-mahakam-ulu_09_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/239741/Perda%20Mahulu%2009-2020%20ttg%20Perubahan%20atas%20PERDA%2014-2016%20ttg%20Pembentukan%20dan%20Susunan%20Perangkat%20Daerah.pdf
+sha256: 41adae91747ed4a6587e4300da64dab088366dda782dfdca02d6b14d5cadc5e7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1039
+  known: 0.961
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
