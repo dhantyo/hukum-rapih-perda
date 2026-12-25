@@ -1,0 +1,20 @@
+id: perda-kota-pekalongan_3_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-pekalongan_3_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/89205/Perda%20No%203%20Tahun%202018%20Penyelenggaraan%20Kepemudaan.pdf
+sha256: acf3df8a026a64132a1889dc844812e112d39e9432fdd955bd1db1a5528480e0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+quality:
+  words: 3309
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [15]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 15: a picture and no text']

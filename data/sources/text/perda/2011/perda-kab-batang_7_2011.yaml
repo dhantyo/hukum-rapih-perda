@@ -1,0 +1,26 @@
+id: perda-kab-batang_7_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-batang_7_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/316885/ph000648-peraturan-daerah-no-7-tahun-2011.pdf
+sha256: 7003521fae180255e9c29450589b8b91cef9009feb077d71844f01ef21e862b4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 73
+ocr:
+  engine: indra
+  version: 1
+  pages: [70, 71, 72, 73]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 19955
+  known: 0.977
+  low_pages: []
+  doubtful_pages: [70, 72, 73]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

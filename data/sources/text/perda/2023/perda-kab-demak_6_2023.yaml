@@ -1,0 +1,20 @@
+id: perda-kab-demak_6_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-demak_6_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/334601/Perda%20Kab.%20Demak%20Tahun%202023%20No%206_ocr.pdf
+sha256: 877288837e302552ad2568ac1993d83b82cd11f5f220e66511decc77d02beefa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 25
+quality:
+  words: 4601
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

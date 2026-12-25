@@ -1,0 +1,20 @@
+id: perda-kota-pasuruan_4_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-pasuruan_4_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/208215/Perda%20nomor%204%20tahun%202021%20tentang%20RPJMD%20Kota%20Pasuruan%202021-2026.pdf
+sha256: 8a968aaed9696e71933199a1d4cd58997979f5ba19bfe25fb10c09ecfcbc6dfe
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+quality:
+  words: 2353
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

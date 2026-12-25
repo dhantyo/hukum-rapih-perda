@@ -1,0 +1,26 @@
+id: perda-kota-bukittinggi_5_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-bukittinggi_5_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/259379/05%202011.pdf
+sha256: 7bacea0c3676cadda45747f4c094948e9f32b012f5d21870f7be4a60886accda
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2853
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
