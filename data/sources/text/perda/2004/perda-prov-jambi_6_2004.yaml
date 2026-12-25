@@ -1,0 +1,26 @@
+id: perda-prov-jambi_6_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-prov-jambi_6_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/25627/Perda-Prov.-Jambi-No.6-Th-2004-ttg-Pencabutan-Perda-PD-Angso-Putih.pdf
+sha256: 79be2130b3fbbad7ba1654b7d535bfe388f4d1a09f3a3c9858cb0978b50aa426
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 647
+  known: 0.964
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

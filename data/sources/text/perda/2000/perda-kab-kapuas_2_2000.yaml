@@ -1,0 +1,26 @@
+id: perda-kab-kapuas_2_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-kapuas_2_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/234561/PERDA%20KAB%20KPS%20NO2_%20TENTANG%20PEMBENTUKAN%20DAN%20TATA%20KERJA%20DINAS%20INFORMASI%20DAN%20KOMUNIKASI%20KABUPATEN%20KA.pdf
+sha256: 55e207c0be954ba5e8604f7f2db22eb82533c47cc1755d60bee7bc2310d59d54
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2408
+  known: 0.886
+  low_pages: []
+  doubtful_pages: [4, 5, 6, 7, 8, 9, 10, 11, 12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [89% of the words are known]

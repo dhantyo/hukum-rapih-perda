@@ -1,0 +1,20 @@
+id: perda-kab-kebumen_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-kebumen_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/123065/Perda%20No.%201%20Tahun%202019.pdf
+sha256: 21afdee9f41c958355cf1e63e5790dd4b502e0ae011a45b84fb969ec33ff6926
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+quality:
+  words: 2942
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

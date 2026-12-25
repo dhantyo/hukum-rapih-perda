@@ -1,0 +1,20 @@
+id: perda-kota-madiun_23_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-madiun_23_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12360/Perda%20No%2023%20Thn%202011%20Pajak%20Daerah%20induk.pdf
+sha256: ca6a2c2e3fb0a97359529e7de5eae13234788ec7d7e1022f26fecf5b84f3003e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 45
+quality:
+  words: 7180
+  known: 0.999
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

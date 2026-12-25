@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_3_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-temanggung_3_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/333892/PERDA_kab__No_3_Tahun_2000_ocr.pdf
+sha256: ee8816f57bbbe637a77882051a5e56e4ef587c5f284b6962296fc26e318bb4df
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 673
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
