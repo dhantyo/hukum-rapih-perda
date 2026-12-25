@@ -1,0 +1,22 @@
+id: perda-kota-makassar_2_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kota-makassar_2_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/37742/PERDA-NOMOR-2-TAHUN-2008-TENTANG-ANJAL.pdf
+sha256: 91686a742eba9afc9bb7b3e1ce297db088fe26dd416bf5355da8f287ac9d5802
+bpk_sha256: 9476bc9f39aad28af975b742883a4bc56f276bbb878721c19fb793c287ec6d01
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 93
+quality:
+  words: 16003
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
