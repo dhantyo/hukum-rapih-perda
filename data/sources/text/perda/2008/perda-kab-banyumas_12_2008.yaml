@@ -1,0 +1,20 @@
+id: perda-kab-banyumas_12_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-banyumas_12_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/349786/Peraturan-Nomor-12-Tahun-2008-tentang-organisasi-dan-tata-kerja-lembaga-teknis-daerah-kabupaten-banyumas-OCR.pdf
+sha256: 5306146e9b03b87c9f7cace0ec52ccd8dd61458d9c3e06f5d86050f1419e347f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 24
+quality:
+  words: 4193
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
