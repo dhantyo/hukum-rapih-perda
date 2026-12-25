@@ -1,0 +1,26 @@
+id: perda-kota-mojokerto_2_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-mojokerto_2_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/179114/PERDA-2-2021-KEPEMUDAAN%20DAN%20OLAHRAGA.pdf
+sha256: dfc91821e8af74ec1ce7b93b7dd009d5af565a463697bfc87d57471f42218394
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 34
+ocr:
+  engine: indra
+  version: 1
+  pages: [27]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6542
+  known: 0.992
+  low_pages: []
+  doubtful_pages: [27]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
