@@ -1,0 +1,26 @@
+id: perda-kab-bone_4_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-bone_4_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401661/PERDA%20NO.%204%20TAHUN%202019%20TENTANG%20PERTANGGUNGJAWABAN%20PELAKSANAAN%20APBD%20TA%202018.pdf
+sha256: 2c3577ea33cb32b2ef8c02df96e3c94b8f7c3627434d6c7a1bdb4d5668b6f0c1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1866
+  known: 0.988
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
