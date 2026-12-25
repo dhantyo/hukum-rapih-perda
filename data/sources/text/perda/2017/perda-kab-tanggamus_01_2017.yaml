@@ -1,0 +1,26 @@
+id: perda-kab-tanggamus_01_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-tanggamus_01_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/106440/PERDA%20TANGGAMUS%2001.2017%20PERUBAHAN%20ATAS%20PERDA%2003.2013%20RETRIBUSI%20PEMAKAIAN%20KEKAYAAN%20DAERAH.pdf
+sha256: b2e7258fe28b501d62c4ec3c5e36788b8881c93a054b0f1ab6870000e82ee968
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 850
+  known: 0.951
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

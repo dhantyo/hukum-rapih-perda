@@ -1,0 +1,26 @@
+id: perda-kota-metro_19_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-metro_19_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/105249/PERDA%20METRO%2019.2016%20PENDIDIKAN%20INKLUSIF%20RAMAH%20ANAK.pdf
+sha256: 4039bdd990aea0da71a2de3a470404584e69229b54fe94d00c8d2c986484b686
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2158
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

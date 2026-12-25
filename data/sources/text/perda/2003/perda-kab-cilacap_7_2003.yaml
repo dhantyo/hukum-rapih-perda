@@ -1,0 +1,20 @@
+id: perda-kab-cilacap_7_2003
+jenis: perda
+tahun: '2003'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2003/perda-kab-cilacap_7_2003.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/404278/Perda%20Cilacap%20Tahun%202003%20Nomor%207_ocr.pdf
+sha256: d37dc1b0d89bce69549f61333ce005698b71fc49fae0cbe363128fca54b75005
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+quality:
+  words: 1083
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

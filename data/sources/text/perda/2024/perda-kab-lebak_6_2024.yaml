@@ -1,0 +1,26 @@
+id: perda-kab-lebak_6_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-lebak_6_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/379709/2024pd3602006.pdf
+sha256: e9ffeac342805e536fc0b47699b0def58ca652de925a93baa98c2c76f0606cdb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1212
+  known: 0.946
+  low_pages: [8]
+  doubtful_pages: [8, 9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 8: under 70% of its words known']

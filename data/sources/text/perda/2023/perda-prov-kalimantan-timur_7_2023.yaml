@@ -1,0 +1,30 @@
+id: perda-prov-kalimantan-timur_7_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-prov-kalimantan-timur_7_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/348011/Perda%20Kaltim%2007-2023%20ttg%20Perubahan%20Anggaran%20Pendapatan%20Dan%20Belanja%20Daerah%20Tahun%20Anggaran%202023.pdf
+sha256: 68e0602abfbd94d2c2a428b2ac3f7bf21feb3d96c8107fe42510c3e906347c7e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 552
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 30, 47, 57, 61, 63, 66, 76, 81, 85, 91, 99, 108, 119, 130, 137,
+    146, 154, 160, 167, 173, 183, 187, 193, 201, 212, 221, 232, 238, 247, 254, 261, 274, 278, 283, 289,
+    293, 296, 303, 455, 458, 461, 466, 539, 543, 544, 545, 546, 547, 548, 549, 550, 552]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 146221
+  known: 0.961
+  low_pages: [10, 455, 461, 539]
+  doubtful_pages: [10, 30, 130, 232, 238, 261, 289, 455, 458, 461, 466, 539, 543, 546, 550]
+  blank_pages: [552]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 10: under 70% of its words known', 'page 455: under 70% of its words known', 'page 461:
+    under 70% of its words known', 'page 539: under 70% of its words known', 'page 552: a picture and
+    no text']
