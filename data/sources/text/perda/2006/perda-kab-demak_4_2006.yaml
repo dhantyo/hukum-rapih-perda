@@ -1,0 +1,26 @@
+id: perda-kab-demak_4_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kab-demak_4_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/348093/perda-no-4-tahun-2006-OCR.pdf
+sha256: 357c852352f30257d86c8777fcc5f190c65da8acfcd833473f9fe5448fa08f55
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1689
+  known: 0.895
+  low_pages: [10]
+  doubtful_pages: [5, 6, 7, 8, 9, 10, 11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [90% of the words are known, 'page 10: under 70% of its words known']

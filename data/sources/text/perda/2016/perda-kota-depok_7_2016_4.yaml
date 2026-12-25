@@ -1,0 +1,20 @@
+id: perda-kota-depok_7_2016_4
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-depok_7_2016_4.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/341249/Peraturan%20Daerah%20Kota%20Depok%20Nomor%207%20Tahun%202016%20tentang%20Lampiran%20IV.pdf
+sha256: d97ded61b37d213975caedfa389eef8f36c054cdb5967c16311ff1c092643438
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 24
+quality:
+  words: 3883
+  known: 0.973
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

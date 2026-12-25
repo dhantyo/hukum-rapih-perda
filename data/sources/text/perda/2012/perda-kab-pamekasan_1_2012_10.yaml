@@ -1,0 +1,26 @@
+id: perda-kab-pamekasan_1_2012_10
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-pamekasan_1_2012_10.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/49894/PERDA%20NOMOR%201%20TAHUN%202012-LAMPIRAN%20III.7.Kependudukan%20%26%20Capil.pdf
+sha256: 986cd5dd6abe27ef5a20695289d4bd446af7beb498ccb453456a983830b597ed
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 286
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

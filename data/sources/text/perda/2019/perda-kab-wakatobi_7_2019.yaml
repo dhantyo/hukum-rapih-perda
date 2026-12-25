@@ -1,0 +1,26 @@
+id: perda-kab-wakatobi_7_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-wakatobi_7_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/283403/PERDA%20NO%207%20TAHUN%202019.pdf
+sha256: 1332afb0ae8a41d1dba5205e559405d3970ad932b7f2210ec9e7131f3c6a71d8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1865
+  known: 0.99
+  low_pages: []
+  doubtful_pages: [15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

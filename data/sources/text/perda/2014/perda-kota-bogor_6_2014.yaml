@@ -1,0 +1,20 @@
+id: perda-kota-bogor_6_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-bogor_6_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/53355/Perda%20Kota%20Bogor%20No.%206%20Tahun%202014.pdf
+sha256: e5929f2594fe0b5428c7c41685207dc32b201bc3dce5e63dc91389a81b1c7b89
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 341
+quality:
+  words: 74428
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
