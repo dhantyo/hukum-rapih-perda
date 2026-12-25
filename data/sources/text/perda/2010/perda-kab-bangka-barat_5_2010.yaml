@@ -1,0 +1,26 @@
+id: perda-kab-bangka-barat_5_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-bangka-barat_5_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/16122/Perda_Kab_Bangka%20Barat_2010_05.pdf
+sha256: 79000e748f3dca1332730881bb6e9bc3ec7ce480db3327568cf6bdb276aa25a3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1012
+  known: 0.958
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

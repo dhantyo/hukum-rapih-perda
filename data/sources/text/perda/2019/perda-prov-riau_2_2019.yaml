@@ -1,0 +1,20 @@
+id: perda-prov-riau_2_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-prov-riau_2_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/224501/1600842110perda-nomor-2-tahun-2019-s.pdf
+sha256: f6dd655c5478ffe7d91568995f9debc1d6b0de025258bfbffcf7b41e553089af
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+quality:
+  words: 2416
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

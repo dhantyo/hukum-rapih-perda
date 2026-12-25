@@ -1,0 +1,22 @@
+id: perda-kab-buleleng_16_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-buleleng_16_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/79139/Retribusi%20Izin%20Mendirikan%20Bangunan.pdf
+sha256: 0e93c5eed00868826961e1d3f75e8c87118a94f4736020fb1163918c37c5bfa4
+bpk_sha256: 218a6f1727d5f4e9071f7c0ae0ac7f42ac99ec62651e6ca7dcb57eacd67d465a
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+quality:
+  words: 2369
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

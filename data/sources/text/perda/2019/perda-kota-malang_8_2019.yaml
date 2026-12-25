@@ -1,0 +1,20 @@
+id: perda-kota-malang_8_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-malang_8_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/140844/Salinan%20Perda%208%20Tahun%202019%20ttg%20Perubahan%20Kedua%20Atas%20Perda%20Kota%20Malang%20Nomor%2016%20Tahun%202010%20ttg%20Pajak%20Daerah.pdf
+sha256: 77ce43f2212c31bb8936f7a75fd166da4195e0c30b0c22ed07341f1dfb673737
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 24
+quality:
+  words: 3730
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

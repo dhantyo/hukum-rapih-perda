@@ -1,0 +1,26 @@
+id: perda-kota-lhokseumawe_8_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-lhokseumawe_8_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/281137/q%208%202020.pdf
+sha256: c2c4885fce941a33f70ce04fee24136e879169a443e81428713f874055652409
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2221
+  known: 0.99
+  low_pages: []
+  doubtful_pages: [13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-bolaang-mongondow-selatan_1_2020_12
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-bolaang-mongondow-selatan_1_2020_12.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/285004/Perda%20No.%201%20Tahun%202020_Lampiran%20III.pdf
+sha256: 8c9b37c9e81ca3fd7c99c1c3e67fa5c3a9775dee9d29d48d07c315b2829a0cca
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 2
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 222
+  known: 0.968
+  low_pages: []
+  doubtful_pages: [2]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-banjarmasin_12_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-banjarmasin_12_2012.doc
+bpk_url: https://peraturan.bpk.go.id/Download/26818/Peraturan%20Daerah%20Nomor%2012%20Tahun%202012.doc
+sha256: 6159d8d5ac0345c08257425eddcf91ed23583721266f262dedaa965b04e16d19
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+quality:
+  words: 4056
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [20]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 20: a picture and no text']

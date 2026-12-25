@@ -1,0 +1,27 @@
+id: perda-kab-bantaeng_3_1975
+jenis: perda
+tahun: '1975'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1975/perda-kab-bantaeng_3_1975.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401282/PERDA%20NOMOR%2003%20TAHUN%201975%20TENTANG%20PENETAPAN%20PERORANGAN%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TAHUN%201974%201975.pdf
+sha256: 5e0f1bf085229c52319a02ddecd43e7b17802710e6781012353482a6865e09f0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 2
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 381
+  known: 0.391
+  low_pages: [1, 2]
+  doubtful_pages: [1, 2]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [39% of the words are known, 'page 1: under 70% of its words known', 'page 2: under 70% of its
+    words known']

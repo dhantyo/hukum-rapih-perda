@@ -1,0 +1,20 @@
+id: perda-kota-cimahi_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-cimahi_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/125763/PERDA%201%202019.pdf
+sha256: 82932e44a2eed3cac92c21f798f034851829b202a82c3b2dde60f83cc7053523
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+quality:
+  words: 2858
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
