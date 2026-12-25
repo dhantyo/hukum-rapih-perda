@@ -1,0 +1,24 @@
+id: perda-kab-ciamis_6_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-ciamis_6_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/318045/PERDA%20No%206%20Tahun%202023%20,%20Kab%20Ciamis.pdf
+sha256: c1f07c916c4999904e7cfe1ee2f38f4f9a82204cc5f4feb76db45ee17786b3d2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 175
+quality:
+  words: 30696
+  known: 0.934
+  low_pages: [15, 105, 106, 132, 137, 145, 146, 147, 148, 158]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 15: under 70% of its words known', 'page 105: under 70% of its words known', 'page 106:
+    under 70% of its words known', 'page 132: under 70% of its words known', 'page 137: under 70% of its
+    words known', 'page 145: under 70% of its words known', 'page 146: under 70% of its words known',
+  'page 147: under 70% of its words known', 'page 148: under 70% of its words known', 'page 158: under
+    70% of its words known']
