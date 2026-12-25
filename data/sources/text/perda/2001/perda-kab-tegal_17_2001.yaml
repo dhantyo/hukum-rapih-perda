@@ -1,0 +1,26 @@
+id: perda-kab-tegal_17_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-tegal_17_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/353469/perda%20kab%20tegal%2017%20tahun%202001_ocr.pdf
+sha256: 9a0a4978227ea23121e781e91c2a002b6b8f519dd9b87d608771c6ce1b6a5dbc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2384
+  known: 0.989
+  low_pages: []
+  doubtful_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

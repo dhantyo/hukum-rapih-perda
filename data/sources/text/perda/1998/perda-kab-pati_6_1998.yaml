@@ -1,0 +1,27 @@
+id: perda-kab-pati_6_1998
+jenis: perda
+tahun: '1998'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1998/perda-kab-pati_6_1998.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/277642/PERDA%20NO%206%20TH%201998%20PAJAK_PEMANFAATAN_AIR_BAWAH_TANAH_DAN_AIR_PERMUKAAN.pdf
+sha256: d0066a14afeaccb097dc7414e3b5a05907e0cae9c8953426ef876b340a0624ae
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 30
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3416
+  known: 0.989
+  low_pages: []
+  doubtful_pages: [29]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

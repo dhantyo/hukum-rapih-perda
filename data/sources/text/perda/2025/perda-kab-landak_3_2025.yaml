@@ -1,0 +1,26 @@
+id: perda-kab-landak_3_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-landak_3_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/421026/Kabupaten%20Landak_NO%203%20TH%202025.pdf
+sha256: 64f7c8f80672f26000ccc84bba605d7bd9522e427da3ed74e7dd5cb6a03eacbf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 543
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 543]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 176513
+  known: 0.971
+  low_pages: [170]
+  doubtful_pages: [1, 5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 170: under 70% of its words known']

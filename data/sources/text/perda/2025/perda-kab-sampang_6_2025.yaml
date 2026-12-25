@@ -1,0 +1,21 @@
+id: perda-kab-sampang_6_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-sampang_6_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/407489/PERDA_NO_6_TAHUN_2025_RENCANA%20INDUK%20PEMBANGUNAN.pdf
+sha256: 1d5c4339099a1476c697747c0f1d0d77cf4ede7a230b48054860b4e672952b24
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 172
+quality:
+  words: 26193
+  known: 0.967
+  low_pages: [73, 74, 75]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 73: under 70% of its words known', 'page 74: under 70% of its words known', 'page 75:
+    under 70% of its words known']

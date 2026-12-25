@@ -1,0 +1,20 @@
+id: perda-kota-bukittinggi_5_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-bukittinggi_5_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/113497/Perda%20Nomor%205%20Tahun%202019.pdf
+sha256: 904940350c7fd8970a70933e2d3e48e7f895b78380be444efa8de0cdb9ff9b2f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 74
+quality:
+  words: 11631
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

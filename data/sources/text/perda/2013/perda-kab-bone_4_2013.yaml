@@ -1,0 +1,20 @@
+id: perda-kab-bone_4_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-bone_4_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/100763/PERDA%20NO.%204%20TAHUN%202013%20TENTANG%20RAMBU%20LALU%20LINTAS%20JALAN.pdf
+sha256: c338761f77e553ea2ad7004b4fcf6dedeba9dfcdf2940c2b584e37e30ba9fe29
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+quality:
+  words: 2255
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [12]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 12: a picture and no text']

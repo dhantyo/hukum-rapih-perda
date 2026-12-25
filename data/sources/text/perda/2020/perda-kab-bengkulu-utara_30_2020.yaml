@@ -1,0 +1,26 @@
+id: perda-kab-bengkulu-utara_30_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-bengkulu-utara_30_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/136945/Perbup%20Bengkulu%20Utara%202020-30%20Perubahan%20Belanja%20Tidak%20Terduga%20Antisipasi%20Penanganan%20Dampak%20Corana%20Virus.pdf
+sha256: a87255dbad1f22b54369ec600d1aacc9ca97877db7e88159c523694e0625736f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 976
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

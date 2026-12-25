@@ -1,0 +1,27 @@
+id: perda-kab-raja-ampat_5_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-raja-ampat_5_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/115535/Perda%20R4%20Tahun%202010%20Nomor%2005.compressed.pdf
+sha256: 90c830f659a6e32bb622a5d70ea83fac691577201f87ff5d9644343b29a88048
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 32
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 10385
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

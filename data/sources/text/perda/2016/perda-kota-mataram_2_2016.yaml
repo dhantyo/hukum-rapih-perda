@@ -1,0 +1,20 @@
+id: perda-kota-mataram_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-mataram_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/64969/Peraturan%20Daerah%20Nomor%202%20Tahun%202016%20tentang%20PEMBENTUKAN%20LEMBAGA%20PENYIARAN%20PUBLIK%20LOKAL%20RADIO%20SUARA%20KOTA%20MATARAM.pdf
+sha256: aebf66ea50f69b0c330370c963b80a2bd249c313e1093f45197ae6ebac44b3fe
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 26
+quality:
+  words: 4752
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

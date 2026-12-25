@@ -1,0 +1,20 @@
+id: perda-prov-sumatera-utara_7_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-prov-sumatera-utara_7_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/66089/P_SUMUT_7_2007.pdf
+sha256: dda05730865965a0d8c6603ce7c24dd062a4d65299eaf0ebcbdfdcd1b32ca71f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+quality:
+  words: 1917
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

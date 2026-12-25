@@ -1,0 +1,22 @@
+id: perda-prov-jawa-tengah_9_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-prov-jawa-tengah_9_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/65629/perda_9_th_2017.pdf
+sha256: 93f29b2ccafe74fd8fb04f0db07fa14f18e9ea93db5abd82648f4a75509c6350
+bpk_sha256: 014aad4b08010ae93f78d64b79da33093bb93acf06bf69b61aa56fb36941d303
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+quality:
+  words: 4670
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

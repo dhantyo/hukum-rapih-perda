@@ -1,0 +1,20 @@
+id: perda-kab-bekasi_12_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-bekasi_12_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/339354/Perda%20Nomor%2012%20Tahun%202000%20ttg%20PEDOMAN%20PENYUSUNAN%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DESA.pdf
+sha256: 6fba19d804558ffcd00a2c4fa52f3431849de2065d4b98c2811f2f62c1b0012c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 30
+quality:
+  words: 2417
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-tana-toraja_6_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-tana-toraja_6_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/398445/06%202016.pdf
+sha256: 5abf89cb237fa79bae71395337e61c436b11fd34a1e7a6d9130716fe2dc9cae8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1876
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

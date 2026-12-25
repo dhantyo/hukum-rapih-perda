@@ -1,0 +1,26 @@
+id: perda-kab-kendal_13_2013_9
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-kendal_13_2013_9.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/287480/8_KALIWUNGU.pdf
+sha256: ee49b2cbb2dc176517728878a4636575024f584e0c89e53739d2e91d2b415ad4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 144
+  known: 0.896
+  low_pages: []
+  doubtful_pages: [1]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [90% of the words are known]
