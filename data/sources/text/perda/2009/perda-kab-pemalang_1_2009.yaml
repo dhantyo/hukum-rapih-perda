@@ -1,0 +1,22 @@
+id: perda-kab-pemalang_1_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-pemalang_1_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/354225/Perda%20Kab.%20Pemalang%20Tahun%202009%20No%201_ocr.pdf
+sha256: 219bdc0d0751f1af36da8d92159c23a492856e8175d25916ebad78701a9537d0
+bpk_sha256: 0d6240f5dc158173a24d0a530006290b02bc5c5f0bd84fa5dc3955ff8ffd7606
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 26
+quality:
+  words: 5762
+  known: 0.971
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

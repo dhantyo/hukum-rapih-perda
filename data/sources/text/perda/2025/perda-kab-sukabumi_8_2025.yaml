@@ -1,0 +1,26 @@
+id: perda-kab-sukabumi_8_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-sukabumi_8_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/409325/Perda%20Kabupaten%20Sukabumi%20Nomor%208%20Tahun%202025.pdf
+sha256: 846f8e10d463bc4fdd149aa57dedfc52e1ca12f531c274151754e8b8ebeba08c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4365
+  known: 0.991
+  low_pages: []
+  doubtful_pages: [15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

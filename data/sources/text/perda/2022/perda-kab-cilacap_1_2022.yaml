@@ -1,0 +1,20 @@
+id: perda-kab-cilacap_1_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-cilacap_1_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/198978/Peraturan_Daerah_Kabupaten_Cilacap_Nomor_1_th_2022.pdf
+sha256: 1099e955fe55c979770f954a0b4067b4b82708e6468e9e4a1af6e35242bc4bb2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 2098
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

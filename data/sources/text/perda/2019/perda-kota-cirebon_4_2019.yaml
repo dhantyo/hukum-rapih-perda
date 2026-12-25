@@ -1,0 +1,20 @@
+id: perda-kota-cirebon_4_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-cirebon_4_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/127725/PERDA42019.pdf
+sha256: 495ebbf5b9e13098ff104e2fd9d4fea1bf9c93a67d725b170815762308b27607
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 46
+quality:
+  words: 8560
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

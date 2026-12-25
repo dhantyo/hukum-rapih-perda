@@ -1,0 +1,26 @@
+id: perda-kab-pekalongan_13_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-pekalongan_13_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/388322/Peraturan%20Daerah%20Kabupaten%20Pekalongan%20Nomor%2013%20Tahun%202018.pdf
+sha256: cbf53f0435bc0a4085640427da14ddd2de592e5a05346ada34af6058b3227c48
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 81
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 81]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 14460
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

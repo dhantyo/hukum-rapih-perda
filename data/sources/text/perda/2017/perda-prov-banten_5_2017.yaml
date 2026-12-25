@@ -1,0 +1,20 @@
+id: perda-prov-banten_5_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-prov-banten_5_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/62744/Perda%20Nomor%205%20Tahun%202017.pdf
+sha256: ddce05835641f14ae6ce432e4e62c1978ca6f2f8adc00f60898b3df943ada7f7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 82
+quality:
+  words: 16383
+  known: 0.96
+  low_pages: [15]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 15: under 70% of its words known']

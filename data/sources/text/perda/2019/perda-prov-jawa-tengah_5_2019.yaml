@@ -1,0 +1,26 @@
+id: perda-prov-jawa-tengah_5_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-prov-jawa-tengah_5_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/193385/perda_5_th_2019_blm%20upload.pdf
+sha256: f6006652fe99ce3ccb8b1c6b9d6decba3729938838115034149af836a3c34b62
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 907
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 162257
+  known: 0.948
+  low_pages: [549]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 549: under 70% of its words known']

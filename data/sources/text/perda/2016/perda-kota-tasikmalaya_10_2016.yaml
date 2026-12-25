@@ -1,0 +1,20 @@
+id: perda-kota-tasikmalaya_10_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-tasikmalaya_10_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/52549/RDTR%20DAN%20PERATURAN%20ZONASI%20KOTA%20TASIKMALAYA%20TAHUN%202016-2036.pdf
+sha256: 1ee1f2b1e46f8c630e66651a26e65bc4531a17b0746d6606230c6778a396f2a6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 86
+quality:
+  words: 15599
+  known: 0.969
+  low_pages: [10]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 10: under 70% of its words known']
