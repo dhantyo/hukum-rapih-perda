@@ -1,0 +1,26 @@
+id: perda-kota-metro_11_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-metro_11_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382491/Perda%20No.%2011%20Tahun%202010%20ttg%20Pencabutan%20Perda%20Kota%20Metro%20No.%2016%20Tahun%202000%20tentang%20Retribusi%20Izin%20Peruntukan%20Penggunaan%20Tanah%20(IPPT).pdf
+sha256: e6849d5376cb884db16fe7069a0d9e4b66601be00f87eb094b5276a544154f7a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 928
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

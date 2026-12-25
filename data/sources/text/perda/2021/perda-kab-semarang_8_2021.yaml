@@ -1,0 +1,28 @@
+id: perda-kab-semarang_8_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-semarang_8_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/189300/Perda_8_2021.pdf
+sha256: b7167dc6f1a963d5ffd281339e1bf3082b96b83de663d50d05cd5cdcfad898bf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 595
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 118739
+  known: 0.936
+  low_pages: [68, 89, 180, 212, 240, 253, 282]
+  doubtful_pages: [68]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 68: under 70% of its words known', 'page 89: under 70% of its words known', 'page 180:
+    under 70% of its words known', 'page 212: under 70% of its words known', 'page 240: under 70% of its
+    words known', 'page 253: under 70% of its words known', 'page 282: under 70% of its words known']

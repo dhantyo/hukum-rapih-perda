@@ -1,0 +1,26 @@
+id: perda-kab-tapanuli-tengah_2_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-tapanuli-tengah_2_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/215790/Perda%20Nomor%202%20Tahun%202022.pdf
+sha256: 1a725aab68cfe9e4bf9c17ef62bb07f9a95a59c3a43b773d45e81cf388ea0a0d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 262
+ocr:
+  engine: indra
+  version: 1
+  pages: [262]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 48431
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [1]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1: a picture and no text']

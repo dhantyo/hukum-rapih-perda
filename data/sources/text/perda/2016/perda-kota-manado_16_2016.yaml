@@ -1,0 +1,26 @@
+id: perda-kota-manado_16_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-manado_16_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/52737/Perwal%20No%2016%20Thn%202016,%20pelimpahan%20Kewenangan%20Pengelolaan%20Kebersihan%20Dari%20Dinas%20Kebersihan%20Dan%20Pertamanan%20Kota%20Manado%20Kepada%20Pemerintah%20Kecamatan%20SeKota%20Manado.pdf
+sha256: 8dc07dd995af23e1308039b9092ee0d7bdecd7a3aabcd4c0f78bca2073a99591
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1390
+  known: 0.974
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
