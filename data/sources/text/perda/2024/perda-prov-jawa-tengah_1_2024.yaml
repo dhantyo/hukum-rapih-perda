@@ -1,0 +1,20 @@
+id: perda-prov-jawa-tengah_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-prov-jawa-tengah_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/341696/2024pd0033001.pdf
+sha256: c20d54920c7b9c9d49e4a046d1063d7171f6a2d4de64c6ed28dec3ab4da692ae
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 165
+quality:
+  words: 36315
+  known: 0.959
+  low_pages: [101]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 101: under 70% of its words known']
