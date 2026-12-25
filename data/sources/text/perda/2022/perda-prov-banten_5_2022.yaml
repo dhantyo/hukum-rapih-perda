@@ -1,0 +1,26 @@
+id: perda-prov-banten_5_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-prov-banten_5_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/329535/PerDa%20No%205%20Tahun%202022.pdf
+sha256: 8f957eb9935ff7a4c99aa9699c86cf375adaaab9ec098f10461c1fc158b11e13
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1523
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
