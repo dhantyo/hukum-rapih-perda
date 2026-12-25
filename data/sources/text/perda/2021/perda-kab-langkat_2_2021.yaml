@@ -1,0 +1,26 @@
+id: perda-kab-langkat_2_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-langkat_2_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/257417/Perda-no-2-TAHUN-2021-oke%20(1)_OCR.pdf
+sha256: ab94f2276d0dbf367e588e6e6dc02b15d3eb62016e38628375903c9c016af473
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3163
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

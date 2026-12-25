@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-tenggara_7_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-prov-sulawesi-tenggara_7_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/284013/Perda%20Provinsi%20No.%207%20Tahun%202017.pdf
+sha256: de3b1602c3d6a484a594e6eceafdef81a621b280cfd606d61bd2dddb4b446e0c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 23
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2622
+  known: 0.954
+  low_pages: []
+  doubtful_pages: [4, 7, 12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

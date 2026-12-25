@@ -1,0 +1,20 @@
+id: perda-prov-jawa-timur_1_2018_10
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-jawa-timur_1_2018_10.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/76040/Lampiran%20III-g%20Matriks%20Zona%20%20Energi.pdf
+sha256: 678d996b8aae82d45552f291f04e8d6592f95d4c56212ecf35cc9afa899a9275
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+quality:
+  words: 1379
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

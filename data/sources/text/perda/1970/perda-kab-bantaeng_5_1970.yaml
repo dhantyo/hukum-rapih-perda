@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_5_1970
+jenis: perda
+tahun: '1970'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1970/perda-kab-bantaeng_5_1970.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401239/PERDA%20NOMOR%2005%20TAHUN%201970%20TENTANG%20PENGGUNAAN%20DAN%20PEMAKAIAN%20LAMBANG%20DAERAH%20KABUPATEN%20BANTAENG.pdf
+sha256: dc71a9a2c27dd07152b8d1bfe111e758e24d4851ab1b1942f8208aefa5084b4a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 407
+  known: 0.813
+  low_pages: []
+  doubtful_pages: [1, 2]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [81% of the words are known]

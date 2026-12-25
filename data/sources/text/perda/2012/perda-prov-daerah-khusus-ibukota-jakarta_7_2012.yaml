@@ -1,0 +1,26 @@
+id: perda-prov-daerah-khusus-ibukota-jakarta_7_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-prov-daerah-khusus-ibukota-jakarta_7_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/356306/Perda%20DKI%20Nomor%207%20Tahun%202012.pdf
+sha256: 1125812c521d0fb4a934731a0f8f5dfc80058b4ff54d26a9c6c632da43e32a0e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 26
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5419
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

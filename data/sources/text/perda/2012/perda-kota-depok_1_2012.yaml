@@ -1,0 +1,20 @@
+id: perda-kota-depok_1_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-depok_1_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/155676/PERDA%20KOTA%20DEPOK%20THN%202012%20NO%2001%20TTG%20DANA%20CADANGAN.pdf
+sha256: 211ce835294a73e99a4b5a252e8eb3802494838390dc7d301cf5c959d4676309
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+quality:
+  words: 1285
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
