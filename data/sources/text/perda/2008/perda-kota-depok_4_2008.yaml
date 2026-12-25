@@ -1,0 +1,22 @@
+id: perda-kota-depok_4_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kota-depok_4_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/416468/perda%20Depok%20no.4%202008.pdf
+sha256: 4e2978f452ded9c9c94dfa38ab8a5ca8f12601664eca7559194fec3e5affd7f2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 66
+quality:
+  words: 7563
+  known: 0.918
+  low_pages: [34, 36, 37, 38, 40, 43]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 34: under 70% of its words known', 'page 36: under 70% of its words known', 'page 37:
+    under 70% of its words known', 'page 38: under 70% of its words known', 'page 40: under 70% of its
+    words known', 'page 43: under 70% of its words known']

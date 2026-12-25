@@ -1,0 +1,20 @@
+id: perda-kab-madiun_3_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-madiun_3_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/208811/PERDA_NO_3_TAHUN_2021_SPAM_Jatim_KabMadiun.pdf
+sha256: dca6ee5562a026245d4e586977fc26cd422110dd4ce4deb93932eacc10613f27
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 58
+quality:
+  words: 10538
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

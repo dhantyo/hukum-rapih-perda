@@ -1,0 +1,20 @@
+id: perda-kota-tangerang-selatan_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-tangerang-selatan_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/106125/Perda_1_2019.pdf
+sha256: 1c44e88aa65b21a8c00e38aab1e9c3071b9c427271ad281f7ad31de21bff0c84
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 36
+quality:
+  words: 5280
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

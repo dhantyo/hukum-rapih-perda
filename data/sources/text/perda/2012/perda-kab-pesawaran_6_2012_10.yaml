@@ -1,0 +1,20 @@
+id: perda-kab-pesawaran_6_2012_10
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-pesawaran_6_2012_10.docx
+bpk_url: https://peraturan.bpk.go.id/Download/105351/Perda%20Nomor%206%20Tahun%202012%20LAMPIRAN%20X.docx
+sha256: c7bfe4d678327de3fcf709b922721b58ebaad6d09be1a900eb31101063a603b1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1
+quality:
+  words: 15
+  known: 0.867
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [87% of the words are known]

@@ -1,0 +1,26 @@
+id: perda-kota-lhokseumawe_2_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-lhokseumawe_2_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/275409/Qanun-No-2-Tahun-2018-ttg-Perubahan-Qanun-No-8-Tahun-2012-ttg-Pajak-Parkir.pdf
+sha256: 876db4bed3db371ea374a769cfbd9aa52d2ed8407effe85c328f2339fd79ece6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2045
+  known: 0.99
+  low_pages: []
+  doubtful_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

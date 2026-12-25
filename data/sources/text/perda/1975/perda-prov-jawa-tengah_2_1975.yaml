@@ -1,0 +1,26 @@
+id: perda-prov-jawa-tengah_2_1975
+jenis: perda
+tahun: '1975'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1975/perda-prov-jawa-tengah_2_1975.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/387328/perda_2_th_1975in.pdf
+sha256: a3e2c1fb03e4c3a587fb92593920f2983f4fe9486fbd1cc989e5f7f99231c789
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1547
+  known: 0.964
+  low_pages: []
+  doubtful_pages: [17]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
