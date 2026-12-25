@@ -1,0 +1,27 @@
+id: perda-kab-bantaeng_4_1985
+jenis: perda
+tahun: '1985'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1985/perda-kab-bantaeng_4_1985.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401413/PERDA%20NOMOR%2004%20TAHUN%201985%20TENTANG%20PERUBAHAN%20KEDUA%20PERATURAN%20DAERAH%20KAB%20BANTAENG%20NOMOR%2007%20TAHUN%201976%20TTG%20PAJAK%20IZIN%20PENJUALAN%20MINUMAN%20KERAS..pdf
+sha256: 6db137ac1d6649f5ef6d8adf9467b49f5a2e7b002ca11c7525ceff58f9c09fd3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 421
+  known: 0.637
+  low_pages: [1, 2, 3]
+  doubtful_pages: [1, 2, 3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [64% of the words are known, 'page 1: under 70% of its words known', 'page 2: under 70% of its
+    words known', 'page 3: under 70% of its words known']
