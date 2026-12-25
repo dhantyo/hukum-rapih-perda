@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_7_1985
+jenis: perda
+tahun: '1985'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1985/perda-kab-bantaeng_7_1985.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401417/PERDA%20NOMOR%2007%20TAHUN%201985%20TENTANG%20PENETAPAN%20PERUBAHAN%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TAHUN%201985%201986.pdf
+sha256: 9d19520d3729fef23b40a4d91ae3ca89b27e842fb43839b235948feecd09b9b7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 624
+  known: 0.657
+  low_pages: [1, 3, 4, 5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [66% of the words are known, 'page 1: under 70% of its words known', 'page 3: under 70% of its
+    words known', 'page 4: under 70% of its words known', 'page 5: under 70% of its words known']

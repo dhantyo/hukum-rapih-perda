@@ -1,0 +1,27 @@
+id: perda-kab-purworejo_6_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-purworejo_6_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/393677/Perda%20Pwj%206%20TAHUN%202025.pdf
+sha256: 2b87976422969db6b9c59a299a8b8fa6d91a070d18db3275fbdd6a9ac0631cc0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 628
+ocr:
+  engine: indra
+  version: 1
+  pages: [10, 628]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 155891
+  known: 0.961
+  low_pages: [29, 53, 54, 81, 169]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 29: under 70% of its words known', 'page 53: under 70% of its words known', 'page 54:
+    under 70% of its words known', 'page 81: under 70% of its words known', 'page 169: under 70% of its
+    words known']

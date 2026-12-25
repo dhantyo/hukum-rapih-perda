@@ -1,0 +1,27 @@
+id: perda-kab-pinrang_02_1966
+jenis: perda
+tahun: '1966'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1966/perda-kab-pinrang_02_1966.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/231520/Perda%20Nomor%202%20PD%20DPRDG%201966%20Pendirian%20Perusda.pdf
+sha256: c46bdf4d45d41a029c4693c70cf832ec28aa75bc0d4ba8830f976f9254f1a862
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1671
+  known: 0.655
+  low_pages: [2, 3, 4, 5, 6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [66% of the words are known, 'page 2: under 70% of its words known', 'page 3: under 70% of its
+    words known', 'page 4: under 70% of its words known', 'page 5: under 70% of its words known', 'page
+    6: under 70% of its words known']
