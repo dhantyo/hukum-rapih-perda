@@ -1,0 +1,26 @@
+id: perda-kab-ciamis_3_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-ciamis_3_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/359447/PERDA%203%20TAHUN%202000%20RETRIBUSI%20PENYEDOTAN%20KAKUS.pdf
+sha256: d395c3cfb6944f3e5f70a5e1098c73193d8b22f63f510c80cdec63007105a165
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1890
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

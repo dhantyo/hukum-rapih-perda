@@ -1,0 +1,22 @@
+id: perda-prov-jawa-tengah_6_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-prov-jawa-tengah_6_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/216021/perda_6_th_2013.pdf
+sha256: f2a2e4709c7fe01ef947d011a933f3de83a1dd0c093a370f1a3ca6be1a9f0fe2
+bpk_sha256: 0c5dc04b44622712cf4640eb2ff9d4e522399d982c9bcb4669e0814e4c050532
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 24
+quality:
+  words: 4277
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

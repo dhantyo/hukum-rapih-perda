@@ -1,0 +1,20 @@
+id: perda-kota-malang_14_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-malang_14_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/38974/SALINAN%20PERDA%20NOMOR%2014%20TAHUN%202014%20TENTANG%20PAK%202014.pdf
+sha256: d96d39de57085e9b43938e143e05b41bab1a60635a430da37becf79e96a72f37
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+quality:
+  words: 3516
+  known: 0.883
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known]

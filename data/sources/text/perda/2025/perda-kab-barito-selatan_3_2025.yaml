@@ -1,0 +1,26 @@
+id: perda-kab-barito-selatan_3_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-barito-selatan_3_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/388032/PERDA_NOMOR_3_TAHUN_2025.pdf
+sha256: 4402fd788372bb40802551e70e4cbc059152be1152c33f1a577bb53604cb8ead
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 952
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

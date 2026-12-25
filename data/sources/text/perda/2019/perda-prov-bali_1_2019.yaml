@@ -1,0 +1,20 @@
+id: perda-prov-bali_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-prov-bali_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/138835/PERDA_NOMOR_1_TAHUN_2019_TENTANG_PENYELENGGARAAN_ATRAKSI_BUDAYA_(REV_4_PEB_2019).pdf
+sha256: e601466ae839ef7ae068dec3af4cc0a80513986ecc6ac0ee445c681de84c65af
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+quality:
+  words: 3156
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

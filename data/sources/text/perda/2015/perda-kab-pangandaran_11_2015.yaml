@@ -1,0 +1,20 @@
+id: perda-kab-pangandaran_11_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-pangandaran_11_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/161380/PERDA%20NOMOR%2011%20TAHUN%202015.pdf
+sha256: d1d8573e56fef5fa05c28e95d5cd1896fd93fc1796e76fd67792364a3268c92b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 39
+quality:
+  words: 8899
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

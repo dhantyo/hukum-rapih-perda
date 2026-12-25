@@ -1,0 +1,26 @@
+id: perda-kab-alor_8_2022_2
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-alor_8_2022_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/366934/Lampiran%20Perda%20Alor%20No.%208%20Tahun%202022.pdf
+sha256: 6ad202ccedc4eb36de2a8781f2f317de0aac549c90a630337251a1d0b99a363e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 2
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 231
+  known: 0.74
+  low_pages: []
+  doubtful_pages: [1, 2]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [74% of the words are known]
