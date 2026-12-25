@@ -1,0 +1,26 @@
+id: perda-kab-kutai-kertanegara_06_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-kutai-kertanegara_06_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/63777/PERDA%20No.%20006%20Tahun%202013%20Pencabutan%20PERDA.pdf
+sha256: 329bbfa6a81e2fa6f1fc61c2f5ba1329a71486307a364a6ee3cd0074b38032b9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 448
+  known: 0.969
+  low_pages: []
+  doubtful_pages: [3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

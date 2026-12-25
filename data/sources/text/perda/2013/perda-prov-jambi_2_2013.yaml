@@ -1,0 +1,20 @@
+id: perda-prov-jambi_2_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-prov-jambi_2_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12101/Perda%20No.%202%20Th%202013%20(final).pdf
+sha256: 1c8aa523f0832e229b70f6caaf17935d06dd29d5f3dc7dc1f02c9904833b59c5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+quality:
+  words: 701
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

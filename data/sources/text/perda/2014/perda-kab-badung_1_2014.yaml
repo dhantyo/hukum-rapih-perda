@@ -1,0 +1,20 @@
+id: perda-kab-badung_1_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-badung_1_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/15697/PERDA_1_2014.pdf
+sha256: eac2baf2c03b89c4b84e2192f4c32e7c68090d33040b7cf982b01de1d790a1ab
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+quality:
+  words: 1263
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

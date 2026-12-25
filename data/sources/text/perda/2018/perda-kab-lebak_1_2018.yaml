@@ -1,0 +1,20 @@
+id: perda-kab-lebak_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-lebak_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/95923/PERDA%20NOMOR%201%20TAHUN%202018%20TENTANG%20NELAYAN%20%20DAN%20PEMBUDI%20DAYA%20IKAN.pdf
+sha256: b9292d777a33b3cc0e88db195c6b5e7c1b320666fe37adcf607868b18fedac46
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 27
+quality:
+  words: 3133
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
