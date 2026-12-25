@@ -1,0 +1,20 @@
+id: perda-kab-kudus_5_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-kudus_5_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/297899/5_th_2007_ttg_ret__terminal-sign.pdf
+sha256: 40ebf602576cffb922a62bc90e9e9fa70625304d3dc156164394829e001f1585
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+quality:
+  words: 4200
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
