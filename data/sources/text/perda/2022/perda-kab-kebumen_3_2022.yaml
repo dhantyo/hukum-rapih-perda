@@ -1,0 +1,21 @@
+id: perda-kab-kebumen_3_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-kebumen_3_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/213488/Perlindungan%20dan%20Pengelolaan%20Taman%20Bumi%20(Geopark)%20Karangsambung%20Karangbolong.pdf
+sha256: f1266b1e8b2d32d59fe6c023ebf8a51f68f0da385c9b687bae66dd95df82ea7c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 39
+quality:
+  words: 7057
+  known: 0.9
+  low_pages: [16, 17, 33, 34, 36]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 16: under 70% of its words known', 'page 17: under 70% of its words known', 'page 33:
+    under 70% of its words known', 'page 34: under 70% of its words known', 'page 36: under 70% of its
+    words known']
