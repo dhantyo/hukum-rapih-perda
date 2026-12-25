@@ -1,0 +1,22 @@
+id: perda-kab-maluku-tenggara_1_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-maluku-tenggara_1_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/17084/PERDA%20NOMOR%201%20TAHUN%202014.pdf
+sha256: 9d1c17d8245adaf94a1f06c9e0e45a65f1df74b9254243e9fbfd400157440a41
+bpk_sha256: a6a789ec26848cd2b46403cca565edab55c6c5e43917dd476aac1a0c5b936e5c
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+quality:
+  words: 961
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

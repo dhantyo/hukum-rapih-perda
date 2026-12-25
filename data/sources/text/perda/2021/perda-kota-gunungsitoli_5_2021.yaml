@@ -1,0 +1,26 @@
+id: perda-kota-gunungsitoli_5_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-gunungsitoli_5_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/258409/Perda%20No%205%20Tahun%202021_Penyerahan%20Sarana%20Perumahan.pdf
+sha256: 59fd7d801bdb602ea63b862e9634204292fa3e4ed763623fa6b7bedef640f147
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2876
+  known: 0.979
+  low_pages: []
+  doubtful_pages: [12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

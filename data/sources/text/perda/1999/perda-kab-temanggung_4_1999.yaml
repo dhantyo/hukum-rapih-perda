@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_4_1999
+jenis: perda
+tahun: '1999'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1999/perda-kab-temanggung_4_1999.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/333872/PERDA_kab__No_4_Tahun_1999_tentang_KEDUDUKAN_KEUANGAN_KETUA_ocr.pdf
+sha256: b599eb6b65ed0da216a758fe3efc361ffd1a53e757ff5c1eb19c8b882c7f4335
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1434
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

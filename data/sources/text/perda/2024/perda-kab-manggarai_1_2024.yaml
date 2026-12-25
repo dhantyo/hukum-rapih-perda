@@ -1,0 +1,32 @@
+id: perda-kab-manggarai_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-manggarai_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/373290/Perda%20Manggarai%20No.%201%20Tahun%202024.pdf
+sha256: 9746c6f6e92181364fc51b226f08696538577b11f70449525a5d106933a93719
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 173
+ocr:
+  engine: indra
+  version: 1
+  pages: [115, 116, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 173]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 40877
+  known: 0.924
+  low_pages: [100, 101, 106, 108, 119, 121, 122, 123, 124, 125, 126, 127, 128, 133, 136]
+  doubtful_pages: [115, 116, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 100: under 70% of its words known', 'page 101: under 70% of its words known', 'page 106:
+    under 70% of its words known', 'page 108: under 70% of its words known', 'page 119: under 70% of its
+    words known', 'page 121: under 70% of its words known', 'page 122: under 70% of its words known',
+  'page 123: under 70% of its words known', 'page 124: under 70% of its words known', 'page 125: under
+    70% of its words known', 'page 126: under 70% of its words known', 'page 127: under 70% of its words
+    known', 'page 128: under 70% of its words known', 'page 133: under 70% of its words known', 'page
+    136: under 70% of its words known']
