@@ -1,0 +1,20 @@
+id: perda-prov-riau_19_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-riau_19_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/131853/Perda%20Riau%20No.%2019%20Tahun%202018_Retribusi%20Daerah.pdf
+sha256: 702ae79d46d27bdfc6d4a43889028425598dd9b616eaed576f4da37551c9d08e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 157
+quality:
+  words: 28521
+  known: 0.944
+  low_pages: [119, 120]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 119: under 70% of its words known', 'page 120: under 70% of its words known']
