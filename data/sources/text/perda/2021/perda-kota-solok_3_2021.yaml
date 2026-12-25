@@ -1,0 +1,26 @@
+id: perda-kota-solok_3_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-solok_3_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/280713/PERDA%20THN%202021%20NO.%203%20Ttg%20RPJMD%20Tahun%202021-2026.pdf
+sha256: 1d62109fb32caa99f26939b159fcceb2a8da7c9d0a55d5301ab647131093ec83
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1913
+  known: 0.986
+  low_pages: []
+  doubtful_pages: [14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

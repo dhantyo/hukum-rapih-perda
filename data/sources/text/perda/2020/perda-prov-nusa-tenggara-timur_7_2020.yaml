@@ -1,0 +1,26 @@
+id: perda-prov-nusa-tenggara-timur_7_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-nusa-tenggara-timur_7_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/161568/Perda%20Nomor%207%20Tahun%202020%20tentang%20Retribusi%20Izin%20Usaha%20Perikanan.pdf
+sha256: 4c446adf58686e3649e97555fc23a40ef002d7483af63d0b420b9de463148815
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 25
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3654
+  known: 0.989
+  low_pages: []
+  doubtful_pages: [25]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

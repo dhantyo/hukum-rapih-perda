@@ -1,0 +1,26 @@
+id: perda-kab-kendal_6_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-kendal_6_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/375595/PERDA%20Kendal_2024_006_OCR.pdf
+sha256: 304e6d6c9eeb31c12ba2f366d5d5620ed6139b7e3c35b6507028c6191a0ed6bd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 728
+ocr:
+  engine: indra
+  version: 1
+  pages: [11, 16, 25, 246, 455, 460, 466, 475, 670, 712, 714, 716, 720, 722, 724, 726, 728]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 269379
+  known: 0.976
+  low_pages: [24]
+  doubtful_pages: [11, 25, 455, 714]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 24: under 70% of its words known']

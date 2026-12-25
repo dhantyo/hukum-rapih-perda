@@ -1,0 +1,23 @@
+id: perda-kab-ciamis_1_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-ciamis_1_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/328635/Perda%20No,%201%20tahun%202012%20ttg%20Retribusi%20Pelayanan%20Kesehatan.pdf
+sha256: b904fadb5c1980c967dceb0e57b0a90ad4d0ba09e8020398b455159e4a83c31f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 84
+quality:
+  words: 13190
+  known: 0.882
+  low_pages: [34, 49, 68, 69, 72, 73, 74, 77, 78]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known, 'page 34: under 70% of its words known', 'page 49: under 70% of
+    its words known', 'page 68: under 70% of its words known', 'page 69: under 70% of its words known',
+  'page 72: under 70% of its words known', 'page 73: under 70% of its words known', 'page 74: under 70%
+    of its words known', 'page 77: under 70% of its words known', 'page 78: under 70% of its words known']
