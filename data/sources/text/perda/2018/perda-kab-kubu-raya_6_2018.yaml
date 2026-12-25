@@ -1,0 +1,26 @@
+id: perda-kab-kubu-raya_6_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-kubu-raya_6_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/275005/Perda-nomor-6-tahun-2018%20ocr.pdf
+sha256: dc1b44509743fd9618f04548bbcc258771310a1156dcd6a66dff1841b8dff77e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 524
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-pontianak_5_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-pontianak_5_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/33537/Perda-No.-5-Tahun-2015-ttg-Produk-Unggulan-Kota.pdf
+sha256: b64be0f83e3aaccd8b2ceb639880212a1153c2be4d57da54f5e826e64a83355a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+quality:
+  words: 3936
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

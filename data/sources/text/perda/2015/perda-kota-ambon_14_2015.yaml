@@ -1,0 +1,20 @@
+id: perda-kota-ambon_14_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-ambon_14_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/315/Perda%20NO%2014%20TAHUN%202015_SARPRAS%20DAN%20UTILITAS%20UMUM%20PERUMAHAN%20.pdf
+sha256: a168e103bc8b21221866cd7346141a35c977f4a373601500430b192826a8e259
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 23
+quality:
+  words: 3365
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

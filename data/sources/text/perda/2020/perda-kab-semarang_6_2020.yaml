@@ -1,0 +1,28 @@
+id: perda-kab-semarang_6_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-semarang_6_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/185148/Perda_6_2020.pdf
+sha256: 4e9085425bc189db0780662b7b609e800dc3b0bd8213bb77814949316286a078
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 643
+quality:
+  words: 109629
+  known: 0.974
+  low_pages: [19, 490, 491, 492, 493, 494, 495, 496, 497, 498, 499, 501, 502, 503, 506, 507, 508, 509,
+    510]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 19: under 70% of its words known', 'page 490: under 70% of its words known', 'page 491:
+    under 70% of its words known', 'page 492: under 70% of its words known', 'page 493: under 70% of its
+    words known', 'page 494: under 70% of its words known', 'page 495: under 70% of its words known',
+  'page 496: under 70% of its words known', 'page 497: under 70% of its words known', 'page 498: under
+    70% of its words known', 'page 499: under 70% of its words known', 'page 501: under 70% of its words
+    known', 'page 502: under 70% of its words known', 'page 503: under 70% of its words known', 'page
+    506: under 70% of its words known', 'page 507: under 70% of its words known', 'page 508: under 70%
+    of its words known', 'page 509: under 70% of its words known', 'page 510: under 70% of its words known']

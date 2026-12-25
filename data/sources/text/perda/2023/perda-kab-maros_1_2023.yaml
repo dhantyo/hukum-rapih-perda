@@ -1,0 +1,26 @@
+id: perda-kab-maros_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-maros_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/339410/PERDA%201%20THN%202023%20PERTANGGUNGJAWABAN%20APBD%202022.pdf
+sha256: f7d2ff7b55f9d57a2ac3047ba90ab4e654ca0cd47b715ef67ade9befd4112df9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2030
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

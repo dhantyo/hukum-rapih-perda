@@ -1,0 +1,26 @@
+id: perda-kab-musi-banyuasin_13_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-musi-banyuasin_13_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/92004/Perda%20NOMOR%2013-PENCABUTAN%20PERATURAN%20DAERAH%20NOMOR%2016%20TAHUN%202011%20TENTANG%20RETRIBUSI%20IZIN%20GANGGUAN.pdf
+sha256: 9908025bdde8134bb4b3ece0610f5e564f784ad34030a645944be5d6265e235b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 397
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

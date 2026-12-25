@@ -1,0 +1,26 @@
+id: perda-kab-mamuju_5_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-mamuju_5_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/359731/Perda%20Mamuju%20Nomor%205%20Tahun%202022.pdf
+sha256: 778451a961211548df3a185f313d46c6c0a63a99d807396d7f7e1db76c4f6c53
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3314
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

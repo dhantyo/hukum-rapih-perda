@@ -1,0 +1,27 @@
+id: perda-kab-morowali-utara_7_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-morowali-utara_7_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/211664/Perda%20No%207%20Tahun%202021%20-%20RPJMD%20Kab.%20Morowali%20Utara%20Tahun%202021-2026.pdf
+sha256: 58db9340b907be1da27b2a527c2aa727a8c105d675d4d048143bfee13003cc16
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 698
+ocr:
+  engine: indra
+  version: 1
+  pages: [2, 3, 4, 5, 6, 7, 8, 9, 10, 689, 690, 691, 692, 693, 698]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 128426
+  known: 0.98
+  low_pages: [215, 216]
+  doubtful_pages: [10]
+  blank_pages: [698]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 215: under 70% of its words known', 'page 216: under 70% of its words known', 'page 698:
+    a picture and no text']

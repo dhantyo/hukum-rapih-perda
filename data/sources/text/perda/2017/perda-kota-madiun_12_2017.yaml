@@ -1,0 +1,20 @@
+id: perda-kota-madiun_12_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-madiun_12_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/85262/Perda%20No%2012%20tentang%20Pengelolaan%20Air%20Limbah%20Domestik.pdf
+sha256: bbb6388798ff83acc0b418b7e63a9291072151745a11800221e96621a89908b0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 33
+quality:
+  words: 4994
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

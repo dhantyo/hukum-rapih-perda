@@ -1,0 +1,26 @@
+id: perda-kab-kotabaru_13_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-kotabaru_13_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12426/kotabaru_2012_13_PEMBENTUKAN%20DESA%20TANJUNG%20SELOKA%20UTARA%20KAB%20KOTABARU.pdf
+sha256: 539cd2ce9eaa23c2f8e3b24524abc07010d691d0494f85497b3741452f3ec7c9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1291
+  known: 0.991
+  low_pages: []
+  doubtful_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

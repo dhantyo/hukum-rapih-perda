@@ -1,0 +1,20 @@
+id: perda-kab-lampung-tengah_8_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-lampung-tengah_8_2017.docx
+bpk_url: https://peraturan.bpk.go.id/Download/105664/Perda%20No.08%20Mikol.docx
+sha256: 03a09fb22886e4649e716bb1aa770ae2ecd978b9ce3f768f259fe9cc3212cf1c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+quality:
+  words: 2555
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [16]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 16: a picture and no text']

@@ -1,0 +1,20 @@
+id: perda-kota-jayapura_8_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-jayapura_8_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/80768/PERDA%20PERIJINAN%20Kota%20Jayapura.pdf
+sha256: 6c551996f09723a5787be917279befa2ad4faf65a149e7eeecfb7e8a94247f0b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+quality:
+  words: 1721
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

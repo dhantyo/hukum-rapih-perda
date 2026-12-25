@@ -1,0 +1,20 @@
+id: perda-kab-hulu-sungai-selatan_7_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-hulu-sungai-selatan_7_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/937/Perda%20HSS%20No%207%20Tahun%202016%20-%20Perub%20Retribusi%20Jasa%20Usaha.pdf
+sha256: 7e0b5570a8b1d7b886211e215e3937bd21e89683d8553c5c2679a81d01644a51
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 37
+quality:
+  words: 4656
+  known: 0.93
+  low_pages: [20]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 20: under 70% of its words known']
