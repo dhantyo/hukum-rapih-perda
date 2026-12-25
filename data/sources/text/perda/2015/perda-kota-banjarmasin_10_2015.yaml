@@ -1,0 +1,26 @@
+id: perda-kota-banjarmasin_10_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-banjarmasin_10_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/13655/PERDA%20NO%2010%202015%20-%20Retribsusi%20Pelayanan%20Persampahan.pdf
+sha256: d4e359b3ad376648f7f871a93965108f57a40e1a671b9084e172b3ed6b7f90ed
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1074
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

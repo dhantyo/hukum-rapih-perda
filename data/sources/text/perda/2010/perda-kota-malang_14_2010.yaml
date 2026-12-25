@@ -1,0 +1,20 @@
+id: perda-kota-malang_14_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-malang_14_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/39904/PERDA%20NOMOR%2014%20TAHUN%202010%20TENTANG%20%20APBD%202011.pdf
+sha256: bf4e0d90d4098fae1a55b2b3c4056fb58b672d1b00a32dae259bf7e0dc570fba
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+quality:
+  words: 2306
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
