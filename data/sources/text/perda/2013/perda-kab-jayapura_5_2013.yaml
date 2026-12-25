@@ -1,0 +1,26 @@
+id: perda-kab-jayapura_5_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-jayapura_5_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/61500/3.-Perda-Kab.-Jayapura-No.-5-Tahun-2013-Organisasi-Tata-Kerja-Sekda-Setwan.pdf
+sha256: bf976897bfdc6e8468423defcd7fa6d61bd37059b170027659bea3f6ac949d3f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2887
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,27 @@
+id: perda-kab-lampung-utara_1_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-lampung-utara_1_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/422846/PERDA%20NOMOR%201%20TAHUN%202026%20ocr%20OK.pdf
+sha256: 228f10fff93c688d6c5b008c1647f4e4a41a290ebb4f388beab2c987621530ff
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 262
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 147, 175, 176, 177, 178, 179, 181, 182, 183, 184, 185, 186, 187, 188, 189, 190, 257, 258,
+    259, 260, 261, 262]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 46827
+  known: 0.981
+  low_pages: [190]
+  doubtful_pages: [147, 179, 182, 183, 187, 190, 257, 261]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 190: under 70% of its words known']

@@ -1,0 +1,20 @@
+id: perda-kota-batu_5_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-batu_5_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/141426/5.raperda%20pertanggungjawaban2018%20hasil%20evaluasi.pdf
+sha256: 24d26bfd61eb183e6be031a9247b16006c99a0a8168ffcbc98027417325f1cee
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+quality:
+  words: 2323
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
