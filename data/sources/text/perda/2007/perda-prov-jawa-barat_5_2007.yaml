@@ -1,0 +1,22 @@
+id: perda-prov-jawa-barat_5_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-prov-jawa-barat_5_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/222658/PERDA%205%20TH%202007.pdf
+sha256: 1852bf4bf78313a75a44e4567e838e2f7abdbd62d5548e3617ebe815429623dc
+bpk_sha256: b5790be8ee4c5d38bd6e5a526d90a66eda0793b240f9af6b507ba1072ecaa994
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+quality:
+  words: 1825
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

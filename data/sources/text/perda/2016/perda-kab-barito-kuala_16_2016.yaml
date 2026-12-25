@@ -1,0 +1,20 @@
+id: perda-kab-barito-kuala_16_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-barito-kuala_16_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/1402/PERDA%2016%20Thn%202016%20PERANGKAT%20DAERAH%20KAB.%20BATOLA.pdf
+sha256: bb8f3660223dea5619f894d94d82e651f92102e238ae1fd2da25cf97111d8a80
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+quality:
+  words: 2298
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

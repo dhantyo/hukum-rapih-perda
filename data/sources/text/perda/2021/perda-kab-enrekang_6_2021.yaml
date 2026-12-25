@@ -1,0 +1,26 @@
+id: perda-kab-enrekang_6_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-enrekang_6_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/239531/PERDA-NOMOR-6-TAHUN-2020-TENTANG-APBD-2021-1.pdf
+sha256: 56f5f4d8b4fb5451ab1af9946d06fe21813f54fea517bad8520fa523000e3308
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1457
+  known: 0.976
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-prov-bangka-belitung_3_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-prov-bangka-belitung_3_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12613/Perda_Prov_Babel_03_2007.pdf
+sha256: c9f03b83c850d0bdfbcde9cc212151fc1fd27cf46006ab36e65a02e69eaae39a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+quality:
+  words: 1200
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

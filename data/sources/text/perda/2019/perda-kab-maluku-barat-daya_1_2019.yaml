@@ -1,0 +1,26 @@
+id: perda-kab-maluku-barat-daya_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-maluku-barat-daya_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/237348/Perda%20Maluku%20Barat%20Daya%20No.%201%20Tahun%202019%20(ekstrak).pdf
+sha256: 26abf45845261c5e2a0c1abbef4fb54dd047a6c4d7330db69d2e5dca7865b4c8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1303
+  known: 0.967
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
