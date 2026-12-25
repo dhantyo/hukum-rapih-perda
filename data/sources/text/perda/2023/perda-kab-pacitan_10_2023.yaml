@@ -1,0 +1,26 @@
+id: perda-kab-pacitan_10_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-pacitan_10_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/337576/PERDA-NO_10_TAHUN_2023_SALINAN%20ANGGARAN%20PENDAPATAN%20FULL.pdf
+sha256: d995322843eed5c96a05f70ebe4b58ffea832ad53bf4b2874d5385e2bee596e7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 837
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 8, 13, 371, 673, 676, 681, 691, 827, 829, 830, 831, 832, 834, 835, 836, 837]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 243648
+  known: 0.969
+  low_pages: []
+  doubtful_pages: [6, 13, 371, 676, 691, 830, 831, 834, 835, 836, 837]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
