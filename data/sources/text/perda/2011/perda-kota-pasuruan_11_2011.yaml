@@ -1,0 +1,20 @@
+id: perda-kota-pasuruan_11_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-pasuruan_11_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/11496/Perda.11-2011.Retribusi%20Pemeriksaan%20Alat%20Pemadam%20Kebakaran.pdf
+sha256: 77444ff327d86a8281773c1b9b337ec1da6363a6571eece2c1738ae7d39cb5fc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+quality:
+  words: 3986
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

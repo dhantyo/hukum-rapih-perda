@@ -1,0 +1,20 @@
+id: perda-kota-malang_9_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-malang_9_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/39969/PERDA%20NOMOR%209%20TAHUN%202011%20TENTANG%20DANA%20CADANGAN%20PILKADA%202013.pdf
+sha256: 49ec23e5d7d20b48c0936323dd9032b31cb352de077cccdcd0b5e30c906946cb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+quality:
+  words: 2710
+  known: 0.816
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [82% of the words are known]

@@ -1,0 +1,20 @@
+id: perda-kota-depok_8_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-depok_8_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/191778/8.%20PERUBAHAN%20KETIGA%20ATAS%20PERDA%20NO%207%20TAHUN%202010%20TENTANG%20PAJAK%20DAERAH.pdf
+sha256: 7cc362d94b37ee85308cdbff6e062f4a6571fe501d63b8f9c79fa20e48a2055a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+quality:
+  words: 2023
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

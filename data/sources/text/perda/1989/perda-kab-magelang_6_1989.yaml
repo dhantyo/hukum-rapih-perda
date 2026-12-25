@@ -1,0 +1,26 @@
+id: perda-kab-magelang_6_1989
+jenis: perda
+tahun: '1989'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1989/perda-kab-magelang_6_1989.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/415961/Perda%208%20Th%201989.pdf
+sha256: cbd1fdbecd6e0ca2e0baef7b52e40d280e4435e45ab32d721d0a17ca2a741210
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2443
+  known: 0.867
+  low_pages: []
+  doubtful_pages: [2, 3, 4, 6, 7, 8, 10, 12, 13, 15, 16]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [87% of the words are known]

@@ -1,0 +1,26 @@
+id: perda-kab-lampung-barat_52_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-lampung-barat_52_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/264404/Peraturan%20Daerah%20(PERDA)%20Kabupaten%20Lampung%20Barat%20No%2052%20Tahun%202020.pdf
+sha256: 50fc253acaa96ce6d579d797d8ef3275269a4d3741c2552a577e9c43e4fba4aa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 729
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

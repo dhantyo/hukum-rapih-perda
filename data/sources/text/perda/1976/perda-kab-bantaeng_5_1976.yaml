@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_5_1976
+jenis: perda
+tahun: '1976'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1976/perda-kab-bantaeng_5_1976.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/396139/PERDA%20NO%205%20TH%201976%20TTG%20PENETAPAN%20APBD%20TAHUN%20ANGGARAN%201976-1977.pdf
+sha256: 42e35d5d16670ff1647623ed59fa049b1b544dd6c5d9d44b7e6bd8f0c7cd55d0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 350
+  known: 0.76
+  low_pages: [1]
+  doubtful_pages: [1, 2, 3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [76% of the words are known, 'page 1: under 70% of its words known']

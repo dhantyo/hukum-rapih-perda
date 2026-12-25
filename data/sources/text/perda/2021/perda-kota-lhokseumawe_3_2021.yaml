@@ -1,0 +1,27 @@
+id: perda-kota-lhokseumawe_3_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-lhokseumawe_3_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/267739/Qanun%20Kota%20Lhokseumawe%20Nomor%203%20Tahun%202021%20tentang%20Perlindungan%20Lahan%20Pertanian%20Pangan%20Berkelanjutan.pdf
+sha256: ba081ae9fbe1080d2f43cbe05390e483e312d13cd48da1a112a993b71b5de890
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 35
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 7216
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

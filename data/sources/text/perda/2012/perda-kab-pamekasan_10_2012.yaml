@@ -1,0 +1,26 @@
+id: perda-kab-pamekasan_10_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-pamekasan_10_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/49967/PERDA%20NOMOR%2010%20TAHUN%202012-PERUBAHAN%20ATAS%20PERDA%2015-2008%20TTG%20ORGANISASI%20DAN%20TATA%20KERJA%20INSPEKTORAT,%20BAPPEDA,%20RSUD%20DAN%20LEMBAGA%20TEKNIS%20DAERAH.pdf
+sha256: 5dd6bf91f81563dd1bb9edfb47775f9ca1d40b8d4dfe76f587fc7a380213925e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 819
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

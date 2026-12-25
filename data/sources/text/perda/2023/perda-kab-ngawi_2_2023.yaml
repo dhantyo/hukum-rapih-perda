@@ -1,0 +1,26 @@
+id: perda-kab-ngawi_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-ngawi_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/345295/PERDA_2_TAHUN_2023_OK_SL.pdf
+sha256: ec17bb7f41365159527a2a7c662dcab0c2f737f46f2b44d5ad46533ae56daba0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2884
+  known: 0.945
+  low_pages: []
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
