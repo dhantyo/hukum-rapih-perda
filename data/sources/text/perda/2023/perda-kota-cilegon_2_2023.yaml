@@ -1,0 +1,20 @@
+id: perda-kota-cilegon_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-cilegon_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/349336/LDNO2P~1.PDF
+sha256: d9a3620b498df4cc6f11fa79fdbf8069eb43d9a48bf7624224f4b0a013b8d614
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+quality:
+  words: 1629
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

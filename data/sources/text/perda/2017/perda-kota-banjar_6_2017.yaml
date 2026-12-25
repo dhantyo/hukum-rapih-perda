@@ -1,0 +1,20 @@
+id: perda-kota-banjar_6_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-banjar_6_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/52800/PERATURAN%20DAERAH%20NOMOR%206%20TAHUN%202017%20TTG%20PERTANGGUNGJAWABAN%20APBD%202016.pdf
+sha256: 49edc1f671bb741df01ea2fe7010f99f3e01ae005ffbb1f80501dba098d363f3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 2234
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
