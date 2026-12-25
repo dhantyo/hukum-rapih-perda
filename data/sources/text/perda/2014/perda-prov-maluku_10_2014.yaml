@@ -1,0 +1,20 @@
+id: perda-prov-maluku_10_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-prov-maluku_10_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/16634/10%20PERDA%20TERUMBU%20KARANG.pdf
+sha256: 70f7b4b6d2a5f59ee57a4e63e21dddd3b37554856b70599bdd2505bbf6b04724
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+quality:
+  words: 3814
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

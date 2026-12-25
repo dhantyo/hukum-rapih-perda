@@ -1,0 +1,20 @@
+id: perda-kota-ternate_08_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-ternate_08_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/24428/1.%20perda%20-%20Retribusi%20IMB%202010.pdf
+sha256: 34ee121103e8232887636ace8a37874fa7c248b76d52de837d1ec21fd1a87ba5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+quality:
+  words: 3425
+  known: 0.975
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

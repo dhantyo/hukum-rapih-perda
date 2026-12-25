@@ -1,0 +1,20 @@
+id: perda-kab-purwakarta_2_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-purwakarta_2_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/151657/PERDA%20NO%202%20THN%202013%20TTG%20APBD%20TA.pdf
+sha256: f40ae6807121b523d321127ca03ee67c2add4df1628f627c274366218ab918dd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+quality:
+  words: 3052
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

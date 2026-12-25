@@ -1,0 +1,20 @@
+id: perda-kota-ternate_1_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-ternate_1_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/116167/peraturan_daerah_no_1_tahun_2017.pdf
+sha256: 5c3792661876221498bb9a1444dadd3fb283183a68730765ba1ce6a1e9572ce5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 105
+quality:
+  words: 27623
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

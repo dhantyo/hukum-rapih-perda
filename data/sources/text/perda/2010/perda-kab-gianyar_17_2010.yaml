@@ -1,0 +1,26 @@
+id: perda-kab-gianyar_17_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-gianyar_17_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/252810/Perda%20Nomor%2017%20Tahun%202010%20Tentang%20Retribusi%20Izin%20Gangguan_144761.pdf
+sha256: 2f10957a9cce490b29fbd76c35ee7818cf465a649200d5f62343e886e93e7bb2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3095
+  known: 0.975
+  low_pages: []
+  doubtful_pages: [8, 13, 15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

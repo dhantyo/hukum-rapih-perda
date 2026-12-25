@@ -1,0 +1,26 @@
+id: perda-kab-penajam-paser-utara_13_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-penajam-paser-utara_13_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/350948/Perda%20PPU%2013-2022%20ttg%20APBD%20Kab.%20PPU%20TA%202023.pdf
+sha256: 52952ecbc7825a702037de86e554e65cd2a148e4600bc88699280861e999ed0a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 502
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 502]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 79331
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

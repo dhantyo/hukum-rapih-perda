@@ -1,0 +1,26 @@
+id: perda-kab-berau_9_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-berau_9_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/182163/Perda%20Berau%209-2019%20PERUBAHAN%20PERDA%20NOMOR%2030%20TAHUN%202011%20TENTANG%20PENYELENGGARAAN%20ADMINISTRASI%20KEPENDUDUKAN%20DAN%20PENCATATAN%20SIPIL.pdf
+sha256: 69ba4d06aeb91db40526e22c4108ebdb523b3451fb7fe5aec983ce1419c0c673
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4036
+  known: 0.994
+  low_pages: []
+  doubtful_pages: [16]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
