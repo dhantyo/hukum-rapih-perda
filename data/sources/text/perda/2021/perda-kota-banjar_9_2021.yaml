@@ -1,0 +1,20 @@
+id: perda-kota-banjar_9_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-banjar_9_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/212261/perda%20nomor%209%20tahun%202021%20ttg%20pengelolaan%20keuda%20(draft%20ditetapkan).pdf
+sha256: c0a8be9564f6d1b1101213d85294f45e08450abf4c2b5134ebd6a05bf294e0f6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 132
+quality:
+  words: 28891
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

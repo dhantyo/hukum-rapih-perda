@@ -1,0 +1,26 @@
+id: perda-kab-majalengka_6_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-majalengka_6_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/342567/Peraturan%20Daerah%20Nomor%206%20Tahun%202000%20tentang%20OTK%20Pemdes.pdf
+sha256: c4ba531d391924c5ac1d5dee8808e62b11cc2b7d4d57a1dc69bdedeb322323dc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1686
+  known: 0.96
+  low_pages: []
+  doubtful_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

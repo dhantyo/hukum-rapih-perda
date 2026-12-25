@@ -1,0 +1,26 @@
+id: perda-kab-klaten_2_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-klaten_2_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/287497/PerDa_2th2009_klaten.pdf
+sha256: cfa6a2a2a2bee481fecb187a8fd227e7d687489a4732deba0cf2e81be4743674
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2175
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [7]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 7: a picture and no text']

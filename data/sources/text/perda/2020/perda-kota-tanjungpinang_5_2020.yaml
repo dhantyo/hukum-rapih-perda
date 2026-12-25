@@ -1,0 +1,20 @@
+id: perda-kota-tanjungpinang_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-tanjungpinang_5_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/158809/3-5-2020-Peraturan(178).pdf
+sha256: 8722e65c807e6ac0b4fe5654f8f97238545d98347bfc0301344fbdeb0e7ddac0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+quality:
+  words: 716
+  known: 0.969
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
