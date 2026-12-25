@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-tenggara_7_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-prov-sulawesi-tenggara_7_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/3092/Perda%20Provinsi%20Sultra%20No.07%20Tahun%202015.pdf
+sha256: 207d42df763dc738baa24634736407f9d162e3808735537e57c579d2492274b9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 707
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
