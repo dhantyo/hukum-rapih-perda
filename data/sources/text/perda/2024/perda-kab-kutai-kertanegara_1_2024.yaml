@@ -1,0 +1,26 @@
+id: perda-kab-kutai-kertanegara_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-kutai-kertanegara_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/351117/Perda%20Kukar%2001-2024%20ttg%20Pajak%20Daerah%20dan%20Retribusi%20Daerah.pdf
+sha256: 06157abf64ecb2d472c41cd52438dd005f68bc02ba4dc6f119c08de0765a974e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 110
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 55, 110]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 23102
+  known: 0.947
+  low_pages: []
+  doubtful_pages: [55]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

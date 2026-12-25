@@ -1,0 +1,26 @@
+id: perda-kab-tulungagung_18_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-tulungagung_18_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/230536/PERDA%20NOMOR%2018%20TAHUN%202016%20TENTANG%20PERUBAHAN%20KEDUA%20ATAS%20PERDA%20NO%2018%20TAHUN%202010%20TENTANG%20PENGENDALIAN%20MENARA%20TELEKOMUNIKASI.pdf
+sha256: fad1fc572ebf21afce4d94d6a3c228966e1aa9b992526e351a2a9bbedff08d44
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3148
+  known: 0.978
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

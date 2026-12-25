@@ -1,0 +1,26 @@
+id: perda-kota-gunungsitoli_9_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-gunungsitoli_9_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/245834/Perda%209_2012_Retribusi%20Izin%20Gangguan_ok.pdf
+sha256: 37086d9d839058355b21bb0dc811ca7aeb52737e8cb5eba0aa6b9b90665c41ab
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 24
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3740
+  known: 0.978
+  low_pages: []
+  doubtful_pages: [18]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

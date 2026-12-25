@@ -1,0 +1,26 @@
+id: perda-kab-kotawaringin-barat_3_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-kotawaringin-barat_3_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/116294/PERDA%20KOBAR%20NO%203%20THN%202019%20TTG%20RETRIBUSI%20PELAYANAN%20PARKIR%20DI%20TEPI%20JALAN%20UMUM.pdf
+sha256: 1b0ef2cc08edf6e990bb88c2a3cc026da24c0c0f0d20be64ac31030f2f29a030
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3146
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

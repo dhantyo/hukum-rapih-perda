@@ -1,0 +1,29 @@
+id: perda-kab-demak_5_1986
+jenis: perda
+tahun: '1986'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1986/perda-kab-demak_5_1986.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/353078/Perda%20Kab.%20Demak%20Tahun%201986%20No%205_ocr.pdf
+sha256: c61307d7452e452b0fe826ebda6046bde87caa74efd34c86f62bc5e5a00696b5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2758
+  known: 0.691
+  low_pages: [1, 2, 6, 8, 10, 11, 12]
+  doubtful_pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [69% of the words are known, 'page 1: under 70% of its words known', 'page 2: under 70% of its
+    words known', 'page 6: under 70% of its words known', 'page 8: under 70% of its words known', 'page
+    10: under 70% of its words known', 'page 11: under 70% of its words known', 'page 12: under 70% of
+    its words known']

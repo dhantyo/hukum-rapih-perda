@@ -1,0 +1,26 @@
+id: perda-kab-nias-utara_4_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-nias-utara_4_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/247478/PERDA%20KAB.%20NIAS%20UTARA%20NO.4%20TAHUN%202015.pdf
+sha256: 75cd76e83ad7688bb5e6f21e0c752b8855c7b1032dc53b1ce44b02448e704a40
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3363
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
