@@ -1,0 +1,26 @@
+id: perda-kota-padang-panjang_10_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kota-padang-panjang_10_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/259406/Perda%2010%202013%20tentang%20Penambahan%20Penyertaan%20Modal%20Daerah%20ke%20Dalam%20Bank%20Nagari.pdf
+sha256: 58a4db4df3033e03f0238ed9ff0afea227edc4b466ef3b64c74b454a1f116fc1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1187
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-musi-banyuasin_5_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-musi-banyuasin_5_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/91995/Perda%20NOMOR%205-PERUBAHAN%20ATAS%20PERATURAN%20DAERAH%20NOMOR%208%20TAHUN%202010%20TENTANG%20PAJAK%20MINERAL%20BUKAN%20LOGAM%20DAN%20BATUAN.pdf
+sha256: 260df7db15d134c191f133f198f77c0ac5047a4be571797bed1a117c961dfe4f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1346
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

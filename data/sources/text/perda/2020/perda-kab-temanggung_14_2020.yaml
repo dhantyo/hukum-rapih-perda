@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_14_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-temanggung_14_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/163654/PERDA_NO_14_TAHUN_2020_TENTANG_PEMBERDAYAAN_DAN_PERLINDUNGAN_PEREMPUAN.pdf
+sha256: 588d3433e8d2ae71ab4249edee04e5a5413aecf48f9ba2d2b14f72d010342de6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4365
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-tulungagung_11_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-tulungagung_11_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/296733/PERDA%20NOMOR%2011%20TAHUN%202021%20TENTANG%20PERUBAHAN%20ATAS%20PERDA%206%20TAHUN%202019%20TTG%20RPJMD%20KAB.%20T.AG%20TAHUN%202018-2023.pdf
+sha256: 9cabfdf12be2928ebae5617b71227c1f6f8c3d6c5889357f7fcbfe61c7f1e33c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2528
+  known: 0.958
+  low_pages: []
+  doubtful_pages: [6, 7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

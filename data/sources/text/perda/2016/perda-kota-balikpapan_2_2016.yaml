@@ -1,0 +1,20 @@
+id: perda-kota-balikpapan_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-balikpapan_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/65037/PERDA%20NOMOR%202%20TTG%20PERANGKAT%20DAERAH.pdf
+sha256: dcb7cbd38ac8eddfeea316c5e84fcfcd06906baac5f07ba0d0031e7bf85b0070
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+quality:
+  words: 2637
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

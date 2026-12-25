@@ -1,0 +1,20 @@
+id: perda-kab-lampung-timur_05_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-lampung-timur_05_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/86109/Perda%20Nomor%2005%20Tahun%202017.pdf
+sha256: e367e00917e2edb04c337392ff49ab9cc769dbdf0c31ead767504cd7d0b2da16
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+quality:
+  words: 3025
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

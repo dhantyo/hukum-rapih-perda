@@ -1,0 +1,26 @@
+id: perda-kab-maluku-tenggara_3_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-maluku-tenggara_3_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/426407/PERDA%20MALRA%20NO.%203%20TAHUN%202026.pdf
+sha256: 4fff1a99c8902de5e4eaacdc7d730e1f77713b406066902f487eae903b62dbb5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 687
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 144580
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
