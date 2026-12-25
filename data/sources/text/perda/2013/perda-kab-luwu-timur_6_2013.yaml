@@ -1,0 +1,41 @@
+id: perda-kab-luwu-timur_6_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-luwu-timur_6_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/14891/perda-no-6-2013.pdf
+sha256: d709c310cf6356b33b732d2eba093a3951c288b186a2cad1192f9838d2426fd6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 70
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6385
+  known: 0.868
+  low_pages: [60, 62, 64, 65, 67]
+  doubtful_pages: [11, 13, 15, 19, 25, 27, 29, 35, 37, 39, 47, 56, 58, 60, 62, 64, 65, 67, 69]
+  blank_pages: [2, 4, 6, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28, 30, 32, 34, 36, 38, 40, 42, 46, 48, 53,
+    55, 57, 59, 61, 63, 66, 68, 70]
+  maps: []
+  languages: {}
+verdict: poor
+problems: [87% of the words are known, 'page 60: under 70% of its words known', 'page 62: under 70% of
+    its words known', 'page 64: under 70% of its words known', 'page 65: under 70% of its words known',
+  'page 67: under 70% of its words known', 'page 2: a picture and no text', 'page 4: a picture and no
+    text', 'page 6: a picture and no text', 'page 10: a picture and no text', 'page 12: a picture and
+    no text', 'page 14: a picture and no text', 'page 16: a picture and no text', 'page 18: a picture
+    and no text', 'page 20: a picture and no text', 'page 22: a picture and no text', 'page 24: a picture
+    and no text', 'page 26: a picture and no text', 'page 28: a picture and no text', 'page 30: a picture
+    and no text', 'page 32: a picture and no text', 'page 34: a picture and no text', 'page 36: a picture
+    and no text', 'page 38: a picture and no text', 'page 40: a picture and no text', 'page 42: a picture
+    and no text', 'page 46: a picture and no text', 'page 48: a picture and no text', 'page 53: a picture
+    and no text', 'page 55: a picture and no text', 'page 57: a picture and no text', 'page 59: a picture
+    and no text', 'page 61: a picture and no text', 'page 63: a picture and no text', 'page 66: a picture
+    and no text', 'page 68: a picture and no text', 'page 70: a picture and no text']
