@@ -1,0 +1,26 @@
+id: perda-kab-poso_4_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-poso_4_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/261917/(63)%20Perda%20No.%2004%20Tahun%202021_RPJMD%20Kab.%20Poso%202021-2026%20(1).pdf
+sha256: 3ecb607e310dd5d768738a90f0a9eb4221310b34e914140738f5c7441b34420f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 662
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 247981
+  known: 0.967
+  low_pages: [1, 181]
+  doubtful_pages: [1]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1: under 70% of its words known', 'page 181: under 70% of its words known']

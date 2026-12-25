@@ -1,0 +1,26 @@
+id: perda-kota-tangerang-selatan_7_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-tangerang-selatan_7_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/300167/PerDa%20No%207%20Tahun%202022.pdf
+sha256: 0306269662c215cc6d3d3f2d9a95c7a863bab33492ef9382995cdcec71c71921
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 23
+ocr:
+  engine: indra
+  version: 1
+  pages: [20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3883
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

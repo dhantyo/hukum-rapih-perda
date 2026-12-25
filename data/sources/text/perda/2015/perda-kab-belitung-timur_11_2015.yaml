@@ -1,0 +1,20 @@
+id: perda-kab-belitung-timur_11_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-belitung-timur_11_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/10511/11.%20PAKAIAN%20ADAT.pdf
+sha256: 4a4e84db6118d978176287564ccb54e1d8aacc120e231bee29fd83f2f5e22594
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 23
+quality:
+  words: 3364
+  known: 0.935
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [15]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 15: a picture and no text']
