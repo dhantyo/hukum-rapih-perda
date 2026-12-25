@@ -1,0 +1,26 @@
+id: perda-kab-purbalingga_14_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-purbalingga_14_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/311340/NO%2014%20TAHUN%202016%20-%20lampiran%20blm%20ada%20ocr.pdf
+sha256: 9c18ddcf4f6ec0a8bd8361922571d00cf9f9e1dcb25b899d6d713fb27eee9687
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1661
+  known: 0.983
+  low_pages: []
+  doubtful_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

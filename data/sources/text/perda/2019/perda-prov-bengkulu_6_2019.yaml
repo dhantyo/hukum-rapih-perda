@@ -1,0 +1,26 @@
+id: perda-prov-bengkulu_6_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-prov-bengkulu_6_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/111795/Perda%20Provinsi%202019-6%20Pertanggungjawaban%20APBD%20TA%202018.pdf
+sha256: a5046aee3cfbd96822b24ddb4b1eb0b558c73d3857286ac1bda1dbf3759322b4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 889
+  known: 0.967
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

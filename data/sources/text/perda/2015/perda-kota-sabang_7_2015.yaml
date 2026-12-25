@@ -1,0 +1,29 @@
+id: perda-kota-sabang_7_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-sabang_7_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/282643/Qanun%20No.%207%20Tahun%202015.pdf
+sha256: bd1714c626228bc2d57b095a8e0d51ea3da6e9114c9e903d8798ec0f74a5797d
+bpk_sha256: 1da636885d7f20f9bbd82259e6e4517fcf07b07e4fbd33d1af463a07268bdf0b
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 32
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6580
+  known: 0.926
+  low_pages: []
+  doubtful_pages: [14, 22, 23, 24, 25, 26, 27, 28, 30, 31]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

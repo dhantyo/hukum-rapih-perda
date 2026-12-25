@@ -1,0 +1,20 @@
+id: perda-prov-jawa-timur_11_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-prov-jawa-timur_11_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/76057/Perda%20No.%2011%20Tahun%202017%20ttg%20Penyelenggaraan%20Pendidikan.pdf
+sha256: 5a2820fbaa48e2b63541799d9417177cb34f05912eb8c83d1bf2ebfd31f11648
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 52
+quality:
+  words: 7230
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
