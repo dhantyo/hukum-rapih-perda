@@ -1,0 +1,40 @@
+id: perda-kab-tegal_8_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-tegal_8_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/412086/Perda%20Kabupaten%20Tegal%20Tahun%202025%20Nomor%208.pdf
+sha256: 981ac5e10fdfa6e0a825bfd408ea42400bcfa9f24c3953fb242650ba48f91327
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 383
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 48506
+  known: 0.859
+  low_pages: [59, 60, 61, 64, 66, 67, 68, 69, 73, 78, 83, 88, 119, 120, 124, 125, 126, 132, 134, 135,
+    137, 153, 227, 235, 242, 243, 244, 246, 265, 267, 269, 275, 276]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [86% of the words are known, 'page 59: under 70% of its words known', 'page 60: under 70% of
+    its words known', 'page 61: under 70% of its words known', 'page 64: under 70% of its words known',
+  'page 66: under 70% of its words known', 'page 67: under 70% of its words known', 'page 68: under 70%
+    of its words known', 'page 69: under 70% of its words known', 'page 73: under 70% of its words known',
+  'page 78: under 70% of its words known', 'page 83: under 70% of its words known', 'page 88: under 70%
+    of its words known', 'page 119: under 70% of its words known', 'page 120: under 70% of its words known',
+  'page 124: under 70% of its words known', 'page 125: under 70% of its words known', 'page 126: under
+    70% of its words known', 'page 132: under 70% of its words known', 'page 134: under 70% of its words
+    known', 'page 135: under 70% of its words known', 'page 137: under 70% of its words known', 'page
+    153: under 70% of its words known', 'page 227: under 70% of its words known', 'page 235: under 70%
+    of its words known', 'page 242: under 70% of its words known', 'page 243: under 70% of its words known',
+  'page 244: under 70% of its words known', 'page 246: under 70% of its words known', 'page 265: under
+    70% of its words known', 'page 267: under 70% of its words known', 'page 269: under 70% of its words
+    known', 'page 275: under 70% of its words known', 'page 276: under 70% of its words known']

@@ -1,0 +1,26 @@
+id: perda-kab-sarolangun_2_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kab-sarolangun_2_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/255486/497.%20perda-no-02-tahun-2004.pdf
+sha256: cd75ce25416b8490dd8158502281f6eedac78c54d52b8d66c40bf709c6fa6b12
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3297
+  known: 0.975
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

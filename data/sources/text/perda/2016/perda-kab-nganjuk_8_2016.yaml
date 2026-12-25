@@ -1,0 +1,26 @@
+id: perda-kab-nganjuk_8_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-nganjuk_8_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/230181/PERDA%208-2016.pdf
+sha256: 9928553436c705c8bb204981172c87d8b42fd8df27d8dc5718bf551c6bcc2445
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2259
+  known: 0.967
+  low_pages: []
+  doubtful_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
