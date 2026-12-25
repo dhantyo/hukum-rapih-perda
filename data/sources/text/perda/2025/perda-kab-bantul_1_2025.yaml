@@ -1,0 +1,24 @@
+id: perda-kab-bantul_1_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-bantul_1_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/389617/Perda%20Bantul%20Nomor%201%20Tahun%202025.pdf
+sha256: b25673f4892f9604048fdfc383f1673ad0c34b5a7b38d06e39c6d4b01c520bc5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 273
+quality:
+  words: 36180
+  known: 0.891
+  low_pages: [35, 44, 56, 57, 95, 97, 98, 159, 178, 181]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [89% of the words are known, 'page 35: under 70% of its words known', 'page 44: under 70% of
+    its words known', 'page 56: under 70% of its words known', 'page 57: under 70% of its words known',
+  'page 95: under 70% of its words known', 'page 97: under 70% of its words known', 'page 98: under 70%
+    of its words known', 'page 159: under 70% of its words known', 'page 178: under 70% of its words known',
+  'page 181: under 70% of its words known']

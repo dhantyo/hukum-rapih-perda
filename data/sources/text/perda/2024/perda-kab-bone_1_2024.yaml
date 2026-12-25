@@ -1,0 +1,28 @@
+id: perda-kab-bone_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-bone_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/393669/PERDA%20NO.%201%20TAHUN%202024%20TENTANG%20PAJAK%20DAERAH%20DAN%20RETRIBUSI%20DAERAH.pdf
+sha256: 1c959f21ec55d177c05dcc5bd054be272207059c8509e92d987edffe52c42cc9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 189
+ocr:
+  engine: indra
+  version: 1
+  pages: [42]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 27422
+  known: 0.947
+  low_pages: [75, 78, 85, 101, 105, 133]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 75: under 70% of its words known', 'page 78: under 70% of its words known', 'page 85:
+    under 70% of its words known', 'page 101: under 70% of its words known', 'page 105: under 70% of its
+    words known', 'page 133: under 70% of its words known']

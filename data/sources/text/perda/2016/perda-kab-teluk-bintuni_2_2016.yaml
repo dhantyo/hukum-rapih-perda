@@ -1,0 +1,26 @@
+id: perda-kab-teluk-bintuni_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-teluk-bintuni_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/263464/Peraturan%20Daerah%20Teluk%20Bintuni%20Nomor%202%20tahun%202016%20Tentang%20Kedudukan%20Protokoler%20dan%20Keuangan%20Pimpinan%20dan%20Anggota%20Dewan%20Perwakilan%20Rakyat%20Daerah%20Kabupaten%20Teluk%20Bintuni.pdf
+sha256: 96f2436f17779d8c1cc28c8892d90431b4c7598b50ba00033a3121f56f562fc0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4037
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
