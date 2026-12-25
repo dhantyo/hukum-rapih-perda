@@ -1,0 +1,20 @@
+id: perda-kota-pasuruan_2_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-pasuruan_2_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/11478/Perda.02-2011.Pajak%20Restoran.pdf
+sha256: 309ec9212d7c9cab41965a4e0f809b99be5adf0766b334010ad5510087c2132b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+quality:
+  words: 5105
+  known: 0.999
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

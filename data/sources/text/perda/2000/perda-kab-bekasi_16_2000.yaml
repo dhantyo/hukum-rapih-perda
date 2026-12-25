@@ -1,0 +1,20 @@
+id: perda-kab-bekasi_16_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-bekasi_16_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/339361/Perda%20Nomor%2016%20Tahun%202000%20ttg%20PEDOMAN%20ORGANISASI%20PEMERINTAHAN%20DESA.pdf
+sha256: 87f10bcc30a583a11b5209274f98adca75327e65c208a1d3dcdc455d9544b31b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+quality:
+  words: 1692
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
