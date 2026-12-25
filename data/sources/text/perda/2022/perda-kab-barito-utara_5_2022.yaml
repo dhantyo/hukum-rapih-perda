@@ -1,0 +1,26 @@
+id: perda-kab-barito-utara_5_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-barito-utara_5_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/384303/Perda%20Nomor%205%20Tahun%202022%20Perubahan%20APBD%20TA%202022.pdf
+sha256: 446c3cbaa4042941db2fcadf2002c007cc7ce71befdb136a99297a9484414069
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2640
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
