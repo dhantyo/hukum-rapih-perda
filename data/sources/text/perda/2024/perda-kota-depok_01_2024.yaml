@@ -1,0 +1,20 @@
+id: perda-kota-depok_01_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kota-depok_01_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/337068/1.%20PAJAK%20DAERAH%20DAN%20RETRIBUSI%20DAERAH.pdf
+sha256: 56e7cdc370d19b8a439f0c90895f776fadca90e60856edb75c54e106beae2838
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 364
+quality:
+  words: 58239
+  known: 0.945
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

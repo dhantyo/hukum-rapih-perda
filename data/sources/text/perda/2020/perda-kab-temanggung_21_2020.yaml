@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_21_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-temanggung_21_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/164059/PERDA_NO_21_TAHUN_2020_TENTANG_RENCANA_INDUK_PEMBANGUNAN_KEPARIWISATAAN_KABUPATEN_TEMANGGUNG_TAHUN_2020-2025.pdf
+sha256: 4800fbaf9c9c109a0b282db30b375601bff584faca8d3e44ac8adcb33249be55
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 30
+ocr:
+  engine: indra
+  version: 1
+  pages: [24]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 7026
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-tana-toraja_4_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-tana-toraja_4_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/328241/PERDA%20N0%20%204%20%202022.pdf
+sha256: 422cc4fff7343821272ccbd45bf7c66245cdb41f50117ca8368ba7e02bd16c89
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1588
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

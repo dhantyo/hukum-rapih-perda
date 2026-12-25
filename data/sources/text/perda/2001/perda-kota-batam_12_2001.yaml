@@ -1,0 +1,20 @@
+id: perda-kota-batam_12_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kota-batam_12_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/165890/Perda_Btm_2001_No_12.pdf
+sha256: 10a5f24f909d4d28c487f08e6f61c097b8a11f9a4041992a44511d3257302a34
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+quality:
+  words: 2999
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

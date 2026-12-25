@@ -1,0 +1,27 @@
+id: perda-kab-tapin_5_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-tapin_5_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/347419/Perda%20Kab%20Tapin%20no%205%20tahun%202023.pdf
+sha256: 5cc9d1400206b810b4df433bd0571c344e18d0b2af57d75b6af0ee6d14e7ae16
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1061
+ocr:
+  engine: indra
+  version: 1
+  pages: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 28, 440, 882, 886, 893, 901,
+    1053, 1054, 1055, 1056, 1057, 1058, 1059, 1060, 1061]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 222898
+  known: 0.982
+  low_pages: []
+  doubtful_pages: [1055]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

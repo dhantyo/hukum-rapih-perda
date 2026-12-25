@@ -1,0 +1,27 @@
+id: perda-prov-jawa-tengah_1_1993
+jenis: perda
+tahun: '1993'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1993/perda-prov-jawa-tengah_1_1993.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/360754/Perda%20Prov%20Jateng%20Tahun%201993%20No%201_ocr.pdf
+sha256: c56b1480369294006b59562fc8534d80c28b03d50178de6e9ebfb22c87ccdbed
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 37
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6375
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
