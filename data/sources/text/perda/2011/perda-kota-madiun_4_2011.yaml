@@ -1,0 +1,20 @@
+id: perda-kota-madiun_4_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-madiun_4_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12318/Perda%20No%2004%20Thn%202011%20Pemakaian%20Kekayaan%20Daerah%20induk.pdf
+sha256: bbdce65c368983b779f0f3c83cf83019b8a4a588e06be0cb4b4ee831035a5254
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 26
+quality:
+  words: 4270
+  known: 0.978
+  low_pages: [9]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 9: under 70% of its words known']

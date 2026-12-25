@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-utara_6_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-prov-kalimantan-utara_6_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/345573/PERDA-06-2021%20SALINAN.pdf
+sha256: 612ad0494ee6bbfd50208bda63af45e23e3d237fc65e9714166994d1bf5e6429
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1288
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

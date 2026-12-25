@@ -1,0 +1,20 @@
+id: perda-prov-bangka-belitung_2_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-bangka-belitung_2_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/148793/Perda%20Prov%20Babel%202-2020.pdf
+sha256: 44561d4bd7593fe3b6de9da5e9706a6a86b905368c4e1bc7ebd2fc6ea72f40ca
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 22
+quality:
+  words: 3614
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

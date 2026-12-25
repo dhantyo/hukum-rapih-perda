@@ -1,0 +1,26 @@
+id: perda-kab-pamekasan_2_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-pamekasan_2_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/49381/PERDA%20NOMOR%202%20TAHUN%202015-PENAMBAHAN%20PENYERTAAN%20MODAL%20DAERAH%20KE%20DALAM%20MODAL%20PT.%20BANK%20PERKREDITAN%20RAKYAT%20JATIM.pdf
+sha256: 6b27449f034f8ffec03a2d4d9bd3a5cdde9de5ef8402c5bd78820e908f4ec18d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 914
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,27 @@
+id: perda-kab-kapuas_3_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kab-kapuas_3_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/84526/PERATURAN%20DAERAH%20%20NO.3%202005%20TENTANG%20PERHITUNGAN%20%20ANGGARAN%20DAN%20PENDAPATAN%20DAN%20BELANJA%20DAEAH%20ok.pdf
+sha256: 0c3c961da31c7e4b592602d26363ea16e757c21cfc8256bb70c811e5c6846253
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 189
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [3, 4, 5]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 3: a picture and no text', 'page 4: a picture and no text', 'page 5: a picture and no
+    text']

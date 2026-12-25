@@ -1,0 +1,20 @@
+id: perda-kab-pelalawan_1_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-pelalawan_1_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/399155/1%20Tahun%202025%20ttg%20Pertanggungjawaban%20Pelaksanaan%20APBD%20TA%202024_compressed%20(1).pdf
+sha256: c58ab0a5e8f3c3251a2dc80b0385db7bf8f92f33e1908979864a27c88074e913
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 878
+quality:
+  words: 204253
+  known: 0.984
+  low_pages: [837, 842]
+  doubtful_pages: []
+  blank_pages: []
+  maps: [841]
+  languages: {}
+verdict: poor
+problems: ['page 837: under 70% of its words known', 'page 842: under 70% of its words known']
