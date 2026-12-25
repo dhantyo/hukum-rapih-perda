@@ -1,0 +1,26 @@
+id: perda-kab-boalemo_7_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-boalemo_7_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/57504/Perda%20Boalemo%20No%207%20th%202017%20ttg%20APBD%20TA%202018.pdf
+sha256: e9b578c91642d8c8a7f90750952904c23bb3e1bf71a30a444034b4ad46c25911
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1598
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,28 @@
+id: perda-kab-kebumen_13_1990
+jenis: perda
+tahun: '1990'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1990/perda-kab-kebumen_13_1990.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/365581/Perda%20Kab%20Kebumen%20Tahun%201990%20No%2013_ocr.pdf
+sha256: 230c30a211a1965959e082605065814965d3def3c770826541258ae79fad6958
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 485
+  known: 0.641
+  low_pages: [1, 2, 3, 4, 5]
+  doubtful_pages: [1, 2, 3, 4, 5, 6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [64% of the words are known, 'page 1: under 70% of its words known', 'page 2: under 70% of its
+    words known', 'page 3: under 70% of its words known', 'page 4: under 70% of its words known', 'page
+    5: under 70% of its words known']
