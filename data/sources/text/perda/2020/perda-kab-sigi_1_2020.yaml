@@ -1,0 +1,20 @@
+id: perda-kab-sigi_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-sigi_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/131419/Perda_Nomor_1_Tahun_2020_tentang_Perubahan_atas_Perda_Nomor_5_Tahun_2016_tentang_Pembentukan_dan_Susunan_Perangkat_Daerah.pdf
+sha256: 3ed6d45f8d9263eb716f107d46069f90063950e300d2cb27656211018f9351ad
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+quality:
+  words: 982
+  known: 0.97
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

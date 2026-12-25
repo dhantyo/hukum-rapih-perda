@@ -1,0 +1,26 @@
+id: perda-kab-bantul_6_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-bantul_6_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/260718/Perda%20Bantul%20No.6%20Tahun%202010%20ttg%20Pembentukan%20Organisasi%20Badan%20Penanggulangan%20Bencana%20Daerah%20Kabupaten%20Bantul.pdf
+sha256: a53374476bfeabf2f8e836b3cb7781f3be9da7d046943123cb23fda7a03d1967
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3159
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

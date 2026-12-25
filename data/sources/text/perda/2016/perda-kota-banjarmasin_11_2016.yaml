@@ -1,0 +1,26 @@
+id: perda-kota-banjarmasin_11_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-banjarmasin_11_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/272536/PERDA%20NO%2011%202016%20edit.pdf
+sha256: 93c27282c479211cdc6e1cda80c78aaaf90d47743e48335a3b23d79448091b31
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 467
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

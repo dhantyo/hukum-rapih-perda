@@ -1,0 +1,26 @@
+id: perda-kab-luwu-timur_12_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-luwu-timur_12_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/395301/PERDA%20NO.12%20TAHUN%202008%20PERTANGGUNGJAWABAN%20APBD%202007_01.pdf
+sha256: 8f476867e181479147f4fff4946ad6851b69b1cc9dfaf1b38258fc47eae5ecd5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1536
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

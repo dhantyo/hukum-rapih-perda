@@ -1,0 +1,26 @@
+id: perda-kab-musi-banyuasin_2_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-musi-banyuasin_2_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/380603/Perda%20Kab%20Musi%20Banyuasin%20No%202%20Tahun%202025.pdf
+sha256: 25376b7ce904678b3de073f3aea58dc6368c43046f9d185b0675ea97ad7c9711
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2310
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
