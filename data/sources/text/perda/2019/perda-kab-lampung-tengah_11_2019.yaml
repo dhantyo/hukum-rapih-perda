@@ -1,0 +1,26 @@
+id: perda-kab-lampung-tengah_11_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-lampung-tengah_11_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/275758/Peraturan%20Daerah%20(PERDA)%20Kabupaten%20Lampung%20Tengah%20No%2011%20Tahun%202019.pdf
+sha256: 41bb67da488d325e78821066b04cf31c483787db9f7a057129674d184f93402e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1491
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
