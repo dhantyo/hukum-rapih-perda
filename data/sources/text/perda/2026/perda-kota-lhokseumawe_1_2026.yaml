@@ -1,0 +1,12 @@
+id: perda-kota-lhokseumawe_1_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kota-lhokseumawe_1_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/421150/No.01%20Qanun%20Kota%20Lhoksemawe%20Tahun%202026%20OCR.pdf
+sha256: 9838dc90bc327abf927672eb9a2a819b1360fc5ee78c0e2d4b0cec7bee6d9a7d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 0
+verdict: failed
+problems: ['TimeoutError: not read in 30 min']

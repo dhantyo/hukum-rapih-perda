@@ -1,0 +1,27 @@
+id: perda-kab-luwu_3_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-luwu_3_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/227012/perda-luwu-3.pdf
+sha256: 0e7d2c4bc53b0548802fd425c718fe00bdaab1e079a6cdd2eba67d42b1957f14
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 34
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 7805
+  known: 0.941
+  low_pages: [34]
+  doubtful_pages: [3, 23, 34]
+  blank_pages: [2]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 34: under 70% of its words known', 'page 2: a picture and no text']
