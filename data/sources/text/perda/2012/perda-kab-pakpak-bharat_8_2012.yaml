@@ -1,0 +1,27 @@
+id: perda-kab-pakpak-bharat_8_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-pakpak-bharat_8_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/251543/perda%20pakpak%20bharat%20no%208%20thn%202012-ok.pdf
+sha256: b884f48adfe8a2dee215d643fe9a781c635ebc422c461c4f95c450f7125535e3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 25
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5850
+  known: 0.976
+  low_pages: [22, 23, 24, 25]
+  doubtful_pages: [22, 23, 24, 25]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 22: under 70% of its words known', 'page 23: under 70% of its words known', 'page 24:
+    under 70% of its words known', 'page 25: under 70% of its words known']

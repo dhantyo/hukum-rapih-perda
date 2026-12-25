@@ -1,0 +1,26 @@
+id: perda-kab-mojokerto_8_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-mojokerto_8_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/261487/Perda%20No%208%202021%20ttg%20Pertanggungjawaban%20pelaksanaan%20anggaran%20pendapatan%20dan%20belanja%20daerah%20TA%202020.pdf
+sha256: 76d7354776beea93e7f3fdd0bc172897d42edb75b985c83b7df0ff6d3992a812
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1595
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
