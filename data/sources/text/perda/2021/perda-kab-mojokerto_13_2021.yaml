@@ -1,0 +1,26 @@
+id: perda-kab-mojokerto_13_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-mojokerto_13_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/261494/Perda%20No%2013%202021%20ttg%20Perubahan%20anggaran%20pendapatan%20dan%20belanja%20daerah%20TA%202021.pdf
+sha256: f68258be9bbfeac8914fc61c4d60e4fa94957577dccc9b75cdce2010324c5dd4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2293
+  known: 0.982
+  low_pages: []
+  doubtful_pages: [13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

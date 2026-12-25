@@ -1,0 +1,26 @@
+id: perda-kab-musi-rawas-utara_19_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-musi-rawas-utara_19_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/23575/apbd-2016-Muratara.pdf
+sha256: f0fa774c19dfab7f20405e148c8e00fd4271b3a44a82bf998cb169256fa69fd1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1342
+  known: 0.952
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
