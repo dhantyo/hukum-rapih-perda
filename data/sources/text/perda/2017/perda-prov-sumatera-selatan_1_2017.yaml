@@ -1,0 +1,22 @@
+id: perda-prov-sumatera-selatan_1_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-prov-sumatera-selatan_1_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/225985/PERDA%20NO.1%20THN%202017.pdf
+sha256: 301984cd598a04d7d12f00599040aaf7374378a69194942a69c8dad28c0447c3
+bpk_sha256: 06b0da388bc454ed049ba8695db9ecc78a16c9abf522e292bfde3353a6b30eb8
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+quality:
+  words: 517
+  known: 0.946
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

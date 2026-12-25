@@ -1,0 +1,20 @@
+id: perda-kab-gresik_4_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-gresik_4_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/138187/Perda%20Nomor%204%20Kab%20Gresik.pdf
+sha256: b34b41e9115b89acec37b24b67b1d549c837b48ec7c92357ed71c5eb3c5cb35c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+quality:
+  words: 2537
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

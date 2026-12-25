@@ -1,0 +1,26 @@
+id: perda-kota-denpasar_4_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-denpasar_4_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/255582/perwali%20%20NO%204%20TAHUN%202018.pdf
+sha256: abff0f830d739fa2aebaac04f5e2b3c918dde8a22fe13e058430038f8c16315c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1296
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

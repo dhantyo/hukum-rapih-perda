@@ -1,0 +1,20 @@
+id: perda-kota-kediri_1_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-kediri_1_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/9401/1_PERDA_2017_ttg_PENYELENGGARAAN_IMB.pdf
+sha256: 1d82f1e2b853740779c7622bfabc85dfe2efb1b0564b024454bf47df92699dce
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 22
+quality:
+  words: 3960
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

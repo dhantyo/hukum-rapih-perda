@@ -1,0 +1,26 @@
+id: perda-kab-buton_8_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-buton_8_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/283237/Perda%20Buton%20No.08%20Tahun%202016.pdf
+sha256: 783e011080c068b155c927621ec0541b63bf8fbc0d67e176f7de912a307e7899
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2223
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

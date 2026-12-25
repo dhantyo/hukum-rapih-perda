@@ -1,0 +1,26 @@
+id: perda-kab-pamekasan_7_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-pamekasan_7_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/49434/PERDA%20NOMOR%207%20TAHUN%202014-PENYERAHAN%20PRASARANA,%20SARANA,%20DAN%20UTILITAS%20PERUMAHAN%20DAN%20PERMUKIMAN.pdf
+sha256: 82da759fd9d2e9db3c535fcf12c2aa392cc1b96a2ba64d0cabbf8d235a492de5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1982
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

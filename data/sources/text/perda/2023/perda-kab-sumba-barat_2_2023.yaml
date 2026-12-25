@@ -1,0 +1,52 @@
+id: perda-kab-sumba-barat_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-sumba-barat_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/318809/PERDA%20No.%202%20Tahun%202023.pdf
+sha256: aba71289080dc50f07b3967ed84ab42d7ce3a67b5092556993ae34108a2a4eda
+bpk_sha256: 7f5a2a7d83fb7db7db49122ae5cdddd2898a4bc67d2cc6985989cbbe4b5aca56
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 512
+ocr:
+  engine: indra
+  version: 1
+  pages: [26, 27, 34, 37, 45, 55, 60, 61, 66, 80, 86, 91, 93, 98, 108, 147, 151, 205, 213, 214, 215, 218,
+    220, 229, 238, 239, 246, 247, 250, 251, 253, 254, 255, 266, 267, 292, 293, 312, 397, 398, 444, 445,
+    446, 447, 448, 449, 450, 451, 452, 453, 454, 455, 456, 457, 458, 459, 464, 465, 467, 468, 470, 471,
+    472, 473, 474, 476, 477, 478, 480, 483, 484, 486, 487, 491, 493, 494, 495, 496, 497, 498, 499, 501,
+    502, 503, 504, 506, 507, 508, 510, 511]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 67968
+  known: 0.931
+  low_pages: [31, 104, 117, 140, 141, 163, 164, 166, 167, 231, 234, 257, 258, 263, 299, 300, 312, 315,
+    316, 403]
+  doubtful_pages: [251, 253, 312, 398]
+  blank_pages: [28, 97, 136, 194, 207, 210, 248, 249, 252, 321, 332, 333, 394, 428, 429, 430, 431, 432,
+    433, 434, 435, 436, 437, 438, 439, 440, 441, 442, 443, 481]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 31: under 70% of its words known', 'page 104: under 70% of its words known', 'page 117:
+    under 70% of its words known', 'page 140: under 70% of its words known', 'page 141: under 70% of its
+    words known', 'page 163: under 70% of its words known', 'page 164: under 70% of its words known',
+  'page 166: under 70% of its words known', 'page 167: under 70% of its words known', 'page 231: under
+    70% of its words known', 'page 234: under 70% of its words known', 'page 257: under 70% of its words
+    known', 'page 258: under 70% of its words known', 'page 263: under 70% of its words known', 'page
+    299: under 70% of its words known', 'page 300: under 70% of its words known', 'page 312: under 70%
+    of its words known', 'page 315: under 70% of its words known', 'page 316: under 70% of its words known',
+  'page 403: under 70% of its words known', 'page 28: a picture and no text', 'page 97: a picture and
+    no text', 'page 136: a picture and no text', 'page 194: a picture and no text', 'page 207: a picture
+    and no text', 'page 210: a picture and no text', 'page 248: a picture and no text', 'page 249: a picture
+    and no text', 'page 252: a picture and no text', 'page 321: a picture and no text', 'page 332: a picture
+    and no text', 'page 333: a picture and no text', 'page 394: a picture and no text', 'page 428: a picture
+    and no text', 'page 429: a picture and no text', 'page 430: a picture and no text', 'page 431: a picture
+    and no text', 'page 432: a picture and no text', 'page 433: a picture and no text', 'page 434: a picture
+    and no text', 'page 435: a picture and no text', 'page 436: a picture and no text', 'page 437: a picture
+    and no text', 'page 438: a picture and no text', 'page 439: a picture and no text', 'page 440: a picture
+    and no text', 'page 441: a picture and no text', 'page 442: a picture and no text', 'page 443: a picture
+    and no text', 'page 481: a picture and no text']
