@@ -1,0 +1,20 @@
+id: perda-kab-bangka-selatan_12_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-bangka-selatan_12_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/61229/Perda%20Basel%2012-2016%20RPJMD%202016-2021.pdf
+sha256: 2cac7c54c3130a595a4470db84105c53fc0244ea2a704f6700d689a27fa048ca
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+quality:
+  words: 2102
+  known: 0.949
+  low_pages: [1]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1: under 70% of its words known']

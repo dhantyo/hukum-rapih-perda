@@ -1,0 +1,20 @@
+id: perda-kab-gresik_10_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-gresik_10_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/273448/PERDA_10_2021%20tentang%20APBD.pdf
+sha256: e472e5a4bed36c8d2aa7080aaef832da8787989eb8d11a2dee35832a49bd34ee
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+quality:
+  words: 2729
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

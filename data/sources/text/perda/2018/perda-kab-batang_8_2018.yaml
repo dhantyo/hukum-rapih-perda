@@ -1,0 +1,26 @@
+id: perda-kab-batang_8_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-batang_8_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/253795/PERDA%20No%208%20Tahun%202018.pdf
+sha256: e0b4d833fa99c6dfc15fdf8dfa8929b98b588655cda24421c047de749814c4ed
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2066
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

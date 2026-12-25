@@ -1,0 +1,26 @@
+id: perda-kab-lamongan_2_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-lamongan_2_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/423038/Perda%20Lamongan%20No%202%20Tahun%202026.pdf
+sha256: 422dd4dfb4f539ce9e3dbcd5c540c4cca3b86a8ca89cfe08211e8c0eb3be2094
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3475
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

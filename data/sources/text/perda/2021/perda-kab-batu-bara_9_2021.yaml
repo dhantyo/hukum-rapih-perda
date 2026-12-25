@@ -1,0 +1,20 @@
+id: perda-kab-batu-bara_9_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-batu-bara_9_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/192662/PERDA_NOMOR_9_THN_2021_TTG_PERANGKAT_DESA_FINAL.pdf
+sha256: dd326467dd2e1a002492bb939fca010a8e6b0fbe9b703b32e751107f595d5317
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 24
+quality:
+  words: 4555
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

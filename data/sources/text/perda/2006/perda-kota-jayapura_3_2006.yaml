@@ -1,0 +1,20 @@
+id: perda-kota-jayapura_3_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kota-jayapura_3_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/81098/PERDA%203%20TAHUN%202006%20TTG%20POKOK-POKOK%20PENGELOLAAN%20KEU.%20DAERAH.pdf
+sha256: 4d44e30740ca75f2fe49e136b28c934343d45abec88a9d8735cb4d5bc70b53a2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 68
+quality:
+  words: 15781
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

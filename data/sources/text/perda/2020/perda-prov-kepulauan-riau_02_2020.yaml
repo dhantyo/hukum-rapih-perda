@@ -1,0 +1,20 @@
+id: perda-prov-kepulauan-riau_02_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-kepulauan-riau_02_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/164053/PERDA%20KEPRI%20NOMOR%202%20TAHUN%202020.pdf
+sha256: c07c466cd35faf98cf5f659babe511ca7039028e30ccf234e532eff243d7095d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+quality:
+  words: 2357
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

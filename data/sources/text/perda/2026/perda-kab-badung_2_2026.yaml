@@ -1,0 +1,26 @@
+id: perda-kab-badung_2_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-badung_2_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/412669/Perda.%20No.%202%20Tahun%202026%20OCR.pdf
+sha256: 18906bac5919e1d026e3bbff08bb96c3503dab9978468e8aa654feb851ee2c6f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2873
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
