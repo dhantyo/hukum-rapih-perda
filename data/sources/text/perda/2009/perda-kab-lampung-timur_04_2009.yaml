@@ -1,0 +1,26 @@
+id: perda-kab-lampung-timur_04_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-lampung-timur_04_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/256666/Peraturan%20Daerah%20(PERDA)%20Kabupaten%20Lampung%20Timur%20No%2004%20Tahun%202009.pdf
+sha256: b7c8d5ab18e5873feda3af5757c453943389dc4e1c8729d8eafc8f110b5e209f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1242
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

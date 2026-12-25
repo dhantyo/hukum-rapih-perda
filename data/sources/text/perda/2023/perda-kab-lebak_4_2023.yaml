@@ -1,0 +1,26 @@
+id: perda-kab-lebak_4_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-lebak_4_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/329906/Peraturan%20Daerah%20No%204%20Tahun%202023.pdf
+sha256: 7fce38cafae195524cee78662fd17b4df9c2027542ccc2b40250712dd3f4d1dd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 26
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3589
+  known: 0.993
+  low_pages: []
+  doubtful_pages: [22]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

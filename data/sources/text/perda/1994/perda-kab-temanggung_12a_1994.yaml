@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_12a_1994
+jenis: perda
+tahun: '1994'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1994/perda-kab-temanggung_12a_1994.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/333078/PERDA%20kab.%20No%2012A%20Tahun%201994%20tentang%20ORGANISASI%20DAN%20TATAKERJA%20PEMERINTAH%20KELURAHAN%20KABUPATEN%20DATI%20II%20TEMANGGUNG_ocr.pdf
+sha256: b66e719244269285cef1dd2ed3035456d5ebee57f1f5c987caaf15609bc67f7e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2147
+  known: 0.943
+  low_pages: [10]
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 10: under 70% of its words known']
