@@ -1,0 +1,26 @@
+id: perda-kota-banjarmasin_86_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-banjarmasin_86_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/305374/PERWAL%20NO%2086%20TAHUN%202021.pdf
+sha256: e1969efd1b595efadc9cd75f8b02eb70ab42acc42e9e54257615b7793fa57248
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1572
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
