@@ -1,0 +1,26 @@
+id: perda-kota-serang_10_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kota-serang_10_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/408292/perda%20kota%20serang%2010%202025.pdf
+sha256: 2940c422cc9e190adfc5819894a7e4fe9eb7d0d8724c52592c50ae8572d86134
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2512
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
