@@ -1,0 +1,26 @@
+id: perda-kab-banyumas_1_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kab-banyumas_1_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/238161/perda%20no%201%20tahun%202006.pdf
+sha256: cf80970da714b501cdc41b12095d26f6bfc0d97edb22f1ed159fd06215990139
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1068
+  known: 0.904
+  low_pages: [6]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 6: under 70% of its words known']

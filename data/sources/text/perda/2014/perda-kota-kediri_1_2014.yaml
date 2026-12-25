@@ -1,0 +1,20 @@
+id: perda-kota-kediri_1_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-kediri_1_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/25082/SALINAN%20Perda%20Nomor%201%20Tahun%202014%20ttg%20PERUBAHAN%20PERDA%20NO.%205%20TH%202012%20ttg%20Ret.%20Jasa%20Usaha.pdf
+sha256: 887d14f83e7ac92221794ef2a5a51052aa3babf93a87e3057f01c4d15274d385
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+quality:
+  words: 3211
+  known: 0.947
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-banjar_7_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-banjar_7_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/127864/PERDA%20NOMOR%207%20TAHUN%202019%20TTG%20Penyelenggaraan%20Parkir_kemenkumham.pdf
+sha256: ad6c556cab0a480e9c6b5cb4a2be4f13fe741b946991abc77ea134d90cdf95b2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 24
+quality:
+  words: 4718
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [24]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 24: a picture and no text']

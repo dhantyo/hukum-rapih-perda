@@ -1,0 +1,27 @@
+id: perda-kab-kolaka-utara_9_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-kolaka-utara_9_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/4540/Perda%20Kolaka%20Utara%20No.%209%20Tahun%202012%20ttg%20Retribusi%20Jasa%20Umum1.pdf
+sha256: 6c66128271d4262f50d0488fc4f8f7a29f5f698a4bde8a382b7ef9a295e02762
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 44
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 8032
+  known: 0.957
+  low_pages: []
+  doubtful_pages: [26, 27, 29, 30, 31]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

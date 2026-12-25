@@ -1,0 +1,20 @@
+id: perda-kab-tasikmalaya_4_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-tasikmalaya_4_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/26350/KAB_TASIKMALAYA_4_2010.pdf
+sha256: a0b570fd62bc1aeb521c351af78dcc56f128c6dac37051ef4eee949fd0226c40
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 65
+quality:
+  words: 7976
+  known: 0.963
+  low_pages: [13, 14]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 13: under 70% of its words known', 'page 14: under 70% of its words known']

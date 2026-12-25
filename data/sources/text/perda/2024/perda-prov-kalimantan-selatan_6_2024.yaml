@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-selatan_6_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-prov-kalimantan-selatan_6_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/396797/perdakalseltahun2024no6.pdf
+sha256: ebca6d22fca927195283d22cfe1a5a2182c3a1a0004995a19dc80087cbd53275
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2488
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

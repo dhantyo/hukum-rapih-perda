@@ -1,0 +1,28 @@
+id: perda-kota-cimahi_1_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kota-cimahi_1_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/416559/PERDA%20NOMOR%201%20TAHUN%202026%20TENTANG%20PERUBAHAN%20ATAS%20PERDA%20NOMOR%208%20TAHUN%202023%20TENTANG%20PDRD.pdf
+sha256: 45fff9f43aa1eea6554614763b3170f73b26e87e12cd1ab05c537114cc480b4a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 314
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 22, 246, 299, 314]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 35747
+  known: 0.929
+  low_pages: [165, 166, 167, 168, 169, 170, 171]
+  doubtful_pages: [22]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 165: under 70% of its words known', 'page 166: under 70% of its words known', 'page 167:
+    under 70% of its words known', 'page 168: under 70% of its words known', 'page 169: under 70% of its
+    words known', 'page 170: under 70% of its words known', 'page 171: under 70% of its words known']
