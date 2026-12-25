@@ -1,0 +1,20 @@
+id: perda-kab-kerinci_17_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-kerinci_17_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/28728/Perda-No.-17-Tahun-2012-Tentang-Penyertaan-Modal-Pemkab-Kerinci-Pada-Bank-Jambi.pdf
+sha256: 652690f136afec33efd81edae5f7129e2356609a9c85adfe5c07002aa9a402ec
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+quality:
+  words: 1433
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [13]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 13: a picture and no text']
