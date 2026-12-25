@@ -1,0 +1,20 @@
+id: perda-kab-blitar_2_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-blitar_2_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/158576/PERDA_NOMOR_2_TAHUN_2017.pdf
+sha256: 4f5085ca665c0dec8025cec563702a76f36089a17a64c71a5afe3e0b5b398e34
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 75
+quality:
+  words: 12736
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

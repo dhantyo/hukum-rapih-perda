@@ -1,0 +1,20 @@
+id: perda-kab-pati_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-pati_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/178920/PERDA_1_TAHUN_2021.pdf
+sha256: eb70b8077e624320cbd4615786383cfb6be1de51aab1abc99d891405c864ffc5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 1358
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

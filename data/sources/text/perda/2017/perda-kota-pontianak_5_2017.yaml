@@ -1,0 +1,20 @@
+id: perda-kota-pontianak_5_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-pontianak_5_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/44063/PERDA-NO-5-TAHUN-2017-TTG-BIDANG%20URUSAN%20PEMERINTAHAN%20YANG%20MENJADI%20KEWENANGAN%20PEMKOT%20PONTIANAK.pdf
+sha256: 2b825520471d066db5b0eaa5e89bec869a1ef5510a131c207a39966e36077def
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+quality:
+  words: 402
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [3]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 3: a picture and no text']

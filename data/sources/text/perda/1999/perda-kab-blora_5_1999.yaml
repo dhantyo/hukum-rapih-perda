@@ -1,0 +1,26 @@
+id: perda-kab-blora_5_1999
+jenis: perda
+tahun: '1999'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1999/perda-kab-blora_5_1999.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/330612/Perda%20Kab.%20Blora%20Tahun%201999%20No%205_ocr.pdf
+sha256: 45975391f2297436122757e3dbd4cab5f46cdf02a93b525bc527b6e323009e05
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2326
+  known: 0.962
+  low_pages: []
+  doubtful_pages: [8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

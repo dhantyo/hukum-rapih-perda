@@ -1,0 +1,28 @@
+id: perda-kab-wajo_1_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-wajo_1_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401812/PERDA%20NOMOR%201%20TAHUN%202025%20TENTANG%20RPJMD.pdf
+sha256: 64d929d833bc02a9152516f051c61b5642f65c0ad0b76da5da53685fd0899cf7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 626
+ocr:
+  engine: indra
+  version: 1
+  pages: [7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 127638
+  known: 0.979
+  low_pages: [47, 48, 49, 50, 51, 52]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 47: under 70% of its words known', 'page 48: under 70% of its words known', 'page 49:
+    under 70% of its words known', 'page 50: under 70% of its words known', 'page 51: under 70% of its
+    words known', 'page 52: under 70% of its words known']

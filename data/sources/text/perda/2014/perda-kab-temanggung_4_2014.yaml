@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_4_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-temanggung_4_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/208263/PERDA_kab__No_4_Tahun_2014_tentang_PERUBAHAN_ANGGARAN_PENDAPATAN_DAN_BELANJA_DAERAH_KABUPATEN_TEMANGGUNG_TAHUN_ANGGARAN_2014_compressed.pdf
+sha256: fd3517083b603f6c264bed15c5cd1378eafae315479ceffd31c532935b1b1fdb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3241
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

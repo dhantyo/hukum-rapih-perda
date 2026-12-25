@@ -1,0 +1,20 @@
+id: perda-kota-makassar_6_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-makassar_6_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/9796/PERDA%20No.6%202016%20ttg%20PENYERTAAN%20MODAL%20SECARA%20NON%20KAS%20PEMERINTAH%20KOTA%20MAKASSAR%20KEPADA%20PERUSAHAAN%20DAERAH%20AIR%20MINUM%20KOTA%20MAKASSAR.pdf
+sha256: d908bd2acf35eb2595fa2fc14bb6b64ac082bc04200cf3278af7ab9d0f31bb3b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+quality:
+  words: 1208
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-wajo_12_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-wajo_12_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/298797/perda_no_12_tahun_2020_ttg_apbd_2021.pdf
+sha256: a758b11705754a759e1b20b3ca0be43d7527d92ab8aab3d96eca051a8989f5e5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4032
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

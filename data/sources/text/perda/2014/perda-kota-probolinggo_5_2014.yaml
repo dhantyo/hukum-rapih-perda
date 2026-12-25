@@ -1,0 +1,20 @@
+id: perda-kota-probolinggo_5_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-probolinggo_5_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/13961/PERDA%202014%20-%2005%20Pengembangan%20Sistem%20Penyediaan%20Air%20Minum.pdf
+sha256: bff817c2a1e46f9606d700d08cf70f86fbb6e475fa653c6b36207d2720e64daa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 46
+quality:
+  words: 9955
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

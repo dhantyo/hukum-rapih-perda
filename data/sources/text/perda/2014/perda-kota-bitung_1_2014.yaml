@@ -1,0 +1,20 @@
+id: perda-kota-bitung_1_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-bitung_1_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/9764/KOTA_BITUNG_1_2014.pdf
+sha256: 3985ca3164f0ff131384206a68f107d546687f15308e14676e4041ca9ee3ba6c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+quality:
+  words: 3066
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_7_1995
+jenis: perda
+tahun: '1995'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1995/perda-kab-bantaeng_7_1995.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/390177/PERDA%20NO%207%20TAHUN%201995.pdf
+sha256: abeb2df8b863eddfa6693ebcc93d003843cc8554449917378300c212034a2c90
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1023
+  known: 0.91
+  low_pages: []
+  doubtful_pages: [5, 7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

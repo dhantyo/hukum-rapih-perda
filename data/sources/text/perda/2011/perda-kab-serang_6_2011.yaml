@@ -1,0 +1,22 @@
+id: perda-kab-serang_6_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-serang_6_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/8390/Perda-No.-6-Tahun-2011-Penyelenggaraan-MIGAS.pdf
+sha256: 25b2a7bdef8d4ca3a76aea25aa3ee617ac9982bd1c0de558bfb4f39b7fbe7aec
+bpk_sha256: 27494baa4f8fca362ce7cec23832925194e09863d4c67e2a732ee5a54909a47e
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+quality:
+  words: 3874
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

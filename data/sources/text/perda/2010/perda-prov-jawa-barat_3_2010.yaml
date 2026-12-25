@@ -1,0 +1,22 @@
+id: perda-prov-jawa-barat_3_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-prov-jawa-barat_3_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/206029/Perda%20No.3%20Tahun%202010.pdf
+sha256: fd975e93a315ac6f4100a0ec907f96946252d9328d2aa7d74214256fe321aa45
+bpk_sha256: 243002c8af0f5c3793356082553b94adb0b52d383bdf7df8037ba07a1e68a466
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 29
+quality:
+  words: 2679
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,28 @@
+id: perda-kab-penajam-paser-utara_2_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-penajam-paser-utara_2_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/232713/Perda%20Nomor%202%20Tahun%202022%20tentang%20APBD%20TA%202022.pdf
+sha256: efe03632e98f0fad63ed946a2ec6a6ba0c63ce7a56700ea9aefc51be46bbcca2
+bpk_sha256: 9d83a4a372fce3d049db569e741b9909beccc04e05aa3ef2c001418bbce04cdc
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 344
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 109491
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

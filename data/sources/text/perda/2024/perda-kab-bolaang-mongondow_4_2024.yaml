@@ -1,0 +1,26 @@
+id: perda-kab-bolaang-mongondow_4_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-bolaang-mongondow_4_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/389554/Perda%20No.%204%20Tahun%202024.pdf
+sha256: 25fc42b858228e82819a7718952e492bb16ac9f5b4a120c106cd39413bbcd2e2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 23
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3631
+  known: 0.994
+  low_pages: []
+  doubtful_pages: [19]
+  blank_pages: [14]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 14: a picture and no text']

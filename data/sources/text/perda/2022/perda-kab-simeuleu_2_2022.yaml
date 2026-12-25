@@ -1,0 +1,26 @@
+id: perda-kab-simeuleu_2_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-simeuleu_2_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/296121/QANUN_NO_2_TAHUN_2022.pdf
+sha256: e108daf7bfe50e5e0a22bf5c1d68d11309371b5825ff17b9d1cfbe385ba90322
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1712
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
