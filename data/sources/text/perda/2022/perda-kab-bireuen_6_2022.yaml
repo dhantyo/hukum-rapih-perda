@@ -1,0 +1,26 @@
+id: perda-kab-bireuen_6_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-bireuen_6_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/302800/Qanun%20Nomor%206%20Tahun%202022.pdf
+sha256: 8a299762214404d86a02ee88c098466df83f8ef26c8c1ac9122dbebf31f08375
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3418
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

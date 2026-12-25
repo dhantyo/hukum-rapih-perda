@@ -1,0 +1,26 @@
+id: perda-prov-jawa-tengah_10_1982
+jenis: perda
+tahun: '1982'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1982/perda-prov-jawa-tengah_10_1982.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/360079/Perda%20Prov%20Jateng%20Tahun%201982%20No%2010_ocr.pdf
+sha256: 69d33587becd7bc664ead45353a2993d9859621fc4f4b93f6a35db6493f0d54a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 818
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

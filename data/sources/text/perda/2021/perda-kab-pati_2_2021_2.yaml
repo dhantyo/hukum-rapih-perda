@@ -1,0 +1,28 @@
+id: perda-kab-pati_2_2021_2
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-pati_2_2021_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/178926/PERDA_2_TH_2021%20(lampiran%20)_TTG_PERUBAHAN_ATAS_PERDA_5_TH_2011.pdf
+sha256: fc18845fc4466ae0de0c9d30b83d740a23e794703bbfe0d01f14a6e9062de48a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 34
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6544
+  known: 0.846
+  low_pages: [2, 3, 4, 5, 6, 7]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [85% of the words are known, 'page 2: under 70% of its words known', 'page 3: under 70% of its
+    words known', 'page 4: under 70% of its words known', 'page 5: under 70% of its words known', 'page
+    6: under 70% of its words known', 'page 7: under 70% of its words known']

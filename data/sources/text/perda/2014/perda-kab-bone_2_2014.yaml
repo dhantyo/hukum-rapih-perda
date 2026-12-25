@@ -1,0 +1,26 @@
+id: perda-kab-bone_2_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-bone_2_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/100773/PERDA%20NOMOR%202%20TAHUN%202014.pdf
+sha256: 2d42da7cfc340ac1187c84c65c36c559aeb6a54dc57d43c108623b989432c251
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2216
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

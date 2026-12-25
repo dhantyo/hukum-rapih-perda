@@ -1,0 +1,20 @@
+id: perda-kab-alor_3_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-alor_3_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/106653/PERANGKAT%20DESA.pdf
+sha256: dff56a61f87265f918da7fe1ec3a8e8f39a1047614b78ec0aec1659514d54a7e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+quality:
+  words: 1959
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

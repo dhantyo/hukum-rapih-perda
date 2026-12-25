@@ -1,0 +1,26 @@
+id: perda-kab-kolaka-utara_3_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-kolaka-utara_3_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/34056/Perda%20Kolaka%20Utara%20No.03%20Tahun%202016.pdf
+sha256: d935f26b00f9e924d93a7ada86f2a92318a18db18386d7706e2e483a3aadae2b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1809
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-poso_9_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-poso_9_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/261211/(424)%20Perda%20No.%2009%20Tahun%202021_APBD%20TA%202022.pdf
+sha256: 8891520df90f7c09b3e9935374417c142a0deee8da99bcd220b57918fb494641
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1437
+  known: 0.897
+  low_pages: []
+  doubtful_pages: [2, 4, 5, 6, 7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [90% of the words are known]

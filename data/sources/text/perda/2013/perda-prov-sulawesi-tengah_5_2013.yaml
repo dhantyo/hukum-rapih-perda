@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-tengah_5_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-prov-sulawesi-tengah_5_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/258069/(205)%20PERDA%20NOMOR%205%20TAHUN%202013.pdf
+sha256: cfdcbfbbdf7c7c071d5c0f68d5d30012e1ee5154f3ffc57616b2b1064c1a2780
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 956
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
