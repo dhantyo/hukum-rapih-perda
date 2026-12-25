@@ -1,0 +1,20 @@
+id: perda-kota-madiun_9_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-madiun_9_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/179508/Perda%20Nomor%209%20Tahun%202020%20ttg%20Penyertaan%20Modal%20Pemerintah%20Daerah%20pada%20Perusahaan%20Umum%20Daerah%20Air%20Minum%20Tirta%20Taman%20Sari%20Kota%20Madiun.pdf
+sha256: 04396996a444f18a1841b86a374287fd9fd5e464ff29423b80c5d3cb46f08990
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+quality:
+  words: 1356
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
