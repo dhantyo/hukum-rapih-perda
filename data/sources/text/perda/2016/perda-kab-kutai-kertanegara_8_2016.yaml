@@ -1,0 +1,27 @@
+id: perda-kab-kutai-kertanegara_8_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-kutai-kertanegara_8_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/248358/PERDA%20NO%208%20TAHUN%202016%20TENTANG%20PEMETAAN%20URUSAN%20PEMERINTAHAN%20YANG%20MENJADI%20KEWENANGAN%20PEMERINTAH.pdf
+sha256: 50dee17034b740fc8d57206b53071ac9824f9f130663c3d66f5547300567079d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 37
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6883
+  known: 0.974
+  low_pages: []
+  doubtful_pages: [9, 37]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

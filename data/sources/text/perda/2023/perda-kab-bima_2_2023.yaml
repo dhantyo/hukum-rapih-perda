@@ -1,0 +1,20 @@
+id: perda-kab-bima_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-bima_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/365865/Perda%20Kabupaten%20Bima%20Nomor%202%20Tahun%202023.pdf
+sha256: c679f6d23a1bf7578ffdcf4faf9e67a8db5c232090a2e0de4a22a946c60dfee3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 39
+quality:
+  words: 7379
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
