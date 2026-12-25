@@ -1,0 +1,20 @@
+id: perda-kab-barito-timur_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-barito-timur_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/118357/PERDA%20NO%201%20THN%202019.pdf
+sha256: 9de8f7f8ea3aed0cac3dbb1db2401dff713ba61ce413a5fa2a8e6e16cfbf02c9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 2180
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
