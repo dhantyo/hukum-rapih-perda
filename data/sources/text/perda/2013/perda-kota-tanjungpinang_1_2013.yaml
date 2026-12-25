@@ -1,0 +1,20 @@
+id: perda-kota-tanjungpinang_1_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kota-tanjungpinang_1_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/166721/3-01-2013-Peraturan(104).pdf
+sha256: 44e80f7bcc225533257c41e63af62589874945a4d687ab9ae3e580e1dfc0544c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 26
+quality:
+  words: 4004
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
