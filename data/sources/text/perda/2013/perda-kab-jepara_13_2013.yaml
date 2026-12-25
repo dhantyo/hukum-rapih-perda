@@ -1,0 +1,28 @@
+id: perda-kab-jepara_13_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-jepara_13_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/383276/PERDA%2013%20TH%202013_OCR_compressed.pdf
+sha256: 9a496c42e1af3e3c8c1367f1b4df8afa301414bc097ed1e618d6d0f3e04b63f1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 30
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5331
+  known: 0.959
+  low_pages: [28, 29, 30]
+  doubtful_pages: [28, 29, 30]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 28: under 70% of its words known', 'page 29: under 70% of its words known', 'page 30:
+    under 70% of its words known']

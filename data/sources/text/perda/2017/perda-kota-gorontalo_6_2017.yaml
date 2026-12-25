@@ -1,0 +1,26 @@
+id: perda-kota-gorontalo_6_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-gorontalo_6_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/57302/Perda%20Kota%20Gorontalo%20No%206%20th%202017%20ttg%20Retribusi%20Perizinan%20Usaha%20Dibidang%20Kepariwisataan_Pencabutan.pdf
+sha256: 19a2a42d5d15e46a7f6753aebaf895a18fef1bf6e3708770c71e0a779fcbb7f2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 500
+  known: 0.988
+  low_pages: []
+  doubtful_pages: [3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

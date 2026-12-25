@@ -1,0 +1,20 @@
+id: perda-kab-poso_2_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-poso_2_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/169641/2020perdaposokab21.pdf
+sha256: f1ff8119a18d7ef30a57f2796f9d0cbebbe606ead7d90b8ba004ab10f13cd0cc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 134
+quality:
+  words: 29747
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

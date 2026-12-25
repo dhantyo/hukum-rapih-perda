@@ -1,0 +1,20 @@
+id: perda-kab-blora_2_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-blora_2_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/46549/2.%20PERDA-2-17.pdf
+sha256: bd0fad88377bbd2a86408124f72566f1cbf4678856fa439d189bdcae7ad86855
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 23
+quality:
+  words: 3709
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

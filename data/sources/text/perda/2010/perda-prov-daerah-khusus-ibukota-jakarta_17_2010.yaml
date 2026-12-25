@@ -1,0 +1,26 @@
+id: perda-prov-daerah-khusus-ibukota-jakarta_17_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-prov-daerah-khusus-ibukota-jakarta_17_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/368466/PERDA%20NO%2017%20TAHUN%202010.pdf
+sha256: bfbd073d27dba779c0b19e4dabf0e632f7a071346c5039ebf49e67fa83812b0b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2206
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
