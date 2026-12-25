@@ -1,0 +1,26 @@
+id: perda-kota-metro_35_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-metro_35_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/107690/PERWALI%20METRO%20No.35Tahun2016ttgPENYELENGGARAANANGKUTANBARANG_opt.pdf
+sha256: 1165a167e33556f469fd5b2eec5d73a399ba04f50e2ed112e1def4302fc0086e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2485
+  known: 0.96
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
