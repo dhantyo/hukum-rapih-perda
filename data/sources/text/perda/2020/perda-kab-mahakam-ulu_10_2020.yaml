@@ -1,0 +1,26 @@
+id: perda-kab-mahakam-ulu_10_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-mahakam-ulu_10_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/239743/Perda%20Mahulu%2010-2020%20ttg%20Penambahan%20Penyertaan%20Modal%20PEMDA%20pada%20PT.%20BPD%20Kaltimtara.pdf
+sha256: 518d85f9a7520ccb82d9be9d726cf302ab56083a39a439fbf8f5551eea4204db
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 689
+  known: 0.952
+  low_pages: []
+  doubtful_pages: [4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
