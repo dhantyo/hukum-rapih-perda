@@ -1,0 +1,26 @@
+id: perda-kab-barito-kuala_10_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-barito-kuala_10_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/418360/Perda%20Kab.%20Batola%20Nomor%2010%20Tahun%202025.pdf
+sha256: 6c4f0cc0b99bb5ea0dba3fb5f2b0ac23f4ca3e58be1d81d4c74da54bcc745264
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3972
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

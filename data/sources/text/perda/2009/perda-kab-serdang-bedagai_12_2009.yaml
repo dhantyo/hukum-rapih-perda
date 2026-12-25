@@ -1,0 +1,27 @@
+id: perda-kab-serdang-bedagai_12_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-serdang-bedagai_12_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/249392/PERDA%20KAB.%20SERDANG%20BEDAGAI%20NO.%2012%20TAHUN%202009.pdf
+sha256: 247b69e27af5178dd3fa3b85405f5670ee7b6b25653224bed6ff1d61b1d74ed1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 40
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4273
+  known: 0.982
+  low_pages: []
+  doubtful_pages: [21]
+  blank_pages: [40]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 40: a picture and no text']

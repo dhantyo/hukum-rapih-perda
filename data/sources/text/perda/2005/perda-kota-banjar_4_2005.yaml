@@ -1,0 +1,20 @@
+id: perda-kota-banjar_4_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kota-banjar_4_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/285430/Lemda%204%20Pertambangan%20Umum%20(Dinas%20PU).pdf
+sha256: 10af1615a96c1fdb7fead461cea1d65b630a25021ae57322899d6450b3890fee
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 74
+quality:
+  words: 8128
+  known: 0.968
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

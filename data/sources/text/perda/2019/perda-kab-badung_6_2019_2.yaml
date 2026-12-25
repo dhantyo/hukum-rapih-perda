@@ -1,0 +1,20 @@
+id: perda-kab-badung_6_2019_2
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-badung_6_2019_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/138677/Penjelasan_Perda__No__6_tahun_2019.pdf
+sha256: d4bc50389e07239616f078faf7a122cec2b109086d61c591d4c785bd9089f329
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 2
+quality:
+  words: 235
+  known: 0.898
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [90% of the words are known]
