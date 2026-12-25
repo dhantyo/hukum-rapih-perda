@@ -1,0 +1,20 @@
+id: perda-kab-wajo_2_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-wajo_2_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/56098/PERDA%20NO.%202%20PAJAK%20RESTORAN%20baru.pdf
+sha256: 21f4a05e851527de43bc05752a7b2f2bbed5552029617427be6986f7f1ca654b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 25
+quality:
+  words: 3297
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

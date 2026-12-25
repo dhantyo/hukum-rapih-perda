@@ -1,0 +1,26 @@
+id: perda-kab-pasaman-barat_1_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-pasaman-barat_1_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/420666/Perda%201%20Tahun%202025%20Pasbar_sudah%20diupload.pdf
+sha256: c8b9bf8b83b67d86317b23be97a02edb2ddf559843733fe543568ce8b47c15ea
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2547
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

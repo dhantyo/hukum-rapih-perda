@@ -1,0 +1,26 @@
+id: perda-kab-batang_2_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-batang_2_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/196728/Peraturan_Bupati_2_2015.pdf
+sha256: d07e99636c32c7426064bcccc315ec1c7b053563079e4c8c7bdb4de05b132acb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1299
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

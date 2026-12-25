@@ -1,0 +1,32 @@
+id: perda-kab-toba-samosir_4_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-toba-samosir_4_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/403630/Perda%20Toba%20Nomor%204%20tahun%202025.pdf
+sha256: 6969c9e2e91b2475a4d9ceca423d8eeb06ac815f74383da6e76b48fd390d3d66
+bpk_sha256: cf8149c4d187c24d5e8f864c5e6e99c71528f2f7ff9c95a024e68d9fc3253609
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1009
+ocr:
+  engine: indra
+  version: 1
+  pages: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 535, 806, 807, 808, 809, 810, 811, 812, 813, 814,
+    815, 816, 835, 985, 986, 987, 988, 989, 990, 991, 992, 993, 994, 995, 996, 997, 998, 999, 1000, 1001,
+    1002, 1003, 1004, 1005, 1006, 1007, 1008, 1009]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 228796
+  known: 0.992
+  low_pages: []
+  doubtful_pages: [15, 17, 18, 22, 52, 53, 57, 62, 63]
+  blank_pages: [1006]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1006: a picture and no text']

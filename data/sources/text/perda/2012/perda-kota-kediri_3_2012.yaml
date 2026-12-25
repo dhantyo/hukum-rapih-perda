@@ -1,0 +1,20 @@
+id: perda-kota-kediri_3_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-kediri_3_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/25019/PERDA%20NO.%2003%20TH%202012.pdf
+sha256: ae9e093b1ce6ef5f307b471389c70a4525f789bbf49b7f347ca0a3368656d7eb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 74
+quality:
+  words: 17695
+  known: 0.971
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

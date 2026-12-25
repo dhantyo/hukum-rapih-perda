@@ -1,0 +1,29 @@
+id: perda-kota-pagar-alam_16_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-pagar-alam_16_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/21330/Perda-Nomor-16-Tahun-2010.pdf
+sha256: 4b51d137119ddf3f1ae60d5f51e73ab917bb2c10f7c4f46ea6d023f86e47b533
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 36
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 8515
+  known: 0.829
+  low_pages: [7, 22, 30, 36]
+  doubtful_pages: [1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24,
+    26, 28, 29, 30, 31, 32, 34, 35, 36]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [83% of the words are known, 'page 7: under 70% of its words known', 'page 22: under 70% of
+    its words known', 'page 30: under 70% of its words known', 'page 36: under 70% of its words known']

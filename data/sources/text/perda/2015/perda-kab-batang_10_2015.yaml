@@ -1,0 +1,20 @@
+id: perda-kab-batang_10_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-batang_10_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/219530/ph000455-peraturan-daerah-no-10-tahun-2015.pdf
+sha256: 49e23b366d103bd41a82e02422bcac1c8de5cfbf58bf1048fa24358e1902ed75
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+quality:
+  words: 1111
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
