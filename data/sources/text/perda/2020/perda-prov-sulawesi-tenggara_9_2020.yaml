@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-tenggara_9_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-sulawesi-tenggara_9_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/319120/PERDA%209%202020%20PERIZINAN%20USAHA%20BUDIDAYA%20PERIKANAN%20LAUT.pdf
+sha256: f9ccfc47556fc80b187772bb77290701720ccde844a8b10823aa31f5031efdee
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 25
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4259
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

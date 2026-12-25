@@ -1,0 +1,20 @@
+id: perda-kota-metro_03_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-metro_03_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/106045/PERDA%20METRO%20No.3TAHUN2012ttgRETRIBUSIJASAUMUM,pdf.pdf
+sha256: dc0d0cf0c4f392c811ecd07ed6b2f14073f824476adefefe9cb57916b3dc03a5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 33
+quality:
+  words: 8599
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

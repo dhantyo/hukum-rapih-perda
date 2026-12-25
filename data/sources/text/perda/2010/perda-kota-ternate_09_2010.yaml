@@ -1,0 +1,20 @@
+id: perda-kota-ternate_09_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-ternate_09_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/24429/2.%20perda%20-%20Retribusi%20Terminal%202010.pdf
+sha256: 33f77ff96543e5d35419938a065de1c71e41d0fdc972c27f2c8f6e8ef73d4417
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+quality:
+  words: 2870
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [10]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 10: a picture and no text']

@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_7_1997
+jenis: perda
+tahun: '1997'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1997/perda-kab-temanggung_7_1997.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/332919/PERDA%20kab.%20No%207%20Tahun%201997_ocr.pdf
+sha256: 544027b78513da1f75f3eef019008797481801fb64875d667683fce111d644bf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 652
+  known: 0.929
+  low_pages: []
+  doubtful_pages: [4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

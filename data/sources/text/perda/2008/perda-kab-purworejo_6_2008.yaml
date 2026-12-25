@@ -1,0 +1,22 @@
+id: perda-kab-purworejo_6_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-purworejo_6_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/373717/Perda%20Kabupaten%20Purwerejo%20N0.6%20Tahun%202008_ocr.pdf
+sha256: c6ae4ab066015eee7061514b1157d6c0ddd4d85b7ec2cb0839d2952c93900c3d
+bpk_sha256: 5680e26b8e96b843103d0141c01aabca9260aef1106f0e739eb5f6ddd6afaa0d
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+quality:
+  words: 1029
+  known: 0.974
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kota-palembang_8_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-palembang_8_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/226936/Peraturan-Daerah-Kota-Palembang-Nomor-8-Tahun-2010-tentang-Retribusi-Izin-Mendirikan-Bangunan.pdf
+sha256: 483defa0c1a2157d0121c0f3e1bd59a65bc37b0deb45c8f350e7c6439cee1f17
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3669
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

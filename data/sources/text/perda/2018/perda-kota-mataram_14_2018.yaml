@@ -1,0 +1,26 @@
+id: perda-kota-mataram_14_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-mataram_14_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/284739/PERDA%20KOTA%20MATARAM%20NOMOR%2014%20TAHUN%202018.pdf
+sha256: e56f5e8fcea9b3c4a44734df8a29f5f87b71e903293ebca368ee75c9ca1fe164
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 652
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

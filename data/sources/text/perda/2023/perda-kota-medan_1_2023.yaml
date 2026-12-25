@@ -1,0 +1,20 @@
+id: perda-kota-medan_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-medan_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/297285/perda-nomor-1-tahun-2023__2023-01-31-060851.pdf
+sha256: cf8b8fe6b829e4b6e888cda0998879b1ae546cc9dbb7eda1ccebd1a98363844d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 106
+quality:
+  words: 25383
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
