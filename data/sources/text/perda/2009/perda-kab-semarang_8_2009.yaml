@@ -1,0 +1,26 @@
+id: perda-kab-semarang_8_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-semarang_8_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/220078/Peraturan_Daerah_8_2009.pdf
+sha256: 5704a608c241c46c261e58ac8880e7cf205c1d360b3300f7e6718e150a59445c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2023
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

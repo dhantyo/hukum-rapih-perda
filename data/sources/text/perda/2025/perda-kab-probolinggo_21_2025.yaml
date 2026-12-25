@@ -1,0 +1,21 @@
+id: perda-kab-probolinggo_21_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-probolinggo_21_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/412364/PERBUP_NO_21_TAHUN_2025.pdf
+sha256: 2261ed36f0ad0f95cb182439f2b27e3db521c7b1d728086d0739804104aec8fa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 389
+quality:
+  words: 180801
+  known: 0.914
+  low_pages: [178, 179, 188]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 178: under 70% of its words known', 'page 179: under 70% of its words known', 'page 188:
+    under 70% of its words known']
