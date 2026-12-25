@@ -1,0 +1,20 @@
+id: perda-prov-maluku_11_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-prov-maluku_11_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/20491/11%20PERDA%20USAHA%20MIKRO.pdf
+sha256: 675949ef9d2454447864d2745bf9694a4f195b9ac813bf54be176d53aed92050
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 31
+quality:
+  words: 7109
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

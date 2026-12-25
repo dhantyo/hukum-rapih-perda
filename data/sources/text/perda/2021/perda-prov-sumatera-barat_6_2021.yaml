@@ -1,0 +1,26 @@
+id: perda-prov-sumatera-barat_6_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-prov-sumatera-barat_6_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/182450/Perda%20Nomor%206%20Tahun%202021.pdf
+sha256: 7f047dfc5fcc2e95a183a654ac9119ac51175abaa99d17de37373e9505632682
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 499
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 367]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 127463
+  known: 0.978
+  low_pages: [378, 379]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 378: under 70% of its words known', 'page 379: under 70% of its words known']

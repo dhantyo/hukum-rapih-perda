@@ -1,0 +1,26 @@
+id: perda-kota-banjarmasin_6_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-banjarmasin_6_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/13642/PERDA%20NO%2006%202015%20-%20Pengarusutamaan%20Gender%20dalam%20Pembangunan%20Daerah.pdf
+sha256: 7654ab5e6f36c21a82e8b1c3780061e921f80a14ae8861ceb7a9e9881f219cd6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1969
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

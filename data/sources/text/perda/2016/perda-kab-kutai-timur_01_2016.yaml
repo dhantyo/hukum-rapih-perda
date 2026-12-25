@@ -1,0 +1,33 @@
+id: perda-kab-kutai-timur_01_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-kutai-timur_01_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/243265/PERDA%201-2016%20ttg%20Rencana%20Tata%20Ruang%20Wilayah%20Kabupaten%20Kutai%20Timur%20Tahun%202015-2035.pdf
+sha256: 048405dfc756e833c9ff167ef216d838c363840eb4209ec0fa28755136ebf054
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 83
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76,
+    77, 78, 79, 80, 81, 82, 83]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 10733
+  known: 0.923
+  low_pages: [68, 69, 70, 72, 77, 80, 81, 82, 83]
+  doubtful_pages: [18, 19, 20, 21, 22, 25, 27, 28, 29, 30, 31, 35, 41, 43, 49, 67, 68, 69, 70, 71, 72,
+    73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 68: under 70% of its words known', 'page 69: under 70% of its words known', 'page 70:
+    under 70% of its words known', 'page 72: under 70% of its words known', 'page 77: under 70% of its
+    words known', 'page 80: under 70% of its words known', 'page 81: under 70% of its words known', 'page
+    82: under 70% of its words known', 'page 83: under 70% of its words known']
