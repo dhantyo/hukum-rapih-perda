@@ -1,0 +1,26 @@
+id: perda-kab-pamekasan_21_2014_6
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-pamekasan_21_2014_6.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/49468/PERDA%20NOMOR%2021%20TAHUN%202014-Lampiran%20III.4.Kepemudaan%20dan%20Olahraga,%20Kesatuan%20Bangsa%20dan%20Politik.pdf
+sha256: 04800b89f0d301c38da20dbb17ab56a068136ac8c0d36967a4edec5d4b853710
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1656
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
