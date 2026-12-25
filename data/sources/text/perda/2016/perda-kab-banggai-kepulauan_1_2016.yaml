@@ -1,0 +1,24 @@
+id: perda-kab-banggai-kepulauan_1_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-banggai-kepulauan_1_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/110390/PERDA_NOMOR_1_TAHUN_2016.PDF
+sha256: d0057ae926c59b89fcdecd627fdb6a672e1cbed9e36a46dc84163eb265ba52d4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 118
+quality:
+  words: 28613
+  known: 0.935
+  low_pages: [74, 75, 76, 78, 79, 80, 81, 82, 83, 84, 85]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 74: under 70% of its words known', 'page 75: under 70% of its words known', 'page 76:
+    under 70% of its words known', 'page 78: under 70% of its words known', 'page 79: under 70% of its
+    words known', 'page 80: under 70% of its words known', 'page 81: under 70% of its words known', 'page
+    82: under 70% of its words known', 'page 83: under 70% of its words known', 'page 84: under 70% of
+    its words known', 'page 85: under 70% of its words known']

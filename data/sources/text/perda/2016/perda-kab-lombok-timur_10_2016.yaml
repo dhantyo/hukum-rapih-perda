@@ -1,0 +1,26 @@
+id: perda-kab-lombok-timur_10_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-lombok-timur_10_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/284989/Perda%20Lotim%20No%2010%20Tahun%202016.pdf
+sha256: e21ab476315b8f9119d0e96f85fa765f6e21e3c3edc43ddeffa8c6536d5be7ab
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3396
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

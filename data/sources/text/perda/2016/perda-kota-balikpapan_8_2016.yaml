@@ -1,0 +1,20 @@
+id: perda-kota-balikpapan_8_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-balikpapan_8_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/65104/PERDA%20NOMOR%208%20TTG%20SANITASI.pdf
+sha256: 49cd56f5f577287ca1963ca2504c84500015df0d70e5d0f88a7febad98f6fecb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 28
+quality:
+  words: 5961
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

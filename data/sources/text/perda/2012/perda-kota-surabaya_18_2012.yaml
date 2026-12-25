@@ -1,0 +1,22 @@
+id: perda-kota-surabaya_18_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-surabaya_18_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/11762/PERATURAN%20DAERAH%20NOMOR%2018%20TAHUN%202012.pdf
+sha256: 7936c2dcde8ca9fb75e601dbb6a0a8138971b81cbe6a96c0ff397a4336cba7f4
+bpk_sha256: f43f1d4ffb180bfe1402cf19fba9c21f647e5d4d8c568ae35299004ae05d7717
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+quality:
+  words: 1830
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

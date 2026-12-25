@@ -1,0 +1,31 @@
+id: perda-kab-minahasa-tenggara_5_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-minahasa-tenggara_5_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/372013/Perda%20No.%205%20Tahun%202024.pdf
+sha256: 01f5c0cdcaff89b7ef3ae125bc3863b5fb367bf80a497d3f38304526154cdea6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1149
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 35, 559, 910, 911, 916,
+    923, 941, 1098, 1113, 1114, 1115, 1116, 1117, 1118, 1119, 1120, 1121, 1122, 1123, 1124, 1125, 1126,
+    1127, 1128, 1129, 1130, 1131, 1132, 1133, 1134, 1135, 1136, 1137, 1138, 1139, 1140, 1141, 1142, 1143,
+    1144, 1145, 1146, 1147, 1148, 1149]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 277691
+  known: 0.985
+  low_pages: [1124, 1125, 1129, 1139]
+  doubtful_pages: [1119, 1120, 1121, 1122, 1123, 1124, 1125, 1126, 1127, 1128, 1129, 1130, 1131, 1132,
+    1133, 1134, 1135, 1138, 1139, 1140, 1146]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1124: under 70% of its words known', 'page 1125: under 70% of its words known', 'page
+    1129: under 70% of its words known', 'page 1139: under 70% of its words known']

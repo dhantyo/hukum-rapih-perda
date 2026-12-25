@@ -1,0 +1,22 @@
+id: perda-kab-sukabumi_22_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-sukabumi_22_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/163890/22.%20RTRW%20KABUPATEN%20SUKABUMI.pdf
+sha256: df1bd5af4f9dccb29ca800903742ed8a082279039bc71b0e4dc69e19dbc1a058
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 136
+quality:
+  words: 34894
+  known: 0.934
+  low_pages: [18, 34, 52, 73]
+  doubtful_pages: []
+  blank_pages: [136]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 18: under 70% of its words known', 'page 34: under 70% of its words known', 'page 52:
+    under 70% of its words known', 'page 73: under 70% of its words known', 'page 136: a picture and no
+    text']

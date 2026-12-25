@@ -1,0 +1,26 @@
+id: perda-kota-prabumulih_2_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-prabumulih_2_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/219838/Perda%20Prabu%20Nomor%202%20Tahun%202022%20Tentang%20Protokol%20Kesehatan.pdf
+sha256: 5cf1caf1a297812eff43dbfa3b0a3cefa49f419796c65c182960fa510be5b0c7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 54
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 47, 54]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 9093
+  known: 0.968
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

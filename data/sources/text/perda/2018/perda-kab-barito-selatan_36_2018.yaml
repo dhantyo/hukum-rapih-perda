@@ -1,0 +1,27 @@
+id: perda-kab-barito-selatan_36_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-barito-selatan_36_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/122671/PERBUP%20BARSEL%20NO%2036%20TAHUN%202018.pdf
+sha256: 93b0e35b547d0703ad1d8b8539a46659ed31b58fd1e6901132fe6ab80d5054ef
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1774
+  known: 0.927
+  low_pages: [8, 11, 12]
+  doubtful_pages: [7, 8, 10, 11, 12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 8: under 70% of its words known', 'page 11: under 70% of its words known', 'page 12:
+    under 70% of its words known']

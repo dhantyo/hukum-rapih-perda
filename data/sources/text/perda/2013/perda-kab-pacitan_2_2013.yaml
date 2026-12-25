@@ -1,0 +1,20 @@
+id: perda-kab-pacitan_2_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-pacitan_2_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12680/2_2013%20PERDA%20NO.2%20TAHUN%202013%20PBB%20HASIL%20REVISI%20PANSUS%202013%20.LD.pdf
+sha256: ff245f0ff428703edb6b460ed685e75acbebd3f0e1297e291b859ba9c2a8606a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+quality:
+  words: 5320
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
