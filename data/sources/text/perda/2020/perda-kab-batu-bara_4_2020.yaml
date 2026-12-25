@@ -1,0 +1,20 @@
+id: perda-kab-batu-bara_4_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-batu-bara_4_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/160327/PERDA_NOMOR_4_TAHUN_2020_TTG_PERUBAHAN_KE_3_PAJAK_DAERAH.pdf
+sha256: f8d9ca466bc29d230fde50b85d5b59f0c2896f1d14b19309f9e05cdca6ffe0cf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+quality:
+  words: 1202
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

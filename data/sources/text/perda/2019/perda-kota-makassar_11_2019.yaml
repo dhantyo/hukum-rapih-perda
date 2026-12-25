@@ -1,0 +1,20 @@
+id: perda-kota-makassar_11_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-makassar_11_2019.docx
+bpk_url: https://peraturan.bpk.go.id/Download/224550/2019pd0073011.docx
+sha256: fd4356d3dd4aea76c2a38ba6109cea4dc4a19fd341e4e49e501d9f8fe8ff87aa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+quality:
+  words: 1690
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
