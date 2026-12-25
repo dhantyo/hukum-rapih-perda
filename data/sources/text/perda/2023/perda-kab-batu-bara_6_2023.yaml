@@ -1,0 +1,20 @@
+id: perda-kab-batu-bara_6_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-batu-bara_6_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/344927/PERDA%20NO%206%20TAHUN%202023%20TTG%20RPIK%20BATU%20BARA%20TAHUN%202023%20-%202043.pdf
+sha256: ae91cce9120bc7269750ad690a9f993cf60ef73e0e70f8db04c50132035cc80d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 136
+quality:
+  words: 25672
+  known: 0.971
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

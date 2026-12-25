@@ -1,0 +1,26 @@
+id: perda-kota-tanjungbalai_9_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-tanjungbalai_9_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/353310/Perda%20APBD%20TA.%202024%20Final.pdf
+sha256: e1604d091275a519d8a9674bd94148193bf4bd2f0f9342e6fd4ddc45c3e68953
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 913
+ocr:
+  engine: indra
+  version: 1
+  pages: [12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 201252
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

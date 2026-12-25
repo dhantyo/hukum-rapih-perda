@@ -1,0 +1,26 @@
+id: perda-kota-banjar_5_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kota-banjar_5_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/409449/Perda%20Kota%20Banjar%20No%205%20Tahun%202024.pdf
+sha256: ae340eafa3d0bbeb09454c421707898fc6e197d4a8ce5e1610cf18c47df3c007
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 349
+ocr:
+  engine: indra
+  version: 1
+  pages: [12, 349]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 62593
+  known: 0.977
+  low_pages: [314]
+  doubtful_pages: [12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 314: under 70% of its words known']

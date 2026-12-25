@@ -1,0 +1,27 @@
+id: perda-kab-pamekasan_6_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-pamekasan_6_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/413618/PERDA_NOMOR_6_TAHUN_2025-Pertanggungjawaban_Pelaks.pdf
+sha256: 387faffe32e5df2e063a3fdcb76f37e0ec6b1c1e44223090195d71811d23cbae
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 546
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 20, 21, 22, 52, 53, 54, 530, 531, 532, 533, 534, 535,
+    536, 537, 538, 539, 540, 541, 542, 543, 544, 545, 546]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 71747
+  known: 0.994
+  low_pages: []
+  doubtful_pages: [536, 540]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

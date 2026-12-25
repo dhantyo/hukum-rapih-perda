@@ -1,0 +1,26 @@
+id: perda-kab-musi-banyuasin_4_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-musi-banyuasin_4_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/166131/NOMOR%204-PERUBAHAN%20KEDUA%20ATAS%20PERATURAN%20DAERAH%20NOMOR%205%20TAHUN%202010%20TENTANG%20PAJAK%20PENERANGAN%20JALAN.pdf
+sha256: 6cb68b7fc5ede348a693a91736babcce59360ba547f424590ac1dde4643821c8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 480
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

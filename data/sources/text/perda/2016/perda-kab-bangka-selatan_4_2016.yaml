@@ -1,0 +1,26 @@
+id: perda-kab-bangka-selatan_4_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-bangka-selatan_4_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/696/PERDA%20KAB.%20BASEL%20No.%204%20TAHUN%202016_Perubahan%20Perda%20Retribusi%20Pengendalian%20Menara.pdf
+sha256: 87840733298f32c9c76cb980b23107d745e8299261661a994d62b75cea14cfba
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1742
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

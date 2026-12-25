@@ -1,0 +1,20 @@
+id: perda-kota-bogor_6_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-bogor_6_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/201108/Perda%206%20Tahun%202021.pdf
+sha256: 579799ceeb98904e3177aa41589bc8b7d0750c2e5a6c48937942032b020cda90
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 180
+quality:
+  words: 43243
+  known: 0.957
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: [120, 121, 179, 180]
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-kepulauan-anambas_4_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-kepulauan-anambas_4_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/263367/PERDA%20Anambas%2004%202020.pdf
+sha256: 8eece7ddc2a6c80bde481098f5c84beb8505583f50e548405ca4c087ca32ecb6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1711
+  known: 0.943
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

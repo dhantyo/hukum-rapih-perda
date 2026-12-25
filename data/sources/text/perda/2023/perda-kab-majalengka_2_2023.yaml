@@ -1,0 +1,27 @@
+id: perda-kab-majalengka_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-majalengka_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/310794/Perda%202023_2%20Penyelenggaraan%20Perumahan%20dan%20Kawasan%20Permukiman_compressed.pdf
+sha256: 816aa98eacf658268c4653ec8702f308989ad6354b9c5a0e169d855628baa8b4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 48
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 9786
+  known: 0.995
+  low_pages: []
+  doubtful_pages: [32]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
