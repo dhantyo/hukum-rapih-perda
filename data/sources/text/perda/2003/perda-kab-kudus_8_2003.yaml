@@ -1,0 +1,26 @@
+id: perda-kab-kudus_8_2003
+jenis: perda
+tahun: '2003'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2003/perda-kab-kudus_8_2003.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/311513/perda_nomor_8_tahun_2003-sign.pdf
+sha256: c4ae73d039eb51209102b5c39e5beea6accad83f7ee794e53af5f0cf9f2d242c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 23
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5157
+  known: 0.928
+  low_pages: []
+  doubtful_pages: [9, 15, 16, 17, 23]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

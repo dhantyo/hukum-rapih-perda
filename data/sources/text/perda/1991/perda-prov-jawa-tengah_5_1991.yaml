@@ -1,0 +1,26 @@
+id: perda-prov-jawa-tengah_5_1991
+jenis: perda
+tahun: '1991'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1991/perda-prov-jawa-tengah_5_1991.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/387055/perda_5_th_1991.pdf
+sha256: 92f2cc1d85037b55eeaa491543a4eaffca54cc12b534888806472e13a1418399
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 962
+  known: 0.939
+  low_pages: [9]
+  doubtful_pages: [7, 9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 9: under 70% of its words known']

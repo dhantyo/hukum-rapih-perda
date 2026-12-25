@@ -1,0 +1,26 @@
+id: perda-kab-bengkulu-tengah_9_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-bengkulu-tengah_9_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/255187/Perda%20Nomor%209%20Tahun%202020.pdf
+sha256: 0aa27e0a62480c3d32e591bdaee238612e6e9128812a0555bcc21aeb980231dc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1554
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

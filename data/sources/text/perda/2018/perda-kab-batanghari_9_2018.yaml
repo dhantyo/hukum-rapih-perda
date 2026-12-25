@@ -1,0 +1,26 @@
+id: perda-kab-batanghari_9_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-batanghari_9_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/258560/642.%20PERDA%20NOMOR%209%20TAHUN%202018.pdf
+sha256: d11af7302339c038e9c30fcd08fa25fd9144b3ff29a6419f376e08a2050971a8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 806
+  known: 0.984
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
