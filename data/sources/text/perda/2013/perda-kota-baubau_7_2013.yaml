@@ -1,0 +1,26 @@
+id: perda-kota-baubau_7_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kota-baubau_7_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/5511/Perda%20Kota%20Baubau%20No.07%20Tahun%202013.pdf
+sha256: ccf982094e972a7a61462ade77f72a866c40597f2639dfc5abf01cad64fb02e2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 26
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4239
+  known: 0.982
+  low_pages: []
+  doubtful_pages: [26]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
