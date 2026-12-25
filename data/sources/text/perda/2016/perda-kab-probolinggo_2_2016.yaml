@@ -1,0 +1,20 @@
+id: perda-kab-probolinggo_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-probolinggo_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/11433/2%20tahun%202016.pdf
+sha256: ef2cf9b990e9b3014c6533fa3b0deddb536ec29704fd3715e411fed1bfa22d7f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+quality:
+  words: 2299
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

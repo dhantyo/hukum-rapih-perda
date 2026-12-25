@@ -1,0 +1,30 @@
+id: perda-kota-tangerang-selatan_10_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-tangerang-selatan_10_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/349197/PERDA%20NOMOR%2010%20TAHUN%202023.pdf
+sha256: b0cf08d78ed8f6b84e495f0fdd35cf5d95da6215459f9884c3f41a2f5ead5cab
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 349
+ocr:
+  engine: indra
+  version: 1
+  pages: [91]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 49273
+  known: 0.931
+  low_pages: [149, 152, 196, 230, 231, 242, 243, 244, 245, 259, 260]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 149: under 70% of its words known', 'page 152: under 70% of its words known', 'page 196:
+    under 70% of its words known', 'page 230: under 70% of its words known', 'page 231: under 70% of its
+    words known', 'page 242: under 70% of its words known', 'page 243: under 70% of its words known',
+  'page 244: under 70% of its words known', 'page 245: under 70% of its words known', 'page 259: under
+    70% of its words known', 'page 260: under 70% of its words known']

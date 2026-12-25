@@ -1,0 +1,20 @@
+id: perda-kota-depok_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-depok_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/142567/1.%20PERUBAHAN%20ATAS%20PERDA%20NOMOR%202%20TAHUN%202012%20TENTANG%20PENYELENGGARAAN%20BIDANG%20PERHUBUNGAN.pdf
+sha256: 303afc27d5ee09227011ffe781eb124dc13e6c84315c8de34b4ccf4558fb81ad
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+quality:
+  words: 2619
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

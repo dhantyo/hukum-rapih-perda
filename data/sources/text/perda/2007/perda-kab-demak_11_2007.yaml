@@ -1,0 +1,26 @@
+id: perda-kab-demak_11_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-demak_11_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/347982/perda-no-11-tahun-2007-OCR.pdf
+sha256: 25e9fa72a0092f0ed771be408dd68be1279a14c8bcf53f7df824cf4989ae9c3e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1728
+  known: 0.958
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

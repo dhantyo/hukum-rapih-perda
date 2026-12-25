@@ -1,0 +1,24 @@
+id: perda-kab-pangandaran_8_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-pangandaran_8_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/161328/PERDA%20NOMOR%208%20TAHUN%202016.pdf
+sha256: fed0587624fec128480793b75c7630c725ffc7d60ff5052c52ccbb9fa6a7f2d2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 87
+quality:
+  words: 11989
+  known: 0.864
+  low_pages: [45, 48, 60, 65, 68, 69, 70, 75, 76, 80, 81]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [86% of the words are known, 'page 45: under 70% of its words known', 'page 48: under 70% of
+    its words known', 'page 60: under 70% of its words known', 'page 65: under 70% of its words known',
+  'page 68: under 70% of its words known', 'page 69: under 70% of its words known', 'page 70: under 70%
+    of its words known', 'page 75: under 70% of its words known', 'page 76: under 70% of its words known',
+  'page 80: under 70% of its words known', 'page 81: under 70% of its words known']

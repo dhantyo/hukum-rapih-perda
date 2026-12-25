@@ -1,0 +1,26 @@
+id: perda-kab-kepulauan-siau-tagulandang-biaro_3_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-kepulauan-siau-tagulandang-biaro_3_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/84976/PERDA%20NO%203%20THN%202017%20TTG%20PENANGGULANGAN%20RABIES.pdf
+sha256: 401be6b08eb24bea56c0efdd5fd2db288070f81fd6a2af7f87cecb7923d01842
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3018
+  known: 0.972
+  low_pages: []
+  doubtful_pages: [15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kota-mojokerto_2_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kota-mojokerto_2_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/406385/PERDA%202%202025.pdf
+sha256: d399d4191d031f22b73dfd28815005b3c7e73fd2830b5e3272891d9f486585ff
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1208
+  known: 0.965
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

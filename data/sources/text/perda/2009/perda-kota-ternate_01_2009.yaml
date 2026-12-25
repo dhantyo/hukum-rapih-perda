@@ -1,0 +1,26 @@
+id: perda-kota-ternate_01_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kota-ternate_01_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/53882/PERATURAN%20DAERAH%20KOTA%20TERNATE%20NO%201%20TAHUN%202009-1.pdf
+sha256: 5f270f05c7ca0dd0063243e20086774d56d009d9446fec8fd9e6fc05ea1d2990
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1310
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

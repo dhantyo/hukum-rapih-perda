@@ -1,0 +1,27 @@
+id: perda-prov-bangka-belitung_11_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-prov-bangka-belitung_11_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/234059/PERDA%20Prov.Bangka%20Belitung%20No.11%20Tahun%202007.pdf
+sha256: 32968b3171f10e47f9687c85f3e8205ddc8a0c2836eacf6ccc029e04ff6b6cb4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 28
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5616
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

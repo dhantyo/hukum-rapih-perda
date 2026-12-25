@@ -1,0 +1,27 @@
+id: perda-kab-kudus_6_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-kudus_6_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/414894/2026pd3319006_sign.pdf
+sha256: 69feaeb870ddceb2f3ac201df3621c4a534dd50ae46a70686f79d910425c7d0c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 30
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5569
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

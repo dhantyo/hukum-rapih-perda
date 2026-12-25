@@ -1,0 +1,28 @@
+id: perda-kab-pulang-pisau_9_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-pulang-pisau_9_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/348167/PERDA%20PULPIS%20NO%209%20TAHUN%202023.pdf
+sha256: 512b508df700dbf731ac1c4289ca7d7eff6905e96c84499906c6cbeb9c5779bd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 114
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 55, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89,
+    90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 106, 107, 108, 109, 110, 111, 112,
+    113, 114]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 19566
+  known: 0.98
+  low_pages: []
+  doubtful_pages: [69, 88, 92, 95, 96, 103, 106]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
