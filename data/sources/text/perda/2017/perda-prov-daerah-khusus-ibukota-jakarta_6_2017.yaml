@@ -1,0 +1,26 @@
+id: perda-prov-daerah-khusus-ibukota-jakarta_6_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-prov-daerah-khusus-ibukota-jakarta_6_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/62720/Perda%20DKI%20No._6_tahun_2017.pdf
+sha256: 97b09a5d5765e474623993c16e4c7ee928fc6b9c0856f0472051a684cc12a9d4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1278
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

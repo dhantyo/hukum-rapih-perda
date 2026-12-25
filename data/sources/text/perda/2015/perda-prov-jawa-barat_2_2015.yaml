@@ -1,0 +1,26 @@
+id: perda-prov-jawa-barat_2_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-prov-jawa-barat_2_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/188668/Perda%20No.2%20Tahun%202015-salinan.pdf
+sha256: ecfb2af540e815b48c6658b79733af3f9bc5e24b13ef7578c721519ea6a08200
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2254
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
