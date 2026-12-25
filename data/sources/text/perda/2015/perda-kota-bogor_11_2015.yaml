@@ -1,0 +1,20 @@
+id: perda-kota-bogor_11_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-bogor_11_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/53388/PERDA%20NO%2011%20TH%202015%20TTG%20PENYERTAAN%20MODAL%20DAERAH%20KEPADA%20PERUSAHAAN%20DAERAH%20JASA%20TRANSPORTASI%20KOTA%20BOGOR.pdf
+sha256: 7108c347ce2b757bad6e2363f27928c39f2be70523c1750f69bc1515e8586c56
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+quality:
+  words: 1850
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

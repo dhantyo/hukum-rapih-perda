@@ -1,0 +1,26 @@
+id: perda-kab-mahakam-ulu_05_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-mahakam-ulu_05_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/239714/Perda%20Mahulu%2005-2020%20ttg%20Pengarusutamaan%20Gender%20dalam%20Pembangunan.pdf
+sha256: 8fa9dca83f7a4541b74910d419797d6ebaef377458eecca22e7c333aed83dabb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1654
+  known: 0.985
+  low_pages: []
+  doubtful_pages: [8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

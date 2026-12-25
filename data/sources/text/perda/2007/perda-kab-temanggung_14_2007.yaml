@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_14_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-temanggung_14_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/334163/PERDA_kab__No_14_Tahun_2007_tentang_ORGANISASI_DAN_TATAKERJA_KELURAHAN_KABUPATEN_TEMANGGUNG_ocr.pdf
+sha256: 291241522f2f213bbee376bcc955090f76dc36ecb87cc9a240904a05bcf24a54
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1037
+  known: 0.978
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,33 @@
+id: perda-kab-cilacap_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-cilacap_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/337318/2024pd3301001.pdf
+sha256: 880f3af2b8b9aed1eda13dad6e023bee5ebe7b5c098c33a88e19ac6914b3f7f9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 314
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 63, 64, 74, 75, 257, 258, 290, 291, 314]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 46896
+  known: 0.916
+  low_pages: [91, 95, 96, 111, 112, 115, 121, 135, 136, 160, 161, 172, 176, 189, 193, 194, 195, 285, 286]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 91: under 70% of its words known', 'page 95: under 70% of its words known', 'page 96:
+    under 70% of its words known', 'page 111: under 70% of its words known', 'page 112: under 70% of its
+    words known', 'page 115: under 70% of its words known', 'page 121: under 70% of its words known',
+  'page 135: under 70% of its words known', 'page 136: under 70% of its words known', 'page 160: under
+    70% of its words known', 'page 161: under 70% of its words known', 'page 172: under 70% of its words
+    known', 'page 176: under 70% of its words known', 'page 189: under 70% of its words known', 'page
+    193: under 70% of its words known', 'page 194: under 70% of its words known', 'page 195: under 70%
+    of its words known', 'page 285: under 70% of its words known', 'page 286: under 70% of its words known']

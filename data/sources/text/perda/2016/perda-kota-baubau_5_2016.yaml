@@ -1,0 +1,20 @@
+id: perda-kota-baubau_5_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-baubau_5_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/40051/Perda%20Kota%20Baubau%20No.5%20Tahun%202016.pdf
+sha256: f93e2450cd04a62ef6c7c42869d078bbfe750f0892e364e082542637c1072951
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 2001
+  known: 0.967
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

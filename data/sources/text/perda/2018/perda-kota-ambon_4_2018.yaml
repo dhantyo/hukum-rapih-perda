@@ -1,0 +1,26 @@
+id: perda-kota-ambon_4_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-ambon_4_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/88116/PERDA%20NOMOR%204%20TAHUN%202018_PERLINDUNGAN%20KELUARGA%20MISKIN.PDF
+sha256: d55c35794e79e5d3d793fc142cd8ce1fa6e068aab1237b4566a66f4c368aebc3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4202
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

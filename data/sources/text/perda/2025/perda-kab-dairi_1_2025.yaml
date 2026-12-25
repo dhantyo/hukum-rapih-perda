@@ -1,0 +1,24 @@
+id: perda-kab-dairi_1_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-dairi_1_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/385517/perda%20Dairi%20no%201%20tahun%202025.pdf
+sha256: be48094a8063cbaae26b31209fb4cb0fb59ab37a5c586aa71d6b28319fbc59d4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 335
+quality:
+  words: 67863
+  known: 0.968
+  low_pages: [45, 49, 54, 179, 182, 194, 203, 207, 210, 212]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 45: under 70% of its words known', 'page 49: under 70% of its words known', 'page 54:
+    under 70% of its words known', 'page 179: under 70% of its words known', 'page 182: under 70% of its
+    words known', 'page 194: under 70% of its words known', 'page 203: under 70% of its words known',
+  'page 207: under 70% of its words known', 'page 210: under 70% of its words known', 'page 212: under
+    70% of its words known']

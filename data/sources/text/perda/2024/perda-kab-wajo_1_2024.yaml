@@ -1,0 +1,29 @@
+id: perda-kab-wajo_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-wajo_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401773/PERDA%20NOMOR%201%20TAHUN%202024%20TENTANG%20PJ%20APBD%202023.pdf
+sha256: a43674a23c9182c1e5f70623c3d4b1dcb7ba44b284028d7e4b49ac3ccbfff2d3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 555
+ocr:
+  engine: indra
+  version: 1
+  pages: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 339, 340, 341, 342, 343, 344, 345, 346,
+    347, 348, 349, 350, 351, 527, 528, 529, 530, 531, 532, 533, 534, 535, 536, 537, 538, 539, 540, 541,
+    542, 543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553, 554, 555]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 116461
+  known: 0.991
+  low_pages: []
+  doubtful_pages: [543]
+  blank_pages: [348, 351, 552]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 348: a picture and no text', 'page 351: a picture and no text', 'page 552: a picture
+    and no text']

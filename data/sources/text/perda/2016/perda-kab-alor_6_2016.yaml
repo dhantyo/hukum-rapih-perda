@@ -1,0 +1,20 @@
+id: perda-kab-alor_6_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-alor_6_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/107474/Perda%20No%206%20tahun%202016%20tentang%20Pencabutan%20Perda%20tentang%20Irigasi.pdf
+sha256: c08c5514dd27d680c0031ca7c193a499f5ba9019c8153b3f27da931f0cf86881
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 2
+quality:
+  words: 310
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

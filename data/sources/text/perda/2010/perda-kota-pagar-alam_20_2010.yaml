@@ -1,0 +1,26 @@
+id: perda-kota-pagar-alam_20_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-pagar-alam_20_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/21311/Perda-Nomor-20-Tahun-2010.pdf
+sha256: 2b0b09e5c25f8a28611e0669e9cae41cce1b98b488f3dc8cf0c80a812a58868e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1853
+  known: 0.91
+  low_pages: []
+  doubtful_pages: [1, 2, 7, 8, 10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

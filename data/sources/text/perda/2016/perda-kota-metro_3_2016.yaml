@@ -1,0 +1,26 @@
+id: perda-kota-metro_3_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-metro_3_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/277215/Peraturan%20Daerah%20(PERDA)%20Kota%20Metro%20No%203%20Tahun%202016.pdf
+sha256: ffa5b81dba4ebe7e2e92a8d867aff26c1c66fb597446aba2d543746d7417d0fd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2209
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

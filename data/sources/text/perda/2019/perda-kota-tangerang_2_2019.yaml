@@ -1,0 +1,20 @@
+id: perda-kota-tangerang_2_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-tangerang_2_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/96330/Perda_No__2_Tahun_2019.pdf
+sha256: 4cd0cd35adee80d84c6a937fb09ed7f7916a9989a1c2c73ae4fdf80fc1f1d734
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 30
+quality:
+  words: 3885
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
