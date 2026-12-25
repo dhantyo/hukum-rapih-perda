@@ -1,0 +1,20 @@
+id: perda-kota-depok_18_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-depok_18_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/159538/PERDA%20KOTA%20DEPOK%20THN%202011%20NO%2018%20TTG%20RETRIBUSI%20PENGENDALIAN%20MENARA%20TELEKOMUNIKASI.pdf
+sha256: 42cf30de87cea34ae4f07eb2eaa183582f43f92288a6b2765e7b914b83435a85
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+quality:
+  words: 3727
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-pasuruan_20_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-pasuruan_20_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/11470/Peraturan%20Daerah%20Nomor%2020%20Tahun%202010%20tentang%20Pajak%20AirTanah.pdf
+sha256: b0d6908f46cc89e91a063850943e8d73b57ceec00e8a8cdf60c32e98be1c2222
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+quality:
+  words: 4003
+  known: 0.999
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kota-makassar_7_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kota-makassar_7_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382107/Kota%20Makassar%20-%20Perda%207%202024.pdf
+sha256: 7a0c2fb1ee11686be27b8b9aa38f5e516b9849c9fe76d22f2b1dac8420f2dae6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 295
+quality:
+  words: 57126
+  known: 0.905
+  low_pages: [30, 126, 127, 128, 129, 130, 131, 132, 133, 138, 139, 140, 141, 142, 143, 148]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 30: under 70% of its words known', 'page 126: under 70% of its words known', 'page 127:
+    under 70% of its words known', 'page 128: under 70% of its words known', 'page 129: under 70% of its
+    words known', 'page 130: under 70% of its words known', 'page 131: under 70% of its words known',
+  'page 132: under 70% of its words known', 'page 133: under 70% of its words known', 'page 138: under
+    70% of its words known', 'page 139: under 70% of its words known', 'page 140: under 70% of its words
+    known', 'page 141: under 70% of its words known', 'page 142: under 70% of its words known', 'page
+    143: under 70% of its words known', 'page 148: under 70% of its words known']

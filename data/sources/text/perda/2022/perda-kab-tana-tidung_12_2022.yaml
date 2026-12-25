@@ -1,0 +1,26 @@
+id: perda-kab-tana-tidung_12_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-tana-tidung_12_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/364292/Perda%20KTT%2012-2022.pdf
+sha256: ddb6db931ff0aa1834bda2fe3c0eb10ed71509592d5db453b3266a8656e045cf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2645
+  known: 0.963
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
