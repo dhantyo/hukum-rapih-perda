@@ -1,0 +1,26 @@
+id: perda-kab-lahat_1_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-lahat_1_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/229531/Perda-No.-01-Tahun-2016-tentang-Pertanggungjawaban-APBD-2015-1.pdf
+sha256: e89e801e5fe9fe5619e91853ba23afbb10d8ac1067a734252c6ae683614228db
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1551
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
