@@ -1,0 +1,29 @@
+id: perda-kab-kebumen_3_1975
+jenis: perda
+tahun: '1975'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1975/perda-kab-kebumen_3_1975.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/364620/Perda%20Kab%20Kebumen%20Tahun%201975%20No%203_ocr.pdf
+sha256: 40cb4132524c06c81ed86d6731f8f22d3b041e2d64d2254e917c0d262c976236
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3958
+  known: 0.678
+  low_pages: [2, 3, 4, 5, 6, 8, 9, 10]
+  doubtful_pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [68% of the words are known, 'page 2: under 70% of its words known', 'page 3: under 70% of its
+    words known', 'page 4: under 70% of its words known', 'page 5: under 70% of its words known', 'page
+    6: under 70% of its words known', 'page 8: under 70% of its words known', 'page 9: under 70% of its
+    words known', 'page 10: under 70% of its words known']

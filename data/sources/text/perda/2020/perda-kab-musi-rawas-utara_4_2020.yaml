@@ -1,0 +1,27 @@
+id: perda-kab-musi-rawas-utara_4_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-musi-rawas-utara_4_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/236102/Perda%20Muratara%20No%204%20Tahun%202020.pdf
+sha256: 9b349b85c069500a70573140684fb7d2421a30dc7ed460a3e0d910973cc78cb6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 27
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4653
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

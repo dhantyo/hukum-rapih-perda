@@ -1,0 +1,26 @@
+id: perda-kab-timor-tengah-selatan_6_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-timor-tengah-selatan_6_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/259190/Perda%20Timor%20Tengah%20Selatan%20No.%206%20Tahun%202016.pdf
+sha256: fabc658802457d9306b819ca62170f96262446f06edd403761da4ef6cba49292
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3904
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

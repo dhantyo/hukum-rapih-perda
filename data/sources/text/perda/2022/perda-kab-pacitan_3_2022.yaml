@@ -1,0 +1,26 @@
+id: perda-kab-pacitan_3_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-pacitan_3_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/314448/PERDA_NO_03_TAHUN_2022_SALINAN_PENCABUTAN_ATAS_PER.pdf
+sha256: 4c9329ef066fec2aa0248c182c373b0386abbcc0ea3f0b4c4fe0c03972991115
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 730
+  known: 0.959
+  low_pages: []
+  doubtful_pages: [3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-tanjung-jabung-timur_23_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-tanjung-jabung-timur_23_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/147603/Perbup%20No%2023%20Tahun%202020%20tentang%20Penetapan%20dana%20Alokasi%20Umum%20Tambahan%20Kelurahan.pdf
+sha256: 4ac143aaac7ef46cabd3130b40cc3b4f6c9460f4168cac645a35db6d08aea3e1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1212
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
