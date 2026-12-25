@@ -1,0 +1,31 @@
+id: perda-kab-pringsewu_01_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-pringsewu_01_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382285/PERDA%20NOMOR%201%20TAHUN%202018.pdf
+sha256: f12ebf87c4103d7dd5a3c6af5396dec0900b7cd6c16c7baa1826322769865af9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 43
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5328
+  known: 0.849
+  low_pages: [12, 16, 21, 22, 41, 42, 43]
+  doubtful_pages: [11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 26, 27, 28, 30, 31, 32, 34,
+    35, 37, 38, 39, 40, 41, 42, 43]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [85% of the words are known, 'page 12: under 70% of its words known', 'page 16: under 70% of
+    its words known', 'page 21: under 70% of its words known', 'page 22: under 70% of its words known',
+  'page 41: under 70% of its words known', 'page 42: under 70% of its words known', 'page 43: under 70%
+    of its words known']
