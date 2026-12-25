@@ -1,0 +1,20 @@
+id: perda-kab-maluku-barat-daya_4_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-maluku-barat-daya_4_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/211857/PERDA%20MBD%20NO.%204%20TAHUN%202022_PENATAAN%20DESA%20DAN%20DESA%20ADAT.pdf
+sha256: 4f8fd055e5c0544ca5af61efb0846aea8e1594c14a57981f201661e482f5a37d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+quality:
+  words: 4583
+  known: 0.874
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [87% of the words are known]
