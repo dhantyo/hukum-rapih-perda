@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-utara_5_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-prov-kalimantan-utara_5_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/345593/PERDA-5-2022%20-%20SALINAN.pdf
+sha256: 7970b5eab3f7a0012685e94fc84a9a7c4bd09ae5e2590863d4057415c99001be
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3778
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
