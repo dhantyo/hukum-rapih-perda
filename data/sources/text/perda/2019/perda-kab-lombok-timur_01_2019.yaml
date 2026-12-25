@@ -1,0 +1,26 @@
+id: perda-kab-lombok-timur_01_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-lombok-timur_01_2019.doc
+bpk_url: https://peraturan.bpk.go.id/Download/122255/PERDA%20No%201%20RPJMD%202018-2023%20FINAL.doc
+sha256: 828634511daea24cddf288e5dce0f2f585a05a7edb946eb4f3b48ccec2e8f199
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1366
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

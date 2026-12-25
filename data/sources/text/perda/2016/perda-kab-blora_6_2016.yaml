@@ -1,0 +1,20 @@
+id: perda-kab-blora_6_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-blora_6_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/202137/PERDA-6-2016-PERADES.pdf
+sha256: 61d98224681b5131a0f9624b2d29628a63433eee95abb14cc9c7e1fb2417b790
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+quality:
+  words: 3590
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-probolinggo_2_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-probolinggo_2_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/13948/PERDA%202014%20-%2002%20Pencabutan%20Perda%20Nomor%203%20Tahun%202009%20Tentang%20Organisasi%20Dan%20Tata%20Kerja%20Badan%20Narkotika%20Kota%20Probolinggo.pdf
+sha256: 3ace1e7acb8e2e3a2fc0a1562169a234031624060c5e86c3c681144cda3e6e44
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+quality:
+  words: 533
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-banyuasin_5_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-banyuasin_5_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/260992/Perda-No.5-Thn-2011-ttg-Pedoman-Pengelolaan-Barang-Milik-Dikuasai-Pemerintah-Kabupaten-Banyuasin-hal-1-20.pdf
+sha256: d498252b86c5a0ee61e5c16d6b466ca0278f9d5efbe058582f201c67f13a9ef3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4422
+  known: 0.933
+  low_pages: []
+  doubtful_pages: [10, 12, 13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

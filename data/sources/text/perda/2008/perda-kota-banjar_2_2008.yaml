@@ -1,0 +1,20 @@
+id: perda-kota-banjar_2_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kota-banjar_2_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/368307/perda%202%202008.pdf
+sha256: b0790c6fcc0dfdf0d9ca59ce027981e79d5916d596740f554c6d3feb2676a6ec
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+quality:
+  words: 1637
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

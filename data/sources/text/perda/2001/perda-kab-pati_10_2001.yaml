@@ -1,0 +1,26 @@
+id: perda-kab-pati_10_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-pati_10_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/278560/PERDA%20NO%2010%20TH%202001%20KEDUDUKAN_KEUANGAN_KEPALA_DESA_DAN_PERANGKAT_DESA.pdf
+sha256: 45d3e1bd3301127e058f05d258df964b60aa3fc2aa6efec2ea30f1cbbee72b5e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 970
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

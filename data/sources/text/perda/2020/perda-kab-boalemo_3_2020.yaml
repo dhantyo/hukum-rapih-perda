@@ -1,0 +1,26 @@
+id: perda-kab-boalemo_3_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-boalemo_3_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/143832/Perda%20No%203%20th%202020%20ttg%20Prubahan%20APBD%20TA%202020.pdf
+sha256: 16c4c98af0ddc25fefca26108c4fa85cc5765b3cb9be58a828ebe27791e435b8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2274
+  known: 0.987
+  low_pages: []
+  doubtful_pages: [13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

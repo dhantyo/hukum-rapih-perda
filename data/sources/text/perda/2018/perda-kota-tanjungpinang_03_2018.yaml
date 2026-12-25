@@ -1,0 +1,20 @@
+id: perda-kota-tanjungpinang_03_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-tanjungpinang_03_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/164723/3-3-2018-Peraturan(166).pdf
+sha256: 51ce0b8bbced08bdc331c142d81af7fca517f6f6a6fd5db0494c4291f86293ee
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 100
+quality:
+  words: 30265
+  known: 0.962
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

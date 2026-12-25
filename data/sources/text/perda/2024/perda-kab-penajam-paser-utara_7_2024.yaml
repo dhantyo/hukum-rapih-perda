@@ -1,0 +1,26 @@
+id: perda-kab-penajam-paser-utara_7_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-penajam-paser-utara_7_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/353924/Perda%20PPU%2007-2024%20ttg%20Pedoman%20Zona%20Nilai%20Tanah.pdf
+sha256: 1ebdf97dc87ec2fe9dc16ca081aa4563b0dac8828349f51a7030e52bdb956a52
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1752
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
