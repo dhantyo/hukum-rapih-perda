@@ -1,0 +1,26 @@
+id: perda-kab-kolaka-utara_6_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-kolaka-utara_6_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/362474/Perda%20Kolut%20No.%206%20Tahun%202017%20(Lengkap).pdf
+sha256: 25be301f278205366630084f20ad1aef55842c9fffa1c728d7a9393e4b497300
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 518
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 71747
+  known: 0.962
+  low_pages: []
+  doubtful_pages: [14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
