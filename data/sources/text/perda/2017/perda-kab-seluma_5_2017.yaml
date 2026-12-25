@@ -1,0 +1,26 @@
+id: perda-kab-seluma_5_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-seluma_5_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/268955/PERDA%20NO%205.pdf
+sha256: f3912a13cba1d97cad274711301996c7e392ee1f4fd5162995af3793816469e5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3602
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

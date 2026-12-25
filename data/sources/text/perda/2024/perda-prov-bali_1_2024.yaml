@@ -1,0 +1,22 @@
+id: perda-prov-bali_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-prov-bali_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/335127/2024pd0051001_compressed.pdf
+sha256: dcb1c3943bdb30d94fdcc85cda3d6eb0004ed879e836b2fae68a628260c0b1b7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 370
+quality:
+  words: 91773
+  known: 0.868
+  low_pages: [58, 64, 80, 82, 108, 334]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [87% of the words are known, 'page 58: under 70% of its words known', 'page 64: under 70% of
+    its words known', 'page 80: under 70% of its words known', 'page 82: under 70% of its words known',
+  'page 108: under 70% of its words known', 'page 334: under 70% of its words known']

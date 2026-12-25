@@ -1,0 +1,26 @@
+id: perda-kota-gorontalo_2_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-gorontalo_2_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/57239/Perda%20Kota%20Gorontalo%20No%202%20th%202015%20ttg%20Organisasi%20%26%20Tata%20Kerja%20Lembaga%20Teknis%20Daerah_Perubahan.pdf
+sha256: 98c3ffcc98e8090848ad863f239b49698188f3ea47a364c1dc24b165adf18be8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1038
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

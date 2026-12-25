@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_5_1980
+jenis: perda
+tahun: '1980'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1980/perda-kab-bantaeng_5_1980.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401322/PERDA%20NO%205%20TH%201980%20TTG%20MERUBAH%20UNTUK%20PERTAMA%20KALINYA%20PERDA%20NO%207%20TH%201976%20MENGENAI%20PAJAK%20IZIN%20PENJUALAN%20MINUMAN%20KERAS.pdf
+sha256: 5ffc07c05579a014e6c048cecdc7b707f51a80798515b6a0878b02751960f3cc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 375
+  known: 0.88
+  low_pages: []
+  doubtful_pages: [3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known]

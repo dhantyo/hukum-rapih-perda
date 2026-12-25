@@ -1,0 +1,20 @@
+id: perda-kota-probolinggo_3_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-probolinggo_3_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/13954/PERDA%202014%20-%2003%20Penyelenggaraan%20Dan%20Pengelolaan%20Perpustakaan.pdf
+sha256: 1a3ddb14e39684790deff8853a793af449eda28737e1290bd024ae06cbb591e3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+quality:
+  words: 3740
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

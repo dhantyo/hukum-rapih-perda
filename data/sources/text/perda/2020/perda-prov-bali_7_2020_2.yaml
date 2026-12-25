@@ -1,0 +1,25 @@
+id: perda-prov-bali_7_2020_2
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-bali_7_2020_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/140249/Lampiran%20I%20Perda%20No.%207%20Tahun%202020.pdf
+sha256: 82062661b20d342e58f8d551a2755bbf2b5aa5e2acfec17bdf7b8445945e4180
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 668
+quality:
+  words: 58089
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [80, 116, 150, 161, 168, 201, 207, 213, 246, 252, 270, 300, 310, 318, 382]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 80: a picture and no text', 'page 116: a picture and no text', 'page 150: a picture and
+    no text', 'page 161: a picture and no text', 'page 168: a picture and no text', 'page 201: a picture
+    and no text', 'page 207: a picture and no text', 'page 213: a picture and no text', 'page 246: a picture
+    and no text', 'page 252: a picture and no text', 'page 270: a picture and no text', 'page 300: a picture
+    and no text', 'page 310: a picture and no text', 'page 318: a picture and no text', 'page 382: a picture
+    and no text']

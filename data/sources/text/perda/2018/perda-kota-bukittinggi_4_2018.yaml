@@ -1,0 +1,20 @@
+id: perda-kota-bukittinggi_4_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-bukittinggi_4_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/91724/PERDA%204%20Tahun%202018%20Tentang%20Tata%20Cara%20Program%20Pembentukan%20Perda.pdf
+sha256: 772276030c3ec25310d5aeafc35c09986750a33131ee2b03efb6aaba125b848b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+quality:
+  words: 3041
+  known: 0.95
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
