@@ -1,0 +1,26 @@
+id: perda-kab-melawi_4_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-melawi_4_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/245168/Perda%20No%204%20Tahun%202014%20tentang%20Retribusi%20Pelayanan%20Kesehatan%20Pada%20Laboratarium%20Kesehatan%20Daerah%20Kab.%20Melawi.pdf
+sha256: 5625ec1483629541b97f3a18bcb6fd1aa06397ed3e71b284166aa7c25baa6ca1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3798
+  known: 0.961
+  low_pages: []
+  doubtful_pages: [15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

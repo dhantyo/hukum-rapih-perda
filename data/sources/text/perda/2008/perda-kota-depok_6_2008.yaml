@@ -1,0 +1,20 @@
+id: perda-kota-depok_6_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kota-depok_6_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/416476/perda%20Depok%20no.6%202008.pdf
+sha256: 8875590fd0a4713e4fd0e77bf3f2ceb0d2821c6808c6c0b7c8cc8e3a04a4002b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+quality:
+  words: 2993
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

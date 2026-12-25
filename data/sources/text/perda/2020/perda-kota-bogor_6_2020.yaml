@@ -1,0 +1,20 @@
+id: perda-kota-bogor_6_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-bogor_6_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/167597/20210223130905.pdf
+sha256: 0dbcf323d3ffee7d8a19e00a9fe0acfb7085c2f20a7ac6db8a3dcea18e6d970f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 37
+quality:
+  words: 4475
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

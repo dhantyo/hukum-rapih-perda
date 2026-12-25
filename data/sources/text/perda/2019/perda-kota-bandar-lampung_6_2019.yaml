@@ -1,0 +1,20 @@
+id: perda-kota-bandar-lampung_6_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-bandar-lampung_6_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/378865/Peraturan%20Daerah%20Kota%20Bandar%20Lampung%20Nomor%2006%20Tahun%202019%20Tentang%20Penyelenggaraan%20Pendidikan.pdf
+sha256: 309ab04b721a7d113ef11c8f6107af62aacabe8f0ceecf11d63dac7a2c914069
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 56
+quality:
+  words: 9955
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

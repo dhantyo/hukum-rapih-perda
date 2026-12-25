@@ -1,0 +1,20 @@
+id: perda-kab-blora_20_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-blora_20_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/199201/PERDA-20-2019-BPH.pdf
+sha256: ed65a9a54961b52411861e8d2ba4388cd54eb76c67fcf7dcf5d22f6e8979a199
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 33
+quality:
+  words: 5321
+  known: 0.967
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

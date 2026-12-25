@@ -1,0 +1,27 @@
+id: perda-kab-kolaka-utara_6_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-kolaka-utara_6_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/364246/PERDA%20NO%206%20TAHUN%202021.pdf
+sha256: cf665e90b556ce2079e0851506eac41da402b7909a63858f97d22d2ed8602c90
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 44
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 7794
+  known: 0.967
+  low_pages: []
+  doubtful_pages: [7, 34]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

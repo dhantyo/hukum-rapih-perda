@@ -1,0 +1,26 @@
+id: perda-kota-bitung_8_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-bitung_8_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/285512/Perda%20No.%208%20Tahun%202014.pdf
+sha256: 529c954dff0856228fe2ca2b14e5536e9f46b133e09eee8a3aecd548be21fd41
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1507
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
