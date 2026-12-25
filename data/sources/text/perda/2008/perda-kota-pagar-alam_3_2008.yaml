@@ -1,0 +1,20 @@
+id: perda-kota-pagar-alam_3_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kota-pagar-alam_3_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/21567/Perda-3_20083.pdf
+sha256: 6a9fc688ea651698245916a24f0b4c7899aa152dbb8a45a91949f2d5dd6d9270
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 25
+quality:
+  words: 4419
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
