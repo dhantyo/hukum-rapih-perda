@@ -1,0 +1,26 @@
+id: perda-kab-pekalongan_6_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-pekalongan_6_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/274654/Perda%20Kab%20Pekalongan%20No%206%20Tahun%202022.pdf
+sha256: 7fe021a64bc71cb6efc4a89afa7a1b609b629dcde959a0427c4b272b51427c36
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 797
+ocr:
+  engine: indra
+  version: 1
+  pages: [16, 23, 35, 387, 512, 518, 529, 547, 769, 789, 791, 792, 793, 794, 795, 796, 797]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 105382
+  known: 0.993
+  low_pages: []
+  doubtful_pages: [16, 23, 529, 791]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

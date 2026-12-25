@@ -1,0 +1,29 @@
+id: perda-kab-hulu-sungai-selatan_2_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-hulu-sungai-selatan_2_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12972/Perda%20No.%202%20Tahun%202014%20tentang%20PERUBAHAN%20PERDA%20NO.%2012%20TH%202011%20ttg%20RETRIBUSI%20%20JASA%20USAHA.pdf
+sha256: cdd7cfab96ae7128eb0d95fb7b0107cb4114af24f34d4a380f264bd0d96e4d13
+bpk_sha256: f5f6d121c4456fa3d5e7a4655c1fbc9a23271da8124cf29693d779881e20171f
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 37
+ocr:
+  engine: indra
+  version: 1
+  pages: [19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5934
+  known: 0.914
+  low_pages: [8, 24, 31]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 8: under 70% of its words known', 'page 24: under 70% of its words known', 'page 31:
+    under 70% of its words known']

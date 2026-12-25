@@ -1,0 +1,26 @@
+id: perda-kab-lombok-barat_6_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-lombok-barat_6_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/288858/PERDA%20Lombok%20Barat%20No.%206%20Tahun%202020.pdf
+sha256: 2307e3b35776a9f9e7c04b23d856e67b8bc542e250e9ea1fbe1411b9e4edbd72
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2309
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

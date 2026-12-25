@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-tenggara_3_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-sulawesi-tenggara_3_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/138449/PERDA%203%202020%20PENYELENGGARAAN%20KETENTRAMAN,KETERTIBAN%20UMUM%20DAN%20PERLINDUNGAN%20MASYARAKAT.pdf
+sha256: 928060322a9bad2e2bfe84ea977e82ecdd2bb50c2d5bea9369788e9105d06a92
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1863
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

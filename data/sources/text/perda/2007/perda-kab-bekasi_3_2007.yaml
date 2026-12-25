@@ -1,0 +1,20 @@
+id: perda-kab-bekasi_3_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-bekasi_3_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/341629/PERDA%20nomor%203%20Tahun%202007%20ttg%20Perubahan%20Kedua%20ttg%20Protokoler.PDF
+sha256: 39c4a59c6df02e5a067378a69260eba13bb9db6c7a0d4d6bf2858d703aad1d17
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+quality:
+  words: 1673
+  known: 0.963
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

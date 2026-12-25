@@ -1,0 +1,26 @@
+id: perda-prov-sumatera-utara_9_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-sumatera-utara_9_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/127067/PERDA_NOMOR_9_TAHUN_2018.pdf
+sha256: 07a4e389a5ded27537a800232b59ccb69b7afcb8cfe1a05dfd6842f405959b79
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 61
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 53]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 9810
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

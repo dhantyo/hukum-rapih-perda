@@ -1,0 +1,26 @@
+id: perda-kab-magelang_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-magelang_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/181349/2003619856-perda-1--2021-pelaksanaan-penghormatan-pelindungan-dan-pemenuhan-hak-penyandang-disabilitas.pdf
+sha256: 5dfdbdab88e221cdabb61a21d131e7c46ccf6ef4885358774669b512ff39a322
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 49
+ocr:
+  engine: indra
+  version: 1
+  pages: [37]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 11115
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

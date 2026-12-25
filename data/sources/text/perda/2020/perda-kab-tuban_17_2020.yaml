@@ -1,0 +1,33 @@
+id: perda-kab-tuban_17_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-tuban_17_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/199197/17%202020%20RTRW.pdf
+sha256: 6225e114207933565b90fb087183a50215a55fac71c7d8a69d8f64851b6a8124
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 197
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 105, 106, 127, 128, 134, 137, 138, 139, 151, 152, 197]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 40959
+  known: 0.946
+  low_pages: [25, 26, 27, 28, 29, 30, 31, 32, 33, 130, 131, 132, 133, 134, 136, 137]
+  doubtful_pages: [134, 137]
+  blank_pages: [138, 139]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 25: under 70% of its words known', 'page 26: under 70% of its words known', 'page 27:
+    under 70% of its words known', 'page 28: under 70% of its words known', 'page 29: under 70% of its
+    words known', 'page 30: under 70% of its words known', 'page 31: under 70% of its words known', 'page
+    32: under 70% of its words known', 'page 33: under 70% of its words known', 'page 130: under 70% of
+    its words known', 'page 131: under 70% of its words known', 'page 132: under 70% of its words known',
+  'page 133: under 70% of its words known', 'page 134: under 70% of its words known', 'page 136: under
+    70% of its words known', 'page 137: under 70% of its words known', 'page 138: a picture and no text',
+  'page 139: a picture and no text']

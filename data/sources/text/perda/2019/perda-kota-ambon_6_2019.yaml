@@ -1,0 +1,27 @@
+id: perda-kota-ambon_6_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-ambon_6_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/131512/PERDA%20NOMOR%206%20TAHUN%202019.PDF
+sha256: b4130ea004a7a6d648927aa0445e2ed2b12db58a55093dc31ff49233448b957f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 28
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6562
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

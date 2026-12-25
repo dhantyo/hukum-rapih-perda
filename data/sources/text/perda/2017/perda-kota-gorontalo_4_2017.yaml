@@ -1,0 +1,26 @@
+id: perda-kota-gorontalo_4_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-gorontalo_4_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/57297/Perda%20Kota%20Gorontalo%20No%204%20th%202017%20ttg%20Retribusi%20Penggantian%20Biaya%20Cetak%20KTP%20%26%20AKTA%20Cipil_Pencabutan.pdf
+sha256: 0e9e6d04062bbca6d7f008bc6d80cd2135661117d069c6a64407fde860703ebc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 536
+  known: 0.989
+  low_pages: []
+  doubtful_pages: [3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

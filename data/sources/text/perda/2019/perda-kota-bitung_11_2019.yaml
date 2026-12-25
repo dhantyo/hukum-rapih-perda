@@ -1,0 +1,20 @@
+id: perda-kota-bitung_11_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-bitung_11_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/154167/Perda%20no.%2011.pdf
+sha256: f1175d4aa7ac7b7b1ff2e0e0b4406b36c7c4454020f50a900e4532f4c1e6be9c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 23
+quality:
+  words: 4098
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

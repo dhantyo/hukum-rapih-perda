@@ -1,0 +1,26 @@
+id: perda-kab-klaten_30_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-klaten_30_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/264982/Perda-Kabupaten-KlatenNo-30-Tahun-2018-.pdf
+sha256: c07a64a6fc5fc13586e8a0a3838b3f516cb7752592d7a1b83a58fe79ba8002e7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 25
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 8, 9, 25]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4360
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

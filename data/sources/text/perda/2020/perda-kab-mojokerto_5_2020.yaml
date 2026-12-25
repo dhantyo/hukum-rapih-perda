@@ -1,0 +1,26 @@
+id: perda-kab-mojokerto_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-mojokerto_5_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/227413/Perda%20No%205%202020%20ttg%20Pertanggungjawaban%20pelaksanaan%20anggaran%20pendapatan%20dan%20belanja%20daerah%20TA%202019.pdf
+sha256: eaef349918fa973153897561a56a16ebdbb1a25e7f0bbc6e8051230ed1ef67d7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1859
+  known: 0.977
+  low_pages: []
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

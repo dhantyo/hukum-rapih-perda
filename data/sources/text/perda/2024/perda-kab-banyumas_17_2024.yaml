@@ -1,0 +1,20 @@
+id: perda-kab-banyumas_17_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-banyumas_17_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/417285/Perda%20Banyumas%20Tahun%202024%20No%2017.pdf
+sha256: fe4ae151b9c37da45d5a84d38f802ecf3ef967fe874ee7cde45dd3b0f0d2229e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 2277
+quality:
+  words: 484880
+  known: 0.974
+  low_pages: [15, 16]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 15: under 70% of its words known', 'page 16: under 70% of its words known']
