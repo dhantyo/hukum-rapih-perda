@@ -1,0 +1,26 @@
+id: perda-kab-gowa_5_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-gowa_5_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/243899/perda-gowa-tahun-2009-nomor-5.pdf
+sha256: 42af6b045adbe2750388a98e4eb8fdd49b061264115ec81b063fc37c5f9196ef
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1902
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
