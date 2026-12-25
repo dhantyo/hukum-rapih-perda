@@ -1,0 +1,26 @@
+id: perda-kab-dompu_02_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-dompu_02_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/115226/PERDA%20NO%2002%20TAHUN%202018.pdf
+sha256: 4a9588f4f14db94f798590590c2767b580c2181cad5c4e67508eeff506b41a26
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1550
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

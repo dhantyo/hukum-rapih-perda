@@ -1,0 +1,26 @@
+id: perda-kab-mojokerto_3_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-mojokerto_3_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/235367/Perda%20No%203%202018%20ttg%20Perubahan%20atas%20peraturan%20daerah%20No%201%20thn%202015%20ttg%20Kepala%20Desa.pdf
+sha256: e8c4325212c63ca3b9366fb13144b72b96896d3fb069b03689f1a74a2da7bc4b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3361
+  known: 0.987
+  low_pages: []
+  doubtful_pages: [17]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

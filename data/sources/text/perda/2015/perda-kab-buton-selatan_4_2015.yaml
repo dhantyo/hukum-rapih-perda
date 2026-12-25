@@ -1,0 +1,26 @@
+id: perda-kab-buton-selatan_4_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-buton-selatan_4_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/140683/Perda%20No.%204%20Tahun%202015%20ttg%20Og.%20dan%20Tata%20Kerja%20LTD.pdf
+sha256: 57dccb6646436b1028c296418fc8a87d620ba64c810305fc2075cdbc6e155196
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 28
+ocr:
+  engine: indra
+  version: 1
+  pages: [18, 28]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3967
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

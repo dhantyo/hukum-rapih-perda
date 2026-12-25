@@ -1,0 +1,27 @@
+id: perda-kab-tanjung-jabung-timur_3_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-tanjung-jabung-timur_3_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/334806/PERDA%20%20NOMOR%203%20TAHUN%202023%20TENTANG%20PENYELENGGARAAN%20PERIZINAN%20BERUSAHA%20DI%20DAERAH.pdf
+sha256: c4d3f67c14d98d9da0d2113d34e2d93ca3f9bb92c9d58016b385c3a623ec0f02
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 28
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4652
+  known: 0.988
+  low_pages: []
+  doubtful_pages: [24]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

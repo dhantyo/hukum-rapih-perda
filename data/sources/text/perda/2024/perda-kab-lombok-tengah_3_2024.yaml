@@ -1,0 +1,27 @@
+id: perda-kab-lombok-tengah_3_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-lombok-tengah_3_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/370605/Perda%20Lombok%20Tengah%20Nomor%203%20Tahun%202024.pdf
+sha256: 028990d2dc657e398c31811e023cbd4358c9266bb46866a1cbbb70cc1ffd9504
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 34
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5410
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

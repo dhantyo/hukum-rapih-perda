@@ -1,0 +1,26 @@
+id: perda-kab-situbondo_15_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-situbondo_15_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/232368/PERDA_15_2013.pdf
+sha256: 393b09bde247fdd222e04941b494cf74d1a83fc0a918f9fc2481fe1c74437c24
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2609
+  known: 0.96
+  low_pages: []
+  doubtful_pages: [6, 7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-tapanuli-selatan_7_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-tapanuli-selatan_7_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/245714/Perbup%207_2014_Penyertaan%20Modal%20Pemerintah%20Daerah%20Kepada%20PT.Bank%20Sumut%20PT.Tapanuli%20Selatan%20Membangun%20dan%20PDAM%20Tambusai_ok.pdf
+sha256: ca2a477249e4736e166a13fc5e931035a84ca19c15d12e1b3b279aeb2f3445c1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1747
+  known: 0.969
+  low_pages: []
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
