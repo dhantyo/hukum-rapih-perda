@@ -1,0 +1,26 @@
+id: perda-prov-daerah-khusus-ibukota-jakarta_12_1986
+jenis: perda
+tahun: '1986'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1986/perda-prov-daerah-khusus-ibukota-jakarta_12_1986.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/409578/1986PERDA003112-OCR.pdf
+sha256: 77292f35fd304127b4295ad8bdbe939755aa90ea183b92026410f7a8c883fc4f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2466
+  known: 0.967
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

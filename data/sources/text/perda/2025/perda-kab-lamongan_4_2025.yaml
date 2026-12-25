@@ -1,0 +1,26 @@
+id: perda-kab-lamongan_4_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-lamongan_4_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/414575/Perda%20Lamongan%20No%204%20Tahun%202025.pdf
+sha256: 65b00803c0db9613999d94fe4acb17603c73e65732216d97f32034244b3ae3ff
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1394
+  known: 0.959
+  low_pages: []
+  doubtful_pages: [6, 7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-prov-jambi_13_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-prov-jambi_13_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/23304/Perda-No-13-th-2010-Retribusi-Terminal.pdf
+sha256: 3b94f19e385408bae6b80b5690164b9e86a61c54408cbee6ac5544039817b00b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+quality:
+  words: 2720
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

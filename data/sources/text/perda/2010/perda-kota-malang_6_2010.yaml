@@ -1,0 +1,20 @@
+id: perda-kota-malang_6_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-malang_6_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/39464/PERDA%20NOMOR%206%20TAHUN%202010%20TENTANG%20RPJMD.pdf
+sha256: 14a1b5defbd2bc25ac6c987d1d9dec2ccc570d268f06db133c5e01fac72356c2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+quality:
+  words: 1182
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

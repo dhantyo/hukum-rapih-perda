@@ -1,0 +1,26 @@
+id: perda-kab-kotawaringin-barat_2_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-kotawaringin-barat_2_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/238993/kobar-perda-2017-02.pdf
+sha256: 9dc5e8c3beff6d7b80ca11c91290bb17cfd325429460295f74ac414fbb351cae
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1636
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

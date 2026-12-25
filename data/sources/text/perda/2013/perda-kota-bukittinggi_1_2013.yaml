@@ -1,0 +1,20 @@
+id: perda-kota-bukittinggi_1_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kota-bukittinggi_1_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/421726/PERDA%20%2001%20Tahun%202013.pdf
+sha256: c2315aab554c94a79cba793afd42476ca276581e800053f7ade70cba61c99294
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+quality:
+  words: 3014
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
