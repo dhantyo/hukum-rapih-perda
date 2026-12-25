@@ -1,0 +1,26 @@
+id: perda-kab-paser_8_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-paser_8_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/391078/Perda%20Paser%2008-2024.pdf
+sha256: 2904fde9da66f97dadbcc4b74a152db6a569afca77e5c746fefd220c7aabd3f1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4652
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

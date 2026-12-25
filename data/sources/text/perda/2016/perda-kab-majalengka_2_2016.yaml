@@ -1,0 +1,26 @@
+id: perda-kab-majalengka_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-majalengka_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/197447/No%202%20Thn%202016%20ttg%20Perubahan%20Atas%20Peraturan%20Daerah%20Kab.%20Majalengka%20No%2012%20Thn%202010%20ttg%20Retribusi%20Penyediaan%20dan%20atau%20Penyed~1.pdf
+sha256: 450ec2e20b38f90c2a0b3e0153b4e919f86e5b54ecbf6c37eab775d08f5d93af
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1414
+  known: 0.968
+  low_pages: []
+  doubtful_pages: [5, 8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-enrekang_5_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-enrekang_5_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/402149/PERDA%20NO%205%20TAHUN%202024.pdf
+sha256: 62fef7c41256c7903b059ab9e65d8629d1f10c9d13143b85818e1358a3d56e01
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 31
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 27]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5097
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
