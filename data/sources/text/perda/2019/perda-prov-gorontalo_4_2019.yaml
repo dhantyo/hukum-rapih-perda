@@ -1,0 +1,27 @@
+id: perda-prov-gorontalo_4_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-prov-gorontalo_4_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/229676/PERDA%20Gorontalo%20No%204%20th%202019%20ttg%20Fasilitasi%20Pencegahan%20%26%20Penanggulangan%20Terhadap%20Penyalahgunaan%26Peredaran%20Gelap%20Narkoba-ocr.pdf
+sha256: 7062d33d08e9a61053cba1019fd637c064cf643d798b131530dc35a9f4dcea2f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 30
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5656
+  known: 0.995
+  low_pages: []
+  doubtful_pages: [26]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

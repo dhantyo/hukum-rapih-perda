@@ -1,0 +1,20 @@
+id: perda-prov-sulawesi-barat_05_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-prov-sulawesi-barat_05_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/66938/PERDA%20NO%205%20THN%202012.pdf
+sha256: 76cce1da910494d73264e12037f51905bcd86e82ca081b501574b086efed442e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+quality:
+  words: 60
+  known: 1.0
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

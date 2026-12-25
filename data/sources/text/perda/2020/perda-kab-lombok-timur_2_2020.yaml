@@ -1,0 +1,28 @@
+id: perda-kab-lombok-timur_2_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-lombok-timur_2_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/180672/PENGARUSTAMAAN%20GENDER.pdf
+sha256: ed12ca90b7d858b30aaa806a3fff9103ab47b0450e09715ef37bf0891cf2af2b
+bpk_sha256: 94d4eedcc5e1aecaf8aea1e236d838fde4819e908c88471ce54929a73b6fa2d3
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2478
+  known: 0.986
+  low_pages: []
+  doubtful_pages: [12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

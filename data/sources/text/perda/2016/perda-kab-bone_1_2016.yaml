@@ -1,0 +1,20 @@
+id: perda-kab-bone_1_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-bone_1_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401620/PERDA%20NO.%201%20TAHUN%202016%20TENTANG%20PENERTIBAN%20HEWAN.pdf
+sha256: 5369f157e48d8e66b644c207575df4b362203f890c9ddc93a969de58848d8a4f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+quality:
+  words: 2519
+  known: 0.975
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-kendal_13_2013_11
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-kendal_13_2013_11.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/287482/10_BRANGSONG.pdf
+sha256: 110c266aabeae692d35b3ce2e0e475d021aa992d6dd7139aec6528be144aad6c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 153
+  known: 0.876
+  low_pages: []
+  doubtful_pages: [1]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known]

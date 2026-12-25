@@ -1,0 +1,27 @@
+id: perda-kab-magelang_8_1986
+jenis: perda
+tahun: '1986'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1986/perda-kab-magelang_8_1986.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/415859/Perda%208%20Th%201986.pdf
+sha256: e52d177f3e77d8476963deb99f039f9877a8d0b8c2b95d6c84f4c4edca9b8cf5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 827
+  known: 0.648
+  low_pages: [1, 2, 3, 6]
+  doubtful_pages: [1, 2, 3, 4, 6]
+  blank_pages: []
+  maps: [5]
+  languages: {}
+verdict: bad
+problems: [65% of the words are known, 'page 1: under 70% of its words known', 'page 2: under 70% of its
+    words known', 'page 3: under 70% of its words known', 'page 6: under 70% of its words known']

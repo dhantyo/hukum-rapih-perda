@@ -1,0 +1,20 @@
+id: perda-kota-banjar_1_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-banjar_1_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/52739/LEMDA%20NOMOR%201%20TAHUN%202014%20TTG%20Penyelenggaraan%20Lalu%20Lintas%20dan%20Angkutan%20Jalan.pdf
+sha256: 4ad8e3c1a7aebe802fe2430c0e28f020c856bfa101840e08860cddef26eb8226
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 73
+quality:
+  words: 14300
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

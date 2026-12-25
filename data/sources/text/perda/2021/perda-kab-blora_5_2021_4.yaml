@@ -1,0 +1,26 @@
+id: perda-kab-blora_5_2021_4
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-blora_5_2021_4.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/192604/LAMPIRAN3-PERDA-RTRW.pdf
+sha256: 95b3308860c5c8c776d8cbf6b02a59e95ac3b87f941479b0b6f74e29497f64aa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 321
+  known: 0.913
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

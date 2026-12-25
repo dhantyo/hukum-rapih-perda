@@ -1,0 +1,26 @@
+id: perda-kab-kampar_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-kampar_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/228442/Perda%20No.1%20Tahun%202020%20(1).pdf
+sha256: 1eeed7544ddb940436fbb345e1dcc81e3bba0c0a553ce39da1523de951f2cc3e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 770
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

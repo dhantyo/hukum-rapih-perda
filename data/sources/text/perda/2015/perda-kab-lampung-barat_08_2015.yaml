@@ -1,0 +1,20 @@
+id: perda-kab-lampung-barat_08_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-lampung-barat_08_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/90664/Perda%20Nomor%2008%20Tahun%202015.pdf
+sha256: c38a85b12688b78bdc59bddf85c719b8aaeef9fb0892b86787672843cf831cee
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+quality:
+  words: 719
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
