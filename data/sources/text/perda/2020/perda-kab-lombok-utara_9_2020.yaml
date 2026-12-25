@@ -1,0 +1,26 @@
+id: perda-kab-lombok-utara_9_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-lombok-utara_9_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/130785/PERDA%20NOMOR%209%20TAHUN%202020%20TENTANG%20PEMBENTUKAN%20DESA%20SEGARA%20KATON%20KECAMATAN%20GANGGA%20KABUPATEN%20LOMBOK%20UTARA.pdf
+sha256: 3cc36c936c3c38d9d9711d98ccfeaa23da71c4b400dd8af0648e748ca07a28fa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2111
+  known: 0.964
+  low_pages: []
+  doubtful_pages: [8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
