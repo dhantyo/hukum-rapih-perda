@@ -1,0 +1,25 @@
+id: perda-kab-pekalongan_10_1979
+jenis: perda
+tahun: '1979'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1979/perda-kab-pekalongan_10_1979.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/346487/1692936540-PERDA%2010%20TH.%201979.pdf
+sha256: 45646c4b3ccc827016980a30fe7b483eaacb37f9d87513620839fdab7c8ebc43
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 262
+  known: 0.897
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [90% of the words are known]

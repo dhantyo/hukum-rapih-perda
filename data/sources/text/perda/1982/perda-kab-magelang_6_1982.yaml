@@ -1,0 +1,25 @@
+id: perda-kab-magelang_6_1982
+jenis: perda
+tahun: '1982'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1982/perda-kab-magelang_6_1982.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/415816/Perda%206%20Th%201982.pdf
+sha256: f1e940be9f93b1e8e572620f5d3c45b04ee01bba840807d56bda2aa0b20c6048
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 734
+  known: 0.708
+  low_pages: [2]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [71% of the words are known, 'page 2: under 70% of its words known']

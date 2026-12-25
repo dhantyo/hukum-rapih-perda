@@ -1,0 +1,25 @@
+id: perda-prov-jawa-tengah_1_1989
+jenis: perda
+tahun: '1989'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1989/perda-prov-jawa-tengah_1_1989.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/360382/Perda%20Prov%20Jateng%20Tahun%201989%20No%201_ocr.pdf
+sha256: 9c94f96e326c107b0bf501b2d480b35ef839327b51df90fc1ab4e7df39e6df0d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1011
+  known: 0.883
+  low_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known, 'page 9: under 70% of its words known']

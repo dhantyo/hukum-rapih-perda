@@ -1,0 +1,25 @@
+id: perda-kab-pati_16_1999
+jenis: perda
+tahun: '1999'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1999/perda-kab-pati_16_1999.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/278216/PERDA%20NO%2016%20TH%201999%20RETRIBUSI%20PEMAKAMAN%20DAN%20PENGABUAN%20MAYAT.pdf
+sha256: ae985c0c0307866a2d1cb643b8ef4551ba8875b7838fc7b0db782f3be4e09c4d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1708
+  known: 0.993
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

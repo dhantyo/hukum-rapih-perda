@@ -1,0 +1,25 @@
+id: perda-prov-kalimantan-tengah_11_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-prov-kalimantan-tengah_11_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/239067/Perda%20nomor%2011%20tahun%202001.PDF
+sha256: b1c18302795279d903ada93c2b207d8eef2c45f6c51600872b5a2ecd76a0a99c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 400
+  known: 0.938
+  low_pages: []
+  blank_pages: [1]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1: a picture and no text']

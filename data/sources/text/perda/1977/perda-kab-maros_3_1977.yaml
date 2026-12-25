@@ -1,0 +1,25 @@
+id: perda-kab-maros_3_1977
+jenis: perda
+tahun: '1977'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1977/perda-kab-maros_3_1977.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/403087/Perda%20Nomor%203%20Tahun%201977.pdf
+sha256: b903f04a3d62afd9e8e94c2507e24712c26a52e3f44cec928e44b555e367cad2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 608
+  known: 0.836
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [84% of the words are known]
