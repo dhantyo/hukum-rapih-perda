@@ -1,0 +1,20 @@
+id: perda-kota-sawahlunto_1_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-sawahlunto_1_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/34094/Perda%20Sawahlunto%20No.%201%20Tahun%202015.pdf
+sha256: ca04dbf8234408d9da4096913dc03212aaf863a753b9fb9467a27787ea873d89
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 23
+quality:
+  words: 3932
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

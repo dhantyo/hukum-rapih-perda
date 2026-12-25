@@ -1,0 +1,26 @@
+id: perda-kab-bone_05_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-bone_05_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/277661/Peraturan%20Bupati%20No%205%20Tahun%202019.pdf
+sha256: 12bd2f29ea00ebbe7de3d1f353a58d57c9786748a6fc0618046c714f72f344ef
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2202
+  known: 0.958
+  low_pages: [10]
+  doubtful_pages: [9, 10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 10: under 70% of its words known']

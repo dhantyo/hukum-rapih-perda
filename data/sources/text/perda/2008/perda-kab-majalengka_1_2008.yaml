@@ -1,0 +1,20 @@
+id: perda-kab-majalengka_1_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-majalengka_1_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/225220/Peraturan%20Daerah%20Nomor%201%20Tahun%202008%20tentang%20ADD.pdf
+sha256: 4e1fb4bc1b36e559f6abfeab72035fcf6c50d08712a11da044f0adb279349fbb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+quality:
+  words: 2524
+  known: 0.978
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

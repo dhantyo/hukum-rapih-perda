@@ -1,0 +1,26 @@
+id: perda-kab-konawe_4_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-konawe_4_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/397001/PERDA%20NOMOR%204%20TAHUN%202025.pdf
+sha256: a77e8d24f2205e0fc39b5e996804cfb0497ccb0ebaa9180f7e3da55eaeac0019
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3013
+  known: 0.988
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

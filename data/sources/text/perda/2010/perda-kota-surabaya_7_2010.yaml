@@ -1,0 +1,22 @@
+id: perda-kota-surabaya_7_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-surabaya_7_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/17779/perda_172.pdf
+sha256: 6144f732ebeb62216c1526a553b4c789535328f08a69af357cb574167d6df63a
+bpk_sha256: 6cfa61b3bf89d578c3e9e7de9f7be7a6bd5abc104999687e90068bb9477a9383
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 30
+quality:
+  words: 5675
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

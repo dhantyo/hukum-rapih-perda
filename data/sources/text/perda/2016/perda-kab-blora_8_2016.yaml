@@ -1,0 +1,20 @@
+id: perda-kab-blora_8_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-blora_8_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/330685/Perda%20Kab.%20Blora%20Tahun%202016%20No%208_ocr.pdf
+sha256: 4b16db701a9b5746d3e3f79c6c073a255c780588c01c2eeb0516fcc4be9d815a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 30
+quality:
+  words: 5317
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

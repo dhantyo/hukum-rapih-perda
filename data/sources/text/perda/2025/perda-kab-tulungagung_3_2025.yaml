@@ -1,0 +1,26 @@
+id: perda-kab-tulungagung_3_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-tulungagung_3_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/402361/Peraturan_Daerah__Nomor_3_Tahun__2025_tentang_Rencana_Pembangunan_Jangka_Menengah_Daerah_Tahun_2025_2029.pdf
+sha256: 38c4e713ca7780de7f8b36e50266d526a120314d30227380977f7e318f7e684c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2236
+  known: 0.98
+  low_pages: []
+  doubtful_pages: [7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
