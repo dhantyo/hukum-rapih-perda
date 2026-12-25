@@ -1,0 +1,20 @@
+id: perda-kota-pasuruan_1_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-pasuruan_1_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/22927/Perda%20No%201%20Th%202016%20ttg%20Pengelolaan%20%26%20Penyelenggaraan%20Pendidikan.pdf
+sha256: 8c27a8273aacf4ff3dc47f29ae3cbe81c0c77c695cd566db797c6bc75a5f9d28
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 47
+quality:
+  words: 7072
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

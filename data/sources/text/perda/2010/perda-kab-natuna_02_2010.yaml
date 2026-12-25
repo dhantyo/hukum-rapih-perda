@@ -1,0 +1,26 @@
+id: perda-kab-natuna_02_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-natuna_02_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/244506/Perda%20Natuna%20Nomor%202%20Tahun%202010.pdf.pdf
+sha256: 868f4fbc153084731a4ea543a4d04b4040c7fccb00283c28a4db2b88238bb909
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1078
+  known: 0.987
+  low_pages: []
+  doubtful_pages: [7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

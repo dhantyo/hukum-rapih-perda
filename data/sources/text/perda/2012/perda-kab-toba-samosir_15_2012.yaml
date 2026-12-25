@@ -1,0 +1,26 @@
+id: perda-kab-toba-samosir_15_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-toba-samosir_15_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/243244/Perda%2015_2012_Retribusi%20Izin%20Trayek_ok.pdf
+sha256: 7bcd729b2b966ada4cbd69f7febccad12a9f2b70fbad4b3b8b99c69bdc45504f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4011
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

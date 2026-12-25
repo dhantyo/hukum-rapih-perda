@@ -1,0 +1,20 @@
+id: perda-kota-solok_01_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kota-solok_01_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/34539/Perda%20Nomor%201%20Tahun%202013.pdf
+sha256: d4a87d64fd2c31cd9f771cfe51c4a95b1500d9132b3bc2f357f60df832971355
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+quality:
+  words: 2250
+  known: 0.949
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

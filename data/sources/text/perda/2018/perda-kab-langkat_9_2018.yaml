@@ -1,0 +1,26 @@
+id: perda-kab-langkat_9_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-langkat_9_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/259847/Peraturan%20Daerah%20No.9%20Tahun%202018.pdf
+sha256: dd7c88f89d5729ac6242260748ed5af6383a3f0cf0f769b6a937139ff56c5d9f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2659
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

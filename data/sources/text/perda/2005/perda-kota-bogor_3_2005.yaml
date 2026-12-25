@@ -1,0 +1,20 @@
+id: perda-kota-bogor_3_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kota-bogor_3_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/212493/2005_03.pdf
+sha256: e3b294970dfeb21f5a59714347d8081ed7e5d94e430fc8286c854d774db7a740
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 42
+quality:
+  words: 5835
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

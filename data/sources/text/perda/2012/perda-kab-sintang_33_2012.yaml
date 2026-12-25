@@ -1,0 +1,27 @@
+id: perda-kab-sintang_33_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-sintang_33_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/279847/PERBUP-NO-33-TAHUN-2012-ocr.pdf
+sha256: a3e15fb2d59784ec0d69b87498c89e821be6bf11d8c8035cf361568d5e979aee
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 35
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5392
+  known: 0.955
+  low_pages: []
+  doubtful_pages: [35]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
