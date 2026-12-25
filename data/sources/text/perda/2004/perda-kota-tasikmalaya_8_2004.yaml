@@ -1,0 +1,19 @@
+id: perda-kota-tasikmalaya_8_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kota-tasikmalaya_8_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/215466/2004_8%20RENCANA%20TATA%20RUANG%20WILAYAH%20KOTA%20TASIKMALAYA.pdf
+sha256: e1c5cc9bf65d3c0a7eddf2974c37d7bd7f3814071fe3b28dd7de3b7f90fdb63c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+quality:
+  words: 4240
+  known: 0.985
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
