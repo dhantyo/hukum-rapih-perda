@@ -1,0 +1,26 @@
+id: perda-kab-semarang_7_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-semarang_7_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/354322/Perda%20Kab.%20Semarang%202017%20No%207_ocr.pdf
+sha256: 7121c34fb16eae21ece182043c6a5d14a43882e3e18bb6e6d8596caa0600fbb2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2001
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

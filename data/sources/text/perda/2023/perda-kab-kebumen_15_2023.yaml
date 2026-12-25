@@ -1,0 +1,26 @@
+id: perda-kab-kebumen_15_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-kebumen_15_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/335807/Perda%20Kbm%2015_2023.pdf
+sha256: 47b261151d00f43085438d6986702f6404071d5a87e47d3ab4fcef074eb0619c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 976
+ocr:
+  engine: indra
+  version: 1
+  pages: [10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 214717
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,21 @@
+id: perda-kab-tulang-bawang-barat_07_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-tulang-bawang-barat_07_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/90944/PERDA%20NMR%207%20THN%202017%20TTG%20URUSAN%20KEWENANGAN%20KAB%20TUBABA.pdf
+sha256: a84e187aea4ffc323422dc00f718c62a4111ad2d826f8ce6cf47be84a20012e4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 35
+quality:
+  words: 6474
+  known: 0.947
+  low_pages: [24, 25, 26]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 24: under 70% of its words known', 'page 25: under 70% of its words known', 'page 26:
+    under 70% of its words known']

@@ -1,0 +1,26 @@
+id: perda-kab-melawi_11_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-melawi_11_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/277896/PERDA%20NO%2011%20TAHUN%202017%20TTG%20PAJAK%20PENERANGAN%20JALAN%20ocr.pdf
+sha256: ea2dbe2c778a49bced8c65f4d368400e0764065b1f9de03c8d04210bfa733ea0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 484
+  known: 0.942
+  low_pages: []
+  doubtful_pages: [2]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

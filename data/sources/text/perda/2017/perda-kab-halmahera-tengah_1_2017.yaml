@@ -1,0 +1,26 @@
+id: perda-kab-halmahera-tengah_1_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-halmahera-tengah_1_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/114589/Perda%20Halteng%20No.%201%20Tahun%202017%20tentang%20Pertanggungjawaban%20Pelaksanaan%20Anggaran%20Pendapatan%20dan%20Belanja%20Daerah%20Tahun%20Anggaran%202016.pdf
+sha256: 6fae0171f5f66b3375c7820eedab03c732f31a94be74c645c83b9b87899a1db9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1989
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

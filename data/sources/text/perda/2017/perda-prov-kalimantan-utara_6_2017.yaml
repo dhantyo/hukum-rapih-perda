@@ -1,0 +1,20 @@
+id: perda-prov-kalimantan-utara_6_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-prov-kalimantan-utara_6_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/83195/PERDA-06-2017_SALINAN.pdf
+sha256: 60189d4b7f38d245423bb28f3dd5fc9c2be243d2ec31350b6135614a9c7c9ae7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 224
+quality:
+  words: 37492
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [224]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 224: a picture and no text']

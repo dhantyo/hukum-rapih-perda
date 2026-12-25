@@ -1,0 +1,26 @@
+id: perda-kab-padang-lawas_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-padang-lawas_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/52401/Perda%20No%202%20Tahun%202016%20Tentang%20Organisasi%20dan%20Tata%20Kerja%20Perangkat%20Daerah%20Kab%20Palas.pdf
+sha256: ad68fd3e17bca32882d933d9899c495b852b2b2f274c375f246c2cd763fdb150
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2156
+  known: 0.977
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
