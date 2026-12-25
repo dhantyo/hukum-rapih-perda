@@ -1,0 +1,20 @@
+id: perda-kab-sampang_1_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-sampang_1_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/31367/PERDA%20NO.%201%20TAHUN%202014%20tentang%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TAHUN%20ANGGARAN%202014.pdf
+sha256: c0fbea25745e4f2c95032a96a8e37f2a09e882dcbff83a41f0549c8b1f56cc06
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 1592
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

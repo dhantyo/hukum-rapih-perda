@@ -1,0 +1,20 @@
+id: perda-kab-pamekasan_8_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-pamekasan_8_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/247764/PERDA%20NOMOR%208%20TAHUN%202015-PERUBAHAN%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TAHUN%20ANGGARAN%202015.pdf
+sha256: 66b0dfa866ec1794c24a5675d64a67222c8932c7d1fa35f3df4d61b51cb9ca83
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+quality:
+  words: 2387
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

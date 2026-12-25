@@ -1,0 +1,20 @@
+id: perda-kab-bone_2_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-bone_2_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/100744/Peraturan%20Daerah%20Nomor%202%20Tahun%202011%20tentang%20Retribusi%20Jasa%20Umum.pdf
+sha256: db97a14109fa641af148791539a828019999e504d4983d2299f90cfd4fef4b49
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 85
+quality:
+  words: 12464
+  known: 0.964
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

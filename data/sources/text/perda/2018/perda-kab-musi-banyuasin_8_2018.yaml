@@ -1,0 +1,26 @@
+id: perda-kab-musi-banyuasin_8_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-musi-banyuasin_8_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/91999/Perda%20NOMOR%208-PERUBAHAN%20ATAS%20PERATURAN%20DAERAH%20NOMOR%2014%20TAHUN%202011%20TENTANG%20RETRIBUSI%20TEMPAT%20REKREASI%20DAN%20OLAHRAGA.pdf
+sha256: 3c2b1ef6a424033018daecc2955c6a2c6f5397043e9be99858aa48eb9a87a471
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1514
+  known: 0.968
+  low_pages: []
+  doubtful_pages: [3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

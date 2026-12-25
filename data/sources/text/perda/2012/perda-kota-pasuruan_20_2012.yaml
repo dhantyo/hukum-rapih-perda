@@ -1,0 +1,20 @@
+id: perda-kota-pasuruan_20_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-pasuruan_20_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/11890/Perda%20Kota%20Pasuruan%20Nomor%2020%20tahun%202012%20tentang%20Penataan,%20Pembgn.%20%26%20Penggunaan%20Bersama%20Menara%20Telekomunikasi.pdf
+sha256: c8a040e7d4873f6186fa71bc357c409133eda36440578f09ba3354747186215d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 22
+quality:
+  words: 5244
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

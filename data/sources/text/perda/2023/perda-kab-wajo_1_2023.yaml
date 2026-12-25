@@ -1,0 +1,27 @@
+id: perda-kab-wajo_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-wajo_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401740/PERDA%20NOMOR%201%20TAHUN%202023%20TENTANG%20RTRW%20KAB.%20WAJO%202023-2042.pdf
+sha256: 4b2a3b40a0ef2c4fcd93c506ba650c93fb991978bf9012ef41465bee0acb57b8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 187
+quality:
+  words: 29274
+  known: 0.939
+  low_pages: [111, 112, 113, 117, 121, 123, 125, 126, 127, 128, 129, 130, 131, 132, 140, 141, 144]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 111: under 70% of its words known', 'page 112: under 70% of its words known', 'page 113:
+    under 70% of its words known', 'page 117: under 70% of its words known', 'page 121: under 70% of its
+    words known', 'page 123: under 70% of its words known', 'page 125: under 70% of its words known',
+  'page 126: under 70% of its words known', 'page 127: under 70% of its words known', 'page 128: under
+    70% of its words known', 'page 129: under 70% of its words known', 'page 130: under 70% of its words
+    known', 'page 131: under 70% of its words known', 'page 132: under 70% of its words known', 'page
+    140: under 70% of its words known', 'page 141: under 70% of its words known', 'page 144: under 70%
+    of its words known']

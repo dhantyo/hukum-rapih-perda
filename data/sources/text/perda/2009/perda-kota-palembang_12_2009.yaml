@@ -1,0 +1,26 @@
+id: perda-kota-palembang_12_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kota-palembang_12_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/259933/PERDA-12-2009.pdf
+sha256: 3e41450d1bd5d25fc41bf9d0334f0b542aead5c923c5ca889f1d22908178febf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 894
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

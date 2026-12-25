@@ -1,0 +1,26 @@
+id: perda-kab-tanjung-jabung-timur_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-tanjung-jabung-timur_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/98156/Perda%20Nomor%201%20Tahun%202019%20tentang%20Perubahan%20Perda%20No%207%20Tahun%202016%20ttg%20RPJMD%202016-2021.pdf
+sha256: c5f4f59187c5a10693c538c946266205084eb18025689f856f5bd246f84608ba
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1224
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

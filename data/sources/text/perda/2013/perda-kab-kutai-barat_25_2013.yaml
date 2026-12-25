@@ -1,0 +1,20 @@
+id: perda-kab-kutai-barat_25_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-kutai-barat_25_2013.docx
+bpk_url: https://peraturan.bpk.go.id/Download/75578/Perda%20Nomor%2025%20Tahun%202013%20Perubahan%20Kedua%20Perda%20Nomor%206%20Tahun%202008.docx
+sha256: 45a5d4cb6f6c48190294eff8e7a23d7fe625c63dbf35693294ba0f66f46c490d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+quality:
+  words: 1042
+  known: 0.93
+  low_pages: [6]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 6: under 70% of its words known']
