@@ -1,0 +1,22 @@
+id: perda-kota-makassar_8_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kota-makassar_8_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/37746/PERDA-NO.-8-TAHUN-2006-PERUBAHAN-PROTOKOLER.pdf
+sha256: c0e175264bb79410d309756af5005b873a7b4336e8d26380b828d3828b31aa92
+bpk_sha256: 5092058e11d700ae89d0cb3f96012c7d18d7d6ced05a0ffd68fca071d204d65b
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 37
+quality:
+  words: 5171
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

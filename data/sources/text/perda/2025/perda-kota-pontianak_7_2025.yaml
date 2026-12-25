@@ -1,0 +1,27 @@
+id: perda-kota-pontianak_7_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kota-pontianak_7_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/409757/2025perda007.pdf
+sha256: 98a0ab623688acd1bbe6b2b6aca542c75b873947fb8065306268f420d3adc819
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 514
+ocr:
+  engine: indra
+  version: 1
+  pages: [5, 11, 12, 31, 44, 253, 363, 483, 484, 485]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 92099
+  known: 0.979
+  low_pages: [44, 253, 363]
+  doubtful_pages: [44, 253, 363]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 44: under 70% of its words known', 'page 253: under 70% of its words known', 'page 363:
+    under 70% of its words known']

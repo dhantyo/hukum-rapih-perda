@@ -1,0 +1,26 @@
+id: perda-kab-barito-utara_6_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-barito-utara_6_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/14374/Perda%20No.%206%20Th%202016%20Ttg%20Perubahan%20Atas%20Perda%20Kab.%20Barito%20Utara%20No%208%20_2015%20Ttg%20Penyertaan%20Modal%20pada%20Perusahaan%20Daerah%20Batara%20Membangun%20.pdf
+sha256: c9757466095abfe675e701a812f8a169b93cb091a400e5f0fc23c0ea075abb56
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 939
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-labuhan-batu_7_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-labuhan-batu_7_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/243325/Perda%207_2015_Perubahan%20APBD_ok.pdf
+sha256: 3f497ccf8d47d5ade3172064a169462899a772e1d39c654563313cdc4fcebc2f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1481
+  known: 0.941
+  low_pages: []
+  doubtful_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

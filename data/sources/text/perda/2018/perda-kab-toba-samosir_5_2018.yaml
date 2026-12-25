@@ -1,0 +1,26 @@
+id: perda-kab-toba-samosir_5_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-toba-samosir_5_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/254219/Peraturan%20Daerah%20No.5%20Tahun%202018_OCR.pdf
+sha256: 9a47e97ff35e4df14f7bf19100270612cba11ee3dd5100cc254fa874667f936b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 727
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,27 @@
+id: perda-kab-sumbawa-barat_10_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-sumbawa-barat_10_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/288856/PERDA%20KSB%20NOMOR%2010%20TAHUN%202020.pdf
+sha256: 626232206b963437ce2a91ad172efef40a91548f1359f1de367a84c5361084e9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 33
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5723
+  known: 0.97
+  low_pages: [30]
+  doubtful_pages: [30]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 30: under 70% of its words known']

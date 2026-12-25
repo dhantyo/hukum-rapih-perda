@@ -1,0 +1,26 @@
+id: perda-kab-indragiri-hilir_29_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-indragiri-hilir_29_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/407943/29%20Tahun%202008.pdf
+sha256: 158aa960d58a0d657ec13fe93b938aca022561a824c7f206ccbcdedce98958d5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2679
+  known: 0.963
+  low_pages: [17]
+  doubtful_pages: [17, 18]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 17: under 70% of its words known']

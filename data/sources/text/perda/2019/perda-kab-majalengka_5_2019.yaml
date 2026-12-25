@@ -1,0 +1,26 @@
+id: perda-kab-majalengka_5_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-majalengka_5_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/127022/Perda%20No%205%20thn%202019%20ttg%20Pencabutan%20Beberapa%20Peraturan%20yang%20mengatur%20tentang%20izin%20gangguan.pdf
+sha256: c91a97e7e002b24b2f7bd19dc0be488421bce37f57e51f32c4343ac09bd3fa7b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 596
+  known: 0.948
+  low_pages: []
+  doubtful_pages: [3, 4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

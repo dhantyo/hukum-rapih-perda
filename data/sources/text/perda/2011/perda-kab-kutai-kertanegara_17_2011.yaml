@@ -1,0 +1,26 @@
+id: perda-kab-kutai-kertanegara_17_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-kutai-kertanegara_17_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/361441/Perda%20Kukar%2017-2011%20ttg%20Perubahan%20Pertama%20Penambahan%20Penyertaan%20Modal%20BPD%20Kaltim.pdf
+sha256: 24bbb982085954104abd69c797b70efc8ceb5be688f5bc71104541cb4e0d2414
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1528
+  known: 0.968
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

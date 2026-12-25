@@ -1,0 +1,26 @@
+id: perda-kab-tanah-bumbu_9_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-tanah-bumbu_9_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/87254/PERDA%20NO.%209%20Tahun%202015%20tentang%20Hymne%20dan%20Mars%20Kabupaten%20Tanah%20Bumbu.pdf
+sha256: 7d3be1939164d4e5028486f989e463933a69224a292e777b6086bd954c9031b4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1200
+  known: 0.936
+  low_pages: []
+  doubtful_pages: [6, 7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
