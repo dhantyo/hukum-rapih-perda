@@ -1,0 +1,26 @@
+id: perda-kab-bangka-selatan_15_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-bangka-selatan_15_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/393240/Perbup%2015%20th%202025%20tentang%20Pemberian%20Pengurangan%20Pokok%20Piutang%20dan%20Penghapusan%20Sanksi%20Administratif%20PBB%20Perdesaan%20dan%20Perkantoran%20(2).pdf
+sha256: b98c14882f0de71a087719aa193f99b4eb98eaa56ba330409e79a0e4df9f0b89
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1434
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-blitar_7_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-blitar_7_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/86017/PERWALI%20NOMOR%207%20TAHUN%202018.pdf
+sha256: 56fa6d4f30e33dc357d5e1c25fe295c454b8c39f6dcf440cd0b8a2f3d61f616a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+quality:
+  words: 2249
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

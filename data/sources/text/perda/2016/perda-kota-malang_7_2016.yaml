@@ -1,0 +1,20 @@
+id: perda-kota-malang_7_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-malang_7_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/37857/SALINAN-PERDA-NOMOR-7-TAHUN-2016-TENTANG-PEMBENTUKAN-DAN-SUSUNAN-PERANGKAT-DAERAH.pdf
+sha256: 764d28f6a8cdbc40dd7b395e4c4c8cdff32c7c34ed83389144b45d5974de1dbf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+quality:
+  words: 2320
+  known: 0.972
+  low_pages: [8]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 8: under 70% of its words known']

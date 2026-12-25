@@ -1,0 +1,26 @@
+id: perda-kab-kulon-progo_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-kulon-progo_5_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/139805/Perda%20Kab.%20Kulon%20Progo%20No%205%20Tahun%202020%20ttg%20Administrasi%20Pertanahan.pdf
+sha256: 44e2c2a1edfe226317ab095b0efe0d31cb845aa04d52c915eb0121b2a4a18461
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2384
+  known: 0.983
+  low_pages: []
+  doubtful_pages: [13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

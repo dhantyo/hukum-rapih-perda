@@ -1,0 +1,20 @@
+id: perda-kota-tasikmalaya_6_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-tasikmalaya_6_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/205608/6%20PERUBAHAN%20PAJAK%20DAERAH.pdf
+sha256: 2692e819614c5decbfe2c9770dcddba1bee0d3fc3d26e2df020781aef9348218
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+quality:
+  words: 1586
+  known: 0.999
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

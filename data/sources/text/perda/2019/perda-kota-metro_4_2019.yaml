@@ -1,0 +1,26 @@
+id: perda-kota-metro_4_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-metro_4_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382305/Perda%20No.%204%20Tahun%20%202019%20ttg%20Pertanggungjawaban%20Pelaksanaan%20Anggaran%20Pendapatan%20dan%20Belanja%20Daerah%20TA.pdf
+sha256: f010651bdb5c98d98db3d823e8edc1da63824c1d9b70eb3c8868bc26b26153bc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1993
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
