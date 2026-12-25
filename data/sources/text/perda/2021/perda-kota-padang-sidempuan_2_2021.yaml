@@ -1,0 +1,26 @@
+id: perda-kota-padang-sidempuan_2_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-padang-sidempuan_2_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/257430/PERDA%202%20TAHUN%202021.pdf
+sha256: d81fb1a714308247683bda93e1e98a921552534f2a35bcaaa0b12a6a92782c72
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3165
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
