@@ -1,0 +1,30 @@
+id: perda-kab-merangin_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-merangin_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/337720/Perda%201%20Tahun%202023%20Pertanggungjawaban%20APBD%20TA%202022.pdf
+sha256: e61b68221606703ecd97c281f41508923812e125f3d47f885bf804ab973126ca
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1042
+ocr:
+  engine: indra
+  version: 1
+  pages: [975, 976, 977, 978, 979, 980, 981, 982, 983, 984, 985, 986, 987, 988, 989, 990, 991, 992, 993,
+    994, 995, 996, 997, 998, 999, 1000, 1001, 1002, 1003, 1005, 1006, 1007, 1008, 1009, 1010, 1011, 1012,
+    1013, 1014, 1015, 1016, 1017, 1018, 1019, 1020, 1021, 1022]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 220221
+  known: 0.967
+  low_pages: [888, 889, 930, 963, 964, 965]
+  doubtful_pages: [976, 977, 978, 979, 982, 1003, 1005]
+  blank_pages: []
+  maps: [958, 972, 973]
+  languages: {}
+verdict: poor
+problems: ['page 888: under 70% of its words known', 'page 889: under 70% of its words known', 'page 930:
+    under 70% of its words known', 'page 963: under 70% of its words known', 'page 964: under 70% of its
+    words known', 'page 965: under 70% of its words known']
