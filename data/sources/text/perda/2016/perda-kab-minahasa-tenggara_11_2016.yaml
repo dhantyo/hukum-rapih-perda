@@ -1,0 +1,26 @@
+id: perda-kab-minahasa-tenggara_11_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-minahasa-tenggara_11_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/283105/Perda%20No.%2011%20Tahun%202016.pdf
+sha256: ae37297a694e980b39533460e39dd29920c431bbbdbd2446eb84a9ac4d3c726d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2592
+  known: 0.975
+  low_pages: []
+  doubtful_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

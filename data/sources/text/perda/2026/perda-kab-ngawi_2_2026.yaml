@@ -1,0 +1,26 @@
+id: perda-kab-ngawi_2_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-ngawi_2_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/416833/Perda%20Ngawi%20No.%202%20Tahun%202026%20Tentang%20Pendidikan%20Wawasan%20Kebangsaan_OCR.pdf
+sha256: aed89383414acb6691ac4cee2bb504a630325dad2c41c4281bf74b04a13c0110
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1933
+  known: 0.982
+  low_pages: []
+  doubtful_pages: [7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

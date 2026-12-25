@@ -1,0 +1,20 @@
+id: perda-prov-maluku_6_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-prov-maluku_6_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/89268/PERDA%20NO%206%20THN%202011_PERUBAHAN%20ATAS%20PERDA%20PROMAL%20NOMOR%2004%20TAHUN%202007.pdf
+sha256: 8fc4cdaaaf7d394f4b122eb36e28c8cb488f5d97912b8b73f4ec0e0b2f70b6ef
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+quality:
+  words: 2006
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

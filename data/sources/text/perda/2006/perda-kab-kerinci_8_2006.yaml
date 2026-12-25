@@ -1,0 +1,22 @@
+id: perda-kab-kerinci_8_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kab-kerinci_8_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/38677/8_2006.pdf
+sha256: b5759363863349cd53cc2b23eedcb4f8bb249da2ff9b2386dc19216efc9c48b4
+bpk_sha256: 9df0b49ea8476376e9d1c8c71d9cdde503f57b9b023ddf6e927ae67200011392
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+quality:
+  words: 785
+  known: 0.962
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

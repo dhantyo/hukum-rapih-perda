@@ -1,0 +1,20 @@
+id: perda-kota-tasikmalaya_4_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kota-tasikmalaya_4_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/205511/4%20LPJP%20APBD%20TA%202012.pdf
+sha256: 4b3e05c0b0e1637b86fefb25abb640742501941bb598b6de9275e5d776c9ba2b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+quality:
+  words: 2406
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

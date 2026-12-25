@@ -1,0 +1,26 @@
+id: perda-kab-melawi_3_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-melawi_3_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/277859/PERDA%20NO%203%20TAHUN%202017%20TTG%20RETRIBUSI%20PENGUJIAN%20KENDARAAN%20BERMOTOR%20ocr.pdf
+sha256: 084ed94b60c9696ea78187fdfe0d442f29949f747bd386510578c9f43300d7b3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2110
+  known: 0.967
+  low_pages: []
+  doubtful_pages: [8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

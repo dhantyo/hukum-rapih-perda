@@ -1,0 +1,20 @@
+id: perda-kota-ternate_08_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-ternate_08_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/23876/Perda%20Nomor%208%20Tahun%202016.pdf
+sha256: 3c8b055d258c2163367cd9750b54e1412d0af8baca3470aeb3af5dc51314dfc6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+quality:
+  words: 2565
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-tapin_4_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-tapin_4_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/1500/PERDA%2004%20THN%202012%20(4)%20-%20rezise.pdf
+sha256: b045c5e41677985dee41fdaf6b1a029eea458cdf5d2aca3763513907c779b249
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1180
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

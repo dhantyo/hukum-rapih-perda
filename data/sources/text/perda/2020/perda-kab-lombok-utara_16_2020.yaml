@@ -1,0 +1,26 @@
+id: perda-kab-lombok-utara_16_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-lombok-utara_16_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/130714/PERDA%20NOMOR%2016%20TAHUN%202020%20TENTANG%20PEMBENTUKAN%20DESA%20GUNJAN%20ASRI%20KECAMATAN%20BAYAN%20KABUPATEN%20LOMBOK%20UTARA.pdf
+sha256: da6d248b86c854f798e4b5c364315af768ec3541ff44cd0923be49b62f54867c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2409
+  known: 0.945
+  low_pages: []
+  doubtful_pages: [5, 9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
