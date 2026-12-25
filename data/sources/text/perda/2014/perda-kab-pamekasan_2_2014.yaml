@@ -1,0 +1,26 @@
+id: perda-kab-pamekasan_2_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-pamekasan_2_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/49429/PERDA%20NOMOR%202%20TAHUN%202014-PERUBAHAN%20KETIGA%20ATAS%20PERDA%2015-2008%20TTG%20ORGANISASI%20DAN%20TATA%20KERJA%20INSPEKTORAT,%20BAPPEDA,%20RSUD%20DAN%20LEMBAGA%20TEKNIS%20DAERAH.pdf
+sha256: 64fc980f6ca3a8663a0733d858b6f0bca87ddddf532030801b287d8ae26770e2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 858
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-sarolangun_2_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-sarolangun_2_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/269140/372.%20perda-no-02-tahun-2010.pdf
+sha256: 8e58e3a1ea81a3454dbbde26ba6c401688e80ab1c176fc84b827a3371d469a07
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2855
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-lombok-utara_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-lombok-utara_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/102675/PERDA%20NOMOR%201%20TAHUN%202018.pdf
+sha256: 9abd924cb60f123af76ba7c5e56ac185238e69f6996f5fdde9ce62cad4c9daec
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 65
+quality:
+  words: 19114
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-bogor_2_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-bogor_2_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/33099/PERDA%20NO%202%20TH%202015%20TTG%20PERUBAHAN%20ATAS%20PERATURAN%20DAERAH%20KOTA%20BOGOR%20NO%2013%20TAHUN%202012%20TTG%20PENGELOLAAN%20DAN%20PENYELENGGARAAN%20PE~1.pdf
+sha256: 1322d4d09c02b56db282b5339fae0f95d6d3e2363475a6f78640d72adcaf5572
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 32
+quality:
+  words: 4394
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

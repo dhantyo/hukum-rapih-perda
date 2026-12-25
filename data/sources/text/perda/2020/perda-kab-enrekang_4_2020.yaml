@@ -1,0 +1,26 @@
+id: perda-kab-enrekang_4_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-enrekang_4_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/402104/PERDA%20NO%204%20TAHUN%202020.pdf
+sha256: d88f23cdb51b84f7eea9049f2922185168a76c70fd0a4e85501ceebbb2c49738
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1933
+  known: 0.908
+  low_pages: []
+  doubtful_pages: [5, 8, 9, 10, 11, 12, 13, 14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

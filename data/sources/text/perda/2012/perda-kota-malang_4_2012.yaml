@@ -1,0 +1,20 @@
+id: perda-kota-malang_4_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-malang_4_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/40104/SALINAN%20PERDA%20NOMOR%204%20TAHUN%202012%20TENTANG%20PAK.pdf
+sha256: 00badb302e9aede83bb8fbb85de20d7ae4a6357edd87eb665874e9b661e15939
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+quality:
+  words: 3591
+  known: 0.882
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known]

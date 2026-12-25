@@ -1,0 +1,26 @@
+id: perda-kab-lombok-barat_63_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-lombok-barat_63_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/347782/Perbup%20Lombok%20Barat%20Nomor%2063%20Tahun%202022.pdf
+sha256: 471b6d50715c00d61a62ca73d4826600b0573efe0c42359ad17edfaa7c22e777
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1268
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

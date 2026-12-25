@@ -1,0 +1,26 @@
+id: perda-kab-mempawah_8_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-mempawah_8_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/394430/2021perda8.pdf
+sha256: 7b7be09c3f315ed8aacdb6315b193cf88be5e6081dd299dc8410a4b4b7b20a19
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 56
+ocr:
+  engine: indra
+  version: 1
+  pages: [42]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 10660
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
