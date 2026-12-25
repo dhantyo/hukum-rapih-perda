@@ -1,0 +1,26 @@
+id: perda-kab-maluku-tenggara-barat_6_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-maluku-tenggara-barat_6_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/238222/PERDA%20MTB%20NO%2006%20TAHUN%202017%20(ekstrak).pdf
+sha256: d49d7546b0199bfdcbe853f23a8175c80bb95f06d99a418796b5136c268b5e32
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2413
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-bogor_10_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-bogor_10_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/53344/PERDA%20NO%2010%20TH%202014%20TTG%20PENYELENGGARAAN%20JALAN.pdf
+sha256: dffbde43c57013f58f8640340cec31a325c7ac3dafeb472024e781755498905b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 72
+quality:
+  words: 10666
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,22 @@
+id: perda-kab-lahat_3_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-lahat_3_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/1662/PERDA-NO.-3-TAHUN-2011.pdf
+sha256: 04aabe958fb67383e154b943e3f595ef086d42a108d811621055a193cddd9855
+bpk_sha256: 8f0d8c2234df7f9330991e2fe818ac39ae8b78a55af0d0398ec8cfc8e2c6b6f6
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 81
+quality:
+  words: 14248
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kota-pontianak_10_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kota-pontianak_10_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/365527/2001perda010.pdf
+sha256: 79b7349448c6cea66dd541e162ef3ff6dcf46c275b9ecfd97cb522d6b82f4163
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1788
+  known: 0.964
+  low_pages: []
+  doubtful_pages: [8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

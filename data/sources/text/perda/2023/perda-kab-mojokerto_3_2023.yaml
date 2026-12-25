@@ -1,0 +1,22 @@
+id: perda-kab-mojokerto_3_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-mojokerto_3_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/345396/Perda%20No%203%202023%20ttg%20Pajak%20daerah%20dan%20retribusi%20daerah.pdf
+sha256: f7b8cb696edc43ea13e6a5e227c0926ac66cf054aa92ae939f975f7e069fb9d1
+bpk_sha256: 276794f81590c54b6068028aac1aef303b578edcded6cc144d3f12089f19275e
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 286
+quality:
+  words: 45420
+  known: 0.955
+  low_pages: [176]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 176: under 70% of its words known']

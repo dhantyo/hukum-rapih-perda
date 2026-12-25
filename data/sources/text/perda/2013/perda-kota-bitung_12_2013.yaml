@@ -1,0 +1,20 @@
+id: perda-kota-bitung_12_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kota-bitung_12_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/39408/PERDA%20NO%2012.pdf
+sha256: b3ff5be3ed5562317fc4b53b3ca9f96967fd203a98df528b0493a0f7adbaad13
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+quality:
+  words: 1015
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
