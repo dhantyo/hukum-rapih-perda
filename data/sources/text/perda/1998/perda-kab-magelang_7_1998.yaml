@@ -1,0 +1,26 @@
+id: perda-kab-magelang_7_1998
+jenis: perda
+tahun: '1998'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1998/perda-kab-magelang_7_1998.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/406376/Perda%207%201998-OCR.pdf
+sha256: 6531fb06a35321084bf0d6a859a9ca447ccaa2e7014ecfd85242a863dc728e4e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 868
+  known: 0.882
+  low_pages: []
+  doubtful_pages: [1, 2, 3, 4, 5, 7, 8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known]
