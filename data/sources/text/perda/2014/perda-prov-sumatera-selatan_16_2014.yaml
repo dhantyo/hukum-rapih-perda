@@ -1,0 +1,26 @@
+id: perda-prov-sumatera-selatan_16_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-prov-sumatera-selatan_16_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/226170/Perda-Prov.-Sumsel-No.-16-Tahun-2014.pdf
+sha256: 306163643629740cfc5d65ffa614f6207936ba7d797def14585003fd27e6e369
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 917
+  known: 0.962
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,27 @@
+id: perda-kab-bantaeng_9_1981
+jenis: perda
+tahun: '1981'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1981/perda-kab-bantaeng_9_1981.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401371/PERDA%20NOMOR%2009%20TAHUN%201981%20TENTANG%20SUSUNAN%20ORGANISASI%20TATA%20KERJA%20P%20DESA.pdf
+sha256: 712715eae86efdd41b01d41abfbb50bbf94ba7a0c4b956e5f5c098b97d694908
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1321
+  known: 0.715
+  low_pages: [6, 7, 9]
+  doubtful_pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [72% of the words are known, 'page 6: under 70% of its words known', 'page 7: under 70% of its
+    words known', 'page 9: under 70% of its words known']

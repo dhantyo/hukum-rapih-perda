@@ -1,0 +1,20 @@
+id: perda-kab-purwakarta_9_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-purwakarta_9_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/341603/Perda%209%20Penyelenggaraan%20Pendidikan.pdf
+sha256: d31f14256ae88abb7c1a10e54b943c1177bcf50c81aad09c26532b128e8b5e72
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 101
+quality:
+  words: 13478
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

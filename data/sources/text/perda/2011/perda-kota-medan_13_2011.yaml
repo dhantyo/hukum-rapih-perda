@@ -1,0 +1,20 @@
+id: perda-kota-medan_13_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-medan_13_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/65578/KOTA_MEDAN_13_2011.pdf
+sha256: 6057f1cfd7bb7d51a5b2029c792a1e452f097b51979a2701f948ff3d2f3575e0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 41
+quality:
+  words: 15392
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

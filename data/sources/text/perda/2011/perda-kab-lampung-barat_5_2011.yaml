@@ -1,0 +1,22 @@
+id: perda-kab-lampung-barat_5_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-lampung-barat_5_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/105722/PERDA%20NO.%205%20TH%202011.pdf
+sha256: feb9479d1fbdc648f3539bf45688d6239249194fba1782052b0252112f411f54
+bpk_sha256: 50a77045693cf119092a3372834170d2337bac688572918ae5cdfcd48045900e
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+quality:
+  words: 881
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

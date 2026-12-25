@@ -1,0 +1,20 @@
+id: perda-kab-blitar_1_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-blitar_1_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/9934/Perda%20No%201%20th%202016%20ttg%20Penyertaan%20Modal%20pada%20PDAM.pdf
+sha256: 591caf795629dee4f090f35019f34384d0f2a261a482ea11ca0d7b11a08a00ff
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+quality:
+  words: 1036
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

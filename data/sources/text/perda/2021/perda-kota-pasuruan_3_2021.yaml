@@ -1,0 +1,20 @@
+id: perda-kota-pasuruan_3_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-pasuruan_3_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/175460/Perda.3-2021.Cabut%20No.17-2010.Pengelolaan%20Air%20Tanah.pdf
+sha256: 50119ebc9f9674387f5cfa556e15e2a879440909e55e84c20fc599ed24bc3184
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+quality:
+  words: 630
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

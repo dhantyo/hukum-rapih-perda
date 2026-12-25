@@ -1,0 +1,20 @@
+id: perda-kab-bekasi_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-bekasi_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/126430/68nomor-1-tahun-2019--ld-perda-usaha-mikro.pdf
+sha256: 4c79b6e0fecd9cf3c2287580eeeb8a35297f5ba941bdb82925f3dd55f4d37dbf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 22
+quality:
+  words: 5398
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

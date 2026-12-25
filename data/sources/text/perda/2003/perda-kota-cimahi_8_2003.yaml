@@ -1,0 +1,20 @@
+id: perda-kota-cimahi_8_2003
+jenis: perda
+tahun: '2003'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2003/perda-kota-cimahi_8_2003.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/197553/Nomor%2008%20Tahun%202003_Peraturan%20Daerah%20Kota%20Cimahi%20tentang%20PAJ.pdf
+sha256: 2c5a3cac85dfdbc4024707a39daabd7405dea6c1fad021f986d404700da308d1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 30
+quality:
+  words: 3212
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

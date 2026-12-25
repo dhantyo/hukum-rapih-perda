@@ -1,0 +1,20 @@
+id: perda-kab-bintan_03_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-bintan_03_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/158868/2020pd2101003.pdf
+sha256: 8686995100e60d33297c1bbcb876dec69751922171bdddfeae98e2624c885870
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+quality:
+  words: 2400
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
