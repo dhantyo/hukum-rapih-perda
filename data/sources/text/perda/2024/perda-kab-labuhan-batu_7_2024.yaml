@@ -1,0 +1,26 @@
+id: perda-kab-labuhan-batu_7_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-labuhan-batu_7_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/375127/Perda%20No%207%20Tahun%202024.pdf
+sha256: ecba04953fb2a079dc7b5d473b00f03709d592a23f620d37fd05a12f1eac6955
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2187
+  known: 0.968
+  low_pages: []
+  doubtful_pages: [7, 13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
