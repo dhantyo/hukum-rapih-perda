@@ -1,0 +1,26 @@
+id: perda-kota-sibolga_58_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kota-sibolga_58_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/394821/Perwal%20Kota%20Sibolga%20No%2058%20Tahun%202024.pdf
+sha256: f1d02252f7b42f443b948cdf6e4ac13dcc3253f0f922a30bcea1d780af515ee4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1784
+  known: 0.983
+  low_pages: []
+  doubtful_pages: [8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

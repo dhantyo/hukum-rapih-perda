@@ -1,0 +1,27 @@
+id: perda-kab-bantul_9_2019_2
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-bantul_9_2019_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/312875/Lampiran%20Perda%20No%209%20Tahun%202019.pdf
+sha256: 594cbf67b6d688202f4f1a94340722606e06bda84d2bc37a0ef7a4e5685d4fe8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+quality:
+  words: 1404
+  known: 0.396
+  low_pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17, 19, 20]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [40% of the words are known, 'page 1: under 70% of its words known', 'page 2: under 70% of its
+    words known', 'page 3: under 70% of its words known', 'page 4: under 70% of its words known', 'page
+    5: under 70% of its words known', 'page 6: under 70% of its words known', 'page 7: under 70% of its
+    words known', 'page 8: under 70% of its words known', 'page 9: under 70% of its words known', 'page
+    11: under 70% of its words known', 'page 12: under 70% of its words known', 'page 13: under 70% of
+    its words known', 'page 14: under 70% of its words known', 'page 15: under 70% of its words known',
+  'page 16: under 70% of its words known', 'page 17: under 70% of its words known', 'page 19: under 70%
+    of its words known', 'page 20: under 70% of its words known']

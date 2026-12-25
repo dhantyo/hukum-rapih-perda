@@ -1,0 +1,20 @@
+id: perda-kab-sukabumi_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-sukabumi_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/163428/PERDA%20NO%202%20TAHUN%202016.pdf
+sha256: ef05fb27f286d12419111d4d623bf16735e9de41d5024865776e066e7171ab18
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+quality:
+  words: 1064
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

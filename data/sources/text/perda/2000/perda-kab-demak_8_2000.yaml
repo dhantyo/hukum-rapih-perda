@@ -1,0 +1,26 @@
+id: perda-kab-demak_8_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-demak_8_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/344901/Perda%20Kab.%20Demak%20Tahun%202000%20No%208_ocr.pdf
+sha256: b8171593c9949748001eea667fb07e1c5e3f5f9955a3684829ba030007f14c07
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2370
+  known: 0.959
+  low_pages: []
+  doubtful_pages: [12, 14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

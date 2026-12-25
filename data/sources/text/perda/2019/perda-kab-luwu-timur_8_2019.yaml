@@ -1,0 +1,26 @@
+id: perda-kab-luwu-timur_8_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-luwu-timur_8_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/242509/perbup-nomor-8-tahun-2019_000001.pdf
+sha256: 82522ef742e500b552f797121f98d5d80f407e046c340eb68d522d69bad09c82
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1277
+  known: 0.915
+  low_pages: [7]
+  doubtful_pages: [7, 9]
+  blank_pages: [5]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 7: under 70% of its words known', 'page 5: a picture and no text']

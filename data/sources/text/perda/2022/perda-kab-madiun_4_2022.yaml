@@ -1,0 +1,26 @@
+id: perda-kab-madiun_4_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-madiun_4_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/306112/2022pd3519004_Perubahan%20APBD%202022_S_BPKAD.pdf
+sha256: 213ed62513580581d1364c6c18c27ad453335dbd6c9f29ce60e2e7dcba21d8c7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2254
+  known: 0.994
+  low_pages: []
+  doubtful_pages: [15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
