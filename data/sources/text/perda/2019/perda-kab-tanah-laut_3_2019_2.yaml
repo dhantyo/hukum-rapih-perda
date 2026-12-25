@@ -1,0 +1,20 @@
+id: perda-kab-tanah-laut_3_2019_2
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-tanah-laut_3_2019_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/117565/Lampiran%20perda%20No.3%20Tahun%202019%20%20ttg%20perubahan%20retribusi%20yankes.pdf
+sha256: 718971bf32370ccd14a3bcadbcc0a3eed035ef983d86691d131ec3f4ce63b1a0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+quality:
+  words: 785
+  known: 0.904
+  low_pages: [10]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 10: under 70% of its words known']

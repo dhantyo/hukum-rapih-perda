@@ -1,0 +1,20 @@
+id: perda-kab-tuban_2_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-tuban_2_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/199150/2%202020%20perubahan%20perda%20RPJMD.pdf
+sha256: cef726c6ee116275c2e35f2c1d17458460ef49c643edc914b2d3ee665fea3a94
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+quality:
+  words: 2098
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

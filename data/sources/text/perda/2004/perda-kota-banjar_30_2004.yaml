@@ -1,0 +1,20 @@
+id: perda-kota-banjar_30_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kota-banjar_30_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/285345/Perda%20No.30-2004%20(PKB-Perhubungan).pdf
+sha256: 1a87f2b9e707f019ad7fb426586b36c9934668d8d9ebca53fd4e5c23d0be6b05
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+quality:
+  words: 2580
+  known: 0.974
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

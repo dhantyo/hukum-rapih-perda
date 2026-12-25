@@ -1,0 +1,26 @@
+id: perda-kab-majalengka_5_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-majalengka_5_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/223843/PERDA%202022_5%20PERTANGGUNGJAWABAN%20PELAKSANAAN%20APBD%20TA%202021.pdf
+sha256: 5adc4e70c4f23a7e3d05bd7d1ee5d977d5c970b9767a60b40874aae2775944ec
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2367
+  known: 0.978
+  low_pages: []
+  doubtful_pages: [9, 17]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

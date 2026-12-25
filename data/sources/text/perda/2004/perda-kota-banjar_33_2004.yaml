@@ -1,0 +1,20 @@
+id: perda-kota-banjar_33_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kota-banjar_33_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/285419/Lemda%20No.33-2004%20(Retribusi%20Parkir%20ditepi%20Jalan%20Umum-Perhubungan).pdf
+sha256: 0bba89efb105d3ddeafb5bbb87560231bde96abafb5e3e3eb759a9c93b6f86eb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+quality:
+  words: 2026
+  known: 0.96
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
