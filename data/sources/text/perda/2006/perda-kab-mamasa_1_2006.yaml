@@ -1,0 +1,20 @@
+id: perda-kab-mamasa_1_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kab-mamasa_1_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/156229/Perda%20No.%201%20Tahun%202006.pdf
+sha256: 4f17759bc3446994a58b63180ba08844ed81381346c719f90a61868a5c824e8e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+quality:
+  words: 780
+  known: 0.95
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

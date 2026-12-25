@@ -1,0 +1,28 @@
+id: perda-kab-malaka_2_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-malaka_2_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/396164/Perda.%20Kab.%20Malaka%20No.%202%20Tahun%202025.pdf
+sha256: f9017593fa7c166f6a6b25d7e1786e4373e81f8ff82ab129fed89b1f2d4f57d7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 500
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 74444
+  known: 0.962
+  low_pages: [143, 151, 160, 255, 256]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 143: under 70% of its words known', 'page 151: under 70% of its words known', 'page 160:
+    under 70% of its words known', 'page 255: under 70% of its words known', 'page 256: under 70% of its
+    words known']

@@ -1,0 +1,20 @@
+id: perda-kota-samarinda_4_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-samarinda_4_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/162092/Perda%20No.4%20Th.2020.pdf
+sha256: e94ac70196152c379b825817b24376a962e570176ef4011400d048eee623fc20
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+quality:
+  words: 3525
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-lampung-tengah_9_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-lampung-tengah_9_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/149624/perbup%20no%209%202020.pdf
+sha256: 1bcf22117d55385700a6215048637bf189428a07f17300b3bb7e0f51a30eb651
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1486
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

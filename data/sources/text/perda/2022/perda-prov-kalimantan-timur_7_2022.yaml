@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-timur_7_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-prov-kalimantan-timur_7_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/295600/Perda%20Kaltim%207-2022.pdf
+sha256: bd5ee9b358103e58c2f9698cb66c968a1c96f2e73321a6229d5a901d72185fa7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1643
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

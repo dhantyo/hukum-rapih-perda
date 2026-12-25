@@ -1,0 +1,26 @@
+id: perda-kab-demak_11_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-demak_11_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/313471/perda-no-11-tahun-2021.pdf
+sha256: cf33b2f766748ae0ab2c683105cd26bae3fa59cc00052b0e1623d96ff65274e8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 557
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 539, 540, 541]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 113425
+  known: 0.949
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

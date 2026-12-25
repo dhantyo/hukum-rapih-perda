@@ -1,0 +1,20 @@
+id: perda-kab-bintan_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-bintan_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/354082/Perda%20Bintan%20No%201%20Tahun%202024.pdf
+sha256: 15a04daacabee7fcdf043d2e97de06bd6214464d62636400299a521daaf5cd67
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 177
+quality:
+  words: 29546
+  known: 0.964
+  low_pages: [108, 120]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 108: under 70% of its words known', 'page 120: under 70% of its words known']

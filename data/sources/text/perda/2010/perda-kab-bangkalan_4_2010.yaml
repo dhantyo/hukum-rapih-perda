@@ -1,0 +1,26 @@
+id: perda-kab-bangkalan_4_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-bangkalan_4_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/37050/PerDa2010_4.pdf
+sha256: cd0191b85d947928815e03e939303fd30597224feb18eb48ba25e2742dc484e3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3388
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

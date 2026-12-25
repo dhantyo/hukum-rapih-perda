@@ -1,0 +1,20 @@
+id: perda-kota-pasuruan_32_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-pasuruan_32_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/11864/Perda.32-2011.Pengelolaan%20Sampah.pdf
+sha256: 43d7970dc62809f8d021ab601ce2730afe5761c5ae1bd83dedd72af1abc39189
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 27
+quality:
+  words: 5411
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-balangan_28_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-balangan_28_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/258164/Perda%20no.28%20tahun%202013%20edit.pdf
+sha256: 9beaf579369f8d1110ebf23c067eb5573c96539f235a4a90d545068c93f9f5d9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1467
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
