@@ -1,0 +1,20 @@
+id: perda-kota-sungai-penuh_1_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-sungai-penuh_1_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/28337/1.-LD-NO.1-TENTANG-APBDP-THN-2011hh.pdf
+sha256: 36e3dfc4f3c1ef659b3d7d017a11e1503abb1c9bfb77e7f0474d274d934c8c21
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+quality:
+  words: 1274
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

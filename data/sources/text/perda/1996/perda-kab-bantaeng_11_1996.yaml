@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_11_1996
+jenis: perda
+tahun: '1996'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1996/perda-kab-bantaeng_11_1996.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401514/PERDA%20NO%2011%20TH%201996%20TTG%20PERUbahan%20ketiga%20perda%20no%202%20th%201978%20TTG%20PEMUNGUTAN%20SEWA%20ATAS%20PENGGUNAAAN%20BANGUNAN%20LOS2%20PASAR%20DLM%20KAB%20BANTAENG.pdf
+sha256: 2d3f9df2d82256f6b96dbcea5e7ba0d4171651e1a1b57bbb04cc383c67e30b48
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 395
+  known: 0.81
+  low_pages: [3]
+  doubtful_pages: [1, 3, 4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [81% of the words are known, 'page 3: under 70% of its words known']
