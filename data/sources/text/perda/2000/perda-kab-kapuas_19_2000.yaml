@@ -1,0 +1,25 @@
+id: perda-kab-kapuas_19_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-kapuas_19_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/235004/PERDA%20KAB%20KPS%20NO19_%20TENTANG%20PERUBAHAN%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TAHUN%20ANGGARAN%202000.pdf
+sha256: 82137dc030c6f4547c7d12bf1cf9a2fb54caba2da0edd00bda6b45ad382a32eb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 873
+  known: 0.967
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

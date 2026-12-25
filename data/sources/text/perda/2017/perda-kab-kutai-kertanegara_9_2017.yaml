@@ -1,0 +1,25 @@
+id: perda-kab-kutai-kertanegara_9_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-kutai-kertanegara_9_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/361345/Perda%20Kukar%209-2017%20ttg%20Perubahan%20APBD%202017.pdf
+sha256: 5864b07a9b6c449afd1e22deed74f7f5457c3549c92c5f3fdd340d31334511c8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1443
+  known: 0.98
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
