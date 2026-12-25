@@ -1,0 +1,20 @@
+id: perda-kota-kediri_2_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-kediri_2_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/77464/2%20PERDA%202018%20ttg%20PENYELENGGARAAN%20KEARSIPAN_dinas%20arsip.pdf
+sha256: 67ca631db36e37431d2016163d24ba42a0967ed5fbc86e9cdf9de97b913c1060
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 40
+quality:
+  words: 6816
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

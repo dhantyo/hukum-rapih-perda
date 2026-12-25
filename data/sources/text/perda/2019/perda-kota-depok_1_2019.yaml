@@ -1,0 +1,26 @@
+id: perda-kota-depok_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-depok_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/191653/PERDA%20NO%201%20TAHUN%202019%20RENCANA%20PEMBANGUNAN%20DAN%20PENGEMBANGAN%20PERUMAHAN%20DAN%20KAWASAN%20PERMUKIMAN%20KOTA%20DEPOK%20TAHUN%202019-2039%20FULL.pdf
+sha256: 78477d213c216c5bbd6c6c3f129ce145c43b2108dca2d1ada73c056b81f28663
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 94
+ocr:
+  engine: indra
+  version: 1
+  pages: [68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 11418
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [70, 80]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 70: a picture and no text', 'page 80: a picture and no text']

@@ -1,0 +1,22 @@
+id: perda-kab-purworejo_14_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-purworejo_14_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/373580/Perda%20Kabupaten%20Purwerejo%20N0.14%20Tahun%202009_ocr.pdf
+sha256: 66855b2124ad3175137d37cdb99b65c17cdcdc1ab5c75635d96a96c131775fc5
+bpk_sha256: 8269a2397825f84d7ff76c2dbe3908522ddabf38a4c99462edec193c7a96cd9b
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+quality:
+  words: 1519
+  known: 0.978
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
