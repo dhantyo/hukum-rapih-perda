@@ -1,0 +1,26 @@
+id: perda-kota-ambon_7_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kota-ambon_7_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/417528/Perda%20No%207%20Tahun%202025%20RPJPD%20Kota%20Ambon%20Tahun%202025-2045.pdf
+sha256: 181a841a05c030460d599d96b07bbaf516108de5f3bd49c447727a3904633494
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 234
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 56581
+  known: 0.975
+  low_pages: [1]
+  doubtful_pages: [1]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1: under 70% of its words known']
