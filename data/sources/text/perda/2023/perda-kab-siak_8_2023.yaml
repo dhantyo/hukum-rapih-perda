@@ -1,0 +1,26 @@
+id: perda-kab-siak_8_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-siak_8_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/369946/PERBUP%20NOMOR%208%20TAHUN%202023%20PJK%20INSENTIF%20DINAS%20PU.pdf
+sha256: c84a2e4976a73b5ab10623090afa9e44faeab22af988c24c5eef0865971f90c2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1160
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

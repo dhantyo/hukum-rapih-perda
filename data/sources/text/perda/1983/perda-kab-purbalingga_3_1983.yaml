@@ -1,0 +1,20 @@
+id: perda-kab-purbalingga_3_1983
+jenis: perda
+tahun: '1983'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1983/perda-kab-purbalingga_3_1983.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/316122/Perda%20no%203%20tahun%201983%20ocr.pdf
+sha256: 7ba5cdda2dd0060c1dee709d3cd58ede850551248346c3d1351598a711ce3b10
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+quality:
+  words: 680
+  known: 0.966
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

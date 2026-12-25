@@ -1,0 +1,26 @@
+id: perda-kab-balangan_11_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-balangan_11_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/355063/2022%20PD%20NO%2011%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TA%202023.pdf
+sha256: f0b76e6d4015250bf98ec1ae22c6253c11c9c9c9f15165b7120cfcf525dfe757
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3447
+  known: 0.983
+  low_pages: []
+  doubtful_pages: [15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

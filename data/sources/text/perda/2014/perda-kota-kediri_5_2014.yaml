@@ -1,0 +1,20 @@
+id: perda-kota-kediri_5_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-kediri_5_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/25095/SALINAN%20Perda%20Nomor%205%20Tahun%202014%20ttg%20Satpol%20PP.pdf
+sha256: ad818d7a30389b8c67f013442c0f5f2f5228aed034348ba4746a25fda28ff0c1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+quality:
+  words: 2555
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

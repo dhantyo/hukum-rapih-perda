@@ -1,0 +1,27 @@
+id: perda-kab-konawe_6_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-konawe_6_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/4939/Perda%20Konawe%20No.06%20Tahun%202008.pdf
+sha256: e618e7dc018dc6124778d662fe17ee3bdeec3389c76130f967c214cd9e3ffcab
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2458
+  known: 0.895
+  low_pages: [18, 19]
+  doubtful_pages: [1, 4, 5, 6, 7, 8, 18, 19]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [90% of the words are known, 'page 18: under 70% of its words known', 'page 19: under 70% of
+    its words known']

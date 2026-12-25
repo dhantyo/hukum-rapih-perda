@@ -1,0 +1,20 @@
+id: perda-prov-jawa-timur_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-jawa-timur_5_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/312269/Perda%20No.%205%20Tahun%202020%20tentang%20Perubahan%20Ketiga%20Atas%20Perda%20No.%2011%20Tahun%202016%20ttg%20Perangkat%20Daerah.pdf
+sha256: f29b37f7a4fe005ae45809cd454d13a702bdf7cd5c2c4b45516935a396940875
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+quality:
+  words: 1812
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

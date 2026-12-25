@@ -1,0 +1,26 @@
+id: perda-kab-kebumen_7_1987
+jenis: perda
+tahun: '1987'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1987/perda-kab-kebumen_7_1987.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/365640/Perda%20Kab%20Kebumen%20Tahun%201987%20No%207_ocr.pdf
+sha256: 2ebd7bfc2f0082a68692646d72fcc23fd5144f2d3796c21ad3a0cb371efc516a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2021
+  known: 0.901
+  low_pages: []
+  doubtful_pages: [3, 7, 9, 10, 12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
