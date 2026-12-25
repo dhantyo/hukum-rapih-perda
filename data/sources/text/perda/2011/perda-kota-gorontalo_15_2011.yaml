@@ -1,0 +1,22 @@
+id: perda-kota-gorontalo_15_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-gorontalo_15_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/5052/perda%20no%2015%20tahun%202011%20tentang%20retribusi%20terminal.pdf
+sha256: 187f81b2c2c32a7bfe2d7086e8d711167bea12a8b87fb7bbec12cdbb63bf0f96
+bpk_sha256: 38e65111af66874abc27ebf2e2da1babdab9f784c761d11fd4396e682b3c52c8
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+quality:
+  words: 3020
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

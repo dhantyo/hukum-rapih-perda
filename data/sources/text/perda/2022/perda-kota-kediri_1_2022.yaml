@@ -1,0 +1,20 @@
+id: perda-kota-kediri_1_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-kediri_1_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/212449/PERDA_1_Perubahan_Perda_Ketertiban_Umum_NOREG.pdf
+sha256: 15d5487c00edb7f3cad95596a0666a2439fa1b1528e897a05ee20b15f9bc159d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+quality:
+  words: 2333
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

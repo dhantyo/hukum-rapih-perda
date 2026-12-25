@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_16_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-temanggung_16_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/163658/PERDA_NO_16_TAHUN_2020_TENTANG_PERUBAHAN_ANGGARAN_PENDAPATAN_DAN_BELANJA_DAERAH_KABUPATEN_TEMANGGUNG_TA_2020_salinan.pdf
+sha256: 2da397281cd805d3a47f79fe120a26e0398e4b767936b7e00b1740212ef032ca
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1395
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

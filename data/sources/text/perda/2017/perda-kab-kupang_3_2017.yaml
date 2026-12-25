@@ -1,0 +1,26 @@
+id: perda-kab-kupang_3_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-kupang_3_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/136916/PERDA%20NOMOR%203%20TAHUN%202017%20TENTANG%20HAK%20KEUANGAN%20DAN%20ADMINSTRATIF%20PIMPINAN%20DAN%20ANGGOTA%20DPRD%20KAB%20KUPANG.pdf
+sha256: b10799cff2d24f2e6157d0b27aec8e4b93e8b84f23825f4eeb26607575cfeb4c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3635
+  known: 0.988
+  low_pages: []
+  doubtful_pages: [13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

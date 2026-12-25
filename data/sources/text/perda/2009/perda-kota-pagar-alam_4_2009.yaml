@@ -1,0 +1,20 @@
+id: perda-kota-pagar-alam_4_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kota-pagar-alam_4_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/21933/Perda-4_2009-Perubahan-Pertama-Perda-3_2006.pdf
+sha256: 5ae88fdd5ed35aa8058df35c89f7c7261a9adcd3cee2bb33882a8755095cfa41
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+quality:
+  words: 515
+  known: 0.975
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

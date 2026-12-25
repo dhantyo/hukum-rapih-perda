@@ -1,0 +1,30 @@
+id: perda-kab-belu_3_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-belu_3_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/408543/Perda.%20Kab.%20Belu%20No.%203%20Tahun%202025.pdf
+sha256: 8cd8ed2e9b0e486afc2a42b196216a78f1edba1b4965046fbffa0efea09db947
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 444
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 444]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 63338
+  known: 0.966
+  low_pages: [1, 38, 52, 53, 54, 55, 117, 118, 119, 120, 121]
+  doubtful_pages: [1]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1: under 70% of its words known', 'page 38: under 70% of its words known', 'page 52:
+    under 70% of its words known', 'page 53: under 70% of its words known', 'page 54: under 70% of its
+    words known', 'page 55: under 70% of its words known', 'page 117: under 70% of its words known', 'page
+    118: under 70% of its words known', 'page 119: under 70% of its words known', 'page 120: under 70%
+    of its words known', 'page 121: under 70% of its words known']

@@ -1,0 +1,26 @@
+id: perda-kab-luwu-timur_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-luwu-timur_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/393957/PERDA%20NO.2%20TAHUN%202023%20TTG%20PENYELENGGARAAN%20PERIZINAN%20BERUSAHA%20%26%20NON%20BERUSAHA%20DI%20DAERAH_01.pdf
+sha256: 33b6b1be7bf73e4cc41533a892503d274d797dba3a4be478500b25f0d4c11d0c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3380
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

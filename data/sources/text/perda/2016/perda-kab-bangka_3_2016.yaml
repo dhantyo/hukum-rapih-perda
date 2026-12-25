@@ -1,0 +1,20 @@
+id: perda-kab-bangka_3_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-bangka_3_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/812/Salinan%20Perda%20No.%203%20Tahun%202016%20ttg%20Perubahan%20Administrasi%20Kependudukan.pdf
+sha256: 6caa0f49486201302b5ca0817a0f0ef2a2ecfef72fd0f90f41fe9abc63490ff8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 30
+quality:
+  words: 7219
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
