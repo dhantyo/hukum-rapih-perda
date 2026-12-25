@@ -1,0 +1,26 @@
+id: perda-kab-tana-tidung_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-tana-tidung_5_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/258818/PD%20KTT%205-2020.pdf
+sha256: 026dcbe46b4c4a1d40d8dbab853ceafbf70cef19738f6d70445b99875edc17d3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2018
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
