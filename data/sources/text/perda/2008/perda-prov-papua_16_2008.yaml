@@ -1,0 +1,20 @@
+id: perda-prov-papua_16_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-prov-papua_16_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/116439/PERDA%20NOMOR%2016%20TAHUN%202008.pdf
+sha256: 63208fdef66cc71ce43be68bb899ab89d6a475280b315ec69c50546698a2e76d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+quality:
+  words: 2320
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

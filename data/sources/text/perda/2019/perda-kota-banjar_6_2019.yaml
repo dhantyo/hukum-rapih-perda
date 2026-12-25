@@ -1,0 +1,20 @@
+id: perda-kota-banjar_6_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-banjar_6_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/127865/PERDA%20NOMOR%206%20TAHUN%202019%20TTG%20PERTANGGUNGJAWABAN%20APBD%202018.pdf
+sha256: bf5ab35012717019c26221654dc512addcce9b554301fd72da37745d87df5f42
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+quality:
+  words: 1928
+  known: 0.922
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

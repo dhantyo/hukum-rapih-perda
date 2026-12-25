@@ -1,0 +1,26 @@
+id: perda-kota-ternate_7_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-ternate_7_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/115029/PERATURAN%20DAERAH%20KOTA%20TERNATE%20NO.%207%20TAHUN%202011%20TENTANG%20PAJAK%20PARKIR.pdf
+sha256: 2b4c88570629477d0c3de4f60573f48dcee61438c1a05fa8b1413af0a369efda
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4362
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

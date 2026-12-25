@@ -1,0 +1,20 @@
+id: perda-kota-bogor_4_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-bogor_4_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/33101/PERDA%20NO%204%20TH%202015%20TTG%20PERUBAHAN%20PERDA%20NO%2016%20TAHUN%202008%20TENTANG%20PENYELENGGARAAN.pdf
+sha256: 9e21f62f12d460a345fa63cfd00adf40b79f2e244d78c929eda891ad8e8d6d22
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 40
+quality:
+  words: 5109
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

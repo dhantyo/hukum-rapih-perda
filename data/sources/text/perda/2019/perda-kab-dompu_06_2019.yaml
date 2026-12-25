@@ -1,0 +1,26 @@
+id: perda-kab-dompu_06_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-dompu_06_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/104702/PERDA%20NO.06%20TAHUN%202019%20Perubahan%20atas%20Peraturan%20Daerah%20No.02%20Tahun%202015%20Tentang%20Tata%20Cara%20Pengangkatan%20dan%20Pemberhentian%20Perangkat%20Desa.pdf
+sha256: dafd8f98e5f4d4a9723281db6a172a6b92f6299ef9ade08eb9575e7a8e175987
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1487
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

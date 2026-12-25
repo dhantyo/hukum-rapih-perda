@@ -1,0 +1,20 @@
+id: perda-kota-pagar-alam_3_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-pagar-alam_3_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/320307/Perda%20Kota%20PagarAlam%20No%203%20Tahun%202023.pdf
+sha256: f5c23935f4d64df485db8a99cdf11c595859ca158115d3fe47eebd93726ee3f2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 27
+quality:
+  words: 4405
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
