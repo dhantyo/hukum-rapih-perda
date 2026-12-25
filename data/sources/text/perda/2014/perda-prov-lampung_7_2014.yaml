@@ -1,0 +1,26 @@
+id: perda-prov-lampung_7_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-prov-lampung_7_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/105000/P_LAMPUNG_7_2014.pdf.pdf
+sha256: 0bb95491717b9ee8bcd79123a7897144f61726645ffa8628cb9632c23f885f84
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1319
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

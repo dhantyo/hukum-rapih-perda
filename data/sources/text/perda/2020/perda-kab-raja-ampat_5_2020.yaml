@@ -1,0 +1,26 @@
+id: perda-kab-raja-ampat_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-raja-ampat_5_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/365599/PERDA%20KAB.RAJA%20AMPAT%20NOMOR%205%20TAHUN%202020.pdf
+sha256: 0c26f069153788a5d863d68bc580d6e36c23e2c7c20d3d1f7b0e242f97f8fe21
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1255
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

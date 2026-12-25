@@ -1,0 +1,20 @@
+id: perda-kab-sarolangun_2_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-sarolangun_2_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/215128/PERDA%20NOMOR%202%20TAHUN%202021.pdf
+sha256: 769c96ce143d6f3b0783871f1232fe7f7323580e665b6026367aa5e6da24cb52
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+quality:
+  words: 1815
+  known: 0.96
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kota-solok_2_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-solok_2_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/280711/PERDA%20THN%202021%20NO.%202%20Ttg%20Perubahan%20PERDA%20No%205-2016%20Ttg%20Pembentukan%20dan%20Susunan%20Perangkat%20Daerah.pdf
+sha256: 528e558ceedb507449f0504f4a594f259ae7b0a14a16faca643fbac0d19060f1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1314
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

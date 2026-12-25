@@ -1,0 +1,20 @@
+id: perda-prov-bengkulu_1_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-prov-bengkulu_1_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12744/1.-PERDA-NOMOR-1-TAHUN-2013-TENTANG-PANAS-BUMI.pdf
+sha256: 8b52a7a982b6984ff0ab61afe2bfe9c88cfec391d1a54030a9bab0c16aed0383
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 40
+quality:
+  words: 8042
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
