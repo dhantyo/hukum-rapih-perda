@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_5_1998
+jenis: perda
+tahun: '1998'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1998/perda-kab-temanggung_5_1998.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/333698/PERDA_kab__No_5_Tahun_1998_tentang_PENETAPAN_SISA_PERHITUNGAN_ANGGARAN_PENDAPATAN_DAN_BELANJA_DAERAH_KABUPATEN_DAERAH_TINGKAT_II_TEMANGGUNG_TAHUN_ANGGARAN_199719981_ocr.pdf
+sha256: b532a6f0cbb621ccbfd152d6fd9f5b0105a9972191c438a84ff3a71920c58831
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 892
+  known: 0.959
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

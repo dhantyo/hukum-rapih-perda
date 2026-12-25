@@ -1,0 +1,26 @@
+id: perda-kab-barito-utara_3_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-barito-utara_3_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/267634/Perda%20Barito%20Utara%20Nomor%203%20Tahun%202020.pdf
+sha256: 9f1962d18b8c78f7f7514b61f9444deba4d446c6b5667b4e78b8c6d15b052306
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 24
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5948
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

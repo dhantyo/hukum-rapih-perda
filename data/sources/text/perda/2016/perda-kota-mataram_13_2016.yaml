@@ -1,0 +1,20 @@
+id: perda-kota-mataram_13_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-mataram_13_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/64984/PERDA%20Nomor%2013%20Tahun%202016%20-%20Perubahan%20atas%20Perda%203%202011%20ttg%20Pajak%20Hiburan.pdf
+sha256: dfa08f3b56031fd67feb513d433b5dd5ab570433ca8cdaba978207c15f17c219
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+quality:
+  words: 779
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

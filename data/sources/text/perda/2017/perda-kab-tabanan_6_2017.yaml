@@ -1,0 +1,20 @@
+id: perda-kab-tabanan_6_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-tabanan_6_2017.doc
+bpk_url: https://peraturan.bpk.go.id/Download/77374/PERDA%20NO.6%20TH.%202017.doc
+sha256: 6cf5b5d2da87237a154ce03bf450d6c305eeab0eeb17e33b6c84a440bfb857b7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+quality:
+  words: 2949
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [17]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 17: a picture and no text']

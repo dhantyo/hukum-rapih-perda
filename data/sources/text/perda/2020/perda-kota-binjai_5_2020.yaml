@@ -1,0 +1,20 @@
+id: perda-kota-binjai_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-binjai_5_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/395367/Perda%20Kota%20Binjai%20Nomor%205%20Tahun%202020.pdf
+sha256: 572d0d92065d11d79602fc57a8c7608cea92b3d62b5c784c3d9b13b59493fe1f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 61
+quality:
+  words: 13260
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
