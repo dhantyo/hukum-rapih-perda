@@ -1,0 +1,26 @@
+id: perda-kab-wakatobi_5_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-wakatobi_5_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/410381/PERDA%20NO.%205%20THN%202025%20TTG%20PENYELENGGERAAN%20PERLINDUNGAN%20PEREMPUAN%20DAN%20ANAK.pdf
+sha256: 0989e53e776e29bb579327052fd888a8eb11ffb5da90610fe5a86ab8e1926746
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3311
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

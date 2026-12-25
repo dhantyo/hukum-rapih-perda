@@ -1,0 +1,26 @@
+id: perda-kota-pekalongan_6_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kota-pekalongan_6_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/354072/2007perdapekalongan3375006-OCR.pdf
+sha256: 3ffdcaa337e17ac2b6060a460a0cdbb58117410597cca6fb46872efbb7fb4191
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1280
+  known: 0.925
+  low_pages: []
+  doubtful_pages: [4, 8, 9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
