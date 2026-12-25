@@ -1,0 +1,21 @@
+id: perda-kab-sukabumi_6_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-sukabumi_6_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/223751/19perda-no-6-ttg-pemecahan-desa-waluran.pdf
+sha256: f4391ffbcb8bb5f61bd1577dc76b598ae389595addfe191036f38bfad259d062
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 1535
+  known: 0.907
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [7, 8, 9]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 7: a picture and no text', 'page 8: a picture and no text', 'page 9: a picture and no
+    text']

@@ -1,0 +1,26 @@
+id: perda-kab-merangin_11_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-merangin_11_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/338451/Perbup%20No.%2011%20Tentang%20Penilaian%20Kinerja%20ASN%20Tahun%202023.pdf
+sha256: a2651bd6c5e2c694fc7f779339ba921823f7cf260c00cc4cd83954d1d598d8de
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 173
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 20, 21, 116]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 30385
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

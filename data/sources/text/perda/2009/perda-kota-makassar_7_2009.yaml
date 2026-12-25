@@ -1,0 +1,22 @@
+id: perda-kota-makassar_7_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kota-makassar_7_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/37740/PERDA-NO.-7-TAHUN-2009-KESEHATAN.pdf
+sha256: be226c8d57b12c265b298f2fa40b3773a8ed3826c3dd40f1ef48ffc130cddb39
+bpk_sha256: d750fdba84924425db3ded7efdfc04cf46adc3a0db1f0c822f31f75ca183f8ca
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+quality:
+  words: 2181
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

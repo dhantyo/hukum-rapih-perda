@@ -1,0 +1,26 @@
+id: perda-kab-banyuasin_5_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-banyuasin_5_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/268256/PERDA%20NO%205%20TAHUN%202022.pdf
+sha256: 824fc763aeb1d2b93d6e25ab96af29eabe4895e34b14e67af7890dbb40615189
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1624
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

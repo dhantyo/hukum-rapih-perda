@@ -1,0 +1,20 @@
+id: perda-kota-cirebon_10_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-cirebon_10_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/131150/PERDA102017.pdf
+sha256: 40875a09ce65b44051044ffb3277ab4c8b89b05278b82a931239f8ca48533987
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 22
+quality:
+  words: 3416
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

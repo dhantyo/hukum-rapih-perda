@@ -1,0 +1,20 @@
+id: perda-kota-pasuruan_17_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-pasuruan_17_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/11929/Perda.17-2012.Irigasi.pdf
+sha256: e5c45c091096f1765639821ed4c07842d19f881767a2893df88fe20df31d1b01
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 36
+quality:
+  words: 8431
+  known: 0.968
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

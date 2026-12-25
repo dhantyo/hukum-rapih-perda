@@ -1,0 +1,26 @@
+id: perda-kab-berau_14_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-berau_14_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/238777/PERDA%20BERAU%2014-2020%20PERUBAHAN%20ATAS%20PERDA%20NOMOR%205%20TAHUN%201998%20TENTANG%20PEMBENTUKAN%20PERUSAHAAN%20DAERAH%20BHAKTI%20PRAJA%20KABUPATEN%20DAERAH%20TINGKAT%20II%20KABUPATEN%20BERAU.pdf
+sha256: a1394c9b8d4209adb6fd2b27353b6abf09face29197a6a062db92839eca08c78
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2014
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

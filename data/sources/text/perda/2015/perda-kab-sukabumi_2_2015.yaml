@@ -1,0 +1,20 @@
+id: perda-kab-sukabumi_2_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-sukabumi_2_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/163436/2.%20PERDA%20LINGKUNGAN%20HIDUP.pdf
+sha256: 51699040ef3831bf81ff8829c2e443dfb978d3f6c06db173a3e0fdfc78e2c352
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 34
+quality:
+  words: 8300
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

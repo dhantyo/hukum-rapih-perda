@@ -1,0 +1,26 @@
+id: perda-kota-gunungsitoli_3_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-gunungsitoli_3_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/216303/Perda%20No%203%20Tahun%202021_Irigasi.pdf
+sha256: 4197750fa2d15d134573d0ca6ebe462dfefe1eb129bfe3a64dff385e64c37956
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 58
+ocr:
+  engine: indra
+  version: 1
+  pages: [35]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 12241
+  known: 0.99
+  low_pages: []
+  doubtful_pages: [35]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

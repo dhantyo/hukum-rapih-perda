@@ -1,0 +1,26 @@
+id: perda-kota-tarakan_4_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-tarakan_4_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/358466/Perda%20Tarakan%2004-2023.pdf
+sha256: 026d933e91ae8e24f71d8a429614f7a3e0f0bb743759272ed1b7ec1bf2d51855
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2898
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

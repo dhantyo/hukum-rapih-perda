@@ -1,0 +1,26 @@
+id: perda-kab-mamuju_4_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-mamuju_4_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/353174/Perda%20Mamuju%20Nomor%204%20Tahun%202020.pdf
+sha256: 0c406742aa290d0e5ee00869cd61897e0e9d51735a728a97024ccfcd7734ed76
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1920
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

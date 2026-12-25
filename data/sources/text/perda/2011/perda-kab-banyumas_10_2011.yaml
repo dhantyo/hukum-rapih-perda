@@ -1,0 +1,30 @@
+id: perda-kab-banyumas_10_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-banyumas_10_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/350682/Peraturan-Nomor-10-Tahun-2011-tentang-rencana-tata-ruang-wilayah-kabupaten-banyumas-tahun-2011-2031-OCR.pdf
+sha256: 7e7ca8cd16b4b7d354c8805eb65ba90042586c09feb347e09f05566cb59543df
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 188
+ocr:
+  engine: indra
+  version: 1
+  pages: [166]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 25155
+  known: 0.925
+  low_pages: [55, 59, 159, 160, 161, 162, 163, 164, 166, 168, 171]
+  doubtful_pages: [166]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 55: under 70% of its words known', 'page 59: under 70% of its words known', 'page 159:
+    under 70% of its words known', 'page 160: under 70% of its words known', 'page 161: under 70% of its
+    words known', 'page 162: under 70% of its words known', 'page 163: under 70% of its words known',
+  'page 164: under 70% of its words known', 'page 166: under 70% of its words known', 'page 168: under
+    70% of its words known', 'page 171: under 70% of its words known']

@@ -1,0 +1,20 @@
+id: perda-kota-ambon_10_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-ambon_10_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/23096/PERDA%20NO.10%202014.pdf
+sha256: b1e8ad98e5f235060ebf57134293841881df1f1991de84b162eab12c5d54b844
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+quality:
+  words: 3475
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
