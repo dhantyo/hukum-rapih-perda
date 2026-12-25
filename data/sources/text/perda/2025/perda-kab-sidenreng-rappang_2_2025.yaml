@@ -1,0 +1,26 @@
+id: perda-kab-sidenreng-rappang_2_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-sidenreng-rappang_2_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/397544/PERATURAN%20DAERAH%20NOMOR%202%20TAHUN%202025%20TENTANG%20PENGEMBANGAN%20DAN%20PELINDUNGAN%20KOPERASI%20DAN%20USAHA%20MIKRO.pdf
+sha256: 72dac39f427e4ab241e466f803de1e61cd1209132a0bf051a9a9fa2c7bd2f820
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4038
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

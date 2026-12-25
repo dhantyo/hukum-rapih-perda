@@ -1,0 +1,29 @@
+id: perda-kota-pekalongan_6_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-pekalongan_6_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/247271/2022perda3375006.pdf
+sha256: 9d76c9d3124c0e9b67fa032531b9d150148c33a1fa5cac1404baac283680cae9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1022
+ocr:
+  engine: indra
+  version: 1
+  pages: [10, 33, 35, 551, 552, 553, 554, 556, 558, 562, 565, 566, 568, 572, 573, 574, 578, 579, 581,
+    582, 586, 588, 589, 590, 591, 592, 593, 594, 595, 596, 597, 598, 599, 600, 601, 602, 603, 604, 605,
+    606, 607, 608, 614, 621, 661, 663, 664, 666, 668, 670, 671]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 205834
+  known: 0.962
+  low_pages: [939, 944, 958]
+  doubtful_pages: [572, 574, 578, 581, 588, 661]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 939: under 70% of its words known', 'page 944: under 70% of its words known', 'page 958:
+    under 70% of its words known']

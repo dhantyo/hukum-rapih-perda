@@ -1,0 +1,26 @@
+id: perda-kab-purbalingga_6_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-purbalingga_6_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/311344/PERDA%20NO%206%20TH%202021%20-%20lampiran%20blm%20ada%20ocr.pdf
+sha256: 6ce26df4b4078ede2e4d2ee80e6f39df200913948c84a78b77199c453921010f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2194
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

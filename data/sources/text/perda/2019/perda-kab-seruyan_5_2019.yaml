@@ -1,0 +1,28 @@
+id: perda-kab-seruyan_5_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-seruyan_5_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/349716/Perda%20Kab%20Seruyan%20No%205%20Tahun%202019.pdf
+sha256: 26f5f2e74886388d578c073e6d6e6f1628580db943d599cea5ffd3e943124c7a
+bpk_sha256: cd2e17ec8481c38175c49d323b988d7f406b9f33960c78c9de6cea8b57326e8a
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 126
+ocr:
+  engine: indra
+  version: 1
+  pages: [93, 100, 101, 102, 126]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 26715
+  known: 0.955
+  low_pages: []
+  doubtful_pages: [93, 100, 101, 102, 126]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
