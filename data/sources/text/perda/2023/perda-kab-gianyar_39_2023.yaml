@@ -1,0 +1,26 @@
+id: perda-kab-gianyar_39_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-gianyar_39_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/326949/2023pb5104039gianyar.pdf
+sha256: 04b18ea27d16920940568012addfadc4643d8c5093b9d254547cd3e4b7efd594
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1410
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-majene_2_2013_2
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-majene_2_2013_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/261221/PENJELASAN%20PERDA%20NO.%202%20TAHUN%202013.pdf
+sha256: 29a34aaf277b5b967168a4424fb323db51aa4bc3536ced7ebb596870204b2dab
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 460
+  known: 1.0
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

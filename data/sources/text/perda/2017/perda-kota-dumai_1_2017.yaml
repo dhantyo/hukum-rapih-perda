@@ -1,0 +1,20 @@
+id: perda-kota-dumai_1_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-dumai_1_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/228365/Pencabutan%20Perda%2018%20Tahun%202011%201.pdf
+sha256: 820026a1e129e175a9175ba0d4b9ba8c7fece810d42b47dcd4b929a9775dc506
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+quality:
+  words: 567
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-sabang_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-sabang_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/132210/Qanun%20No.%202%20Tahun%202016.pdf
+sha256: b89ef4228e79dc126aa92cb15348ccfba56fc8b3743d5872ce88068aef0515d2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+quality:
+  words: 2474
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

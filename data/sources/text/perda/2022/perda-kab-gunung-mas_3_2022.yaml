@@ -1,0 +1,26 @@
+id: perda-kab-gunung-mas_3_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-gunung-mas_3_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/270018/Perda%20Gunung%20Mas%20No.3%20Tahun%202022%20ttg%20Perlindungan,%20Pemberdayaan%20Nelayan%20dan%20Pembudi%20Daya%20Ikan.pdf
+sha256: e2da687a8dccb746f520bb76af70d9e00937518088e16ff8f592c6556d80a23b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3938
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

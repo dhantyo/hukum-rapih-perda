@@ -1,0 +1,26 @@
+id: perda-kab-tulungagung_17_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-tulungagung_17_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/25382/PERDA%20NOMOR%2017%20TH%202015.pdf
+sha256: eb39988a3b42a58350413363c70a6e12762e1d8d1ff90a177abb2843fe6f3c91
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2166
+  known: 0.958
+  low_pages: []
+  doubtful_pages: [11, 12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
