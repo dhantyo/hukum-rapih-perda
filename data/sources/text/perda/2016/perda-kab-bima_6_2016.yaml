@@ -1,0 +1,20 @@
+id: perda-kab-bima_6_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-bima_6_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/37132/PERDA%20No.%206%20thn%202016.pdf
+sha256: ff3f82762c4b484e2fb4f98a93a8bbf80be5078aa205e71488a6713b8147e95b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+quality:
+  words: 1926
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
