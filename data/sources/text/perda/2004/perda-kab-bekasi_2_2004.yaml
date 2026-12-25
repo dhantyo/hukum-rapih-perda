@@ -1,0 +1,20 @@
+id: perda-kab-bekasi_2_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kab-bekasi_2_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/345031/Perda%20Nomor%202%20Tahun%202004%20-%20perhitungan%20APBD%20Tahun%20anggaran%202003.pdf
+sha256: 9aa3a21bd2779f442ac235a2ef4776c3652d256a8b30dfe0ac91996183bd3b53
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+quality:
+  words: 881
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

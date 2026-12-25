@@ -1,0 +1,20 @@
+id: perda-kota-pontianak_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-pontianak_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/88514/perda-nomor-1-tahun-2018.pdf
+sha256: eabcaf3da906f44205f5d283bf40d523b225fcaec07b9dc8a2fa1356fb67c90e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+quality:
+  words: 2932
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

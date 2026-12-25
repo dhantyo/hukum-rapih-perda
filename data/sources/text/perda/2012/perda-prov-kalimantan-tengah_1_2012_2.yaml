@@ -1,0 +1,20 @@
+id: perda-prov-kalimantan-tengah_1_2012_2
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-prov-kalimantan-tengah_1_2012_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/32467/Lamp.I-IX%20Perda_1_2012.pdf
+sha256: 48405a4ce9debc78561080c4290ea9a87f01590bb16df649dae06281ba7a56f2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+quality:
+  words: 2267
+  known: 0.955
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

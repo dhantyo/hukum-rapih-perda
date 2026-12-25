@@ -1,0 +1,30 @@
+id: perda-kab-gunung-mas_1_2019_8
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-gunung-mas_1_2019_8.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/114220/Perda%20Gunung%20Mas%20Nomor%201%20tahun%202019%20ttg%20Perub%20Perda%20No%2012%20Tahun%202014_8.pdf
+sha256: a87b7208e77d39b6062fb79195aa526073929f4991c1374f5eb92528b7ac41fb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 25
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3748
+  known: 0.773
+  low_pages: [10, 12, 13, 15, 17, 18, 19, 20, 21, 22, 25]
+  doubtful_pages: [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [77% of the words are known, 'page 10: under 70% of its words known', 'page 12: under 70% of
+    its words known', 'page 13: under 70% of its words known', 'page 15: under 70% of its words known',
+  'page 17: under 70% of its words known', 'page 18: under 70% of its words known', 'page 19: under 70%
+    of its words known', 'page 20: under 70% of its words known', 'page 21: under 70% of its words known',
+  'page 22: under 70% of its words known', 'page 25: under 70% of its words known']

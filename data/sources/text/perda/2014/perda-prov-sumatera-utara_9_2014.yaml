@@ -1,0 +1,26 @@
+id: perda-prov-sumatera-utara_9_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-prov-sumatera-utara_9_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/10630/Perda%20%20Nomor%20%209%20Tahun%202014%20Tentang%20Perubahaan%20APBD.pdf
+sha256: a72facfbcd07051f6a9ff4bf2668cb441a8a09c6f08435086a10496e38a1694d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1599
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

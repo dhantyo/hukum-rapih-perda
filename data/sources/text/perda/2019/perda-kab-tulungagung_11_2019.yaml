@@ -1,0 +1,26 @@
+id: perda-kab-tulungagung_11_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-tulungagung_11_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/158225/PERDA%20NOMOR%2011%20TAHUN%202019%20TENTANG%20PENCABUTAN%20PERDA%20KABUPATEN%20TULUNGAGUNG%20NOMOR%201%20TAHUN%202015%20TENTANG%20PENGELOLAAN%20KEUANGAN%20DESA.pdf
+sha256: 3bd0b09e77c45a5e4e72cca750fc97fb45cf2e56dcf817d2833e18e8d6900e75
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 608
+  known: 0.957
+  low_pages: []
+  doubtful_pages: [3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

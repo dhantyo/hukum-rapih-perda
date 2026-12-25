@@ -1,0 +1,20 @@
+id: perda-kota-malang_5_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-malang_5_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/40106/SALINAN%20PERDA%20NOMOR%205%20TAHUN%202012%20TENTANG%20ORGANISASI%20DAN%20TATA%20KERJA%20SETDA%20SETWAN%20%26%20STAF%20AHLI.pdf
+sha256: 6af7731f6629dcaeb7ad1a89c456d575f541ddcc3383b10507ce53df5eeb48b7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 39
+quality:
+  words: 8818
+  known: 0.821
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [82% of the words are known]

@@ -1,0 +1,20 @@
+id: perda-kota-batu_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kota-batu_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/370749/2024pd3538001.pdf
+sha256: b05d022c44bbdebdbebd528a007847c82645abde550bfcab4899da97a8446b26
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+quality:
+  words: 1436
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

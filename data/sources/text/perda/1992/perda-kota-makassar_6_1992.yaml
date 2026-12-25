@@ -1,0 +1,22 @@
+id: perda-kota-makassar_6_1992
+jenis: perda
+tahun: '1992'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1992/perda-kota-makassar_6_1992.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/37893/PERDA-NO.-6-1992-PERNYATAAN-MODAL-DAERAH.pdf
+sha256: c9e0f16931bb6b20acf887e117f7c8860ba89ccee484c460ad4917fed795465d
+bpk_sha256: d334767d487832f6bd1eea1ccb818dffa5b828ea818cf65d9248e7b5c192352e
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+quality:
+  words: 1592
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-padang-pariaman_3_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-padang-pariaman_3_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/259360/Perda%20No.%203%20tahun%202009.pdf
+sha256: e633cadaf9d6a6420d7188b317cc0c2a4d8b86a45f95f8e15b2a906a1bd6a7df
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 437
+  known: 0.957
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [3]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 3: a picture and no text']

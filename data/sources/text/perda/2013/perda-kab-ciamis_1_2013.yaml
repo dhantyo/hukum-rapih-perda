@@ -1,0 +1,20 @@
+id: perda-kab-ciamis_1_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-ciamis_1_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/325577/PERDA%201%20TAHUN%202013%20PEMBANGUNAN%20BERBASIS%20PEMBERDAYAAN%20DESA.pdf
+sha256: 5a82b46b48a881dfa8b16c1fc40a1869a1b13b16ae55a6d4dba1278bf6be2a27
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 30
+quality:
+  words: 3157
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

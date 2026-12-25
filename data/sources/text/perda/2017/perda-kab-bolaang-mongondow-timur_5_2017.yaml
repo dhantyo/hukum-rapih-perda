@@ -1,0 +1,31 @@
+id: perda-kab-bolaang-mongondow-timur_5_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-bolaang-mongondow-timur_5_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/51057/Color0048.pdf
+sha256: 0b9ee97f8f6bbdf117bd8e7e641d5f3ad92fba6e821da850e368f4b22245525e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 34
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4094
+  known: 0.759
+  low_pages: [4, 6, 10, 12, 16, 18, 28, 30, 32, 34]
+  doubtful_pages: [4, 6, 10, 12, 16, 18, 28, 29, 30, 32, 34]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [76% of the words are known, 'page 4: under 70% of its words known', 'page 6: under 70% of its
+    words known', 'page 10: under 70% of its words known', 'page 12: under 70% of its words known', 'page
+    16: under 70% of its words known', 'page 18: under 70% of its words known', 'page 28: under 70% of
+    its words known', 'page 30: under 70% of its words known', 'page 32: under 70% of its words known',
+  'page 34: under 70% of its words known']

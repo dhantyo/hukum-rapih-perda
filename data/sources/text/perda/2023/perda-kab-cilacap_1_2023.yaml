@@ -1,0 +1,26 @@
+id: perda-kab-cilacap_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-cilacap_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/304539/Perda%20Cilacap%201_2023.pdf
+sha256: 0e3b5fd8a109c1fc5f0927ee1d7ccd2f47652111a054e26688eb485741b26334
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1396
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

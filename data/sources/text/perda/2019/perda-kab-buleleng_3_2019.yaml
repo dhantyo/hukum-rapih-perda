@@ -1,0 +1,22 @@
+id: perda-kab-buleleng_3_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-buleleng_3_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/140418/Peraturan%20Daeran%20Nomor%203%20Tahun%202019.pdf
+sha256: bd640a72c85694bdaefa2a4686534575c065bbb09aaa9af2c9f9cc9f4ad2dfdf
+bpk_sha256: 842a487dedac10250badd9b187c31f0bdd489480cdb2b0868a03e062d15bcf78
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+quality:
+  words: 3973
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

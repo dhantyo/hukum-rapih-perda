@@ -1,0 +1,26 @@
+id: perda-kab-luwu_6_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-luwu_6_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/38812/PERDA-NOMOR-6-TAHUN-2015-TTNG-PLH.pdf
+sha256: c999a552c60727fb6c9d61355ce8ba7d557ae86ecdc859879c34bb6f8b3ce740
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 106
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 94]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 14841
+  known: 0.994
+  low_pages: []
+  doubtful_pages: [94]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
