@@ -1,0 +1,26 @@
+id: perda-kab-kerinci_3_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-kerinci_3_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/213363/Perda%20No%203%20Tahun%202021.pdf
+sha256: ffd441f48e76401108a1b6fb2de1652017e47545db265bb494dafee442bef0a8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2641
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

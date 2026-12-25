@@ -1,0 +1,26 @@
+id: perda-kab-tapanuli-selatan_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-tapanuli-selatan_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/162540/perdano.1tahun2020.pdf
+sha256: ca96c55710bd2890647d1f75ae084c02e66de8ff2931f47896e7502737029ed9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2020
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
