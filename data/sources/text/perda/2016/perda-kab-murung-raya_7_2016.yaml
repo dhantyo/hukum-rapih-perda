@@ -1,0 +1,26 @@
+id: perda-kab-murung-raya_7_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-murung-raya_7_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/239134/Perda%20Murung%20Raya%20Nomor%207%20Tahun%202016%20ttg%20Perangkat%20Desa.pdf
+sha256: 63d7c81207df09f495f81dcf5e422fe03edd84b47a9c6138194122342afa3d8e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2811
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
