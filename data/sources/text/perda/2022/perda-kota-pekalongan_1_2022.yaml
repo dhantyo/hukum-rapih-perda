@@ -1,0 +1,26 @@
+id: perda-kota-pekalongan_1_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-pekalongan_1_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/201820/2022perda3375001.pdf
+sha256: e91e0a103538e043275889b75f1a8121b09733806ec77aecaa9e9095e0277f1b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 46
+ocr:
+  engine: indra
+  version: 1
+  pages: [36]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 8803
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

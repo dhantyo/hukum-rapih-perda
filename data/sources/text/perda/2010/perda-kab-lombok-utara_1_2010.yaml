@@ -1,0 +1,20 @@
+id: perda-kab-lombok-utara_1_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-lombok-utara_1_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/288444/PERDA%20LOMBOK%20UTARA%20NOMOR%201%20TAHUN%202010.pdf
+sha256: bf91555bcce47000dbb2aa860bcad787591d2c93936aa32f53cfab0616bbfb1b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+quality:
+  words: 4166
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
