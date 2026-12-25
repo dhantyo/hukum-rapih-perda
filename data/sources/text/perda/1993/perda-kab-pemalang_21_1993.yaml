@@ -1,0 +1,30 @@
+id: perda-kab-pemalang_21_1993
+jenis: perda
+tahun: '1993'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1993/perda-kab-pemalang_21_1993.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/362514/Perda%20Kab.%20Pemalang%20Tahun%201993%20No%2021_ocr.pdf
+sha256: f7b7c4fbd36329b831027894e103d99887118e99674d7095f0e26460532f6592
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 24
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2958
+  known: 0.724
+  low_pages: [5, 6, 10, 11, 12, 17, 18, 20, 21, 22, 23, 24]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [72% of the words are known, 'page 5: under 70% of its words known', 'page 6: under 70% of its
+    words known', 'page 10: under 70% of its words known', 'page 11: under 70% of its words known', 'page
+    12: under 70% of its words known', 'page 17: under 70% of its words known', 'page 18: under 70% of
+    its words known', 'page 20: under 70% of its words known', 'page 21: under 70% of its words known',
+  'page 22: under 70% of its words known', 'page 23: under 70% of its words known', 'page 24: under 70%
+    of its words known']
