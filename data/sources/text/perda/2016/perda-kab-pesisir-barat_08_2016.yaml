@@ -1,0 +1,20 @@
+id: perda-kab-pesisir-barat_08_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-pesisir-barat_08_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/105765/PERDA_8_2016%20Lambang%20Daerah.pdf
+sha256: d27fc0b27dca557e9711eb666c7268556acf203e5ce09db6cd7c2fa7192671d8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+quality:
+  words: 2047
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [12, 13]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 12: a picture and no text', 'page 13: a picture and no text']

@@ -1,0 +1,26 @@
+id: perda-kab-ciamis_25_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-ciamis_25_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/358035/PERDA%2025%20TAHUN%202001%20ubah%2013%202000%20PEDOMAN%20PEMBENTUKAN%20BADAN%20PERWAKILAN%20DESA.pdf
+sha256: 85f316ca2836ed6ba019ad219c5881764f81de9bd136ca8a07aba3656c75a6d5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1122
+  known: 0.988
+  low_pages: []
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-prov-banten_1_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-prov-banten_1_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/7934/Perda-No.-1-Thn-2011.pdf
+sha256: e460a6b07c11dab0084bb5ae755f25a77bab3582251bbc59f296c68391cb2deb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 39
+quality:
+  words: 8368
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
