@@ -1,0 +1,21 @@
+id: perda-kab-sragen_11_2011_2
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-sragen_11_2011_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/205439/lampiran%20III%20D-ttd%20scan.pdf
+sha256: 988c110a58e32039173253393ea0dab29c1b60e9449f7e3ab073f6ec819889ad
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+quality:
+  words: 159
+  known: 0.541
+  low_pages: [1, 2, 3]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [54% of the words are known, 'page 1: under 70% of its words known', 'page 2: under 70% of its
+    words known', 'page 3: under 70% of its words known']
