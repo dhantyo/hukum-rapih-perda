@@ -1,0 +1,20 @@
+id: perda-kota-mataram_17_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-mataram_17_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/64987/PERDA%20Nomor%2017%20Tahun%202016%20tentang%20PENCEGAHAN%20%26%20PENINGKATAN%20KUALITAS%20PERUMAHAN%20DAN%20PERMUKIMAN%20KUMUH.pdf
+sha256: 86c95e3afd9949648effd99f6889efe9eb43797c949427cec8d50c426db2aeac
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 53
+quality:
+  words: 10792
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

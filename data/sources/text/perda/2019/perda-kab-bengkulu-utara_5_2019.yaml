@@ -1,0 +1,20 @@
+id: perda-kab-bengkulu-utara_5_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-bengkulu-utara_5_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/120505/Perda%20BU%202019-05.pdf
+sha256: 1985945bde4136f2c2daf5b09e095da7f5b20184c929f6bf246460b6ba3391cd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+quality:
+  words: 2095
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

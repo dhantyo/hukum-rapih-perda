@@ -1,0 +1,26 @@
+id: perda-kab-gowa_7_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-gowa_7_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/224484/TPP-Perbup-No.7-Tahun-2021-FIX.pdf
+sha256: a1c18e28c59f10049dbba18b5d45da6f5bfd2d03849b7a139e2a0e890b3febc7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1963
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

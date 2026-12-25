@@ -1,0 +1,20 @@
+id: perda-prov-jawa-barat_3_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-prov-jawa-barat_3_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/169182/87_perda%203%20tahun%202016%20nelayan.pdf
+sha256: 9dc2462ccdd76ad3b50c5e355cf1b3875c306a85d0fe3de527f8f7227bd5320e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 34
+quality:
+  words: 6359
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
