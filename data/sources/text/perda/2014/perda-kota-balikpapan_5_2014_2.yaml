@@ -1,0 +1,13 @@
+id: perda-kota-balikpapan_5_2014_2
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-balikpapan_5_2014_2.xls
+bpk_url: https://peraturan.bpk.go.id/Download/67400/STRUKTUR%20ORGANISASI%20BPMP2T%20(FINAL).xls
+sha256: 3c0874f5abfb1e9e37ec38a7a2daa3cafd116465ba417692eec0941451bb407d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 0
+verdict: failed
+problems: ['RuntimeError: pymupdf.FileDataError: Failed to open file ''/tmp/tmpq6tt7k_y/perda-kota-balikpapan_5_2014_2.pdf''
+    as type pdf.']

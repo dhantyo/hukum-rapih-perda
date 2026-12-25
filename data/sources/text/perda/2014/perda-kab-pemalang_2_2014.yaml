@@ -1,0 +1,22 @@
+id: perda-kab-pemalang_2_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-pemalang_2_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/210398/7c6567ad0c49a45068413915d2e1cfd2.pdf
+sha256: a71fe98317cc4e5135bb5e48ab2b1c7a8f2e8ecd40db55884dda072001e09923
+bpk_sha256: 4a1f8f37b97a232e441bfd4e0e88be150175f5b6152057c8a7b12361426bb2f2
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 38
+quality:
+  words: 8000
+  known: 0.957
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

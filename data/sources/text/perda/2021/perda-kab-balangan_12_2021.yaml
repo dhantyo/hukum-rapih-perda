@@ -1,0 +1,26 @@
+id: perda-kab-balangan_12_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-balangan_12_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/311160/PERDA%20No.%2012%20Anggaran%20Pendapatan%20dan%20Belanja%20Daerah%20Tahun%202022.pdf
+sha256: bb8a1d7abfbf690dc1dbedd9f0c76a5b4a0c5fece77127a08b607adfb467af3f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3610
+  known: 0.984
+  low_pages: []
+  doubtful_pages: [13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

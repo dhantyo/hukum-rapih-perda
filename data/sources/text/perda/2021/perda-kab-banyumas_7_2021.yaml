@@ -1,0 +1,20 @@
+id: perda-kab-banyumas_7_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-banyumas_7_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/183332/Perda%20Kabupaten%20Banyumas%20Nomor%207%20Tahun%202021.pdf
+sha256: 888091ce335fed323b29ff56f7fe3430057d8a350b4fe82fa2aaa84a3afd7118
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 752
+quality:
+  words: 131796
+  known: 0.965
+  low_pages: [24, 111]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 24: under 70% of its words known', 'page 111: under 70% of its words known']

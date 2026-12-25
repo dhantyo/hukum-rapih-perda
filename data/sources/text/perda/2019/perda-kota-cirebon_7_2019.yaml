@@ -1,0 +1,22 @@
+id: perda-kota-cirebon_7_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-cirebon_7_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/127722/PERDA72019.pdf
+sha256: 086e579c4517d70d224207bf29d8954912df686c008d1f5786c25e59958a4dba
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 325
+quality:
+  words: 49075
+  known: 0.957
+  low_pages: [156, 157, 158, 159, 160]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 156: under 70% of its words known', 'page 157: under 70% of its words known', 'page 158:
+    under 70% of its words known', 'page 159: under 70% of its words known', 'page 160: under 70% of its
+    words known']

@@ -1,0 +1,26 @@
+id: perda-prov-bengkulu_3_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-prov-bengkulu_3_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/393319/2025pd0017003.pdf
+sha256: accb0f615d9003e1d7206949c60772ec0193df47dfa5c84fc5788241419155f2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1102
+  known: 0.968
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

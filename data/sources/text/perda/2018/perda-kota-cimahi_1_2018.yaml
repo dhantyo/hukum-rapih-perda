@@ -1,0 +1,20 @@
+id: perda-kota-cimahi_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-cimahi_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/80395/LD%20PERDA%20NO.%201%20TAHUN%202018%20TENTANG%20PPNS%20KOTA%20CIMAHI.pdf
+sha256: 130df164064a0994139bb17806777e1d270ce5438f67c5c7cead063b6c823459
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+quality:
+  words: 1335
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

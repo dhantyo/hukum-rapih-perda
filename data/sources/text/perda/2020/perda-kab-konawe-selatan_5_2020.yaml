@@ -1,0 +1,37 @@
+id: perda-kab-konawe-selatan_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-konawe-selatan_5_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/361090/PERDA%20NO.%205%20TAHUN%202020%20TENTANG%20RTRW.pdf
+sha256: 107b265cdb8ecf41b67995a00d8ccaf32fef4086453da1dabe833ef3f1aa13e4
+bpk_sha256: f622fe151a69597f909c7f90bc95ea84328b3ff269f2ab8fee133d8ba2f6a380
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 402
+quality:
+  words: 61568
+  known: 0.916
+  low_pages: [16, 17, 18, 19, 27, 29, 33, 36, 47, 101, 102, 103, 104, 107, 108, 109, 110, 111, 129, 134,
+    139, 143, 144, 149, 156, 159, 162, 173, 174, 176, 183, 186, 193, 199, 208]
+  doubtful_pages: []
+  blank_pages: []
+  maps: [98, 112, 113]
+  languages: {}
+verdict: poor
+problems: ['page 16: under 70% of its words known', 'page 17: under 70% of its words known', 'page 18:
+    under 70% of its words known', 'page 19: under 70% of its words known', 'page 27: under 70% of its
+    words known', 'page 29: under 70% of its words known', 'page 33: under 70% of its words known', 'page
+    36: under 70% of its words known', 'page 47: under 70% of its words known', 'page 101: under 70% of
+    its words known', 'page 102: under 70% of its words known', 'page 103: under 70% of its words known',
+  'page 104: under 70% of its words known', 'page 107: under 70% of its words known', 'page 108: under
+    70% of its words known', 'page 109: under 70% of its words known', 'page 110: under 70% of its words
+    known', 'page 111: under 70% of its words known', 'page 129: under 70% of its words known', 'page
+    134: under 70% of its words known', 'page 139: under 70% of its words known', 'page 143: under 70%
+    of its words known', 'page 144: under 70% of its words known', 'page 149: under 70% of its words known',
+  'page 156: under 70% of its words known', 'page 159: under 70% of its words known', 'page 162: under
+    70% of its words known', 'page 173: under 70% of its words known', 'page 174: under 70% of its words
+    known', 'page 176: under 70% of its words known', 'page 183: under 70% of its words known', 'page
+    186: under 70% of its words known', 'page 193: under 70% of its words known', 'page 199: under 70%
+    of its words known', 'page 208: under 70% of its words known']
