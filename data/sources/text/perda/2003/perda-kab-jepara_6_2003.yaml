@@ -1,0 +1,26 @@
+id: perda-kab-jepara_6_2003
+jenis: perda
+tahun: '2003'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2003/perda-kab-jepara_6_2003.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/325915/Perda%20Jepara%20Tahun%202003%20No%206.pdf
+sha256: 65c54ae1815e59647264e9cd086be4e8ecf80cfbf1a3b26d659454e9b34c3575
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2306
+  known: 0.81
+  low_pages: [11]
+  doubtful_pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [81% of the words are known, 'page 11: under 70% of its words known']
