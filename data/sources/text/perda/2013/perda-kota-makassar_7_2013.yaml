@@ -1,0 +1,22 @@
+id: perda-kota-makassar_7_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kota-makassar_7_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/37649/PERDA-NO.-7-2003-PEMBERIAN-STATUS-BADAN-HUKUM-KOPERASI.pdf
+sha256: 3025fe84918fe5a242d4618272d3e017cf9e0a8f4b759a63ce201e3df74f2e38
+bpk_sha256: c1b45672bbe2ca444838c5d0a93b7cfb022f7883ea17917c845ce340661d51cf
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 23
+quality:
+  words: 2670
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

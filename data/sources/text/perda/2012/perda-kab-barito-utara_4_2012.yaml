@@ -1,0 +1,20 @@
+id: perda-kab-barito-utara_4_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-barito-utara_4_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/29305/Perda%20No.%204%20Tahun%202012.pdf
+sha256: cfacbdda67d7b307b12d6177fa77d75b57febf4824989fa7db1654724cdff586
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 1456
+  known: 0.923
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

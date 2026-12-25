@@ -1,0 +1,22 @@
+id: perda-prov-sumatera-selatan_11_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-prov-sumatera-selatan_11_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/228038/PERDA%20NO.11%20THN%202008.pdf
+sha256: d50317dd8d0beec83455ef7dda9a8ce6b0988348694ceb67eff6508d1a9a58cd
+bpk_sha256: e9321325dcbc7f7d557251d892dc70568f4a3df0e55266d67afdc1d1dc542dc8
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+quality:
+  words: 1206
+  known: 0.821
+  low_pages: [5]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [82% of the words are known, 'page 5: under 70% of its words known']
