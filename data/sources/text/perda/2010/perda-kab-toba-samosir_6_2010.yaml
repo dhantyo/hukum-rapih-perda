@@ -1,0 +1,26 @@
+id: perda-kab-toba-samosir_6_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-toba-samosir_6_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/253167/KAB_TOBA%20SAMOSIR_6_2010_OCR.pdf
+sha256: e660629fe2b58f8e903fdb4d959c54d3fb531f6ad1845c59d6327ce279147221
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2383
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
