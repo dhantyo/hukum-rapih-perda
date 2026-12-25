@@ -1,0 +1,26 @@
+id: perda-kab-belitung-timur_9_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-belitung-timur_9_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/373891/Perda_Beltim_9_2023.pdf
+sha256: f8ce9ce839ffd5d6a204091675467c9efb62eb0abfac46e07f44265007026ce4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 540
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
