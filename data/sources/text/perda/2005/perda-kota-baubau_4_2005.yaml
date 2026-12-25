@@ -1,0 +1,20 @@
+id: perda-kota-baubau_4_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kota-baubau_4_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/5670/Perda%20Kota%20Baubau%20No.%2004%20Tahun%202005.pdf
+sha256: 05a2112abc798f89009d757743f1c762f2d59c7aeb94af338f5a9691dda1e154
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+quality:
+  words: 5423
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

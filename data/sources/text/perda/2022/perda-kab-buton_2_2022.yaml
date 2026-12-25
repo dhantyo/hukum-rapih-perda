@@ -1,0 +1,26 @@
+id: perda-kab-buton_2_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-buton_2_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/278045/PERDA%20SCAN%20NOMOR%202%20TAHUN%202022%20PENCABUTAN%20PERDA%20NOMOR%2014%20TAHUN%202014%20TENTANG%20LEMBAGA%20KEMASYARAKATAN%20KELURAHAN.pdf
+sha256: 1366cb4fe16ea10bb7cee648542504e6cdd19d7a343f357fa1066242037185ad
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 765
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-banggai_12_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-banggai_12_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/415948/PERBUP%20NO%2012%20TAHUN%202026.pdf
+sha256: 05b1284465a28843e7fa19bd9c564bcc4b08a097953f657d6eb9b5e2a1d61366
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1345
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

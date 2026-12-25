@@ -1,0 +1,26 @@
+id: perda-prov-jawa-tengah_1_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-prov-jawa-tengah_1_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/241801/perda_1_th_2006.pdf
+sha256: 20408c04b16db61b2972ac18cff828f89a8a34a4da0cf76194a8beb745bababd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2160
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

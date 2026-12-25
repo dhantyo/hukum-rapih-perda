@@ -1,0 +1,20 @@
+id: perda-kab-paser_2_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-paser_2_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/359531/Perda%20Paser%2002-2014%20ttg%20Organisasi%20dan%20Tata%20Kerja%20Dinas.pdf
+sha256: 845c7c8e3d3f5c608aae3f7faef4343c0fc878fe798723d5d2a2d2d0a32ec81d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 31
+quality:
+  words: 6444
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-bekasi_4_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-bekasi_4_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/341405/LD%20Perda%20no.4%20tahun%202012%20-%20Ketertiban%20Umum.pdf
+sha256: 2ad188e00c270609a89d2e6926c7a6576bf9893f9bf542717012934467bdb3aa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4196
+  known: 0.882
+  low_pages: []
+  doubtful_pages: [1, 3, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known]
