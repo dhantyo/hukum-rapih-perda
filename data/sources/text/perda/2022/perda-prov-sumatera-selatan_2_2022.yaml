@@ -1,0 +1,22 @@
+id: perda-prov-sumatera-selatan_2_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-prov-sumatera-selatan_2_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/287613/Perda%20Sumsel%20Nomor%202%20Tahun%202022.pdf
+sha256: fb2807e7a5164ec35b04cd1dd84ff9c37d5a5aa1ce41010b3a9cc62381ebf8fc
+bpk_sha256: 9aa26f55a277fc284c6326a0aa42478687dee51ea5a8b55be07de2496a77fdcf
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 32
+quality:
+  words: 6226
+  known: 0.937
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
