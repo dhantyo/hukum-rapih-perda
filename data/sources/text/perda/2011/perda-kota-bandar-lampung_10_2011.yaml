@@ -1,0 +1,20 @@
+id: perda-kota-bandar-lampung_10_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-bandar-lampung_10_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/105555/PERDA%20B.LAMPUNG%2010.2011.pdf
+sha256: 9ea33fea9d55662d2c0b4bb30765201cab5da43129ab0157154e17d5b71707ef
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 65
+quality:
+  words: 18915
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

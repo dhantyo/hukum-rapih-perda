@@ -1,0 +1,26 @@
+id: perda-kab-kutai-timur_02_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-kutai-timur_02_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/243269/PERDA%202-2016%20ttg%20Pengendalian%20dan%20Pengawasan%20Terhadap%20Peredaran%20dan%20Penjualan%20Minuman%20Beralkohol.pdf
+sha256: a45c4383b9661db3cc2f6a9a87f876329bd15789d0777e4cb439a50c56065056
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 23
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4003
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

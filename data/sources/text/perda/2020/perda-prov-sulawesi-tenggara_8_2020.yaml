@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-tenggara_8_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-sulawesi-tenggara_8_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/319112/PERDA%208%202020%20PEMBANGUNAN%20KEPEMUDAAN.pdf
+sha256: 36cd83e171e69f2a61acf261e9ebba3f3451ca04dad508dea44b5d878c6febb9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2561
+  known: 0.986
+  low_pages: []
+  doubtful_pages: [17]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

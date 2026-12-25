@@ -1,0 +1,21 @@
+id: perda-kab-banyumas_9_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-banyumas_9_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/235366/perda%209%20th%202016.pdf
+sha256: 8fd5df49c178d0628b3787eb269b5fb5cac9a0a1985b5fffdc1197716c12e37f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 42
+quality:
+  words: 6583
+  known: 0.949
+  low_pages: [39, 40, 41]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 39: under 70% of its words known', 'page 40: under 70% of its words known', 'page 41:
+    under 70% of its words known']

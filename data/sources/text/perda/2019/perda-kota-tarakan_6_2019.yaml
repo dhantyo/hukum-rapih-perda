@@ -1,0 +1,26 @@
+id: perda-kota-tarakan_6_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-tarakan_6_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/251301/Perwali%20Tarakan%206%20-%202019.pdf
+sha256: c1118b4173b46181a80436a3466f42f74affca3e8f70f49882c23ea193ecb730
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1569
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

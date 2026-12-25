@@ -1,0 +1,28 @@
+id: perda-kab-rokan-hilir_2_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-rokan-hilir_2_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/337111/Perda%20No.%202%20Tahun%202022%20Perubahan%20Retribusi%20Pemakaian%20Kekayaan%20Daerah.pdf
+sha256: c13c0ec304964ad48ef78da5c7ca49ab5d78581223f429170c2c432fabb64a6a
+bpk_sha256: ac960ced677327e38884e79a311a7620beecda0eac4dfbab7c8584541fcb4106
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1270
+  known: 0.955
+  low_pages: []
+  doubtful_pages: [7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
