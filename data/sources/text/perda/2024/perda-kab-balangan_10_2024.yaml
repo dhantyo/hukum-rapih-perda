@@ -1,0 +1,27 @@
+id: perda-kab-balangan_10_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-balangan_10_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/398633/2024%20PD%20NO.%2010%20PENAMBAHAN%20PENYERTAAN%20MODAL%20PEMERINTAH%20DAERAH%20KEPADA%20PERSEROAN%20TERBATAS%20AIR%20MINUM%20SANGGAM%20BALANGAN.pdf
+sha256: b0240c219edeff9dc606f5c54158e441e3d522a92c381b1b5a33c735cb617289
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2845
+  known: 0.881
+  low_pages: [13, 15, 16, 21]
+  doubtful_pages: [6, 10, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known, 'page 13: under 70% of its words known', 'page 15: under 70% of
+    its words known', 'page 16: under 70% of its words known', 'page 21: under 70% of its words known']

@@ -1,0 +1,26 @@
+id: perda-kab-melawi_1_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kab-melawi_1_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/41733/Peraturan%20Daerah_No.%201%20Tahun%202004.pdf
+sha256: c5ad2a44528d8bc298f8a0b8021ece5b252200982fc2f414d817a018914f86e5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1542
+  known: 0.932
+  low_pages: []
+  doubtful_pages: [1, 8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

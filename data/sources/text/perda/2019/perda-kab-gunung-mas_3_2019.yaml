@@ -1,0 +1,26 @@
+id: perda-kab-gunung-mas_3_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-gunung-mas_3_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/262564/PERDA%20KAB%20GUNUNG%20MAS%20NO%203%20TAHUN%202019.pdf
+sha256: b1c5c3a0c7034654f0eb11301635d8dbf8c70799f90173637546c381a4988fb2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 760
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

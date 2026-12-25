@@ -1,0 +1,26 @@
+id: perda-kab-bantul_11_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-bantul_11_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/709/Perda%20Bantul%20No.%2011%20Tahun%202016%20ttg%20Rencana%20Pembangunan%20Jangka%20Menengah%20Daerah%20Tahun%202016-2021.pdf
+sha256: 079f1eacec06c4b5c8482720533ad9f0807e9b74abc25e6a7759dc76e4a58ed0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 387
+ocr:
+  engine: indra
+  version: 1
+  pages: [11, 12, 53, 387]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 67473
+  known: 0.96
+  low_pages: [24, 97]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 24: under 70% of its words known', 'page 97: under 70% of its words known']
