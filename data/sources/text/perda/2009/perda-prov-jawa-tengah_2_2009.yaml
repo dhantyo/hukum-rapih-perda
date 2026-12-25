@@ -1,0 +1,20 @@
+id: perda-prov-jawa-tengah_2_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-prov-jawa-tengah_2_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/218321/perda_2_th_2009.pdf
+sha256: 3896135cea74ac4b2641f9689dc99e26b2b708d88c6f83b9a34bf10ad83eba1b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+quality:
+  words: 3952
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

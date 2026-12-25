@@ -1,0 +1,26 @@
+id: perda-kota-sibolga_2_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-sibolga_2_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/257681/PerdaKotaSibolgaNo.2TentangPerubahan%20APBD%20TA%202020-signed.pdf
+sha256: 1ae7e38f7189dcab22f9c965a21c1e815f96112c44f3f54639e69a029b1c7777
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1600
+  known: 0.981
+  low_pages: []
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

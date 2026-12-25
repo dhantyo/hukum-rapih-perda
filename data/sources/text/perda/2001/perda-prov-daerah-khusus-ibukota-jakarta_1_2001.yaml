@@ -1,0 +1,20 @@
+id: perda-prov-daerah-khusus-ibukota-jakarta_1_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-prov-daerah-khusus-ibukota-jakarta_1_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/357516/PERDA%20DKI%20JAKARTA%20NO.%201%20TAHUN%202001.pdf
+sha256: c51331c1c51303ec745af356a3c6471b5700afb245756966f9d467bca2c1c806
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+quality:
+  words: 1946
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
