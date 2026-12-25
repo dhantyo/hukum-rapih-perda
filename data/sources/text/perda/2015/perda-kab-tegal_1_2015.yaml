@@ -1,0 +1,20 @@
+id: perda-kab-tegal_1_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-tegal_1_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/373124/Peraturan%20Daerah%20Kab%20Tegal%20Nomor%201%20Tahun%202015_ocr.pdf
+sha256: 2c51388b99e7ac5444cb90a256893c314babb6d7323636b190b8c1a1b5930d8c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+quality:
+  words: 4379
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

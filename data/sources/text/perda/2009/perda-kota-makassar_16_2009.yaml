@@ -1,0 +1,22 @@
+id: perda-kota-makassar_16_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kota-makassar_16_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/37263/PERDA-NO.-16-TAHUN-2009-TAMBAHAN-MDL-RPH.pdf
+sha256: e5f771d4b2655e19f93de1884a05adc3b534005a64e2135fdb5efb6de04d5ac3
+bpk_sha256: f86c9755978e8c1984e07cb0ea538b3103039ed06e2912832c3f48b2533cbe1b
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+quality:
+  words: 970
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
