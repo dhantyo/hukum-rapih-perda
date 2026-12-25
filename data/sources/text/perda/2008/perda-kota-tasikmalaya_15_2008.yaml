@@ -1,0 +1,20 @@
+id: perda-kota-tasikmalaya_15_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kota-tasikmalaya_15_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/215718/2008_15.pdf
+sha256: a6cb66f38fd09b5b47b74b57ade82ff131dfb53f9b467ca055e1446b87e434b6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 121
+quality:
+  words: 26265
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kota-pontianak_2_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kota-pontianak_2_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/278574/Perda_Kota_Pontianak_Nomor_2_Tahun_2009%20ocr.pdf
+sha256: 8aad8717d77971d53d9a8cafb84c846db5ab8cdc47dc3dc40e81c0572d0b9188
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4690
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

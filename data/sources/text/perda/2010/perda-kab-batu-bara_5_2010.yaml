@@ -1,0 +1,26 @@
+id: perda-kab-batu-bara_5_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-batu-bara_5_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/251761/perda%20batu%20bara%20no.%205%20thn%202010_compare.pdf
+sha256: 07ebf309409d455da3ab91985c72d031187a043b3b601c4f0f8750517d551d47
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1285
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_3_1973
+jenis: perda
+tahun: '1973'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1973/perda-kab-bantaeng_3_1973.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401256/PERDA%20NOMOR%2003%20TAHUN%201973%20TENTANG%20PAJAK%20BANGSA%20ASING.pdf
+sha256: 51c8a00760000c608bfa5390578ed9cea30bf8c466aa4873270265c6d9e9f7e2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 2
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 426
+  known: 0.808
+  low_pages: []
+  doubtful_pages: [1, 2]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [81% of the words are known]

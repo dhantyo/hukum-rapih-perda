@@ -1,0 +1,20 @@
+id: perda-prov-daerah-istimewa-yogyakarta_7_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-prov-daerah-istimewa-yogyakarta_7_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/409660/Perda%20DIY%20Nomor%207%20Tahun%202025.pdf
+sha256: b881c371ca23f34a2079187716a513d9b673798ba395cb75c39610e38ff5efd7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 59
+quality:
+  words: 10184
+  known: 0.905
+  low_pages: [59]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 59: under 70% of its words known']

@@ -1,0 +1,26 @@
+id: perda-kab-bengkalis_3_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-bengkalis_3_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/228992/3%20Tahun%202020-dikompresi.pdf
+sha256: b2aa3ece6bc7f9c71f5569a978bc124ecf2f83bcf3e5657fb5fd32af6b681458
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2808
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

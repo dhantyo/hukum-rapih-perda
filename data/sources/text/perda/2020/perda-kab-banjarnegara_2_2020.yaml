@@ -1,0 +1,20 @@
+id: perda-kab-banjarnegara_2_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-banjarnegara_2_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/167148/PERDA_2_PENGELOLAAN_LIMBAH.pdf
+sha256: df10568448dcb06c9ab2fbb23f6074c49d340828e1eb10845c3d1cb77b86e5a5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 22
+quality:
+  words: 4955
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

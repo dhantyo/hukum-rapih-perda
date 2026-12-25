@@ -1,0 +1,26 @@
+id: perda-kab-wakatobi_1_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-wakatobi_1_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/410376/PERDA%20NO%201%20THN%202025%20TTG%20PERTANGGUNGJAWABAN%20PELAKLSANAAN%20APBD%20KAB.%20WAKATOBI%20TAHUN%20ANGGARAN%202024.pdf
+sha256: 6ef809f5d0e037aacb5ed0b655ed4dc629b7aaf9af9be8adb5f34fdfa5b3fa58
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1797
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
