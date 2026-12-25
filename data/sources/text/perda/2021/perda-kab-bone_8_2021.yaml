@@ -1,0 +1,26 @@
+id: perda-kab-bone_8_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-bone_8_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/299723/PERDA%20NO.%208%20TAHUN%202021%20TENTANG%20PENGUATAN%20KELEMBAGAAN%20BADAN%20AMIL%20ZAKAT%20NASIONAL%20KABUPATEN%20BONE.pdf
+sha256: 1c1597860f14185345b122de2c15e7165d95b2e377cca00672f69cf3874bcad4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 26
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3834
+  known: 0.973
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
