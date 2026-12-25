@@ -1,0 +1,26 @@
+id: perda-kota-jayapura_22_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kota-jayapura_22_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/397753/Perda%20Nomor%2022%20Tahun%202024.pdf
+sha256: 5b62c86902aefc7b8ab3c561fa728834d4a755306ce006a7723ed8addd9226ef
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 907
+  known: 0.956
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

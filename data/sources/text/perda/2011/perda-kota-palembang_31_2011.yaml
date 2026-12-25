@@ -1,0 +1,20 @@
+id: perda-kota-palembang_31_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-palembang_31_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/227116/Peraturan-Daerah-Kota-Palembang-Nomor-31-Tahun-2011-tentang-Pembinaan-dan-Retribusi-Pemeriksaan-A%20(1).pdf
+sha256: c0f383fefa3678f77d3bb9afc2bae8af39baa536f118799fe1d472cfa1ef7f85
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1
+quality:
+  words: 341
+  known: 0.663
+  low_pages: [1]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [66% of the words are known, 'page 1: under 70% of its words known']

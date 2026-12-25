@@ -1,0 +1,20 @@
+id: perda-kota-depok_6_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-depok_6_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/126156/Perda%206%202019.pdf
+sha256: bb328747a779ec3ef8e16c3c600ecc8b06675572663b1b490ffe0d008f0be4b4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+quality:
+  words: 3177
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
