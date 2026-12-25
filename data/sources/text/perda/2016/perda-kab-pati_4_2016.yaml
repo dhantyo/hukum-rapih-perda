@@ -1,0 +1,20 @@
+id: perda-kab-pati_4_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-pati_4_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/43604/PERDA%20NO%204%20TAHUN%202016%20TTG%20KLA.pdf
+sha256: 45c2aa4315011fed54414eeb33cb712d7affc499ece82f85d0cec504102e8610
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 52
+quality:
+  words: 8417
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

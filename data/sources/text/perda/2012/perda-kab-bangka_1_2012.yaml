@@ -1,0 +1,20 @@
+id: perda-kab-bangka_1_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-bangka_1_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/13759/Perda_Kab_Bangka_2012_01.pdf
+sha256: 2caf8e7a3e6d942becc9b272730014f5c6b1cf00d0e4b3068e2b0799f5f9cc18
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+quality:
+  words: 504
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

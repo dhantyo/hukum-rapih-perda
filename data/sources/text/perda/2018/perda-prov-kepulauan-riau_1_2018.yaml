@@ -1,0 +1,20 @@
+id: perda-prov-kepulauan-riau_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-kepulauan-riau_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/242609/PERPOV%20KEPRI%20NO%201%20THN%202018%20.pdf
+sha256: 5ad09710f57382375ee312feba3af908351dfc7124c79dd485ea2d4bc54ad1ee
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 1850
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

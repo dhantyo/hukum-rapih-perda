@@ -1,0 +1,26 @@
+id: perda-kota-manado_4_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-manado_4_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/52728/Perda%20Nomor%204%20Tahun%202016,%20RPJMD%20Thn%202016-2021.pdf
+sha256: f522feecc3157e3c5b8e1330de3f9a6796b8ddba146498d31dfd3acd5253016b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2792
+  known: 0.989
+  low_pages: []
+  doubtful_pages: [15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
