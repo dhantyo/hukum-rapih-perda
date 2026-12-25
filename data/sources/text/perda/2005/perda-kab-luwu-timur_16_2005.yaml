@@ -1,0 +1,26 @@
+id: perda-kab-luwu-timur_16_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kab-luwu-timur_16_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/395095/PERDA%20NO.16%20TAHUN%202005%20TTG%20RETRIBUSI%20TERMINAL_01.pdf
+sha256: 50baba27d97592293c8e4617d01e693cac18c2192e4306cf1ba775c0d90e6eb4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2214
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

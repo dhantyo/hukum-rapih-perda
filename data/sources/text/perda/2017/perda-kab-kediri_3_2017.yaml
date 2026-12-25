@@ -1,0 +1,31 @@
+id: perda-kab-kediri_3_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-kediri_3_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/29465/PERDA%20No%203%20TAHUN%202017.pdf
+sha256: d7f70a6226c864fb4cb6d0a01f60ae363bc407617dfd166caa7cc33a38b17010
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 32
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3135
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [3, 5, 7, 9, 11, 14, 16, 18, 20, 22, 28, 30, 32]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 3: a picture and no text', 'page 5: a picture and no text', 'page 7: a picture and no
+    text', 'page 9: a picture and no text', 'page 11: a picture and no text', 'page 14: a picture and
+    no text', 'page 16: a picture and no text', 'page 18: a picture and no text', 'page 20: a picture
+    and no text', 'page 22: a picture and no text', 'page 28: a picture and no text', 'page 30: a picture
+    and no text', 'page 32: a picture and no text']
