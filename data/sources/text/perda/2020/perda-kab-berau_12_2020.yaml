@@ -1,0 +1,26 @@
+id: perda-kab-berau_12_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-berau_12_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/238757/PERDA%20BERAU%2012-2020%20PERLINDUNGAN%20TENAGA%20KESEHATAN%20DAN%20PASIEN.pdf
+sha256: 5444edf039e079c9162b6d98cf97939fa6c97881786992b4f57798298a9fa46a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2704
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

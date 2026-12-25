@@ -1,0 +1,20 @@
+id: perda-kab-hulu-sungai-selatan_12_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-hulu-sungai-selatan_12_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12826/Peraturan%20Daerah%20Nomor%2012%20Tahun%202011.pdf
+sha256: 625d1ae0057296718d26e19b46e6bf40c2397e8c99b04410850f39b1487e0753
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 57
+quality:
+  words: 8565
+  known: 0.968
+  low_pages: [42]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 42: under 70% of its words known']

@@ -1,0 +1,26 @@
+id: perda-kab-luwu_5_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-luwu_5_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/386249/PERATURAN%20DAERAH%20LUWU%205%202023.pdf
+sha256: 011f99ce1988735e53bd9d9c0c282e664113c33e2f2a249f24a44028451634d3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3707
+  known: 0.989
+  low_pages: []
+  doubtful_pages: [18]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

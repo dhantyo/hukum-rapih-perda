@@ -1,0 +1,26 @@
+id: perda-kab-lampung-timur_06_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-lampung-timur_06_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/85030/Perda%20No%206%20Tahun%202008.pdf
+sha256: bca6cc751af457463b7c22a284bdcea92e71b33a356a1927824b43677f1c1166
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1636
+  known: 0.99
+  low_pages: []
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

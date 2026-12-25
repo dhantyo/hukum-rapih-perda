@@ -1,0 +1,26 @@
+id: perda-kab-blora_4_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-blora_4_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/330706/Perda%20Kab.%20Blora%20Tahun%202008%20No%204_ocr.pdf
+sha256: 9dedd9df1e5b0001d8c49ccb369c8d2715714a59a1dfadfccc185f0049f01fae
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1330
+  known: 0.983
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

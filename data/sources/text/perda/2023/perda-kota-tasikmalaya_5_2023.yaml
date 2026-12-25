@@ -1,0 +1,20 @@
+id: perda-kota-tasikmalaya_5_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-tasikmalaya_5_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/357777/2023PD327826005_PERENCANAAN_PEMBANGUNAN_DAERAH_compressed_(1).pdf
+sha256: fb31d39e7a464955d7aaca398edb1af1d5d28660659535f0985fb370949e70ed
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 65
+quality:
+  words: 12637
+  known: 0.978
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

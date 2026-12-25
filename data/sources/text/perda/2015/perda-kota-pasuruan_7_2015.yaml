@@ -1,0 +1,20 @@
+id: perda-kota-pasuruan_7_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-pasuruan_7_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/17793/Perda.7-2015.Rubah%20No.29-2011.Dana%20Cadangan.pdf
+sha256: b4bdedac5492e67c949c25faf2ddb7958a3a935578530795743354b0fa42cd33
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+quality:
+  words: 1058
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
