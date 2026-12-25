@@ -1,0 +1,20 @@
+id: perda-prov-jawa-tengah_4_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-prov-jawa-tengah_4_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/217986/perda_4_th_2010.pdf
+sha256: 278c03d1afcd31c3b6fe1de2bb63c8272214e48e95f5c54fa3ea3282b0b04466
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+quality:
+  words: 621
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

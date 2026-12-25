@@ -1,0 +1,26 @@
+id: perda-kab-purworejo_12_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-purworejo_12_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/374405/Perda%20Kabupaten%20Purwerejo%20N0.12%20Tahun%202007_ocr.pdf
+sha256: 16b04898aac9075b2cb7b754fe131adb3729b581e4c6acc977de4c14d1735634
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1624
+  known: 0.974
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

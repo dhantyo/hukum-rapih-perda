@@ -1,0 +1,20 @@
+id: perda-kota-madiun_8_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-madiun_8_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/85252/Perda%20No%208%20tentang%20Pengendalian%20Peredaran%20Minuman%20Beralkohol%20dan%20Retribusi%20Izin%20Tempat%20Penjualan%20Minuman%20Beralkohol.pdf
+sha256: 30ac4f62588288cd41769909d5f5da9c80a262fc6982ebd79897b7ba8ffba5fb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 28
+quality:
+  words: 4470
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

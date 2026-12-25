@@ -1,0 +1,26 @@
+id: perda-kab-bangka-selatan_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-bangka-selatan_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/352795/Peraturan%20Daerah%20Nomor%201%20Tahun%202024%20tentang%20Pajak%20Daerah%20dan%20Retribusi%20Daerah.pdf
+sha256: ccd7ff858399598f61c90089dea7d7651d511fc9a5827e53e9a5808f80963beb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 67
+ocr:
+  engine: indra
+  version: 1
+  pages: [67]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 12481
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

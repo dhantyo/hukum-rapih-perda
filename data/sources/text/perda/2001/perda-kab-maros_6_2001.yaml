@@ -1,0 +1,20 @@
+id: perda-kab-maros_6_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-maros_6_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/403473/Perda%20No.06%20tahun%202001%20ttg%20SISTEM%20INFORMASI%20PENGELOLAAN%20KEPE.pdf
+sha256: 991d70e7217477d8c6329205b3baa4728f5623916d0f002a29c02fb0c0e63904
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+quality:
+  words: 1940
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

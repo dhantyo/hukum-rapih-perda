@@ -1,0 +1,20 @@
+id: perda-kab-gresik_7_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-gresik_7_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/284250/PERDA_7_2020%20Perlindungan%20Pendidik%20dan%20Tenaga%20Kependidikan.pdf
+sha256: b86a77ac04058291629e62b3cd7902b00283848b3cd38640ccba683e557d0310
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 22
+quality:
+  words: 3454
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
