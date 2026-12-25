@@ -1,0 +1,26 @@
+id: perda-prov-sumatera-utara_9_1999
+jenis: perda
+tahun: '1999'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1999/perda-prov-sumatera-utara_9_1999.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/253218/P_SUMUT_9_1999.pdf
+sha256: ee18cac74257be90611233a215376d5baf8542d247f282c0910962bb062be6e2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2778
+  known: 0.972
+  low_pages: []
+  doubtful_pages: [15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

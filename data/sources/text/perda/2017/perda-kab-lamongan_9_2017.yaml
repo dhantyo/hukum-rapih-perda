@@ -1,0 +1,26 @@
+id: perda-kab-lamongan_9_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-lamongan_9_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/233776/PERDA%20NO.%209%20TAHUN%202017%20TENTANG%20PENCABUTAN%20ATAS%20PERDA%20NO%202%20TAHUN%202014%20TENTANG%20PENGELOLAAN%20AIR%20TANAH.pdf
+sha256: f38069500e2b31ead269ad5d3706c5124e054272469151591481e4f1209aeede
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 642
+  known: 0.949
+  low_pages: []
+  doubtful_pages: [3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

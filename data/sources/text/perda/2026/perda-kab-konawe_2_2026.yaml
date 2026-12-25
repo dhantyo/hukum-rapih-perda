@@ -1,0 +1,20 @@
+id: perda-kab-konawe_2_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-konawe_2_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/421557/Perda%20No%202%20Thn%202026.pdf
+sha256: 0e3beb1a5b2cec6f29978dab3f44b54d0c745f980808bf156e253bc434c700a5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 40
+quality:
+  words: 6336
+  known: 0.989
+  low_pages: [39]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 39: under 70% of its words known']

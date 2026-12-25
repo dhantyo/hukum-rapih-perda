@@ -1,0 +1,27 @@
+id: perda-kab-sekadau_2_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-sekadau_2_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/413433/SALINAN%20PERDA%20NOMOR%202%20TAHUN%202025.pdf
+sha256: 1bc622c65d92730e6b7fe3f2d8c295cb8b9af9fbec3b771f9f648d7528875097
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 35
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 8645
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

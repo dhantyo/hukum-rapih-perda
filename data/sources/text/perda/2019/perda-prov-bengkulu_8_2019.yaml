@@ -1,0 +1,21 @@
+id: perda-prov-bengkulu_8_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-prov-bengkulu_8_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/259550/Perda%20Provinsi%202019-8.pdf
+sha256: 060e3beab2c8a94bec8856d256903c4a051de9e72ae36d12e16122f11d0e63cc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 372
+quality:
+  words: 70449
+  known: 0.949
+  low_pages: [139, 181, 189]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 139: under 70% of its words known', 'page 181: under 70% of its words known', 'page 189:
+    under 70% of its words known']

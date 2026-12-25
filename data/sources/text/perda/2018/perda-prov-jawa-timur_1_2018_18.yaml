@@ -1,0 +1,20 @@
+id: perda-prov-jawa-timur_1_2018_18
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-jawa-timur_1_2018_18.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/76050/Lampiran%20III-o%20Matriks%20KSN.pdf
+sha256: 6d57e9baad1a4b396772afcb38d3f909d8bfddf8b9f46d2fd1c4e9835430bf24
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+quality:
+  words: 2967
+  known: 0.954
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
