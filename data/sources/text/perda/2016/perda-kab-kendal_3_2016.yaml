@@ -1,0 +1,20 @@
+id: perda-kab-kendal_3_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-kendal_3_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/10639/perda_3_2016.pdf
+sha256: 5b2479d332e15648fe31bb4c47acc5f2fec26223dd0937753c462e7e448942b4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+quality:
+  words: 3684
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
