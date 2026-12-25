@@ -1,0 +1,26 @@
+id: perda-prov-gorontalo_9_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-prov-gorontalo_9_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/58163/Perda%20Prov%20Gorontalo%20No%209%20th%202015%20ttg%20HUT%20Provinsi%20Gorontalo.pdf
+sha256: 839eb3e8decdb0d6f85d91ad3f8d8880d3e52ef7edd293bdbd3b528e4d626b52
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1383
+  known: 0.982
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
