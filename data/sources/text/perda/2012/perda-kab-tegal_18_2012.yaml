@@ -1,0 +1,22 @@
+id: perda-kab-tegal_18_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-tegal_18_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/373400/Peraturan%20Daerah%20Kab%20Tegal%20Nomor%2018%20Tahun%202012_ocr.pdf
+sha256: b87abd7cd11902ad6626fb31c2cdcd93de624da08a724214af308ec38cc9b1c0
+bpk_sha256: b73ff7e95db57068de8ccdd5d3acfd4e8ad9c95246cb4a372fbf747a95cf5121
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+quality:
+  words: 961
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

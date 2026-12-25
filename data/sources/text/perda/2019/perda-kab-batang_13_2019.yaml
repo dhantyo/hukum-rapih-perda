@@ -1,0 +1,32 @@
+id: perda-kab-batang_13_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-batang_13_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/193003/Peraturan_Daerah_13_2019.pdf
+sha256: f53db0a9ff5780490f766e8e6b231f31a7bb17f2bc6532aa06249162fda14158
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 191
+ocr:
+  engine: indra
+  version: 1
+  pages: [104, 121, 122]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 36550
+  known: 0.932
+  low_pages: [105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120]
+  doubtful_pages: [104, 122]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 105: under 70% of its words known', 'page 106: under 70% of its words known', 'page 107:
+    under 70% of its words known', 'page 108: under 70% of its words known', 'page 109: under 70% of its
+    words known', 'page 110: under 70% of its words known', 'page 111: under 70% of its words known',
+  'page 112: under 70% of its words known', 'page 113: under 70% of its words known', 'page 114: under
+    70% of its words known', 'page 115: under 70% of its words known', 'page 116: under 70% of its words
+    known', 'page 117: under 70% of its words known', 'page 118: under 70% of its words known', 'page
+    119: under 70% of its words known', 'page 120: under 70% of its words known']

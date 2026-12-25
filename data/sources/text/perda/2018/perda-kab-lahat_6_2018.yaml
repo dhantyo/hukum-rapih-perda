@@ -1,0 +1,26 @@
+id: perda-kab-lahat_6_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-lahat_6_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/229572/Lahat_Perda_6_2018.pdf
+sha256: 7b9b4610ececc3149bb71c96be9ed266eae05bee915d0e38cc283813cdde88c6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 2
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 366
+  known: 0.975
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
