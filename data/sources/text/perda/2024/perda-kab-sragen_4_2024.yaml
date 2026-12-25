@@ -1,0 +1,26 @@
+id: perda-kab-sragen_4_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-sragen_4_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/366676/Perda%20No%204%20Tahun%202024.pdf
+sha256: 657f35426366fdf719e0135c07360a1a2d913ec5751d0c704c6cb05293a5d561
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1202
+  known: 0.978
+  low_pages: []
+  doubtful_pages: [7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

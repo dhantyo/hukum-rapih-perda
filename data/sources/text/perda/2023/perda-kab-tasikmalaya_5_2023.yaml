@@ -1,0 +1,26 @@
+id: perda-kab-tasikmalaya_5_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-tasikmalaya_5_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/356811/PERDA%20NOMOR%205%20TAHUN%202023.pdf
+sha256: 453f6361380cadb1937a8bee22c27e1edc207ee4cb0196961b136a69e3d62716
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2099
+  known: 0.989
+  low_pages: []
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
