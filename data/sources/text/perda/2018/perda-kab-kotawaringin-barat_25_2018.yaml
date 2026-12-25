@@ -1,0 +1,26 @@
+id: perda-kab-kotawaringin-barat_25_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-kotawaringin-barat_25_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/91233/Perda%20Kobar%20Nomor%2025%20Tahun%202018%20ttg%20Pajak%20Mineral%20Bukan%20Logam%20dan%20Batuan.pdf
+sha256: 7b94017aa30273da86e3f3459fe482de942defdf801fefd942937ea85fda5410
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4889
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

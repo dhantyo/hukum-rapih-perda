@@ -1,0 +1,20 @@
+id: perda-kota-banjar_3_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kota-banjar_3_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/368332/perda%203%202009.pdf
+sha256: f745935001d9e2ff7ebb087e535af8e143ef129afbe10543fbfc43edd6a1228a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 24
+quality:
+  words: 6727
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

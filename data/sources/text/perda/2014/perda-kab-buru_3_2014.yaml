@@ -1,0 +1,26 @@
+id: perda-kab-buru_3_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-buru_3_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/23472/03%20Garis%20Sempadan%20Jalan.pdf
+sha256: 8b9294f1888478d5a95db2f2ece8a34463f7d4d94ada15f54dda129e84c08f88
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2233
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

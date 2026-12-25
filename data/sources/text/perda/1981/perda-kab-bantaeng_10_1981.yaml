@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_10_1981
+jenis: perda
+tahun: '1981'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1981/perda-kab-bantaeng_10_1981.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401373/PERDA%20NOMOR%2010%20TAHUN%201981%20TENTANG%20PEMBENTUKAN%20DUSUN%20DLM%20DESA.pdf
+sha256: 33445f24dbe1085a8454a68e43380164bce53d5f5a28cd00bb4315d5c34ec1de
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 872
+  known: 0.866
+  low_pages: [2]
+  doubtful_pages: [2, 5, 6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [87% of the words are known, 'page 2: under 70% of its words known']

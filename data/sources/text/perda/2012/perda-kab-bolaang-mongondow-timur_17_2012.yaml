@@ -1,0 +1,24 @@
+id: perda-kab-bolaang-mongondow-timur_17_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-bolaang-mongondow-timur_17_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/283041/Perda%20No.%2017%20Tahun%202012.pdf
+sha256: 10abf042e51f06b9e34dcddd8e4d738c9a97ff3150fc9d8007e878f3310d6600
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 168
+quality:
+  words: 30162
+  known: 0.89
+  low_pages: [17, 19, 25, 65, 75, 77, 114, 126, 134, 138, 161]
+  doubtful_pages: []
+  blank_pages: []
+  maps: [5, 16, 32]
+  languages: {}
+verdict: poor
+problems: [89% of the words are known, 'page 17: under 70% of its words known', 'page 19: under 70% of
+    its words known', 'page 25: under 70% of its words known', 'page 65: under 70% of its words known',
+  'page 75: under 70% of its words known', 'page 77: under 70% of its words known', 'page 114: under 70%
+    of its words known', 'page 126: under 70% of its words known', 'page 134: under 70% of its words known',
+  'page 138: under 70% of its words known', 'page 161: under 70% of its words known']
