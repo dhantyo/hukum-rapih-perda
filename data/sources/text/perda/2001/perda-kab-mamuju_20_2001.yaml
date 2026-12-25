@@ -1,0 +1,26 @@
+id: perda-kab-mamuju_20_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-mamuju_20_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/231362/Thn%202001%20No%2020%20-%20Retribusi%20Pengendalian%20Hasil%20Bumi%20yang%20Diperdagangkan%20Keluar%20Kabupaten%20Mamuju.pdf
+sha256: e59474efc4b4cffc6f08d38312fcf6a4bd910cea9ec99b4cb3e556c47418ba95
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2211
+  known: 0.912
+  low_pages: []
+  doubtful_pages: [2, 3, 4, 9, 11, 14, 15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

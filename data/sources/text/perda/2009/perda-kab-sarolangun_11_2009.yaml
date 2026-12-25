@@ -1,0 +1,26 @@
+id: perda-kab-sarolangun_11_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-sarolangun_11_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/257538/578.%20perda%20no%2011%20tahun%202009.pdf
+sha256: f05be9929ed47a8cfb702c56f348270a05258487be66ec91a9ff2caaaba9cc02
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2930
+  known: 0.95
+  low_pages: []
+  doubtful_pages: [7, 9, 11, 12, 14, 15, 16, 17]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

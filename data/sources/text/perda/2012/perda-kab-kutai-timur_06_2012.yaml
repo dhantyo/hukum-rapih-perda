@@ -1,0 +1,26 @@
+id: perda-kab-kutai-timur_06_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-kutai-timur_06_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/231963/PERDA%206-2012%20ttg%20Perubahan%20APBD%20TA%202012.pdf
+sha256: 6f9620acf746b6e44cb5e258061fa53891aacfd602a38cad40a7fd8b168d8a39
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1748
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-bangkalan_31_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-bangkalan_31_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/325103/PERBUP_31_2022_KEDUDUKAN_SUSUNAN_ORGANISASI_TUGAS_DAN_FUNGSI_TATA_KERJA_DINAS_PETERNAKAN_20230131.pdf
+sha256: 43c2a771f58fa4cf727f0ba703a77e897ce68a9bd57cd68594d4bfe77ae07f4e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2471
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

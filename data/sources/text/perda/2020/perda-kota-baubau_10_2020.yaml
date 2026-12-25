@@ -1,0 +1,26 @@
+id: perda-kota-baubau_10_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-baubau_10_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/365933/PERDA%20NO%2010%202020.pdf
+sha256: f881d9e1a618a2e8f5702697a0c07cf95eefb629b63c3d1ed21e48d9f5254658
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 576
+  known: 0.944
+  low_pages: []
+  doubtful_pages: [3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

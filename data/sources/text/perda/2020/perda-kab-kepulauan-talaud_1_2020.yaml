@@ -1,0 +1,28 @@
+id: perda-kab-kepulauan-talaud_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-kepulauan-talaud_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/263978/Perda%20No.%201%20Tahun%202020.PDF
+sha256: 0595cd2c899542e21caf5a6a622072e209b7e4f7d426ead8f4861f25c345f49c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1358
+  known: 0.708
+  low_pages: [2, 4, 6, 8, 10]
+  doubtful_pages: [2, 4, 6, 8, 10]
+  blank_pages: [12]
+  maps: []
+  languages: {}
+verdict: poor
+problems: [71% of the words are known, 'page 2: under 70% of its words known', 'page 4: under 70% of its
+    words known', 'page 6: under 70% of its words known', 'page 8: under 70% of its words known', 'page
+    10: under 70% of its words known', 'page 12: a picture and no text']

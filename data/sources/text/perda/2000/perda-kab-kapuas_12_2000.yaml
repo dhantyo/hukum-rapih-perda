@@ -1,0 +1,26 @@
+id: perda-kab-kapuas_12_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-kapuas_12_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/234840/PERDA%20KAB%20KPS%20NO12_%20TENTANG%20PENERTIBAN%20DAN%20PUNGUTAN%20HASIL%20HUTAN%20BERUPA%20KAYU%20DARI%20HASIL%20PELUANGAN%20.pdf
+sha256: 469f5f15361faba6bddf745b8d06e61dfb915ba306d468c1c01cd0b754f56f45
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1298
+  known: 0.905
+  low_pages: []
+  doubtful_pages: [4, 5, 6, 7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

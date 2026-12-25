@@ -1,0 +1,26 @@
+id: perda-kota-lhokseumawe_2_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-lhokseumawe_2_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/284963/2%202019%20q.pdf
+sha256: 76eb46609fa1c5e54b3eb32246d78374dbe471df2377044c4cdc49125ed1ddc4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1583
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

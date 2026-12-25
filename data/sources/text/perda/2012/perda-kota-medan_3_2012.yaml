@@ -1,0 +1,26 @@
+id: perda-kota-medan_3_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-medan_3_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/249054/PERDA%20KOTA%20MEDAN%20NO.%203%20TAHUN%202012.pdf
+sha256: 58ac947083bb5d6f3d22accf95fff7d363bf867c5bc83581b6c3eed4774235d9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2691
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

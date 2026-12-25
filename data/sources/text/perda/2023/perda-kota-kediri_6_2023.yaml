@@ -1,0 +1,30 @@
+id: perda-kota-kediri_6_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-kediri_6_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/356359/2023pd3530006.pdf
+sha256: c3498ea1a7402f34d66259a84966b1d1ae680028c29a9d42b44336b83a5bf781
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 277
+quality:
+  words: 40812
+  known: 0.894
+  low_pages: [69, 86, 87, 101, 135, 141, 142, 151, 161, 180, 185, 186, 187, 205, 206, 207, 208, 209, 210,
+    218, 219, 220, 222]
+  doubtful_pages: []
+  blank_pages: []
+  maps: [169, 215]
+  languages: {}
+verdict: poor
+problems: [89% of the words are known, 'page 69: under 70% of its words known', 'page 86: under 70% of
+    its words known', 'page 87: under 70% of its words known', 'page 101: under 70% of its words known',
+  'page 135: under 70% of its words known', 'page 141: under 70% of its words known', 'page 142: under
+    70% of its words known', 'page 151: under 70% of its words known', 'page 161: under 70% of its words
+    known', 'page 180: under 70% of its words known', 'page 185: under 70% of its words known', 'page
+    186: under 70% of its words known', 'page 187: under 70% of its words known', 'page 205: under 70%
+    of its words known', 'page 206: under 70% of its words known', 'page 207: under 70% of its words known',
+  'page 208: under 70% of its words known', 'page 209: under 70% of its words known', 'page 210: under
+    70% of its words known', 'page 218: under 70% of its words known', 'page 219: under 70% of its words
+    known', 'page 220: under 70% of its words known', 'page 222: under 70% of its words known']

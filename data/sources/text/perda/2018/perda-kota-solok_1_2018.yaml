@@ -1,0 +1,20 @@
+id: perda-kota-solok_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-solok_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/91931/Perda%20no.%201%20tahun%202018.pdf
+sha256: f5de9d19a364e8e755ed65cdc1d02f8dfbb5f695b199d8eb9ca4fbb924e8a54e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 49
+quality:
+  words: 10545
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-magelang_1_1997
+jenis: perda
+tahun: '1997'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1997/perda-kab-magelang_1_1997.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/406659/Perda%201%201997-OCR.pdf
+sha256: 35aa727aef345cbf7f29e7692c05f5a88776200de2a16e2aaed92a53664f1a00
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1837
+  known: 0.922
+  low_pages: []
+  doubtful_pages: [6, 7, 10, 12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
