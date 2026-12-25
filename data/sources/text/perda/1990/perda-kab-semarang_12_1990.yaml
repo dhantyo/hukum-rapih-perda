@@ -1,0 +1,26 @@
+id: perda-kab-semarang_12_1990
+jenis: perda
+tahun: '1990'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1990/perda-kab-semarang_12_1990.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/363156/Perda%20Kab.%20Semarang%201990%20No%2012_ocr.pdf
+sha256: 4a01617d354e38c2ddf26fe7b49f1a63df052bda76788011c208a802c03e6897
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 458
+  known: 0.976
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

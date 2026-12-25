@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-tengah_2_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-prov-kalimantan-tengah_2_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/260683/Perda%20Provinsi%20Kalimantan%20Tengah%20Nomor%202%20Tahun%202001.PDF
+sha256: b036244c4d7ad4a2089f11a73324c3b1af19573c8d594503e54fffaa8fb33928
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 985
+  known: 0.952
+  low_pages: [5]
+  doubtful_pages: [5]
+  blank_pages: [1]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 5: under 70% of its words known', 'page 1: a picture and no text']

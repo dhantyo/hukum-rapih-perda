@@ -1,0 +1,22 @@
+id: perda-kab-tegal_4_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-tegal_4_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/346436/LD%204%20APBD%202011fix.pdf
+sha256: a032625db94a06b0de1025a98c4338afe642b0ada0e107326f6360399819db91
+bpk_sha256: f5cb95283dec365f6ee149b371f7fb1edb554cbf6fc65791d1a59df7101cabd4
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+quality:
+  words: 1767
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

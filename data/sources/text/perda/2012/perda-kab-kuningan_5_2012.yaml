@@ -1,0 +1,22 @@
+id: perda-kab-kuningan_5_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-kuningan_5_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/254306/5%20TAHUN%202012%20(PERTANGGUNGJWBAN%20APBD%20TAHUN%202011).pdf
+sha256: bc0a86874903af7af8b42cfbe399370989eae79035dfd12e135cda9ec90a21af
+bpk_sha256: 7a4c4973d93c19fd8b0f3a8bfad681295508632174fc57f59fbb64636e2d5e5f
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+quality:
+  words: 2347
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-pasuruan_10_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-pasuruan_10_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/208305/Perda%20nomor%2010%20tahun%202021%20tentang%20APBD%20TA.%202022.pdf
+sha256: b268c401bf7fe3e64879147436f3a3e0d684c09f119868a73477a48580e6a713
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+quality:
+  words: 2853
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

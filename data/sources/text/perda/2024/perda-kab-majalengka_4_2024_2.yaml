@@ -1,0 +1,26 @@
+id: perda-kab-majalengka_4_2024_2
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-majalengka_4_2024_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/375612/Perda%20Kabupaten%20Majalengka%20Nomor%204%20Tahun%202024.pdf
+sha256: ebbb0751846b481d3ac251e1bed1795f6a484524bb53219082a946c457147e36
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1200
+  known: 0.962
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

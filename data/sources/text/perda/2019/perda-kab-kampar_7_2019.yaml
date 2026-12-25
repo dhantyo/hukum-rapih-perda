@@ -1,0 +1,26 @@
+id: perda-kab-kampar_7_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-kampar_7_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/320192/perda-nomor-7-tahun-2019-1617359567.pdf
+sha256: b0d61b89caccf83c639954c8d7c3dfb1a58ff932cf5fc7c2b946b96bda186880
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 63
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 49]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 9001
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

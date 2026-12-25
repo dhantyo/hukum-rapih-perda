@@ -1,0 +1,20 @@
+id: perda-kota-cirebon_3_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-cirebon_3_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/25957/PDF%20Perda%20No%203%20Th%202016%20ttg%20Pertanggungjawaban%20Pelaksanaan%20APBD%20TA%202015.pdf
+sha256: 77abf819082534c746cc09294d86fc3bcd9a1f7aee25cb05447335762e792077
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+quality:
+  words: 3785
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-majalengka_10_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-majalengka_10_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/337870/Peraturan%20Daerah%20Nomor%2010%20Tahun%202009%20tentang%20Organisasi%20Perangkat%20daerah%20Kab.%20Majalengka.pdf
+sha256: 467cd43053461c71114ab06734c312889323c8a422b1e87bd6e6b7d754752d6d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 68
+quality:
+  words: 9202
+  known: 0.989
+  low_pages: [8]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 8: under 70% of its words known']
