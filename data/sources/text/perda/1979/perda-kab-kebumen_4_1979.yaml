@@ -1,0 +1,26 @@
+id: perda-kab-kebumen_4_1979
+jenis: perda
+tahun: '1979'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1979/perda-kab-kebumen_4_1979.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/364898/Perda%20Kab%20Kebumen%20Tahun%201979%20No%204_ocr.pdf
+sha256: fddda86109c70190209f650dc8bd1ac2ff0dd9045fa0a57339d82eb6c14671e8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 2
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 365
+  known: 0.805
+  low_pages: []
+  doubtful_pages: [1, 2]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [80% of the words are known]
