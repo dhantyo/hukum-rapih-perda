@@ -1,0 +1,26 @@
+id: perda-kab-berau_13_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-berau_13_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/163079/Perda%20Berau%2013-2019%20Pembentukan%20Lembaga%20Penyiaran%20Berau%20Televisi.pdf
+sha256: cbafaff4a93ec5b48dc93bf51314d065d4d22d3e6af679000d4ef1c7ef2160f9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2950
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
