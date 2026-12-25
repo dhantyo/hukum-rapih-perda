@@ -1,0 +1,25 @@
+id: perda-kab-temanggung_4_1996
+jenis: perda
+tahun: '1996'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1996/perda-kab-temanggung_4_1996.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/332936/PERDA%20kab.%20No%204%20Tahun%201996_ocr.pdf
+sha256: 547ca42f949a613fd373db9d2e1e3a5ec42443557daa4e0e017792baa9ca4ffa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 859
+  known: 0.948
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
