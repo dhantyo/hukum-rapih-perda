@@ -1,0 +1,26 @@
+id: perda-kab-tabalong_01_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-tabalong_01_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/239221/Perda-No.01-Tahun-2018%20edit%20searchable.pdf
+sha256: 807f88691a0fef55cf7b2c110f1fd12b6328db2dc574b4d8b938eac5ac6c600b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1357
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
