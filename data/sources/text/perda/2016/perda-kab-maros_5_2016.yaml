@@ -1,0 +1,20 @@
+id: perda-kab-maros_5_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-maros_5_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/403825/Perda%20No.%205%20Tahun%202016%20tentang%20Anggaran%20Pendapatan%20dan%20Belanja%20Daerah%20Perubahan.pdf
+sha256: 0deeba0e40e8eb299b02eaf8442d7c5b58b841039b322c7039301120b0e90b50
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+quality:
+  words: 2019
+  known: 1.0
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-tabalong_09_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-tabalong_09_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/243344/09%202021%20%20edit%20searchable.pdf
+sha256: 8fa9290f01cbef1deb5e626fbb8af01224df61069bac0f790ea9cf9209d71388
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1353
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

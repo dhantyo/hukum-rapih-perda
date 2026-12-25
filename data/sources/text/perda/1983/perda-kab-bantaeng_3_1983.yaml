@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_3_1983
+jenis: perda
+tahun: '1983'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1983/perda-kab-bantaeng_3_1983.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/396189/PERDA%20NOMOR%2003%20TAHUN%201983%20TENTANG%20MERUBAH%20PERDA%20NO%202%20TH%201975%20TTG%20PAJAK.pdf
+sha256: ea395cd81328de624f28d47745fd8f160463aa8757bdb50fe2a553c3e7c2d029
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 427
+  known: 0.841
+  low_pages: []
+  doubtful_pages: [1, 2, 3, 4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [84% of the words are known]
