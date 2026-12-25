@@ -1,0 +1,26 @@
+id: perda-kab-pekalongan_4_2013_2
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-pekalongan_4_2013_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/329900/Perda%20Kab.%20Pekalongan%20Tahun%202013%20No%204_Lampiran.pdf
+sha256: fcaf60ee151938dadc0ade3d95a569e18be8fc59fb053a2c3a05edec791c4fea
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 413
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 49990
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
