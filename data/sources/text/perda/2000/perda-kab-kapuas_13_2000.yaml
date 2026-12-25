@@ -1,0 +1,26 @@
+id: perda-kab-kapuas_13_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-kapuas_13_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/234859/PERDA%20KAB%20KPS%20NO13_%20TENTANG%20SISA%20PERHITUNGAN%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TAHUN%20ANGGARA.pdf
+sha256: 9fa4a1844d762f6e95e05164ebe3f19030cc092b064f65318ae79396c0652994
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 890
+  known: 0.885
+  low_pages: []
+  doubtful_pages: [2, 3, 4, 5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known]
