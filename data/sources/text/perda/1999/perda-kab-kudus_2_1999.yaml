@@ -1,0 +1,26 @@
+id: perda-kab-kudus_2_1999
+jenis: perda
+tahun: '1999'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1999/perda-kab-kudus_2_1999.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/294849/perda_nomor_2_th_1999.pdf
+sha256: 1e2d7b6505b5c1f452477e723a3e3ca735c8c5c93f6299d129df774dc4ca70e6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4114
+  known: 0.886
+  low_pages: [4]
+  doubtful_pages: [2, 4, 8, 11, 16, 17, 18]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [89% of the words are known, 'page 4: under 70% of its words known']

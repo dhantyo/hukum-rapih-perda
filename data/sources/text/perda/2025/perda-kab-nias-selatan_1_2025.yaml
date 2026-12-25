@@ -1,0 +1,27 @@
+id: perda-kab-nias-selatan_1_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-nias-selatan_1_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/395803/Perda%20Nias%20Selatan%20No%201%20Thn%202025.pdf
+sha256: 52a9cc89768863ac4e56c7e3f35f5499fae645401cfaddbc350b0065e405ecf2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 336
+ocr:
+  engine: indra
+  version: 1
+  pages: [2, 3, 4, 5, 6, 7, 8, 9, 24, 35, 200, 258, 268, 314]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 80400
+  known: 0.974
+  low_pages: [39, 48]
+  doubtful_pages: []
+  blank_pages: [24, 314]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 39: under 70% of its words known', 'page 48: under 70% of its words known', 'page 24:
+    a picture and no text', 'page 314: a picture and no text']
