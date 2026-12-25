@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_1_1975
+jenis: perda
+tahun: '1975'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1975/perda-kab-bantaeng_1_1975.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/396181/PERDA%20NO%201%20TH%201975%20TTG%20APBD%201975-1976...pdf
+sha256: a8d841424bd8af928b70e9bb8aba37e1a336aa99bf3f5c8a1f2a66cfc4a95e62
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 2
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 323
+  known: 0.659
+  low_pages: [2]
+  doubtful_pages: [1, 2]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [66% of the words are known, 'page 2: under 70% of its words known']

@@ -1,0 +1,20 @@
+id: perda-prov-sulawesi-tengah_1_2021_2
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-prov-sulawesi-tengah_1_2021_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/168681/LAMPIRAN%20perda.pdf
+sha256: fd054380e198a0e431b6897ee8e3065c6f587419dd198254789e739567cd8124
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1
+quality:
+  words: 76
+  known: 0.947
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

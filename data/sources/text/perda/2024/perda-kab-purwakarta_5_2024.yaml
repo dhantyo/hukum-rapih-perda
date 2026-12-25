@@ -1,0 +1,26 @@
+id: perda-kab-purwakarta_5_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-purwakarta_5_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/405301/Perda%20Purwakarta%20Nomor%205%20Tahun%202024.pdf
+sha256: a260cd2a4e0dc42f2dd79af8fcda09db067811621c2308df652bd80edb37f65e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2483
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-murung-raya_8_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-murung-raya_8_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/230300/Perda%20No.%208%20Th%202015%20ttg%20Pertanggungjawaban%20Pelaksanaan%20APBD%20TA%202015.pdf
+sha256: 05709c25905702b5813f31277c0fac2e01c2b79fee570e14d17985357f7a80fa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1244
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
