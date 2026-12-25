@@ -1,0 +1,26 @@
+id: perda-kab-karimun_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-karimun_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/164771/Perda%20No.%201-2019.pdf
+sha256: dfb8aafd32f80554d80bce9951f0a081c1e044515447b00e16155325c710343e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3553
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
