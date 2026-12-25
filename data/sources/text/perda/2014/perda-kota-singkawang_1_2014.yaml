@@ -1,0 +1,26 @@
+id: perda-kota-singkawang_1_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-singkawang_1_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/40168/PERDA-NO-1-TAHUN-2014-TTG-RENCANA%20TATA%20RUANG%20WILAYAH%20KOTA%20SINGKAWANG%20TAHUN%202013-2032.pdf
+sha256: 11014079390420f35afcfe5055a4358879e2a1f186f55ffd2b032f3866f08245
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 152
+ocr:
+  engine: indra
+  version: 1
+  pages: [131, 132, 133, 134, 135]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 29688
+  known: 0.975
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

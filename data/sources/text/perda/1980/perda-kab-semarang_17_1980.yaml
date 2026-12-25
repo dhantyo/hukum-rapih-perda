@@ -1,0 +1,26 @@
+id: perda-kab-semarang_17_1980
+jenis: perda
+tahun: '1980'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1980/perda-kab-semarang_17_1980.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/364607/Perda%20Kab.%20Semarang%201980%20No%2017_ocr.pdf
+sha256: db16ba555bb8386b05cc62e651ca755f70def15f1a73ace7e1f87f0926248a85
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 638
+  known: 0.904
+  low_pages: []
+  doubtful_pages: [1, 5, 6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
