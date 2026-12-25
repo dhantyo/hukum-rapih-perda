@@ -1,0 +1,20 @@
+id: perda-kab-pati_1_2018_5
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-pati_1_2018_5.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/88380/BAB%20IV%20ANALIS%20ISU-ISU.pdf
+sha256: 155401c0f75178df336dc3a832eef5b2b7127195cab9d2ce8ed0306787d459d0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+quality:
+  words: 5103
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

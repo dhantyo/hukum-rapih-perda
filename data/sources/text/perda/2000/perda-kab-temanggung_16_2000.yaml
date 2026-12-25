@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_16_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-temanggung_16_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/334026/PERDA_kab__No_16_Tahun_2000_tentang_ORGANISASI_DAN_TATA_KERJA_PEMERINTAH_KELURAHAN_KABUPATEN_TEMANGGUNG_ocr.pdf
+sha256: c33b4238e8db920f8e16ec236cb806fe9f07a5ec04297a312eba663295ddacde
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 754
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

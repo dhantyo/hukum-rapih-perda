@@ -1,0 +1,20 @@
+id: perda-kab-tanggamus_5_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-tanggamus_5_2010.doc
+bpk_url: https://peraturan.bpk.go.id/Download/108048/Perda%20Nomor%205%20Tahun%202010.doc
+sha256: eec452a0a168da7665a88e0e57e634b83f6c683518e755db2832288139fcb0e5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+quality:
+  words: 3422
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [18]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 18: a picture and no text']

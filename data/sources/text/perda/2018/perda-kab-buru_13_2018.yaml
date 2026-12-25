@@ -1,0 +1,26 @@
+id: perda-kab-buru_13_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-buru_13_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/103283/13%20Penyelenggara%20Ketertiban%20Umum.pdf
+sha256: 076ef3e042118a0d312b144723f0b85eb788664886dd5726d9a21d2640701c12
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 23
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5826
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
