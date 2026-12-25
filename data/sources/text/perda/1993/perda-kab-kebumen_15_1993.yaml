@@ -1,0 +1,26 @@
+id: perda-kab-kebumen_15_1993
+jenis: perda
+tahun: '1993'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1993/perda-kab-kebumen_15_1993.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/364875/Perda%20Kab%20Kebumen%20Tahun%201993%20No%2015_ocr.pdf
+sha256: 154cc71a1cd2054d09ccb322ef6db53aa1ec7be574c0362dafe6b0ae68959f2b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1017
+  known: 0.857
+  low_pages: []
+  doubtful_pages: [1, 2, 3, 5, 7, 8, 9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [86% of the words are known]

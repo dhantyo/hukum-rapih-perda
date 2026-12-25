@@ -1,0 +1,26 @@
+id: perda-kab-lombok-tengah_9_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-lombok-tengah_9_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/344767/Perda%20Lombok%20Tengah%20Nomor%209%20Tahun%202022.pdf
+sha256: f7add2d23469270ccde6ef5f9283c44756d0e57a7bacf814d11bea01bae376d3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2962
+  known: 0.902
+  low_pages: []
+  doubtful_pages: [7, 8, 9, 12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

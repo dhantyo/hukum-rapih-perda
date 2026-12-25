@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_6_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kab-bantaeng_6_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401518/perda%20no%206%20tahun%202005.pdf
+sha256: 76b23ac09e1292d71529968a7ba15b4313673d5c950d294058ba20cc63c8fc06
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 24
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2788
+  known: 0.874
+  low_pages: [10]
+  doubtful_pages: [2, 3, 4, 6, 8, 9, 10, 12, 14, 16, 18, 19, 20, 21, 23, 24]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [87% of the words are known, 'page 10: under 70% of its words known']
