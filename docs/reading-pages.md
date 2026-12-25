@@ -32,6 +32,9 @@ The queue files hold OCR's rows; the model is not shown them, so that it does no
 - A table row is one line, its cells left to right with ` | ` between them; an empty cell stays empty
   (`Sedang |  | 2.500`). A header over several lines is one row. A budget with income on the left and
   spending on the right is two tables: the whole left one first.
+- Side-by-side signature blocks: the whole left one, then the whole right one.
+- A word cut off by the edge of the scan: copy the letters that show and put `⟦?⟧` for the rest
+  (`Dae⟦?⟧`). Do not complete it, however obvious.
 - `~` opens a line that is only a running header, footer, page number, catchword (`Pasal 11 ....`),
   scanner mark or website address.
 - Leave out stamps, signatures, logos, QR codes and handwriting. A number or date written by hand into
