@@ -1,0 +1,26 @@
+id: perda-kab-melawi_6_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-melawi_6_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/245164/6-2015%20ocr.pdf
+sha256: 148de434134c6e1db7934fb97284c2debc7ba4e1436192f3c2fa2fbe239bbb3f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 945
+  known: 0.961
+  low_pages: []
+  doubtful_pages: [4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
