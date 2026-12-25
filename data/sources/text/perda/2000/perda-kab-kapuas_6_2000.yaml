@@ -1,0 +1,26 @@
+id: perda-kab-kapuas_6_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-kapuas_6_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/234716/PERDA%20KAB%20KPS%20NO6_%20TENTANG%20PUNGUTAN%20DAERAH%20DAN%20PENYETORAN%20IURAN%20KEHUTANAN%20DARI%20IZIN%20HAK%20PEMUNGUTA.pdf
+sha256: c871043821d98eaa9d918cc0dce48b178017b773b0a2249d1cad1ddd7aa220fc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 801
+  known: 0.93
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

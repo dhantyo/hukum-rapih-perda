@@ -1,0 +1,26 @@
+id: perda-kab-gorontalo_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-gorontalo_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/374896/PERDA%20NOMOR%201%20TAHUN%202024%20TTG%20PAJAK%20DAERAH%20%26%20RETRIBUSI%20DAERAH%20(1).pdf
+sha256: f1d94c01b0a8e914c954818257cd65859621fc1a21d851e8cae0e48e82ff377b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 143
+ocr:
+  engine: indra
+  version: 1
+  pages: [65, 112, 125, 143]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 45281
+  known: 0.963
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-sigi_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-sigi_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/52040/Perda%20Nomor%202%20Tahun%202016%20tentang%20Perubahan%20Atas%20Perda%20Nomor%2013%20Tahun%202014%20tentang%20Retribusi%20Pelayanan%20Kesehatan.pdf
+sha256: 8c4064cb1784d552364aaee0274eb9310811108b5d7555e9c31fb182a5cca674
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+quality:
+  words: 700
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

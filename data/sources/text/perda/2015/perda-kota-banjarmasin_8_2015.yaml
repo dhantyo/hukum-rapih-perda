@@ -1,0 +1,26 @@
+id: perda-kota-banjarmasin_8_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-banjarmasin_8_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/13653/PERDA%20NO%2008%202015%20-%20Perizinan%20Usaha%20Tempat%20Makan.pdf
+sha256: 1f4af4f33911da166fbd31aa401b4c5dda4dbf82fb2b8089d4e00e8a09f561f4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2639
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

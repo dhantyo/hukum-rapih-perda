@@ -1,0 +1,26 @@
+id: perda-kab-barito-kuala_3_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-barito-kuala_3_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/13271/PERDA%20No%203%20Perubahan%20Perda%20No%2016%20Thn%202010%20ttg%20SOTK.pdf
+sha256: f3f9cdf9cc5187ae58da1e76977d595dac16d581206c4634da3921bf2ce5d124
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1390
+  known: 0.988
+  low_pages: []
+  doubtful_pages: [7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

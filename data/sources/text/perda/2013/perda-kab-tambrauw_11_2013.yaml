@@ -1,0 +1,26 @@
+id: perda-kab-tambrauw_11_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-tambrauw_11_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/262051/PERDA%20Tambrauw%20No%2011%20Tahun%202013%20Pajak%20Restoran.pdf
+sha256: f461c5a16e7bc01b33fe5b4ac30957ad9e1aac471cc68990b36d008934aac752
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4171
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

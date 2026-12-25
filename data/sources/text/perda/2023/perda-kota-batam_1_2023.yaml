@@ -1,0 +1,20 @@
+id: perda-kota-batam_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-batam_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/333594/Peraturan_Daerah_Batam_No_1_Tahun_2023.pdf
+sha256: 0a30af690ef5915aef48f9ce8741ecdeabec081337acd8b6fa72dbabfb62bf44
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 51
+quality:
+  words: 8316
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
