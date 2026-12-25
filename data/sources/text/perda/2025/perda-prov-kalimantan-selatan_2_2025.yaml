@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-selatan_2_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-prov-kalimantan-selatan_2_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/397457/Perda%20Kalsel%20Tahun%202025%20No%202.pdf
+sha256: f9b90c162d80b4b68ae569ddaf0ca41792546e28499cf4771ff57c24cf19f48d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 60
+ocr:
+  engine: indra
+  version: 1
+  pages: [39]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 9978
+  known: 0.982
+  low_pages: []
+  doubtful_pages: [39]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

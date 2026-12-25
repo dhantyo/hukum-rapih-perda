@@ -1,0 +1,26 @@
+id: perda-kab-rokan-hilir_12_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-rokan-hilir_12_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/375968/Perda_nomor_12_tahun_2011_tentang_pajak_reklame_salinan.pdf
+sha256: 91c3cbb4d594c5585dd939a2011219c3b369c1b79aa795b802c6e8a49c691177
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4661
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

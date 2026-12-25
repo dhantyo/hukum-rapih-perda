@@ -1,0 +1,22 @@
+id: perda-kab-purbalingga_2_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-purbalingga_2_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/219760/Perda-Nomor-2-Tahun-2008_tentang_Retribusi_Pelayanan_Parkir_di_Tepi_Jalan_Umum.pdf
+sha256: 73875122916e95a672e6fc058ef83680c20c8cdc3473acea85e11c337413b611
+bpk_sha256: 1ae5b35cf2420e5784b96d973114c3ac8d165babfc8ffd19fcd40e60825d06b3
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+quality:
+  words: 2369
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

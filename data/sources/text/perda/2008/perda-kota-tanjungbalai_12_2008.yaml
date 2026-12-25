@@ -1,0 +1,26 @@
+id: perda-kota-tanjungbalai_12_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kota-tanjungbalai_12_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/250499/Perda%20Tanjung%20Balai%20No%2012%20tahun%202008_compare.pdf
+sha256: b57cc301d7521c6706faa7d06aac2c01728551a56ec0b3d8df4a534c9a8a0729
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1529
+  known: 0.918
+  low_pages: []
+  doubtful_pages: [12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
