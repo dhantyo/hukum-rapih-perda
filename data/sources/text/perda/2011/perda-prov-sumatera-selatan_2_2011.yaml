@@ -1,0 +1,22 @@
+id: perda-prov-sumatera-selatan_2_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-prov-sumatera-selatan_2_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/227640/perda2-2011.pdf
+sha256: a5e910d9052b412f54b1f4053234370e969827fef57c3bb8e5aa8a2075d57eb1
+bpk_sha256: af35d8544efaaefb722f023923ba1a3c593d0530c9da8735ddf3f1c29afd4385
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+quality:
+  words: 2810
+  known: 0.93
+  low_pages: [17]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 17: under 70% of its words known']

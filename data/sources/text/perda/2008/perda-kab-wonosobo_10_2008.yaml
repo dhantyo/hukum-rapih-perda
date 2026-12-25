@@ -1,0 +1,26 @@
+id: perda-kab-wonosobo_10_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-wonosobo_10_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/299782/perda%20wonosobo%2010%202008.pdf
+sha256: 3fb7999696ccba49a3e8674add434e3aa672b638199278d286c7a48f00680aa0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 916
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

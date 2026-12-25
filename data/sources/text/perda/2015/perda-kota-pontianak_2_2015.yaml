@@ -1,0 +1,20 @@
+id: perda-kota-pontianak_2_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-pontianak_2_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/33542/PERDA-NO-2-TAHUN-2015-TTG-PENANAMAN%20MODAL.pdf
+sha256: 0a05ba0e8cfc6d7f3d8783b60d1aab95ff6d2a70bd38ee70bb264973f6e9da6c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+quality:
+  words: 3694
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

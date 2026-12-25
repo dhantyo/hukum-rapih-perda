@@ -1,0 +1,26 @@
+id: perda-kab-ngada_1_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-ngada_1_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/258012/Perda%20Ngada%20No.%201%20Tahun%202016.pdf
+sha256: 9378e567014576af610c305f66711a6b39c6333b9445b3747a0b3825bed443fb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 691
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
