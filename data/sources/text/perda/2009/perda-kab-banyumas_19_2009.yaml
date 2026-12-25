@@ -1,0 +1,26 @@
+id: perda-kab-banyumas_19_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-banyumas_19_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/350126/Peraturan-Nomor-19-Tahun-2009-tentang-pajak-hiburan-OCR.pdf
+sha256: ffc95c291567f850e790908a429d537b75a482397c5287508d2f00730dfec992
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 24
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4421
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

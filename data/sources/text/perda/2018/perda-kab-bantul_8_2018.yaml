@@ -1,0 +1,20 @@
+id: perda-kab-bantul_8_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-bantul_8_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/80985/Perda%20Bantul%20No.%208%20Tahun%202018%20ttg%20Rencana%20Detail%20Tata%20Ruang%20dan%20Peraturan%20Zonasi%20Bagian%20Wilayah%20Perkotaan%20Sewon%202018_2038.pdf
+sha256: bd22985b6f024cbd541251d21bbd4bdcbff69fba746347880ea092c0b7f30c43
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 40
+quality:
+  words: 7777
+  known: 0.967
+  low_pages: [19]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 19: under 70% of its words known']

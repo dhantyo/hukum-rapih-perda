@@ -1,0 +1,22 @@
+id: perda-kab-banjarnegara_8_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-banjarnegara_8_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/409171/Perda%20Banjarnegara%20Tahun%202025%20No%208.pdf
+sha256: 0a6d69d1d41f50d03e0e28a3ba0b4833f4488480895f9b69da766e0fde83785c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 127
+quality:
+  words: 20284
+  known: 0.905
+  low_pages: [80, 81, 82, 83, 84]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 80: under 70% of its words known', 'page 81: under 70% of its words known', 'page 82:
+    under 70% of its words known', 'page 83: under 70% of its words known', 'page 84: under 70% of its
+    words known']
