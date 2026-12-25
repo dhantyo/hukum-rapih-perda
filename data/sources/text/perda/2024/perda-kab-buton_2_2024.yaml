@@ -1,0 +1,26 @@
+id: perda-kab-buton_2_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-buton_2_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/385210/PERDA%20NO%202%20TAHUN%202024.pdf
+sha256: dc1fff81cfbaa4327405cdfd5324a71e80947a8534a0d01c512ed00462f3f2ec
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1175
+ocr:
+  engine: indra
+  version: 1
+  pages: [23, 24, 26, 38, 620, 960, 965, 972, 991, 1156]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 267034
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

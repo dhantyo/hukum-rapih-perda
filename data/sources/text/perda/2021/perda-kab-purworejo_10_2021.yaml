@@ -1,0 +1,38 @@
+id: perda-kab-purworejo_10_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-purworejo_10_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/182838/PERDA%2010%20TAHUN%202021.pdf
+sha256: 8fb984f69ae22380ea1ee89ba16937c5a10f5268e42eee4826d077fc09b8c11d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 248
+ocr:
+  engine: indra
+  version: 1
+  pages: [115, 116, 117]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 47833
+  known: 0.896
+  low_pages: [142, 147, 148, 166, 188, 219, 220, 221, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232,
+    234, 235, 238, 239, 240, 241, 242, 243]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [90% of the words are known, 'page 142: under 70% of its words known', 'page 147: under 70%
+    of its words known', 'page 148: under 70% of its words known', 'page 166: under 70% of its words known',
+  'page 188: under 70% of its words known', 'page 219: under 70% of its words known', 'page 220: under
+    70% of its words known', 'page 221: under 70% of its words known', 'page 223: under 70% of its words
+    known', 'page 224: under 70% of its words known', 'page 225: under 70% of its words known', 'page
+    226: under 70% of its words known', 'page 227: under 70% of its words known', 'page 228: under 70%
+    of its words known', 'page 229: under 70% of its words known', 'page 230: under 70% of its words known',
+  'page 231: under 70% of its words known', 'page 232: under 70% of its words known', 'page 234: under
+    70% of its words known', 'page 235: under 70% of its words known', 'page 238: under 70% of its words
+    known', 'page 239: under 70% of its words known', 'page 240: under 70% of its words known', 'page
+    241: under 70% of its words known', 'page 242: under 70% of its words known', 'page 243: under 70%
+    of its words known']

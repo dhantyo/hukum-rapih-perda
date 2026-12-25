@@ -1,0 +1,26 @@
+id: perda-kab-kebumen_8_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-kebumen_8_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/425246/Perda%20No%208%20Tahun%202026.pdf
+sha256: 164e8ae0312b67788ed1a2e150bd26dfdae69f8a0bbca7b301d4bef419551937
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 995
+ocr:
+  engine: indra
+  version: 1
+  pages: [14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 246492
+  known: 0.992
+  low_pages: []
+  doubtful_pages: [14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

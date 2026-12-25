@@ -1,0 +1,26 @@
+id: perda-kab-purwakarta_3_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-purwakarta_3_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/265363/Perda%20no%203%202017%20%20TTG%20PENGELOLAAN%20PENGADUAN%20MASYARAKAT%20TERHADAP%20PELAYANAN%20PUBLIK.pdf
+sha256: 86bacb8dc0090f47f4c2595b341559b4e62c75d63873529b445f0a6945e4b5cf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2916
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

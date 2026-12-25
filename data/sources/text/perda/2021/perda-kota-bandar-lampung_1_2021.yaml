@@ -1,0 +1,20 @@
+id: perda-kota-bandar-lampung_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-bandar-lampung_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/207588/556-PERDA%201%20TAHUN%202021.pdf
+sha256: 0636f886e0ce408018dce7b1130a38aca9e9fbbff9388ef43e59e2c983e7fc66
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+quality:
+  words: 1954
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
