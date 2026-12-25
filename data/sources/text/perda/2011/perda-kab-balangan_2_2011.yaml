@@ -1,0 +1,26 @@
+id: perda-kab-balangan_2_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-balangan_2_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12457/Peraturan%20Daerah%20Nomor%202%20Tahun%202011.pdf
+sha256: 5f50faa42a294202e94a8eb59a6296932fcc5a9daa44a56da7c4058bd8dc920c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3295
+  known: 0.984
+  low_pages: []
+  doubtful_pages: [3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
