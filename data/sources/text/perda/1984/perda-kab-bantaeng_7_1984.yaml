@@ -1,0 +1,25 @@
+id: perda-kab-bantaeng_7_1984
+jenis: perda
+tahun: '1984'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1984/perda-kab-bantaeng_7_1984.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401406/PERDA%20NOMOR%2007%20TAHUN%201984%20TENTANG%20MERUBAH%20UNTUK%20PERTAMA%20KALINYA%20PERDA%20NO%201%20TH%201978%20TTG%20PEMUNGUTAN%20BIAYA%20PELAYANAN%20KESEHATAN%20YG%20DILAKUKAN%20OEH%20INSTALASI%20KESEHATAN%20DAERAH.pdf
+sha256: fb1dc57c7a35331e33e81e4eda3f7f5be22c16921710858610e6fc1b234accec
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 840
+  known: 0.898
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [90% of the words are known]

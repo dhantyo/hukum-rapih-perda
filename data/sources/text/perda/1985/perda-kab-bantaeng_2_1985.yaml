@@ -1,0 +1,25 @@
+id: perda-kab-bantaeng_2_1985
+jenis: perda
+tahun: '1985'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1985/perda-kab-bantaeng_2_1985.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/396230/PERDA%20NOMOR%2002%20TAHUN%201985%20TENTANG%20PENETAPAN%20APBD%20TAHUN%20ANGGARAN%201985%201986.pdf
+sha256: 7f61b44cfe9f805bc6b0b10d27dfdd12d7f46c379d2766204364e4d471ef75c1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 465
+  known: 0.798
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [80% of the words are known]

@@ -1,0 +1,25 @@
+id: perda-kab-kebumen_9_1982
+jenis: perda
+tahun: '1982'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1982/perda-kab-kebumen_9_1982.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/365244/Perda%20Kab%20Kebumen%20Tahun%201982%20No%209_ocr.pdf
+sha256: bd6481adbe57b213649ce2e7ba2287b7825ed449e8b20f5a7b0da46cf3eb4463
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 2
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 358
+  known: 0.894
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [89% of the words are known]

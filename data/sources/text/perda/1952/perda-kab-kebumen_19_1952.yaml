@@ -1,0 +1,26 @@
+id: perda-kab-kebumen_19_1952
+jenis: perda
+tahun: '1952'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1952/perda-kab-kebumen_19_1952.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/353052/Perda%20Kab%20Kebumen%20Tahun%201952%20No%2019_ocr.pdf
+sha256: df0d42e8b16e6d3430dfab9a8935e6dcc6e0ddc1207d146675a0160077320052
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1594
+  known: 0.75
+  low_pages: [3, 4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [75% of the words are known, 'page 3: under 70% of its words known', 'page 4: under 70% of its
+    words known']

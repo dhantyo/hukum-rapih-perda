@@ -1,0 +1,25 @@
+id: perda-kab-batanghari_8_1972
+jenis: perda
+tahun: '1972'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1972/perda-kab-batanghari_8_1972.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/41138/Perda-Nomor-8-Tahun-1972.pdf
+sha256: b12c7d29501f7ae1d39e3c6825752f11c09687bd27b576e8b0e9847768eb7c12
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 2
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 307
+  known: 0.853
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [85% of the words are known]
