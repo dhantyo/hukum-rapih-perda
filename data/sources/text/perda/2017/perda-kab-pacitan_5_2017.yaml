@@ -1,0 +1,26 @@
+id: perda-kab-pacitan_5_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-pacitan_5_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/86718/PERDA%20NO%205%20TAHUN%202017%20PENCABUTAN%20PERATURAN%20DAERAH%20BIDANG%20PEM.pdf
+sha256: c85e2b34ae02d61a26568408ca19b8854a9e03fb6ca72f443a366ca1e489e36e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 556
+  known: 0.932
+  low_pages: []
+  doubtful_pages: [3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

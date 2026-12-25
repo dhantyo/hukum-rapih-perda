@@ -1,0 +1,29 @@
+id: perda-kab-lamongan_6_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-lamongan_6_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/228439/6%20PENETAPAN%20DESA.pdf
+sha256: 081a8651a154252b31a246e400f19a7b30bec69fd5c33bb1f90e5d6dfad96bcb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1365
+  known: 0.673
+  low_pages: [7, 8, 9, 10, 11, 12, 13, 14, 15]
+  doubtful_pages: [4, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [67% of the words are known, 'page 7: under 70% of its words known', 'page 8: under 70% of its
+    words known', 'page 9: under 70% of its words known', 'page 10: under 70% of its words known', 'page
+    11: under 70% of its words known', 'page 12: under 70% of its words known', 'page 13: under 70% of
+    its words known', 'page 14: under 70% of its words known', 'page 15: under 70% of its words known']

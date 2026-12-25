@@ -1,0 +1,27 @@
+id: perda-kab-nias-utara_14_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-nias-utara_14_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/247810/PERDA%20KAB.NIAS%20UTARA%20%20NO.14%20TAHUN%202012.pdf
+sha256: e74afc50c15490582f8cea6c71b0b08785fe27a3b32d072ba336e11cc2eebc6c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 41
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6933
+  known: 0.987
+  low_pages: []
+  doubtful_pages: [10, 22]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

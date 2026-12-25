@@ -1,0 +1,26 @@
+id: perda-kab-musi-banyuasin_3_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-musi-banyuasin_3_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/233071/Perda-No.-3_2008.pdf
+sha256: 107c4f49019ba170b208662aba0d2f9b2a1348c95e5556d88f212456e0bef8c5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 851
+  known: 0.971
+  low_pages: []
+  doubtful_pages: [4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

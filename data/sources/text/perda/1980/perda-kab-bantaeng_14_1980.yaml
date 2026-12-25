@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_14_1980
+jenis: perda
+tahun: '1980'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1980/perda-kab-bantaeng_14_1980.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/396170/PERDA%20NO%2014%20TH%201980%20TTG%20PENETAPAN%20PERUBAHAN%20APBD%20T.A%201979-1980.pdf
+sha256: 7d6ac7d1571d7c6837b4278cf68e20093c6161ea002bba4c21b65d6ab85ffbea
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 584
+  known: 0.872
+  low_pages: []
+  doubtful_pages: [1, 2, 5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [87% of the words are known]

@@ -1,0 +1,27 @@
+id: perda-kab-tulungagung_4_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-tulungagung_4_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/393595/PERDA%20NOMOR%204%20TAHUN%202023%20TTG%20RENCANA%20TATA%20RUANG%20WILAYAH%20KAB%20TULUNGAGUNG%202023%202043%20SALINAN.pdf
+sha256: e79ba7818d2b3c2b3e6cf943683fbf6609a118ab3875b704ed131fb0c607d635
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 159
+quality:
+  words: 38106
+  known: 0.91
+  low_pages: [16, 17, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 119, 123, 124, 125, 126, 128]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 16: under 70% of its words known', 'page 17: under 70% of its words known', 'page 106:
+    under 70% of its words known', 'page 107: under 70% of its words known', 'page 108: under 70% of its
+    words known', 'page 109: under 70% of its words known', 'page 110: under 70% of its words known',
+  'page 111: under 70% of its words known', 'page 112: under 70% of its words known', 'page 113: under
+    70% of its words known', 'page 114: under 70% of its words known', 'page 115: under 70% of its words
+    known', 'page 119: under 70% of its words known', 'page 123: under 70% of its words known', 'page
+    124: under 70% of its words known', 'page 125: under 70% of its words known', 'page 126: under 70%
+    of its words known', 'page 128: under 70% of its words known']

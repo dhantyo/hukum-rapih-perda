@@ -1,0 +1,26 @@
+id: perda-kab-banjar_3_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-banjar_3_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/10970/perda%20no.3%20th.2013%20ttg%20RTRW.pdf
+sha256: e75890641cd19499e5b08ac577c8d0544e33c4fba5fa1bbc3549811db783e2be
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 180
+ocr:
+  engine: indra
+  version: 1
+  pages: [95]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 47249
+  known: 0.977
+  low_pages: []
+  doubtful_pages: [95]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

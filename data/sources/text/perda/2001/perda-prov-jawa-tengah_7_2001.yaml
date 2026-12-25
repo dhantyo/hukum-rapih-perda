@@ -1,0 +1,20 @@
+id: perda-prov-jawa-tengah_7_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-prov-jawa-tengah_7_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/224252/perda_7_th_2001(2).pdf
+sha256: eb13a49f44b1c95b1a4202d2b58267cb2404da8890ececc19f9e959137ba10ac
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 124
+quality:
+  words: 16511
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

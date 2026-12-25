@@ -1,0 +1,26 @@
+id: perda-kab-pamekasan_12_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-pamekasan_12_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/49815/PERDA%20NOMOR%2012%20TAHUN%202013-PERUBAHAN%20ATAS%20PERDA%20NOMOR%2013%20TAHUN%202008%20TENTANG%20ORGANISASI%20DAN%20TATA%20KERJA%20SEKRETARIAT%20DAERAH,%20SEKRETARIAT%20DEWAN%20PERWAKILAN%20RAKYAT%20DAERAH%20DAN%20STAF%20AHLI.pdf
+sha256: db81d949303a664fd30647d9c01840a5cd09670c85c1dd8167bc495ba0ea7061
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1039
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

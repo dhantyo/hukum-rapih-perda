@@ -1,0 +1,20 @@
+id: perda-kota-madiun_12_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-madiun_12_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12582/Perda%20No%2012%20Thn%202012%20APBD%20TA.%202013.pdf
+sha256: 0e2382017eb05f12931a4bad47d9d9dd339142d6b553f85f7d2930ceae9b741b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+quality:
+  words: 1959
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
