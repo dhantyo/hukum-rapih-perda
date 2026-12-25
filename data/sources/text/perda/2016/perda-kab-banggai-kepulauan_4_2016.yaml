@@ -1,0 +1,26 @@
+id: perda-kab-banggai-kepulauan_4_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-banggai-kepulauan_4_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/259587/(327)%20PERDA_NOMOR_4_TAHUN_2016.pdf
+sha256: 410d5084afb073c9c7652760f20e85938b054bdac0cc88fa9f91e6d2a773b08a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 585
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
