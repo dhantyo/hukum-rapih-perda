@@ -1,0 +1,26 @@
+id: perda-kab-kebumen_52_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kab-kebumen_52_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/341653/Perda%20Kab%20Kebumen%20Tahun%202004%20No%2052_ocr.pdf
+sha256: 87d65d505a24d91509f7c79549876eebf91b33918f4df08cfafd61a465c48617
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2557
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
