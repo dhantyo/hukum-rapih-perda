@@ -1,0 +1,26 @@
+id: perda-kab-berau_8_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-berau_8_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/163087/Perda%20Berau%208-2019%20Retribusi%20Tempat%20Rekreasi%20dan%20Olga.pdf
+sha256: 7071ed7e4dbb161de04645aa5cae68376e66207eeb9789f4b8734df559d57a69
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3689
+  known: 0.972
+  low_pages: []
+  doubtful_pages: [6, 7, 8, 9, 10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

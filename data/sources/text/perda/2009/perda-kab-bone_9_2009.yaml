@@ -1,0 +1,22 @@
+id: perda-kab-bone_9_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-bone_9_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/15008/Perda-09-Tahun-2009.pdf
+sha256: 3a96854e06325804b2d6d9c550201301fea73fdcec0d7c700d66161d08e507f1
+bpk_sha256: 4a536a20f2920e3c6ef72c5ca3f7e143244a9a45071f82243b9dbbc513e37a75
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+quality:
+  words: 2851
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

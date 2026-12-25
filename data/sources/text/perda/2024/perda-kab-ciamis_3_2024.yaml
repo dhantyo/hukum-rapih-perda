@@ -1,0 +1,20 @@
+id: perda-kab-ciamis_3_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-ciamis_3_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/350109/PERATURAN%20DAERAH%20NOMOR%203%20TAHUN%202024.pdf
+sha256: 35aa075dbf76285762431a15355539f72065516bda572b9c676e1932b6e32aaa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 53
+quality:
+  words: 11379
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
