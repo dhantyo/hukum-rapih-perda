@@ -1,0 +1,26 @@
+id: perda-kab-majene_1_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-majene_1_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/358965/Perda%20Majene%20Nomor%201%20Tahun%202022.pdf
+sha256: 13e037f4b49a2766b1840931f912c26cb438daefdd97723e5d77690525a436ce
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1729
+  known: 0.988
+  low_pages: []
+  doubtful_pages: [13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

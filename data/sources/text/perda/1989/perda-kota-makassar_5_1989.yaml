@@ -1,0 +1,26 @@
+id: perda-kota-makassar_5_1989
+jenis: perda
+tahun: '1989'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1989/perda-kota-makassar_5_1989.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/242583/Perda_5_1989_Pendirian%20PDAM.pdf
+sha256: a6f0cb071c4b55300718deb831d12af6e41a3efa9984668b6606222436ea6904
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1076
+  known: 0.956
+  low_pages: []
+  doubtful_pages: [3]
+  blank_pages: [1]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1: a picture and no text']

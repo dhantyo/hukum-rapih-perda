@@ -1,0 +1,20 @@
+id: perda-kota-cimahi_3_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-cimahi_3_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/131498/uu-1576126119.pdf
+sha256: 7d4d6121e46f21a14bf32b97f58610a878efef2d236b8a0aeea04ab7ddc77932
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+quality:
+  words: 3215
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-majene_8_2017_2
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-majene_8_2017_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/116783/LAMPIRAN%20PERDA%20NO%208%20THN%202017%20TTG%20RETRIBUSI%20PASAR%20GROSIR%20PERTOKOAN.pdf
+sha256: f015dd9ec935bc38a0e5d58e304960633c6bc05b47f9bdc1a8c1410f2e942c0f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1
+quality:
+  words: 52
+  known: 0.846
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [85% of the words are known]

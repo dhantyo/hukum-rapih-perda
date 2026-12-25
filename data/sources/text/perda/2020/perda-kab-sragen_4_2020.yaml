@@ -1,0 +1,26 @@
+id: perda-kab-sragen_4_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-sragen_4_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/142083/PERDA%20NO%204%20TH%202020.pdf
+sha256: 54512d0dcb675265c4a5551e8c8c9acbfced7204c987719f3498756de479faaa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 72
+ocr:
+  engine: indra
+  version: 1
+  pages: [26, 71]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 11467
+  known: 0.955
+  low_pages: [71]
+  doubtful_pages: [71]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 71: under 70% of its words known']

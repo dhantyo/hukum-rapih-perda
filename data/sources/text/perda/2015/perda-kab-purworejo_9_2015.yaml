@@ -1,0 +1,20 @@
+id: perda-kab-purworejo_9_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-purworejo_9_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/208363/PERDA%20NO%209%20TH%202015%20%20PTJ%20APBD%202014%20(perlu%20cek%20fisik).pdf
+sha256: ef82b3d01ea55e190ed60b4a0f9b2a0c5bc8b4cadba2f127d9c56a1a6ea0bafe
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+quality:
+  words: 1400
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

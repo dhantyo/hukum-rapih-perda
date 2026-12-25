@@ -1,0 +1,20 @@
+id: perda-kota-tangerang_15_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-tangerang_15_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/7949/Perda-Nomor-15-Tahun-2011.pdf
+sha256: 306993440f633746326cf2040fc9188ac9cd5b25bcc591f61939b601903a76b7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+quality:
+  words: 4440
+  known: 0.999
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

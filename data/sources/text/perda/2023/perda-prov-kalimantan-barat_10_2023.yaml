@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-barat_10_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-prov-kalimantan-barat_10_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/388424/2023perda010.pdf
+sha256: 4a4b88ea6b2bf69db492bfb50c9a481b12065fb56fd7452646e7d0e40302feda
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1289
+  known: 0.955
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
