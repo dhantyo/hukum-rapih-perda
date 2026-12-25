@@ -1,0 +1,20 @@
+id: perda-kab-wakatobi_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-wakatobi_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/4773/Perda%20Wakatobi%20No.02%20Tahun%202016.pdf
+sha256: 7320797756694286249eec3e2039259fd8047116977b29d4c0017b63a0b273ce
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 47
+quality:
+  words: 7190
+  known: 0.985
+  low_pages: [39]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 39: under 70% of its words known']

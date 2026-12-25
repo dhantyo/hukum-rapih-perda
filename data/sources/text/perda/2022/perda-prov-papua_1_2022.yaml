@@ -1,0 +1,20 @@
+id: perda-prov-papua_1_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-prov-papua_1_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/298677/perdanomor1thn2022ttgapbdthn2022salinanok.pdf
+sha256: e3e9db283ad3c77465c9c181f72dbf75ddd0994a042846d6cc233f61360ad46b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+quality:
+  words: 3039
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
