@@ -1,0 +1,26 @@
+id: perda-kab-kebumen_4_1995
+jenis: perda
+tahun: '1995'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1995/perda-kab-kebumen_4_1995.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/365256/Perda%20Kab%20Kebumen%20Tahun%201995%20No%204_ocr.pdf
+sha256: f3c6892f0b5a53eb86fe9ecbff541aee9bdf4f27dee7f0c20a44c8822310d231
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1142
+  known: 0.954
+  low_pages: []
+  doubtful_pages: [8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

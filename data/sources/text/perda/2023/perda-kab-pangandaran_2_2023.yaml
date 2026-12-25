@@ -1,0 +1,20 @@
+id: perda-kab-pangandaran_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-pangandaran_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/313387/Perda%202%202023%20pangandaran.pdf
+sha256: 3e0514cbb2dcd34a1d00894d4cc9623c42f13ea4d7c78b5bb39cba3daaa82604
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+quality:
+  words: 2233
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

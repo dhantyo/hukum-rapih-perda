@@ -1,0 +1,26 @@
+id: perda-kab-majalengka_4_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-majalengka_4_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/112205/No%204%20Thn%202017%20ttg%20Hak%20Keuangan%20dan%20Administratif%20DPRD.pdf
+sha256: 163ae3eaf08f536926438e0a4dc742d7392429b99c56fc96d120732e2b7b203d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3806
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
