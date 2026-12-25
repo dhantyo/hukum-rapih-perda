@@ -1,0 +1,20 @@
+id: perda-kab-serang_1_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-serang_1_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/8218/Perda-Kabser-No-1-Tahun-2014.pdf
+sha256: 08be6ab83bd655229cea6307544cf69ecfd76156ad756fa244127e5ae88af9d8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+quality:
+  words: 978
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

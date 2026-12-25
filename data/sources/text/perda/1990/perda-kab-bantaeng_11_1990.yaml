@@ -1,0 +1,28 @@
+id: perda-kab-bantaeng_11_1990
+jenis: perda
+tahun: '1990'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1990/perda-kab-bantaeng_11_1990.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401443/PERDA%20Nomor%2011%20Tahun%201990%20Tentang%20Perubahan%20ertama%20PERDA%20Kab%20Daerah%20Tk%20II%20Bantaeng%20Nomor%2002%20Tahun%201979%20tentang%20Pajak%20Pembangunan%20I.pdf
+sha256: 0ed246e34b4b18ee0aaf9cae67571531ed002c495ac635a9f05bfc84d520541b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 667
+  known: 0.513
+  low_pages: [1, 2, 3, 4, 5]
+  doubtful_pages: [1, 2, 3, 4, 5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [51% of the words are known, 'page 1: under 70% of its words known', 'page 2: under 70% of its
+    words known', 'page 3: under 70% of its words known', 'page 4: under 70% of its words known', 'page
+    5: under 70% of its words known']

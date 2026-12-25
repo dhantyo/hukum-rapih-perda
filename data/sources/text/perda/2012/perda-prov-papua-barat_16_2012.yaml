@@ -1,0 +1,26 @@
+id: perda-prov-papua-barat_16_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-prov-papua-barat_16_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/262259/PERDA%20Papua%20Barat%20No%2016%20Tahun%202012%20tentang%20Organisasi%20dan%20Tata%20Kerja%20Sekretariat%20Majelis%20Rakyat%20Papua%20Barat.pdf
+sha256: 7fa06fbaee46e02a342e121161b488636450d3e3a1040b726fb7eec63e46009e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2216
+  known: 0.982
+  low_pages: [1]
+  doubtful_pages: [1]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1: under 70% of its words known']

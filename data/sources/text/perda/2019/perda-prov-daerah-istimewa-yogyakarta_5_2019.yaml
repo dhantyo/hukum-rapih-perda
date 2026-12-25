@@ -1,0 +1,26 @@
+id: perda-prov-daerah-istimewa-yogyakarta_5_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-prov-daerah-istimewa-yogyakarta_5_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/112321/Perda%20DIY%20No.5%20Tahun%202019%20ttg%20Rencana%20Tata%20Ruang%20Wilayah%20Daerah%20Istimewa%20Yogyakarta%20Tahun%202019%20%E2%80%93%202039.pdf
+sha256: f325714add99e897a4445db6b0d123c7a417f1a4175a2486a04984b72161548e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 189
+ocr:
+  engine: indra
+  version: 1
+  pages: [122, 123, 124]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 40489
+  known: 0.94
+  low_pages: [18]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 18: under 70% of its words known']

@@ -1,0 +1,20 @@
+id: perda-prov-maluku_12_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-prov-maluku_12_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/21468/12.RETRIBUSI%20PEMAKAIAN%20KEKAYAAN%20DAERAH%20terbaru.pdf
+sha256: 36e5bb44e39b0491f79cd8484a22f6cf4f27c7663dcace368b22198fc295ffc4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+quality:
+  words: 3496
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
