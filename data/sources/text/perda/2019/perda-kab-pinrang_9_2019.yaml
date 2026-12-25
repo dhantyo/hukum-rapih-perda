@@ -1,0 +1,26 @@
+id: perda-kab-pinrang_9_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-pinrang_9_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/399822/Peraturan%20Daerah%20Pinrang%20No%209-2019.pdf
+sha256: 8d1bcbd1003624444bda1f4f8fbda459e57c8cbf16a26bae737ef232a080df05
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1241
+  known: 0.94
+  low_pages: []
+  doubtful_pages: [4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

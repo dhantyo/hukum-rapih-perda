@@ -1,0 +1,26 @@
+id: perda-kab-boalemo_4_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-boalemo_4_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/421329/PERDA%20NOMOR%204%20TAHUN%202026.pdf
+sha256: 822a9d81994f88e65199dfbe73178c8715b68ad23ddeb2fad6ea3704d23554e7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2643
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

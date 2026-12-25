@@ -1,0 +1,20 @@
+id: perda-kab-tasikmalaya_2_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-tasikmalaya_2_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/26340/KAB_TASIKMALAYA_2_2011.pdf
+sha256: e72349188ef3e0869131e8d44b14849b29d3d7c7c801f36d69dfc0c7b5d1ca52
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 36
+quality:
+  words: 10189
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

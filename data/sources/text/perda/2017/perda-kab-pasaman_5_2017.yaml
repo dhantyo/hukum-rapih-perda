@@ -1,0 +1,20 @@
+id: perda-kab-pasaman_5_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-pasaman_5_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/65908/PERDA%20NO%205%20TAHUN%202017%20ttg%20Hak%20Keuangan%20dan%20Administratif%20Pimpinan%20dan%20Anggota%20Dewan%20Perwakilan%20Rakyat%20Daerah.pdf
+sha256: 801df9bfc66c7b1ba0b162d71800bb9a869e1e819441885ba81d8dfa21a642ce
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 33
+quality:
+  words: 4246
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [33]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 33: a picture and no text']

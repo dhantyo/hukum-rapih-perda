@@ -1,0 +1,20 @@
+id: perda-kota-probolinggo_12_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-probolinggo_12_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/95415/Perda%20No.%2012%20Tahun%202018%20Tentang%20Pencabutan%20Perda%20Nomor%205%20Tahun%202002%20tentang%20Pengelolaan%20Air%20Bawah%20Tanah.pdf
+sha256: 60fdd3877d22ae6489840fc795aaefde319cd2ffab4cd544fcf2c5567aafdb7c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+quality:
+  words: 825
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

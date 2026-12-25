@@ -1,0 +1,20 @@
+id: perda-kab-pesawaran_4_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-pesawaran_4_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/87279/Peraturan%20Daerah%20Kabupaten%20Pesawaran%20Nomor%20%204%20Tahun%202017.pdf
+sha256: f05ac1cc9389b419cc56a0e66ba63a5a4901678fd1d6b3c533221c800a05df2e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+quality:
+  words: 2483
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

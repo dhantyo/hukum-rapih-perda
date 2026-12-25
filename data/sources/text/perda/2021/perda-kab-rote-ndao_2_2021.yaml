@@ -1,0 +1,26 @@
+id: perda-kab-rote-ndao_2_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-rote-ndao_2_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/330688/PERDA%202%20THN%2021_PRPJMD%20ROTE%20NDAO%202019-2024.pdf
+sha256: 47fad2f40ff52e426cbd5db4063135fce961697f21dae12a9e95f97ff61586c0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 278
+ocr:
+  engine: indra
+  version: 1
+  pages: [2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 67398
+  known: 0.978
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

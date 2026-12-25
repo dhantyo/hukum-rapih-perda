@@ -1,0 +1,20 @@
+id: perda-kota-cimahi_7_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-cimahi_7_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/197989/144_Nomor%207%20Tahun%202012_Peraturan%20Daerah%20Kota%20Cimahi%20tentang%20.pdf
+sha256: 6210d2f4dbcceb377fb5b6db25e01754d76a2df4bd5cdb868382e44bdd338150
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 46
+quality:
+  words: 4492
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

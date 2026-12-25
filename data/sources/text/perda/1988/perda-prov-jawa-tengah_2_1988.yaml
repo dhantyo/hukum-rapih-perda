@@ -1,0 +1,26 @@
+id: perda-prov-jawa-tengah_2_1988
+jenis: perda
+tahun: '1988'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1988/perda-prov-jawa-tengah_2_1988.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/360084/Perda%20Prov%20Jateng%20Tahun%201988%20No%202_ocr.pdf
+sha256: c4e577a5706d0ddadd987e793ca496df99318b0099debbc00833337e52b43f57
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1285
+  known: 0.967
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
