@@ -1,0 +1,20 @@
+id: perda-kota-sungai-penuh_1_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-sungai-penuh_1_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/26594/LD-NO.1-THN-2012-TENTANG-PAJAK-AIR-TANAH.pdf
+sha256: 0e8e6758da19ea7d40618248292eb6133ef868811f534dfc70a5561b3ed1dd77
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+quality:
+  words: 3297
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

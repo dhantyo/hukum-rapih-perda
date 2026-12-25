@@ -1,0 +1,20 @@
+id: perda-kab-pati_1_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-pati_1_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/207521/PERDA-NO-1-TH-2015-PENYUSUNAN-PERATURAN-PERUUAN-DESA.pdf
+sha256: 5ecabf72bf8d9fdb9e56b01308864c9d1a7f7c74f720fb1a9b3d8b69f84e830a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+quality:
+  words: 1378
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
