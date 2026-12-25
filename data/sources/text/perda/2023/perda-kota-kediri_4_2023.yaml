@@ -1,0 +1,20 @@
+id: perda-kota-kediri_4_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-kediri_4_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/356365/20233571004.pdf
+sha256: 17a3d7c460ee5346f84b18b5ef3fa3c72cc2ae171fa768806f0c81c45d944bae
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+quality:
+  words: 1769
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

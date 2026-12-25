@@ -1,0 +1,26 @@
+id: perda-kab-pemalang_14_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-pemalang_14_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/186755/Perda%20nomor%2014%20Tahun%202020.pdf
+sha256: e61706d2c63cf45f13b67b57ddf40d038e68beb6a9eb4fbeae26a2947d11beea
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1426
+  known: 0.978
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

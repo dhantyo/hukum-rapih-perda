@@ -1,0 +1,24 @@
+id: perda-kab-purbalingga_5_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-purbalingga_5_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/218982/Perda-Nomor-05-Tahun-2011_tentang_Rencana_Tata_Ruang_Wilayah_Kabupaten_Purbalingga_Tahun_2011-_2013.pdf
+sha256: a9f84bb48b7888a46537844d2f047029b2623323f99fac5732a7860f69a3e89c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 106
+quality:
+  words: 22730
+  known: 0.915
+  low_pages: [19, 20, 86, 87, 88, 89, 90, 91, 92, 93]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 19: under 70% of its words known', 'page 20: under 70% of its words known', 'page 86:
+    under 70% of its words known', 'page 87: under 70% of its words known', 'page 88: under 70% of its
+    words known', 'page 89: under 70% of its words known', 'page 90: under 70% of its words known', 'page
+    91: under 70% of its words known', 'page 92: under 70% of its words known', 'page 93: under 70% of
+    its words known']
