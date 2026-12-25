@@ -1,0 +1,20 @@
+id: perda-prov-bali_3_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-prov-bali_3_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/10651/PERDA_3_2015.pdf
+sha256: 52db22c22ee59b06a114a4d6d419ee69740db8a0dd7fa700834dd23b8a9f29ab
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+quality:
+  words: 1099
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

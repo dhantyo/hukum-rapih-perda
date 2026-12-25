@@ -1,0 +1,20 @@
+id: perda-kab-bima_01_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-bima_01_2019.docx
+bpk_url: https://peraturan.bpk.go.id/Download/101572/Perda%20No%201%20Tahun%202019%20tentang%20RENCANA%20DETAIL%20TATA%20RUANG%20%20(RDTR)%20DAN%20PERATURAN%20ZONASI%20.docx
+sha256: f1a45724bf5b210078477ae1530fcd0e6a1f8a7a04581ba3e1e2a64c34c1fcd6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 80
+quality:
+  words: 22518
+  known: 0.971
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

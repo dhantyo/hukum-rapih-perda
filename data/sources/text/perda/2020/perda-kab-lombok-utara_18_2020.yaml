@@ -1,0 +1,20 @@
+id: perda-kab-lombok-utara_18_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-lombok-utara_18_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/288465/PERDA%20LOMBOK%20UTARA%20NOMOR%2018%20TAHUN%202020.pdf
+sha256: 1bf1a355ba74264a75a60fd1ded30e247c3fc406ff4388b9e8c3295d532b4495
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+quality:
+  words: 0
+  known: 0.0
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [1]
+  maps: []
+  languages: {}
+verdict: bad
+problems: [no text read, 'page 1: a picture and no text']

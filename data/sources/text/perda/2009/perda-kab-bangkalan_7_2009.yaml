@@ -1,0 +1,26 @@
+id: perda-kab-bangkalan_7_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-bangkalan_7_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/37078/PerDa2009_7.pdf
+sha256: e7ab164c5fc67c4d8725e12ce23fa4b664f9fc3b29cfd09fb02b5b3fe6c95ec5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2015
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
