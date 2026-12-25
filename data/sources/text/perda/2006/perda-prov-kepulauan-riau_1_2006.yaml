@@ -1,0 +1,22 @@
+id: perda-prov-kepulauan-riau_1_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-prov-kepulauan-riau_1_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/57001/Peraturan%20Daerah%20Prov.%20Kepri%20Nomor%2001%20Tahun%202006.pdf
+sha256: a36931d815261160fa129f071d583d0e8691675bf5a8391e9acef9f3629047a0
+bpk_sha256: fa05e923d396fd73b3734eb21e8b2c4c97654b777e9b697d35fa0c36e745b9b5
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+quality:
+  words: 865
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

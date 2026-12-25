@@ -1,0 +1,20 @@
+id: perda-kota-pagar-alam_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-pagar-alam_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/314016/Perda%20Pagar%20Alam%20Nomor%202%20tentang%20Rencana%20Pembangunan%20Industri.pdf
+sha256: 39d3f893feb48376a0c159a51a3994490235a433ef7b3a7754a38a7ae3e0dd79
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 1314
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

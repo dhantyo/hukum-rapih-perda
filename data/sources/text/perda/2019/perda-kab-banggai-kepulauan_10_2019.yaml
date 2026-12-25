@@ -1,0 +1,26 @@
+id: perda-kab-banggai-kepulauan_10_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-banggai-kepulauan_10_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/260614/(388)%20PERDA_NOMOR_10_TAHUN_2019.pdf
+sha256: 51eada0026aabe7d4cfa0458b6b0bbf55d94786aecf71a90d9170ea0fe8de975
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 728
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

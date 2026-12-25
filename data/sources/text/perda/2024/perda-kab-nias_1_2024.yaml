@@ -1,0 +1,22 @@
+id: perda-kab-nias_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-nias_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/361772/PERDA_NOMOR_1_TAHUN_2024_TTG_PDRD.pdf
+sha256: f6b731902555c9dca12d0c1f38fbe9bbdbefd2d9b80240ccab6ed8c0edec511a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 184
+quality:
+  words: 35062
+  known: 0.927
+  low_pages: [72, 99, 128, 131, 132, 133]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 72: under 70% of its words known', 'page 99: under 70% of its words known', 'page 128:
+    under 70% of its words known', 'page 131: under 70% of its words known', 'page 132: under 70% of its
+    words known', 'page 133: under 70% of its words known']

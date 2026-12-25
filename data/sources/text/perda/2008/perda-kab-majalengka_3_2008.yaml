@@ -1,0 +1,20 @@
+id: perda-kab-majalengka_3_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-majalengka_3_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/225225/Peraturan%20Daerah%20Nomor%203%20Tahun%202008%20PembentukanSKPD.pdf
+sha256: 91c2967635269b08f306b08b52aa8bbb0195518d3c06f9af1ee6ece5198dfd87
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 23
+quality:
+  words: 2956
+  known: 0.975
+  low_pages: [8]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 8: under 70% of its words known']

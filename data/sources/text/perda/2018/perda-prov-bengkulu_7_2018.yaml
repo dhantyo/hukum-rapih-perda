@@ -1,0 +1,26 @@
+id: perda-prov-bengkulu_7_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-bengkulu_7_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/111843/Perda%20Provinsi%202018-7%20Perubahan%20APBD%202018.pdf
+sha256: 2fd46e6b0377725f710674030efe6bc81585e758bf66abf5f5fb246a07b67947
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1139
+  known: 0.961
+  low_pages: []
+  doubtful_pages: [8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
