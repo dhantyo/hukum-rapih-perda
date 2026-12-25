@@ -1,0 +1,26 @@
+id: perda-kab-karang-asem_3_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-karang-asem_3_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/243841/633.old.pdf
+sha256: 84c20a760deedcd466fd734c5e5c1f9a113a11ce1978b10074d98758d3e525c3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 26
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4967
+  known: 0.982
+  low_pages: []
+  doubtful_pages: [19, 25]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

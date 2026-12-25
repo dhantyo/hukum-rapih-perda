@@ -1,0 +1,21 @@
+id: perda-kab-batanghari_3_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kab-batanghari_3_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/33257/Perda-Nomor-3-Tahun-2004.pdf
+sha256: e9393411460caf9c9afcf475bb891bcd95ed6ac0c6f1865c7719fa4faba13d58
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+quality:
+  words: 505
+  known: 0.83
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages:
+    de: [2]
+verdict: poor
+problems: [83% of the words are known]

@@ -1,0 +1,20 @@
+id: perda-kab-purbalingga_1_1989
+jenis: perda
+tahun: '1989'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1989/perda-kab-purbalingga_1_1989.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/317363/Perda%20Nomor%201%20Tahun%201989%20ocr.pdf
+sha256: ffa472e8b0fc2155a337cca2dd18787d96cfd2a43d3c11b87cb2b91326cb2a14
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 1791
+  known: 0.934
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

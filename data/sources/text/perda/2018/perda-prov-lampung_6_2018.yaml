@@ -1,0 +1,26 @@
+id: perda-prov-lampung_6_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-lampung_6_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/380211/Perda%20Nomor%206%20Tahun%202018.pdf
+sha256: e668ba5d835d006cc522efb37beada0074af763e3dc659952d703bb65c91a007
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1861
+  known: 0.954
+  low_pages: []
+  doubtful_pages: [8, 9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

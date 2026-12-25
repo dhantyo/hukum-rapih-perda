@@ -1,0 +1,26 @@
+id: perda-kab-bangka_3_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-bangka_3_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/113184/Salinan%20Perda%20No.%203%20Tahun%202019%20ttg%20Perubahan%20atas%20Perda%20No.%20%209%20th%202016%20ttg%20Pembentukan%20dan%20Susunan%20Perangkat%20Daerah%20Pemkab.%20Bangka.pdf
+sha256: 1471cd9ff206cdc1b4074476fa4ed0d153f7e935f3edf062117bc0d98206fc54
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 911
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

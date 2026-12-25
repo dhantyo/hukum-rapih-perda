@@ -1,0 +1,26 @@
+id: perda-kab-tulungagung_6_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-tulungagung_6_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/296649/PERDA%20NOMOR%206%20TAHUN%202021%20TENTANG%20JAMINAN%20SOSIAL%20KETENAGAKERJAAN%20BAGI%20TENAGA%20NON%20ASN%20DI%20LINGKUNGAN%20PEMERINTAH%20DAERAH.pdf
+sha256: da21666e68b19cf53ce7c9e94c7a7d27f781cda65485c85dd8845c2f28f30af3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1905
+  known: 0.985
+  low_pages: []
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

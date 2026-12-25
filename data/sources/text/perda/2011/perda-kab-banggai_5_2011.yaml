@@ -1,0 +1,20 @@
+id: perda-kab-banggai_5_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-banggai_5_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/63430/KabupatenBanggai-2011-5.pdf
+sha256: ebba12099cb5173d0e581bb1169b0c69509983612e15deee5e6483be9e1c59ed
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 45
+quality:
+  words: 10413
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
