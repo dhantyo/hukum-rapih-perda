@@ -1,0 +1,26 @@
+id: perda-prov-gorontalo_10_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-prov-gorontalo_10_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/58164/Perda%20Prov%20Gorontalo%20No%2010%20th%202015%20ttg%20Penyelenggaraan%20Bantuan%20Hukum%20Untuk%20Masy%20Miskin.pdf
+sha256: 4b78a65f99283419f9573b0f67788287e0c7bd487b447d502b1e24f37387a973
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3138
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

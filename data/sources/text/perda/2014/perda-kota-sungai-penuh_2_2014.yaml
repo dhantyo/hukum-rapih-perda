@@ -1,0 +1,20 @@
+id: perda-kota-sungai-penuh_2_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-sungai-penuh_2_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/26480/Perda-Kota-Sungai-Penuh-No.2-Th-2014-ttg-Retribusi-Tempat-Rekreasi-dan-Olah-Raga.pdf
+sha256: 193477e4c89bff5e0df9cd4fd75ae03710908d119df391e61f05cf65224dd58c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+quality:
+  words: 2622
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [19]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 19: a picture and no text']

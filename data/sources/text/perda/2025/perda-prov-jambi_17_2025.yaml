@@ -1,0 +1,20 @@
+id: perda-prov-jambi_17_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-prov-jambi_17_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/402172/PERGUB%2017%20TAHUN%202025.pdf
+sha256: dc1129170f5ffb11006d87b17a8b6850b565ac19fdc2aa69e4e008861c7f79fc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+quality:
+  words: 1379
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-tabalong_01_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-tabalong_01_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/241578/PERDA%20NOMOR%201%20TAHUN%202020%20edit%20searchable.PDF
+sha256: 701a758ae95322f42b936788ba555cc85e32bf517f7e32e92951fefc3f3d5fa6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 912
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
