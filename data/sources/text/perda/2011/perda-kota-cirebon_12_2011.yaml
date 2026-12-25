@@ -1,0 +1,20 @@
+id: perda-kota-cirebon_12_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-cirebon_12_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/193482/PERDA122011.pdf
+sha256: 792e4f1c8390ce802dd03e3beacba7643f376c192200c22dd6e86bf9f8b52ffe
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+quality:
+  words: 1836
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

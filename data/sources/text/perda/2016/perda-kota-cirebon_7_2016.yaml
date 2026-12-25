@@ -1,0 +1,20 @@
+id: perda-kota-cirebon_7_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-cirebon_7_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/25961/PDF%20Perda%20No%207%20Th%202016%20ttg%20Perangkat%20Daerah.pdf
+sha256: b5fb98fbd191c0d82dd178b8f9a8ff8f657544363b55f204c0733f433ae64a6a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+quality:
+  words: 3140
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

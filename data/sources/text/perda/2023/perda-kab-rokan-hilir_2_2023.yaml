@@ -1,0 +1,28 @@
+id: perda-kab-rokan-hilir_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-rokan-hilir_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/328656/Perbup%20No.%202%20Tahun%202023%20Penjabaran%20APBD%20Kab.%20Rohil%20TA.%202023.pdf
+sha256: 3b826bf4261a9c6507c1a242130bc62d70a6fae647265f6cd6c4b310c283c343
+bpk_sha256: db42d04f1316ecdde6113269a7c4a69418b881f1d3acd8fa034a38c9887e6136
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3148
+  known: 0.977
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

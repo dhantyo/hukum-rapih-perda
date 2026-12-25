@@ -1,0 +1,26 @@
+id: perda-kab-sumbawa_11_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-sumbawa_11_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/287967/PERBUP%20SUMBAWA%20NOMOR%2011%20TAHUN%202020.pdf
+sha256: 8c69e0a7fe574706d6324b4369bb8245c5cddc730b0a7ba55c74e306f7a75a01
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 591
+  known: 0.934
+  low_pages: [5]
+  doubtful_pages: [4, 5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 5: under 70% of its words known']

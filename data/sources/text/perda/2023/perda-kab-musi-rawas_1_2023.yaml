@@ -1,0 +1,27 @@
+id: perda-kab-musi-rawas_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-musi-rawas_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/299035/Perda%20Musi%20Rawas%20Nomor%201%20Tahun%202023.pdf
+sha256: 0e40df8a8a43831a9fbfdb300a636c5f2d0513600143b4f848c2bcb04685cbf9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 34
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4877
+  known: 0.972
+  low_pages: []
+  doubtful_pages: [17]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

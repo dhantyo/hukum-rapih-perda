@@ -1,0 +1,27 @@
+id: perda-kab-pelalawan_3_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-pelalawan_3_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/369987/3%20Tahun%202024%20ttg%20Pertanggungjawaban%20Pelaksanaan%20APBD%20TA%202023.pdf
+sha256: 30291583ca4b6333a8293a7889d7003f16f7a8e396157efdcc1f28ec8e992552
+bpk_sha256: 0b2243ee3864187a4221bd72e42f5f2cd54aedd01465d964fd042ce67d29b319
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 968
+quality:
+  words: 240663
+  known: 0.965
+  low_pages: [820, 821, 822, 823, 824, 825, 826, 827, 828, 834, 835, 836, 838]
+  doubtful_pages: []
+  blank_pages: []
+  maps: [833, 839]
+  languages: {}
+verdict: poor
+problems: ['page 820: under 70% of its words known', 'page 821: under 70% of its words known', 'page 822:
+    under 70% of its words known', 'page 823: under 70% of its words known', 'page 824: under 70% of its
+    words known', 'page 825: under 70% of its words known', 'page 826: under 70% of its words known',
+  'page 827: under 70% of its words known', 'page 828: under 70% of its words known', 'page 834: under
+    70% of its words known', 'page 835: under 70% of its words known', 'page 836: under 70% of its words
+    known', 'page 838: under 70% of its words known']
