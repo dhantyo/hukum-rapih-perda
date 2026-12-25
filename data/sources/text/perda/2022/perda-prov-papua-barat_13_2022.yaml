@@ -1,0 +1,26 @@
+id: perda-prov-papua-barat_13_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-prov-papua-barat_13_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/334684/PERDA%20PAPUA%20BARAT%20No%2013%20Tahun%202022%20Tentang%20PERUBAHAN%20ATAS%20PERATURAN%20DAERAH%20PROVINSI%20PAPUA%20BARAT%20NOMOR%205%20TAHUN%202021%20TENTANG%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TAHUN%20ANGGARAN%202022.pdf
+sha256: c25f07f68cf075cb92ac02483aadf04781abade92afccd84305ea323319f1156
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2014
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
