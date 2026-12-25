@@ -1,0 +1,22 @@
+id: perda-kab-bone_08_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-bone_08_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/17621/Perda-08-Tahun-2008.pdf
+sha256: e8f530a129da46a09f5aaa734a59629b3017db4ebab41723956a9688d13fd20e
+bpk_sha256: 02283c98cd35782d80cc796f600028e8534c5684497325fd1306453ab5a2435c
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+quality:
+  words: 6392
+  known: 0.953
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

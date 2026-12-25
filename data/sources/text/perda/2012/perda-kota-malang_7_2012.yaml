@@ -1,0 +1,20 @@
+id: perda-kota-malang_7_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-malang_7_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/40111/SALINAN%20PERDA%20NOMOR%207%20TAHUN%202012%20TENTANG%20ORGANISASI%20DAN%20TATA%20KERJA%20INSPEKTORAT%20BAPPEDA%20BP2T%20BKD%20%26.pdf
+sha256: 43c36dee1b50c65826d35c6e2948df8c2ffae83993617b7d2e8218efb16aa35d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 39
+quality:
+  words: 8784
+  known: 0.838
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [84% of the words are known]

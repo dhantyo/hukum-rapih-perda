@@ -1,0 +1,26 @@
+id: perda-prov-lampung_11_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-prov-lampung_11_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/94792/Perda%2011_2015%20APBD%20TA%202016.pdf
+sha256: d136acfeef2ebfc43a9cf2a821a7a241f50bfff598a820d4f0d20d221e45d9dd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3363
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-singkawang_2_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-singkawang_2_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/40187/PERDA-NO-2-TAHUN-2014-TTG-PENGELOLAAN%20SAMPAH.pdf
+sha256: 498ec4239db247943d05997c3e6759c6be6612639ca57f10d8770cc5788e30f2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 26
+quality:
+  words: 4412
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

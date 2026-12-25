@@ -1,0 +1,26 @@
+id: perda-kab-berau_9_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-berau_9_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/73557/PERDA%20NOMOR%209%20TAHUN%202015%20TENTANG%20PENYELENGGARAAN%20%26%20PENANGANAN%20PENYANDANG%20MASALAH%20KESEJAHTERAAN%20SOSIAL.pdf
+sha256: 5aef563bfcfdcb1a68fd716722b8448cc8aed016bb99a4750d832cf54a63a7f6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4476
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

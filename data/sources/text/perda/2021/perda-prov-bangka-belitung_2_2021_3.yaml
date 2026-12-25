@@ -1,0 +1,21 @@
+id: perda-prov-bangka-belitung_2_2021_3
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-prov-bangka-belitung_2_2021_3.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/300581/PERDA%20NO.%202%20TAHUN%202021%20LAMPIRAN%20II.pdf
+sha256: 972d8a6000687997ebfe94d0db61c31c7bcc12487315ae35fd26807177ad4c37
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+quality:
+  words: 1403
+  known: 0.834
+  low_pages: [6, 7]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [83% of the words are known, 'page 6: under 70% of its words known', 'page 7: under 70% of its
+    words known']

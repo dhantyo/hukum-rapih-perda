@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-tengah_3_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-sulawesi-tengah_3_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/90648/Perda%20Nomor%203%20Tahun%20Retribusi%20Jasa%20Usaha%20NET.pdf
+sha256: 70d55f231af5f528813a2d64bd74d98a80e7ecfa8a49e8da1b07bf6b1ba2310d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [3, 8, 11, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3525
+  known: 0.952
+  low_pages: []
+  doubtful_pages: [15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

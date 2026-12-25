@@ -1,0 +1,20 @@
+id: perda-kab-tanah-laut_9_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-tanah-laut_9_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/1804/Perda%20Izin%20Lokasi.pdf
+sha256: a4962d29cdcef41afe2d048c7f9a8e411bd5bfb0dfa97faf03a614ad3ac974fd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 23
+quality:
+  words: 5870
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

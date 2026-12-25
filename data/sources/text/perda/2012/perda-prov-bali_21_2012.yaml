@@ -1,0 +1,26 @@
+id: perda-prov-bali_21_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-prov-bali_21_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/261195/PERBUP_21_2012.pdf
+sha256: 2b3bb5f111450d21180d6aec3464b4675d1686450633efc37638fb8eb9b7748d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3025
+  known: 0.951
+  low_pages: []
+  doubtful_pages: [3, 13, 14, 15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
