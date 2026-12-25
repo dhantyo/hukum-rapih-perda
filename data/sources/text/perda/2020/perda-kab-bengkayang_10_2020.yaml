@@ -1,0 +1,20 @@
+id: perda-kab-bengkayang_10_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-bengkayang_10_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/236989/PERDA%20NO%2010%20TAHUN%202020%20ocr.pdf
+sha256: 2a8949812c2236a419b16db3f6f3b035f6452294dcfd77371e3c40deed079999
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+quality:
+  words: 1277
+  known: 0.951
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

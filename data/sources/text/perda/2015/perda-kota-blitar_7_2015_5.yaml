@@ -1,0 +1,20 @@
+id: perda-kota-blitar_7_2015_5
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-blitar_7_2015_5.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/10191/Lamp%20IV.pdf
+sha256: ad8105d0d5966fc73df65a145f406ed3c1191d505271dd907613e99e77b4f423
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 132
+quality:
+  words: 22035
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

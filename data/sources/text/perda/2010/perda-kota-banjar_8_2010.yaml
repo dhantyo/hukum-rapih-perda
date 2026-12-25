@@ -1,0 +1,20 @@
+id: perda-kota-banjar_8_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-banjar_8_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/161107/LEMDA%20NOMOR%208%20TAHUN%202010%20TTG%20PENYELENGGARAAN%20ADMINISTRASI%20KEPENDUDUKAN%20DAN.pdf
+sha256: b09e18ef6d6e67efa30ed18857cfc0878e59406c30b277e8cd5f2e6d85fe8054
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 68
+quality:
+  words: 10003
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

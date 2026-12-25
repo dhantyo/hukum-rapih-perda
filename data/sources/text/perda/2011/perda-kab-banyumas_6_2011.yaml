@@ -1,0 +1,20 @@
+id: perda-kab-banyumas_6_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-banyumas_6_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/350531/Peraturan-Nomor-6-Tahun-2011-tentang-retribusi-penggantian-biaya-cetak-kartu-tanda-penduduk-dan-akta-catatan-sipil-OCR.pdf
+sha256: cd809387e8602b0d5ef0167fc1913ec363471c1155f0c0be2b8e8bfbd729c39b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 24
+quality:
+  words: 4316
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
