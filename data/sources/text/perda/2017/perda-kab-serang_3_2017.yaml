@@ -1,0 +1,24 @@
+id: perda-kab-serang_3_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-serang_3_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/59289/PERDA%20NOMOR%203%20TAHUN%202017%20TENTANG%20PERCEPATAN%20IFRASTRUKTUR%20JALAN.pdf
+sha256: c84b2bb5c83a93c1df62d8881deec3c48292fdd2898a905502c942805cac42e4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+quality:
+  words: 2862
+  known: 0.825
+  low_pages: [9, 10, 13, 14, 15, 16, 17, 18, 19, 20]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [82% of the words are known, 'page 9: under 70% of its words known', 'page 10: under 70% of
+    its words known', 'page 13: under 70% of its words known', 'page 14: under 70% of its words known',
+  'page 15: under 70% of its words known', 'page 16: under 70% of its words known', 'page 17: under 70%
+    of its words known', 'page 18: under 70% of its words known', 'page 19: under 70% of its words known',
+  'page 20: under 70% of its words known']
