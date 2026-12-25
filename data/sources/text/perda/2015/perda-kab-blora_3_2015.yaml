@@ -1,0 +1,20 @@
+id: perda-kab-blora_3_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-blora_3_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/10796/PERDA%203%202015%20-%20Penetapan%20Desa.pdf
+sha256: d343b647910a37909ccf82b6fb3bab0f5bf9e76fb5fe74ac38a40545eaf0d3e0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+quality:
+  words: 744
+  known: 0.956
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
