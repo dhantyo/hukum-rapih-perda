@@ -1,0 +1,40 @@
+id: perda-kab-banyumas_4_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-banyumas_4_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/422001/Perda%20Banyumas%20Tahun%202026%20No%204.pdf
+sha256: 8b481955f1e1642148cb42ef3ae653cdf6279f704f3b751af477129c2ebd7da9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1458
+ocr:
+  engine: indra
+  version: 1
+  pages: [1317]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 298389
+  known: 0.969
+  low_pages: [993, 1005, 1006, 1268, 1272, 1277, 1283, 1288, 1293, 1295, 1297, 1299, 1300, 1301, 1306,
+    1307, 1308, 1313, 1316, 1341, 1345, 1347, 1350, 1352, 1356, 1357, 1360, 1363, 1369, 1372, 1373]
+  doubtful_pages: []
+  blank_pages: []
+  maps: [1318, 1319, 1323, 1336, 1337, 1339]
+  languages: {}
+verdict: poor
+problems: ['page 993: under 70% of its words known', 'page 1005: under 70% of its words known', 'page
+    1006: under 70% of its words known', 'page 1268: under 70% of its words known', 'page 1272: under
+    70% of its words known', 'page 1277: under 70% of its words known', 'page 1283: under 70% of its words
+    known', 'page 1288: under 70% of its words known', 'page 1293: under 70% of its words known', 'page
+    1295: under 70% of its words known', 'page 1297: under 70% of its words known', 'page 1299: under
+    70% of its words known', 'page 1300: under 70% of its words known', 'page 1301: under 70% of its words
+    known', 'page 1306: under 70% of its words known', 'page 1307: under 70% of its words known', 'page
+    1308: under 70% of its words known', 'page 1313: under 70% of its words known', 'page 1316: under
+    70% of its words known', 'page 1341: under 70% of its words known', 'page 1345: under 70% of its words
+    known', 'page 1347: under 70% of its words known', 'page 1350: under 70% of its words known', 'page
+    1352: under 70% of its words known', 'page 1356: under 70% of its words known', 'page 1357: under
+    70% of its words known', 'page 1360: under 70% of its words known', 'page 1363: under 70% of its words
+    known', 'page 1369: under 70% of its words known', 'page 1372: under 70% of its words known', 'page
+    1373: under 70% of its words known']
