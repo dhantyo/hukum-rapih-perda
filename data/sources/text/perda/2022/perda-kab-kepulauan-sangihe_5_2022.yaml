@@ -1,0 +1,28 @@
+id: perda-kab-kepulauan-sangihe_5_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-kepulauan-sangihe_5_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/286335/Perda%20No.%205%20Tahun%202022.pdf
+sha256: 2a6d22d25941492b80447207e1958079ca8189ca4293cc7f23095bf3beb2b09c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 558
+ocr:
+  engine: indra
+  version: 1
+  pages: [19, 24, 28, 36, 51, 58, 61, 65, 68, 76, 80, 86, 90, 95, 101, 106, 110, 116, 121, 126, 130, 134,
+    139, 143, 152, 157, 165, 173, 178, 185, 189, 195, 200, 203, 206, 209, 214, 218, 222, 227, 229, 232,
+    235, 238, 241, 244, 247, 251, 258, 319, 323, 333, 530, 549, 551, 552, 553, 554, 555, 556, 557, 558]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 100676
+  known: 0.966
+  low_pages: []
+  doubtful_pages: [19, 28, 95, 106, 134, 139, 195, 214, 218, 222, 258, 319]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kota-medan_4_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-medan_4_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/244872/Perda_Medan_Nomor%204%20Tahun%202016.pdf
+sha256: e088dcf2965dd5e938aee57bce99cb6f67e8348d35ce0e7eba0e2f2a8294bd2d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3217
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
