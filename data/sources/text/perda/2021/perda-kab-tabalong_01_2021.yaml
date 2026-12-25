@@ -1,0 +1,30 @@
+id: perda-kab-tabalong_01_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-tabalong_01_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/261194/01%202021%20edit%20searchable.pdf
+sha256: 74d0f093dbeedabb359d075ece20b54a1b16988dcfd80d8f18ff521c7d8487f4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 121
+ocr:
+  engine: indra
+  version: 1
+  pages: [67, 69, 71, 72, 73, 75, 89, 92, 93, 103, 106, 108, 110, 119, 120]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 15747
+  known: 0.907
+  low_pages: [90, 91, 94, 95, 97, 100, 104]
+  doubtful_pages: []
+  blank_pages: [71, 75, 110]
+  maps: []
+  languages:
+    cs: [88]
+verdict: poor
+problems: ['page 90: under 70% of its words known', 'page 91: under 70% of its words known', 'page 94:
+    under 70% of its words known', 'page 95: under 70% of its words known', 'page 97: under 70% of its
+    words known', 'page 100: under 70% of its words known', 'page 104: under 70% of its words known',
+  'page 71: a picture and no text', 'page 75: a picture and no text', 'page 110: a picture and no text']

@@ -1,0 +1,20 @@
+id: perda-kota-tual_5_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-tual_5_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/131658/PERDA%20NO.%205%20TAHUN%202019.pdf
+sha256: 62e1e37b8ec80a59940e541b98660ebbf45c4b89586d2855ddc220d974fde913
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+quality:
+  words: 3290
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

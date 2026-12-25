@@ -1,0 +1,27 @@
+id: perda-kab-pesisir-barat_03_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-pesisir-barat_03_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/83824/PERDA%20PESBAR%203%20TAHUN%202017.pdf
+sha256: 3c02456e19d128b6f3270462f778727ba0014180006989fe55841dd50e127332
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 42
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 7393
+  known: 0.915
+  low_pages: [13]
+  doubtful_pages: [13, 14, 15, 16, 17, 19, 20, 22, 24, 25, 26, 31, 32, 35, 37]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 13: under 70% of its words known']

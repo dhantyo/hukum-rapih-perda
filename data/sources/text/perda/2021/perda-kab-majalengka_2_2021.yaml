@@ -1,0 +1,26 @@
+id: perda-kab-majalengka_2_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-majalengka_2_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/164284/PERDA%202021_2%20PENYELENGGARAAN%20PERLINDUNGAN%20PEREMPUAN%20DAN%20ANAK.pdf
+sha256: 5320da3246eb37e7705aba71f3e2b62de075580d6547f89772355a883c110f18
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4014
+  known: 0.986
+  low_pages: []
+  doubtful_pages: [16]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

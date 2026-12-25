@@ -1,0 +1,20 @@
+id: perda-kota-bogor_2_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-bogor_2_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/86200/PERDA%202_2018.pdf
+sha256: e97d017afa25332cf12055169780693e4c3d8bfd13e06e85d7056ef23cd68fd6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 185
+quality:
+  words: 28410
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
