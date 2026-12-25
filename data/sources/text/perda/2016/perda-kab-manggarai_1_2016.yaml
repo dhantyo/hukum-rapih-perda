@@ -1,0 +1,20 @@
+id: perda-kab-manggarai_1_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-manggarai_1_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/43411/PERDA%20NO.1%20ttg%20PERANGKAT%20DESA%202016%20(ASLI).pdf
+sha256: 00082f67f8520cf23d8c77e59e741f9132462c7aec903a7066b591556cc852a6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+quality:
+  words: 2677
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

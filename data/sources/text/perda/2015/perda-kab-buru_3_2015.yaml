@@ -1,0 +1,26 @@
+id: perda-kab-buru_3_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-buru_3_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/15506/03%20Pembentukan%20Dinas%20perhubungan.pdf
+sha256: 8ebf2b5e41bb609ff466c6b198756c52fd16cd8b33766e4a6f8415a2d5bc4187
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1797
+  known: 0.992
+  low_pages: []
+  doubtful_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

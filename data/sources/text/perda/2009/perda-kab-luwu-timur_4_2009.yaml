@@ -1,0 +1,26 @@
+id: perda-kab-luwu-timur_4_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-luwu-timur_4_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/395327/PERDA%20NO%204%20THN%202009%20-%20PENYERTAAN%20MODAL%20PEMERINTAH%20KABUPATEN%20LUWU%20TIMUR%20PADA%20PT.BANK%20SULSEL.pdf
+sha256: e4e58844e3951fc9c0b232ed652c41f6155f2b39a989e955cff1d99589c140c2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 717
+  known: 0.972
+  low_pages: []
+  doubtful_pages: [4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

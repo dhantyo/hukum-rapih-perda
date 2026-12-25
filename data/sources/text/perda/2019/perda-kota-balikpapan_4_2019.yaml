@@ -1,0 +1,26 @@
+id: perda-kota-balikpapan_4_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-balikpapan_4_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/118739/Perda%20No%204%20Tahun%202019.pdf
+sha256: 607d829a278880ba94f0b4f636e1419bfbe5c1d496940844aa32ddc6ec96882d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4565
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
