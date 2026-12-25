@@ -1,0 +1,27 @@
+id: perda-kota-sibolga_9_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-sibolga_9_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/257750/PerdaKotaSibolgaNo.9Tahun2020Tentang%20PencegahandanPenanggulanganBahayaKebakaran-JDIH.pdf
+sha256: e4ad51c091c5e750e38385e79cc32715acd21dce6e62028cba95b8a9bfaf4e7f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 29
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4828
+  known: 0.985
+  low_pages: []
+  doubtful_pages: [21]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
