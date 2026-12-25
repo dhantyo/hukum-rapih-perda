@@ -1,0 +1,27 @@
+id: perda-kab-sumbawa-barat_3_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-sumbawa-barat_3_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/367323/Perda%20Kabupaten%20Sumbawa%20Barat%20Nomor%2003%20Tahun%202024.pdf
+sha256: 9dcbf124408aea712eb156f49b088ecab07aacb6902e321f35e9a4b519b4ebbd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 30
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6032
+  known: 0.991
+  low_pages: []
+  doubtful_pages: [26]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

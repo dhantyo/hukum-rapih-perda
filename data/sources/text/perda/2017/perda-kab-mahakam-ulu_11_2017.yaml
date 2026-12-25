@@ -1,0 +1,26 @@
+id: perda-kab-mahakam-ulu_11_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-mahakam-ulu_11_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/223849/Perda%20Mahulu%2011-2017%20ttg%20Penyelenggaraan%20Ketenteraman,%20Ketertiban%20Umum,%20%26%20Perlindungan%20Masyarakat.pdf
+sha256: 2b906547fd553f9dedad87dc02dcd4d1d3659a0d97cc39e9b1522cd553abd3a5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3670
+  known: 0.981
+  low_pages: []
+  doubtful_pages: [14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

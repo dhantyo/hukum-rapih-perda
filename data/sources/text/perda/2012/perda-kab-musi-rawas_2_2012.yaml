@@ -1,0 +1,26 @@
+id: perda-kab-musi-rawas_2_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-musi-rawas_2_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/7860/Perda-Kab.-Musi-Rawas-Nomor-2-Tahun-2012-Tentang-Pajak-Bumi-dan-Bangunan-Perdesaan-dan-Perkotaan.pdf
+sha256: 916473dfc0fd6471a32213525a63c278dfedbb4743f951d6c57852a8c6cbe751
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4055
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

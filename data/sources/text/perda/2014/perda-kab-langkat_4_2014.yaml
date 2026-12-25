@@ -1,0 +1,26 @@
+id: perda-kab-langkat_4_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-langkat_4_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/250289/PERDA%20LANGKAT%20NO.%204%20TAHUN%202014.pdf
+sha256: c276717988024bc1116662d9c0e36f0fe53ff3fc7cfcd93e2b924bc04bff3cd5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3197
+  known: 0.982
+  low_pages: []
+  doubtful_pages: [14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

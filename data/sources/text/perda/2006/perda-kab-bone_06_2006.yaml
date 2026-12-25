@@ -1,0 +1,22 @@
+id: perda-kab-bone_06_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kab-bone_06_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/17605/Perda-06-Tahun-2006.pdf
+sha256: 729eb2363e548fd3a25c591a4c74f5a43416526c789a76ad2029384bfd3c9989
+bpk_sha256: ede20c1c9ff1e6326218f1a932bb20dbeb17b0236308cd6e4496098b039a0789
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+quality:
+  words: 1681
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

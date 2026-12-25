@@ -1,0 +1,26 @@
+id: perda-kab-majalengka_7_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-majalengka_7_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/310814/PERDA%202022_7%20PERUBAHAN%20APBD%20TA%202022.pdf
+sha256: e3fba1e83af85a4039c2ba8e40947f637ba46748b950fbc62174984d7d11aca7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 24
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3643
+  known: 0.984
+  low_pages: []
+  doubtful_pages: [24]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

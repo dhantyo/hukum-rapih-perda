@@ -1,0 +1,20 @@
+id: perda-kota-kediri_4_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-kediri_4_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12641/4_PERDA_2016_ttg_PERUBAHAN_APBD_2016(1).pdf
+sha256: 9119d2009b1def27904ab6f701cc7634607110fb6dc71ac43791440a13b89e7e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+quality:
+  words: 2102
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

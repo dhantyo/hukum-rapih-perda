@@ -1,0 +1,20 @@
+id: perda-kab-banjarnegara_8_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-banjarnegara_8_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/67125/LD%208%20PENYELENGGARAAN%20TRANSPORTASI.pdf
+sha256: 589f0a15cd5a3a98a414f22294115fa5a29b6adff1f306a6a0ef05d99da2708e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 89
+quality:
+  words: 11206
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

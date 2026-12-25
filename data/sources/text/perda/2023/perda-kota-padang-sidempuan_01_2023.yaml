@@ -1,0 +1,26 @@
+id: perda-kota-padang-sidempuan_01_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-padang-sidempuan_01_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/366524/Perda%20no%201%20tahun%202023%20Padang%20Sidimpuan.pdf
+sha256: 4d90de955c0706c13f40772cbda1a22aa3c340e2851c8b76d666fd6c73019ba1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3245
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

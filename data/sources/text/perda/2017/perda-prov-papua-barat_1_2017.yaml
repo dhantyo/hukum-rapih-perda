@@ -1,0 +1,26 @@
+id: perda-prov-papua-barat_1_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-prov-papua-barat_1_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/113202/Perda%20No%201%20Th%202017%20-%20Perubahan%20Kedua%20Perda%20No%203%20th%202011.pdf
+sha256: 0d94d0d4d10c1eb0bb4ec2689dc20c89f30447412e8a6bb5e33e0c225bc4e212
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 600
+  known: 0.978
+  low_pages: []
+  doubtful_pages: [4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
