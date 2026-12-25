@@ -1,0 +1,20 @@
+id: perda-prov-maluku_5_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-prov-maluku_5_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/126825/PERDA%20NO%205%20TH%202019%20.pdf
+sha256: 6a3e3f18988ef56c02fc32d262e5629e27f5c35cd647ed44fb36d17e57f35fae
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 25
+quality:
+  words: 5167
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

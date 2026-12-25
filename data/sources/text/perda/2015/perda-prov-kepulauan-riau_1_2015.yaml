@@ -1,0 +1,20 @@
+id: perda-prov-kepulauan-riau_1_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-prov-kepulauan-riau_1_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/9559/19-01-2015-Perda%20nomor%201%20thn%202015.pdf
+sha256: 201319c7212a33f5048049388cfa0126cda32f5dfc786b62f1855b87744c5115
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+quality:
+  words: 3260
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

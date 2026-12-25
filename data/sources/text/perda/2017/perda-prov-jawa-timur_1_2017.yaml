@@ -1,0 +1,20 @@
+id: perda-prov-jawa-timur_1_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-prov-jawa-timur_1_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/37313/Perda%20No.%201%20Tahun%202017%20ttg%20Perubahan%20%20RPJMD.pdf
+sha256: 0971cf4d84aedd099dde6b950588b63c4c2c36f9426364d69f98f10475a0a9eb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 1522
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

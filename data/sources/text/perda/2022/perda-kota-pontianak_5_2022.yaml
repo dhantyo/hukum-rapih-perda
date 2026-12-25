@@ -1,0 +1,20 @@
+id: perda-kota-pontianak_5_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-pontianak_5_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/210571/5tahun%202022.pdf
+sha256: 0aff6ceeb36c3cf095ec7da8ace72cf9148a70d535676ca9d466653943c5dded
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 17
+quality:
+  words: 3666
+  known: 0.968
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
