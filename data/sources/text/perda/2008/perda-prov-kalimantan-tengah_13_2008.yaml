@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-tengah_13_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-prov-kalimantan-tengah_13_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/80123/Perda%2013%20tahun%202008.PDF
+sha256: e8d3aa5ce584a57d019484065d346de682f10e86983979ae0b4b9147213446fe
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1385
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
