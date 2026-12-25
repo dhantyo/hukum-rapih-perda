@@ -1,0 +1,20 @@
+id: perda-kab-ciamis_2_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-ciamis_2_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/359490/PERDA%202%20TAHUN%202007%20ubah%20III%201%20Tahun%202005%20Protokoler%20DPRD.pdf
+sha256: f8d361ba7bf8173d61be6c2964390bcdf55498ab90bfdb52bcb8e7e6ccf48839
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+quality:
+  words: 2105
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

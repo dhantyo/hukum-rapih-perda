@@ -1,0 +1,26 @@
+id: perda-kab-lampung-timur_2_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-lampung-timur_2_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/84949/Perda%20Kab%20Lam%20Tim%20No%2002.pdf
+sha256: 4119711c2b7ab1fac90be2fa68c5d16eeef8cb1265c2da016b1cdcff9eb4b883
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1418
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
