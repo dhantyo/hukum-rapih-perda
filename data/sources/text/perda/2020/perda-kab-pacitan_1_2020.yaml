@@ -1,0 +1,26 @@
+id: perda-kab-pacitan_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-pacitan_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/141173/PERDA%20NO%20001%20TAHUN%202020%20PERUBAHAN%20ATAS%20PERATURAN%20DAERAH%20NOMOR%204%20TAHUN%202016%20TENTANG%20PEMBENTUKAN%20DAN%20SUSUNAN%20PERANGKAT%20DAER~1.pdf
+sha256: 5944172ea3a33bd3cd95a7ddff846eddb1c2d1a72d4d3cc4c57aab7e63aefc0b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1425
+  known: 0.969
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

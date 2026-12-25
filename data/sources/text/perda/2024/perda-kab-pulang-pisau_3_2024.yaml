@@ -1,0 +1,26 @@
+id: perda-kab-pulang-pisau_3_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-pulang-pisau_3_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/371904/Perda%20Pulpis%20No.%203%20Tahun%202024.pdf
+sha256: ad8fe9d7a43878eca25abd71485ca180624194c20ef71d92af4999826fcda629
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3259
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
