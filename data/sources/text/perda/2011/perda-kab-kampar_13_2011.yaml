@@ -1,0 +1,26 @@
+id: perda-kab-kampar_13_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-kampar_13_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/371447/Perda%20Kampar%2013_2011%20Pajak%20Parkir-1.pdf
+sha256: 1c9d9c4f465dc3027fc2b3c0e25a6555431adc5e4bc1fd20329ba2c0c5cf0bf7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4143
+  known: 0.963
+  low_pages: []
+  doubtful_pages: [16]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
