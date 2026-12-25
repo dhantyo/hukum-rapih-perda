@@ -1,0 +1,25 @@
+id: perda-kota-palembang_9_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-palembang_9_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/226343/Peraturan-Daerah-Kota-Palembang-Nomor-9-Tahun-2010-tentang-Pengikatan-Anggaran-Penyelesaian-Pembangunan-Gedung-Sriwijaya-Promotion-Center-SPC-dengan-Pelaksanaan-Pekerjaan-Tahun-Jamak-Masa-2-dua-Tahun-Anggaran.pdf
+sha256: 508682a8279e25daba490dfab1f7966c8621c4ebea18f1f9f93ac70a9dbe2169
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1276
+  known: 0.978
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

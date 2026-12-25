@@ -1,0 +1,19 @@
+id: perda-kota-malang_4_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-malang_4_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/140774/Salinan%20Perda%204%20Tahun%202019%20ttg%20Pencabutan%204%20(empat)%20Peraturan%20Daerah%20Kota%20Malang.pdf
+sha256: edb7f8970b9c48af1e5e62e4761eae08f361edd5a8d0c9006f109fb9d09b1a72
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+quality:
+  words: 790
+  known: 0.986
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
