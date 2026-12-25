@@ -1,0 +1,26 @@
+id: perda-kab-magelang_13_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kab-magelang_13_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/406062/Perda%2013%202004-OCR.pdf
+sha256: 3d0e7daf861e446351e821edc954fbd74ad3f7f236fd05e50687c10f2db64807
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 624
+  known: 0.947
+  low_pages: []
+  doubtful_pages: [1, 6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
