@@ -1,0 +1,20 @@
+id: perda-kab-sragen_11_2011_3
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-sragen_11_2011_3.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/205440/Lampiran%20Peta%20Raperda%20RTRW_2011_PERDA.pdf
+sha256: 8b2ef7e77fa77b0eef3793a6c4e9eeca1525f94a5baa93eac6da7c0546bfd72d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+quality:
+  words: 65
+  known: 0.815
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [82% of the words are known]

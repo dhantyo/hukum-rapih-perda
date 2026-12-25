@@ -1,0 +1,26 @@
+id: perda-kab-kerinci_5_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-kerinci_5_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/42757/Perda-Kab.-Kerinci-No.5-Th-2009-ttg-Kelurahan.pdf
+sha256: bb5133b9de95d6d133d80545dfd9065163ace9a8597629d9a878e360ef6ca9c9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 931
+  known: 0.94
+  low_pages: []
+  doubtful_pages: [5, 8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-pesisir-barat_11_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-pesisir-barat_11_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382851/202110011%20(Pengelolaan%20Sampah).pdf
+sha256: 7af9bae0bea28e7fc8c8a7f8f842e18fbc0db5fce03695d2ad4e068c25a3d001
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 25
+quality:
+  words: 5256
+  known: 0.975
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

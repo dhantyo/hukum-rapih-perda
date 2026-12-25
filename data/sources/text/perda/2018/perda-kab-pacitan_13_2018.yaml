@@ -1,0 +1,26 @@
+id: perda-kab-pacitan_13_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-pacitan_13_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/110731/PERDA%20NO%2013%20TAHUN%202018%20PERUBAHAN%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TAHUN%20ANGGARAN%202018.pdf
+sha256: 17948903e2d48356cfddde9c701367d1c951b6c88332c0696df3987c0f445f94
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1779
+  known: 0.96
+  low_pages: []
+  doubtful_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

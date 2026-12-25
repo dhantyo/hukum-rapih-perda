@@ -1,0 +1,20 @@
+id: perda-kab-sijunjung_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-sijunjung_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/115922/Perda%20Nomor%201%20Tahun%202019%20tentang%20%20Perubahan%20Pajak%20Daerah.pdf
+sha256: fd6d382356cde42683aae3913286bb42700eb47aeda084c30a2fc6664b2fffd0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+quality:
+  words: 1015
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

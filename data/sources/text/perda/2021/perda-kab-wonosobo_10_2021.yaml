@@ -1,0 +1,26 @@
+id: perda-kab-wonosobo_10_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-wonosobo_10_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/271829/888_perda_10_tahun_2021.pdf
+sha256: f59ded299c5a475cf7ba72daeccfa65a3be4183e9d16e2dac3251d0de79d1ad8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1324
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

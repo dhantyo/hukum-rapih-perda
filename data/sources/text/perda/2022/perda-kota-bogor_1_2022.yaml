@@ -1,0 +1,20 @@
+id: perda-kota-bogor_1_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-bogor_1_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/201105/PERATURAN%20DAERAH%20KOTA%20BOGOR%20NOMOR%201%20TAHUN%202022.pdf
+sha256: 105a9a0d15b154f842284eb1e777e73e71d6e9b5ccbe5998cd6a0c510fe929f5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 28
+quality:
+  words: 5445
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

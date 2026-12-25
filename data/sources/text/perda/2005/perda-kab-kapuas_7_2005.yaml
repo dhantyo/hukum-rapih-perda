@@ -1,0 +1,21 @@
+id: perda-kab-kapuas_7_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kab-kapuas_7_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/76098/PERATURAN%20DAERAH%20%20NO.7%202005%20TENTANG%20PERUBAHAN%20ATAS%20PERATURAN%20DAERAH%20KAB%20KAPUAS%20NO.%2010%20THN%201999.pdf
+sha256: c84f3fc6e206b9a77ac3ff66a4e450239920549c73f28146e2bcde90dae28b70
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+quality:
+  words: 6
+  known: 1.0
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [3, 4, 5, 6, 8]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 3: a picture and no text', 'page 4: a picture and no text', 'page 5: a picture and no
+    text', 'page 6: a picture and no text', 'page 8: a picture and no text']

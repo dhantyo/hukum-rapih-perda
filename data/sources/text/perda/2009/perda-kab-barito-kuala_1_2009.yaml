@@ -1,0 +1,20 @@
+id: perda-kab-barito-kuala_1_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-barito-kuala_1_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/28276/Perda%201%20Tahun%202009%20RSIUJK.pdf
+sha256: d8a2c07e4bc0860b9ee0a4f8d85b7b3e7f95bf2ca2b20c7ddf7157222330d423
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 29
+quality:
+  words: 5570
+  known: 0.973
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

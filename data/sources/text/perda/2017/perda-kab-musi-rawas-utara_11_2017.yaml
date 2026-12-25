@@ -1,0 +1,26 @@
+id: perda-kab-musi-rawas-utara_11_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-musi-rawas-utara_11_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/65870/perda%20musi%20rawas%20utara%20no%2011%20tahun%202017.pdf
+sha256: ecf3d019dc103c08751a45e75e612e6f2992ca3cd8d9afbce110121f2f381e81
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2028
+  known: 0.98
+  low_pages: []
+  doubtful_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

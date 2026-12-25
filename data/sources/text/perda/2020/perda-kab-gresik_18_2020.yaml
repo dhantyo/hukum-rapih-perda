@@ -1,0 +1,20 @@
+id: perda-kab-gresik_18_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-gresik_18_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/296467/PERDA_18_2020%20Penanggulangan%20Penyakit%20Menular.pdf
+sha256: f66d2db136375d3f92e70c0876909c02cb262b46233b6bf8bbf9c49d58a30e33
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 30
+quality:
+  words: 4485
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

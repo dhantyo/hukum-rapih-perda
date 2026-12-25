@@ -1,0 +1,26 @@
+id: perda-prov-papua-barat_2_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-prov-papua-barat_2_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/262244/PERDASI%20Papua%20Barat%20No%202%20Tahun%202006%20tentang%20Lambang%20Daerah%20Provinsi%20Irian%20Jaya%20Barat.pdf
+sha256: a3aab759e631ca380058497e20c0aec147c2249418dc9c8bb28f0f8b4a2cc1a1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1581
+  known: 0.985
+  low_pages: []
+  doubtful_pages: [8, 9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

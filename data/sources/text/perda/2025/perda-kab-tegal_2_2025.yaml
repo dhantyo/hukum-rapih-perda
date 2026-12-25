@@ -1,0 +1,23 @@
+id: perda-kab-tegal_2_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-tegal_2_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/378909/Perda%20Tegal%20Kab%202_2025.pdf
+sha256: c8a0ac82b8910ac01a0db0d5495cbb0d263ba5686d147728b456fd242aea8387
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 70
+quality:
+  words: 10086
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [46, 47, 48, 49, 62, 63, 64, 65, 66, 67, 68]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 46: a picture and no text', 'page 47: a picture and no text', 'page 48: a picture and
+    no text', 'page 49: a picture and no text', 'page 62: a picture and no text', 'page 63: a picture
+    and no text', 'page 64: a picture and no text', 'page 65: a picture and no text', 'page 66: a picture
+    and no text', 'page 67: a picture and no text', 'page 68: a picture and no text']
