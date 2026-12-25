@@ -1,0 +1,29 @@
+id: perda-kab-penajam-paser-utara_10_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-penajam-paser-utara_10_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/350919/Perda%20PPU%2010-2022%20ttg%20Pertanggungjawaban%20Pelaksanaan%20APBD%20TA.%202021.pdf
+sha256: 5dce03a211aefc38101034824e261183c9fbe75c22c97b5c919788090cff5947
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1090
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 1058, 1059, 1060, 1061, 1062, 1063, 1064, 1065, 1066, 1067, 1068, 1069,
+    1070, 1071, 1072, 1073, 1074, 1075, 1076, 1077, 1078, 1079, 1080, 1081, 1082, 1083, 1084, 1085, 1086,
+    1087, 1088, 1089, 1090]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 185574
+  known: 0.968
+  low_pages: []
+  doubtful_pages: [1060, 1062, 1063, 1064, 1066, 1069, 1070, 1071, 1072, 1073, 1074, 1075, 1088, 1089,
+    1090]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

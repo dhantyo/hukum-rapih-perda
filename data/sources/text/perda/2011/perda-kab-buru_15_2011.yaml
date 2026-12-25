@@ -1,0 +1,22 @@
+id: perda-kab-buru_15_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-buru_15_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/20924/Perda%20Kabupaten%20Buru%20Nomor%2015%20Tahun%202011.pdf
+sha256: 68d7510ae3c80776c59ee9984e9a5677cb4030f871d09778196103579e614b74
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 30
+quality:
+  words: 4988
+  known: 0.909
+  low_pages: [16, 17, 18, 19, 20]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 16: under 70% of its words known', 'page 17: under 70% of its words known', 'page 18:
+    under 70% of its words known', 'page 19: under 70% of its words known', 'page 20: under 70% of its
+    words known']

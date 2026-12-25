@@ -1,0 +1,29 @@
+id: perda-kab-wonosobo_4_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-wonosobo_4_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/313407/Perda%20Wonosobo%20No%204%20Tahun%202023.pdf
+sha256: d5dd846d35f1e23492a8a6a6ce637c04a641dfc7b821cca081dfa2de9c7d2ebd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 187
+ocr:
+  engine: indra
+  version: 1
+  pages: [116, 119, 121, 123, 124, 129, 130, 131, 132, 134, 137, 138, 139, 140, 144, 183, 184, 185, 186,
+    187]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 38294
+  known: 0.939
+  low_pages: [90, 125, 126, 127, 128]
+  doubtful_pages: [116, 119, 121, 132, 134, 137, 138, 139, 140, 144, 183, 184, 185, 186]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 90: under 70% of its words known', 'page 125: under 70% of its words known', 'page 126:
+    under 70% of its words known', 'page 127: under 70% of its words known', 'page 128: under 70% of its
+    words known']

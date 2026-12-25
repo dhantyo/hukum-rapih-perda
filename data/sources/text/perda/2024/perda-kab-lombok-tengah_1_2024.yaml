@@ -1,0 +1,56 @@
+id: perda-kab-lombok-tengah_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-lombok-tengah_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/369137/Perda%20Lombok%20tengah%20Nomor%2001%20Tahun%202024.pdf
+sha256: 91bbebc77288e9817ec1d256f6e2c9950ad8c516e4f7cd0f93939b32ecfda5c5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 146
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76,
+    77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101,
+    102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121,
+    122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141,
+    142, 143, 144, 145, 146]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 25314
+  known: 0.764
+  low_pages: [76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97,
+    98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117,
+    118, 119, 120, 121, 122, 124, 125]
+  doubtful_pages: [76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96,
+    97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117,
+    118, 119, 120, 121, 122, 124, 125, 133, 134, 135, 137, 139, 140, 141, 142, 143, 144]
+  blank_pages: []
+  maps: [123]
+  languages: {}
+verdict: poor
+problems: [76% of the words are known, 'page 76: under 70% of its words known', 'page 77: under 70% of
+    its words known', 'page 78: under 70% of its words known', 'page 79: under 70% of its words known',
+  'page 80: under 70% of its words known', 'page 81: under 70% of its words known', 'page 82: under 70%
+    of its words known', 'page 83: under 70% of its words known', 'page 84: under 70% of its words known',
+  'page 85: under 70% of its words known', 'page 86: under 70% of its words known', 'page 87: under 70%
+    of its words known', 'page 88: under 70% of its words known', 'page 89: under 70% of its words known',
+  'page 90: under 70% of its words known', 'page 91: under 70% of its words known', 'page 92: under 70%
+    of its words known', 'page 93: under 70% of its words known', 'page 94: under 70% of its words known',
+  'page 95: under 70% of its words known', 'page 96: under 70% of its words known', 'page 97: under 70%
+    of its words known', 'page 98: under 70% of its words known', 'page 99: under 70% of its words known',
+  'page 100: under 70% of its words known', 'page 101: under 70% of its words known', 'page 102: under
+    70% of its words known', 'page 103: under 70% of its words known', 'page 104: under 70% of its words
+    known', 'page 105: under 70% of its words known', 'page 106: under 70% of its words known', 'page
+    107: under 70% of its words known', 'page 108: under 70% of its words known', 'page 109: under 70%
+    of its words known', 'page 110: under 70% of its words known', 'page 111: under 70% of its words known',
+  'page 112: under 70% of its words known', 'page 113: under 70% of its words known', 'page 114: under
+    70% of its words known', 'page 115: under 70% of its words known', 'page 116: under 70% of its words
+    known', 'page 117: under 70% of its words known', 'page 118: under 70% of its words known', 'page
+    119: under 70% of its words known', 'page 120: under 70% of its words known', 'page 121: under 70%
+    of its words known', 'page 122: under 70% of its words known', 'page 124: under 70% of its words known',
+  'page 125: under 70% of its words known']

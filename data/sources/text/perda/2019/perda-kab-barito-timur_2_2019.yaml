@@ -1,0 +1,37 @@
+id: perda-kab-barito-timur_2_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-barito-timur_2_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/118377/PERDA%20NO%202%20THN%202019%20ttg%20Perubahan%20atas%20Perbup%20No%205%20tahun%202011.pdf
+sha256: 6eba18819ec35d5523bf6b5a6c8b5d50a72097a4467f195a2707faacb44578cb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 132
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76,
+    77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101,
+    102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121,
+    122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 19503
+  known: 0.873
+  low_pages: [52, 56, 57, 58, 61, 62, 63, 66, 72, 78, 79]
+  doubtful_pages: [21, 22, 23, 24, 28, 29, 30, 32, 33, 34, 35, 36, 37, 38, 42, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76,
+    77, 78, 79, 80, 82, 84, 85, 86, 87, 88, 91, 92, 93, 97, 98, 102, 103, 111, 112, 113]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [87% of the words are known, 'page 52: under 70% of its words known', 'page 56: under 70% of
+    its words known', 'page 57: under 70% of its words known', 'page 58: under 70% of its words known',
+  'page 61: under 70% of its words known', 'page 62: under 70% of its words known', 'page 63: under 70%
+    of its words known', 'page 66: under 70% of its words known', 'page 72: under 70% of its words known',
+  'page 78: under 70% of its words known', 'page 79: under 70% of its words known']

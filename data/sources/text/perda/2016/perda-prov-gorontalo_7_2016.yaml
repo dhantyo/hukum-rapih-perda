@@ -1,0 +1,20 @@
+id: perda-prov-gorontalo_7_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-prov-gorontalo_7_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/2789/PERDA%20NO%207%20TH%202016%20TTG%20PENGELOLAAN%20EKOSISTEM%20MANGROVE.pdf
+sha256: 293a8b1f25a6b2370dbcd9613036c5b811ada310c6f39e87f7b789291e9a116c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 36
+quality:
+  words: 6174
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

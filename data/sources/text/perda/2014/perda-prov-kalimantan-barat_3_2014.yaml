@@ -1,0 +1,20 @@
+id: perda-prov-kalimantan-barat_3_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-prov-kalimantan-barat_3_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/364321/2014perda003.pdf
+sha256: 2265fe879d87ecf496a26aaf182fde515e034300a965191238562225521bfabc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 47
+quality:
+  words: 10828
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
