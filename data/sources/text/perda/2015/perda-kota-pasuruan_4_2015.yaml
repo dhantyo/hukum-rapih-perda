@@ -1,0 +1,20 @@
+id: perda-kota-pasuruan_4_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-pasuruan_4_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/17790/Perda.4-2015.Rubah%20No.16-2003.Perusahaan%20Daerah%20Air%20Minum.pdf
+sha256: 5d94860f972fc248f9f41b6dbebf2c86770bf52ad8e438d97158e98a7a8a2ffd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+quality:
+  words: 1060
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
