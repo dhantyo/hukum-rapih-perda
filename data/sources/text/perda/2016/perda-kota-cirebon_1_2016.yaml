@@ -1,0 +1,20 @@
+id: perda-kota-cirebon_1_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-cirebon_1_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/175114/PERDA12016.pdf
+sha256: 6c5e371b95586d5a0a3674fe2dcba5a0c04a93c8038f14cfb9c9362fef474c0e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+quality:
+  words: 4699
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

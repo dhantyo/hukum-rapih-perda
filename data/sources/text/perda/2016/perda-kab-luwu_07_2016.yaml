@@ -1,0 +1,21 @@
+id: perda-kab-luwu_07_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-luwu_07_2016.doc
+bpk_url: https://peraturan.bpk.go.id/Download/109752/LD%20NOMOR%207%20TAHUN%202016.doc
+sha256: d789915def1308fb6c351b07650be1be6d121c010ab4a0556dc3de370a5729e1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 67
+quality:
+  words: 6538
+  known: 0.988
+  low_pages: [14]
+  doubtful_pages: []
+  blank_pages: [64, 66]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 14: under 70% of its words known', 'page 64: a picture and no text', 'page 66: a picture
+    and no text']

@@ -1,0 +1,28 @@
+id: perda-kab-rokan-hilir_6_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-rokan-hilir_6_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/337116/Perda%20No.%206%20Tahun%202022%20Perubahan%20APBD%20TA.%202022.pdf
+sha256: b1ed3813a955e63abaf729c009d2e0ecd8656a1d8292921a0a4ceaf02d28503a
+bpk_sha256: eb6e48639270e87c7351c12744ca20c43f89c8286cd71f94cbe127536e778192
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1079
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

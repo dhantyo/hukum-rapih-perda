@@ -1,0 +1,26 @@
+id: perda-kota-padang-sidempuan_2_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-padang-sidempuan_2_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/249030/PERDA%20KOTA%20PADANG%20SIDIMPUAN%20NO.2%20TAHUN%202014.pdf
+sha256: 5c5124d42c6ba5a9f7a3047d5dfbe9f1de7214cb87b2365f2c181052a54874c0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1866
+  known: 0.892
+  low_pages: []
+  doubtful_pages: [3, 4, 8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [89% of the words are known]

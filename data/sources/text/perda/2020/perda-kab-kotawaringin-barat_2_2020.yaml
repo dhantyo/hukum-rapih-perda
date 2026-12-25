@@ -1,0 +1,27 @@
+id: perda-kab-kotawaringin-barat_2_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-kotawaringin-barat_2_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/155646/Perda%20Kab.%20Kotawaringin%20Barat_No.2%20Th%202020_%20Sistem%20Pemerintahan%20Berbasis%20Elektronik.pdf
+sha256: 1df947c842b510538529b668c28d9b92ea942f7b68c28fd2fc8856d63c600fb1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 31
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6024
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,32 @@
+id: perda-kab-karo_1_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-karo_1_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/412061/Perda%20Karo%20No%201%20Tahun%202026.pdf
+sha256: 886d39e6227ffd9b767c2bce184e5926da90ea629ca29305f91c997fac4e0324
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 826
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 23, 304, 594, 599, 607, 615, 737, 812, 814, 816,
+    818, 820, 822, 824, 826]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 175947
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [12, 15, 24, 305, 595, 600, 608, 616, 738, 813, 815, 817, 819, 821, 823, 825]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 12: a picture and no text', 'page 15: a picture and no text', 'page 24: a picture and
+    no text', 'page 305: a picture and no text', 'page 595: a picture and no text', 'page 600: a picture
+    and no text', 'page 608: a picture and no text', 'page 616: a picture and no text', 'page 738: a picture
+    and no text', 'page 813: a picture and no text', 'page 815: a picture and no text', 'page 817: a picture
+    and no text', 'page 819: a picture and no text', 'page 821: a picture and no text', 'page 823: a picture
+    and no text', 'page 825: a picture and no text']
