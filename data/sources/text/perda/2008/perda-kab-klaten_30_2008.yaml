@@ -1,0 +1,26 @@
+id: perda-kab-klaten_30_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-klaten_30_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/333957/PERDA_30th2008_ORGANISASI%20DAN%20TATA%20KERJA%20SATUAN%20POLISI%20PAMONG%20PRAJA%20KABUPATEN%20KLATEN-OCR.pdf
+sha256: 859df5c317ea54e2bd2539ddaac5c2f55dec79ff3d71b194c178eff8701f640c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1614
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

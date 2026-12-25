@@ -1,0 +1,26 @@
+id: perda-kab-wajo_20_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-wajo_20_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/261478/Perubahan%20Anggaran%20Pendapatan%20belanja%20Kabupaten%20Wajo%20Tahun%20Anggaran%202007.pdf
+sha256: 3cceb4c69b943d4c21030cc5883f8378521ba3867c3d46a06aaed735c196b8d3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2080
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

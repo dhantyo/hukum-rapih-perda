@@ -1,0 +1,26 @@
+id: perda-kab-karo_27_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kab-karo_27_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/250422/perda%20karo%20no.27%20thn%202006.pdf
+sha256: 8a3544047e044119972566245e0be0e2a66e1af61edad6eca7a747ca7e5a04b4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4461
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

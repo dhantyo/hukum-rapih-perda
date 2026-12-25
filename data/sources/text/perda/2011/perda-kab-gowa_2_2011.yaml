@@ -1,0 +1,26 @@
+id: perda-kab-gowa_2_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-gowa_2_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/226786/perda-gowa-tahun-2011-nomor-2.pdf
+sha256: 3aa4b3b96e46e1a76fa206bb601d274dbcc4659f8f901e73bc2a615290a2c84a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4241
+  known: 0.977
+  low_pages: []
+  doubtful_pages: [5, 19]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

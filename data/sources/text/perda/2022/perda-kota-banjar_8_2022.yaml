@@ -1,0 +1,20 @@
+id: perda-kota-banjar_8_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-banjar_8_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/315466/PERDA%20No%208%20Tahun%202022%20,%20Kota%20Banjar.pdf
+sha256: d47c1cd6bcd8a865f2836a3490cf5b6a5dd3d1a7752a51f37fd7fef23fd0a579
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 22
+quality:
+  words: 4063
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

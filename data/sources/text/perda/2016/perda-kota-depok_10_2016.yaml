@@ -1,0 +1,26 @@
+id: perda-kota-depok_10_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-depok_10_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/341253/PERaturan%20DAerah%20kota%20depok%20nomor%2010%20thn%202016%20ttg%20SOTK%20PERANGKAT%20DAERAHdoc.pdf
+sha256: 3317f758c6bf5b5a6fc540ec66db796990d044e824818a21e2fb5f39d70d3118
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2004
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

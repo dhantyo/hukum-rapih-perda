@@ -1,0 +1,22 @@
+id: perda-kab-musi-rawas_2_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-musi-rawas_2_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/10623/2-PERDA-NO-2-TH-2008-TTG-DINAS1.pdf
+sha256: 5858db86c74df1f39a50d6ec8809a1afd3dfac78045ae112a1f6c99870a098b7
+bpk_sha256: 86c21a654723840764cd1ea709dfff6906e66df2d273302f2c010db23d898e00
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+quality:
+  words: 3367
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

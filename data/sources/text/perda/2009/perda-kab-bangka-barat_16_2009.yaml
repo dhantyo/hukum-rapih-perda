@@ -1,0 +1,26 @@
+id: perda-kab-bangka-barat_16_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-bangka-barat_16_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/235100/PERDA%20KAB.BANGKA%20BARAT%20NO.16%20TAHUN%202009.pdf
+sha256: 4e2edcfaef55cf2cc3e86151dd45934ec1a79778b2fed4fa06b999ac53b7450d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1988
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

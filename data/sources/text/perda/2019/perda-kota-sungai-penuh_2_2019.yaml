@@ -1,0 +1,20 @@
+id: perda-kota-sungai-penuh_2_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-sungai-penuh_2_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/115281/Pemberdayaan%20UMKM.pdf
+sha256: a94fc5dcd2351ab6d96431c3a91f02791ed1c2a200d8c3d8ab45cf59c1f788de
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+quality:
+  words: 4866
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

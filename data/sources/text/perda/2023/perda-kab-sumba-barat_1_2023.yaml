@@ -1,0 +1,28 @@
+id: perda-kab-sumba-barat_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-sumba-barat_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/318793/PERDA%20No.%201%20Tahun%202023.pdf
+sha256: 78310ec74b09a58c41382f9af4ecb98eb4bb5da2f52e45e2c59ca79ee0069b95
+bpk_sha256: c56169254432cd2d206472d75ceaea3cf15ed39715f6070703d94960db03594e
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4480
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

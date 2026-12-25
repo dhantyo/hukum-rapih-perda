@@ -1,0 +1,20 @@
+id: perda-kota-banjar_3_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-banjar_3_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/127868/PERDA%20NOMOR%203%20TAHUN%202019%20ttg%20Kependudukan%20dan%20KB%20(draft%20penyempurnaan%20hsl%20fasilitasi%20prov).pdf
+sha256: 01c1bfce910b6345b4cd28d348364ebb5d49bdc825c507500dae3f787894bb0e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 25
+quality:
+  words: 4634
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

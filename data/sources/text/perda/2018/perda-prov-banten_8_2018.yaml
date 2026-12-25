@@ -1,0 +1,20 @@
+id: perda-prov-banten_8_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-banten_8_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/96327/No.%208.pdf
+sha256: 572ab41ab57a891b0dd8ce9f0fad98ebded4ba3e98de1f1b7541c31e26831bb4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 27
+quality:
+  words: 3805
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

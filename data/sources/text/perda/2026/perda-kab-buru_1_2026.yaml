@@ -1,0 +1,26 @@
+id: perda-kab-buru_1_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-buru_1_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/426504/PERDA%20BURU%20NO.%201%20TAHUN%202026.pdf
+sha256: 2725fbbd9ea395a3d6b011cb76f06d59c618fdc8e4b11111cd56e937dced9b25
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1207
+ocr:
+  engine: indra
+  version: 1
+  pages: [18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 250395
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

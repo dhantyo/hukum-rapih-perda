@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-tenggara_6_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-prov-sulawesi-tenggara_6_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/3208/Perda%20Provinsi%20Sultra%20No.06%20Tahun%202004.pdf
+sha256: 001696de88735cc1ddd2632dc2c8a614e2633a69a540bd535d2a323c4f31e51c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2237
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

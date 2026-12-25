@@ -1,0 +1,26 @@
+id: perda-kab-lamongan_5_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-lamongan_5_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/228438/5%20PEMBENTUKAN%20SUSUNAN%20PERANGKAT%20DAERAH%20KAB%20LMG.pdf
+sha256: 27b5585ba0fcf66220df0ae2e70fe4dcdeff27b9650d997f05409a4b441c6ba6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2908
+  known: 0.966
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-karo_14_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-karo_14_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/253122/KAB_KARO_14_2008_OCR.pdf
+sha256: 2cabeeda6ea91106db0752d77683fbc72a340c3dbec86903a35c1ed0c7c617f7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+quality:
+  words: 1392
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
