@@ -1,0 +1,20 @@
+id: perda-kota-jayapura_2_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-jayapura_2_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/61694/PERDA%20TTG%20RETRIBUSI%20JASA%20UMUM.pdf
+sha256: 04695c2bfc3ba3a9e09f3a8e942f8cefc2b48bc9c9625356a818166d301174af
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 36
+quality:
+  words: 8205
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

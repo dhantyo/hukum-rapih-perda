@@ -1,0 +1,26 @@
+id: perda-kab-siak_16_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-siak_16_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/374408/PERDA%20NOMOR%2016%20TAHUN%202016.pdf
+sha256: 8cd41547e3602ed151581469f3cc2a72c14f322dd181ca0b84f1d019d55bd16a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1439
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

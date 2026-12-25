@@ -1,0 +1,26 @@
+id: perda-kab-batanghari_4_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-batanghari_4_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/41186/Perda-Nomor-4-Tahun-2001.pdf
+sha256: 52d167e647d73774c9a8ab5c5ff393b570e8a05324589985a407cb96c2750829
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 25
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3226
+  known: 0.91
+  low_pages: []
+  doubtful_pages: [7, 11, 12, 14, 17, 18, 19, 20, 23]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

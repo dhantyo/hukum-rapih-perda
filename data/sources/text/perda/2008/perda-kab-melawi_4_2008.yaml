@@ -1,0 +1,26 @@
+id: perda-kab-melawi_4_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-melawi_4_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/279522/PERDA-NO-4-TAHUN-2008-ocr.pdf
+sha256: 831bd338ca430e98a5423d8c5a6c50ad8159352194ef2870dbe60945ad325968
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3500
+  known: 0.944
+  low_pages: []
+  doubtful_pages: [1, 9, 11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

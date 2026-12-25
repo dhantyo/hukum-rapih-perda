@@ -1,0 +1,27 @@
+id: perda-kota-gorontalo_11_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-gorontalo_11_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/783/PERDA%20NOMOR%20%2011%20TAHUN%202016%20TENTANG%20PERENCANAA%20INDUK%20PEMBANGUNAN%20KEPARIWISATAAN%20DAERAH.pdf
+sha256: e3656f0059955cbd3f6a35420ab6ef6a928a602abb46052f9b94aebbc9fbe90f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 34
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5694
+  known: 0.977
+  low_pages: []
+  doubtful_pages: [13, 14, 29]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
