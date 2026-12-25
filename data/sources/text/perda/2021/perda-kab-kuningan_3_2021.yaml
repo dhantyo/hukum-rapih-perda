@@ -1,0 +1,26 @@
+id: perda-kab-kuningan_3_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-kuningan_3_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/253391/peraturan-daerah-kabkuningan-no-3-thn-2021-ttng-perubahan-atas-peraturan-daerah-nomor-7-tahun-2019.pdf
+sha256: 7ed355184bbafb524f2d2e165d10654fd16aaa31230c1c2633e483f614dc072e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2764
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

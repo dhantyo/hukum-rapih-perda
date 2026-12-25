@@ -1,0 +1,28 @@
+id: perda-kab-buol_2_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-buol_2_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/56355/PERDA%20NO.2%20THN%202017.pdf
+sha256: 31ab1efd8da39e0fddb63a9017b72c07159376f5fbfab977d5387c3e27cfc904
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 23
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4048
+  known: 0.93
+  low_pages: [16, 17, 18, 19, 20, 21, 22]
+  doubtful_pages: [16, 17, 18, 19, 20, 21, 22]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 16: under 70% of its words known', 'page 17: under 70% of its words known', 'page 18:
+    under 70% of its words known', 'page 19: under 70% of its words known', 'page 20: under 70% of its
+    words known', 'page 21: under 70% of its words known', 'page 22: under 70% of its words known']
