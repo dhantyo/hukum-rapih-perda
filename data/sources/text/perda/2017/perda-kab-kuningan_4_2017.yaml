@@ -1,0 +1,26 @@
+id: perda-kab-kuningan_4_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-kuningan_4_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/237726/Perda-kab-kuningan-4-2017-pilkades.pdf
+sha256: a48c8e564044bfcd05c857be5ea3606e8c356c9e1130a08d9acc7de276e560fc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1515
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

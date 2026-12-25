@@ -1,0 +1,26 @@
+id: perda-prov-bengkulu_6_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-prov-bengkulu_6_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/263579/perda%20bengkulu%20no%2006%20tahun%202012_PEMBERIAN%20TAMBAH%20PENGHASILAN.pdf
+sha256: 13cd61016a4a1d9c643e258a224b34125158a27cb0dddd5ee7c721a28247bb36
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2347
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

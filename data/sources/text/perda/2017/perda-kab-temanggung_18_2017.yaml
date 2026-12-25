@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_18_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-temanggung_18_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/236676/PERDA%20kab.%20No%2018%20Tahun%202017%20tentang%20HAK%20KEUANGAN%20DAN%20ADMINISTRATIF%20PIMPINAN%20DAN%20ANGGOTA%20DPRD%20KABUPATEN%20TEMANGGUNG.pdf
+sha256: 68a0fc794db2eddf960f85407843e03c9bee6ac44d5d34488b6fa9941ec531cc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3810
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

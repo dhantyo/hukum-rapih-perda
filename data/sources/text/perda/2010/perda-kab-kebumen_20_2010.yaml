@@ -1,0 +1,20 @@
+id: perda-kab-kebumen_20_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-kebumen_20_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/340980/Perda%20Kab%20Kebumen%20Tahun%202010%20No%2020_ocr.pdf
+sha256: 0a64d9c38eda2ccb90d978b98f7e2537d1c4a1200cacf425cab69ea7a662a062
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+quality:
+  words: 2350
+  known: 0.999
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

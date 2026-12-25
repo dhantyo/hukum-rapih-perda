@@ -1,0 +1,26 @@
+id: perda-prov-jawa-tengah_3_1977
+jenis: perda
+tahun: '1977'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1977/perda-prov-jawa-tengah_3_1977.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/387608/perda_3_th_1977.pdf
+sha256: bd3a4ee323f663dfa6c14f8918fb2c498f0834b50bdcf0828959525c6d781bdc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 596
+  known: 0.893
+  low_pages: []
+  doubtful_pages: [7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [89% of the words are known]

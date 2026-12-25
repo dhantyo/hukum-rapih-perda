@@ -1,0 +1,20 @@
+id: perda-kota-bandar-lampung_3_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-bandar-lampung_3_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/363610/PERATURAN%20DAERAH%20KOTA%20BANDAR%20LAMPUNG%20NOMOR%203%20TAHUN%202023%20TENTANG%20SISTEM%20JARINGAN%20UTILITAS%20TERPADU.pdf
+sha256: 990468d1a3d565645955b5ba22006d2d248004f26f0471b19ee91aff26f4a9c2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 24
+quality:
+  words: 5368
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

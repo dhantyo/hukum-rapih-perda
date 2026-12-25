@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_4_1994
+jenis: perda
+tahun: '1994'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1994/perda-kab-temanggung_4_1994.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/332999/PERDA%20kab.%20No%204%20Tahun%201994%20tentang%20KEDUDUKAN%20PROTOKOLER%20KETUA,%20WAKIL%20KETUA,%20DAN%20ANGGOTA%20DPRD%20KABUPATEN%20DATI%20II%20TEMANGGUNG_ocr.pdf
+sha256: 5048f38299af7ed4e439213d5782ab4a66a9b4c9fc6d35d5a39cb82fd86dde62
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1522
+  known: 0.974
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

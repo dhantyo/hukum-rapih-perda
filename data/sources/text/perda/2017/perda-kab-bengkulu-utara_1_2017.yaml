@@ -1,0 +1,20 @@
+id: perda-kab-bengkulu-utara_1_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-bengkulu-utara_1_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/49920/2017-1%20Perda.pdf
+sha256: 20ddabd7e259dcbbc72c44553a91e6db7e1905c0031d8c2718c070a68b25950c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+quality:
+  words: 747
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
