@@ -1,0 +1,20 @@
+id: perda-prov-riau_7_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-prov-riau_7_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/362824/perda-nomor-7-tahun-2023..pdf
+sha256: dc0b4f4bda0d7a38e26436182972fdb8369837cc18ed654e67f7b31a0eccc4a6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+quality:
+  words: 1255
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
