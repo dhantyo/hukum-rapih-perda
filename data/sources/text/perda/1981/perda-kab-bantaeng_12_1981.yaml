@@ -1,0 +1,25 @@
+id: perda-kab-bantaeng_12_1981
+jenis: perda
+tahun: '1981'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1981/perda-kab-bantaeng_12_1981.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401378/PERDA%20NOMOR%2012%20TAHUN%201981%20TENTANG%20%20PENGAKATAN%20DAN%20PMBRHENTIAN%20SEKDES.pdf
+sha256: ad27e08c0f408387d9ec9336401c4eea6e333766179dbc51078843f720778534
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1304
+  known: 0.87
+  low_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [87% of the words are known]

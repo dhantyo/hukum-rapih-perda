@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_6_1990
+jenis: perda
+tahun: '1990'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1990/perda-kab-bantaeng_6_1990.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401430/PERDA%20Nomor%2006%20Tahun%201990%20Tentang%20Perubahan%20Kedua%20PERDA%20Tk%20II%20Bantaeng%20Nomor%2004%20DPRD%20PD%20II%201974%20Tentang%20Tarif%20Biaya%20Pemeriksaan%20Kesehatan%20Ternak%20dan%20Biaya%20Pemeriksaan%20...%20Bantaeng.pdf
+sha256: 5587c19fbbd38dce1e2cbd1569916f702003df5f2654b3b0600bc0564a196132
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 777
+  known: 0.516
+  low_pages: [1, 2, 3, 4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [52% of the words are known, 'page 1: under 70% of its words known', 'page 2: under 70% of its
+    words known', 'page 3: under 70% of its words known', 'page 4: under 70% of its words known']

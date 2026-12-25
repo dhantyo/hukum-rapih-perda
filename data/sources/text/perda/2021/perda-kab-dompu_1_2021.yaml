@@ -1,0 +1,25 @@
+id: perda-kab-dompu_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-dompu_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/289165/PERBUP%20DOMPU%20NOMOR%20%2001%20TAHUN%202021.pdf
+sha256: 81be2ca210052b2854843d9c4bdc60ac1bea735997b5ae99c0a09c023c14df6e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1569
+  known: 0.95
+  low_pages: [8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 8: under 70% of its words known']
