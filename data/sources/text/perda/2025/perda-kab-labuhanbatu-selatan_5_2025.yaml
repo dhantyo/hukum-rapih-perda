@@ -1,0 +1,26 @@
+id: perda-kab-labuhanbatu-selatan_5_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-labuhanbatu-selatan_5_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/408115/Perda%20Labuhanbatu%20Selatan%20no%205%20tahun%202025.pdf
+sha256: 34c62c6fe277fca45e4002f80f404d2dc669aec989cf3243287f42dd98cb59e2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2782
+  known: 0.982
+  low_pages: []
+  doubtful_pages: [8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

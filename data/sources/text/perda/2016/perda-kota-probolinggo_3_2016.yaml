@@ -1,0 +1,20 @@
+id: perda-kota-probolinggo_3_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-probolinggo_3_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/14014/document(24).pdf
+sha256: c91ade34df6d04bc0a7cdc5dea54db6e9b7fde6da59c9d05a5dbc84e9dae339a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+quality:
+  words: 1383
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
