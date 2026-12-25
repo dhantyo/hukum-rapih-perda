@@ -1,0 +1,20 @@
+id: perda-kab-pesisir-barat_7_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-pesisir-barat_7_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382669/201910007.pdf
+sha256: c4ed63638265f364e4e78fc23cf253a4ed78980dde37710dbb82508218c106c9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+quality:
+  words: 4634
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-buton-selatan_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-buton-selatan_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/359842/Perda%20No.%202%20Tahun%202023.pdf
+sha256: cde6db3ddc8f1a85e4c0708364f4874d03b613e9a811fd59935a573f114ba884
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 748
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 93714
+  known: 0.996
+  low_pages: [23]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 23: under 70% of its words known']

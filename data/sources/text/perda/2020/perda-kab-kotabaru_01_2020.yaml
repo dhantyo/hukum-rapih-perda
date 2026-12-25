@@ -1,0 +1,26 @@
+id: perda-kab-kotabaru_01_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-kotabaru_01_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/137894/Peraturan%20Daerah%20Kabupaten%20Kotabaru%20Nomor%201%20Tahun%202020%20tentang%20Pencabutan%20Peraturan%20Daerah%20Kabupaten%20Kotabaru%20Nomor%203%20Tahun%202016%20tentang%20Urusan%20Pemerintahan%20yang%20menjadi%20Kewenangan%20Desa.pdf
+sha256: bc4fa2332d76cc94f85c3e181874334ad7d51cd9246fb1e37f0cbeba605d4513
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 743
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

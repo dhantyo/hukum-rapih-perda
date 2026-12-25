@@ -1,0 +1,20 @@
+id: perda-prov-jambi_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-jambi_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/129523/5809PERDANo1Tahun2020.pdf
+sha256: f4e44a1e67c24066a5d1643c226729f2698eac41c10899f94cefbae4dbf07f30
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 24
+quality:
+  words: 4043
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

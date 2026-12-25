@@ -1,0 +1,26 @@
+id: perda-prov-papua-barat_10_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-prov-papua-barat_10_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/334680/PERDA%20PAPUA%20BARAT%20No%2010%20Tahun%202022%20Tentang%20KOMISI%20HUKUM%20AD%20HOC.pdf
+sha256: 336933d4bafcf493ab72ccd9b858d11e70143caa63da61e6afc0aec996e965d7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1138
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

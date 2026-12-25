@@ -1,0 +1,26 @@
+id: perda-kota-mojokerto_2_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-mojokerto_2_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/225289/PERDA-2020-2-Penyelenggaraan_Reklame_(2)_opt.pdf
+sha256: f08af28b20d58fda60f54f3ce8b617edcd7893ce7a9fd105e1bfc2e4deb91080
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 25
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5097
+  known: 0.986
+  low_pages: []
+  doubtful_pages: [18]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

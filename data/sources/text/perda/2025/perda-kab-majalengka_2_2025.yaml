@@ -1,0 +1,26 @@
+id: perda-kab-majalengka_2_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-majalengka_2_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/393746/Perda%20Kab%20Majalengka%20No.%202%20Tahun%202025.pdf
+sha256: 5d651382c1bcf66af524076f3e562d82c67dc5918d80a5c1672d30a7be348797
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1905
+  known: 0.983
+  low_pages: []
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
