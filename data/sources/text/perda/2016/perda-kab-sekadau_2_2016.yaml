@@ -1,0 +1,26 @@
+id: perda-kab-sekadau_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-sekadau_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/278786/PERDA-NO-2-TAHUN-2016-ocr.pdf
+sha256: 67056f49dc9ec8045988c94bd8e00dad8183eea75e655c5669c20721d48eb4ee
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1562
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
