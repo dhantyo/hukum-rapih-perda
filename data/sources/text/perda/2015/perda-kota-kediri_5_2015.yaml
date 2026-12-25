@@ -1,0 +1,20 @@
+id: perda-kota-kediri_5_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-kediri_5_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/14356/5_PERDA_2015_ttg_PERUBAHAN_PERDA_NO._5_TH_2012_RETRIBUSI_JASA_USAHA_.pdf
+sha256: 2f53c1c479746a2d0e3bf678e4f3c3786be8d48800037365641ed187bb47bfe5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 1706
+  known: 0.951
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
