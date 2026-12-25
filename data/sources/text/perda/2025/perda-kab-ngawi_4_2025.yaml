@@ -1,0 +1,33 @@
+id: perda-kab-ngawi_4_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-ngawi_4_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/394247/PERDA_04_2025_RTRW%20KAB%20NGAWI%20TAHUN%202025-2045_compressed%20OK-754.pdf
+sha256: 022bc1a2dfe5c5dda348bd605c892b3f945f1859b251a17190a3c93314af5024
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 202
+ocr:
+  engine: indra
+  version: 1
+  pages: [128, 129, 130, 131, 142, 143, 144, 145, 146, 147, 148, 195, 196, 197, 198, 199, 200, 201, 202]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 45299
+  known: 0.931
+  low_pages: [128, 129, 130, 131, 143, 144, 145, 146, 148, 196, 197, 198, 199, 200, 201, 202]
+  doubtful_pages: [128, 129, 130, 131, 142, 143, 144, 145, 146, 147, 148, 196, 197, 198, 199, 200, 201,
+    202]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 128: under 70% of its words known', 'page 129: under 70% of its words known', 'page 130:
+    under 70% of its words known', 'page 131: under 70% of its words known', 'page 143: under 70% of its
+    words known', 'page 144: under 70% of its words known', 'page 145: under 70% of its words known',
+  'page 146: under 70% of its words known', 'page 148: under 70% of its words known', 'page 196: under
+    70% of its words known', 'page 197: under 70% of its words known', 'page 198: under 70% of its words
+    known', 'page 199: under 70% of its words known', 'page 200: under 70% of its words known', 'page
+    201: under 70% of its words known', 'page 202: under 70% of its words known']

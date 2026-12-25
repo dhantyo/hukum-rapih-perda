@@ -1,0 +1,20 @@
+id: perda-kab-pacitan_7_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-pacitan_7_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12640/7_2012%20PERDA%20PEMBERIAN%20INSENTIF%20PENANAMAN%20MODAL%202012%20%20LD.pdf
+sha256: a252f795def2831d546b81caf3aae6436c2160449b77f638cca148fdab30a2cc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+quality:
+  words: 1929
+  known: 0.955
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
