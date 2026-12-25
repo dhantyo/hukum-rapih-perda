@@ -1,0 +1,20 @@
+id: perda-prov-kalimantan-selatan_4_2018_2
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-kalimantan-selatan_4_2018_2.xlsx
+bpk_url: https://peraturan.bpk.go.id/Download/93416/LAMPIRAN%20I%20fix.xlsx
+sha256: 6e60e9e3039e09d275bd653825a61c037fb5e27fd35d8d91c30c34f53d90aa5e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 42
+quality:
+  words: 1028
+  known: 0.94
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
