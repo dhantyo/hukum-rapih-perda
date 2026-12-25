@@ -1,0 +1,26 @@
+id: perda-kab-pakpak-bharat_13_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-pakpak-bharat_13_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/7169/PERDA%20NOMOR%2013%20TAHUN%202016%20TENTANG%20PEMBENTUKAN%20PERANGKAT%20DAERAH%20KABUPATEN%20PAKPAK%20BHARAT.pdf
+sha256: 3101d61413a75c9baa343aa3c6d3c9d7dad7512375e5a89fd14f2684046a6767
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2793
+  known: 0.961
+  low_pages: []
+  doubtful_pages: [8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

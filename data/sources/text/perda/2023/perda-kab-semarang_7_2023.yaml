@@ -1,0 +1,37 @@
+id: perda-kab-semarang_7_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-semarang_7_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/335023/2023pd3322007.pdf
+sha256: 6706d2d0c2d50b1612afbc0be06fe2fabff046d00da21aed3badfb2f91b0777b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 876
+ocr:
+  engine: indra
+  version: 1
+  pages: [26]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 147915
+  known: 0.974
+  low_pages: [650, 651, 655, 656, 660, 661, 662, 666, 667, 668, 670, 671, 672, 673, 675, 676, 679, 680,
+    681, 682, 683, 684, 685, 686, 736]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 650: under 70% of its words known', 'page 651: under 70% of its words known', 'page 655:
+    under 70% of its words known', 'page 656: under 70% of its words known', 'page 660: under 70% of its
+    words known', 'page 661: under 70% of its words known', 'page 662: under 70% of its words known',
+  'page 666: under 70% of its words known', 'page 667: under 70% of its words known', 'page 668: under
+    70% of its words known', 'page 670: under 70% of its words known', 'page 671: under 70% of its words
+    known', 'page 672: under 70% of its words known', 'page 673: under 70% of its words known', 'page
+    675: under 70% of its words known', 'page 676: under 70% of its words known', 'page 679: under 70%
+    of its words known', 'page 680: under 70% of its words known', 'page 681: under 70% of its words known',
+  'page 682: under 70% of its words known', 'page 683: under 70% of its words known', 'page 684: under
+    70% of its words known', 'page 685: under 70% of its words known', 'page 686: under 70% of its words
+    known', 'page 736: under 70% of its words known']

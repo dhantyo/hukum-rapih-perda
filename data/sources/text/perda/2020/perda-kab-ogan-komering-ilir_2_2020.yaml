@@ -1,0 +1,26 @@
+id: perda-kab-ogan-komering-ilir_2_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-ogan-komering-ilir_2_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/147025/Perda%20No%202%202020.pdf
+sha256: 01881042f6f756dd6c0d1429d4bb59f8f9e0a752624515ab148d5ed6cd41a76a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2618
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

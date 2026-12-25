@@ -1,0 +1,20 @@
+id: perda-prov-jawa-timur_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-prov-jawa-timur_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/14366/PERDA%20NOMOR%202%20TAHUN%202016%20TENTANG%20UPAYA%20KESEHATAN.pdf
+sha256: 1d851df27cc9d383973c54e0e45d19f7f3486a3fe51f15a04a0ba3f02e79c809
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 53
+quality:
+  words: 9687
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
