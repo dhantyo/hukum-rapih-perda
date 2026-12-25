@@ -1,0 +1,22 @@
+id: perda-kab-sikka_4_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-sikka_4_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/108660/Perbup%20Sikka%20Nomor%204%20Tahun%202019%20ttg%20Tata%20Cara%20Pembagian%20dan%20Penetapan%20Rincian%20Alokasi%20Dana%20Desa%20TA%202019.pdf
+sha256: 5f19fe35dd40ee38b9050cc8ab85dda5765920b2d195c582454b215ff47c7640
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 16
+quality:
+  words: 1937
+  known: 0.86
+  low_pages: [11, 12, 13, 14, 15]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [86% of the words are known, 'page 11: under 70% of its words known', 'page 12: under 70% of
+    its words known', 'page 13: under 70% of its words known', 'page 14: under 70% of its words known',
+  'page 15: under 70% of its words known']

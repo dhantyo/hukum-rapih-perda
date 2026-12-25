@@ -1,0 +1,26 @@
+id: perda-prov-jawa-tengah_7_1980
+jenis: perda
+tahun: '1980'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1980/perda-prov-jawa-tengah_7_1980.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/360514/Perda%20Prov%20Jateng%20Tahun%201980%20No%207_ocr.pdf
+sha256: 40f9dc87e70cffe4f13714b55feb57de7432e513aa329c5fcde6a74131ec8278
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 660
+  known: 0.97
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

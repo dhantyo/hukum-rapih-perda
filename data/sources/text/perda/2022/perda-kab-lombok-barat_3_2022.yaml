@@ -1,0 +1,26 @@
+id: perda-kab-lombok-barat_3_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-lombok-barat_3_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/298184/Perda%20No.%203%20Tahun%202022%20Perubahan%20Perda%20No%2013%20Tahun%202017%20Tentang%20Pembangunan%20Pariwisata%20Berkelanjutan..pdf
+sha256: 23e5c95e33a793207bce204ce14487596ac792ca115fab978bbcbeb384dd8292
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2516
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

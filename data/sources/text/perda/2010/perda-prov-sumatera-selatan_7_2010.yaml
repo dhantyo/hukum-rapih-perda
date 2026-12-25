@@ -1,0 +1,23 @@
+id: perda-prov-sumatera-selatan_7_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-prov-sumatera-selatan_7_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/226789/PERDA%207-2010.pdf
+sha256: f88dfb729c26715f118dd48601a459a0bfbad0bc66369b0d22ff732eb9a014d0
+bpk_sha256: c3e66bf4c8b7b4ea6dffc58d446e2b6e0dcf589d5eeaaedcc2eaeda1669f85eb
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+quality:
+  words: 1844
+  known: 0.892
+  low_pages: [12, 14]
+  doubtful_pages: []
+  blank_pages: []
+  maps: [11]
+  languages: {}
+verdict: poor
+problems: [89% of the words are known, 'page 12: under 70% of its words known', 'page 14: under 70% of
+    its words known']

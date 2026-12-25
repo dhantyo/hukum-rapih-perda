@@ -1,0 +1,27 @@
+id: perda-kab-tana-tidung_19_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-tana-tidung_19_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/117044/Perda%20No.%2019%20tahun%202012%20Ttg%20Retribusi%20Perizinan%20Tertentu.pdf
+sha256: 06617c1aaa11c4dc19dea9b6d0f02f135577daebfffee382bf397b99e9d8acb6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 38
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 7001
+  known: 0.986
+  low_pages: []
+  doubtful_pages: [10, 11, 30]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

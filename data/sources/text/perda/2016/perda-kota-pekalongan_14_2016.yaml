@@ -1,0 +1,20 @@
+id: perda-kota-pekalongan_14_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-pekalongan_14_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/11002/LD%20Perda%20Penanggulangan%20Kemiskinan.pdf
+sha256: 04d7c03863ebe7c1fe2ca19dc58bfee911704f0661ad19cbcda194ed8aa6d388
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 22
+quality:
+  words: 3511
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [22]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 22: a picture and no text']

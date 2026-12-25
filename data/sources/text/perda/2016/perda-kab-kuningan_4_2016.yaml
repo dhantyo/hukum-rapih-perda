@@ -1,0 +1,26 @@
+id: perda-kab-kuningan_4_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-kuningan_4_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/237705/Perda-Kab-Kuningan-4-2016-PERTANGGUNGJAWABAN%20APBD%202015.pdf
+sha256: 61176e7d8485f44a987c22b9ea74c6658618637068e770219ca4eb333cf055f8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2545
+  known: 0.992
+  low_pages: []
+  doubtful_pages: [12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
