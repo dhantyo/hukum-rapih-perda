@@ -1,0 +1,20 @@
+id: perda-kab-kerinci_12_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kab-kerinci_12_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/30488/LD.-KEBAKARAN.pdf
+sha256: 8672429e85fbc0d240a43e0c34355eaa36e62f7fb112ddb7c5a5fd6f2870fc64
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 20
+quality:
+  words: 2749
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-mojokerto_1_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-mojokerto_1_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/411310/Perda%20Kab%20Mojokerto%20No%201%20Tahun%202026.pdf
+sha256: 0afafdddf8a8fd8cbde9f937849480045807baf992bd64846c3cda9f2fe7c346
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 175
+quality:
+  words: 30395
+  known: 0.895
+  low_pages: [117]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [90% of the words are known, 'page 117: under 70% of its words known']

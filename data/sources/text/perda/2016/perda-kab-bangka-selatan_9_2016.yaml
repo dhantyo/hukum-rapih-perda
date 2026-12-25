@@ -1,0 +1,27 @@
+id: perda-kab-bangka-selatan_9_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-bangka-selatan_9_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/756/PERDA%20KAB.%20BASEL%20No.%209%20TAHUN%202016_Koperasi%20dan%20Usaha%20Mikro.pdf
+sha256: 9b6fb4460574ab3b189fa02380279a2401111a274bb71570ad51bafefc42d5c8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 30
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5352
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

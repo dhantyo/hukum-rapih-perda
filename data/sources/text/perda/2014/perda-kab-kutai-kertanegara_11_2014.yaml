@@ -1,0 +1,26 @@
+id: perda-kab-kutai-kertanegara_11_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-kutai-kertanegara_11_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/248446/PERDA%20NO.%2011%20TAHUN%202014%20PERUBAHAN%20KEDUA%20ATAS%20PERDA%20NOMOR%2012%20TAHUN2008%20TTG%20ORGANISASI%20%26%20TATA%20KERJA%20DINAS.pdf
+sha256: 96245546dd6edf839a986a41f286c12c723ecad2ac2fae05a5e12777e0df0a79
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 725
+  known: 0.961
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
