@@ -1,0 +1,26 @@
+id: perda-prov-bengkulu_5_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-prov-bengkulu_5_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/111796/Perda%20Provinsi%202019-5%20Rencana%20Zonasi%20Wilayah%20Pesisir.pdf
+sha256: 3c80a71abd8582b544dc36ea897c232e197d0008e829ca9f584025a52040df58
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 123
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 45, 84, 98, 123]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 21400
+  known: 0.952
+  low_pages: [84, 100]
+  doubtful_pages: [84, 98]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 84: under 70% of its words known', 'page 100: under 70% of its words known']
