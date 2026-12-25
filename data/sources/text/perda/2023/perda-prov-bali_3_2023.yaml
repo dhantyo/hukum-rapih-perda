@@ -1,0 +1,20 @@
+id: perda-prov-bali_3_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-prov-bali_3_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/319478/2023pd0051003prov%20(1)%20(1).pdf
+sha256: 9ea33d4022d4dfe7825b4518b7eec039a67456248c88ae9c49057a96bf0aaa7a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+quality:
+  words: 2272
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

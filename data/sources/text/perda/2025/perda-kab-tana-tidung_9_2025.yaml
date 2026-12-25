@@ -1,0 +1,28 @@
+id: perda-kab-tana-tidung_9_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-tana-tidung_9_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/409882/Perda%20KTT%2009-2025.pdf
+sha256: d6b9f78c7d741c2d31f7ac2aa2033b8514430807b4141f428714c195d7050516
+bpk_sha256: 63e8f54f68435a303d88aeb10660dd81bf2e2267f845989d846541ab86442c62
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2219
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

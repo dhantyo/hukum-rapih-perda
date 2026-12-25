@@ -1,0 +1,26 @@
+id: perda-kota-gorontalo_5_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-gorontalo_5_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/744/PERDA%20NOMOR%20%205%20TAHUN%202016%20tentang%20Pembentukan%20dan%20Susunan%20Perangkat%20Daerah.pdf
+sha256: bc3f1ed2ad50c4c43937fb4dc21c9a787e5a15bff734b52fe26ccd6db075e274
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2460
+  known: 0.993
+  low_pages: []
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

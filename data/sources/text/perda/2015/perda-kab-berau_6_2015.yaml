@@ -1,0 +1,26 @@
+id: perda-kab-berau_6_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-berau_6_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/73513/PERDA%20NOMOR%206%20TAHUN%202015%20TENTANG%20RETRIBUSI%20PENGENDALIAN%20MENARA%20TELEKOMUNIKASI.pdf
+sha256: b8615c1026685e73e62973229986b3243cc92399909cff92961b523f3dd68c1d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2821
+  known: 0.994
+  low_pages: []
+  doubtful_pages: [12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

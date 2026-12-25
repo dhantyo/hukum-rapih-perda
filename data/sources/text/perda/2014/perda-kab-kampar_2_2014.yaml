@@ -1,0 +1,29 @@
+id: perda-kab-kampar_2_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-kampar_2_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/304378/Perda-Kampar-Nomor-2-Tahun-2014.pdf
+sha256: 74b4d970a5effcae25f0c2539a29d65292a871c938a93649867afdcd8984899b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1922
+  known: 0.747
+  low_pages: [4, 6, 8, 10, 12, 14]
+  doubtful_pages: [2, 4, 6, 8, 10, 12, 14]
+  blank_pages: [18]
+  maps: []
+  languages: {}
+verdict: poor
+problems: [75% of the words are known, 'page 4: under 70% of its words known', 'page 6: under 70% of its
+    words known', 'page 8: under 70% of its words known', 'page 10: under 70% of its words known', 'page
+    12: under 70% of its words known', 'page 14: under 70% of its words known', 'page 18: a picture and
+    no text']

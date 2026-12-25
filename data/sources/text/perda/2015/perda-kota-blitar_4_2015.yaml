@@ -1,0 +1,20 @@
+id: perda-kota-blitar_4_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-blitar_4_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/10193/PERDA%20IUJK.pdf
+sha256: 45c30128fb23c57d07cb898a34b408727a3ed9ec0e3575d916b4a3b771c29e43
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+quality:
+  words: 3285
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

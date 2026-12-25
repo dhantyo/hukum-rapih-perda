@@ -1,0 +1,27 @@
+id: perda-kab-sragen_3_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-sragen_3_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/227102/perda%20no%203%20tahun%202019.pdf
+sha256: 91493ade1048d1105788514a179bdee9fac97f4dc57dbf4859d681c88f1d656a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 31
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5337
+  known: 0.973
+  low_pages: []
+  doubtful_pages: [10, 12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
