@@ -30,14 +30,18 @@ The queue files hold OCR's rows; the model is not shown them, so that it does no
   it is not read: if fewer than half its letters show, write `⟦?⟧`. For a number, one unsure digit is
   enough.
 - A table row is one line, its cells left to right with ` | ` between them; an empty cell stays empty
-  (`Sedang |  | 2.500`). A header over several lines is one row. A budget with income on the left and
+  (`Sedang |  | 2.500`). A cell that wraps
+  is joined into its row, line-end hyphens kept (`Perhitu- ngan`). A header over several lines is one row. A budget with income on the left and
   spending on the right is two tables: the whole left one first.
 - Side-by-side signature blocks: the whole left one, then the whole right one.
 - A word cut off by the edge of the scan: copy the letters that show and put `⟦?⟧` for the rest
   (`Dae⟦?⟧`). Do not complete it, however obvious.
 - `~` opens a line that is only a running header, footer, page number, catchword (`Pasal 11 ....`),
   scanner mark or website address.
-- Leave out stamps, signatures, logos, QR codes and handwriting. A number or date written by hand into
+- A stamp that approves, legalises or promulgates the regulation (`DISAHKAN`, `DIUNDANGKAN`, with a date
+  or number) is copied at the end of the page, each of its lines opened by `⟦cap⟧ `, handwritten dates
+  and numbers in it included. Until 2026-12-25 pages were read without this rule.
+- Leave out other stamps, signatures, logos, QR codes and handwriting. A number or date written by hand into
   the printed text is copied.
 - On a map: the title, the legend and the large labels only.
 - A page with nothing printed holds only `⟦kosong⟧`; one that cannot be read at all, `⟦tidak terbaca⟧`.

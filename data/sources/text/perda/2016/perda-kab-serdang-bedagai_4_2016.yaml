@@ -1,0 +1,26 @@
+id: perda-kab-serdang-bedagai_4_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-serdang-bedagai_4_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/1299/Perda%20Nomor%204%20Tahun%202016%20Tentang%20Pokok-Pokok%20Pengelolaan%20Keuangan%20Daerah.pdf
+sha256: 4f37cbd6fb434667c7f3bced5cf7f9640f7455e65130de5b23db706d0bee7607
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 98
+ocr:
+  engine: indra
+  version: 1
+  pages: [97]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 27925
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

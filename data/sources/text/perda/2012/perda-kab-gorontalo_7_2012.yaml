@@ -1,0 +1,26 @@
+id: perda-kab-gorontalo_7_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-gorontalo_7_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/97596/PERBUP%20Gorontalo%20No%207%20th%202012%20ttg%20Perubahan%20Nomenklatur%20Jab%20Fungsional%20Penilik%20PNFI%20%26%20Pengawas%20TKPAUD%20di%20Lingkungan%20Diknas.pdf
+sha256: 847c9de1eeb2c800018df1255068c92e9b3ce545173a1c4b652c631074693f46
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2154
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
