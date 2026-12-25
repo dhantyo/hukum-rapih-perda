@@ -1,0 +1,27 @@
+id: perda-kab-tapanuli-tengah_4_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-tapanuli-tengah_4_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/250907/Perda%20Tapanuli%20Tengah%20No.%204%20Thn%202007_compare.pdf
+sha256: 13ab2d086f76598f203840669255d09497703c19f8241b5d9a85074f6b82a672
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2619
+  known: 0.869
+  low_pages: [7, 9]
+  doubtful_pages: [7, 8, 9, 10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [87% of the words are known, 'page 7: under 70% of its words known', 'page 9: under 70% of its
+    words known']

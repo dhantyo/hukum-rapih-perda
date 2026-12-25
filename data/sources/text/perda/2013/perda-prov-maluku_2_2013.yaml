@@ -1,0 +1,20 @@
+id: perda-prov-maluku_2_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-prov-maluku_2_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/21418/02.PERDA%20ORGANISASI.pdf
+sha256: f79acff1fd4c43d431549e3bc9b62bdd62d4e3c1c04d047379c3cc7d04545050
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+quality:
+  words: 1001
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

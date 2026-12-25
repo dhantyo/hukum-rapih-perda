@@ -1,0 +1,26 @@
+id: perda-kab-magelang_12_1980
+jenis: perda
+tahun: '1980'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1980/perda-kab-magelang_12_1980.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/415755/Perda%2012%20Th%201980.pdf
+sha256: 324c30d632609b47342a841476f3cb4df26121cd9bfc6511448f0c7277a566c8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 433
+  known: 0.885
+  low_pages: []
+  doubtful_pages: [2, 3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known]

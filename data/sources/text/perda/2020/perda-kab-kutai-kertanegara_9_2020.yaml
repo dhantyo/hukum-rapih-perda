@@ -1,0 +1,26 @@
+id: perda-kab-kutai-kertanegara_9_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-kutai-kertanegara_9_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/313155/PERDA%20NO%20%209%20TAHUN%202020%20TENTANG%20PERUBAHAN%20KETIGA%20ATAS%20PERATURAN%20DAERAH%20KABUPATEN%20KUTAI%20KARTANEGARA%20NOMOR%207%20TAHUN%202009%20TENT~1.pdf
+sha256: e092a50269a2401a1f87c093a697061b298fd5fcb9e85619bee40ce8894ce1b7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1038
+  known: 0.945
+  low_pages: []
+  doubtful_pages: [4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

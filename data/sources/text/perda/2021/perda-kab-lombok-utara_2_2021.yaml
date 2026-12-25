@@ -1,0 +1,26 @@
+id: perda-kab-lombok-utara_2_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-lombok-utara_2_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/159846/PERDA%202%20TAHUN%202021%20TTG%20PECABUTAN%20PERDA%20NOMOR%206%20TAHUN%202016%20TTG%20PEMBENTUKAN%20ORGANISASI%20DAN%20TATA%20KERJA%20RSUD%20KLU.pdf
+sha256: 2c2e55a9f02855e6e66ee96209fa2d63c28ebde77197d51b4a62aa04a528ac1b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 573
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-seram-bagian-timur_4_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-seram-bagian-timur_4_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/257729/Perda%20No.%204%20Tahun%202016%20(ekstrak).pdf
+sha256: 2b9ff799ec352b5fc565fddcde94c230ac19967d786d33232b17edab75ea51ce
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1047
+  known: 0.928
+  low_pages: []
+  doubtful_pages: [3, 4, 5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,27 @@
+id: perda-kab-parigi-moutong_3_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-parigi-moutong_3_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/261987/(103)%20PERDA_NO_3_TAHUN_2022.pdf
+sha256: 95229187ba249a47312d43c81d844f096caa272becbdff91155ab2dab7213ab2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 39
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 9840
+  known: 0.977
+  low_pages: []
+  doubtful_pages: [22]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

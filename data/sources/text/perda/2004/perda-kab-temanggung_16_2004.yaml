@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_16_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kab-temanggung_16_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/334905/PERDA_kab__No_16_Tahun_2004_tentang_PERUBAHAN_PERTAMA_PERATURAN_DAERAH_KABUPATEN_TEMANGGUNG_NOMOR_6_TAHUN_2000_ocr.pdf
+sha256: e906066aac42a0e20c69e14971127a4a3fabd6998a11bee18130e3586819ccb8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 621
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

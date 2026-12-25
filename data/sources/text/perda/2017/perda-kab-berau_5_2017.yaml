@@ -1,0 +1,26 @@
+id: perda-kab-berau_5_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-berau_5_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/64943/PERDA%20NOMOR%205%20TAHUN%202017%20TENTANG%20PERUBAHAN%20PERDA%20NOMOR%207%20TAHUN%202015%20TENTANG%20PEMILIHAN%20KEPALA%20KAMPUNG.pdf
+sha256: d33ad1c5cdd0447e915521c487f942651be84b1e4cf7b6a320ab5803fb2eaa86
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1965
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
