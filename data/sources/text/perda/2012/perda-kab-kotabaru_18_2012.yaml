@@ -1,0 +1,26 @@
+id: perda-kab-kotabaru_18_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-kotabaru_18_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12441/kotabaru_2012_18-PERDA%20PERTANGGUNGJAWABAN%20APBD%202011.pdf
+sha256: 95872a4ba070dea1e9e5f93417dee7c80bf23854aec56040bbfc8597f4094fdb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1529
+  known: 0.992
+  low_pages: []
+  doubtful_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

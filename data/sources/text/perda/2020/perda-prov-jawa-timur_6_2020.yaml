@@ -1,0 +1,20 @@
+id: perda-prov-jawa-timur_6_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-jawa-timur_6_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/312259/Perda_No_6_Tahun_2020_tentang_Obat_Tradisional1.pdf
+sha256: c2c0ff8f059e3be086ba5100d25b459fd088428e563c55bc5153f9742591995a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 35
+quality:
+  words: 5369
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
