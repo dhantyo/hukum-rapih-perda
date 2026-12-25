@@ -1,0 +1,26 @@
+id: perda-kab-gowa_5_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-gowa_5_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/214633/BATANG-TUBUH-DAN-LAMPIRAN-I-PERDA-TA-2022.pdf
+sha256: 289405d8e22b8e6c6188f95bb7aac31552f87c4b33799ee00ae45af8531ffdc9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2738
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

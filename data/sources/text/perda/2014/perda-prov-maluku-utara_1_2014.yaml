@@ -1,0 +1,20 @@
+id: perda-prov-maluku-utara_1_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-prov-maluku-utara_1_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/43949/PROV%20MALUT%20NO%201%20TAHUN%202014.pdf
+sha256: ab85f722d07a942ab5e299586f0973adfc68e29d067c2c6c28b8711656c06e32
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+quality:
+  words: 1332
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

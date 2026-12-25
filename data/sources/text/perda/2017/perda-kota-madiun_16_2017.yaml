@@ -1,0 +1,20 @@
+id: perda-kota-madiun_16_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-madiun_16_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/85274/Perda%20No%2016%20tentang%20Penyelenggaraan%20Kota%20Layak%20Anak.pdf
+sha256: 87296cb1703c4d2f25efd3959652f3787f87c417ea430fe1b9e0b37e86ed100f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 28
+quality:
+  words: 4062
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-lubuk-linggau_1_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-lubuk-linggau_1_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/1159/Perda-No.1-th-2012.pdf
+sha256: f11dd288215cee754e2f1f93bf1f51850ac22cd3b738c760164f8421697cc276
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 61
+quality:
+  words: 14843
+  known: 0.969
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

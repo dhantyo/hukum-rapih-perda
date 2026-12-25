@@ -1,0 +1,26 @@
+id: perda-kab-pamekasan_8_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-pamekasan_8_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/49362/PERDA%20NOMOR%208%20TAHUN%202016-PENCABUTAN%20PERATURAN%20DAERAH%20YANG%20BERKAITAN%20DENGAN%20DESA.pdf
+sha256: 9bf2f6d07c4dccc08b2693f55fbf465730896758919bd5cdd090b7ee2b7c8dd4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 645
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
