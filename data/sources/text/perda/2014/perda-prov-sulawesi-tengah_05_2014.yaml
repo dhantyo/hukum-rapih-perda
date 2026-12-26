@@ -1,0 +1,20 @@
+id: perda-prov-sulawesi-tengah_05_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-prov-sulawesi-tengah_05_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/51874/Perda%20Sulteng%202014_05.pdf
+sha256: 5cb0d9ae1ee42e86bb661cc7930613eef400d8d5843259f8ec04338bc77d46a7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+quality:
+  words: 2957
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

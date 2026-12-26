@@ -1,0 +1,20 @@
+id: perda-prov-papua_7_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-prov-papua_7_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/80565/ProvinsiPapua-2010-7.pdf
+sha256: ccba2a0927f67af6ea773cd368f9efb3719ecc71f8740be8d9dd2cfb1442b25a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 25
+quality:
+  words: 6052
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

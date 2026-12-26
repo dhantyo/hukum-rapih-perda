@@ -1,0 +1,26 @@
+id: perda-kab-balangan_9_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-balangan_9_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/757/Perda%202016.09-Penambahan%20Penyertaan%20Modal%20Kepada%20PDAM%20Balangan%20Tahun%202016.pdf
+sha256: ee18cce060373f019e39d0b8a2c20c4694dc0c6a0454a15cc4a2acd6dcb8c2d4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2152
+  known: 0.889
+  low_pages: []
+  doubtful_pages: [6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 17]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [89% of the words are known]
