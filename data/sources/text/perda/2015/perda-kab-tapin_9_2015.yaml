@@ -1,0 +1,26 @@
+id: perda-kab-tapin_9_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-tapin_9_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/1236/PERDA%20TAPIN%2009%20TH%202015%20Perubahan%20ke%204%20OTKPD%20Kab%20Tapin.pdf
+sha256: b2222fc02c20d52f729abce1843ab94805f2f04583ecaaac7cd0b5c3ff1d3b56
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1918
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
