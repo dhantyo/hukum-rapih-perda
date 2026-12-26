@@ -1,0 +1,26 @@
+id: perda-kab-kuningan_3_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-kuningan_3_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/244428/Perda-Kab-Kuningan-3-2018-penyelenggaraan-ketertiban-umum.pdf
+sha256: f9bc8ef360919df3f71fdab0d1dca30816afbedf3cca20864450f9667c32bd95
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3266
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
