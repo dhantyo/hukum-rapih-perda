@@ -1,0 +1,26 @@
+id: perda-kota-balikpapan_3_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-balikpapan_3_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/62095/PERDA_NO3_th_2010_ttg_Perubahan_APBD2010%5B1%5D.pdf
+sha256: 48567198e257bc826e5bae28196b25946d3efbb2d144f8ae454cd2a623f8a7e4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1707
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

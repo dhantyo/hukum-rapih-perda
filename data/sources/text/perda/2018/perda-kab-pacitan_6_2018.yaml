@@ -1,0 +1,26 @@
+id: perda-kab-pacitan_6_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-pacitan_6_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/86689/PERDA%20NO%2006%20TAHUN%202018%20PERUBAHAN%20ATAS%20PERATURAN%20DAERAH%20NOMOR.pdf
+sha256: ed826f199d44f4c30d6ea8b8fe4df7be9abd2a6054f2a80f9b877195e65a7312
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1138
+  known: 0.964
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

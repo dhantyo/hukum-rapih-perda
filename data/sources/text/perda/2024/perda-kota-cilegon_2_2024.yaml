@@ -1,0 +1,26 @@
+id: perda-kota-cilegon_2_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kota-cilegon_2_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/365668/LD%20no%202%20Perda%20no%202%20thn%202024%20ttg%20pertaggungjawaban%20pelaksanaan%20APBD%20T.A%202023.PDF
+sha256: 8ef449a9c9a2afe26c21a1ad348e44a4e2be8060495afe00eea8b4f773b9171a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1538
+  known: 0.991
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

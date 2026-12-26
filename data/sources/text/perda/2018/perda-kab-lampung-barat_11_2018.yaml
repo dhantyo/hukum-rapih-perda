@@ -1,0 +1,26 @@
+id: perda-kab-lampung-barat_11_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-lampung-barat_11_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/263897/Peraturan%20Daerah%20(PERDA)%20Kabupaten%20Lampung%20Barat%20No%2011%20Tahun%202018.pdf
+sha256: f147cec1e637cf93ac1ed8d566b0313b3528f7e2ef47f5ace3d2077063040c6c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1761
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [11]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 11: a picture and no text']

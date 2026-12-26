@@ -1,0 +1,22 @@
+id: perda-kab-maluku-tenggara_17_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-maluku-tenggara_17_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/22603/Perda%2017-2012%20TTG%20PAJAK%20HIBURAN.pdf
+sha256: bf1b510f9d5d5dc391d3ba1db2453ef372183c698b4fc1c7d0c0f9998152229c
+bpk_sha256: a473fd196ee2268e30881007d8f3e2862a1631d16495963f8c7af388f13761c1
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+quality:
+  words: 4183
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

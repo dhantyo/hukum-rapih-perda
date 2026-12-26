@@ -1,0 +1,31 @@
+id: perda-kab-seram-bagian-timur_4_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-seram-bagian-timur_4_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/380248/PERDA%20NO.%204%20TAHUN%202025.pdf
+sha256: bdfc9a0f05a698ed84b4834e57bcdb953cd987929e5944b1242fb8cec3da9d61
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 44
+ocr:
+  engine: indra
+  version: 1
+  pages: [28, 29, 30, 35, 36, 37, 38, 39, 41, 42, 43, 44]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 10566
+  known: 0.83
+  low_pages: [28, 29, 30, 35, 36, 37, 38, 39, 41, 42, 43, 44]
+  doubtful_pages: [28, 29, 30, 35, 36, 37, 38, 39, 41, 42, 43, 44]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [83% of the words are known, 'page 28: under 70% of its words known', 'page 29: under 70% of
+    its words known', 'page 30: under 70% of its words known', 'page 35: under 70% of its words known',
+  'page 36: under 70% of its words known', 'page 37: under 70% of its words known', 'page 38: under 70%
+    of its words known', 'page 39: under 70% of its words known', 'page 41: under 70% of its words known',
+  'page 42: under 70% of its words known', 'page 43: under 70% of its words known', 'page 44: under 70%
+    of its words known']

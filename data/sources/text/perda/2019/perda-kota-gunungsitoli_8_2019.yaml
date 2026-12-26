@@ -1,0 +1,26 @@
+id: perda-kota-gunungsitoli_8_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-gunungsitoli_8_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/258658/Peraturan%20Daerah%20Nomor%208%20Tahun%202019.pdf
+sha256: e872befee539b262012d219b647f0e2914dd7072349c34d75091b5f8b4642ed7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2539
+  known: 0.939
+  low_pages: []
+  doubtful_pages: [3, 8, 12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

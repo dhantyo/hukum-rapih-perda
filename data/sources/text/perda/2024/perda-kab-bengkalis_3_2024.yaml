@@ -1,0 +1,28 @@
+id: perda-kab-bengkalis_3_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-bengkalis_3_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/370233/PERDA%20NOMOR%203%20-%202024.pdf
+sha256: 3cf63d4c73d85d1430e8e1db22e2d3f2d4fe407f8304713e1302493f005641c3
+bpk_sha256: 2e9208aeb0f7f754628f14785b558c16986d81b32f3ab2e0df9ff65795c42d0c
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1396
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

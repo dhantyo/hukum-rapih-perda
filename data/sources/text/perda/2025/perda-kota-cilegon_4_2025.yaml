@@ -1,0 +1,27 @@
+id: perda-kota-cilegon_4_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kota-cilegon_4_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/416767/LD%20no%204%20perda%20no%204%20thn%202025%20penanaman%20modal.PDF
+sha256: fa0db73b586636fc403f1cd32e3b3c09b76bcd368bc81a635be4fee7fa353083
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 41
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5801
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-jayapura_14_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kota-jayapura_14_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/80864/PERDA%2014%20TAHUN%202001%20TTG%20PEDAGANG%20KAKI%20LIMA.pdf
+sha256: 50ce2986e141067bc73f75791733bf48e4347ea91e32c076e66b03ef914eeb4e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 1504
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

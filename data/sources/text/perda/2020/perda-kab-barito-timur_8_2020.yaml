@@ -1,0 +1,26 @@
+id: perda-kab-barito-timur_8_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-barito-timur_8_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/149627/PERDA%20KAB%20BARUT%20NO%208%20TAHUN%202020%20TTG%20PERUB%20KEDUA%20PERDA%20NO%201%20TAHUN%202011.pdf
+sha256: a1c37ff6d3f6ee4391d41e5f8894765eacfa803d9f455d119da753ca2f822aab
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2968
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

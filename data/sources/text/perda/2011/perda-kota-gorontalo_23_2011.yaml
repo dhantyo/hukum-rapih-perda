@@ -1,0 +1,26 @@
+id: perda-kota-gorontalo_23_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-gorontalo_23_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/97377/PERDA%20Kota%20Gorontalo%20No%2023%20th%202011%20ttg%20Pembentukan%20Kelurahan%20Tanggikiki%20Kecamatan%20Sipatana.pdf
+sha256: a3dde6c3c0919c86cf563f84ca476b5a78cfad8e221ab2c7535531ec557a4755
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1602
+  known: 0.939
+  low_pages: [11]
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 11: under 70% of its words known']

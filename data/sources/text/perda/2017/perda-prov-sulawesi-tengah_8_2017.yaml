@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-tengah_8_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-prov-sulawesi-tengah_8_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/74659/Perda%20No.%208tentang%20%20Perubahan%20APBD%202017.pdf
+sha256: 53e1f05d40727ada5fbaeae3d52914c5b445ee21e4b84a7ab3c5b3d5fd815807
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1187
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

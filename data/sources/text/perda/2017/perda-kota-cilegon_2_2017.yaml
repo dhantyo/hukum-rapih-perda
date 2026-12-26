@@ -1,0 +1,20 @@
+id: perda-kota-cilegon_2_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-cilegon_2_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/41073/2.LD.pdf
+sha256: 672e9cadef8ad4657b91fdc30f2de25c1287ace6543d17c118da8c3132c64e1c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 2072
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-tana-tidung_15_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-tana-tidung_15_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/117040/Perda%20No.%2015%20Tahun%202012%20RPJPD.pdf
+sha256: 955ef016d0b7d0a7c898fe24756e37fd5f3b55d893b55ada90d9866ee705817c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1192
+  known: 0.981
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

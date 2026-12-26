@@ -1,0 +1,26 @@
+id: perda-kab-kebumen_1_1997
+jenis: perda
+tahun: '1997'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1997/perda-kab-kebumen_1_1997.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/352415/Perda%20Kab%20Kebumen%20Tahun%201997%20No%201_ocr.pdf
+sha256: 39298b2ccbe3f4d81785b16610c915aaa938ff82cc46de33976320fd58e4f209
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1563
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

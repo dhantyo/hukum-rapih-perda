@@ -1,0 +1,26 @@
+id: perda-prov-sumatera-selatan_18_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-prov-sumatera-selatan_18_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/226626/Perda%20Prov.%20Sumsel%20No%2018%20Tahun%202012.pdf
+sha256: 496cd81a5ed0ae695fbced05c1bcdab56ce83341aa9c29be65801b085541d4d5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1665
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

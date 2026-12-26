@@ -1,0 +1,27 @@
+id: perda-kota-malang_6_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-malang_6_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/319940/SALINAN%20PERDA%20NO%206%20TAHUN%202021%20TENTANG%20APBD%20TA.%202022.pdf
+sha256: 555cc0b5bd9f1b670200253ec43f3b950511d5c95e94b5b229bd7cf0d9d2ce59
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 599
+ocr:
+  engine: indra
+  version: 1
+  pages: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 25, 44, 299, 398, 401, 409,
+    418, 581, 592, 593, 594, 595, 596, 597, 598, 599]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 80642
+  known: 0.992
+  low_pages: []
+  doubtful_pages: [44, 592]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

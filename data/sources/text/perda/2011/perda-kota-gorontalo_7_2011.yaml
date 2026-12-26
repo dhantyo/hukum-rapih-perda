@@ -1,0 +1,22 @@
+id: perda-kota-gorontalo_7_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-gorontalo_7_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/5044/perda%20no%207%20tahun%202011%20tentang%20penerangan%20jalan.pdf
+sha256: 1cae38736c75efaa80f334b92e827c00b3b5981ced7f5e12906a2164f4c3b2b6
+bpk_sha256: 2cb47d4d27ac42a661fe2d465142ca8168dcc72b884288d9883caa3b53333d5f
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 22
+quality:
+  words: 4164
+  known: 0.999
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

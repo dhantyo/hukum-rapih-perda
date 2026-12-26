@@ -1,0 +1,20 @@
+id: perda-prov-bangka-belitung_2_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-prov-bangka-belitung_2_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12087/Perda_Prov_Babel_2004_02.PDF
+sha256: e0b5c9b2ca12fd12ef250f35ed195d3ce4c64306e28712d36d426a9b6a879045
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+quality:
+  words: 2107
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

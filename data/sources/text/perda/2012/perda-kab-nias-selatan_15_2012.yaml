@@ -1,0 +1,26 @@
+id: perda-kab-nias-selatan_15_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-nias-selatan_15_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/259353/KAB_NIAS%20SELATAN_15_2012.pdf
+sha256: 15a60d53ad386426c97d4c7349f98b2da2cd63d6420805019b1d1e344d71c825
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1316
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

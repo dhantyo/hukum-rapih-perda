@@ -1,0 +1,20 @@
+id: perda-kab-buleleng_4_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-buleleng_4_2010.doc
+bpk_url: https://peraturan.bpk.go.id/Download/8291/Perda%20Nomor%204%20Tahun%202010.doc
+sha256: 4733fe79c51b02dbaf4d83fa07578c909748f229ddf93808545831e6ae27bd87
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+quality:
+  words: 666
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [5]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 5: a picture and no text']
