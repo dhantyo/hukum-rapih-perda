@@ -1,0 +1,27 @@
+id: perda-kab-gunung-mas_4_2018_2
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-gunung-mas_4_2018_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/266884/Perda%20Gumas%20Nomor%204%20Tahun%202018_1.pdf
+sha256: 4a6df2ab12a45012fb31625868fdf9f871d74e16c8ac180c0fef83e1a9994658
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 29
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 7740
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

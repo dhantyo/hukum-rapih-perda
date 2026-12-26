@@ -1,0 +1,20 @@
+id: perda-kota-tomohon_1_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-tomohon_1_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/287247/Perda%20No.%201%20Tahun%202022.pdf
+sha256: 2d8382b1d42ad85e28b5edcd626518e028f3e42c5d31d33b46c013b132f3d3c5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 136
+quality:
+  words: 24643
+  known: 0.96
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

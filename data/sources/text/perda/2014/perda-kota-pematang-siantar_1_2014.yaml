@@ -1,0 +1,20 @@
+id: perda-kota-pematang-siantar_1_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-pematang-siantar_1_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/19617/Perda%201_2014_Daerah%20Pembangunan%20dan%20Aneka-Usaha.pdf
+sha256: 27f58c32bfcb5c7e00280f3b764efdde36e77c270a21c8144a1a28d638e6e061
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 30
+quality:
+  words: 5854
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

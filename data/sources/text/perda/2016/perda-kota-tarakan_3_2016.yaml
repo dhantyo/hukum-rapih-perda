@@ -1,0 +1,26 @@
+id: perda-kota-tarakan_3_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-tarakan_3_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/43935/KOTA_TARAKAN_3_2016_TTG%20LAIN-%20LAIN%20PENDAPATAN%20ASLI%20DAERAH%20YANG%20SAH.pdf
+sha256: 3603896d4b4c58ba639fa1a217f7ad4e212c3328d1804ffea835562f829e5474
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1336
+  known: 0.963
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

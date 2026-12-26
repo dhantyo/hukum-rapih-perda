@@ -1,0 +1,20 @@
+id: perda-kab-purbalingga_1_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-purbalingga_1_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/218448/Perda-Nomor-01-Tahun-2012_tentang_Retribusi_Terminal.pdf
+sha256: 64a97555dfd57656e4afadc9c518e9e540224ed5bfc60a144c4b1fabfad0d7ec
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+quality:
+  words: 3940
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
