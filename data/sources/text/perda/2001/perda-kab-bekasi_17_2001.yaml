@@ -1,0 +1,20 @@
+id: perda-kab-bekasi_17_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-bekasi_17_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/344471/Perda%20Nomor%2017%20Tahun%202001%20ttg%20PENGELOLAAN%20BARANG%20DAERAH.pdf
+sha256: 5af8da9345e655a736de05d8d34c12a0b665ca15d00eed0462eb8dea82053ea7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 18
+quality:
+  words: 3038
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

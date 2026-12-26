@@ -1,0 +1,26 @@
+id: perda-kab-ciamis_23_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-ciamis_23_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/325748/PERDA%2023%20TAHUN%202013%20PENATAAN%20DAN%20PENGENDALIAN%20MENARA%20TELEKOMUNIKASI.pdf
+sha256: b0403e7e8bfb0dfdeb3ec4317d2d2c6d459a4a0e596ce51e4a9806a5e49be496
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 47
+quality:
+  words: 5216
+  known: 0.733
+  low_pages: [24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages:
+    nl: [37, 38, 39, 40, 41, 42, 43, 44, 45, 46]
+verdict: poor
+problems: [73% of the words are known, 'page 24: under 70% of its words known', 'page 25: under 70% of
+    its words known', 'page 26: under 70% of its words known', 'page 27: under 70% of its words known',
+  'page 28: under 70% of its words known', 'page 29: under 70% of its words known', 'page 30: under 70%
+    of its words known', 'page 31: under 70% of its words known', 'page 32: under 70% of its words known',
+  'page 33: under 70% of its words known', 'page 34: under 70% of its words known', 'page 35: under 70%
+    of its words known']
