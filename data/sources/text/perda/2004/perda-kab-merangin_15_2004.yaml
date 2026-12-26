@@ -1,0 +1,26 @@
+id: perda-kab-merangin_15_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kab-merangin_15_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/253422/400.%20Perda_Merangin_No_15_2004.pdf
+sha256: d80a9c5b57c7a21ee4c8f04e6c9ec5da87a81503856e0bce23b38e49a0b644fc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2652
+  known: 0.964
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

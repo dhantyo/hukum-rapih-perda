@@ -1,0 +1,20 @@
+id: perda-kab-blora_1_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-blora_1_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/46474/PERDA-1-17-KETERTIBAN%20UMUM1.pdf
+sha256: 72ec9c72f12d9dfeb16b69e345db37bf0712e9a849d9c170f7dbf80b564a374d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 27
+quality:
+  words: 5099
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

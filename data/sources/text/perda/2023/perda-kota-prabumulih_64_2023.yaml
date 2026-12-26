@@ -1,0 +1,26 @@
+id: perda-kota-prabumulih_64_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-prabumulih_64_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/335783/Perwako%20Nomor%2064%20Tahun%202023%20ttg%20Penyelenggaraan%20Program%20Jaminan%20Sosial%20Ketenagakerjaan.pdf
+sha256: 21d2eb45b9e0d8c4e41f50a2fdfb00047c35d5b8eecf032d3af37ae35f0e517d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 24
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3972
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

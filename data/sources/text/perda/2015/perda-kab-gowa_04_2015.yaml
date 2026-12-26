@@ -1,0 +1,26 @@
+id: perda-kab-gowa_04_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-gowa_04_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/26071/04.-PERDA-NOMOR-4-TAHUN-2015-TTG-PERUBAHAN-APBD-KABUPATEN-GOWA-TA-2015.pdf
+sha256: 6104126c1ba03fc36389e70962e8f6fc6f2f7f68bc2597a32d3f8b68ad0adee9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2286
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

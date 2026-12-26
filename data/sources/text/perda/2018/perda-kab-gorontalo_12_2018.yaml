@@ -1,0 +1,26 @@
+id: perda-kab-gorontalo_12_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-gorontalo_12_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/97364/PERDA%20Gorontalo%20No%2012%20th%202018%20ttg%20Pajak%20Air%20Tanah.pdf
+sha256: 593055ddd9709267957cbdba8ce15b2b692719fa0883ddf568694f3553105c37
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2935
+  known: 0.99
+  low_pages: []
+  doubtful_pages: [15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

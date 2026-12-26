@@ -1,0 +1,12 @@
+id: perda-kota-lhokseumawe_5_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kota-lhokseumawe_5_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/420841/No.05%20Qanun%20Wali%20Kota%20Lhoksemawe%20Tahun%202025.pdf
+sha256: f19962fd5c81b0f4eba65bbd5b0970f4562b1dff55154af7f395a68f90ad2f54
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 0
+verdict: failed
+problems: ['TimeoutError: not read in 30 min']

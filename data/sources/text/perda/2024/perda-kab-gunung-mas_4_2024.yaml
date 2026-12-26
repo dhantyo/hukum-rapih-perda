@@ -1,0 +1,27 @@
+id: perda-kab-gunung-mas_4_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-gunung-mas_4_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/371769/Perda%20Gunmas%20No.%204%20Tahun%202024.pdf
+sha256: 774187a1155237a81da03bcb12eaa2a1ca909ef916edc77af343d7695b4e5e0b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 879
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 23, 455, 710, 715, 722, 731, 866, 870, 871,
+    872, 873, 874, 875, 876, 877, 878, 879]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 204224
+  known: 0.993
+  low_pages: [23]
+  doubtful_pages: [16, 23, 710]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 23: under 70% of its words known']
