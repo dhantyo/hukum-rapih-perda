@@ -1,0 +1,28 @@
+id: perda-kab-hulu-sungai-selatan_6_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-hulu-sungai-selatan_6_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12932/Perda%20No.%206%20Tahun%202013%20PENGELOLAAN%20SAMPAH.pdf
+sha256: 9113600814b0f1cd23e0fc5e7f7ba822f85968b95a378f42338441f292d0eacc
+bpk_sha256: 9314cab6a4a75c3428d6cd09a73cbd9c93ec95a579ade36b4b70627f04ee2f84
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4829
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

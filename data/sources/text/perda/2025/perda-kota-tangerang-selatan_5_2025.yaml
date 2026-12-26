@@ -1,0 +1,33 @@
+id: perda-kota-tangerang-selatan_5_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kota-tangerang-selatan_5_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/415154/2025perda3674005%20(1).pdf
+sha256: f3e08879e2aae801f00fcc239eeae1ea2e257b7867f1bb3d8500d52af529da6b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 1545
+ocr:
+  engine: indra
+  version: 1
+  pages: [18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 379926
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [21, 24, 37, 778, 1244, 1250, 1258, 1268, 1489, 1531, 1533, 1535, 1537, 1539, 1541, 1543,
+    1545]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 21: a picture and no text', 'page 24: a picture and no text', 'page 37: a picture and
+    no text', 'page 778: a picture and no text', 'page 1244: a picture and no text', 'page 1250: a picture
+    and no text', 'page 1258: a picture and no text', 'page 1268: a picture and no text', 'page 1489:
+    a picture and no text', 'page 1531: a picture and no text', 'page 1533: a picture and no text', 'page
+    1535: a picture and no text', 'page 1537: a picture and no text', 'page 1539: a picture and no text',
+  'page 1541: a picture and no text', 'page 1543: a picture and no text', 'page 1545: a picture and no
+    text']
