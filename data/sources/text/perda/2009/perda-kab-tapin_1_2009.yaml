@@ -1,0 +1,20 @@
+id: perda-kab-tapin_1_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-tapin_1_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/13436/PERDA%2001%20THN%202009.pdf
+sha256: 17c0138e71a62968c49b8db089287373bd8d8d061684842b560ee92eb861d8e9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 2448
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

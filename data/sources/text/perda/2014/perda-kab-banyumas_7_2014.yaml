@@ -1,0 +1,26 @@
+id: perda-kab-banyumas_7_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-banyumas_7_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/216578/jdih_17091503124955fa7601e4971.pdf
+sha256: b6777aec2bceee0b93125b683e247e3d958e5a6511fcdf4caedfe0a1045f4b56
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1682
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
