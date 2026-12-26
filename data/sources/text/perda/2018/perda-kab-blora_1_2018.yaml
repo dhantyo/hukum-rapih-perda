@@ -1,0 +1,20 @@
+id: perda-kab-blora_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-blora_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/82823/PERDA%201-2018-PEDOMAN-PERDA.pdf
+sha256: 84dc2f96179158924be508a4acb7af5e3422b7c4796d53df890467f4a08afb9d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 34
+quality:
+  words: 5514
+  known: 0.97
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

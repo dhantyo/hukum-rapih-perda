@@ -1,0 +1,26 @@
+id: perda-kab-kediri_1_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-kediri_1_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/29462/PERDA%20No%201%20TAHUN%202017.pdf
+sha256: 4bdd7ebf4bbd7e4a19f21313cb08a29786cee5adf1da76207ac939aa4e4b5eba
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 25
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4781
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

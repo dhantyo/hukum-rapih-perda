@@ -1,0 +1,31 @@
+id: perda-kota-mojokerto_2_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kota-mojokerto_2_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/362159/PERDA-2024-2-Pertanggungjawaban%20APBD%20Tahun%202023.pdf
+sha256: 9a1b846b8f0aeec5ca478a67ac56567a2f2c5295e603a1883e0e39b124bfc2a6
+bpk_sha256: 9e076e821d03e540a310594a621a3515654bcbf8586bf1aaefd3871898383a7f
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 618
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 13, 35, 37, 53, 55, 65, 69, 73, 77, 81, 85, 88, 94, 96, 101,
+    107, 109, 112, 116, 117, 122, 126, 130, 135, 139, 142, 147, 152, 153, 154, 156, 160, 162, 163, 164,
+    167, 169, 175, 177, 185, 190, 195, 200, 204, 205, 207, 211, 227, 242, 258, 263, 323, 324, 326, 327,
+    331, 334, 335, 601, 603, 604, 605, 606, 609, 610, 611, 612, 613, 614, 615, 616, 617, 618]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 118161
+  known: 0.985
+  low_pages: []
+  doubtful_pages: [10, 335, 603]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

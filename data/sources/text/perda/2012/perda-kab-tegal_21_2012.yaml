@@ -1,0 +1,22 @@
+id: perda-kab-tegal_21_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-tegal_21_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/373405/Peraturan%20Daerah%20Kab%20Tegal%20Nomor%2021%20Tahun%202012_ocr.pdf
+sha256: 7519b098a777feab196eb8679c070ff2b559e70a608bcaec8a12dc997687cc4e
+bpk_sha256: 5a7c10849ad0bf23e4d3b179ca9993d89876a875218ca670a977ef9f69500c39
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+quality:
+  words: 1146
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

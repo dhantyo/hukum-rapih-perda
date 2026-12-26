@@ -1,0 +1,26 @@
+id: perda-kab-bangkalan_13_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-bangkalan_13_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/407600/Perda%20No%2013%20Tahun%202025.pdf
+sha256: 1a338ad46be48f9533dab6f339c1b4d4daa5755ca87edc0ac4523e3659b73f4e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3256
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

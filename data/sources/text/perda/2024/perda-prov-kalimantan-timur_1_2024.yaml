@@ -1,0 +1,24 @@
+id: perda-prov-kalimantan-timur_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-prov-kalimantan-timur_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/347993/Perda%20Kaltim%2001-2024%20ttg%20Pajak%20Daerah%20dan%20Retribusi%20Daerah.pdf
+sha256: 3b2f056789baf3a7e39efc89426156c615aa1417d64001c420c8135b923eb95b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 564
+quality:
+  words: 77068
+  known: 0.937
+  low_pages: [167, 168, 171, 173, 174, 177, 180, 224, 226, 227]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 167: under 70% of its words known', 'page 168: under 70% of its words known', 'page 171:
+    under 70% of its words known', 'page 173: under 70% of its words known', 'page 174: under 70% of its
+    words known', 'page 177: under 70% of its words known', 'page 180: under 70% of its words known',
+  'page 224: under 70% of its words known', 'page 226: under 70% of its words known', 'page 227: under
+    70% of its words known']
