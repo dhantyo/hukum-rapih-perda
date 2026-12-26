@@ -1,0 +1,20 @@
+id: perda-kab-tangerang_1_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-tangerang_1_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/61040/Perda%201%20%20Tahun%202017%20ttg%20Biaya%20Cetak%20Kartu%20Tanda%20Penduduk.pdf
+sha256: b02ff47c3d25f4a36e4cdf3e1c1a38e2b20789e37281a3e221c3c5195bbbf0f3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+quality:
+  words: 480
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
