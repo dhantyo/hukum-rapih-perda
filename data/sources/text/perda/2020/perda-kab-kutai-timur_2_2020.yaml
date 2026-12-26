@@ -1,0 +1,26 @@
+id: perda-kab-kutai-timur_2_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-kutai-timur_2_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/239210/PERDA%202-2020%20ttg%20Pertanggungjawaban%20Pelaksanaan%20APBD%20TA%202019.pdf
+sha256: 66c844f67585f8ccd37117f8c71124d036f62e501fd45a1b7059a85907f860ac
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 984
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
