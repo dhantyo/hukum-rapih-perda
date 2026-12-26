@@ -1,0 +1,20 @@
+id: perda-kota-pasuruan_5_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-pasuruan_5_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/369055/2023perda3534005.pdf
+sha256: 2cfde444e1a8fac4ab8df5b4368afeee6774b6a41f1c169aca262805197cf75a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+quality:
+  words: 2874
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
