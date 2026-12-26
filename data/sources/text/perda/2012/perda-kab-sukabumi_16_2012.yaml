@@ -1,0 +1,20 @@
+id: perda-kab-sukabumi_16_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-sukabumi_16_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/61465/KAB_SUKABUMI_16_2012.pdf
+sha256: 8b17c10fbf55a1d30a7a8b8d4e75f2b375c3991ac07203f56f3f84952d49a96e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+quality:
+  words: 2678
+  known: 0.89
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [89% of the words are known]
