@@ -1,0 +1,29 @@
+id: perda-kab-barito-kuala_1_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-barito-kuala_1_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/418301/perda%201%20th%202026.pdf
+sha256: a8159ebaf94c73509394bc1f9cf8a3b5d226ae68074bdbf68afda3d4661ec32e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 193
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 146, 153, 154, 155, 156, 157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169,
+    170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189,
+    190, 191, 192, 193]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 48987
+  known: 0.945
+  low_pages: [25, 40]
+  doubtful_pages: [153, 154, 156, 157, 159, 160, 161, 162, 163, 164, 165, 167, 168, 170, 171, 174, 175,
+    176, 177, 178, 179, 180, 181, 182, 184, 185, 186, 191, 192, 193]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 25: under 70% of its words known', 'page 40: under 70% of its words known']

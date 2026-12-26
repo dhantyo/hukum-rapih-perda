@@ -1,0 +1,20 @@
+id: perda-kota-denpasar_2_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-denpasar_2_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/139526/Perda%202%202020%20denpasar%20pengangkatan%20pemberhentian%20kaling.pdf
+sha256: 0a53921610e63817a6bd94969f0eab28a198c59e201883f10fe15c7c1f86be7f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 2181
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

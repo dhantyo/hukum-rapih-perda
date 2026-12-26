@@ -1,0 +1,26 @@
+id: perda-kab-maluku-tenggara-barat_1_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-maluku-tenggara-barat_1_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/426329/Perda%202026%20%20No.%201.pdf
+sha256: e4664438ca97df19e8ec85133b733cc2d56e11390a771087d7d065ecaf85f66f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1177
+  known: 0.97
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
