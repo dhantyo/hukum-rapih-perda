@@ -1,0 +1,26 @@
+id: perda-kab-maluku-tenggara_8_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-maluku-tenggara_8_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/207558/PERDA%20MALRA%20NOMOR%208%20TAHUN%202021.pdf
+sha256: f7a83a782b0bff568d57351f9eeaabd8f90c526024c3e39ed7a420a9aa687c17
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 546
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 81446
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

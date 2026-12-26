@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_15_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-temanggung_15_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/163657/PERDA_NO_15_TAHUN_2020_TENTANG_PERUBAHAN_ATAS_PERATURAN_DAERAH_KABTMG_NO_2_TH_2012_TTG_RETRIBUSI_PELAYANAN_PERSAMPAHAN_KEBERSIHAN.pdf
+sha256: 259fd4c082dbd408e79332d8043b050527f0ed99fa0174aef981e9d83e184bbe
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1361
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-tomohon_2_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-tomohon_2_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/284742/Perda%20No.%202%20Tahun%202012.pdf
+sha256: 62016b61537a1775833b62b9da6a810fb8cde4426f0b9fc92a038b999acf0918
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+quality:
+  words: 934
+  known: 0.97
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

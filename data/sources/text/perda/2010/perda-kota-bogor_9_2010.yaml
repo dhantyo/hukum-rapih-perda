@@ -1,0 +1,20 @@
+id: perda-kota-bogor_9_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-bogor_9_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/201259/PERATURAN%20DAERAH%20NO%209%20TAHUN%202010.pdf
+sha256: 233063a5738ecbb5874d37b2bafc227fd43e37ba4b10a8e3c008a725002d87dd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+quality:
+  words: 2223
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
