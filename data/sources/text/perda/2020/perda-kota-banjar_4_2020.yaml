@@ -1,0 +1,20 @@
+id: perda-kota-banjar_4_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-banjar_4_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/160800/PERDA%20NOMOR%204%20TAHUN%202020%20TTG%20PERTANGGUNGJAWABAN%20APBD%202019.pdf
+sha256: eecae7208fe7bb083eef1ffbe840d5b0cd83c10008521ee26b3e1c446e551f5d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 2127
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
