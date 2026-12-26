@@ -1,0 +1,30 @@
+id: perda-kab-kapuas-hulu_7_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-kapuas-hulu_7_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/419026/Kabupaten%20Kapuas%20Hulu_NO%207%20TH%202025.pdf
+sha256: 58e8fba9239a3d7a57832f8f9691ff08cb8b7f2d9002d12efcc1afbbc01341b1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 2093
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 1784, 1786, 1787, 1788, 1789, 1790, 1791, 1792, 1793, 1794,
+    1795]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 332236
+  known: 0.988
+  low_pages: [1786, 1787, 1791, 1792, 2001, 2002, 2005, 2006]
+  doubtful_pages: [1786, 1787, 1788, 1789, 1790, 1791, 1792, 1793, 1794, 1795]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1786: under 70% of its words known', 'page 1787: under 70% of its words known', 'page
+    1791: under 70% of its words known', 'page 1792: under 70% of its words known', 'page 2001: under
+    70% of its words known', 'page 2002: under 70% of its words known', 'page 2005: under 70% of its words
+    known', 'page 2006: under 70% of its words known']
