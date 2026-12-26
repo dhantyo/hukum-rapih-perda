@@ -1,0 +1,20 @@
+id: perda-kota-bogor_5_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-bogor_5_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/33095/PERDA%20NO%205%20TH%202016TTG%20PERTANGGUNGJAWABAN%20PELAKSANAAN%20APBD%20TA%202015.pdf
+sha256: 5975785d6ed9bafc1602d7144a3190d6c987878db40b4ca694b5fb59c8a11f4b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 22
+quality:
+  words: 2642
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

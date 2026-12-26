@@ -1,0 +1,20 @@
+id: perda-kab-blitar_2_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-blitar_2_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/158579/PERDA_NO_2_TAHUN_2011.pdf
+sha256: ab2d7afdddde93246e4b0664baa18d2e09f58b616cec7bde53fd4d60f98d9e73
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 77
+quality:
+  words: 12911
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

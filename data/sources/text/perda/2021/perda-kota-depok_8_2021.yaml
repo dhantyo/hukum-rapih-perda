@@ -1,0 +1,20 @@
+id: perda-kota-depok_8_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-depok_8_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/191498/8.%20PENYEDIAAN%20DAN%20PENYALURAN%20CADANGAN%20PANGAN%20POKOK%20DAERAH.pdf
+sha256: 92e46eede15068b1b8a2d03904db7c6563801392d2e60fab16844f1b67e03623
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 2257
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

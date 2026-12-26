@@ -1,0 +1,26 @@
+id: perda-prov-jawa-tengah_4_1987
+jenis: perda
+tahun: '1987'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1987/perda-prov-jawa-tengah_4_1987.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/359953/Perda%20Prov%20Jateng%20Tahun%201987%20No%204_ocr.pdf
+sha256: 7d9151a142af1e534a31f216be49d6eac95581b2d7141d228be6c9f4d117d57c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 751
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

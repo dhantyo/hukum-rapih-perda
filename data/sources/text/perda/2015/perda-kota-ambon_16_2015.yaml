@@ -1,0 +1,20 @@
+id: perda-kota-ambon_16_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-ambon_16_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/329/PERDA%20NO%2016%20THN%202015_DANA%20BERGULIR%20DAN%20INVESTASI%20PEMERINTAH.pdf
+sha256: e46c42b0e620a11e03f3c58fb986773fd4a18620177d357f15ca8a99d8ceacb3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 28
+quality:
+  words: 4247
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,36 @@
+id: perda-kab-situbondo_3_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-situbondo_3_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/380253/Perda%20Nomor%203%20Tahun%202025.pdf
+sha256: 573964a6e25043815e4f8d092b6bf486bcae80c39befd7512f85f5e44433c727
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 231
+ocr:
+  engine: indra
+  version: 1
+  pages: [171, 172, 173, 174, 183, 184, 185, 186, 197, 198, 225, 226, 227, 228, 229, 230]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 54151
+  known: 0.903
+  low_pages: [21, 175, 176, 177, 178, 179, 180, 181, 182, 187, 188, 189, 190, 191, 192, 193, 194, 195,
+    196, 200, 201, 202, 212]
+  doubtful_pages: [171, 184, 225, 226, 230]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 21: under 70% of its words known', 'page 175: under 70% of its words known', 'page 176:
+    under 70% of its words known', 'page 177: under 70% of its words known', 'page 178: under 70% of its
+    words known', 'page 179: under 70% of its words known', 'page 180: under 70% of its words known',
+  'page 181: under 70% of its words known', 'page 182: under 70% of its words known', 'page 187: under
+    70% of its words known', 'page 188: under 70% of its words known', 'page 189: under 70% of its words
+    known', 'page 190: under 70% of its words known', 'page 191: under 70% of its words known', 'page
+    192: under 70% of its words known', 'page 193: under 70% of its words known', 'page 194: under 70%
+    of its words known', 'page 195: under 70% of its words known', 'page 196: under 70% of its words known',
+  'page 200: under 70% of its words known', 'page 201: under 70% of its words known', 'page 202: under
+    70% of its words known', 'page 212: under 70% of its words known']
