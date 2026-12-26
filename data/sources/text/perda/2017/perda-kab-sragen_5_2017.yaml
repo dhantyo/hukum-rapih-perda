@@ -1,0 +1,20 @@
+id: perda-kab-sragen_5_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-sragen_5_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/84213/5.PerdaPPLH%202017%20OKE.pdf
+sha256: 2339a02adff6b4b59dcc880da0c566be11232c2958da90c9858eb68c1f2aad1e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 52
+quality:
+  words: 10706
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

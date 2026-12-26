@@ -1,0 +1,26 @@
+id: perda-kab-berau_6_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-berau_6_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/163089/Perda%20Berau%206-2019%20Pencabutan%20Perda%20Kabupaten%20Berau.pdf
+sha256: c5e7030c293a0e2e1861b96e0b221fc1e585e76452daf3f80761dad6f68b22d3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 2
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 403
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

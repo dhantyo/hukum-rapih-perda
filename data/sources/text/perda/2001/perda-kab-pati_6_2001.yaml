@@ -1,0 +1,26 @@
+id: perda-kab-pati_6_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-pati_6_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/278459/PERDA%20NO%206%20TH%202001%20TATA%20CARA%20PENCALONAN,_PEMILIHAN,_PENGANGKATAN_DAN_PEMBERHENTIAN_PERANGKAT_DESA1.pdf
+sha256: 54e5ba2211a2bc0c84b3405a7f34e06c28373d0445563e6d0d2865f1c29b73b3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 25
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2940
+  known: 0.976
+  low_pages: []
+  doubtful_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-nias-utara_16_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-nias-utara_16_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/243305/Perda%2016_2012_Pokok%20pokok%20Pengelolaan%20Keuangan%20Daerah_ok.pdf
+sha256: c61e83c940cec25367b845b9ee806748c9b674ef3b75854e13b417bd75a8edbf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 118
+quality:
+  words: 20500
+  known: 0.839
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [84% of the words are known]

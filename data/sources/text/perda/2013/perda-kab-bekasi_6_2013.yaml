@@ -1,0 +1,20 @@
+id: perda-kab-bekasi_6_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-bekasi_6_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/341226/LD%20perda%20no%206%20-%20PDAM.pdf
+sha256: 9c47bc3a34da39e165d6117b5253e0c2f547889b0dd3fab6565919c6d622fd35
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+quality:
+  words: 1628
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kota-cimahi_2_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-cimahi_2_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/249038/PERDA%20NOMOR%202%20TAHUN%202022.PDF
+sha256: d38f39d84b047cf7984c5dec6c7b639318c05c88de740f12218a48c67f42c227
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 957
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
