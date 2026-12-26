@@ -1,0 +1,29 @@
+id: perda-kota-mataram_5_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-mataram_5_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/119750/PERDA%20KOTA%20MATARAM%20NOMOR%205%20TAHUN%202019%20tentang%20Perubahan%20atas%20PERDA%20NO%2012%20Tahun%202011%20tentang%20RTRW%20Kota%20Mataram%20Tahun%202011-2031_sign.pdf
+sha256: 616f32bfd0b1bc413e577b0fef6cacf8f159386a599aa31a0eb2dbe75c9866ac
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 221
+ocr:
+  engine: indra
+  version: 1
+  pages: [137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155,
+    156, 157, 158, 159, 160]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 45978
+  known: 0.933
+  low_pages: [162, 163, 174, 187, 210]
+  doubtful_pages: [138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 150, 151, 152, 153]
+  blank_pages: []
+  maps: [137, 157]
+  languages: {}
+verdict: poor
+problems: ['page 162: under 70% of its words known', 'page 163: under 70% of its words known', 'page 174:
+    under 70% of its words known', 'page 187: under 70% of its words known', 'page 210: under 70% of its
+    words known']

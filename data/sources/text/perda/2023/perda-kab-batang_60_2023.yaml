@@ -1,0 +1,26 @@
+id: perda-kab-batang_60_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-batang_60_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/379281/Perbup%20Batang%20Tahun%202023%20No%2060_OCR.pdf
+sha256: 32abc4c37bdc9a5c2ac8f38f5ff6060481b8fce62f835d5ea4a3b692ab5d90f4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 229
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 228, 229]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 56662
+  known: 0.958
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [229]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 229: a picture and no text']
