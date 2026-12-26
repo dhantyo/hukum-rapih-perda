@@ -1,0 +1,20 @@
+id: perda-prov-maluku_3_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-prov-maluku_3_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/57125/PERDA%20NO.%2003%20TAHUN%202016.pdf
+sha256: befce9dae44ea42f6ec45ebe1d7e497046e652d1e84abed1ac45a055de988e56
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+quality:
+  words: 3875
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

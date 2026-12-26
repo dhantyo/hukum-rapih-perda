@@ -1,0 +1,20 @@
+id: perda-kab-kutai-kertanegara_16_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-kutai-kertanegara_16_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/390713/Perda%20Kukar%2016-2024%20ttg%20.pdf
+sha256: 61d13efc04e68c2f375f4aab68fd444a0c1887c603b9446211550812f366ed46
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 472
+quality:
+  words: 77540
+  known: 0.963
+  low_pages: [42, 43]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 42: under 70% of its words known', 'page 43: under 70% of its words known']
