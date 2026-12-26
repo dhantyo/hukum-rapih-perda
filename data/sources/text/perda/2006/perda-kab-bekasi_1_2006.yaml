@@ -1,0 +1,20 @@
+id: perda-kab-bekasi_1_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kab-bekasi_1_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/341702/Perda%20Nomor%2001%20Tahun%202006%20ttg%20Anggaran%20dan%20Pendapatan%20Daerah%20Kabupaten%20Bekasi%20Tahun%20Anggaran%202006.pdf
+sha256: 31784301c641b2b5b72b8456d17017ce90da0fa216a99d76a33a70bf7fa042f1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+quality:
+  words: 866
+  known: 0.976
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

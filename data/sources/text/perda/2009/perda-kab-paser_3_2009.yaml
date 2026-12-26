@@ -1,0 +1,20 @@
+id: perda-kab-paser_3_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-paser_3_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/90597/Perda_No_03_Th2009.pdf
+sha256: 2c02a4ed7a9b9bf70c939e1be69f3b3d0aaa512fd27d16e2fc985e17032b625b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 2323
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

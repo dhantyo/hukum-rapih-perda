@@ -1,0 +1,26 @@
+id: perda-kota-mataram_4_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kota-mataram_4_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/375780/PERDA%20NOMOR%204%20TAHUN%202024%20tentang%20Perlindungan%20Tenaga%20Kerja%20Lokal.pdf
+sha256: 2aa1423a794ab0f2790e2dad512c56ca9b7d1e67e5b12d0cc2637bfa7bb41de4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4347
+  known: 0.994
+  low_pages: []
+  doubtful_pages: [17]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

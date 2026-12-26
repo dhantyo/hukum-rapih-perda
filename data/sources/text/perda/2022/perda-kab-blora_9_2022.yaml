@@ -1,0 +1,21 @@
+id: perda-kab-blora_9_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-blora_9_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/296193/PERDA-9-2022.pdf
+sha256: 5694edb60f8f7155edf999b02f2d25bcecd6be89dc2a2f8b3be2c25381b85322
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 89
+quality:
+  words: 12541
+  known: 0.951
+  low_pages: [35, 39, 46]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 35: under 70% of its words known', 'page 39: under 70% of its words known', 'page 46:
+    under 70% of its words known']
