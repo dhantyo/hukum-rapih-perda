@@ -1,0 +1,20 @@
+id: perda-kab-sragen_1_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-sragen_1_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/343992/Perda%20Kab%20Sragen%20Tahun%202014%20No%201_ocr.pdf
+sha256: 8e591566f864289332f9df7a9c388ec64f43f53a94f38e779935e9bdf13d1129
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 24
+quality:
+  words: 4964
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

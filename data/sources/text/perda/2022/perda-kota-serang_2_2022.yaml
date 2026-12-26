@@ -1,0 +1,26 @@
+id: perda-kota-serang_2_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-serang_2_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/207203/perda_no_2_tahun_2022_ttg_perlindungan_lahan_pertanian_pangan_berkelanjutan_(1).pdf
+sha256: 445cac60d410d1d75a901c14eef380c2a49fd116525dd06d49c34acd90a2d97d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 40
+ocr:
+  engine: indra
+  version: 1
+  pages: [26]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6364
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

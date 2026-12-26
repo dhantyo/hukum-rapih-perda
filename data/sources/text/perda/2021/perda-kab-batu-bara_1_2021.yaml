@@ -1,0 +1,20 @@
+id: perda-kab-batu-bara_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-batu-bara_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/159385/PERDA_NO_1_THN_2021_TTG_POKOK-POKOK_PENGELOLAAN_KEUANGAN_DAERAH.pdf
+sha256: 28ff0eb09aa78b41d1db28e766f290ba0a1221e0173c59d95995d6ad2109bad2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 96
+quality:
+  words: 19394
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

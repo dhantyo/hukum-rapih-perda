@@ -1,0 +1,22 @@
+id: perda-kab-kerinci_7_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-kerinci_7_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/38752/LD_NO_7_2012_9.1.Pembentukan_Desa_di_Kecamatan_Siulak.pdf
+sha256: cb936599fde798620ee9ea6a354bf3b02fb29a9c9d8ea609b016d817dda3d1a6
+bpk_sha256: 9c763fb73d6281e6d3b96656173073a4b1eb5f4c0cb65b16be49a970b6220c08
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 1590
+  known: 0.96
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

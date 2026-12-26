@@ -1,0 +1,29 @@
+id: perda-kab-tegal_4_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-tegal_4_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/392673/Perda%20Tegal%204_2025.pdf
+sha256: 161f98e91aa7965dd72046434f5199892c79ab1ff962180dee06a9f0f0c572f1
+bpk_sha256: 1c13cb87bd8829c907e7b54fa2c55a94b28d1e19908cffc9787f94dbaa8a3db8
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 553
+ocr:
+  engine: indra
+  version: 1
+  pages: [7, 10, 11, 37, 57, 304, 366, 367, 368, 369, 370, 371, 372, 373, 374, 375, 539, 540, 541, 542,
+    543, 544, 545, 546, 547, 548, 549, 550, 551, 552, 553]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 113446
+  known: 0.986
+  low_pages: []
+  doubtful_pages: [366]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

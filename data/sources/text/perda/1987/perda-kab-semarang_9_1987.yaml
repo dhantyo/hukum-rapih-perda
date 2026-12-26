@@ -1,0 +1,27 @@
+id: perda-kab-semarang_9_1987
+jenis: perda
+tahun: '1987'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1987/perda-kab-semarang_9_1987.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/363294/Perda%20Kab.%20Semarang%201987%20No%209_ocr.pdf
+sha256: a9fa80c865c166de55a79c4c8675a017fb35cbc4e770b5b13ede5f37cf22f5bf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2754
+  known: 0.748
+  low_pages: [9, 11, 14, 16]
+  doubtful_pages: [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [75% of the words are known, 'page 9: under 70% of its words known', 'page 11: under 70% of
+    its words known', 'page 14: under 70% of its words known', 'page 16: under 70% of its words known']
