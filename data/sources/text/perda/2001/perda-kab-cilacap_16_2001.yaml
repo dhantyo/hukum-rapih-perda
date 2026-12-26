@@ -1,0 +1,26 @@
+id: perda-kab-cilacap_16_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-cilacap_16_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/404211/Perda%20Cilacap%20Tahun%202001%20Nomor%2016_ocr.pdf
+sha256: 504042c3516d7fb5e03fe0f493954b8d25108f1eecea9b2f89441545b2c47017
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1766
+  known: 0.949
+  low_pages: []
+  doubtful_pages: [5, 8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

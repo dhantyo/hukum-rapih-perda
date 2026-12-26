@@ -1,0 +1,26 @@
+id: perda-kab-tapanuli-tengah_8_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-tapanuli-tengah_8_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/242769/PERDA%20KABUPATEN%20TAPANULIM%20TENGAH%20No.8%20TAHUN%202012_compare.pdf
+sha256: 152fd3d4ef5cd07e05b0c591955d47d532b8391a71b03d0d03e17106b1c75fe7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 987
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
