@@ -1,0 +1,20 @@
+id: perda-kab-sijunjung_6_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-sijunjung_6_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/115983/Perda%20Nomor%206%20Tahun%202019%20tentang%20Perubahan%20Kedua%20Perda%20Nomor%202%20Tahun%202012%20tentang%20Retribusi%20Jasa%20Usaha%20dto.pdf
+sha256: 28be6003ebf60b6ce28924d5922708c7ffdd53e91f4df87c3446dca311ee49a3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 27
+quality:
+  words: 4744
+  known: 0.963
+  low_pages: [17]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 17: under 70% of its words known']
