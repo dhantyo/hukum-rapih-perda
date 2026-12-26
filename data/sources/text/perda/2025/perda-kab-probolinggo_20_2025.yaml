@@ -9,17 +9,38 @@ judge_version: 4
 read_on: '2026-12-25'
 pages: 1685
 quality:
-  words: 339130
-  known: 0.978
+  words: 339025
+  known: 0.979
   low_pages: [1490, 1491, 1537, 1549, 1551, 1552, 1561, 1565, 1567, 1570, 1571, 1572, 1573, 1591, 1612,
     1613, 1614, 1615, 1616, 1617, 1618, 1619, 1620, 1621, 1622, 1623, 1626, 1627, 1628, 1629, 1630, 1631,
     1632, 1633, 1634, 1635, 1636, 1637, 1638, 1639, 1640, 1641, 1642, 1643, 1644, 1645, 1646, 1647, 1652,
-    1653, 1654, 1655, 1656, 1657, 1658, 1659, 1660, 1661, 1662, 1663, 1664, 1665, 1666, 1667, 1668, 1669,
-    1670, 1671, 1672, 1673, 1674, 1675, 1676, 1677, 1678, 1679, 1680, 1681]
+    1653, 1654, 1655, 1656, 1657, 1658, 1659, 1675, 1676, 1677, 1678, 1679, 1680, 1681]
   doubtful_pages: []
   blank_pages: []
   maps: []
   languages: {}
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-26'
+  same: []
+  read: [1660, 1661, 1662, 1663, 1664, 1665, 1666, 1667, 1668, 1669, 1670, 1671, 1672, 1673, 1674]
+  unreadable: []
+  edge_rows:
+    1660: [26, 27]
+    1661: [26, 27]
+    1662: [26, 27]
+    1663: [26, 27]
+    1664: [26, 27]
+    1665: [26, 27]
+    1666: [26, 27]
+    1667: [26, 27]
+    1668: [26, 27]
+    1669: [26, 27]
+    1670: [26, 27]
+    1671: [26, 27]
+    1672: [26, 27]
+    1673: [26, 27]
+    1674: [26, 27]
 verdict: poor
 problems: ['page 1490: under 70% of its words known', 'page 1491: under 70% of its words known', 'page
     1537: under 70% of its words known', 'page 1549: under 70% of its words known', 'page 1551: under
@@ -45,13 +66,7 @@ problems: ['page 1490: under 70% of its words known', 'page 1491: under 70% of i
     known', 'page 1653: under 70% of its words known', 'page 1654: under 70% of its words known', 'page
     1655: under 70% of its words known', 'page 1656: under 70% of its words known', 'page 1657: under
     70% of its words known', 'page 1658: under 70% of its words known', 'page 1659: under 70% of its words
-    known', 'page 1660: under 70% of its words known', 'page 1661: under 70% of its words known', 'page
-    1662: under 70% of its words known', 'page 1663: under 70% of its words known', 'page 1664: under
-    70% of its words known', 'page 1665: under 70% of its words known', 'page 1666: under 70% of its words
-    known', 'page 1667: under 70% of its words known', 'page 1668: under 70% of its words known', 'page
-    1669: under 70% of its words known', 'page 1670: under 70% of its words known', 'page 1671: under
-    70% of its words known', 'page 1672: under 70% of its words known', 'page 1673: under 70% of its words
-    known', 'page 1674: under 70% of its words known', 'page 1675: under 70% of its words known', 'page
-    1676: under 70% of its words known', 'page 1677: under 70% of its words known', 'page 1678: under
-    70% of its words known', 'page 1679: under 70% of its words known', 'page 1680: under 70% of its words
-    known', 'page 1681: under 70% of its words known']
+    known', 'page 1675: under 70% of its words known', 'page 1676: under 70% of its words known', 'page
+    1677: under 70% of its words known', 'page 1678: under 70% of its words known', 'page 1679: under
+    70% of its words known', 'page 1680: under 70% of its words known', 'page 1681: under 70% of its words
+    known']

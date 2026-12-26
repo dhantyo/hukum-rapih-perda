@@ -10,13 +10,19 @@ read_on: '2026-12-25'
 pages: 261
 quality:
   words: 43843
-  known: 0.941
-  low_pages: [27, 131, 133, 134, 135, 136, 149]
+  known: 0.95
+  low_pages: []
   doubtful_pages: []
   blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 27: under 70% of its words known', 'page 131: under 70% of its words known', 'page 133:
-    under 70% of its words known', 'page 134: under 70% of its words known', 'page 135: under 70% of its
-    words known', 'page 136: under 70% of its words known', 'page 149: under 70% of its words known']
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-26'
+  same: []
+  read: [27, 131, 133, 134, 135, 136, 149]
+  unreadable: []
+  edge_rows:
+    149: [3]
+verdict: ok
+problems: []

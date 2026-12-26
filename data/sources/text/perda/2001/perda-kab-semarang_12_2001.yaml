@@ -15,7 +15,7 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 2588
+  words: 2611
   known: 0.983
   low_pages: []
   doubtful_pages: []
@@ -24,7 +24,7 @@ quality:
   languages: {}
 checked:
   by: Claude agent, from the picture alone
-  'on': '2026-12-25'
+  'on': '2026-12-26'
   same: []
   read: [12]
   unreadable: []
