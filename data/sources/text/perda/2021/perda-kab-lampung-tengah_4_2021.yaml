@@ -1,0 +1,26 @@
+id: perda-kab-lampung-tengah_4_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-lampung-tengah_4_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/208628/Perda%20No.%204%202021%20RPJMD%20KAB%20LAMPUNG%20TENGAH%202021-2026%20final%20REVISI-min.pdf
+sha256: 3394c73bc0070b12ae9df54185b440972205b96434609b228904bfe12c88dbec
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 634
+ocr:
+  engine: indra
+  version: 1
+  pages: [11, 634]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 102130
+  known: 0.978
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
