@@ -1,0 +1,26 @@
+id: perda-kab-pekalongan_5_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-pekalongan_5_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/13889/Salinan%20Perda%20Kab%20Pekalongan%20Nomor%205%20Tahun%202016.pdf
+sha256: bb5f5cb94063e651135f409b6fb42ae02cd5587fefb08b892a7d59a7aac24b30
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2293
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

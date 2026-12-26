@@ -1,0 +1,22 @@
+id: perda-kota-makassar_15_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kota-makassar_15_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/37861/PERDA-NO-15-THN-2004-TATA-BANGUNAN.pdf
+sha256: cbc2e88a1cc602d1c1d3150ae12b17f0a9a5a85460e0fa0bafc48be9cff9d406
+bpk_sha256: 0893f4b148aa15062a1cfbc8adb5aa0d838f0a8c3e3f44d3b80b3b3c387833ea
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 26
+quality:
+  words: 3283
+  known: 0.961
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

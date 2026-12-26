@@ -1,0 +1,20 @@
+id: perda-kab-banjarnegara_18_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-banjarnegara_18_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/348749/Perda%2018%202019-%20OCR.pdf
+sha256: 28a0966d745c54e188b7f16480358cd8a64a767ce443b6e293bc01fe0255fdcc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+quality:
+  words: 626
+  known: 0.955
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
