@@ -1,0 +1,28 @@
+id: perda-prov-jawa-barat_5_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-jawa-barat_5_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/245273/2018pd00320005.pdf
+sha256: 38bc3ff6ef61783937f787df7c64649916ce702439ef32645c23fbf28f98fd81
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 65
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 12057
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

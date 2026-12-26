@@ -1,0 +1,26 @@
+id: perda-kab-kapuas-hulu_9_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-kapuas-hulu_9_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/363659/2012perda009.pdf
+sha256: 8b00c4c7e72c23a6821fc1c0bb07e9a45670298003939736c41082f16a3fbdb4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2190
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-bone_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-bone_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/230629/PERDA%20NOMOR%201%20TAHUN%202019%20TENTANG%20KAWASAN%20TANPA%20ROKOK.pdf
+sha256: 62870727ec0a6281e2fe0eb5f354a85a7c7d22204289dcc54201ba1ed9219a5e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4746
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

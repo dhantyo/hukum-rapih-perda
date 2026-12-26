@@ -1,0 +1,26 @@
+id: perda-kab-lampung-tengah_4_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-lampung-tengah_4_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/370361/PERDA%20Lampung%20Tengah%20Nomor%204%20Tahun%202024.pdf
+sha256: 06d060360c6660e053b6c4acd3df76868402f82158d98be54df49cd05a6cf54f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1665
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

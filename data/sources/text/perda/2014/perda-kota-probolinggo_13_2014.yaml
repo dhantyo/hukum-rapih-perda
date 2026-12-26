@@ -1,0 +1,20 @@
+id: perda-kota-probolinggo_13_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-probolinggo_13_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/13992/PERDA%202014%20-%2013%20APBD%20TA%202015.pdf
+sha256: ebc47864949809ba3823b96cf1c4cf40f68ede777cc8caf3c4ce2a14a64715fd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+quality:
+  words: 2264
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

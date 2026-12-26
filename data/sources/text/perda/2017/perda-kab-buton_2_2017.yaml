@@ -1,0 +1,26 @@
+id: perda-kab-buton_2_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-buton_2_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/283187/Perda%20Buton%20No.02%20Tahun%202017.pdf
+sha256: 795717f7d95bad85b93e6bdcaa37f8f746ff3171cc2d485e14bf2e214ef4570d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 715
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

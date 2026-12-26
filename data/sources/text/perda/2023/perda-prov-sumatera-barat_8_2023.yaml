@@ -1,0 +1,20 @@
+id: perda-prov-sumatera-barat_8_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-prov-sumatera-barat_8_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/418453/Perda%20Nomor%208%20Tahun%202023.pdf
+sha256: ed9795658d0ccd2c2b31586aca15d18ff9c2cccc8e5b286983a3f6fe730cf337
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 90
+quality:
+  words: 20826
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

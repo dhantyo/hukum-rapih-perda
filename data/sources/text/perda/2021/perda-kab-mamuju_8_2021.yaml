@@ -1,0 +1,26 @@
+id: perda-kab-mamuju_8_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-mamuju_8_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/243764/Perda%20No%208%20Tahun%202021.pdf
+sha256: 20cc7565f78ad82e0d06f855599b0644f68b7a742c23f05f97bf614c6b5cca59
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3463
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
