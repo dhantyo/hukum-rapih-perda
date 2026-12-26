@@ -1,0 +1,20 @@
+id: perda-kab-pati_1_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-pati_1_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/279710/PERDA%20NO%2001%20TH%202009%20ANGGARAN%20PENDAPATAN-DAN-BELANJA-DAERAH-KABUPATEN-PATI-TAHUN-ANGGARAN-2009.pdf
+sha256: 952eb0d2ca448f3586b74dc96a3f3cc8ab35cf25da72afd85cdcc86a3db08fd0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+quality:
+  words: 1579
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
