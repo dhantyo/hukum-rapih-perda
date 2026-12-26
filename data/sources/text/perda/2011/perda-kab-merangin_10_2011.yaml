@@ -1,0 +1,26 @@
+id: perda-kab-merangin_10_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-merangin_10_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/256384/523.%20Perda-Kab.-Merangin-No.10-Th-2011.pdf
+sha256: d8cff27ed78a425f778ff84f306036568047bb544ade9b49ea10749e31b0c9e0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3360
+  known: 0.932
+  low_pages: []
+  doubtful_pages: [4, 8, 10, 11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
