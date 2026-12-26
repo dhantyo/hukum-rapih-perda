@@ -1,0 +1,20 @@
+id: perda-kab-ciamis_16_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-ciamis_16_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/323513/16%20TAHUN%202016%20RIPPDA.pdf
+sha256: e3e82881931aba5cf91431b0ecd1e7e16b734e5f290e58b7d1a7634434b42ed9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 2772
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

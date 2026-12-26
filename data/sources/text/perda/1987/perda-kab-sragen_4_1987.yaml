@@ -1,0 +1,26 @@
+id: perda-kab-sragen_4_1987
+jenis: perda
+tahun: '1987'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1987/perda-kab-sragen_4_1987.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/202398/PERDA%20NO%204%20TH%201987%20TENTANG%20PENETAPAN%20HARI%20JADI%20KAB.%20DAERAH%20TINGKAT%20II%20SRAGEN.pdf
+sha256: 8ee654ee757f82e25bebffc182fbd60a3da9693f866bd539554c6e58f6d8f3bd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 618
+  known: 0.893
+  low_pages: []
+  doubtful_pages: [2]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [89% of the words are known]

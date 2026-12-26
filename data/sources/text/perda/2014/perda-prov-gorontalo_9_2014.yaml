@@ -1,0 +1,26 @@
+id: perda-prov-gorontalo_9_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-prov-gorontalo_9_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/240247/Perda%20No.%209%20th%202014%20ttg%20Perubahan%20ats%20Perda%20No.%205%20th%202011%20ttg%20Pajak%20Daerah.pdf
+sha256: 2336c034c286fc68a0f0204442d4998af834d182669efecc172e1d2dfe86e970
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1559
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

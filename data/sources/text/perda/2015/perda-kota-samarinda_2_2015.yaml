@@ -1,0 +1,20 @@
+id: perda-kota-samarinda_2_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-samarinda_2_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/53093/Perda%20No.2%20Th.2015%20Ttg%20Perubahan%20APBD%20Th.2015.Salinan.pdf
+sha256: 4a2e7a5f2d104fc1a3ee16c0d2a2a991b02c398af8c92cc6339d53c9ae0890f0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+quality:
+  words: 1944
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-binjai_2_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-binjai_2_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/138111/48Perda%202%20Tahun%202020.pdf
+sha256: a8f6e345cebe636a2b48d0582ff4d109617607485fe1c1803f01acbe3ecfe835
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+quality:
+  words: 704
+  known: 0.964
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

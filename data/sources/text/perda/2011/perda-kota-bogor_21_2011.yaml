@@ -1,0 +1,20 @@
+id: perda-kota-bogor_21_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-bogor_21_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/201301/PERATURAN%20DAERAH%20NO%2021%20TAHUN%202011.pdf
+sha256: 9317779cac5c4151be92452093681f5edf54547583771cd5fe538e7e4eaa9f00
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 85
+quality:
+  words: 14651
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

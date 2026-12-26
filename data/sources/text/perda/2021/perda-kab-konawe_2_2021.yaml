@@ -1,0 +1,29 @@
+id: perda-kab-konawe_2_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-konawe_2_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/216093/PERDA%20NOMOR%202%20TAHUN%202021.pdf
+sha256: 86019720a6109906274bf9a0691aa571a7c4ae44df0123538b4542b978937952
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 397
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 7, 8, 9, 10, 12, 41, 397]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 67897
+  known: 0.969
+  low_pages: [38, 44, 45, 46, 53, 55, 59, 89]
+  doubtful_pages: [41]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 38: under 70% of its words known', 'page 44: under 70% of its words known', 'page 45:
+    under 70% of its words known', 'page 46: under 70% of its words known', 'page 53: under 70% of its
+    words known', 'page 55: under 70% of its words known', 'page 59: under 70% of its words known', 'page
+    89: under 70% of its words known']

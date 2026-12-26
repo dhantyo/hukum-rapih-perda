@@ -1,0 +1,20 @@
+id: perda-kab-tapin_10_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-tapin_10_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/13161/PERDA%2010%20THN%202016.pdf
+sha256: 1221a0ce0ac080ec8c1f996a45d388f4a4ce76bfa3617973de7f48be51e29885
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 25
+quality:
+  words: 4056
+  known: 0.953
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

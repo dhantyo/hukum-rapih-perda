@@ -1,0 +1,26 @@
+id: perda-kab-kepulauan-anambas_5_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-kepulauan-anambas_5_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/326890/PERDA%20KKA%20NOMOR%205%20TAHUN%202021_1672057432.pdf
+sha256: 7b41c6cb91a7b8d92632d31a431fd99c19d342775d20b7c6a3a781a4635c9ffc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1438
+  known: 0.967
+  low_pages: []
+  doubtful_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-mojokerto_3_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-mojokerto_3_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/227411/Perda%203%20Thn%202020%20ttg%20Kawasan%20Tanpa%20Rokok.pdf
+sha256: e4df1df606da0048320f292c6cf1f03fffb7ac589055dc94bc21f2c0215b6c3a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3172
+  known: 0.982
+  low_pages: []
+  doubtful_pages: [12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

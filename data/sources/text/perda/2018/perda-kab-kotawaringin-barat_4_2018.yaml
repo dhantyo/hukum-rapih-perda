@@ -1,0 +1,26 @@
+id: perda-kab-kotawaringin-barat_4_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-kotawaringin-barat_4_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/91212/Perda%20Kobar%20Nomor%204%20Tahun%202018%20ttg%20Perub%20Atas%20Perda%20Kab%20Kobar%20No%2024%20Th%202010%20Tentang%20Izin%20Sarang%20Burung%20Walet.pdf
+sha256: 059e743784c21362205f9f4d00ae951a5577c6cb91e7dcb30862f4b1795bf153
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1790
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
