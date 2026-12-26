@@ -1,0 +1,26 @@
+id: perda-kab-wakatobi_4_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-wakatobi_4_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/5019/Perda%20Wakatobi%20No.%204%20Tahun%202009.pdf
+sha256: acd794a13565dc7f4f915b9ae3e394a62d014f4a9e2846520c7639ff818d47c2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2010
+  known: 0.969
+  low_pages: []
+  doubtful_pages: [1]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

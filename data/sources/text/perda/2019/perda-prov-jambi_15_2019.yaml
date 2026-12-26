@@ -1,0 +1,20 @@
+id: perda-prov-jambi_15_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-prov-jambi_15_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/129576/5113PERDANo.15Tahun2019.pdf
+sha256: 64a743b5950289ba6afef76a61679e843fb16a5d4746d92865e83cf25cfdb3f4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 34
+quality:
+  words: 5661
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

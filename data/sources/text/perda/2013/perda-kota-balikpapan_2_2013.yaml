@@ -1,0 +1,20 @@
+id: perda-kota-balikpapan_2_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kota-balikpapan_2_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/68024/PERDA%20NO%202.pdf
+sha256: aeaad657c1a4e7acc93425e826a0e5791d837e26294fb5715a8583298d20e577
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 1734
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
