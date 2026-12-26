@@ -1,0 +1,22 @@
+id: perda-kab-buleleng_20_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-buleleng_20_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/79123/Retribusi%20Pelayanan%20Kesehatan_880835.pdf
+sha256: 0fc4f646f2d04cb69f5f3f251981f90f7d5c1c72c2500c05103df79623dc9471
+bpk_sha256: 61ca5ad157e274f2936c0ac0ecd374d7cac3e63605aa09f0177b3fe8b05d1c2e
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+quality:
+  words: 2607
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
