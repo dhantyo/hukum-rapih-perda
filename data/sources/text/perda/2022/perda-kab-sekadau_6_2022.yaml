@@ -1,0 +1,26 @@
+id: perda-kab-sekadau_6_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-sekadau_6_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/390534/PERDA%20NO%206%20TAHUN%202022%20(1).pdf
+sha256: 7a09789cd655bc3fc7bc6a4582f8141ecaeeecb6d14db63826cc6e842c046f03
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1944
+  known: 0.968
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: [13]
+  languages: {}
+verdict: ok
+problems: []

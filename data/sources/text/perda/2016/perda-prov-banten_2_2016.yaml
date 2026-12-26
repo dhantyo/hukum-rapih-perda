@@ -1,0 +1,20 @@
+id: perda-prov-banten_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-prov-banten_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/26999/Perda%20No.%202%20Tahun%202016.pdf
+sha256: 89da7ecbd5543c80d1cc722a719d417c51e4a90680a38d42d267595d39f075df
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+quality:
+  words: 3270
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

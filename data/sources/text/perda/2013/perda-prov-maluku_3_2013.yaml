@@ -1,0 +1,20 @@
+id: perda-prov-maluku_3_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-prov-maluku_3_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/21430/03.PERDA%20PENGELOLAAN%20PERBATASAN.pdf
+sha256: a0f746fbc8fe98a0aeb2886f17376a0b93bc5151866c4e90f0c995c56047b41d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+quality:
+  words: 2503
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

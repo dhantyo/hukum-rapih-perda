@@ -1,0 +1,24 @@
+id: perda-kab-pelalawan_7_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-pelalawan_7_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/371005/7%20Tahun%202023%20ttg%20Pertanggungjawaban%20Pelaksanaan%20APBD%20Kab%20Pelalawan%20Tahun%202022.pdf
+sha256: a82bc4a5554388911e0147ec05e388bca098a173d47c8670eb67b2a505a994d0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 1024
+quality:
+  words: 168728
+  known: 0.972
+  low_pages: [824, 825, 828, 829, 830, 835, 836, 837, 838, 839]
+  doubtful_pages: []
+  blank_pages: []
+  maps: [834]
+  languages: {}
+verdict: poor
+problems: ['page 824: under 70% of its words known', 'page 825: under 70% of its words known', 'page 828:
+    under 70% of its words known', 'page 829: under 70% of its words known', 'page 830: under 70% of its
+    words known', 'page 835: under 70% of its words known', 'page 836: under 70% of its words known',
+  'page 837: under 70% of its words known', 'page 838: under 70% of its words known', 'page 839: under
+    70% of its words known']

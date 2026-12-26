@@ -1,0 +1,26 @@
+id: perda-kab-banyumas_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-banyumas_5_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/184913/Perda%20Kabupaten%20Banyumas%20Nomor%205%20Tahun%202020.pdf
+sha256: 3b4f36c0bb6f2912b5eff07c420cff7909e6bdcfffb7945d44bd0139acb5d808
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1828
+  known: 0.991
+  low_pages: []
+  doubtful_pages: [13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

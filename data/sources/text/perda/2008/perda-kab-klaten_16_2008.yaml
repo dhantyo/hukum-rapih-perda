@@ -1,0 +1,26 @@
+id: perda-kab-klaten_16_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-klaten_16_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/333144/PERDA_16th2008_ORGANISASI%20DAN%20TATA%20KERJA%20DINAS%20KEBUDAYAAN%20PARIWISATA%20PEMUDA%20DAN%20OLAH%20RAGA%20KABUPATEN%20KLATEN-OCR.pdf
+sha256: 047ee968b9a6cc356937a7ddbaa12d7350109a280e0ba29130a449ce8582097b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1982
+  known: 0.969
+  low_pages: [10]
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 10: under 70% of its words known']

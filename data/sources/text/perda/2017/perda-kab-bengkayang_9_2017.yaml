@@ -1,0 +1,26 @@
+id: perda-kab-bengkayang_9_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-bengkayang_9_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/280162/perda%209%202017-%20Retribusi%20Tarif%20Pengujian%20Kendaraan%20Bermotor%20ocr.pdf
+sha256: e55e66d6b3d4af1f3080b81c81498df2bcb810bdf2b0bf03962aba9d3cf753ff
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2296
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

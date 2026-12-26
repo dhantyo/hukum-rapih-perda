@@ -1,0 +1,26 @@
+id: perda-kab-semarang_12_2003
+jenis: perda
+tahun: '2003'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2003/perda-kab-semarang_12_2003.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/220234/Peraturan_Daerah_12_2003.pdf
+sha256: 3f1c00b939a77cb986441e7ff8d5ce2b554324074890df6f5c1a0a3649988328
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 845
+  known: 0.923
+  low_pages: [8]
+  doubtful_pages: [4, 8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 8: under 70% of its words known']
