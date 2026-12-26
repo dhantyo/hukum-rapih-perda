@@ -1,0 +1,20 @@
+id: perda-prov-jambi_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-prov-jambi_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/39411/8129PERDANO.2pdf.pdf
+sha256: f5f3caa96e304d3707c65a1a5302a1bd9d71e969bba6572948dca2c5737fe6f7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 23
+quality:
+  words: 4305
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

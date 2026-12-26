@@ -1,0 +1,20 @@
+id: perda-kab-semarang_9_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-semarang_9_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/412616/Perda%20Kabupaten%20Semarang%20Tahun%202025%20No%209.pdf
+sha256: 73e044bb8eb9c33c11e905600ec7b3019466fcec3a1a5e2c01fc6cfc599a6f2c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 874
+quality:
+  words: 175728
+  known: 0.987
+  low_pages: [610]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 610: under 70% of its words known']

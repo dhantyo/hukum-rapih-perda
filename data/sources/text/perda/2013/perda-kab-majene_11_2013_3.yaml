@@ -1,0 +1,26 @@
+id: perda-kab-majene_11_2013_3
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-majene_11_2013_3.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/261243/LAMPIRAN%20RETRIBUSI%20PEL%20KESEHATAN%20DINKES.pdf
+sha256: 7be5fa76b6ecbb291047780047f8f06369c19b4b8a137013eee99e8c3ec60a02
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2141
+  known: 0.923
+  low_pages: []
+  doubtful_pages: [2, 3, 6, 8, 9, 10, 13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

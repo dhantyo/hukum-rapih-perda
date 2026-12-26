@@ -1,0 +1,27 @@
+id: perda-kab-sorong_32_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-sorong_32_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/262396/PERBUP%20Kab%20Sorong%20No.32%20Tahun%202016%20Tentang%20Tata%20Cara%20Penganggaran,%20Pelaksanaan%20dan%20Penatausahaan,%20Pertanggungjawaban%20dan%20Pelaporan%20serta%20Monitoring%20dan%20Evaluasi%20Belanja%20Bantuan%20Sosial%20yang%20Bersumber%20dari%20Anggaran%20Pendapatan%20dan%20Be.pdf
+sha256: 6d000bb87a388d5e9f167ffe2a9a1cc1380bd88c50e36502e2124fcf2181892d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 28
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4511
+  known: 0.978
+  low_pages: []
+  doubtful_pages: [17, 19, 21, 23, 25, 26]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

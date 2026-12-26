@@ -1,0 +1,26 @@
+id: perda-kab-sijunjung_2_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-sijunjung_2_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/268443/Perda%20Sijunjung%202020_2%20Perubahan%20Perda%202017_5.pdf
+sha256: 2b3f1f3f49266ec63002f3bc6e2c9aab70f0cd3dab9016b8a6e8b0780327fa25
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4784
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

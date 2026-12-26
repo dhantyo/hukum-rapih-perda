@@ -1,0 +1,20 @@
+id: perda-prov-bangka-belitung_1_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-prov-bangka-belitung_1_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/221/PERDA%20No.%201%20Tahun%202016_Pengelolaan%20BMD.pdf
+sha256: c66465d415a39e1118fec8bc51a932eb17a4f879bd2b119bb15ece597625c019
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 83
+quality:
+  words: 13915
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

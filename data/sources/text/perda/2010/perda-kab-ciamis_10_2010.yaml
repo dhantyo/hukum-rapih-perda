@@ -1,0 +1,26 @@
+id: perda-kab-ciamis_10_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-ciamis_10_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/361737/PERDA%2010%20TAHUN%202010%20ubah%2014%202004%20PENGELOLAAN%20ZAKAT,%20INFAQ%20DAN%20SHADAQOH.pdf
+sha256: 9b2a3703f127ef33d753e5d1a5b5cfee68ff2bad2651286c92cfc6385edb7caa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1844
+  known: 0.961
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
