@@ -1,0 +1,26 @@
+id: perda-kab-balangan_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-balangan_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/274720/PERDA%20NO%201%20PERUBAHAN%20IZIN%20PENGELOLAAN%20SARANG%20WALET%20edit1.pdf
+sha256: 9a5933182085041369589f0f7de94630214064846d712d4a754b072a8f911026
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 999
+  known: 0.957
+  low_pages: []
+  doubtful_pages: [5, 6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
