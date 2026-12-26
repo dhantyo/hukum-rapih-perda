@@ -1,0 +1,20 @@
+id: perda-kab-lebak_1_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-lebak_1_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/27373/PERDA%20Nomor%201%20Tahun%202016%20tentang%20RIPDA%202016-2031.pdf
+sha256: c7d2ee3b211e026be517dee83b336631f2737122b5d9052248430c8ab1029ecb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 31
+quality:
+  words: 4546
+  known: 0.978
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
