@@ -1,0 +1,26 @@
+id: perda-prov-jambi_4_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-prov-jambi_4_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/25617/Perda-Prov.-Jambi-No.4-Th-2004-ttg-Retribusi-Izin-Kendaraan-Angkutan-Khusus.pdf
+sha256: d0709684c738ca2f663109f8b831f10bd362966b8636d577fc0b4d53b4a1047c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2214
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

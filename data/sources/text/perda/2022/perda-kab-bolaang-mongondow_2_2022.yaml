@@ -1,0 +1,26 @@
+id: perda-kab-bolaang-mongondow_2_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-bolaang-mongondow_2_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/277450/PERATURAN%20DAERAH%20NOMOR%202%20TAHUN%202022.pdf
+sha256: de1803a131dbc07c16430d4a1ccdfbbcb98e3067f113d5d8d4482bf420cc8865
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2158
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

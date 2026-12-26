@@ -1,0 +1,20 @@
+id: perda-kab-kendal_5_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-kendal_5_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/321036/PERDA_2023_005Kendal%20ocr.pdf
+sha256: 890c0096a8bb21c9bb9c7b9147d4d0e73cf95bab35ae6cfa23844d1ae77922ad
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+quality:
+  words: 3213
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

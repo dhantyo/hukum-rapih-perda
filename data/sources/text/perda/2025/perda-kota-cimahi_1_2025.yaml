@@ -1,0 +1,26 @@
+id: perda-kota-cimahi_1_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kota-cimahi_1_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/406476/Perda%20Kota%20Cimahi%20No%201%202025.pdf
+sha256: 5a96300e440b4d6b8f84beca0cb1cfd79883303cf1ee6d4dc6593697ae68fc9e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1142
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

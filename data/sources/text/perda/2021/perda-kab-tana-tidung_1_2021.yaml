@@ -1,0 +1,26 @@
+id: perda-kab-tana-tidung_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-tana-tidung_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/263823/PD%20KTT%2001-2021.pdf
+sha256: 5bc80fc78a1dbd63d8622fe2eebbadcf2b53687fca688e6fc2e16b2e2b54ee0a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1848
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

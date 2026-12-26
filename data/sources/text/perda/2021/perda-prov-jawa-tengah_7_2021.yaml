@@ -1,0 +1,20 @@
+id: perda-prov-jawa-tengah_7_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-prov-jawa-tengah_7_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/162454/perda_7_th_2021.pdf
+sha256: 0bc9d8e2d6b0554ce18a6742798fd37095d1f8b6c74638b3a52074e00cdfe6e2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 1833
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

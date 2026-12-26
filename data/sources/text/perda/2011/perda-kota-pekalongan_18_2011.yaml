@@ -1,0 +1,20 @@
+id: perda-kota-pekalongan_18_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-pekalongan_18_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/252424/54perda-no18-th-2013.pdf
+sha256: 7c32716740cab16116b8c1bc250d6860178a59e2686889a4db732c052a1e11cb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 49
+quality:
+  words: 9489
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [49]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 49: a picture and no text']

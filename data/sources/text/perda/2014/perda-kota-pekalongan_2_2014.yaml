@@ -1,0 +1,20 @@
+id: perda-kota-pekalongan_2_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-pekalongan_2_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/250900/88perda-no02-th-2014.pdf
+sha256: e8ef738a24e40b0d2c9038e76e66569baab9fdd7f3ba91a5cb58e3c90e1d33fc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+quality:
+  words: 2656
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

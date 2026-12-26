@@ -1,0 +1,22 @@
+id: perda-prov-kepulauan-riau_4_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-prov-kepulauan-riau_4_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/26245/perda-no-4-tahun-2010.pdf
+sha256: 503540910cb070a3b18f8cabd0fbcf029f72ebb5fc4d5371abcd86e4f77f979e
+bpk_sha256: f2dcd2f25ed8007f6c6085fbbe36d00b627d694ef406a799113463c274e4d935
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+quality:
+  words: 1118
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
