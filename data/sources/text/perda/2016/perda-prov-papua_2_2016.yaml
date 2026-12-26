@@ -1,0 +1,20 @@
+id: perda-prov-papua_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-prov-papua_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/49536/BATANG%20TUBUH%20PERDA%20NOMOR%202%20THN%202016.pdf
+sha256: 004b9307b6a741c516a47d3ba7ff45452c9c7e76df5f5f6187d61e11141a1202
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+quality:
+  words: 1381
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

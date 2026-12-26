@@ -1,0 +1,26 @@
+id: perda-kab-kapuas_6_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-kapuas_6_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/243922/Perda%20Kapuas%20no%206%20tahun%202017%20ttg%20%20APBD%20Tahun%20Anggaran%202018.pdf
+sha256: ea59826d38a6ff2500861a1cff594eda27af92dbc3efbca4136308de8d097d40
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1623
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
