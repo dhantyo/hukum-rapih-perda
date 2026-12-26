@@ -1,0 +1,26 @@
+id: perda-kota-metro_8_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-metro_8_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/106723/Perda%20METRO%20No.082015_opt.pdf
+sha256: 858def00a0d4fc1167f001599fb4063dd238ef12af4c98b4d5639f002d991ab7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5202
+  known: 0.964
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-ternate_5_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-ternate_5_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/210163/peraturan_daerah_kota_ternate_no_5_tahun_2021.pdf
+sha256: f89773d555cc9388f1d429d0760f5eb239e912111a67db70d6b9a1a8a87939c8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 3246
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

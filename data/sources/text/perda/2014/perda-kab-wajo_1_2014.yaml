@@ -1,0 +1,20 @@
+id: perda-kab-wajo_1_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-wajo_1_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/40717/Perda-Nomor-1-2014.pdf
+sha256: d45c26918bd29d07155b977816797dafac055d9272bf866af972b6b252d3e51e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 200
+quality:
+  words: 22256
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

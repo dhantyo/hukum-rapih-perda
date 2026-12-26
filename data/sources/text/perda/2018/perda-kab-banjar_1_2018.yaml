@@ -1,0 +1,20 @@
+id: perda-kab-banjar_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-banjar_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/75027/perda%20no%201%20tahun%202018%20tentang%20Perubahan%20Keempat%20Retribusi%20Jasa%20Umum.pdf
+sha256: e01a50706ef41e58114cc41375e8010ea571d9aa341521cfa5283e91c73bfbc3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 2042
+  known: 0.921
+  low_pages: [11]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 11: under 70% of its words known']

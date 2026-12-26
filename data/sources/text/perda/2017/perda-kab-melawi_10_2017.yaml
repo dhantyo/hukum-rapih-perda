@@ -1,0 +1,26 @@
+id: perda-kab-melawi_10_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-melawi_10_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/277895/PERDA%20NO%2010%20TAHUN%202017%20TTG%20PAJAK%20MINERAL%20BUKAN%20LOGAM%20DAN%20BATUAN%20ocr.pdf
+sha256: 2cc7ff93892cd86958feffa7b2d529764281a4f2b905c3a6f0199e0e961d40f3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 577
+  known: 0.946
+  low_pages: []
+  doubtful_pages: [2]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

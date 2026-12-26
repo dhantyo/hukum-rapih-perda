@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_18_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-temanggung_18_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/334299/PERDA_kab__No_18_Tahun_2001_tentang_RETRIBUSI_PENGUJIAN_KENDARAAN_BERMOTOR_ocr.pdf
+sha256: f46ea071367334238016498ef6e19d9aee5bccbb16ec1c80d3a843ba7c42105b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2650
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

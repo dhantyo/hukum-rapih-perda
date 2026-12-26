@@ -1,0 +1,26 @@
+id: perda-kab-barito-timur_7_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-barito-timur_7_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/15475/Perda%20No.%207%20Tahun%202014%20Perubahan%20atas%20Perda%20Nomor%205%20Tahun%202011%20tentang%20Retribusi%20Jasa%20Umum.PDF
+sha256: 585c6efb2b535be6aadcbb6a5edc4c4d5781c602c8f4aa82fdc63d0c7c7c1c5a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 932
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

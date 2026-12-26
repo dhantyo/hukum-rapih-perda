@@ -1,0 +1,29 @@
+id: perda-kab-kuningan_2_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-kuningan_2_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/244423/Perda-Kab-Kuningan-2-2018-Pencegahan-Penanggulangan-Narkotika-Psikotropika.pdf
+sha256: 7bfe409ad9123b16f3ebb3a004ad72efc310f77f4e3844555abe6f6c6f3c4a7c
+bpk_sha256: 31b552df7b446f9fc0ea5c6652346c3fc0e27872117ecdc6bf6b05a12675f12b
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 27
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6310
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
