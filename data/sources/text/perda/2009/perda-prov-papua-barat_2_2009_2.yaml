@@ -1,0 +1,26 @@
+id: perda-prov-papua-barat_2_2009_2
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-prov-papua-barat_2_2009_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/117536/Perda%20PB%20Nomor%202%20Tahun%202009%20-%20Penjelasan.pdf
+sha256: 5a19dffe9c2ebdf85c322abee939058a1327a87b6637b0f70309d8c9e682ca01
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 370
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
