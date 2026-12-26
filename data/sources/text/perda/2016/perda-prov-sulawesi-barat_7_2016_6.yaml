@@ -1,0 +1,20 @@
+id: perda-prov-sulawesi-barat_7_2016_6
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-prov-sulawesi-barat_7_2016_6.xlsx
+bpk_url: https://peraturan.bpk.go.id/Download/30649/Kumpulan%20Lampiran%20Perda%20VI%20s.d%20XIII%20Perubahan%202016.xlsx
+sha256: ee54542fc10d5c9e003ff6c1c86e5384ec3d7d5c1612a08c7d741c5113e2a2ec
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+quality:
+  words: 327
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

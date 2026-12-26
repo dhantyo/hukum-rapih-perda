@@ -1,0 +1,22 @@
+id: perda-prov-kalimantan-timur_7_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-prov-kalimantan-timur_7_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/22027/PERDA_prov_kaltim_7_2011_MUTU_PELAYANAN_KESEHATAN.pdf
+sha256: 7c039136dade6baa73c889a21b3ce6b650b5fe0018548a4fdcb1e58682b8c806
+bpk_sha256: d7acfa4302564ceaa27ef207f3fdc577a650576a5f9b89863e1a9677dff0f2c7
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 29
+quality:
+  words: 3592
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
