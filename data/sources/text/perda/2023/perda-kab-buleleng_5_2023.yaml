@@ -1,0 +1,26 @@
+id: perda-kab-buleleng_5_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-buleleng_5_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/330310/2023pd51085%20(2).pdf
+sha256: b22122f9e910ad6b1a4070c35f73d60425554e97b5942d46967bcb9b239696aa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 24
+ocr:
+  engine: indra
+  version: 1
+  pages: [17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3390
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
