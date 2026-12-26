@@ -1,0 +1,26 @@
+id: perda-kab-kutai-timur_06_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-kutai-timur_06_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/238062/PERDA%206-2016%20ttg%20Retribusi%20Perpanjangan%20Izin%20Mempekerjakan%20Tenaga%20Kerja%20Asing.pdf
+sha256: 003d78e6dd3b34d8e1019783d3b81dfdcc39984374caf06dffda7d25fac12089
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2905
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

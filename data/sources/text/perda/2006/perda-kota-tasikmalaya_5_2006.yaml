@@ -1,0 +1,26 @@
+id: perda-kota-tasikmalaya_5_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kota-tasikmalaya_5_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/266229/PERDA%20NO%205%20TAHUN%202006.pdf
+sha256: 9798a6263972a3be06babf8a5d0150778c8b3be30fd65bf53ab4d86159e9621e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1015
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
