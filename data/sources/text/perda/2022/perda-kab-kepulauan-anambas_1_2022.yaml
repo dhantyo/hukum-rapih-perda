@@ -1,0 +1,26 @@
+id: perda-kab-kepulauan-anambas_1_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-kepulauan-anambas_1_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/297923/Perda%20Anambas%20No.%2001%20Tahun%202022.pdf
+sha256: 7f3c69b481d86e6e0742333d94a3b71e4f7c28186d38f539c1802b47ccb7c961
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 136
+ocr:
+  engine: indra
+  version: 1
+  pages: [136]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 21793
+  known: 0.994
+  low_pages: []
+  doubtful_pages: [136]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

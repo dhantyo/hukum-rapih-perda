@@ -1,0 +1,26 @@
+id: perda-kab-gunung-mas_4_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-gunung-mas_4_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/264923/PERDA%20KAB%20GUNUNG%20MAS%20NO%204%20TAHUN%202021.pdf
+sha256: c5676cd41bd35f93e5872f41c195589c0bdcc88aea5493e01bc9e897a68f0675
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2996
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

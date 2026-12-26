@@ -1,0 +1,26 @@
+id: perda-prov-lampung_8_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-prov-lampung_8_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/94808/Perda%208_2016%20Pembentukan%20%26%20Susunan%20Perangkat%20Daerah%20Prov.pdf
+sha256: ad7fa32e93f5e48956301e9d2c49615ff713d9ce4a813d6ed7d7268281bf15c0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3115
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

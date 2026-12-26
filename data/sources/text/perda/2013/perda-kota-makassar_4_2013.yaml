@@ -1,0 +1,22 @@
+id: perda-kota-makassar_4_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kota-makassar_4_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/37663/PERDA-NO.4-2003-TENTANG-KETENTUAN-PERIZINAN-USAHA.pdf
+sha256: 8b59af6d4d1a4e2acd8a165da92dbce662f9ad535ec472f6c036c8e23109c2a4
+bpk_sha256: 9a95ce9a306b05ee6b2ae58674d5f1b26a640226d6a768e1cb8e7ae747eb0fc6
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+quality:
+  words: 2512
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

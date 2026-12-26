@@ -1,0 +1,22 @@
+id: perda-kab-buleleng_10_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-buleleng_10_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/5459/PENGANGKATAN%20DAN%20PEMBERHENTIAN%20PERAGKAT%20DESA_999620.pdf
+sha256: cec49c29fa12d21c1ea72f6eab29eb5ab6621b4827dfdf1d6ed889f8c5bc56cf
+bpk_sha256: 468c97c750d9c8f762f917fe06f5afd3995517a0f9fffb5019753638eab58fd5
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 19
+quality:
+  words: 3267
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
