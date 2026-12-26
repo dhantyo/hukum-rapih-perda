@@ -1,0 +1,26 @@
+id: perda-kab-melawi_11_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-melawi_11_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/279638/PERDA-no%2011%20thn%202012%20ocr.pdf
+sha256: 702fd8ac42d55666a128a14a4ea07c0d0feb765350c4f79eb0a2b659d44449ae
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3295
+  known: 0.985
+  low_pages: []
+  doubtful_pages: [12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

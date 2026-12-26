@@ -1,0 +1,22 @@
+id: perda-kab-kerinci_7_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-kerinci_7_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/28832/Perda-Kab.-Kerinci-No.7-Th-2011-ttg-Pembentukan-Desa.pdf
+sha256: 96b704d516c25b8fde21a9a72b7fa137350c11997a48f13be399b6a20f5b229c
+bpk_sha256: 554ef3fbfcb091a71c6d145e93953d2ab22a8caafd0c86ea8a832a3d3d9b3f9d
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 1230
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

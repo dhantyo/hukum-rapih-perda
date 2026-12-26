@@ -1,0 +1,26 @@
+id: perda-kab-banggai-kepulauan_3_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-banggai-kepulauan_3_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/316457/PERBUP%20BANGKEP%20NOMOR%203%20TAHUN%202023.pdf
+sha256: 543855db848e1ae90ae5663ae283e77afa7fa57c38505ec7ba4b6958bbc3b869
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1612
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-cirebon_2_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kota-cirebon_2_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/396708/Perda%20Kota%20Cirebon%20Nomor%202%20Tahun%202025.pdf
+sha256: 535adefdbe6739b81b7091f97f579003ab010ff2e59e7619fd726e89333e2bfd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 1646
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
