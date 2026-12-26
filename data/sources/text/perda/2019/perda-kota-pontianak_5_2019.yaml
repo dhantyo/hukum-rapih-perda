@@ -1,0 +1,20 @@
+id: perda-kota-pontianak_5_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-pontianak_5_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/122413/Perda%20No%205%20Tahun%202019%20ttg%20Penyelenggarapan%20kearsipan.pdf
+sha256: 501a20a50af0e9d9a005b84fd7361469317ffb11f9247d0b224a9c22c33e46d1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 35
+quality:
+  words: 7755
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

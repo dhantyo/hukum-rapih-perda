@@ -1,0 +1,32 @@
+id: perda-kota-padang-sidempuan_5_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-padang-sidempuan_5_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/257523/PERDA%205%20TAHUN%202021%20.pdf
+sha256: d354a7af3455ed25ba6951248d328beaad49312e07e8ef313795c6af539edfe7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 30
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 7504
+  known: 0.75
+  low_pages: [11, 12, 19, 20, 21, 23, 24, 25, 26, 27, 28, 29]
+  doubtful_pages: [9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [75% of the words are known, 'page 11: under 70% of its words known', 'page 12: under 70% of
+    its words known', 'page 19: under 70% of its words known', 'page 20: under 70% of its words known',
+  'page 21: under 70% of its words known', 'page 23: under 70% of its words known', 'page 24: under 70%
+    of its words known', 'page 25: under 70% of its words known', 'page 26: under 70% of its words known',
+  'page 27: under 70% of its words known', 'page 28: under 70% of its words known', 'page 29: under 70%
+    of its words known']

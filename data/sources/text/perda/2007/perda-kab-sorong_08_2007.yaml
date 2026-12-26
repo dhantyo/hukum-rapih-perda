@@ -1,0 +1,27 @@
+id: perda-kab-sorong_08_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-sorong_08_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/114595/Perda%20Tahun%202007%20Nomor%2008.compressed.pdf
+sha256: 775a3dbf289ce72ffa7c223404ed25d0d08f9f188664b34dff2ebbede2a2b38c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 47
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 18596
+  known: 0.944
+  low_pages: []
+  doubtful_pages: [47]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

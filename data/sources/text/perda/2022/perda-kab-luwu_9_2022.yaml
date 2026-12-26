@@ -1,0 +1,27 @@
+id: perda-kab-luwu_9_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-luwu_9_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/386229/PERATURAN%20DAERAH%20LUWU%209%202022.pdf
+sha256: 8d4b280e3d4116ca4068afccde62c930f3ea9b96b85a0c23d6e5f688042d3fc6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 38
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6421
+  known: 0.984
+  low_pages: []
+  doubtful_pages: [38]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

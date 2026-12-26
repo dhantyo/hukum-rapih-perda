@@ -1,0 +1,20 @@
+id: perda-kota-batam_01_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-batam_01_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/164492/Perda_Btm_2021_No_01.pdf
+sha256: 85adc095100324bba70740bf8418effe5506b13aa82130e25900a360aa33c6aa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+quality:
+  words: 1598
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

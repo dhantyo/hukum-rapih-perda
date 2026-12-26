@@ -1,0 +1,26 @@
+id: perda-kab-barito-utara_2_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-barito-utara_2_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/231997/PERDA%20NO%202%20TAHUN%202017%20TENTANG%20PERUBAHAN%20ATAS%20PERDA%20%209%20TAHUN%202011.pdf
+sha256: dc9a1899113864abca713c640991fe65fa9c1ce9fca00e04f67fef607d2ae2f4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2556
+  known: 0.885
+  low_pages: [8]
+  doubtful_pages: [6, 8, 9, 10, 11, 12, 13, 14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known, 'page 8: under 70% of its words known']
