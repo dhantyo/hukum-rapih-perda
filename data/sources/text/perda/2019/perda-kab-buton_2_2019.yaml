@@ -1,0 +1,26 @@
+id: perda-kab-buton_2_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-buton_2_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/286339/PERDA%20NOMOR%202%20TAHUN%202019%20TENTANG%20PEMAKAIAN%20KEKAYAAN%20DAERAH.pdf
+sha256: 30c76aa14180e37794d8a9e9209f023aba61d483c3ed8fdb4d17c3655b5331db
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 25
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3724
+  known: 0.971
+  low_pages: []
+  doubtful_pages: [22, 23, 25]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
