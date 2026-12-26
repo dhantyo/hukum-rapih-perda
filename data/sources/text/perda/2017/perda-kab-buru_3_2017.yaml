@@ -1,0 +1,26 @@
+id: perda-kab-buru_3_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-buru_3_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/87851/03%20Pertanggungjawaban%20Pelaksanaan%20APBD.pdf
+sha256: 7ef007d7f63cc0b858496c855be6d007c36cc75ee9cdbc1d2e3dccfc28af1f17
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1667
+  known: 0.993
+  low_pages: []
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

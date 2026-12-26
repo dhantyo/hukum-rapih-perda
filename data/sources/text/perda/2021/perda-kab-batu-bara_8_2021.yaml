@@ -1,0 +1,20 @@
+id: perda-kab-batu-bara_8_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-batu-bara_8_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/192638/PERDA_NO_8_THN_2021_TTG_PENGELOLAAN_BARANG_MILIK_DAERAH.pdf
+sha256: 366f279190830d762ea926b40284fbfeff1cdb960b7077270c38f9034c5f909b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 78
+quality:
+  words: 13194
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

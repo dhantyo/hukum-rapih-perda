@@ -1,0 +1,26 @@
+id: perda-prov-jambi_1_1996
+jenis: perda
+tahun: '1996'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1996/perda-prov-jambi_1_1996.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/25687/Perda-Prov.-Jambi-No.1-Th-1996-ttg-Penetapan-APBD-TA-1996-1997.pdf
+sha256: 59f3d45787cec63b39310a760d5d20f6ac0a229e8362ae40dfb2b69e230cd513
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 687
+  known: 0.942
+  low_pages: []
+  doubtful_pages: [1]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
