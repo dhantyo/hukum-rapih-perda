@@ -1,0 +1,26 @@
+id: perda-kab-balangan_6_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-balangan_6_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/723/Perda%202016.06-Perubahan%20Perda%20No.%203%20Tahun%202011%20tentang%20Retribusi%20Izin%20Gangguan.pdf
+sha256: 0a6fdb836923bb62ce0674eb338f1c994da5ced843d83fb449265653b4378da0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2274
+  known: 0.964
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

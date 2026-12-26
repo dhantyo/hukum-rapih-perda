@@ -1,0 +1,20 @@
+id: perda-kab-tabalong_1_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-tabalong_1_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/16220/Peraturan%20Daerah%20Nomor%201%20Tahun%202008.pdf
+sha256: fd991422dd273bcfdd03cbfb392f0385379fb70c1fec331d793d38e55e7dfc10
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+quality:
+  words: 1615
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

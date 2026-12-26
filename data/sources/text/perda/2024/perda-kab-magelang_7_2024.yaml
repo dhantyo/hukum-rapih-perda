@@ -1,0 +1,20 @@
+id: perda-kab-magelang_7_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-magelang_7_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/362907/2024pd3308007.pdf
+sha256: 7fd748636f9df691573e0a987f2deb6fd7741c2c78db46e4a7da7ad3bb9f062c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 105
+quality:
+  words: 31940
+  known: 0.972
+  low_pages: [18]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 18: under 70% of its words known']
