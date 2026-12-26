@@ -1,0 +1,26 @@
+id: perda-kab-kepulauan-aru_2_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-kepulauan-aru_2_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/306773/PERDA%20NO%202%20TAHUN%202022.pdf
+sha256: ea9afaff73cd05e3eb00049f176bbaf9a454f998020ab37e7ea09c6f6702e849
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 23
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4567
+  known: 0.982
+  low_pages: []
+  doubtful_pages: [18]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
