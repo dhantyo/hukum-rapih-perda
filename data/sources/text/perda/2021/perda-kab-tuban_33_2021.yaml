@@ -1,0 +1,26 @@
+id: perda-kab-tuban_33_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-tuban_33_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/234929/33%20OCR.pdf
+sha256: 74a03d53f0bccb2216f710e92032cc08c82e64802fc8edd1355b7a9fda556408
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 977
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

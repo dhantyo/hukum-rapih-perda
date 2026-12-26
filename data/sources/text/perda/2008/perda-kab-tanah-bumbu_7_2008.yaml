@@ -1,0 +1,20 @@
+id: perda-kab-tanah-bumbu_7_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-tanah-bumbu_7_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/14310/2008%20PERDA%20NO.%207.pdf
+sha256: 99f8f1710c54cb1844d03b3225331e8075213bfccd629d1170f3be0c22027701
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+quality:
+  words: 1559
+  known: 0.969
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [13]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 13: a picture and no text']

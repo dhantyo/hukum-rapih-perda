@@ -1,0 +1,26 @@
+id: perda-kab-sumba-barat_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-sumba-barat_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/252039/PERDA%20SUMBA%20BARAT%20NOMOR%201%20TAHUN%202019.pdf
+sha256: bd46fb8240527d42e25af759327f3e1f8b3c9ec53eb5486bcb854f5008ab1462
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1579
+  known: 0.978
+  low_pages: []
+  doubtful_pages: [5, 11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

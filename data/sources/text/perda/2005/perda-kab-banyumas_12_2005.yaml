@@ -1,0 +1,26 @@
+id: perda-kab-banyumas_12_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kab-banyumas_12_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/350061/PE7CF6~1.PDF
+sha256: 9b27fe5175c74274e0d3e71e275a22850bb011a05d58ac8d38e462882a4c2999
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 704
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

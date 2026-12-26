@@ -1,0 +1,26 @@
+id: perda-kota-cimahi_13_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-cimahi_13_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/330985/Perda%20Cimahi%2013%202021.pdf
+sha256: d55e5ea14fe823d030d24169075d4964f07aa6a043181e41521fe599c6d1a2b0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [10, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1508
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

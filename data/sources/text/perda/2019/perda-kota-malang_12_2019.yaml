@@ -1,0 +1,20 @@
+id: perda-kota-malang_12_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-malang_12_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/140852/SALINAN%20PERDA%2012%20TAHUN%202019%20TENTANG%20%20BPR%20%20NAIK%20TTD%20WALIKOTA%20FIX.pdf
+sha256: d0fe82655716bf4c6ea12cd0e9c3a85086edce1e4ac7faa75130c3da0c67c3ad
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 93
+quality:
+  words: 14990
+  known: 0.963
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

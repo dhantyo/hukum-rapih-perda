@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_11_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-temanggung_11_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/334576/PERDA_kab__No_11_Tahun_2008_tentang_KEDUDUKAN_KEUANGAN_BUPATI_DAN_WAKIL_BUPATI_ocr.pdf
+sha256: 545755375944ea3746eef8137bf5f34249b0c7d2ed78ee80e2511357ccd58b19
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2628
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

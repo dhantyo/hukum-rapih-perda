@@ -1,0 +1,20 @@
+id: perda-kab-kendal_18_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-kendal_18_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/130258/PERDA%20NOMOR%2018%20TAHUN%202018.pdf
+sha256: a43c971d29ec28639710cb205e6806565329e577d788a4656807729a893c533e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+quality:
+  words: 3415
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
