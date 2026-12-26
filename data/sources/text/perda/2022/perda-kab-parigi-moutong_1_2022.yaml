@@ -1,0 +1,26 @@
+id: perda-kab-parigi-moutong_1_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-parigi-moutong_1_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/235523/PERDA_NO_1_THN_2022_TENTANG_PENGELOLAAN_KEUANAGAN_DAERAH_net_-_Edit.pdf
+sha256: 9163259e753e75ad8e20bcda5dc32cc259a700e2f6ea98e779040a6d3d93b639
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 81
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 81]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 21238
+  known: 0.996
+  low_pages: []
+  doubtful_pages: [81]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

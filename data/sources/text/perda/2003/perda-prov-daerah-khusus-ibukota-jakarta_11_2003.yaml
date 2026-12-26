@@ -1,0 +1,27 @@
+id: perda-prov-daerah-khusus-ibukota-jakarta_11_2003
+jenis: perda
+tahun: '2003'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2003/perda-prov-daerah-khusus-ibukota-jakarta_11_2003.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/358966/PERDA%20DKI%20JAKARTA%20NO.%2011%20TAHUN%202003.pdf
+sha256: b30024cbbb623ab243ba8e67bab4b64225f52c0258c100d93c117e36a96735c4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 39
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 7637
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

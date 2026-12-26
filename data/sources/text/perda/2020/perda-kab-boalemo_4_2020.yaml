@@ -1,0 +1,26 @@
+id: perda-kab-boalemo_4_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-boalemo_4_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/159201/Perda%20boalemo%20No.%204%20th%202020%20ttg%20Anggaran%20pendapatan%20%26%20belanja%20daerah%20th%20anggaran%202021.pdf
+sha256: 14c7b1ac613fcfea420f72124a811c621de864a1a5b803d9e1b2b2ad82dfa08f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3279
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

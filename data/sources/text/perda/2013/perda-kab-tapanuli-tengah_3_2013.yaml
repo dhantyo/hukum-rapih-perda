@@ -1,0 +1,26 @@
+id: perda-kab-tapanuli-tengah_3_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-tapanuli-tengah_3_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/246088/Perda%203_2013_Penyertaan%20Modal%20Pemda%20kedalam%20PT%20Sarana%20Pembangunan%20Tapian%20Nauli%20dan%20PT%20Mansalar%20Tapian%20Nauli%20(1)_ok%20(1).pdf
+sha256: fec18d5811b4aa893a65d04d3eef465d42a577892c19eaec1ee04d67b1f0e68f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1644
+  known: 0.946
+  low_pages: []
+  doubtful_pages: [7, 8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

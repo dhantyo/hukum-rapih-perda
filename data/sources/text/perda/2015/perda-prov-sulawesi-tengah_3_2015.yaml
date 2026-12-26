@@ -1,0 +1,20 @@
+id: perda-prov-sulawesi-tengah_3_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-prov-sulawesi-tengah_3_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/52438/Perda%20Sulteng%202015_03.pdf
+sha256: 18a2bd493cd810153749fc650fdaba4d3b63c267dcf4ccc18e8de0d4df4e2f10
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 1421
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

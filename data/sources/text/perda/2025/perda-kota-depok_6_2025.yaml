@@ -1,0 +1,26 @@
+id: perda-kota-depok_6_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kota-depok_6_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/395139/Perda%20Kota%20Depok%20Nomor%206%20-%20Tahun%202025.pdf
+sha256: 18eff5317d54a947f731030cb088f983507276062560eb5b74383e3e020d967b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1538
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

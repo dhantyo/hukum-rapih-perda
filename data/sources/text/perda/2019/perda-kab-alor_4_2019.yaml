@@ -1,0 +1,20 @@
+id: perda-kab-alor_4_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-alor_4_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/104193/PERDA%20PERUBAHAN%20KEDUA%20PENYERTAAN%20MODAL%20KE%20PDMH.pdf
+sha256: 1929381fd0e6daffb9cb0c0d9f76a7eb07b2d6c0eb6f4501d28830ce64c855cc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 906
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
