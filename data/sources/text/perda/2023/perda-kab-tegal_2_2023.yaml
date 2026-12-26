@@ -1,0 +1,31 @@
+id: perda-kab-tegal_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-tegal_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/315902/Perda%20Tegal%202_2023.pdf
+sha256: 670a73e884614831a4c29d96f90a56fc71245af12698d648bcbb75f1f26666d7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 310
+quality:
+  words: 59727
+  known: 0.938
+  low_pages: [235, 247, 249, 250, 267, 273, 274, 275, 278, 279, 280, 281, 282, 283, 284, 285, 290, 291,
+    294, 295, 296, 297, 298, 299, 300]
+  doubtful_pages: []
+  blank_pages: []
+  maps: [236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246]
+  languages: {}
+verdict: poor
+problems: ['page 235: under 70% of its words known', 'page 247: under 70% of its words known', 'page 249:
+    under 70% of its words known', 'page 250: under 70% of its words known', 'page 267: under 70% of its
+    words known', 'page 273: under 70% of its words known', 'page 274: under 70% of its words known',
+  'page 275: under 70% of its words known', 'page 278: under 70% of its words known', 'page 279: under
+    70% of its words known', 'page 280: under 70% of its words known', 'page 281: under 70% of its words
+    known', 'page 282: under 70% of its words known', 'page 283: under 70% of its words known', 'page
+    284: under 70% of its words known', 'page 285: under 70% of its words known', 'page 290: under 70%
+    of its words known', 'page 291: under 70% of its words known', 'page 294: under 70% of its words known',
+  'page 295: under 70% of its words known', 'page 296: under 70% of its words known', 'page 297: under
+    70% of its words known', 'page 298: under 70% of its words known', 'page 299: under 70% of its words
+    known', 'page 300: under 70% of its words known']
