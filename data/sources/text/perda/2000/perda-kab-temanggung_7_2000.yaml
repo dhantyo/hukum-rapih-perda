@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_7_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-temanggung_7_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/333968/PERDA_kab__No_7_Tahun_2000_tentang_RETRIBUSI_PARKIR_DI_TEPI_JALAN_UMUM1_ocr.pdf
+sha256: 18efbab7faa093317c7ed324566445c45294532172afe5046e50c1645db2859b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1636
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
