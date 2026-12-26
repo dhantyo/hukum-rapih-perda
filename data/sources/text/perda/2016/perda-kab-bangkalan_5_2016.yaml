@@ -1,0 +1,27 @@
+id: perda-kab-bangkalan_5_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-bangkalan_5_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/227819/PerDa2016_5.pdf
+sha256: 0b5ed89090c22a65b4d52c54abb2104606ea5a505b709837b8b3bfce1c2455b5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 28
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5481
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

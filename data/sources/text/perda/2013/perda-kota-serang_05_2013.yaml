@@ -1,0 +1,20 @@
+id: perda-kota-serang_05_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kota-serang_05_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/35223/Perda%205%202013%20Perubahan%20Status%2015%20Desa.pdf
+sha256: 83374a8fcbc80e98fb2f059f1e27e1b70e6e0ff2d3f28d1b174b0eb46aef8e73
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+quality:
+  words: 2750
+  known: 0.962
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

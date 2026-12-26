@@ -1,0 +1,20 @@
+id: perda-kab-cilacap_5_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-cilacap_5_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/212907/Perda_Clp_2015_05.pdf
+sha256: 5c355cd21c3fa0462be0346e6b0387e375dcfe46784ba1be7d259ed375102956
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 58
+quality:
+  words: 11641
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

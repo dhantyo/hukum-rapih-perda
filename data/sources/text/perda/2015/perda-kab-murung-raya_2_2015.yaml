@@ -1,0 +1,26 @@
+id: perda-kab-murung-raya_2_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-murung-raya_2_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/226277/Perda%20No.%202%20Th%202015%20ttg%20Perubahan%20II%20atas%20Perda%20No%207%20Th%202005%20ttg%20Kedudukan%20Protokoler%26Keuangan%20Pimpinan%20dan%20Anggota%20DPRD%20Ka.pdf
+sha256: 0ab2df3723e22db2d616b3b6de83d09f2593bdc1a20f098a67bf7d29f450aca1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2594
+  known: 0.989
+  low_pages: []
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

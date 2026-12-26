@@ -1,0 +1,26 @@
+id: perda-kab-berau_6_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-berau_6_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/66363/PERDA%20NOMOR%206%20TAHUN%202016%20TENTANG%20PERUBAHAN%20APBD%20TA%202016.pdf
+sha256: c6bc949076b4a983ce48261dc911fb238de6355201f4a5021f5bd5c2d0eadffe
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1416
+  known: 0.99
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
