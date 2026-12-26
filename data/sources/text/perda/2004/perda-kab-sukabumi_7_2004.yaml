@@ -1,0 +1,26 @@
+id: perda-kab-sukabumi_7_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kab-sukabumi_7_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/288206/PERDA%20NO%207%20THN%202004.pdf
+sha256: 3b41bd3e3feaff7e0c688e73a7c49b56815d288c5a7bb49b4e24ad4dbbe3d0f9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1734
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
