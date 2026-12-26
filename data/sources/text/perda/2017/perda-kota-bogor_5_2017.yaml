@@ -1,0 +1,20 @@
+id: perda-kota-bogor_5_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-bogor_5_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/32954/PERDA%20NO%205%20TH%202017%20TTG%20PERUSAHAAN%20UMUM%20DAERAH%20BANK%20PERKREDITAN%20RAKYAT%20KOTA%20BOGOR.pdf
+sha256: 81484971bd3c00c411e3d0822cab9f092cf5245cd24ea41ba6016e971a4d0c3a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 44
+quality:
+  words: 6519
+  known: 0.999
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
