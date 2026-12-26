@@ -1,0 +1,20 @@
+id: perda-kota-depok_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-depok_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/337018/1.%20PENYELENGGARAAN%20PELINDUNGAN%20DAN%20PEMENUHAN%20HAK%20PENYANDANG%20DISABILITAS.pdf
+sha256: 433e96e23527bb93f4267011799d3042d17451cc4c1715924562a1e0ad7774eb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 52
+quality:
+  words: 7204
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

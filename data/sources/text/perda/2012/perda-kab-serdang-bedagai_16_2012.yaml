@@ -1,0 +1,26 @@
+id: perda-kab-serdang-bedagai_16_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-serdang-bedagai_16_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/245532/PERDA%20KABUPATEN%20SERDANG%20BEDAGAI%20NO.16%20TAHUN%202012_compare.pdf
+sha256: 3d5147a9b782d868eb05c236f69cc5570169bc716d10af2b973b2d7096e081e6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 410
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

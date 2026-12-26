@@ -1,0 +1,20 @@
+id: perda-kab-buton_2_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-buton_2_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/1666/Perda%20Buton%20No.02%20Tahun%202014.pdf
+sha256: 5e6dbfe36ba236e489783fa29cab150494a91f4dec939e0ad335ef97f26b3d93
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 100
+quality:
+  words: 22355
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
