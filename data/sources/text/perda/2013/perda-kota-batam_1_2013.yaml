@@ -1,0 +1,20 @@
+id: perda-kota-batam_1_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kota-batam_1_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/165381/Perda_Btm_2013_No_01.pdf
+sha256: e19887d9b25518de91b8e8105cd6534f907ba8dded7caf9fb700d54ef187187d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+quality:
+  words: 3527
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

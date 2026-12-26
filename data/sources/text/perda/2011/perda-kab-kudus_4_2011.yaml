@@ -1,0 +1,26 @@
+id: perda-kab-kudus_4_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-kudus_4_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/298686/perda_no_4_tahun_2011-sign.pdf
+sha256: 101b0a9c60135d07527f807af06b8ff18693bb5e6e823b62d656dc10b0882e90
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1824
+  known: 0.988
+  low_pages: []
+  doubtful_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

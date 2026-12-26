@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-tengah_4_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-prov-sulawesi-tengah_4_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/245609/(14)%20Perda%20Sulteng%202008_04.pdf
+sha256: f6b5568ec96574346458adfac0c09d36b29d7e86a891c390c727b22c2a99165a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2579
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-lampung-timur_12_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-lampung-timur_12_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/84896/Perda%20No%2012%20Tahun%202007.pdf
+sha256: 71e830e6b7cccf0ae66d73fc3437e59ed2bc7ead0338e625dc3b5b70128edefd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 777
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

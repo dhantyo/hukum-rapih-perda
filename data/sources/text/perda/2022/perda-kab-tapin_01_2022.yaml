@@ -1,0 +1,26 @@
+id: perda-kab-tapin_01_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-tapin_01_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/215346/PERDA%2001%20TAHUN%202022-01.pdf
+sha256: b4c902de3a6eb69828f9aca5944728338961315109e7edc360adccdb3db9fc6d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3069
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

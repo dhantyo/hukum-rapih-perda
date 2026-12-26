@@ -1,0 +1,26 @@
+id: perda-kab-lampung-timur_34_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-lampung-timur_34_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/85269/Perda%20No%2034%20Tahun%202000.pdf
+sha256: 6361c977e1a89085b6e3766ab974488d9e2a4648557af05bb30f6342d947da37
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1429
+  known: 0.976
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

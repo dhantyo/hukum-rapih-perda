@@ -1,0 +1,20 @@
+id: perda-prov-jambi_6_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-prov-jambi_6_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/311189/PERDA%206%20TAHUN%202023.pdf
+sha256: 4b9642c84a81cb751df4790fb47d7426f1be3fb6db77f1dcca83cbd0afb32dc1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 123
+quality:
+  words: 23878
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

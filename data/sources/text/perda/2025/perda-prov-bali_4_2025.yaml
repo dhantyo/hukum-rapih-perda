@@ -1,0 +1,36 @@
+id: perda-prov-bali_4_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-prov-bali_4_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/407834/perda4-provbali-2025.pdf
+sha256: 7bc5214dc967ed36fab93a12d72d71f4b5894ca8035b016cbb52475c71425051
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 1076
+ocr:
+  engine: indra
+  version: 1
+  pages: [858, 859, 860, 861, 896, 897, 923, 924, 925, 926, 937, 938, 939, 950, 951, 952, 960, 961, 962,
+    963, 964, 965, 966, 967, 968, 969, 970, 988, 989, 990, 991, 992, 1014, 1015, 1016]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 286057
+  known: 0.96
+  low_pages: [713, 796, 797, 799, 800, 801, 802, 817, 818, 822, 823, 824, 825, 826, 827, 828, 829, 830,
+    831, 832, 833]
+  doubtful_pages: [896, 923, 1014]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 713: under 70% of its words known', 'page 796: under 70% of its words known', 'page 797:
+    under 70% of its words known', 'page 799: under 70% of its words known', 'page 800: under 70% of its
+    words known', 'page 801: under 70% of its words known', 'page 802: under 70% of its words known',
+  'page 817: under 70% of its words known', 'page 818: under 70% of its words known', 'page 822: under
+    70% of its words known', 'page 823: under 70% of its words known', 'page 824: under 70% of its words
+    known', 'page 825: under 70% of its words known', 'page 826: under 70% of its words known', 'page
+    827: under 70% of its words known', 'page 828: under 70% of its words known', 'page 829: under 70%
+    of its words known', 'page 830: under 70% of its words known', 'page 831: under 70% of its words known',
+  'page 832: under 70% of its words known', 'page 833: under 70% of its words known']
