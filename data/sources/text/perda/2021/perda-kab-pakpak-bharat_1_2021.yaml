@@ -1,0 +1,20 @@
+id: perda-kab-pakpak-bharat_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-pakpak-bharat_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/167557/Perda%20No.%201%20Tahun%202021.pdf
+sha256: 776a5cf1cf54cfb537ade17d6df2c048f4d6859b6f44d857574ce39f2dff6b49
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 2280
+  known: 0.905
+  low_pages: [15]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 15: under 70% of its words known']

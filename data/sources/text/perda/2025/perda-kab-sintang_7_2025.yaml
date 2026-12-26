@@ -1,0 +1,29 @@
+id: perda-kab-sintang_7_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-sintang_7_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/418919/Kabupaten%20Sintang_NO%207%20TH%202025.pdf
+sha256: 38edb6775099bc431e591a4d336d1df8001c1eea99d9cf8223a0d764ae50873a
+bpk_sha256: ed5bba2a09b6c354ac30c4c14b000c0f520c8b2631545c248e36b2f6f71be887
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 1267
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 18, 462, 943, 947, 952, 959, 1146, 1260, 1261, 1262, 1263, 1264,
+    1265, 1266, 1267]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 268839
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

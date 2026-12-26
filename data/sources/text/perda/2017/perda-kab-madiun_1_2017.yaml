@@ -1,0 +1,20 @@
+id: perda-kab-madiun_1_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-madiun_1_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/81289/Perda%20No%201%20Tahun%202017.pdf
+sha256: bbc85d3da1d39bdf62dcdda5b393940fa6ed96328d6727f3da888a53f9c5aabc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 25
+quality:
+  words: 4048
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,27 @@
+id: perda-kab-musi-banyuasin_15_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-musi-banyuasin_15_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/190227/NOMOR%2015-PERUSAHAAN%20UMUM%20DAERAH%20AIR%20MINUM%20TIRTA%20RANDIK.pdf
+sha256: 5f7228d53cf00a00d56845e328b62d4d04ba97e363c4b992de102da776b9f5c7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 28
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4650
+  known: 0.958
+  low_pages: []
+  doubtful_pages: [27]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

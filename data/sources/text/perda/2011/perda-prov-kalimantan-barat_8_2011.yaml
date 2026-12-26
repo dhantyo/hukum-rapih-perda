@@ -1,0 +1,20 @@
+id: perda-prov-kalimantan-barat_8_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-prov-kalimantan-barat_8_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/364542/2011perda008.pdf
+sha256: 2e41af097af29464565f84c537444f9b7ae30def728967117d17b21bf63f0453
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 1381
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
