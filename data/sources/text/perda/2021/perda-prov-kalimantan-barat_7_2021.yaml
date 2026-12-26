@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-barat_7_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-prov-kalimantan-barat_7_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/362744/2021perda007.pdf
+sha256: ff5d1f1647077798aac9ba903d866680497a58a901c454164140b32e88b4c9af
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1669
+  known: 0.989
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

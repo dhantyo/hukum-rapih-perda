@@ -1,0 +1,20 @@
+id: perda-kab-kendal_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-kendal_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/142719/PERDA%20NOMOR%201%20TAHUN%202020.pdf
+sha256: b7de8b08134d42871d99606f88545ac753ef1d215288a173ec197bf9a94dd6ab
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 100
+quality:
+  words: 19263
+  known: 0.955
+  low_pages: [42]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 42: under 70% of its words known']

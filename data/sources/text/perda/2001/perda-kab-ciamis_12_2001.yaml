@@ -1,0 +1,26 @@
+id: perda-kab-ciamis_12_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-ciamis_12_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/357544/PERDA%2012%20TAHUN%202001%20LEGES%20PERPORASI.pdf
+sha256: 04a011036b44a68017deb84e18f84bfaa6c9fe7d20e480347ff3def31e0aee4d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1750
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
