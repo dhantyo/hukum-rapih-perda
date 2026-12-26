@@ -1,0 +1,20 @@
+id: perda-prov-sulawesi-barat_2_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-prov-sulawesi-barat_2_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/111658/PERDA%20NOMOR%202%20TAHUN%202019.pdf
+sha256: abfb1e1a53bd567cc4c3d1b8d150a930e5a4115b99547e8cb6a33b1b6b591bcd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 48
+quality:
+  words: 9360
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

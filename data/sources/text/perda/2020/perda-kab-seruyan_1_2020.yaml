@@ -1,0 +1,20 @@
+id: perda-kab-seruyan_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-seruyan_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/349010/Perda%20Seruyan%20No%201%20Tahun%202020.pdf
+sha256: 70581d1d2f474cd32445bff244627e6fe6721fd98f51a64a04a7c2c677c7b93a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 1613
+  known: 0.967
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-tengah_2_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-sulawesi-tengah_2_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/74647/PERDA%20NOMOR%202%20TENTANG%20%20Minerba%202018%20NET%20-.pdf
+sha256: d91c70c84d4d7f81b1f6e5a294d9e9e59c031d3ebddf079917b5ac1dfb32fe90
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 34
+ocr:
+  engine: indra
+  version: 1
+  pages: [23]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6480
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

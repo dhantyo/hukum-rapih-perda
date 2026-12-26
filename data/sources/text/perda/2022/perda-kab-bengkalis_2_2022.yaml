@@ -1,0 +1,29 @@
+id: perda-kab-bengkalis_2_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-bengkalis_2_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/229739/19143349226Nomor_2_-_2022.pdf
+sha256: fe20a1d684d6e2c1a1ed23633ea18114f27fe2f96caa903811b9b3c364fa9829
+bpk_sha256: ba1be883b0dc3476a5c8e81dda471b0ad2f2cb53f94388d5ca20f1b2b385f94c
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 28
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27,
+    28]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4372
+  known: 0.983
+  low_pages: []
+  doubtful_pages: [20]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

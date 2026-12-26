@@ -1,0 +1,21 @@
+id: perda-kab-bantul_6_2021_4
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-bantul_6_2021_4.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/181900/Perda%20Kab.%20Bantul%20No%206%20Tahun%202021%20ttg%20Rencana%20Pembangunan%20Jangka%20Menegah%20Daerah%20Tahun%202021_2026_4.pdf
+sha256: 093bb85c5de6a340aa5fd977ee59a9d1792b0b837be55ede30a4ec523f6fc4b2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 74
+quality:
+  words: 14401
+  known: 0.903
+  low_pages: [1, 2, 3, 65]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1: under 70% of its words known', 'page 2: under 70% of its words known', 'page 3: under
+    70% of its words known', 'page 65: under 70% of its words known']

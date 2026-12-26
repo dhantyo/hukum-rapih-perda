@@ -1,0 +1,20 @@
+id: perda-kota-pekalongan_7_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-pekalongan_7_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/11074/LD%20Perda%20PSU.pdf
+sha256: c8813f79556bf3404ca71607922c93d0dde85131cba03188d9c1bf3975e4adcf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 23
+quality:
+  words: 4089
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
