@@ -1,0 +1,26 @@
+id: perda-prov-daerah-khusus-ibukota-jakarta_6_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-daerah-khusus-ibukota-jakarta_6_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/156091/Perda_DKI_6_2020.pdf
+sha256: 0570379f1c3f1aa1bd5348cbb457ad51f0adc9c633042faeb7966af0b24492cf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 2
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 380
+  known: 0.963
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
