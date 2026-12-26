@@ -1,0 +1,27 @@
+id: perda-kab-bone_7_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-bone_7_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/301228/PERDA%20NO.%207%20TAHUN%202020%20TENTANG%20PELESTARIAN%20DAN%20PENGELOLAAN%20CAGAR%20BUDAYA.pdf
+sha256: 7c458f6bf989bdf99684e845689fbb773f06223f1eed7b71e38aabd3b2acc935
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 37
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6537
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

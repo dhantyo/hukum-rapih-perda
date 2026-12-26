@@ -1,0 +1,26 @@
+id: perda-kota-metro_11_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-metro_11_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/105198/PERDA%20METRO%2011.2016%20PENCABUTAN%20PERDA%20KOTA%20METRO%20NO%202%20TAHUN%202013%20PENGELOLAAN%20PERKOPERASIAN.pdf
+sha256: 1cf58fc048b62ecad61cd59467e52427e07f720d46c71bcc13b3d2fb9df736f5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 591
+  known: 0.978
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
