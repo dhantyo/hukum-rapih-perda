@@ -1,0 +1,27 @@
+id: perda-kota-tangerang-selatan_3_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kota-tangerang-selatan_3_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/415151/2025perda3674003%20(1).pdf
+sha256: e0411e146613c65b863402a570e3a752e626640bf2c942196e9a6ebcd5a3f6d6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 1197
+ocr:
+  engine: indra
+  version: 1
+  pages: [9, 660, 661, 662, 663, 664, 665, 666, 667, 668, 669, 670, 671, 672, 673, 674, 675, 676, 677,
+    678, 679, 680, 1124, 1125, 1127, 1128, 1131, 1172]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 230898
+  known: 0.985
+  low_pages: []
+  doubtful_pages: [680, 1131]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
