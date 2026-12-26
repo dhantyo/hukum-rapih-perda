@@ -1,0 +1,22 @@
+id: perda-kab-kuningan_12_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-kuningan_12_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/198187/12%20TAHUN%202013%20_PEMBNTUKAN%20ORG%20SATPOL%20PP_.pdf
+sha256: 7cdd66b9d9c4831f29d5f89e4a3d6fe10c1dee1054ccf0eb024935468939d317
+bpk_sha256: 75ff587f922dee0d72cbf977e0a767cd1272753e9f8a9a8e2add4f05d970112e
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+quality:
+  words: 3775
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [20]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 20: a picture and no text']
