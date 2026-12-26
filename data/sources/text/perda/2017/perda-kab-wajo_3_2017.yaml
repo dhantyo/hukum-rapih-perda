@@ -1,0 +1,20 @@
+id: perda-kab-wajo_3_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-wajo_3_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/57314/PERDA%20NO.%203%20TTG%20PERANGKAT%20DESA.pdf
+sha256: c3db63705abe85f8d0aed991927f79ad91f5725b2e40c636f73e190855e8ed62
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 2456
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

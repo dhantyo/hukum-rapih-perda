@@ -1,0 +1,20 @@
+id: perda-kab-batu-bara_2_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-batu-bara_2_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/160466/PERDA_NO_2_TAHUN_2020_TTG_PM_KEPADA_BANK_SUMUT.pdf
+sha256: cff9b33e9648b4aeb87775229deda5357fd4871129f245c35c4232010b9f24f2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 1175
+  known: 0.974
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-kulon-progo_6_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-kulon-progo_6_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/139807/Perda%20Kab.%20Kulon%20Progo%20No%206%20Tahun%202020%20ttg%20Perusahaan%20Umum%20Daerah%20Air%20Minum%20Tirta%20Binangun.pdf
+sha256: 7dd33e8e78e4a6476793b07c706f748e80a75fad6f41b8d63c71e27edf84a243
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 37
+ocr:
+  engine: indra
+  version: 1
+  pages: [29]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5692
+  known: 0.954
+  low_pages: []
+  doubtful_pages: [29]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

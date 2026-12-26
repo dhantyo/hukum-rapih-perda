@@ -1,0 +1,26 @@
+id: perda-kab-morowali_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-morowali_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/114211/Peraturan-Daerah-No-1-2019.pdf
+sha256: 961c6ef7ef1099140ce56d63a41e010caa8c48e61ae2e101b3ae417e429b8809
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1987
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

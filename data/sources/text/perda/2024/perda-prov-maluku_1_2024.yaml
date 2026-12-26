@@ -1,0 +1,26 @@
+id: perda-prov-maluku_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-prov-maluku_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/365703/PERDA%20NO.%201%20TAHUN%202024.pdf
+sha256: b8f2ec623264f8619a99a15eef2f87dc21a70c173097efb14e9afcd8ff55454a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 1421
+ocr:
+  engine: indra
+  version: 1
+  pages: [16, 17, 21, 33, 1174, 1178, 1190, 1413, 1415, 1419, 1420, 1421]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 308226
+  known: 0.984
+  low_pages: []
+  doubtful_pages: [17]
+  blank_pages: [1414]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1414: a picture and no text']

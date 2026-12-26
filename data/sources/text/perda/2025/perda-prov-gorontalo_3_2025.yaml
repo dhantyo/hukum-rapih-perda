@@ -1,0 +1,26 @@
+id: perda-prov-gorontalo_3_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-prov-gorontalo_3_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/392514/PERDA%20NO.%203%20tentang%20RPJMD%202025-2029.pdf
+sha256: ff6f8629e67b7789605a011f5b53b10f19b41b1d045c4c8d74eb0399c7eb45b9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1967
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

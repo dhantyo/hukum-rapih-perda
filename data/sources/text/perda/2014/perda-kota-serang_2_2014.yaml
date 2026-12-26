@@ -1,0 +1,20 @@
+id: perda-kota-serang_2_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-serang_2_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/8029/Perda-Kota-Serang-No-2-Tahun-2014.pdf
+sha256: f552085346349821a06d374d245568c8c43f8f9356efe583f0318d8d87834397
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 75
+quality:
+  words: 17678
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
