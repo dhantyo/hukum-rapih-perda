@@ -20,10 +20,17 @@ quality:
   known: 0.914
   low_pages: [28, 30, 33, 36, 43]
   doubtful_pages: [25, 28, 30, 32, 33, 35, 36, 37, 38, 39, 40, 41, 42, 43]
-  blank_pages: [1]
+  blank_pages: []
   maps: []
   languages: {}
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-26'
+  same: []
+  read: [1]
+  unreadable: []
+  edge_rows: {}
 verdict: poor
 problems: ['page 28: under 70% of its words known', 'page 30: under 70% of its words known', 'page 33:
     under 70% of its words known', 'page 36: under 70% of its words known', 'page 43: under 70% of its
-    words known', 'page 1: a picture and no text']
+    words known']
