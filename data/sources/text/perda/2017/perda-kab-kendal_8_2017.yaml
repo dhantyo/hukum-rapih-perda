@@ -1,0 +1,20 @@
+id: perda-kab-kendal_8_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-kendal_8_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/85806/PERDA%20NOMOR%208%20TH%202017.pdf
+sha256: 6089556b3d368eb37bee02574b55fc47a653a7cc81e6c7bac5dd36f4a4eb9b47
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+quality:
+  words: 3899
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

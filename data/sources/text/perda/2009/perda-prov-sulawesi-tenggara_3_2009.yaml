@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-tenggara_3_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-prov-sulawesi-tenggara_3_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/3165/Perda%20Provinsi%20Sultra%20No.03%20Tahun%202009.pdf
+sha256: 8e910042d99c3693e640031e272dd708b43474bc2c40deec765da07dadd827c0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2547
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
