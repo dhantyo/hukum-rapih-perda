@@ -1,0 +1,20 @@
+id: perda-kab-wajo_2_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-wajo_2_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/126381/PERDA%20NOMOR%202%20TAHUN%202019%20TENTANG%20RENCANA%20PEMBANGUNAN%20INDUSTRI.pdf
+sha256: aca4a8a6fd0fcc3632ad5d29af03024b1c9098d5a597ba2ba6ad1ac49a9cb62c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 1909
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
