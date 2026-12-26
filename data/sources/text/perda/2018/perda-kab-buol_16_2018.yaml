@@ -1,0 +1,26 @@
+id: perda-kab-buol_16_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-buol_16_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/108654/PERDA%20NO%2016%20TAHUN%202018%20TENTANG%20PERUBAHAN%20ATAS%20PERATURAN%20DAERAH%20NOMOR%2015%20TAHUN%202011%20TENTANG%20PAJAK%20MINERAL%20LOGAM%20DAN%20BATUAN.pdf
+sha256: a0a01972096dc47a27794417cfe91356bfcb67d17f4757f256d6ac35441136ae
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 540
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

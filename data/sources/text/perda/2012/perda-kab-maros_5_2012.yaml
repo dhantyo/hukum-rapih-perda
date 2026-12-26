@@ -1,0 +1,20 @@
+id: perda-kab-maros_5_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-maros_5_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/37133/PERDA-NOMOR-05-TAHUN-2012-TTG-PENATAAN-BATAS-WILAYAH.pdf
+sha256: f17d8b284a205344ea7ddfa4f1692160cc35d237200e71cc8545b9e7f9fb95c1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 1708
+  known: 0.899
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [90% of the words are known]

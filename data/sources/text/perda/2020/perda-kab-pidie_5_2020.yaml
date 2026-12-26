@@ -1,0 +1,27 @@
+id: perda-kab-pidie_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-pidie_5_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/161226/QANUN%20NOMOR%2005%20TAHUN%202020.pdf
+sha256: fabd8a2f91dcea98f8624765901237c7f8c55f62a5b44e0d43593401a40a095a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 30
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5734
+  known: 0.961
+  low_pages: []
+  doubtful_pages: [13, 25]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

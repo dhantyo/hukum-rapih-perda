@@ -1,0 +1,26 @@
+id: perda-kab-toba-samosir_2_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-toba-samosir_2_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/260043/Perda%20Toba%20Samosir%20No.2%20Tahun%202017.pdf
+sha256: f2fb3cec4e6d46eb21e82b0b982636e46e67a52c66c3a152cb2ace4d986ef436
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1131
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
