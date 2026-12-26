@@ -1,0 +1,26 @@
+id: perda-kab-dairi_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-dairi_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/395641/Perda%20Dairi%20No%201%20Thn%202019.pdf
+sha256: 94c09638900ccb7fdd48828a3b7667c4a6555805409bdaec2388d6aa9785b80c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1574
+  known: 0.968
+  low_pages: []
+  doubtful_pages: [7, 12, 13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-tuban_13_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-tuban_13_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/201018/13%202021%20pengelolaan%20kauangan%20daerah.pdf
+sha256: b73239280402e235e74611954b2bb9d7021c8fc105e0fa13d6293cfd13101095
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 120
+quality:
+  words: 21338
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

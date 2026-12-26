@@ -1,0 +1,27 @@
+id: perda-kab-luwu-timur_11_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-luwu-timur_11_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/395300/PERDA%20NO.11%20TAHUN%202008%20TTG%20PENGELOLAAN%20BARANG%20MILIK%20DAERAH_01.pdf
+sha256: 11de7ac6b1f1e86c9df46fe4a928a7bd09c99a6c93bf77f276adb1527abf7124
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 50
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 11615
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

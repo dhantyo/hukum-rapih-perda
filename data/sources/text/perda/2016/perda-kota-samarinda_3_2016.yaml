@@ -1,0 +1,20 @@
+id: perda-kota-samarinda_3_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-samarinda_3_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/53050/LD.%20Perda%20No.3%20Th.2016%20Ttg%20Perub%20Perda%2013%20Th.2011.PDF
+sha256: a108c556b3baa899ba67d683ee0db27396e15c73ef97256f1256d256fb640a8d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 33
+quality:
+  words: 5764
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

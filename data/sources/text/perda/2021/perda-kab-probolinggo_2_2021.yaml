@@ -1,0 +1,20 @@
+id: perda-kab-probolinggo_2_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-probolinggo_2_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/310710/PERDA-NO-2-TAHUN-2021TENTANG-PERUBAHAN-ANGGARAN-PENDAPATAN-DAN-BELANJA-DAERAH.pdf
+sha256: 09254c88b602924120f74ed33feabdc06025212f9390cfcb9f5728ca66cd5dcd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+quality:
+  words: 2260
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

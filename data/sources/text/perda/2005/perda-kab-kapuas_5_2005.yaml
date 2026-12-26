@@ -1,0 +1,26 @@
+id: perda-kab-kapuas_5_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kab-kapuas_5_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/239739/PERATURAN%20DAERAH%20%20NO.5%202005%20TENTANG%20RETRIBUSI%20PENGUJIAN%20KENDARAAN%20%20BERMOTOR.pdf
+sha256: 3019f495c9ad6813a2085ca69c7e9b4a41969aa4d3b583fdcaa268a639866c21
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2264
+  known: 0.97
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
