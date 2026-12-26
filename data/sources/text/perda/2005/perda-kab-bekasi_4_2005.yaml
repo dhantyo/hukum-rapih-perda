@@ -1,0 +1,20 @@
+id: perda-kab-bekasi_4_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kab-bekasi_4_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/345057/Perda%20Nomor%2004%20Tahun%202005%20ttg%20Perubahan%20Perda%20No.11%20thn%202000%20ttg%20Sumber%20pendapatan%20dan%20kekayaan%20desa.PDF
+sha256: 2ccf8c44b264402457babb075bf276e904335da880c44d2b174a1e70b55b4a74
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 818
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-purbalingga_1_1993
+jenis: perda
+tahun: '1993'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1993/perda-kab-purbalingga_1_1993.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/317578/Perda%20no%201%20%20tahun%201993%20ocr.pdf
+sha256: 86f9462db0d1eadd207dcbdf690aac307ceac9dfa165da0bfd38bae3fc8b910d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+quality:
+  words: 592
+  known: 0.948
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-tidore-kepulauan_9_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-tidore-kepulauan_9_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/115022/62.%20Perda%209_2011%20RPJMD%202010%20-%202015.pdf
+sha256: 18d17c7fcaa221be41be7dae890d6b6d22b07fcd64c95869f64dc2ee0d28153f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 133
+quality:
+  words: 26139
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [14]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 14: a picture and no text']

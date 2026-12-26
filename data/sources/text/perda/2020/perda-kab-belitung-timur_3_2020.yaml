@@ -1,0 +1,26 @@
+id: perda-kab-belitung-timur_3_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-belitung-timur_3_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/237098/PERDA%20Kab.%20Belitung%20Timur%20No.3%20Tahun%202020.pdf
+sha256: ff3cf83113e261bf248570f04944ae714f9607ab5a7b7d21d2455e5393bf0246
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 988
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

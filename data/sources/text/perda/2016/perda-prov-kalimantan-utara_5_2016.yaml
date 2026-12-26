@@ -1,0 +1,20 @@
+id: perda-prov-kalimantan-utara_5_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-prov-kalimantan-utara_5_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/425875/Perda%20Kaltara%2005-2016.pdf
+sha256: b17df7e48f9952e1d9d7f1b97b7eff90b6ed69907edbb7f6c09c5491c8e7075d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 25
+quality:
+  words: 3823
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
