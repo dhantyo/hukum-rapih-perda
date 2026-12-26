@@ -15,19 +15,19 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 842
-  known: 0.964
+  words: 926
+  known: 0.968
   low_pages: []
   doubtful_pages: [4]
-  blank_pages: [7]
+  blank_pages: []
   maps: []
   languages: {}
 checked:
-  by: Claude agent, from the picture alone
+  by: Claude agent, from the picture alone; amounts confirmed by a second reading
   'on': '2026-12-26'
   same: []
-  read: [5]
+  read: [5, 7]
   unreadable: []
   edge_rows: {}
-verdict: poor
-problems: ['page 7: a picture and no text']
+verdict: ok
+problems: []

@@ -16,6 +16,18 @@ uv run hukum-rapih --data-dir $P/data apply-answers                          # s
 Running `text-queue` again drops what is done and adds the next pages. Commit `data/` after each round.
 The queue files hold OCR's rows; the model is not shown them, so that it does not repeat their mistakes.
 
+## Checking amounts
+
+An agent copies text reliably, but in a blurred table it sometimes writes a wrong digit without a mark
+(2026-12-26: `perda-kab-kapuas_5_2006` page 7, found because the page's own totals did not fit). So a page
+with eight amounts or more is stored only when OCR gives the same digits for 95% of them. The others are
+read a second time, amounts only, from an enlarged picture by a reader who sees neither text; an amount is
+kept when OCR or that reader has the same digits, and is `⟦?⟧` otherwise. Totals that fit are no proof: a
+reader can have worked a digit out. Of the first 3,703 amounts checked so, 389 were dropped.
+
+Pages called blank are drawn again with a second PDF tool, and a page whose picture will not draw is
+`⟦tidak terbaca⟧`, not blank.
+
 ## Rules for a transcript
 
 - One printed line is one line, top to bottom, to the end of the page. Do not join lines or repair

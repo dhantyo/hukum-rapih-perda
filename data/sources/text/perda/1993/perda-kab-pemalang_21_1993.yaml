@@ -23,8 +23,8 @@ quality:
   maps: []
   languages: {}
 checked:
-  by: Claude agent, from the picture alone
-  'on': '2026-12-25'
+  by: Claude agent, from the picture alone; amounts confirmed by a second reading
+  'on': '2026-12-26'
   same: []
   read: [1, 5, 6, 7, 8, 9, 10, 11, 12, 17, 18, 20, 21, 22, 23, 24]
   unreadable: []

@@ -9,19 +9,19 @@ judge_version: 4
 read_on: '2026-12-26'
 pages: 17
 quality:
-  words: 3487
+  words: 3955
   known: 1.0
   low_pages: []
   doubtful_pages: []
-  blank_pages: [9, 10]
+  blank_pages: []
   maps: []
   languages: {}
 checked:
-  by: Claude agent, from the picture alone
+  by: Claude agent, from the picture alone; amounts confirmed by a second reading
   'on': '2026-12-26'
   same: []
-  read: [3, 4, 5, 6, 7, 8, 11, 12, 13, 14, 15, 16, 17]
+  read: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
   unreadable: []
   edge_rows: {}
-verdict: poor
-problems: ['page 9: a picture and no text', 'page 10: a picture and no text']
+verdict: ok
+problems: []
