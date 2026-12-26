@@ -1,0 +1,20 @@
+id: perda-kab-purworejo_3_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-purworejo_3_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/208575/PERDA%203%20TAHUN%202014.pdf
+sha256: fcf3f3c49ff58f84676d5ace5b35c394970f1647843dd1305bc6055484ce29a8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 25
+quality:
+  words: 4562
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
