@@ -1,0 +1,20 @@
+id: perda-kota-pasuruan_11_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-pasuruan_11_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/84468/Perda.11-2017.Perubahan%20APBD%20TA.%202017.pdf
+sha256: 337df0638a7a4c115540c0cad74c6f04636b278c8c788fcfc48029f040002f18
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+quality:
+  words: 2850
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

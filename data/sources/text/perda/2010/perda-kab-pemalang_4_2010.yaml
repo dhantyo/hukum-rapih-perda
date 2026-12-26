@@ -1,0 +1,22 @@
+id: perda-kab-pemalang_4_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-pemalang_4_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/310901/perda%20pemalang%204%202010%20ocr.pdf
+sha256: e66996131e70d803b4b4c0218f897ba422e4dfb0fb0b427bb2d12f605dc33ee1
+bpk_sha256: 1034b71178d3517a883c6b8cf2841cdb905388da5d2ec911354f767af87f1f79
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 2019
+  known: 0.962
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

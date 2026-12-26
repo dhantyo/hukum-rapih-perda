@@ -1,0 +1,20 @@
+id: perda-kab-banjarnegara_4_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-banjarnegara_4_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/114208/LD%204%20(PERUBAHAN%20KEDUA%20KHAMER).pdf
+sha256: 8fae402858b2560ada5bda4d0cc56f05c5e35f70dd2f60e92ded3485b7901052
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+quality:
+  words: 929
+  known: 0.95
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

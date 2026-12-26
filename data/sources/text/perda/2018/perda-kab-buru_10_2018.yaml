@@ -1,0 +1,26 @@
+id: perda-kab-buru_10_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-buru_10_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/103271/10%20Penyertaan%20Modal%20Pada%20Perusahan%20Nusa%20Gelang.pdf
+sha256: e5d891d6b7e1ad94abaf46fdaa742b28439ed7ad33d84b2452d17682bc779746
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1195
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

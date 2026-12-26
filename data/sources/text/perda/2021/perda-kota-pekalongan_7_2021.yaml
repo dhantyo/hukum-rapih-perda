@@ -1,0 +1,26 @@
+id: perda-kota-pekalongan_7_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-pekalongan_7_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/193016/60LD%20Nomor%207%20Tahun%202021%20Sistem%20Drainase.pdf
+sha256: 55a32db6ef21ac820ffa16a5f3408f953dddcf892ed0378fbeada3161ebd71c9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 24
+ocr:
+  engine: indra
+  version: 1
+  pages: [18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5012
+  known: 0.992
+  low_pages: []
+  doubtful_pages: [18]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

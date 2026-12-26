@@ -1,0 +1,20 @@
+id: perda-kota-bogor_8_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kota-bogor_8_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/351183/8.%20PERATURAN%20DAERAH%20NO%208%20TAHUN%202008%20TENTANG%20RETRIBUSI%20PEMAKAIAN%20KEKAYAAN%20DAERAH.pdf
+sha256: c7c359cc51fd348d9e8f0ac2a923a2cf415976c3166bbc8035b734c273a50d23
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+quality:
+  words: 3353
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

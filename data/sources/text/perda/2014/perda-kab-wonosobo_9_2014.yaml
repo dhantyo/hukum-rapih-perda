@@ -1,0 +1,23 @@
+id: perda-kab-wonosobo_9_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-wonosobo_9_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/299410/Perda%20Wonosobo%209%202014.pdf
+sha256: 54f3d9f1e7e0f309479647976043890c4aade24aa5b8c6b99d266110507bf509
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+quality:
+  words: 3354
+  known: 0.503
+  low_pages: [5, 6, 7, 8, 9, 10, 11]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [50% of the words are known, 'page 5: under 70% of its words known', 'page 6: under 70% of its
+    words known', 'page 7: under 70% of its words known', 'page 8: under 70% of its words known', 'page
+    9: under 70% of its words known', 'page 10: under 70% of its words known', 'page 11: under 70% of
+    its words known']

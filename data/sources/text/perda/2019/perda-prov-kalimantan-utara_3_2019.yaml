@@ -1,0 +1,28 @@
+id: perda-prov-kalimantan-utara_3_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-prov-kalimantan-utara_3_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/254568/PERDA-3%20Tahun%202019_1.pdf
+sha256: 824be3b9ab32ffda9834f7a0211ae6828836f27e1a706990fc6e6ec8cb15532b
+bpk_sha256: 2b8ecba573d527fc269d1673afa8130b1f5ad4bb992f3d99a6da3fbf7d8300e1
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1867
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

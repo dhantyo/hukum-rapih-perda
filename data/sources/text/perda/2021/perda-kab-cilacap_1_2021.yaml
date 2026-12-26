@@ -1,0 +1,26 @@
+id: perda-kab-cilacap_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-cilacap_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/164129/Peraturan_Daerah_Kabupaten_Cilacap_Nomor_1_th_2021.pdf
+sha256: 080cbf350414f427214038dfb2096dbec9daa5a9f4f998794a96e49b1425feeb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 125
+ocr:
+  engine: indra
+  version: 1
+  pages: [114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 25607
+  known: 0.953
+  low_pages: [20]
+  doubtful_pages: [114, 118, 123]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 20: under 70% of its words known']

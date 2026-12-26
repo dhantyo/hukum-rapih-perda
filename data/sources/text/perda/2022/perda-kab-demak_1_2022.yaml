@@ -1,0 +1,20 @@
+id: perda-kab-demak_1_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-demak_1_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/210731/perda-no-1-tahun-2022.pdf
+sha256: 1e3738598012b6bbd43bdc71c89704c86e4733f4f23204c193b88653ab71b751
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 59
+quality:
+  words: 10800
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

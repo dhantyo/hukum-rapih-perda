@@ -1,0 +1,20 @@
+id: perda-prov-bali_2_2003
+jenis: perda
+tahun: '2003'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2003/perda-prov-bali_2_2003.doc
+bpk_url: https://peraturan.bpk.go.id/Download/77069/Perda_2003_2.doc
+sha256: 7fd7563041fcad536ca6b1ed32af44e69d296afe46777ec8ae85200536bfdb9e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+quality:
+  words: 1374
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

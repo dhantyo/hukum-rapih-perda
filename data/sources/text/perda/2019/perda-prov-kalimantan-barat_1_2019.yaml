@@ -1,0 +1,20 @@
+id: perda-prov-kalimantan-barat_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-prov-kalimantan-barat_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/122564/Perda%20No%201%20Tahun%202019%20ttg%20rencana-zonasi-wilayah-pesisir%20N.pdf
+sha256: cf168b47f4a79c2f8ea7d400e7a24577aeed74d70854ccc8e140fa263d9d5c4d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 38
+quality:
+  words: 8622
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

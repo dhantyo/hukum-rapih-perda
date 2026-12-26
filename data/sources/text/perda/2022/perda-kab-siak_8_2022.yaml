@@ -1,0 +1,26 @@
+id: perda-kab-siak_8_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-siak_8_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/280335/PERDA%20NO%208%20TAHUN%202022.pdf
+sha256: 41c6b6ff992ed0678ad6156b0e3e091b0792f0846c8ec99bd2d0c920be0341da
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 583
+  known: 0.988
+  low_pages: []
+  doubtful_pages: [3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
