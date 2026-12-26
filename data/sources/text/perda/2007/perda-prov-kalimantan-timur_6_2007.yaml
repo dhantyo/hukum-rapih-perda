@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-timur_6_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-prov-kalimantan-timur_6_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/89692/Perda%20Paser%202007-06%20ttg%20Keuangan%20Desa.pdf
+sha256: 8ed98ae97b7c91f9425c6555c047c2fcdca62c093810ad66840e7a910c465992
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1890
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

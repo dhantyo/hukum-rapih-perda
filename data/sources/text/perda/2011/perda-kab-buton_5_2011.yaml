@@ -1,0 +1,20 @@
+id: perda-kab-buton_5_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-buton_5_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/399723/Perda%20Buton%205-2011%20OTK%20Kecamatan%20dan%20Kelurahan.pdf
+sha256: 17a4cc239da24a9dc75109dbb0ce5c8d96a11c573ae15ca9fea4cd818a70d857
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 1598
+  known: 0.96
+  low_pages: [7]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 7: under 70% of its words known']
