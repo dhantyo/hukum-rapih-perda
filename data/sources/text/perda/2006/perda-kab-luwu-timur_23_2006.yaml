@@ -1,0 +1,26 @@
+id: perda-kab-luwu-timur_23_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kab-luwu-timur_23_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/395225/PERDA%20NO.23%20TAHUN%202006%20TTG%20PEDOMAN%20PEMBENTUKAN%20%26%20PENETAPAN%20PERATURAN%20DESA_01.pdf
+sha256: a14f07b6cb73edea5b695c6c0c83392f40a2b9b52094d98e0188930e35eabbee
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1147
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

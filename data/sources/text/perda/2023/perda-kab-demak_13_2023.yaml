@@ -1,0 +1,27 @@
+id: perda-kab-demak_13_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-demak_13_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/336600/2023-perda-13.pdf
+sha256: e345bb0f5b5f6e708f0180f62dba5b34addd553843d57f4efec6d8eb330e6452
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 34
+ocr:
+  engine: indra
+  version: 1
+  pages: [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31,
+    32, 33, 34]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4085
+  known: 0.96
+  low_pages: []
+  doubtful_pages: [11, 17, 29]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

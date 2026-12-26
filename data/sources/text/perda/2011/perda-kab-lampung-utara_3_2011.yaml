@@ -1,0 +1,20 @@
+id: perda-kab-lampung-utara_3_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-lampung-utara_3_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/106204/PERDA%20LAMPURA%2003.2011%20RETRIBUSI%20DI%20RSD%20RYACUDU.pdf
+sha256: f1ad7fb3a9f5a39f59550210df4d052d60c5daa997dc3b034e611e152741f095
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 44
+quality:
+  words: 8872
+  known: 0.949
+  low_pages: [43]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 43: under 70% of its words known']
