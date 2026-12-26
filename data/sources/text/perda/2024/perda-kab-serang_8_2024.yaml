@@ -1,0 +1,30 @@
+id: perda-kab-serang_8_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-serang_8_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/375176/PERDA%20NOMOR%208%20TENTANG%20RENCANA%20PEMBANGUNAN%20JANGKA%20PANJANG%20DAERAH%20TAHUN%202025-2045.pdf
+sha256: 5137e8c18296fd8bb063a2ac63b26b9d594ad69ddfaefc1f192c48b5eceb71cc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 510
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 8, 510]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 109305
+  known: 0.967
+  low_pages: [25, 79, 81, 121, 122, 147, 148, 149, 288, 504]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 25: under 70% of its words known', 'page 79: under 70% of its words known', 'page 81:
+    under 70% of its words known', 'page 121: under 70% of its words known', 'page 122: under 70% of its
+    words known', 'page 147: under 70% of its words known', 'page 148: under 70% of its words known',
+  'page 149: under 70% of its words known', 'page 288: under 70% of its words known', 'page 504: under
+    70% of its words known']

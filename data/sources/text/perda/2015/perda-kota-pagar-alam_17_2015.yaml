@@ -1,0 +1,26 @@
+id: perda-kota-pagar-alam_17_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-pagar-alam_17_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/310/Perda-17-th-2015.pdf
+sha256: 32978a2b5997054ab458b86431bf045944ab08fe3f265f0a84f1400386450aa9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1333
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

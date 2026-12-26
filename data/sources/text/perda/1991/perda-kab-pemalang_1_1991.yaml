@@ -1,0 +1,26 @@
+id: perda-kab-pemalang_1_1991
+jenis: perda
+tahun: '1991'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1991/perda-kab-pemalang_1_1991.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/362249/Perda%20Kab.%20Pemalang%20Tahun%201991%20No%201_ocr.pdf
+sha256: b88e223c0c9486737101d2a18ea72c40352e3c52c68a4480b23bec526a75704f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2438
+  known: 0.939
+  low_pages: []
+  doubtful_pages: [8, 12, 13, 16]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

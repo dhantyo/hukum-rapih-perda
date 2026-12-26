@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-timur_12_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-prov-kalimantan-timur_12_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/21807/perda_prov_kaltim_12_2012_PERTANGGUNGJAWABAN_APBD_2011.pdf
+sha256: 5146c1686e782593207abf080fde2e3db6b4502a0a3b91556339ce67f455fb3f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1499
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

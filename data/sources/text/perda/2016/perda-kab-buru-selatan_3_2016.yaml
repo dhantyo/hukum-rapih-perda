@@ -1,0 +1,26 @@
+id: perda-kab-buru-selatan_3_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-buru-selatan_3_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/232356/PERDA%20BURSEL%20NO%203%20TAHUN%202016%20(ekstrak).pdf
+sha256: 7eb3e79146ff39b5f35bbff4e658710a9df837e657a619729350f8c5fb161f15
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1934
+  known: 0.982
+  low_pages: []
+  doubtful_pages: [13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

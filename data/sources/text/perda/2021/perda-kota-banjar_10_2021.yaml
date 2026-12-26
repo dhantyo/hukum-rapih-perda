@@ -1,0 +1,20 @@
+id: perda-kota-banjar_10_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-banjar_10_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/212252/perda%20nomor%2010%20tahun%202021%20ttg%20penyertaan%20modal%20bjb.pdf
+sha256: 3296b407f8f84fd2f286a52af4e370ef83489a3d36af0faf84eccf3824bbebc4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+quality:
+  words: 1228
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

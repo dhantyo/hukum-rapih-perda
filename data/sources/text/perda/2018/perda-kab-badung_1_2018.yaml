@@ -1,0 +1,20 @@
+id: perda-kab-badung_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-badung_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/86334/Perda.%20No.%201%20Tahun%202018.pdf
+sha256: 84d59a88fe38622b0454fc04832dc5768a1519417f7d78efc989e7f55bcdc43d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 32
+quality:
+  words: 5209
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

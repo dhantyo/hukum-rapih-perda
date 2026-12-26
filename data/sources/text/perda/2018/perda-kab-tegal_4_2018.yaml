@@ -1,0 +1,20 @@
+id: perda-kab-tegal_4_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-tegal_4_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/159270/Perda%204%20tahun%202018.pdf
+sha256: f6df728e5b475550f15eee14e6772af521e6094ef595393c8bf2fbcf0d3c79f4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 23
+quality:
+  words: 5268
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

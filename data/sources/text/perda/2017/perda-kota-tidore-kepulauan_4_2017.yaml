@@ -1,0 +1,20 @@
+id: perda-kota-tidore-kepulauan_4_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-tidore-kepulauan_4_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/82645/PERDA%20NO%204%20TAHUN%202017%20TENTANG%20PENEYERTAAN%20MODAL%20PEMERINTAH%20DAERAH%20KEPADA%20PERUSAHAAN%20AMAN%20MANDIRI.pdf
+sha256: 7040a1bd05ac4d4674ebed4066c38eda1c3297eee5501aed04f5a7d9c0f71f38
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 1444
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [10]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 10: a picture and no text']

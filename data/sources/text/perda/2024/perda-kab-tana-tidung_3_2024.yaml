@@ -1,0 +1,28 @@
+id: perda-kab-tana-tidung_3_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-tana-tidung_3_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/369259/Perda%20KTT%2003-2024.pdf
+sha256: 3d943dbdf6e3b372ef606f747d4653abb84d3f412fd0498771fa78b4e319c059
+bpk_sha256: c6f413accc598f53e551a8a1659e1a105dd47ec0babd24d8f002acf3a931e11e
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1481
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

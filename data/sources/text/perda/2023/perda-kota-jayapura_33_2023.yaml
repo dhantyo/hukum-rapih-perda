@@ -1,0 +1,20 @@
+id: perda-kota-jayapura_33_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-jayapura_33_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/370998/PERDA%20NOMOR%2033%20TAHUN%202023.pdf
+sha256: aff1a3f527d63c5ce915ccc8206c854481d7aaf47a24fa1f06688d34f30ad41b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 115
+quality:
+  words: 16883
+  known: 0.979
+  low_pages: [79, 80]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 79: under 70% of its words known', 'page 80: under 70% of its words known']

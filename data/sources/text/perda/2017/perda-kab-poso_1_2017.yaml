@@ -1,0 +1,20 @@
+id: perda-kab-poso_1_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-poso_1_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/52031/Perda%20No%201%20Tahun%202017%20ttg%20Perubahan%20Perda%20No%207%20Tahun%202011.pdf
+sha256: 1295930ce2941cd8a61141b0e0364c91821a5210842d473f4fd2962216c6e59b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+quality:
+  words: 594
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

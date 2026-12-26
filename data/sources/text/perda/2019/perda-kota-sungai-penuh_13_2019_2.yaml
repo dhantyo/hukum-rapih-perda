@@ -1,0 +1,20 @@
+id: perda-kota-sungai-penuh_13_2019_2
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-sungai-penuh_13_2019_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/115311/LAMPIRAN.pdf
+sha256: 7c908370685c980aca35c347020446e435298d96d1232bf1b998c42cb55a9f05
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 28
+quality:
+  words: 6009
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [28]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 28: a picture and no text']

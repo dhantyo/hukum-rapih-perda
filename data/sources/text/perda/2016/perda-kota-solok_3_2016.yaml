@@ -1,0 +1,20 @@
+id: perda-kota-solok_3_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-solok_3_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/9621/PERDA%20No.%203%20TH%202016%20TTG%20RPJM.pdf
+sha256: 55a966afccc6080d946d3e83dc4d172bd6895c6dbd95586cb86f826805cc19c4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 1723
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

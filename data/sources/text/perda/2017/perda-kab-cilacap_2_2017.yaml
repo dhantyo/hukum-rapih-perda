@@ -1,0 +1,20 @@
+id: perda-kab-cilacap_2_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-cilacap_2_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/186333/Perda_Clp_2017_02.pdf
+sha256: 81f3307fa08a956eb6809d48afd0057142c2c2deabaefa31e4d1fecb99412a11
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 2290
+  known: 0.978
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
