@@ -1,0 +1,27 @@
+id: perda-kota-metro_5_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-metro_5_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382338/Perda%20No.%205%20Tahun%202019%20ttg%20Pencegahan%20Thd%20Penyalahgunaan%20dan%20Peredaran%20Gelap%20Narkotika%20dan%20Prekursor.pdf
+sha256: 9fdd778e2145e7979ee9fda5ef45130e159c10bbd96094a8b481ce4a4e9e18ee
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 29
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6651
+  known: 0.995
+  low_pages: []
+  doubtful_pages: [23]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
