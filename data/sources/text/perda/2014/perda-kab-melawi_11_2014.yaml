@@ -1,0 +1,26 @@
+id: perda-kab-melawi_11_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-melawi_11_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/245173/Perda%20No%2011%20Tahun%202014%20tentang%20Retribusi%20Perpanjangan%20Izin%20Memperkerjakan%20Tenaga%20Kerja%20Asing.pdf
+sha256: 31c818b14ccf2bff8f0b1a880bbc9917c65d22f725cfd230f5fb08c86eab4f02
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2462
+  known: 0.988
+  low_pages: []
+  doubtful_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
