@@ -1,0 +1,26 @@
+id: perda-kab-bangka_4_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-bangka_4_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/301079/Salinan%20Perda%20No.%204%20Tahun%2021018%20ttg%20Penyelengaraan%20Penanggulangan%20Bencana%20Daerah.pdf
+sha256: 5e8c29978897383f445d0d67d88596e4e871b54595fe3957a4606729d7c67eac
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 25
+ocr:
+  engine: indra
+  version: 1
+  pages: [25]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5793
+  known: 0.993
+  low_pages: []
+  doubtful_pages: [25]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

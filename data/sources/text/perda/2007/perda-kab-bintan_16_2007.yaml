@@ -1,0 +1,26 @@
+id: perda-kab-bintan_16_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-bintan_16_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/58386/Perda%20Kab.%20Bintan%20No.%2016%20Tahun%202007.pdf
+sha256: 5065c97371b4ccfe4e5d7c6b3a137de3edd51408e79418594f924f3d965fd285
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1799
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
