@@ -1,0 +1,20 @@
+id: perda-kota-makassar_3_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-makassar_3_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/35019/PERDA-No.3-2015-ttg-PEMBENTUKAN-KECAMATAN-KEPULAUAN-SANGKARRANG-1.pdf
+sha256: a2e42fe162db3484096b769488caf35106e10a1fdfcff9b9e0cf60d32c68d9d1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 1477
+  known: 0.883
+  low_pages: [12]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known, 'page 12: under 70% of its words known']

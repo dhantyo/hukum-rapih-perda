@@ -1,0 +1,26 @@
+id: perda-kota-pontianak_11_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-pontianak_11_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/50723/PERDA-NO-11-TAHUN-2016-TTG-PENCEGAHAN%20DAN%20PENINGKATAN%20KUALITAS%20TERHADAP%20PERUMAHAN%20KUMUH.pdf
+sha256: 085c897066bb4b12734f790e6bf580d25c18d6aa16413e9e0e00350fc32d5aa8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 80
+ocr:
+  engine: indra
+  version: 1
+  pages: [46]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 13138
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
