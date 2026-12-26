@@ -1,0 +1,20 @@
+id: perda-kota-bogor_10_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-bogor_10_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/201112/PERATURAN%20DAERAH%20KOTA%20BOGOR%20NOMOR%2010%20TAHUN%202021.pdf
+sha256: 054721203ffa50b43971db8b9b7a21fd0c997167721fd3b9d070446531c47b39
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+quality:
+  words: 2991
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-prov-daerah-istimewa-yogyakarta_7_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-prov-daerah-istimewa-yogyakarta_7_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/184/Perda%20DIY%20No.%207%20Tahun%202016%20ttg%20Baku%20Mutu%20Air%20Limbah.pdf
+sha256: 99a76d435b4e2f0d585e9cd9509b7e04ce325c5461afea19d700741ee901ed9b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 53
+quality:
+  words: 6422
+  known: 0.948
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [53]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 53: a picture and no text']

@@ -1,0 +1,20 @@
+id: perda-kab-probolinggo_10_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-probolinggo_10_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/11419/10%20tahun%202015.pdf
+sha256: dcff547863f405ac22cb635ef7cc313a8cb0fc14eadd42cc4bc5bf45585a5347
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+quality:
+  words: 3547
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

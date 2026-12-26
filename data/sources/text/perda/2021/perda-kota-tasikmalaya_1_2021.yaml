@@ -1,0 +1,26 @@
+id: perda-kota-tasikmalaya_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-tasikmalaya_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/203247/NOMOR%20%201%20TAHUN%202021%20PERTANGGUNGJAWABAN%20APBD%20TA%202020.pdf
+sha256: 50a2bc063902d4be8db6b35f026c27ebe9b4ecb3a61cb5a12dbe08610f4834a9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1860
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
