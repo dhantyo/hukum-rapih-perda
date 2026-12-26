@@ -1,0 +1,20 @@
+id: perda-kota-padang-panjang_3_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-padang-panjang_3_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/9868/Perda%20No.%203%20Tahun%202016.pdf
+sha256: 4e7ba187e0ae79fdd6aed5cca21b6200754ecf410b9bc192766493522895b2d2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 64
+quality:
+  words: 13126
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

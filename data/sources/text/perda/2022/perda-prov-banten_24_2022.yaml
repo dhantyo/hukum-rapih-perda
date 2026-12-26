@@ -1,0 +1,26 @@
+id: perda-prov-banten_24_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-prov-banten_24_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/263863/Pergub%20No.%2024.pdf
+sha256: b39c74caeae7dcfe7b2a010c4cc95a6b4b581a6298daed240e858a56ed606674
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1222
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

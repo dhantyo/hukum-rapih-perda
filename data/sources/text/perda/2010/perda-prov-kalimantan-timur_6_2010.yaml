@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-timur_6_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-prov-kalimantan-timur_6_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/22135/PERDA_prov_kaltim_6_2010_APBD_PROV_KALTIM_2011.pdf
+sha256: 0854777f2bac3d6b3b0b522cbbdc631fdb38d012acec66a044b1388969c164a4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1588
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

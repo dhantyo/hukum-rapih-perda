@@ -1,0 +1,29 @@
+id: perda-prov-sulawesi-tenggara_2_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-prov-sulawesi-tenggara_2_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/347641/PERDA%20NO%202%20TAHUN%202024.pdf
+sha256: 6cd1a043ea7f9d997651ac848d7cb2e0f80d14d74e9daaff525a728685f829a0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 910
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 844, 909, 910]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 144370
+  known: 0.923
+  low_pages: [737, 738, 739, 741]
+  doubtful_pages: [909]
+  blank_pages: []
+  maps: [755]
+  languages:
+    cs: [740]
+verdict: poor
+problems: ['page 737: under 70% of its words known', 'page 738: under 70% of its words known', 'page 739:
+    under 70% of its words known', 'page 741: under 70% of its words known']

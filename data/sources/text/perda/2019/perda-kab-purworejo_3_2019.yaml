@@ -1,0 +1,20 @@
+id: perda-kab-purworejo_3_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-purworejo_3_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/126906/NOMOR%203%20TAHUN%202019%20(PENGELOLAAN%20SAMPAH).pdf
+sha256: c9e5dd57e8d052748c87c4d0749bfa158bf4ebd5597363932a27fee0dcac1650
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+quality:
+  words: 3260
+  known: 0.978
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
