@@ -1,0 +1,20 @@
+id: perda-kota-tasikmalaya_3_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-tasikmalaya_3_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/205583/3%20RETRIBUSI%20PERIZINAN%20TERTENTU.pdf
+sha256: 76ff39c8973163bdaed1bb8b81704678c31206d76a432cefd1b8a139b56b7908
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 30
+quality:
+  words: 5973
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

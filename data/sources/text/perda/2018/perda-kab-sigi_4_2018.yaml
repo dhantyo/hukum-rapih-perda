@@ -1,0 +1,20 @@
+id: perda-kab-sigi_4_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-sigi_4_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/103108/Perda_Nomor_4_Tahun_2018_tentang_Pengelolaan_Barang_Milik_Daerah.pdf
+sha256: c175c0eb02e1e56b01fc51b39501ac91072ae37d11dbc7533ee4136dfa230b72
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 179
+quality:
+  words: 49895
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
