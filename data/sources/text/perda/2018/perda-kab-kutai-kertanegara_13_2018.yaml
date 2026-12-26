@@ -1,0 +1,26 @@
+id: perda-kab-kutai-kertanegara_13_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-kutai-kertanegara_13_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/239765/PERDA%20NO.%2013%20TAHUN%202018%20TENTANG%20PERUBAHAN%20ATAS%20PERDA%20KAB%20KUKAR%20NO%203%20TAHUN%202014%20TENTANG%20PENYERTAAN%20MODAL%20DAERAH%20KEDALAM%20PE~1.pdf
+sha256: 9e8dcf94d664676880dec3c2317a94112e2f1049e07c9a002aa5d56e39a7b700
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1129
+  known: 0.96
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

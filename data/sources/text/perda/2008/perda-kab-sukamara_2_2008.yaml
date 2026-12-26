@@ -1,0 +1,20 @@
+id: perda-kab-sukamara_2_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-sukamara_2_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/74886/Perda%202%20Tahun%202008.pdf
+sha256: 2334cdcb5a3b2076e82e87d0831bbf583fe71643bc7345de16dc19388ef789a0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 1517
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [8]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 8: a picture and no text']
