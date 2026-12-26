@@ -1,0 +1,26 @@
+id: perda-kab-nias_21_1998
+jenis: perda
+tahun: '1998'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1998/perda-kab-nias_21_1998.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/252962/KAB_NIAS_21_1998_compare.pdf
+sha256: 1e3006d65399f99f06340dd54bb3fb0fc0a8ba67cf86d0c7eea050c94ecd44a8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2059
+  known: 0.837
+  low_pages: []
+  doubtful_pages: [3, 4, 5, 6, 7, 8, 9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [84% of the words are known]

@@ -1,0 +1,20 @@
+id: perda-kab-sumba-tengah_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-sumba-tengah_5_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/138762/Perda%20No.5%20Tahun%202020%20ttg%20Penyesuaian%20Kec%20Umbu%20Ratu%20Nggay.pdf
+sha256: d4cda4513cc8be889654157fad8279b7a10f3c53a3498c061d077ad93d0709ac
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 149
+quality:
+  words: 42238
+  known: 0.818
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [82% of the words are known]

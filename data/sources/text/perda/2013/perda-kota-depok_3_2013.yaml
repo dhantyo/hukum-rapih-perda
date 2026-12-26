@@ -1,0 +1,20 @@
+id: perda-kota-depok_3_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kota-depok_3_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/155584/PERDA%20KOTA%20DEPOK%20THN%202013%20NO%2003%20TTG%20PEDOMAN%20PERLINDUNGAN%20DAN%20PENGELOLAAN%20LH.pdf
+sha256: 3ea3e6e7423ffa45255c43c1c20dcb1d1f6b5607938fcd43c5617e5d183b434e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 89
+quality:
+  words: 15432
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

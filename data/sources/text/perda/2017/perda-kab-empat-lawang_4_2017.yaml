@@ -1,0 +1,26 @@
+id: perda-kab-empat-lawang_4_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-empat-lawang_4_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/227911/PERDA-KABUPATEN-EMPAT-LAWANG-NOMOR-4-TAHUN-2013.compressed.pdf
+sha256: de10f15c2d4eebd5d908f8a7f55e66ac9953c807870bf5cd0f591bc6773bd2ca
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3827
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
