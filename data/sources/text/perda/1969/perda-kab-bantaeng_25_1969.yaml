@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_25_1969
+jenis: perda
+tahun: '1969'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1969/perda-kab-bantaeng_25_1969.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401220/PERDA%20Nomor%2025%20Tahun%201969%20Tentang%20Pajak%20Perusahaan.pdf
+sha256: ef7f546529047d992a58131126e4d119a5e63998fe9759bfa9e4ad2af5ac3ceb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1145
+  known: 0.912
+  low_pages: []
+  doubtful_pages: [1, 6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

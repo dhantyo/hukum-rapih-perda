@@ -1,0 +1,26 @@
+id: perda-kab-banggai-kepulauan_7_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-banggai-kepulauan_7_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/259594/(334)%20PERDA_NOMOR_7_TAHUN_2015.pdf
+sha256: d67562473019059bbf7a0cbc8ca665ec9019f82aff7d9f78562552fe6b57911e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 697
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

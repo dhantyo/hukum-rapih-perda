@@ -1,0 +1,45 @@
+id: perda-prov-jawa-tengah_8_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-prov-jawa-tengah_8_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/372315/2024pd0033008.pdf
+sha256: e3d70fa0845b22ca913b4731fabba0bfe385e2306dfe444847ca02afa6b19baa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 362
+ocr:
+  engine: indra
+  version: 1
+  pages: [313]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 70881
+  known: 0.907
+  low_pages: [26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 226, 227, 228, 229, 230, 231, 232, 233,
+    234, 235, 236, 237, 238, 239, 240, 241, 242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253,
+    254, 255, 256]
+  doubtful_pages: [313]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 26: under 70% of its words known', 'page 27: under 70% of its words known', 'page 28:
+    under 70% of its words known', 'page 29: under 70% of its words known', 'page 30: under 70% of its
+    words known', 'page 31: under 70% of its words known', 'page 32: under 70% of its words known', 'page
+    33: under 70% of its words known', 'page 34: under 70% of its words known', 'page 35: under 70% of
+    its words known', 'page 36: under 70% of its words known', 'page 37: under 70% of its words known',
+  'page 226: under 70% of its words known', 'page 227: under 70% of its words known', 'page 228: under
+    70% of its words known', 'page 229: under 70% of its words known', 'page 230: under 70% of its words
+    known', 'page 231: under 70% of its words known', 'page 232: under 70% of its words known', 'page
+    233: under 70% of its words known', 'page 234: under 70% of its words known', 'page 235: under 70%
+    of its words known', 'page 236: under 70% of its words known', 'page 237: under 70% of its words known',
+  'page 238: under 70% of its words known', 'page 239: under 70% of its words known', 'page 240: under
+    70% of its words known', 'page 241: under 70% of its words known', 'page 242: under 70% of its words
+    known', 'page 243: under 70% of its words known', 'page 244: under 70% of its words known', 'page
+    245: under 70% of its words known', 'page 246: under 70% of its words known', 'page 247: under 70%
+    of its words known', 'page 248: under 70% of its words known', 'page 249: under 70% of its words known',
+  'page 250: under 70% of its words known', 'page 251: under 70% of its words known', 'page 252: under
+    70% of its words known', 'page 253: under 70% of its words known', 'page 254: under 70% of its words
+    known', 'page 255: under 70% of its words known', 'page 256: under 70% of its words known']

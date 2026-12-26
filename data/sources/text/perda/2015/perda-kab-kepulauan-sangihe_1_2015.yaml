@@ -1,0 +1,26 @@
+id: perda-kab-kepulauan-sangihe_1_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-kepulauan-sangihe_1_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/63539/PERDA%20NO%201%20TAHUN%202015.pdf
+sha256: 600e8d51e7cbb8a27257379112911366c802076f2bab27681c909879692bc48f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1560
+  known: 0.99
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-selatan_6_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-prov-kalimantan-selatan_6_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/330088/Perda%20Kalsel%20Th%202023%20No%206.pdf
+sha256: e29851f02d94c82ba154bed2e29fd9222c618bc2c28ca9aa2cad67dc8578d35a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 151
+ocr:
+  engine: indra
+  version: 1
+  pages: [151]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 15831
+  known: 0.971
+  low_pages: [22]
+  doubtful_pages: [151]
+  blank_pages: [1]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 22: under 70% of its words known', 'page 1: a picture and no text']

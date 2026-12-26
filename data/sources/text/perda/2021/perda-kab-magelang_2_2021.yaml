@@ -1,0 +1,26 @@
+id: perda-kab-magelang_2_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-magelang_2_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/181350/264189984-perda-2-2021-penyelenggaraan-kearsipan.pdf
+sha256: 21118d0dff958fb550443ebdd5a0e9d8a323454e85b6a1868a3878719a78c167
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 32
+ocr:
+  engine: indra
+  version: 1
+  pages: [23]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 7265
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

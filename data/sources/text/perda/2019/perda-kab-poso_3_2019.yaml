@@ -1,0 +1,20 @@
+id: perda-kab-poso_3_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-poso_3_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/170025/2019perdaposokab3.pdf
+sha256: a20ff97901b9e9ab641db8b37bcb96b391587b317944f776b6d6b24c9173a1be
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 5
+quality:
+  words: 1034
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

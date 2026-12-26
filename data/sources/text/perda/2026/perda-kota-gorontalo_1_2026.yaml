@@ -1,0 +1,26 @@
+id: perda-kota-gorontalo_1_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kota-gorontalo_1_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/425521/PERDA%20NOMOR%201%20TAHUN%202026%20TTG%20PERUBAHAN%20KETIGA%20ATAS%20PERATURAN%20DAERAH%20NOMOR%205%20TAHUN%202016%20TTG%20PEMBENTUKAN%20DAN%20SUSUNAN%20PERANGKAT%20DAERAH.pdf
+sha256: 20e3556c5e4c96ea51aafa52ae6ebe3cadd4e4aa461faea1d3450b664b4e1701
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1502
+  known: 0.969
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

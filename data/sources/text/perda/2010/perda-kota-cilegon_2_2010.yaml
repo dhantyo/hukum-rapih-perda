@@ -1,0 +1,20 @@
+id: perda-kota-cilegon_2_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-cilegon_2_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/8314/Perda-No.-2-Th.-2010.pdf
+sha256: 632759c8d14391f2454164491efb7483f96c33121bd34ff4ef321aff12320336
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 19
+quality:
+  words: 2060
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

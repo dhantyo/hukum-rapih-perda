@@ -1,0 +1,26 @@
+id: perda-kab-tulungagung_2_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-tulungagung_2_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/286416/PERDA%20NOMOR%202%20TAHUN%202022%20TENTANG%20PERTANGGUNGJAWABAN%20PELAKSANAAN%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TAHUN%20ANGGARAN%202021.pdf
+sha256: ef63d67a013cb693f50882be32b5f42bbae099ddfe69466265ac64dd86a88f7b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1875
+  known: 0.978
+  low_pages: []
+  doubtful_pages: [11, 12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

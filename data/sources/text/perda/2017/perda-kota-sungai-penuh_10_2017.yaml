@@ -1,0 +1,20 @@
+id: perda-kota-sungai-penuh_10_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-sungai-penuh_10_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/64016/10.%20PERDA%20TENTANG%20PENGELOLAAN%20BARANG%20MILIK%20DAERAH.pdf
+sha256: d41e88e767461a5ee38078e6e982a2089a0a0e150802b314e135b155a3b9fcf2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 324
+quality:
+  words: 50213
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

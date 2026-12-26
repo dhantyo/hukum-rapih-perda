@@ -1,0 +1,26 @@
+id: perda-kab-banjar_9_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-banjar_9_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/206721/perda%20kab%20banjar%20no%209-2021.pdf
+sha256: 02a0df8f87900d441ddcf012fc22303116168cad2afad015ff332c710dd1132f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 34
+ocr:
+  engine: indra
+  version: 1
+  pages: [26]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 7143
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-tasikmalaya_3_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-tasikmalaya_3_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/54769/PENYELESAIAN%20KERUGIAN%20DAERAH.pdf
+sha256: e9e6c9c7d84d5e1d0b2cc304d26ca1b2818d88573da0889440911ce1d81415f0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 18
+quality:
+  words: 3675
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

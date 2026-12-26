@@ -1,0 +1,20 @@
+id: perda-kab-blora_11_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-blora_11_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/192583/PERDA-11-2021-%20PENGELOLAANA-KEUDA.pdf
+sha256: 31a9729c4c952f1128163bf8645b03bb8a25df4ac36e8122c40427d624c4986c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 131
+quality:
+  words: 20847
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

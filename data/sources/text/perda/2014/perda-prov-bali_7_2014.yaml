@@ -1,0 +1,20 @@
+id: perda-prov-bali_7_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-prov-bali_7_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/10958/PERDA_7_2014.pdf
+sha256: 5f63c07115d84914f72d9362de5a7faeddd95e55b7190f97d4ceb9cd0a3a0620
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+quality:
+  words: 2074
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

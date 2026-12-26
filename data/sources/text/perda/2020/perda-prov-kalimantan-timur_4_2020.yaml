@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-timur_4_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-kalimantan-timur_4_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/169617/PERDA.4.2020.pdf
+sha256: 5e2bccd915a614e5188bb5c8ea110bd88844788391b669be540060b0984fe6d4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3019
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

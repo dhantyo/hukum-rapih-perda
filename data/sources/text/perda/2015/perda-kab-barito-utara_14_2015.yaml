@@ -1,0 +1,26 @@
+id: perda-kab-barito-utara_14_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-barito-utara_14_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/13062/Perda%20No.14Th.2015%20ttg%20Izin%20Angkutan%20Barang%20Dan%20Pengoperasian%20Alat%20Berat.pdf
+sha256: fece5c51547e07040506d73fdc489f22f781fb2a8bd61f607961d2897dbd65eb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4192
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

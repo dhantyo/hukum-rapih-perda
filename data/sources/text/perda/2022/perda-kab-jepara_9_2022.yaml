@@ -1,0 +1,26 @@
+id: perda-kab-jepara_9_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-jepara_9_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/308723/10.1.%20Perda%20No%209%20Th%202022%20-%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TAHUN%20ANGGARAN%202023.pdf
+sha256: cb68b95d41ede29c29c32434c61bc5ec0650e4d92664893821889b83052421f6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 598
+ocr:
+  engine: indra
+  version: 1
+  pages: [12, 17, 26, 330, 437, 443, 449, 456, 576, 589, 591, 592, 594, 595, 596, 597, 598]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 106787
+  known: 0.995
+  low_pages: []
+  doubtful_pages: [26]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-prov-papua_4_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-prov-papua_4_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/324469/Perda%20Nomor%204%20Tahun%202023.pdf
+sha256: cbc3eeebd9dd8e7081b2d6b3a4d040edecdb9044fc5eec93b215f80bf30e4e88
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 12
+quality:
+  words: 3144
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

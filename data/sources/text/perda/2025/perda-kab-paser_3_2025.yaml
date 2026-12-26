@@ -1,0 +1,26 @@
+id: perda-kab-paser_3_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-paser_3_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/388732/Perda%20Paser%2003-2025.pdf
+sha256: fa3bc95b70996cc5951fda489303c4af660db2ba0ee1c38b1d1cc0d81241f5d0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 24
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4877
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

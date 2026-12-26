@@ -1,0 +1,26 @@
+id: perda-kab-magelang_5_1996
+jenis: perda
+tahun: '1996'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1996/perda-kab-magelang_5_1996.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401202/Perda%205%201996_OCR.pdf
+sha256: 785c4bb931f3060cb0efba736f35ab5e544d5587d029969a6ab41f13c0d63588
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 25
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3774
+  known: 0.898
+  low_pages: [19]
+  doubtful_pages: [6, 7, 10, 13, 15, 17, 18, 19, 23]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [90% of the words are known, 'page 19: under 70% of its words known']

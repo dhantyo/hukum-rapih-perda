@@ -1,0 +1,26 @@
+id: perda-kab-gowa_09_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-gowa_09_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/226363/perda-gowa-tahun-2008-nomor-9.pdf
+sha256: b325ee727ec8a511e92596e6d01028968ac2f3702fa5e4eb06364addcc316f61
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1278
+  known: 0.894
+  low_pages: []
+  doubtful_pages: [1, 2, 3, 6, 8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [89% of the words are known]

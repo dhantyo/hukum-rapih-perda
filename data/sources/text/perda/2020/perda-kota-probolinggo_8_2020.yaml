@@ -1,0 +1,20 @@
+id: perda-kota-probolinggo_8_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-probolinggo_8_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/314232/Perda-No.-8-Th-2020-ttg-Sistem-Penyelenggaraan-Pendidikan.pdf
+sha256: 2fca5d3e51a24fb959cb1b2bf90cc9888f106be33ba1373a0e465de125acbfff
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 32
+quality:
+  words: 6171
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

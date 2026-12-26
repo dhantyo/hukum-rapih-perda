@@ -1,0 +1,29 @@
+id: perda-kab-semarang_9_1986
+jenis: perda
+tahun: '1986'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1986/perda-kab-semarang_9_1986.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/363200/Perda%20Kab.%20Semarang%201986%20No%209_ocr.pdf
+sha256: f52bf300f62eefc803f59bf95f0f607f364e238c9cb7e0f8b38d52a045a04abb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1057
+  known: 0.648
+  low_pages: [2, 3, 5, 6, 7, 8, 9, 10]
+  doubtful_pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [65% of the words are known, 'page 2: under 70% of its words known', 'page 3: under 70% of its
+    words known', 'page 5: under 70% of its words known', 'page 6: under 70% of its words known', 'page
+    7: under 70% of its words known', 'page 8: under 70% of its words known', 'page 9: under 70% of its
+    words known', 'page 10: under 70% of its words known']

@@ -1,0 +1,28 @@
+id: perda-kab-rokan-hilir_3_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-rokan-hilir_3_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/337113/Perda%20No.%203%20Tahun%202022%20Himne%20dan%20Mars%20Daerah.pdf
+sha256: 65ef513d21c2c697ff294ac6df7229ca7dfee25e9efc1fcdcf297b0ce833a393
+bpk_sha256: 2958916bc0fd9c3f6197f9151563f76f52563b122949930d99c16eefafac221d
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1946
+  known: 0.972
+  low_pages: []
+  doubtful_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

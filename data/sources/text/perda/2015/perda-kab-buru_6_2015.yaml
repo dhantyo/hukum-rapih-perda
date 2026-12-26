@@ -1,0 +1,26 @@
+id: perda-kab-buru_6_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-buru_6_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/15509/06%20Perb.%20Organs%20BAPPEDA.pdf
+sha256: e5b82d0991dd9a3698543a178bf51c74e70defb1eea8bdd3c27330f792375acc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1100
+  known: 0.987
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

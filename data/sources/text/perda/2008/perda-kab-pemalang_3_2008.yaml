@@ -1,0 +1,22 @@
+id: perda-kab-pemalang_3_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-pemalang_3_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/354169/Perda%20Kab.%20Pemalang%20Tahun%202008%20No%203_ocr.pdf
+sha256: d80d93f016c4cd7f661b4cf196d280f7f8d8befc5ca22671eea939c4ffd25db2
+bpk_sha256: 01b54f315387c64775b1324dca7dafc0e86be111dae6b900feef0a912bfe4530
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 4
+quality:
+  words: 601
+  known: 0.957
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

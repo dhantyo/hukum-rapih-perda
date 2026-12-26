@@ -1,0 +1,26 @@
+id: perda-kab-enrekang_05_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-enrekang_05_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/235914/Perda%20Enrekang%20Nomor%205%20Tahun%202018.pdf
+sha256: a9a4ed9eca7a4f674fa1de29cfca10bcb035b8211a7986c8d0a13c9e4d7b6772
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-25'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2212
+  known: 0.982
+  low_pages: []
+  doubtful_pages: [13, 14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
