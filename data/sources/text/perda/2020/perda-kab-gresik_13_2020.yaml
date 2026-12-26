@@ -1,0 +1,20 @@
+id: perda-kab-gresik_13_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-gresik_13_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/295188/PERDA_13_2020%20Perumda%20BPR%20Bank%20Gresik.pdf
+sha256: c1139ffa258c199850f878a38dacac0d67dde24c75ba5defb362f3cc0e8a9e00
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 73
+quality:
+  words: 12014
+  known: 0.956
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

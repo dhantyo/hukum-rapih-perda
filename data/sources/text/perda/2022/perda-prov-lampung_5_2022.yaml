@@ -1,0 +1,26 @@
+id: perda-prov-lampung_5_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-prov-lampung_5_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/223697/SISTEM%20PERTANIAN%20ORGANIK.pdf
+sha256: 80ab7bec8a90d6e54b76e56236df9db35837a2efda7a8b2d5911731a11b62c7c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3604
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

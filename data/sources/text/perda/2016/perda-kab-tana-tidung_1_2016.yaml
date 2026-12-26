@@ -1,0 +1,26 @@
+id: perda-kab-tana-tidung_1_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-tana-tidung_1_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/252472/PD%201%20-%202016.pdf
+sha256: 9aafe23dadf16097c0d7a84b3050214b2302a005cfc4997b50699d5541af0a5d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1307
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

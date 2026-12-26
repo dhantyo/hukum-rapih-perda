@@ -1,0 +1,20 @@
+id: perda-kota-solok_01_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-solok_01_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/34538/PERDA%20NOMOR%201%20TAHUN%202014%20PENYERTAAN%20MODAL%20Bpbd.pdf
+sha256: 82803f6a79c0a77d5d29a10ae12b01f32e8349492a1f8c88c84ec01f75c13e4c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+quality:
+  words: 1593
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-sarolangun_6_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-sarolangun_6_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/179262/PERDA%20NOMOR%206%20TAHUN%202021%20TENTANG%20PENGELOLAAN%20KEUANGAN%20DAERAH-HASIL%20FASILITASI.pdf
+sha256: 4acdaad5111ec936c3467bab52082c3b00f337020b4c09838aae03d216464ab7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 155
+quality:
+  words: 31656
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [155]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 155: a picture and no text']

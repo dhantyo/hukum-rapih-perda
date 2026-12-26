@@ -1,0 +1,23 @@
+id: perda-kab-hulu-sungai-selatan_6_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-hulu-sungai-selatan_6_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/414200/2025pd6306006.pdf
+sha256: 1dcf4c3696f4c36facd04afbea2efeedb7f5bad84ab19dada72632f09780b312
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 396
+quality:
+  words: 36151
+  known: 0.907
+  low_pages: [162, 163, 244, 250, 303, 304, 305, 373, 374]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 162: under 70% of its words known', 'page 163: under 70% of its words known', 'page 244:
+    under 70% of its words known', 'page 250: under 70% of its words known', 'page 303: under 70% of its
+    words known', 'page 304: under 70% of its words known', 'page 305: under 70% of its words known',
+  'page 373: under 70% of its words known', 'page 374: under 70% of its words known']

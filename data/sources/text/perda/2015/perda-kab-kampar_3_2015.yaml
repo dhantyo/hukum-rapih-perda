@@ -1,0 +1,26 @@
+id: perda-kab-kampar_3_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-kampar_3_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/304524/PERDA-NO.3-TAHUN-2015.pdf
+sha256: cf8cd2a89dcbac0ce6d6987197eec0b5000c57d07b3b93f38120bf8b4b8f5b33
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3405
+  known: 0.907
+  low_pages: [2, 4]
+  doubtful_pages: [2, 4, 17]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 2: under 70% of its words known', 'page 4: under 70% of its words known']

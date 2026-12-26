@@ -1,0 +1,26 @@
+id: perda-kab-purwakarta_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-purwakarta_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/377154/Perda%20Purwakarta%201%202024%20perubahan-kedua-atas-peraturan-daerah-nomor-9-tahun-2016-tentang-pembentukan-dan-susunan-perangkat-daerah-kabupaten-purwakarta.pdf
+sha256: bbb4842e4f5c885a5d37dcf61018737ef38dde776fd5b9c11e894aab2bfee3ab
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2683
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

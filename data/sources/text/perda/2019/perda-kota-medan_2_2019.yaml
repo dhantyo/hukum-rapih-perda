@@ -1,0 +1,26 @@
+id: perda-kota-medan_2_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-medan_2_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/255535/67PERDA%20NO%202%20THN%202019_ok.pdf
+sha256: 28c3bc201dea547e3fcd397a8ef734c18b627ac8edb46e69b7a8ccab897b10db
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1270
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
