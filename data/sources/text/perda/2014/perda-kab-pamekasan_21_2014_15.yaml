@@ -1,0 +1,27 @@
+id: perda-kab-pamekasan_21_2014_15
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-pamekasan_21_2014_15.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/49488/PERDA%20NOMOR%2021%20TAHUN%202014-Lampiran%20IV.2.pdf
+sha256: d599cc02bbc5e9837a6e2b08172c15dd860820a219ac85b1743dad9a70a28ee3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 35
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6166
+  known: 0.97
+  low_pages: []
+  doubtful_pages: [13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

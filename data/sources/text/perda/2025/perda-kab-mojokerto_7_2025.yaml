@@ -1,0 +1,26 @@
+id: perda-kab-mojokerto_7_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-mojokerto_7_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/416004/PERDA%20No%207%20TAHUN%202025%20TENTANG%20PAPBD%202025-1764565882149452160.pdf
+sha256: fcda2dbd12598a65de5b6c32d30f27cda2489404179693ffd4f3bce12998fae9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 977
+ocr:
+  engine: indra
+  version: 1
+  pages: [11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 221640
+  known: 0.992
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

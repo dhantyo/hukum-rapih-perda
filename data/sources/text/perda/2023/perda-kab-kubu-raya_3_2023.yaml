@@ -1,0 +1,26 @@
+id: perda-kab-kubu-raya_3_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-kubu-raya_3_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/358437/PERDA%20NO%203%20TAHUN%202023.pdf
+sha256: a0de651ed6adba5cfd492cf1a7de341b61d756a6fbeefb8d5a8f6390441da423
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5022
+  known: 0.971
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-kebumen_4_1980
+jenis: perda
+tahun: '1980'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1980/perda-kab-kebumen_4_1980.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/364793/Perda%20Kab%20Kebumen%20Tahun%201980%20No%204_ocr.pdf
+sha256: 5d2df61a176706669e72e893f80e607b5df5f5ae956ff1161ffa637a1b3c0d80
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 2
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 316
+  known: 0.699
+  low_pages: [1]
+  doubtful_pages: [1, 2]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [70% of the words are known, 'page 1: under 70% of its words known']

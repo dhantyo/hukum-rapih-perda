@@ -1,0 +1,26 @@
+id: perda-kab-bangka-selatan_6_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-bangka-selatan_6_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/724/PERDA%20KAB.%20BASEL%20No.%206%20TAHUN%202016_Pencabutan%20Perda%20Pertambangan%20dan%20Perda%20Air%20Tanah.pdf
+sha256: db02a398944b12e98eb74c5499bba84922fc052ac38b0bf0f15501ff790d1e89
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 508
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
