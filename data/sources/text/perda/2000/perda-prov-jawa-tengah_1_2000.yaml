@@ -1,0 +1,22 @@
+id: perda-prov-jawa-tengah_1_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-prov-jawa-tengah_1_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/223205/perda_1_th_2000.pdf
+sha256: 019e76cfc08c80663819c2007758170b8b8a101bd8eaf275fa8648cc821ed61c
+bpk_sha256: 58d8daeafc7f06c786732771a2622d5cfd752388bc7d0c35a7ee340cc140898b
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+quality:
+  words: 525
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

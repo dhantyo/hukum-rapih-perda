@@ -1,0 +1,26 @@
+id: perda-kab-wakatobi_15_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-wakatobi_15_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/4995/Perda%20Wakatobi%20No.15%20Tahun%202010%20.pdf
+sha256: 349a07ed7b5cb6985ca61e2b69dd4c3b9414347656a1a3d65436f4795a1125ce
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4348
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

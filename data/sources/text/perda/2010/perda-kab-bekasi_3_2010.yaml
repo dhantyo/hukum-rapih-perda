@@ -1,0 +1,20 @@
+id: perda-kab-bekasi_3_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-bekasi_3_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/341439/Perda%20Nomor%203%20Tahun%202010%20ttg%20RPJPD%20Kab%20Bekasi%20tahun%202005%20-%202025.pdf
+sha256: fcf82aea64f2384af49faf79b514cad9b6b69dbba2729f2c5bf39abfaa633b0e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 99
+quality:
+  words: 34422
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

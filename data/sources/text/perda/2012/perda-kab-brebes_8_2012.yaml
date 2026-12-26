@@ -1,0 +1,26 @@
+id: perda-kab-brebes_8_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-brebes_8_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/321219/1677961262_e847bf6981a0b806aa28.pdf
+sha256: 35e3290b659baf00b52485f7620c5636733bba1234f03fcb8bc2a763b6065ed1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1353
+  known: 0.836
+  low_pages: []
+  doubtful_pages: [1, 3, 4, 5, 6, 7, 9, 10, 11, 12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [84% of the words are known]
