@@ -1,0 +1,13 @@
+id: perda-kab-sintang_6_2017_2
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-sintang_6_2017_2.xls
+bpk_url: https://peraturan.bpk.go.id/Download/86657/6A%20LAMPIRAN%20I%20PERDA%20NO%206%20TAHUN%202017%20TTG%20PERUBAHAN%20ATAS%20PERDA%20KAB%20SINTANG%20NO%204%20TAHUN%202012%20TTG%20RETRIBUSI%20JASA%20UMUM.xls
+sha256: 52140f5e7253c0e921658e8450a7dd2bf12e0e241344fe66e77cddaa957c7582
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 0
+verdict: failed
+problems: ['RuntimeError: pymupdf.FileDataError: Failed to open file ''/tmp/tmpkgf2znb9/perda-kab-sintang_6_2017_2.pdf''
+    as type pdf.']

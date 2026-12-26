@@ -1,0 +1,27 @@
+id: perda-kab-bangkalan_10_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-bangkalan_10_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/407496/PerDa2025_10_IRIGASI_20260102.pdf
+sha256: 6ea2ed14709c0832b1827e316d5b0f338d5d5584f8751a5278e90de3272bb1bf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 41
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 7139
+  known: 0.99
+  low_pages: []
+  doubtful_pages: [36]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-luwu-timur_6_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-luwu-timur_6_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/394029/Perda%20No.6%20Tahun%202024%20Tentang%20Fasilitasi%20Penyelenggaraan%20Pesantren_01.pdf
+sha256: 5e45454c60e112df2b154c0671bf9ba478f70c2f59af74f81b5ee22902f65401
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3352
+  known: 0.964
+  low_pages: []
+  doubtful_pages: [4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
