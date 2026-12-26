@@ -1,0 +1,20 @@
+id: perda-kab-semarang_7_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-semarang_7_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/7234/Perda_Nomor_7_Tahun_2016.pdf
+sha256: 7bb180c14c614b1b953fbb181b2ae79b9f6c4ec096a7391f9c1da507b92a5344
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+quality:
+  words: 5234
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
