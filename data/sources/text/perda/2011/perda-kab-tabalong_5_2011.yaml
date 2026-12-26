@@ -1,0 +1,20 @@
+id: perda-kab-tabalong_5_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-tabalong_5_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/14452/tabalong_2011_05_pajak-penerangan-jalan.pdf
+sha256: 391062aad18bd9d6793f99ce59d4e3aeb767d7c55a518482abd8a5e8d617fd5c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 2798
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
