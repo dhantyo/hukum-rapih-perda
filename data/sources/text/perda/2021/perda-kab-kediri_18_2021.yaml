@@ -1,0 +1,27 @@
+id: perda-kab-kediri_18_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-kediri_18_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/162161/PERBUP_NO_18_TAHUN_2021.pdf
+sha256: e395f2f7a3488c524e9a759e047dee1ca27ac454a9cfd3a6a99a36b445152bed
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 30
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4772
+  known: 0.994
+  low_pages: []
+  doubtful_pages: [29]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-barito-utara_5_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-barito-utara_5_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/14373/Perda%20No.%205%20Th%202016%20Ttg%20Perubahan%20Atas%20Perda%20Kab.%20Barito%20Utara%20No%206%20_2013%20Ttg%20Penyertaan%20Modal%20pada%20PDAM%20Barito%20Utara%202014%20.pdf
+sha256: 05d3a09378bdb9494faa1b869d78f915ea12b0a8b7af42c82b29e85228e5143e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1404
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

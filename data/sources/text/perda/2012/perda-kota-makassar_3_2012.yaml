@@ -1,0 +1,28 @@
+id: perda-kota-makassar_3_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-makassar_3_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/226873/PERDA-No.3-2012-ttg-PERTANGGUNGJAWABAN-PELAKSANAAN-ANGGARAN-PENDAPATAN-DAN-BELANJA-DAERAH-TA-2011-1.pdf
+sha256: e4119e06150de009860abd5351a16e3fc7c437cb13bab228c8f6b258b6d7d2ea
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1111
+  known: 0.538
+  low_pages: [1, 2, 3, 5, 6]
+  doubtful_pages: [4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [54% of the words are known, 'page 1: under 70% of its words known', 'page 2: under 70% of its
+    words known', 'page 3: under 70% of its words known', 'page 5: under 70% of its words known', 'page
+    6: under 70% of its words known']

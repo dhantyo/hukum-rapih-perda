@@ -1,0 +1,26 @@
+id: perda-kab-tanjung-jabung-timur_1_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-tanjung-jabung-timur_1_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/244783/88.%20Perda-1-2007.pdf
+sha256: ef76db6ddbe913f73148f06705f7e75e3232a48615d1c7fb211e2f54af4cfbfe
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1504
+  known: 0.792
+  low_pages: []
+  doubtful_pages: [2, 3, 4, 5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [79% of the words are known]

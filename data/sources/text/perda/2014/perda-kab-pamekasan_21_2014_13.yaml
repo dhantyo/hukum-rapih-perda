@@ -1,0 +1,26 @@
+id: perda-kab-pamekasan_21_2014_13
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-pamekasan_21_2014_13.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/49486/PERDA%20NOMOR%2021%20TAHUN%202014-Lampiran%20III.10.Pertanian,%20Kehutanan,%20Kelautan%20dan%20Perikanan,%20Perdagangan.pdf
+sha256: 4ee971d108ea6fde3ca6af7bdfab6827a5be8498c2940d76368c138838026a19
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1793
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-prov-sulawesi-selatan_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-prov-sulawesi-selatan_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/9473/PERDA%20NO.%202%20TAHUN%202016%20TENTANG%20PENYELENGGARAAN%20PENDIDIKAN.pdf
+sha256: e75741adfc1a33660ee43952d70c1f65c495e0be5a65043e4f7d017bcba5ea9f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 72
+quality:
+  words: 13789
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

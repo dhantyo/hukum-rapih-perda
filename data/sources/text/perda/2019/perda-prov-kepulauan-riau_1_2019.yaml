@@ -1,0 +1,20 @@
+id: perda-prov-kepulauan-riau_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-prov-kepulauan-riau_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/165657/2019pd0021001.pdf
+sha256: 7490d50e35d9567ed7238d72e561ec2fd74f9ec78ba7b4025e131a5c112d9732
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 23
+quality:
+  words: 3519
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
