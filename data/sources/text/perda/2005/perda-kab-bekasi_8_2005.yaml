@@ -1,0 +1,20 @@
+id: perda-kab-bekasi_8_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kab-bekasi_8_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/345083/Perda%20Nomor%2008%20Tahun%202005%20ttg%20PENYELENGGARAAN%20LALU%20LINTAS%20JALAN%20DAN%20PERBENGKELAN%20KENDARAAN%20BERMOTOR%20DI%20WILAYAH%20KABUPATEN%20BEKASI.pdf
+sha256: 65478f9bbb352bfbd745f3d6b697d2c685863ab857e097fc0ff749db70b9240f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+quality:
+  words: 5161
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

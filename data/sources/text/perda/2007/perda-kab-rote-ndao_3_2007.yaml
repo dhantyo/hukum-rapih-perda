@@ -1,0 +1,26 @@
+id: perda-kab-rote-ndao_3_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-rote-ndao_3_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/257965/Perda%20Rote%20Ndao%20No.%203%20Tahun%202007.pdf
+sha256: d7a77a702bcfe3fa60f7c71298d5e77032785ef845f651f3ad4d651995fee6b6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2456
+  known: 0.824
+  low_pages: [4]
+  doubtful_pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [82% of the words are known, 'page 4: under 70% of its words known']

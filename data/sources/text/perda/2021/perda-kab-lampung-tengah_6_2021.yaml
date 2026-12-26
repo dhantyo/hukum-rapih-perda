@@ -1,0 +1,20 @@
+id: perda-kab-lampung-tengah_6_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-lampung-tengah_6_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/208627/Perda%20no%206%202021_61bace65c4d7f.pdf
+sha256: 0b5accc52f128a25964ab1816b9841639a75c9ddb50e1d0c650c73f9f50200d1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 116
+quality:
+  words: 17116
+  known: 0.963
+  low_pages: [33]
+  doubtful_pages: []
+  blank_pages: [116]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 33: under 70% of its words known', 'page 116: a picture and no text']

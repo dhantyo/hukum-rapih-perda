@@ -1,0 +1,26 @@
+id: perda-kab-klaten_22_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-klaten_22_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/333955/PERDA_22th2008_ORGANISASI%20DAN%20TATA%20KERJA%20BADAN%20PERENCANAAN%20PEMBANGUNAN%20DAERAH%20KABUPATEN%20KLATEN-OCR.pdf
+sha256: e50174ffb5aba6ebf265a62a3091684af9ae2151ff9af801211ad7a2f2eaa2af
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1817
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

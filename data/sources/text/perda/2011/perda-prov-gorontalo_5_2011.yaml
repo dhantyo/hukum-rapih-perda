@@ -1,0 +1,27 @@
+id: perda-prov-gorontalo_5_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-prov-gorontalo_5_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/98151/PERDA%20Gorontalo%20No%205%20th%202011%20ttg%20Pajak%20Daerah.pdf
+sha256: 4b67d07276db0087b61020dd97b547cb12076e825cc82c36009e7b435d936f8c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 46
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 9755
+  known: 0.983
+  low_pages: []
+  doubtful_pages: [33]
+  blank_pages: [46]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 46: a picture and no text']
