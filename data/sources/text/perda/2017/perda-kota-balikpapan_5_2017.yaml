@@ -1,0 +1,26 @@
+id: perda-kota-balikpapan_5_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-balikpapan_5_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/231545/Perda%20NO.5%20Tahun%202017%20tentang%20Perubahan%20Atas%20Peraturan%20Daerah%20N.pdf
+sha256: f29df57d538a0daad50ce52a4f47f8f490c15d19e99271fe8fa1d9a8a601bd71
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1946
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
