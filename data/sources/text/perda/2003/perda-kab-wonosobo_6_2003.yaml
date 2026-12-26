@@ -1,0 +1,26 @@
+id: perda-kab-wonosobo_6_2003
+jenis: perda
+tahun: '2003'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2003/perda-kab-wonosobo_6_2003.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/299259/20161114122840_Perda_Nomor_6.pdf
+sha256: f5602da4b55ceb672c7b7f018896bf77925739d1b1d163f7509b7eec04400c9a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 472
+  known: 0.949
+  low_pages: []
+  doubtful_pages: [2]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
