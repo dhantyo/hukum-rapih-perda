@@ -1,0 +1,20 @@
+id: perda-kab-bantul_9_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-bantul_9_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/80986/Perda%20Bantul%20No.%209%20Tahun%202018%20ttg%20Rencana%20Detail%20Tata%20Ruang%20dan%20Peraturan%20Zonasi%20Bagian%20Wilayah%20Perkotaan%20Kasihan%202018_2038.pdf
+sha256: f754f5b0b8ad4b17df8ef95649a8ab26442249cc9c3e47d51c325b8ee6a5c190
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 40
+quality:
+  words: 7481
+  known: 0.957
+  low_pages: [20, 23]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 20: under 70% of its words known', 'page 23: under 70% of its words known']

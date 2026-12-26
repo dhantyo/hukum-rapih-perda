@@ -1,0 +1,27 @@
+id: perda-kab-barito-selatan_01_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-barito-selatan_01_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/358165/Perda%20Barito%20Selatan%20No.01%20Tahun%202024.pdf
+sha256: 4536bef2eedd966030ff14b8dc8b19cd81aade92116133038f30041c80d2d9ff
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 817
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 7, 8, 17, 22, 28, 350, 674, 678, 683, 691, 808, 809, 810, 811, 812, 813, 814, 815, 816, 817]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 342954
+  known: 0.981
+  low_pages: [350, 674, 683]
+  doubtful_pages: [22, 28, 350, 674, 683, 691, 808, 809, 810, 812]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 350: under 70% of its words known', 'page 674: under 70% of its words known', 'page 683:
+    under 70% of its words known']

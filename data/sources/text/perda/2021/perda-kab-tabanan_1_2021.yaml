@@ -1,0 +1,26 @@
+id: perda-kab-tabanan_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-tabanan_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/249085/perbup-1-2021.pdf
+sha256: a682121c3003a3d1ef1e340a7df78ac0a10df666d671c13f636e37e6508eec9c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 707
+  known: 0.965
+  low_pages: []
+  doubtful_pages: [4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

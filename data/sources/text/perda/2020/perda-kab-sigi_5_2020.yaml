@@ -1,0 +1,20 @@
+id: perda-kab-sigi_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-sigi_5_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/170501/Perda%20Nomor%205%20Tahun%202020%20tentang%20Anggaran%20Pendapatan%20dan%20Belanja%20Daerah%20Tahun%20Anggaran%202021.pdf
+sha256: 6f79904fdf306b6d257b2df4c1712e4252cbc3de27d7534fe20ae5948dcfb22a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 3209
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

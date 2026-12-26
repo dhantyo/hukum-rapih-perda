@@ -1,0 +1,20 @@
+id: perda-kota-banjarmasin_6_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kota-banjarmasin_6_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/298001/Perda%206%202013%20klarifikasi.pdf
+sha256: 8ba55c735a9a1cd84f4dc621a51c890d193005c2751b149dd0784e964e22a912
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 24
+quality:
+  words: 5454
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-pesawaran_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-pesawaran_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/380015/Peraturan%20Daerah%20Nomor%201%20Tahun%202020.pdf
+sha256: a37e179f9a11af0d3dc1814a7d4b7e6689b10a6c6056c9eb5a6b719dffac25de
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3921
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
