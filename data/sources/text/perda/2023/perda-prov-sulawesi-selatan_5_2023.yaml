@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-selatan_5_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-prov-sulawesi-selatan_5_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/399011/PERDA%205%20TAHUN%202023-%20LITERASI%20AKSARA%20LONTARA1,%20BAHASA%20DAN%20SASTRA%20DAERAH.pdf
+sha256: 40a5b9c47921c0cde124c66ad6c155bdb01f1a7f4eb7ec82abde0080ee2cae9e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4693
+  known: 0.96
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
