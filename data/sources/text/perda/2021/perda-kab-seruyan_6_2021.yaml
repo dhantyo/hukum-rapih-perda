@@ -1,0 +1,27 @@
+id: perda-kab-seruyan_6_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-seruyan_6_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/266026/Perda%20Kab%20Seruyan%20No%206%20Tahun%202021.pdf
+sha256: 9ff8f20aa2102b71319035c62d4e7a5d174a6e673a16ea101823856374fed446
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 51
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 8884
+  known: 0.988
+  low_pages: []
+  doubtful_pages: [36]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

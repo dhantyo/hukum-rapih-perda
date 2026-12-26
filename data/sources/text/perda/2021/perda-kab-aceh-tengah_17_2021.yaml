@@ -1,0 +1,26 @@
+id: perda-kab-aceh-tengah_17_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-aceh-tengah_17_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/182037/Perbub_17_2021.pdf
+sha256: 879f1cfc52ee7fe21f94ccfc69c9ee6a7dd842b91e020298461b597a1c0b3968
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 800
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

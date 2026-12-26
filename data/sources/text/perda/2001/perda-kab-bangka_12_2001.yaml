@@ -1,0 +1,20 @@
+id: perda-kab-bangka_12_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-bangka_12_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12487/Perda_Kab_Bangka_2001_12.pdf
+sha256: 750c4affdfd2bc1a38354878050e98492783fce7bfd8c40279e8beedcde1bd8d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+quality:
+  words: 728
+  known: 0.957
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

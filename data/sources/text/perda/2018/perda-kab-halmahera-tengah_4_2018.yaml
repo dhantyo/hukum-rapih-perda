@@ -1,0 +1,26 @@
+id: perda-kab-halmahera-tengah_4_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-halmahera-tengah_4_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/254014/Perda%20Halteng%20No.%204%20Tahun%202018%20tentang%20Penyerahan%20Sebagian%20Pelaksanaan%20Pekerjaan%20kepada%20Perusahaan%20Lain.pdf
+sha256: 4aa972028f4e5cd958c4f3c910d20bd6a632c0114fc661852f67f8681f388d45
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4117
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

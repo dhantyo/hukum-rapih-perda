@@ -1,0 +1,27 @@
+id: perda-kab-pamekasan_20_2014_3
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-pamekasan_20_2014_3.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/49448/PERDA%20NOMOR%2020%20TAHUN%202014-Lampiran%20III.2.Kesehatan,%20Pekerjaan%20Umum,%20Perumahan,%20Perencanaan%20Pembangunan.pdf
+sha256: 93a578ca13d87a2fdf10ab95e42ad68f76efe0f5be04bd5634530e09de89ae16
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 29
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2914
+  known: 0.976
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [29]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 29: a picture and no text']
