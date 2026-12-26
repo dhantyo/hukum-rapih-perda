@@ -1,0 +1,26 @@
+id: perda-kab-mojokerto_64_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-mojokerto_64_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/231232/Perbup%20No%2064%202017%20ttg%20perubahan%20kedua%20atas%20perbup%20nomor%2046%20tahun%202011%20ttg%20tata%20cara%20pemungutan%20pajak%20hotel.pdf
+sha256: 64e7c3672d5119ba3be800dfcd41745b6c91882fde01c89b3801a77ab57c21ab
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3373
+  known: 0.978
+  low_pages: []
+  doubtful_pages: [16]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
