@@ -1,0 +1,28 @@
+id: perda-kab-temanggung_10_1994
+jenis: perda
+tahun: '1994'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1994/perda-kab-temanggung_10_1994.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/333064/PERDA%20kab.%20No%2010%20Tahun%201994%20tentang%20PELAYANAN%20KESEHATAN%20PADA%20RUMAH%20SAKIT%20UMUM%20KABUPATEN%20DAERAH%20TINGKAT%20II%20TEMANGGUNG_compressed_ocr.pdf
+sha256: 59a511f9a3403d463e6728a0b41e66d745e3bbb78ec43558be2db69eeb464117
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 30
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6820
+  known: 0.905
+  low_pages: [27, 28, 29, 30]
+  doubtful_pages: [25, 26, 27, 28, 29, 30]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 27: under 70% of its words known', 'page 28: under 70% of its words known', 'page 29:
+    under 70% of its words known', 'page 30: under 70% of its words known']

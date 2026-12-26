@@ -1,0 +1,26 @@
+id: perda-kab-berau_4_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-berau_4_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/64929/PERDA%20NOMOR%204%20TAHUN%202017%20TENTANG%20PERUBAHAN%20KEDUA%20PERDA%20NOMOR%202%20TAHUN%202011%20TENTANG%20RETRIBUSI%20PEMAKAIAN%20KEKAYAAN%20DAERAH.pdf
+sha256: d98611375af6f17f179882c3f63b6a33c476ffb526c6083673d74a79e76b9bae
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 948
+  known: 0.934
+  low_pages: []
+  doubtful_pages: [4, 5, 6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

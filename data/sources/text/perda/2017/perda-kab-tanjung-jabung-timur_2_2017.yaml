@@ -1,0 +1,27 @@
+id: perda-kab-tanjung-jabung-timur_2_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-tanjung-jabung-timur_2_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/85133/91perda-no-2-tahun-2017-hak-keuangan-adm-dprdmin.pdf
+sha256: 10560f3aa74d61fd808c14a77aadc6238c36e5225692ad03b24dc9c79ed4e6fa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 30
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4983
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

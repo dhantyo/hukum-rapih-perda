@@ -1,0 +1,20 @@
+id: perda-kota-baubau_32_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-baubau_32_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/5590/Perda%20Kota%20Baubau%20No.32%20Tahun%202012.pdf
+sha256: 3fd6049d6edb778d98af4eae72868e6e0c8f2ad63dbb02f518866d4cdc01f284
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 26
+quality:
+  words: 3210
+  known: 0.966
+  low_pages: [16]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 16: under 70% of its words known']

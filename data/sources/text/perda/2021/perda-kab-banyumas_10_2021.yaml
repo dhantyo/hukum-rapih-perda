@@ -1,0 +1,20 @@
+id: perda-kab-banyumas_10_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-banyumas_10_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/204921/jdih_16122103043461baf31248e56.pdf
+sha256: 73075139499729fd53476c9478175eb2dbd0d38cd7225069a88baba471712a8c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 30
+quality:
+  words: 5091
+  known: 0.968
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

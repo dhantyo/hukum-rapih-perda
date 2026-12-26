@@ -1,0 +1,28 @@
+id: perda-kab-kepulauan-aru_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-kepulauan-aru_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/365750/Perda%20PDRD%20No_1_Tahun_2024-1.pdf
+sha256: 267806cd3a5115f166b7d3b1f2ea59d14facf216d4893b0e7dafbfa22adcc34f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 158
+ocr:
+  engine: indra
+  version: 1
+  pages: [44]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 28280
+  known: 0.935
+  low_pages: [92, 93, 94, 95, 96, 141]
+  doubtful_pages: []
+  blank_pages: [158]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 92: under 70% of its words known', 'page 93: under 70% of its words known', 'page 94:
+    under 70% of its words known', 'page 95: under 70% of its words known', 'page 96: under 70% of its
+    words known', 'page 141: under 70% of its words known', 'page 158: a picture and no text']

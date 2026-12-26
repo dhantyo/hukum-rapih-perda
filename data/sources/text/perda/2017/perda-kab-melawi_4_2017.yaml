@@ -1,0 +1,26 @@
+id: perda-kab-melawi_4_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-melawi_4_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/277862/PERDA%20NO%204%20TAHUN%202017%20TTG%20PAJAK%20HIBURAN%20ocr.pdf
+sha256: 889047dc932e4f67a2400cc0769743a872ec0e058059f6a374f89f8f7988d424
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 798
+  known: 0.939
+  low_pages: []
+  doubtful_pages: [3, 5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
