@@ -1,0 +1,26 @@
+id: perda-kab-barito-selatan_2_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-barito-selatan_2_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/239755/Perda%20No%202%20Th%202018%20ttg%20Perubahan%20Atas%20Peraturan%20Daerah%20Kabupaten%20Barito%20Selatan%20Nomor%209%20Tahun%202011%20Tentang%20Retribusi%20Jasa%20Usaha.pdf
+sha256: 6172a6758fbe0c2372c273ef9ee8484876bd35d10f92a394057730575d636f38
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3489
+  known: 0.972
+  low_pages: []
+  doubtful_pages: [7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

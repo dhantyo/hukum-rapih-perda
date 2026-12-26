@@ -1,0 +1,20 @@
+id: perda-kota-banjar_2_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kota-banjar_2_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/285432/Lemda%202%20Pedoman%20Kerjasama%20Daerah.pdf
+sha256: 9aed0cb1185ab7c7675b1862f5fb6412b77b70c8725143bc3bd42516a26cd406
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 19
+quality:
+  words: 1571
+  known: 0.955
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

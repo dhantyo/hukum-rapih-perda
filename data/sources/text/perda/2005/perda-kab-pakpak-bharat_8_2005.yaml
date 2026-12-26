@@ -1,0 +1,20 @@
+id: perda-kab-pakpak-bharat_8_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kab-pakpak-bharat_8_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/253175/KAB_PAKPAK%20BARAT_8_2005_OCR.pdf
+sha256: d57aaeb93afff548290a246552b6ef231aa73fee347f703ca9313ef6dbcc7bac
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 1493
+  known: 0.875
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known]

@@ -1,0 +1,20 @@
+id: perda-kota-bogor_4_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kota-bogor_4_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/212670/2007_04.pdf
+sha256: 33415427a45a7d028a4d2192a60e75d6d25e3f7f17f3e4139955cf4d3d8fcbcc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 49
+quality:
+  words: 7920
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

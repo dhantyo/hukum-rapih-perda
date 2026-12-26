@@ -1,0 +1,26 @@
+id: perda-prov-gorontalo_10_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-prov-gorontalo_10_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/57593/Perda%20Prov%20Gorontalo%20No%2010%20th%202017%20ttg%20APBD%20TA%202018.pdf
+sha256: ff3bd7f5345b5cc667516c592652e5ea8e46f1376ed50673c5d88dc3bb092a30
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1027
+  known: 0.984
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

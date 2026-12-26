@@ -1,0 +1,26 @@
+id: perda-kab-pasangkayu_8_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-pasangkayu_8_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/402485/Perda%20Pasangkayu%20Nomor%208%20Tahun%202025.pdf
+sha256: a93be9854e25fb49082e4dfa3b435f42c52885dcad325595ab0bbf14d213197d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 869
+  known: 0.952
+  low_pages: []
+  doubtful_pages: [4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
