@@ -1,0 +1,26 @@
+id: perda-kab-tulungagung_4_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-tulungagung_4_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/230528/PERDA%20NOMOR%204%20TAHUN%202016%20TENTANG%20PERLINDUNGAN%20DAN%20PEMBERDAYAAN%20PETANI.pdf
+sha256: fe89f26316e5e7d392e331f24d502bedfa2180bb7824d2c916217703477d33f5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 26
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4311
+  known: 0.99
+  low_pages: []
+  doubtful_pages: [19]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

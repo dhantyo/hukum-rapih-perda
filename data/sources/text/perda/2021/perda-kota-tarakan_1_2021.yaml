@@ -1,0 +1,26 @@
+id: perda-kota-tarakan_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-tarakan_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/171208/KOTA%20TARAKAN_1_2021%20PENGELOLAAN%20ZAKAT-dikompresi.pdf
+sha256: 8c6eceffa2c42531c3eda288bf5ce1c7d7a53f3fb6eb1ef0fb7e4f50121f9da1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3303
+  known: 0.968
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

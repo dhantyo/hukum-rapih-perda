@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_1_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kab-temanggung_1_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/333899/PERDA_kab__No_1_Tahun_2005_tentang_KEDUDUKAN_PROTOKOLER_PIMPINAN_DAN_ANGGOTA_DEWAN_PERWAKILAN_RAKYAT_DAERAH_KABUPATEN_TEMANGGUNG_ocr.pdf
+sha256: 9746512d51f1081bdd09735f62521510f5ce85f7acb175da595f8841bb129639
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1966
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
