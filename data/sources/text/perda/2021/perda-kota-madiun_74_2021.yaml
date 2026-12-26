@@ -1,0 +1,20 @@
+id: perda-kota-madiun_74_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-madiun_74_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/207406/perwal%2074.pdf
+sha256: 4f81499f1019b9a85a58a54e84e2db7b8b381469b9255d39667ba16c35258b38
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+quality:
+  words: 2421
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

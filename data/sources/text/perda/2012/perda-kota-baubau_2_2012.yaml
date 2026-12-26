@@ -1,0 +1,20 @@
+id: perda-kota-baubau_2_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-baubau_2_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/5541/Perda%20Kota%20Baubau%20No.02%20Tahun%202012.pdf
+sha256: 150919ec840faf640f87d0b6f15edea081ae7cb2d0bccaf2c2f8d7be50619cd7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 1306
+  known: 0.935
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

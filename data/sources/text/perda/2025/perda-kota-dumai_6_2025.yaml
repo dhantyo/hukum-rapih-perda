@@ -1,0 +1,26 @@
+id: perda-kota-dumai_6_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kota-dumai_6_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/397474/PERDA%20NO%206%20TAHUN%202025.pdf
+sha256: c922934f5a947bbb1d6b59c9eaaf572493be12c0f621f187e3ebdf4617fb4bef
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1959
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
