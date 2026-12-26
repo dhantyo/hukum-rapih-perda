@@ -1,0 +1,26 @@
+id: perda-prov-nusa-tenggara-timur_3_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-prov-nusa-tenggara-timur_3_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/417126/Perda.%20NTT%20No.%203%20Tahun%202026.pdf
+sha256: 1d3d236f710e877feb5807f2dc450db077b091fe80b53c6d0ca49b92f5bc737d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2785
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

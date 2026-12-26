@@ -1,0 +1,26 @@
+id: perda-kab-kendal_13_2013_16
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-kendal_13_2013_16.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/287487/16_ROWOSARI.pdf
+sha256: f3e0c0865a2551acb95151dfbad4953c991ea7940d9fbc91d8183d8c07e170af
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 1
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 156
+  known: 0.865
+  low_pages: []
+  doubtful_pages: [1]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [86% of the words are known]

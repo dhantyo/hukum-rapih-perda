@@ -1,0 +1,20 @@
+id: perda-kota-madiun_3_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kota-madiun_3_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12607/Perda%2003%20tentang%20Perubahan%20Perda%2004%20Tahun%202008%20tentang%20Dinas%20Daerah.pdf
+sha256: 285a79e217c273fc360c5700e1daeb391116a141e6104776ed6dd0cc745837ba
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 1106
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
