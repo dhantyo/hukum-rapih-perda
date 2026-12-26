@@ -1,0 +1,26 @@
+id: perda-kab-gianyar_13_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-gianyar_13_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/252796/Perda%20Nomor%2013%20Tahun%202010.pdf
+sha256: 0d35972200c51578408d98d7c243240af82d549ab69db7ffc5be4596b97ca1ce
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3825
+  known: 0.992
+  low_pages: []
+  doubtful_pages: [21]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
