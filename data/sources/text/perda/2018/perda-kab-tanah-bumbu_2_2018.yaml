@@ -1,0 +1,20 @@
+id: perda-kab-tanah-bumbu_2_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-tanah-bumbu_2_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/82597/2.%20PKP%20Fix%20evaluasi.pdf
+sha256: 3eed5e1ba298952c1146cc1162e4b91ed3b8b4e926aa15fc495377d6f2b606c5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 37
+quality:
+  words: 8226
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

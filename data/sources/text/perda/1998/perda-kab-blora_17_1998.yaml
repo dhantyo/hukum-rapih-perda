@@ -1,0 +1,26 @@
+id: perda-kab-blora_17_1998
+jenis: perda
+tahun: '1998'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1998/perda-kab-blora_17_1998.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/330603/Perda%20Kab.%20Blora%20Tahun%201998%20No%2017_ocr.pdf
+sha256: fef97609824b0ac926bb4e0bfbd5f88c7f6dc4f83b96cdda90e395fe93f0d5ed
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2432
+  known: 0.933
+  low_pages: []
+  doubtful_pages: [5, 8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,22 @@
+id: perda-kab-banyumas_15_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kab-banyumas_15_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/245542/perda%20no%2015%20tahun%202006%20ocr.pdf
+sha256: f85af6397e4eec78394b8676002a0179cf7d72f586209bdcd857be72dabb78a9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+quality:
+  words: 3706
+  known: 0.71
+  low_pages: [2, 7, 8, 11, 13]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [71% of the words are known, 'page 2: under 70% of its words known', 'page 7: under 70% of its
+    words known', 'page 8: under 70% of its words known', 'page 11: under 70% of its words known', 'page
+    13: under 70% of its words known']

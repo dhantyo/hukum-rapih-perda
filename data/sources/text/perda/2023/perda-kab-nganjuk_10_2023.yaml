@@ -1,0 +1,26 @@
+id: perda-kab-nganjuk_10_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-nganjuk_10_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/332242/PERBUP_SALINAN_NOMOR_10_TAHUN_2023.pdf
+sha256: 40f5798d08e98ca5c783b5f3b57082a7261b9e5daa3c01a5f1bd5ebb394687fe
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 772
+  known: 0.962
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

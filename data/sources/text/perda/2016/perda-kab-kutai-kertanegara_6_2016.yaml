@@ -1,0 +1,26 @@
+id: perda-kab-kutai-kertanegara_6_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-kutai-kertanegara_6_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/248354/PERDA%20NO%206%20TAHUN%202016%20TENTANG%20PERUBAHAN%20KEDUA%20ATAS%20PERDA%20NMR%2014%20TAHUN%202011%20TENTANG%20IZIN%20USAHA%20PENGELOLAAN%20%26%20PENGUSAHAAN%20SARANG%20BURUNG%20WALET.pdf
+sha256: f33d709cbed6b0fa8c12e146ae7afef912857024f374cda399eae09975d24b97
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1153
+  known: 0.977
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

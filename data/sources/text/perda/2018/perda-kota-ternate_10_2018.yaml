@@ -1,0 +1,20 @@
+id: perda-kota-ternate_10_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-ternate_10_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/115450/PERDA%20NOMOR%2010%20TAHUN%202018%20TENTANG%20PENANAMAN%20MODAL.pdf
+sha256: e948d5660e4a4f7feb04cb0f4680fc86329aa4fba18c6aae0861bd4c2c9370a1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 26
+quality:
+  words: 5028
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

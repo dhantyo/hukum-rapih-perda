@@ -1,0 +1,20 @@
+id: perda-kab-poso_10_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-poso_10_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/111882/Perda%20No%2010%20Tahun%202012%20ttg%20RPJPD%202005%202025.pdf
+sha256: 2d969417e246efb6c1e7873289f37c3c0d3fd267dedcabd1d1295399b930d989
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+quality:
+  words: 945
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

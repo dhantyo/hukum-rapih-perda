@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-utara_2_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-prov-sulawesi-utara_2_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/303795/Perda%20No.%202%20Tahun%202021.pdf
+sha256: ddafd45a903197893ff9d7cfdc05c44af20336601af6f54925e4f3b440ab2118
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1767
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-prov-papua-barat_2_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-papua-barat_2_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/263197/Perda%20PB%20Nomor%202%20Tahun%202018%20Tentang%20Pertanggungjawaban%20Pelaksanaan%20Anggaran%20Pendapatan%20Dan%20Belanja%20Daerah%20Tahun%20Anggaran%202017.pdf
+sha256: 9152350828306fc83b1cf0a6ec6a1e673277ae9ec064edf8805c17353791ef41
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1334
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
