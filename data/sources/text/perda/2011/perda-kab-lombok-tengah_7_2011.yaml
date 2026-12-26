@@ -1,0 +1,30 @@
+id: perda-kab-lombok-tengah_7_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-lombok-tengah_7_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/381826/Perda%20Lombok%20Tengah%20Nomor%207%20Tahun%202011.pdf
+sha256: 897c75a086f96879aa60060bc7173fec5d4534202505bc9c245c0a22c7f962d4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 138
+ocr:
+  engine: indra
+  version: 1
+  pages: [60, 72, 73, 74]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 28610
+  known: 0.924
+  low_pages: [82, 83, 84, 85, 86, 87, 90, 91, 94, 95, 122]
+  doubtful_pages: [74]
+  blank_pages: []
+  maps: [97, 98, 99]
+  languages: {}
+verdict: poor
+problems: ['page 82: under 70% of its words known', 'page 83: under 70% of its words known', 'page 84:
+    under 70% of its words known', 'page 85: under 70% of its words known', 'page 86: under 70% of its
+    words known', 'page 87: under 70% of its words known', 'page 90: under 70% of its words known', 'page
+    91: under 70% of its words known', 'page 94: under 70% of its words known', 'page 95: under 70% of
+    its words known', 'page 122: under 70% of its words known']
