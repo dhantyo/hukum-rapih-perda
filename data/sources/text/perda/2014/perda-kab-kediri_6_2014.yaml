@@ -1,0 +1,26 @@
+id: perda-kab-kediri_6_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-kediri_6_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/29561/no%206%20thn%202014.pdf
+sha256: 4e783b99a9430cc1d07850111406dd5d5380ef9d4c0fe80bc93042ab32099a75
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1007
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
