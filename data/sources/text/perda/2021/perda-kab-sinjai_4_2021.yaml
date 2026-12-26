@@ -1,0 +1,26 @@
+id: perda-kab-sinjai_4_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-sinjai_4_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/398689/PERDA%20NOMOR%204%20TAHUN%202021.pdf
+sha256: fc772c2aa504634b3087cb43e39065feda8930eaf321242103419fa118a00572
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 967
+  known: 0.976
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
