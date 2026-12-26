@@ -1,0 +1,28 @@
+id: perda-kab-pangandaran_2_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-pangandaran_2_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/234033/PERDA%20NOMOR%202%20TAHUN%202017%20wis.pdf
+sha256: b0ac52d8aa3b4aab7a21535c45f2eb45f6a0793f4229ed8ba646e5f3722a97b1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 69
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 8908
+  known: 0.912
+  low_pages: [55]
+  doubtful_pages: [18, 22, 26, 29, 32, 45, 47, 51, 55, 58, 61, 62, 66]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 55: under 70% of its words known']

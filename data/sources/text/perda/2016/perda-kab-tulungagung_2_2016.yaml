@@ -1,0 +1,29 @@
+id: perda-kab-tulungagung_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-tulungagung_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/44706/PERDA%20NOMOR%202%20%20TAHUN%202016%20TENTANG%20PENETAPAN%20DESA%20DI%20KABUPATEN%20TULUNGAGUNG.pdf
+sha256: bbcc1751f887eecc289f0ed541d048debaa45221bf4e98805d415092117555e9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 945
+  known: 0.753
+  low_pages: [3, 4, 5, 6, 7, 8, 9, 10]
+  doubtful_pages: [3, 4, 5, 6, 7, 8, 9, 10, 11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [75% of the words are known, 'page 3: under 70% of its words known', 'page 4: under 70% of its
+    words known', 'page 5: under 70% of its words known', 'page 6: under 70% of its words known', 'page
+    7: under 70% of its words known', 'page 8: under 70% of its words known', 'page 9: under 70% of its
+    words known', 'page 10: under 70% of its words known']

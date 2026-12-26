@@ -1,0 +1,20 @@
+id: perda-kota-pekalongan_1_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kota-pekalongan_1_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/386305/2025perda3375001.pdf
+sha256: c0a3edbda162adc663d09f1c165b4528e3d3c4ab8c34bdaebe570b57d9066575
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 134
+quality:
+  words: 21061
+  known: 0.961
+  low_pages: [101]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 101: under 70% of its words known']

@@ -1,0 +1,20 @@
+id: perda-kab-malang_8_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-malang_8_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/45326/8%20Penyelenggaraan%20Ketenagakerjaan.pdf
+sha256: 77b0d6dcc6d870c013e632d21ed65b9a564529ee73dcdd3fe80d48d93b73fa21
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 55
+quality:
+  words: 10770
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

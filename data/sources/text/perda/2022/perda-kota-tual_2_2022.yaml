@@ -1,0 +1,26 @@
+id: perda-kota-tual_2_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-tual_2_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/320632/PERWALI%20NO.%2002%20TAHUN%202022.pdf
+sha256: 0cd103747c42ffd63029a8768c5c1b6715bf142ea2fe22032d82dfabb38fcce5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4783
+  known: 0.977
+  low_pages: [17]
+  doubtful_pages: [17]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 17: under 70% of its words known']

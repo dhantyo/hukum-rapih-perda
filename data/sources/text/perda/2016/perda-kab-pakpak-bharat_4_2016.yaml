@@ -1,0 +1,26 @@
+id: perda-kab-pakpak-bharat_4_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-pakpak-bharat_4_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/9119/Perda%20Nomor%204%20Tahun%202016%20Tentang%20Perubahan%20Kedua%20Perda%20Nomor%209%20Tahun%20%202010%20Tentang%20Retribusi%20Jasa%20Umum.pdf
+sha256: 00443f982d18a36defe2aab704481049e9def88baf1a3cab0ec01ec5ccbba1ea
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2023
+  known: 0.939
+  low_pages: []
+  doubtful_pages: [8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

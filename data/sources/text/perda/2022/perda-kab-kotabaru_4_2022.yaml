@@ -1,0 +1,26 @@
+id: perda-kab-kotabaru_4_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-kotabaru_4_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/206011/Peraturan%20Daerah%20Kabupaten%20Kotabaru%20Nomor%204%20Tahun%202022%20tentang%20Fasilitasi%20Pelayanan%20Jemaah%20haji.pdf
+sha256: 8ec37b9fb0c4e9252f8ba40c84e26b3fb3aa29645a12d7346f4a0bc1acf95ef8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2625
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

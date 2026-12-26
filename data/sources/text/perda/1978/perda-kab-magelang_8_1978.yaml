@@ -1,0 +1,26 @@
+id: perda-kab-magelang_8_1978
+jenis: perda
+tahun: '1978'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1978/perda-kab-magelang_8_1978.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/415558/Perda%208%20Th%201978.pdf
+sha256: d1fd33460565cbfe23a4a481ca2f217e9315d2fb4e30edea9984ee27c887bb47
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 545
+  known: 0.875
+  low_pages: []
+  doubtful_pages: [2, 3, 4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known]
