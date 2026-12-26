@@ -1,0 +1,20 @@
+id: perda-kota-makassar_1_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-makassar_1_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/75826/PERDA-1-2017.pdf
+sha256: 5b8bb580891ae150a82d36a01bcdd6c414bad4d1dc6618dc1c528837953654e1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 22
+quality:
+  words: 5385
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kota-cilegon_3_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-cilegon_3_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/327638/Perda%203%20tahun%202022.pdf
+sha256: c3066726eb5f02a51fff0eff84fd909081c663900cf87c5ae2860d2c3c9bd8d4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 659
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

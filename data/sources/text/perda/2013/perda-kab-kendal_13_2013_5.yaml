@@ -1,0 +1,26 @@
+id: perda-kab-kendal_13_2013_5
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-kendal_13_2013_5.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/287476/4_PATEAN.pdf
+sha256: e02849ed400c8ab21c4e5811c6597b60bc91ff3d2cd1ed83666da32029c12990
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 1
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 148
+  known: 0.878
+  low_pages: []
+  doubtful_pages: [1]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known]

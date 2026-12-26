@@ -1,0 +1,26 @@
+id: perda-prov-papua-barat_7_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-prov-papua-barat_7_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/334554/PERDA%20PAPUA%20BARAT%20No%207%20Tahun%202023%20Tentang%20Penyelenggaraan%20Pendidikan.pdf
+sha256: 2fe88d0d5f5eb34457c88d83c6bd42c6c7c60bce741965f5c067a1202dcfa4b1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 138
+ocr:
+  engine: indra
+  version: 1
+  pages: [84, 138]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 8556
+  known: 0.948
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

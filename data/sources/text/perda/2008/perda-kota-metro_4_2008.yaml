@@ -1,0 +1,26 @@
+id: perda-kota-metro_4_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kota-metro_4_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382499/Perda%20No.%2004%20Tahun%202008%20ttg%20Retribusi%20Izin%20Bongkar%20Muat.pdf
+sha256: 038f119b26717d1ea1c3053b906eeed0c3d32e5f528d9ba8064ee7ad417c143f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 2
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 369
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

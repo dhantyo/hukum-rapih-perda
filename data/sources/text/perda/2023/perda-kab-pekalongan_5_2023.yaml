@@ -1,0 +1,28 @@
+id: perda-kab-pekalongan_5_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-pekalongan_5_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/337959/1692953442-2023pd3326005.pdf
+sha256: 4d012aee3afe9e0e3e2b860aad1f62c2e593c5b9c7d55c5806444e9281e26f5b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 64
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 10551
+  known: 0.995
+  low_pages: []
+  doubtful_pages: [56]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
