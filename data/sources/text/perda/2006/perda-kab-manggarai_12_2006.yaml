@@ -1,0 +1,26 @@
+id: perda-kab-manggarai_12_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kab-manggarai_12_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/257144/Perda%20Manggarai%20No.12%20Tahun%202006.pdf
+sha256: 3a55a397c02de1f4cfa2303294578ae4aff7d69382cd4f48baeeab3493724475
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1155
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

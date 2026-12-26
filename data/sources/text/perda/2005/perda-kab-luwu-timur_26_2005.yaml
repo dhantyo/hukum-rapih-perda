@@ -1,0 +1,26 @@
+id: perda-kab-luwu-timur_26_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kab-luwu-timur_26_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/395150/PERDA%20NO.26%20TAHUN%202005%20TTG%20PEMBENTUKAN%20SOTK%20SKRETARIAT%20DPRD%20KAB.%20LUWU%20TIMUR_01.pdf
+sha256: f24853c2a1ae73ca570869de3d85726acbb1e972ef6c4fb698c8182aef6f00b0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1083
+  known: 0.984
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

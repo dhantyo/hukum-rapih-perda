@@ -1,0 +1,26 @@
+id: perda-kab-kotabaru_2_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-kotabaru_2_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12398/Kotabaru_2012_02_RET%20JASA%20USAHA.pdf
+sha256: 8f0a8cc56d1aaa6a4a3390f52ed5eee954d72c2d32b70ab964d3b7ded093813d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 56
+ocr:
+  engine: indra
+  version: 1
+  pages: [32, 35, 39, 40, 41, 42, 43, 44, 49, 52, 56]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 9955
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
