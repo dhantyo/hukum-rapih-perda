@@ -1,0 +1,26 @@
+id: perda-kab-konawe-utara_3_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-konawe-utara_3_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/358276/PERDA%20NOMOR%203%20TAHUN%202023.pdf
+sha256: 8225d2887217496c587d9f7e3af4b772b5fd99c3f79eda3242e638a9213ed6ff
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 963
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

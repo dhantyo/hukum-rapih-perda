@@ -1,0 +1,27 @@
+id: perda-prov-sumatera-utara_4_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-prov-sumatera-utara_4_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/9496/Perda%20Nomoe%204%20Tahun%202013%20tentang%20Air%20Tanah.pdf
+sha256: 480a86202b35c5ef4458485a18948111d02a0c988b29556d484377519ae27766
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 36
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6562
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

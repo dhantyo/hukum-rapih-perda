@@ -1,0 +1,26 @@
+id: perda-kab-lombok-timur_04_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-lombok-timur_04_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/288584/PERDA%20Kabupaten%20Lombok%20Timur%20No%204%20Tahun%202018%20(1).pdf
+sha256: a104ce26e050f764482352eaf4b9c1eb302eb2b543c65e40bec0c8807cf78546
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2026
+  known: 0.929
+  low_pages: [2]
+  doubtful_pages: [2]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 2: under 70% of its words known']

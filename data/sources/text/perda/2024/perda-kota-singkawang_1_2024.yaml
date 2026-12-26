@@ -1,0 +1,26 @@
+id: perda-kota-singkawang_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kota-singkawang_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/356959/2024pd6114001.pdf
+sha256: cde2cd6a48d7255147ab07a210c0e56b6a772183e461eee6fa2f9b5f2e97757b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2683
+  known: 0.96
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

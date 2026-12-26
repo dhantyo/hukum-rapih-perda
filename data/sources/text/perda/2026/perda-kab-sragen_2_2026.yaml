@@ -1,0 +1,26 @@
+id: perda-kab-sragen_2_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-sragen_2_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/413346/20260520_070607_Perda_No_2_Tahun_2026.pdf
+sha256: 4dfe8d48d70ce923e21b56be7fd9aabb2f44b8cf438d715e9ec8cf1244b8162a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4161
+  known: 0.918
+  low_pages: []
+  doubtful_pages: [13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

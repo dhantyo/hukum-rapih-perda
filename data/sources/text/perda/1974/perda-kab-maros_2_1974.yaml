@@ -1,0 +1,26 @@
+id: perda-kab-maros_2_1974
+jenis: perda
+tahun: '1974'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1974/perda-kab-maros_2_1974.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/403085/Perda%20Nomor%202%20Tahun%201974.pdf
+sha256: 91bbc494dae0cac868e60f7ae0e1732c043cf32bd85784ceb023d6e795917603
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 363
+  known: 0.769
+  low_pages: []
+  doubtful_pages: [1, 2, 3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [77% of the words are known]

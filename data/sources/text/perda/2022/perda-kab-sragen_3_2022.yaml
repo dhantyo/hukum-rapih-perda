@@ -1,0 +1,20 @@
+id: perda-kab-sragen_3_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-sragen_3_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/216020/PERDA%20NO%203%20TH%202022.pdf
+sha256: 58c9027288c241d522e33aacec66ba0016fc4a133446971526f04a1fc4df93f1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 1341
+  known: 0.975
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [8]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 8: a picture and no text']

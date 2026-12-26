@@ -1,0 +1,26 @@
+id: perda-kab-manggarai_2_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kab-manggarai_2_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/252208/Perda%20Manggarai%20Nomor%202%20Tahun%202005.pdf
+sha256: 87314d59418106254e61cef60edf687db84e5350a571b0826cfe33042a9c9575
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3189
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
