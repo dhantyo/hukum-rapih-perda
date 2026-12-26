@@ -1,0 +1,26 @@
+id: perda-kab-sorong_7_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-sorong_7_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/114572/Perda%20Tahun%202015%20Nomor%2007.pdf
+sha256: 065434bf6f28049238dd16b2c5f9159f9b056752f6e4e968823e4ae789554939
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1205
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
