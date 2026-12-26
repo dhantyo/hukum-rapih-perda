@@ -1,0 +1,20 @@
+id: perda-kab-alor_3_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-alor_3_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/104153/PERDA%20CADANGAN%20PANGAN%20OKE.pdf
+sha256: 953a8bb9feeae3fabb715d46cfcd67a99c16f522d55c11d094fd791e3ca84eca
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 23
+quality:
+  words: 3618
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

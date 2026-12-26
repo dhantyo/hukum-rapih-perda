@@ -1,0 +1,26 @@
+id: perda-kab-pacitan_5_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-pacitan_5_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/140744/PERDA%20NO%2005%20TAHUN%202019%20PENCABUTAN%20ATAS%20PERATURAN%20DAERAH%20KABUPATEN%20PACITAN%20NOMOR%204%20TAHUN%202008%20TENTANG%20PEMBENTUKAN,%20PENGHAP~1.pdf
+sha256: 043e3cdfe317f80dc5be8bf82fa9cc603de241d772c44fbd6eff60dc57c9aaec
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 2
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 349
+  known: 0.934
+  low_pages: []
+  doubtful_pages: [2]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

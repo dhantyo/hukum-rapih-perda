@@ -1,0 +1,27 @@
+id: perda-kota-prabumulih_4_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kota-prabumulih_4_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/366628/Perda%20No%204%20th%202024%20ttg%20Perubahan%20Bentuk%20Hukum%20PDAM%20Tirta%20Prabujaya%20menjadi%20PDUM%20Tirta%20Prabujaya%20(1).pdf
+sha256: bb14835b9b9e24e1d6eea47db268c3d0f5e7b5fde0850a75a61b991afff908d2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 39
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 9281
+  known: 0.945
+  low_pages: []
+  doubtful_pages: [8, 24, 29, 30, 36]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-tegal_12_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-tegal_12_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/335760/1706165383_2023pd3328012.pdf
+sha256: ddc300f6289ed5689188cf3218692dcfc7297249397b414a4d6c0dab3a01a9bd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 984
+ocr:
+  engine: indra
+  version: 1
+  pages: [9, 11, 20, 401, 801, 805, 809, 817, 954, 977, 978, 979, 980, 981, 982, 983, 984]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 211539
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

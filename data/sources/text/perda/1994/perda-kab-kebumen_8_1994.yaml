@@ -1,0 +1,26 @@
+id: perda-kab-kebumen_8_1994
+jenis: perda
+tahun: '1994'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1994/perda-kab-kebumen_8_1994.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/365130/Perda%20Kab%20Kebumen%20Tahun%201994%20No%208_ocr.pdf
+sha256: 5ba385877ea39912e017ecc17d531610cd0e8769064269bdcb65f0be60ee11a3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 26
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2578
+  known: 0.921
+  low_pages: [24, 25]
+  doubtful_pages: [22, 24, 25, 26]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 24: under 70% of its words known', 'page 25: under 70% of its words known']

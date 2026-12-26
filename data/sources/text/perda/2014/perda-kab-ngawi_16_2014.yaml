@@ -1,0 +1,26 @@
+id: perda-kab-ngawi_16_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-ngawi_16_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/233221/PERDA_2014_16.pdf
+sha256: 90901554a3653d40d2ae62ec12316a40b07b4c1bf8a02afcbceb228e2cf37c44
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 736
+  known: 0.969
+  low_pages: []
+  doubtful_pages: [4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
