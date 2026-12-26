@@ -1,0 +1,26 @@
+id: perda-kab-buol_14_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-buol_14_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/108990/PERDA%20NO%2014%20TAHUN%202018%20TENTANG%20RETRIBUSI%20TEMPAT%20REKREASI%20DAN%20OLAHRAGA.pdf
+sha256: 8ef68b231388ec08ea1dca499ab3377ef64bb2268b13b4d4cab9e759e059d2ce
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3290
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

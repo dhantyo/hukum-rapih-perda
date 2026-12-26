@@ -1,0 +1,26 @@
+id: perda-kab-majalengka_1_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-majalengka_1_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/338188/Peraturan%20Daerah%20Nomor%201%20Tahun%202000%20tentang%20RUTRK%20Kab%20Majalengka.pdf
+sha256: f9f1a9cf4820d12e92b617ebcc2fe31ac4a8a13d7752844693c43c15cd5f1197
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2523
+  known: 0.97
+  low_pages: []
+  doubtful_pages: [14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-tana-tidung_4_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-tana-tidung_4_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/258804/PD%20KTT%204-2019.pdf
+sha256: 30bb7ccffa7cb2ac09f0298270aec3692ffa71fe76bdeab55cd9af585726e040
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 931
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

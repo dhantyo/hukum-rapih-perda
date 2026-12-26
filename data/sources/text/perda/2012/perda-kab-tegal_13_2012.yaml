@@ -1,0 +1,22 @@
+id: perda-kab-tegal_13_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-tegal_13_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/346461/LD%2013%20LPPL.pdf
+sha256: ec30413bdf15edc6f6aa25d60dd88950fb75233a9515f6a422cc716610e6c7e2
+bpk_sha256: 284dd566099f01c0f8af0cf87a6ccd0e8ac4d25b0fb1e5080ecde66fef697cf5
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 2703
+  known: 0.974
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

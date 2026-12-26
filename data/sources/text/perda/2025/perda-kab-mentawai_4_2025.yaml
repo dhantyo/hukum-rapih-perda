@@ -1,0 +1,28 @@
+id: perda-kab-mentawai_4_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-mentawai_4_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/391148/2025_Perda_Kepmentawaikab_4.pdf
+sha256: bd973e568e75331cae76028102fa6687edbe92d538fead083e794facb89ec831
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 728
+ocr:
+  engine: indra
+  version: 1
+  pages: [2, 5, 7, 727]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 109120
+  known: 0.978
+  low_pages: [56, 70, 92, 93, 94]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 56: under 70% of its words known', 'page 70: under 70% of its words known', 'page 92:
+    under 70% of its words known', 'page 93: under 70% of its words known', 'page 94: under 70% of its
+    words known']

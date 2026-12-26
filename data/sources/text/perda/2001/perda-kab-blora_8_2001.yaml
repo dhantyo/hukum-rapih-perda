@@ -1,0 +1,26 @@
+id: perda-kab-blora_8_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-blora_8_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/346065/8.%20Badan%20Perwakilan%20Desa%20.pdf
+sha256: 63d646ab2bb6453ba8a070d1bc694ec43392a5adb15c0ecec1beddc27ce91949
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3259
+  known: 0.988
+  low_pages: []
+  doubtful_pages: [15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

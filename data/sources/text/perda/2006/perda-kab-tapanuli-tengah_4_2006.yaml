@@ -1,0 +1,26 @@
+id: perda-kab-tapanuli-tengah_4_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kab-tapanuli-tengah_4_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/278265/KAB_TAPANULI%20TENGAH_4_2006.pdf
+sha256: a281704ef873fae369084326db829111de9dfa3c9d34cc955507cf67aa9ec2e0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1571
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

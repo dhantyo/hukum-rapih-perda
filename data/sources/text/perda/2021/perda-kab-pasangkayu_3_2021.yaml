@@ -1,0 +1,26 @@
+id: perda-kab-pasangkayu_3_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-pasangkayu_3_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/231775/PERDA%20NOMOR%203%20TAHUN%202021%20TENTANG%20PERUBAHAN%20KEDUA%20ATAS%20PERDA%20NOMOR%2010%20TAHUN%202016%20TENTANG%20PEMBENTUKAN%20DAN%20SUSUNAN%20PERANGKAT%20DAERAH%20KAB.MAMUJU%20UTARA.pdf
+sha256: 9d0e406ef9cbf9e056d346f7ff850b957418d2c0f0accb2ccba5bc3a79c4ee65
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 864
+  known: 0.969
+  low_pages: []
+  doubtful_pages: [7]
+  blank_pages: [5]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 5: a picture and no text']
