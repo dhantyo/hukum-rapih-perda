@@ -1,0 +1,23 @@
+id: perda-prov-sumatera-selatan_14_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-prov-sumatera-selatan_14_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/226608/Perda-No.-14-Tahun-2012-ttg-perubahan-atas-perda-no-3-tahun-2012-ttg-retribusi-jasa-umum.pdf
+sha256: dc95dcb0e866382127865a1c183acdbab08f32b8a0f0d73ef8becf70e474d5fb
+bpk_sha256: e081baa22512ed1c8180eed6a3d2c2b8c60297aa6ecc30366c8cacb0e759628b
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+quality:
+  words: 1345
+  known: 0.801
+  low_pages: [8, 9, 10, 11]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [80% of the words are known, 'page 8: under 70% of its words known', 'page 9: under 70% of its
+    words known', 'page 10: under 70% of its words known', 'page 11: under 70% of its words known']
