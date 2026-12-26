@@ -1,0 +1,20 @@
+id: perda-kota-binjai_4_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-binjai_4_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/92993/22No.4%20THN%202017%20jdih.pdf
+sha256: 465c9268d47bbff6c5353f34444782830c9801b7126739a643ac3b2d6b75da9d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 33
+quality:
+  words: 6638
+  known: 0.906
+  low_pages: [19]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 19: under 70% of its words known']

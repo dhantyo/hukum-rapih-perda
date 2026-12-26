@@ -1,0 +1,22 @@
+id: perda-kab-pemalang_16_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-pemalang_16_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/297086/PERDA%20NO%2016%20TAHUN%202013%20TTG%20BANTUAN%20PARPOL%20.pdf
+sha256: 0ae85afe423f31b53a29fd2b8b4f3acbe4c65f95be07eb444bcac555f79044fa
+bpk_sha256: 45bac2f4ae7147f424807000b61840703f7673f39a625358963b2ab81e3bd7f9
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+quality:
+  words: 3061
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

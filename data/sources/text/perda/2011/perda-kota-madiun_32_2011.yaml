@@ -1,0 +1,20 @@
+id: perda-kota-madiun_32_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-madiun_32_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12542/Perda%20No%2032%20Thn%202011%20Retribusi%20Pelayanan%20Pasar%20induk.pdf
+sha256: af15cbcfdfb770a337181cf81df9679b9571fcbda866225c6dbfa997113dda37
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 36
+quality:
+  words: 5871
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
