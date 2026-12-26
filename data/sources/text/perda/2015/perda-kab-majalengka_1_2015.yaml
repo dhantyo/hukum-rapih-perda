@@ -1,0 +1,20 @@
+id: perda-kab-majalengka_1_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-majalengka_1_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/52866/Peraturan-Daerah-Nomor-1-Tahun-2015-tentang-Pencabutan-Perda-25-Tahun-2004.pdf
+sha256: 6791983c8fcb758457c019fac5a278d6d9faead6e3268e9be8a93183c3ef5a36
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+quality:
+  words: 727
+  known: 0.928
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

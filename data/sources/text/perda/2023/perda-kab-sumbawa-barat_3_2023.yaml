@@ -1,0 +1,28 @@
+id: perda-kab-sumbawa-barat_3_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-sumbawa-barat_3_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/367486/PERDA%20KABUPATEN%20SUMBAWA%20BARAT%20NOMOR%203%20TAHUN%202023%20TENTANG%20PENYELENGGARAAN%20PETERNAKAN%20DAN%20KESEHATAN%20HEWAN.pdf
+sha256: c4f0b3d381becb17a44c7eca78f743e18c0956b3b1004fa051d9f0c355ec3b1a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 59
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55, 56, 57, 58, 59]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 12222
+  known: 0.99
+  low_pages: []
+  doubtful_pages: [40]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kota-sawahlunto_17_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kota-sawahlunto_17_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/259175/17%202006.pdf
+sha256: 2c88426c381db3f412020c103c674f371c348a243074b8aa5984ffb703333a0a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2677
+  known: 0.981
+  low_pages: []
+  doubtful_pages: [14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
