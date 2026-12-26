@@ -16,26 +16,57 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 5872
-  known: 0.591
-  low_pages: [3, 4, 7, 8, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 29, 30,
-    31, 32, 33, 34, 35, 36, 37]
-  doubtful_pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23,
-    24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 40]
+  words: 5705
+  known: 0.999
+  low_pages: []
+  doubtful_pages: []
   blank_pages: []
   maps: []
   languages: {}
-verdict: bad
-problems: [59% of the words are known, 'page 3: under 70% of its words known', 'page 4: under 70% of its
-    words known', 'page 7: under 70% of its words known', 'page 8: under 70% of its words known', 'page
-    11: under 70% of its words known', 'page 12: under 70% of its words known', 'page 13: under 70% of
-    its words known', 'page 14: under 70% of its words known', 'page 15: under 70% of its words known',
-  'page 16: under 70% of its words known', 'page 17: under 70% of its words known', 'page 18: under 70%
-    of its words known', 'page 19: under 70% of its words known', 'page 20: under 70% of its words known',
-  'page 21: under 70% of its words known', 'page 22: under 70% of its words known', 'page 23: under 70%
-    of its words known', 'page 24: under 70% of its words known', 'page 25: under 70% of its words known',
-  'page 26: under 70% of its words known', 'page 27: under 70% of its words known', 'page 29: under 70%
-    of its words known', 'page 30: under 70% of its words known', 'page 31: under 70% of its words known',
-  'page 32: under 70% of its words known', 'page 33: under 70% of its words known', 'page 34: under 70%
-    of its words known', 'page 35: under 70% of its words known', 'page 36: under 70% of its words known',
-  'page 37: under 70% of its words known']
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-26'
+  same: []
+  read: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 40]
+  unreadable: []
+  edge_rows:
+    1: [25]
+    2: [0, 36]
+    3: [0, 33]
+    4: [0, 30]
+    5: [0, 35]
+    6: [0, 32]
+    7: [0, 30]
+    8: [0, 33]
+    9: [0, 32]
+    10: [0, 31]
+    11: [0, 32]
+    12: [0, 30]
+    13: [0, 31]
+    14: [0, 29]
+    15: [0, 30]
+    16: [0, 28]
+    17: [0, 32]
+    18: [0, 32]
+    19: [0, 32]
+    20: [0, 29]
+    21: [0, 31]
+    22: [0, 31]
+    23: [0, 33]
+    24: [0, 29]
+    25: [0, 32]
+    26: [0, 27]
+    27: [0, 31]
+    28: [0, 30]
+    29: [0, 31]
+    30: [0, 24]
+    31: [0, 26]
+    32: [0, 34]
+    33: [0, 28]
+    34: [0, 29]
+    35: [0, 32]
+    37: [31]
+    38: [0, 37]
+verdict: ok
+problems: []

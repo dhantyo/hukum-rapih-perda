@@ -17,14 +17,19 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 6336
-  known: 0.902
-  low_pages: [27, 28, 32, 40]
-  doubtful_pages: [26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 42, 43, 44, 45, 46, 47,
-    48, 49, 50, 51, 52, 53]
+  words: 6444
+  known: 0.942
+  low_pages: [40]
+  doubtful_pages: [26, 35, 36, 37, 38, 39, 40, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
   blank_pages: []
   maps: []
   languages: {}
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-26'
+  same: []
+  read: [27, 28, 29, 30, 31, 32, 33, 34, 52, 53]
+  unreadable: []
+  edge_rows: {}
 verdict: poor
-problems: ['page 27: under 70% of its words known', 'page 28: under 70% of its words known', 'page 32:
-    under 70% of its words known', 'page 40: under 70% of its words known']
+problems: ['page 40: under 70% of its words known']

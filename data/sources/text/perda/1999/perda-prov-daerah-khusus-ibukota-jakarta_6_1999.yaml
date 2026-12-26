@@ -9,13 +9,20 @@ judge_version: 4
 read_on: '2026-12-26'
 pages: 160
 quality:
-  words: 15601
-  known: 0.92
-  low_pages: [154, 157, 159]
+  words: 15581
+  known: 0.926
+  low_pages: [154, 159]
   doubtful_pages: []
   blank_pages: []
   maps: []
   languages: {}
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-26'
+  same: []
+  read: [157]
+  unreadable: []
+  edge_rows:
+    157: [0, 1]
 verdict: poor
-problems: ['page 154: under 70% of its words known', 'page 157: under 70% of its words known', 'page 159:
-    under 70% of its words known']
+problems: ['page 154: under 70% of its words known', 'page 159: under 70% of its words known']

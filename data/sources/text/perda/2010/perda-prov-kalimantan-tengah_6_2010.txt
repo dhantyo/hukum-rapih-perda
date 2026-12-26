@@ -1546,48 +1546,35 @@ Karbohidrat 2.2.4 Glukosa sewaktu 12.000
 2.2.99.2 Glukosa puasa 2 jam PP 12.000
 
 - 35 -
-1 2 3 4
-Lipid,Lippo- 2.3.4 Fosfolipid/serebrosit/stingolipid 20.000
-protein,
-Apoprotein 2.3.5.1 High Density Lipoprotein 10.000
-2.3.5.2 Low Density Lipoprotein 10.000
-2.3.6 Kolesterol total 15.000
-2.3.10 Trigliserid 15.000
-Enzim 2.4.1 Alkali fosfatase 12.500
-2.4.6 Creatinin,Kinase,MB,Iso enzym 40.000
-2.4.7 Creatinin,Phosphokinase 50.000
-CPK-NAC =Creatinin Kinase-
-CK
-2.4.8 Gamma GT/Glutamil Trasferase 12.500
-2.4.10 Glutamat Lakto 12.500
-Dehidrogenase/GLDH
-2.4.11 Glutamat Oksaloasetik 12.500
-Transsaminase/GOT
-2.4.12 Glutamat Piruvat 12.500
-Transaminase/GPT
-2.4.15 Laktat Dehidrogenase/LDH 12.500
-Mikronutrien 2.5.1 Aminofilin 200.000
-dan
-monitoring
-kadar terapi 2.5.6 Digitoksin 100.000
-obat
-2.5.7 Digoksin 100.000
-2.5.8 Fenitoin 100.000
-2.5.9 Fenobarbital 100.000
-2.5.10 Farritin 100.000
-2.5.13 Karbamazepin 100.000
-2.5.99 Teopilin 200.000
-Gas
-Darah,Elek- 2.6.5 Kalium 30.000
-trolit dan
-Keseimbang-
-an Asam 2.6.6 Klorida 30.000
-Basa
-2.6.7 Lithium 15.000
-2.6.8 Natrium 30.000
-2.6.9 Magnesium 20.000
-2.6.10 Fosfat ion 20.000
-2.6.99 Kalsium 30.000
+1 | 2 | 3 | 4
+Lipid,Lippo- protein, | 2.3.4 | Fosfolipid/serebrosit/stingolipid | 20.000
+Apoprotein | 2.3.5.1 | High Density Lipoprotein | 10.000
+ | 2.3.5.2 | Low Density Lipoprotein | 10.000
+ | 2.3.6 | Kolesterol total | 15.000
+ | 2.3.10 | Trigliserid | 15.000
+Enzim | 2.4.1 | Alkali fosfatase | 12.500
+ | 2.4.6 | Creatinin,Kinase,MB,Iso enzym | 40.000
+ | 2.4.7 | Creatinin,Phosphokinase | 50.000
+ | 2.4.8 | CPK-NAC =Creatinin Kinase- CK Gamma GT/Glutamil Trasferase | 12.500
+ | 2.4.10 | Glutamat Lakto Dehidrogenase/GLDH | 12.500
+ | 2.4.11 | Glutamat Oksaloasetik Transsaminase/GOT | 12.500
+ | 2.4.12 | Glutamat Piruvat Transaminase/GPT | 12.500
+ | 2.4.15 | Laktat Dehidrogenase/LDH | 12.500
+Mikronutrien dan monitoring kadar terapi obat | 2.5.1 | Aminofilin | 200.000
+ | 2.5.6 | Digitoksin | 100.000
+ | 2.5.7 | Digoksin | 100.000
+ | 2.5.8 | Fenitoin | 100.000
+ | 2.5.9 | Fenobarbital | 100.000
+ | 2.5.10 | Farritin | 100.000
+ | 2.5.13 | Karbamazepin | 100.000
+ | 2.5.99 | Teopilin | 200.000
+Gas Darah,Elek- trolit dan Keseimbang- an Asam Basa | 2.6.5 | Kalium | 30.000
+ | 2.6.6 | Klorida | 30.000
+ | 2.6.7 | Lithium | 15.000
+ | 2.6.8 | Natrium | 30.000
+ | 2.6.9 | Magnesium | 20.000
+ | 2.6.10 | Fosfat ion | 20.000
+ | 2.6.99 | Kalsium | 30.000
 
 - 36 -
 1 2 3 4
@@ -1636,112 +1623,104 @@ Ricketsia 3.1.2 Aeromonas hydrophila 30.000
 3.1.6 Bacteroides fragilis 30.000
 
 - 37 -
-1 2 3 4
-3.1.7 Bordetela petusis 30.000
-3.1.8 Bordetela parapertusis 30.000
-3.1.9 Bordetela bronchiseptica 30.000
-3.1.10 Borrelia recurentis 30.000
-3.1.11 Branhameila catarhalis 30.000
-3.1.12 Brucella abortus 30.000
-3.1.13 Brucella canis rickettsia 30.000
-3.1.14 Brucella melitensis 30.000
-3.1.15 Brucella suis 30.000
-3.1.16 Compylobacter jejuni 30.000
-3.1.17 Chlamydia psittachi 30.000
-3.1.18 Chlamydia tracchomatis 30.000
-3.1.19 Citrobacter spp 30.000
-3.1.20 Clostridium botulinum 30.000
-3.1.21 Clostridium difficile 30.000
-3.1.22 Clostridium haemolyticum 30.000
-3.1.23 Clostridium histolyticum 30.000
-3.1.24 Clostridium novyii 30.000
-3.1.25 Clostridium perfringens 30.000
-3.1.26 Clostridium septicum 30.000
-3.1.27 Clostridium sordeli 30.000
-3.1.28 Clostridium sporogenes 30.000
-3.1.29 Clostridium tetani 30.000
-3.1.30 Clostridium welchii 30.000
-3.1.31 Coliform MPN 40.000
-3.1.32 Corynebacterium diphteriae 30.000
-3.1.33 Corynebacterium pseudo
-diphterium 30.000
-3.1.34 Corynebacterium jeikeium 30.000
-3.1.35 Edwardsiella arizona 30.000
-3.1.36 Edwardsiella tarda 30.000
-3.1.37 Erysipelothrix rhusioppathiae 30.000
-3.1.38 Enterobacter spp 30.000
-3.1.39 Enterococcus 30.000
-3.1.40 E. coli 30.000
-3.1.41 Fransiella novicida 30.000
-3.1.42 Fusobacterium necrophorum 30.000
-3.1.43 Haemophilus ducreyi 30.000
-3.1.44 Haemophilus influenzae 30.000
-3.1.45 Helicobacter pylori 30.000
-3.1.46 Klebsiella pneumoniae 30.000
-3.1.47 Klebsiella oxytoca 30.000
-3.1.48 Klebsiella ozaenae 30.000
-3.1.49 Klebsiella rhenoscleromatis 30.000
-3.1.50 Legionella pneumophila 30.000
-3.1.51 Leptospira spp. 30.000
-3.1.52 Listeria monocytogenes 30.000
-3.1.53 Mycobacterium atypic 30.000
-3.1.54 Mycobacterium leprae
-mikroskopis 15.000
+1 | 2 | 3 | 4
+ | 3.1.7 | Bordetela petusis | 30.000
+ | 3.1.8 | Bordetela parapertusis | 30.000
+ | 3.1.9 | Bordetela bronchiseptica | 30.000
+ | 3.1.10 | Borrelia recurentis | 30.000
+ | 3.1.11 | Branhameila catarhalis | 30.000
+ | 3.1.12 | Brucella abortus | 30.000
+ | 3.1.13 | Brucella canis rickettsia | 30.000
+ | 3.1.14 | Brucella melitensis | 30.000
+ | 3.1.15 | Brucella suis | 30.000
+ | 3.1.16 | Compylobacter jejuni | 30.000
+ | 3.1.17 | Chlamydia psittachi | 30.000
+ | 3.1.18 | Chlamydia tracchomatis | 30.000
+ | 3.1.19 | Citrobacter spp | 30.000
+ | 3.1.20 | Clostridium botulinum | 30.000
+ | 3.1.21 | Clostridium difficile | 30.000
+ | 3.1.22 | Clostridium haemolyticum | 30.000
+ | 3.1.23 | Clostridium histolyticum | 30.000
+ | 3.1.24 | Clostridium novyii | 30.000
+ | 3.1.25 | Clostridium perfringens | 30.000
+ | 3.1.26 | Clostridium septicum | 30.000
+ | 3.1.27 | Clostridium sordeli | 30.000
+ | 3.1.28 | Clostridium sporogenes | 30.000
+ | 3.1.29 | Clostridium tetani | 30.000
+ | 3.1.30 | Clostridium welchii | 30.000
+ | 3.1.31 | Coliform MPN | 40.000
+ | 3.1.32 | Corynebacterium diphteriae | 30.000
+ | 3.1.33 | Corynebacterium pseudo diphterium | 30.000
+ | 3.1.34 | Corynebacterium jeikeium | 30.000
+ | 3.1.35 | Edwardsiella arizona | 30.000
+ | 3.1.36 | Edwardsiella tarda | 30.000
+ | 3.1.37 | Erysipelothrix rhusioppathiae | 30.000
+ | 3.1.38 | Enterobacter spp | 30.000
+ | 3.1.39 | Enterococcus | 30.000
+ | 3.1.40 | E. coli | 30.000
+ | 3.1.41 | Fransiella novicida | 30.000
+ | 3.1.42 | Fusobacterium necrophorum | 30.000
+ | 3.1.43 | Haemophilus ducreyi | 30.000
+ | 3.1.44 | Haemophilus influenzae | 30.000
+ | 3.1.45 | Helicobacter pylori | 30.000
+ | 3.1.46 | Klebsiella pneumoniae | 30.000
+ | 3.1.47 | Klebsiella oxytoca | 30.000
+ | 3.1.48 | Klebsiella ozaenae | 30.000
+ | 3.1.49 | Klebsiella rhenoscleromatis | 30.000
+ | 3.1.50 | Legionella pneumophila | 30.000
+ | 3.1.51 | Leptospira spp. | 30.000
+ | 3.1.52 | Listeria monocytogenes | 30.000
+ | 3.1.53 | Mycobacterium atypic | 30.000
+ | 3.1.54 | Mycobacterium leprae mikroskopis | 15.000
 
 - 38 -
-1 2 3 4
-3.1.55 Mycobacterium
-tuberculosa/BTA mikrokopis
-(SPS) 30.000
-3.1.56 Mycobacterium tuberculosa
-kultur 70.000
-3.1.56 Mycobacterium avium 30.000
-3.1.57 Mycobacterium bovis 30.000
-3.1.58 Mycobacterium fermentes 30.000
-3.1.59 Mycobacterium homonis 30.000
-3.1.60 Mycobacterium pneumoniae 30.000
-3.1.61 Mycobacterium
-urealiticus 30.000
-3.1.62 Neisseria gonorrhoea 30.000
-3.1.63 Neisseria meningitidis 30.000
-3.1.64 Nocardia asteroides 30.000
-3.1.65 Nocardia braziliensis 30.000
-3.1.66 Nocardia caviae 30.000
-3.1.67 Nocardia farcinica 30.000
-3.1.68 Proteus spp. 30.000
-3.1.69 Providencia spp. 30.000
-3.1.70 Pseudomonas aeroginosa 30.000
-3.1.71 Pseudomonas cocovenenans 30.000
-3.1.72 PPNG 30.000
-3.1.73 Pneummocytis carinii 30.000
-3.1.74 Penicilium marnefei 30.000
-3.1.75 Rodococcus equi 30.000
-3.1.76 Salmonella spp. 30.000
-3.1.77 Shigella boydii 30.000
-3.1.78 Shigella dysentriae 30.000
-3.1.79 Shigella flexneri 30.000
-3.1.80 Shigella sonnei 30.000
-3.1.81 Staphylococcus aureus 30.000
-3.1.82 Staphylococcus epidermidis 30.000
-3.1.83 Staphylococcus haemolyticus 30.000
-3.1.84 Staphylococcus saprophiticus 30.000
-3.1.85 Staphylococcus alpha
-haemolyticus 30.000
-3.1.86 Staphylococcus betha
-haemolyticus 30.000
-3.1.87 Serratia marcescens 30.000
-3.1.88 Streptococcus pneumoniae 30.000
-3.1.89 Treponema pallidum 30.000
-3.1.90 Vibrio cholera 30.000
-3.1.91 Vibrio NAG 30.000
-3.1.92 Vibrio parahaemolyticus 30.000
-3.1.93 Yersinia enterocolitica 30.000
-3.1.94 Yersinia pestis 30.000
-3.1.95 Streptococcus pyogenes 30.000
-3.1.96 Streptococcus pneumoniae 30.000
-3.1.97 Sensitivity test 50.000
-3.1.98 Colitinja MPN 40.000
-3.1.99 TPC/Angka kuman 40.000
+1 | 2 | 3 | 4
+ | 3.1.55 | Mycobacterium tuberculosa/BTA mikrokopis (SPS) | 30.000
+ | 3.1.56 | Mycobacterium tuberculosa kultur | 70.000
+ | 3.1.56 | Mycobacterium avium | 30.000
+ | 3.1.57 | Mycobacterium bovis | 30.000
+ | 3.1.58 | Mycobacterium fermentes | 30.000
+ | 3.1.59 | Mycobacterium homonis | 30.000
+ | 3.1.60 | Mycobacterium pneumoniae | 30.000
+ | 3.1.61 | Mycobacterium urealiticus | 30.000
+ | 3.1.62 | Neisseria gonorrhoea | 30.000
+ | 3.1.63 | Neisseria meningitidis | 30.000
+ | 3.1.64 | Nocardia asteroides | 30.000
+ | 3.1.65 | Nocardia braziliensis | 30.000
+ | 3.1.66 | Nocardia caviae | 30.000
+ | 3.1.67 | Nocardia farcinica | 30.000
+ | 3.1.68 | Proteus spp. | 30.000
+ | 3.1.69 | Providencia spp. | 30.000
+ | 3.1.70 | Pseudomonas aeroginosa | 30.000
+ | 3.1.71 | Pseudomonas cocovenenans | 30.000
+ | 3.1.72 | PPNG | 30.000
+ | 3.1.73 | Pneummocytis carinii | 30.000
+ | 3.1.74 | Penicilium marnefei | 30.000
+ | 3.1.75 | Rodococcus equi | 30.000
+ | 3.1.76 | Salmonella spp. | 30.000
+ | 3.1.77 | Shigella boydii | 30.000
+ | 3.1.78 | Shigella dysentriae | 30.000
+ | 3.1.79 | Shigella flexneri | 30.000
+ | 3.1.80 | Shigella sonnei | 30.000
+ | 3.1.81 | Staphylococcus aureus | 30.000
+ | 3.1.82 | Staphylococcus epidermidis | 30.000
+ | 3.1.83 | Staphylococcus haemolyticus | 30.000
+ | 3.1.84 | Staphylococcus saprophiticus | 30.000
+ | 3.1.85 | Staphylococcus alpha haemolyticus | 30.000
+ | 3.1.86 | Staphylococcus betha haemolyticus | 30.000
+ | 3.1.87 | Serratia marcescens | 30.000
+ | 3.1.88 | Streptococcus pneumoniae | 30.000
+ | 3.1.89 | Treponema pallidum | 30.000
+ | 3.1.90 | Vibrio cholera | 30.000
+ | 3.1.91 | Vibrio NAG | 30.000
+ | 3.1.92 | Vibrio parahaemolyticus | 30.000
+ | 3.1.93 | Yersinia enterocolitica | 30.000
+ | 3.1.94 | Yersinia pestis | 30.000
+ | 3.1.95 | Streptococcus pyogenes | 30.000
+ | 3.1.96 | Streptococcus pneumoniae | 30.000
+ | 3.1.97 | Sensitivity test | 50.000
+ | 3.1.98 | Colitinja MPN | 40.000
+ | 3.1.99 | TPC/Angka kuman | 40.000
 
 - 39 -
 1 2 3 4
@@ -2248,107 +2227,81 @@ Solvent Yellow 14) 200.000
 6.5.60 Zat Warna Asing, Violet 6 B 200.000
 
 - 51 -
-1 2 3 4
+1 | 2 | 3 | 4
 VI. TOKSIKOLOGI
-Obat 5.1.1 Analgesik, Antipiretik, Anti
-reumatik, Aminofenazon 25.000
-5.1.2 Analgesik, Antipiretik, Anti
-reumatik, Antalgin 25.000
-5.1.3 Analgesik, Antipiretik, Anti
-reumatik, Asetasol 25.000
-5.1.4 Analgesik, Antipiretik, Anti
-reumatik, Asam Mefenamat 25.000
-5.1.5 Analgesik, Antipiretik, Anti
-reumatik, Colchisin 25.000
-5.1.6 Analgesik, Antipiretik, Anti
-reumatik, Fenilbutazon 25.000
-5.1.7 Analgesik, Antipiretik, Anti
-reumatik, Indometasin 25.000
-5.1.8 Analgesik, Antipiretik, Anti
-reumatik, parasetamol 25.000
-5.1.9 Analgesik, Antipiretik, Anti
-reumatik, Peroksikam 25.000
-5.1.10 Analgesik, Antipiretik, Anti
-reumatik, salisilamid 25.000
-5.1.11 Analgesik, Antipiretik, Anti
-reumatik lain 25.000
-5.1.12 Antidepresi, Amitriptilin 25.000
-5.1.13 Antidepresi, Doksepin 25.000
-5.1.14 Antidepresi, Imipramin 25.000
-5.1.15 Antidepresi, Klomipramin 25.000
-5.1.16 Antidepresi, Nortriphilin 25.000
-5.1.17 Antidepresi lain 25.000
-5.1.18 Antiepilepsi, Antikonvulsi,
-Fenobarbital 25.000
-5.1.19 Antiepilepsi, Antikonvulsi,
-fenitoin 25.000
-5.1.20 Antiepilepsi, Antikonvulsi,
-karbamazepin 25.000
-5.1.21 Antiepilepsi, Antikonvulsi,
-asam Valproat 25.000
-5.1.22 Antiepilepsi, Antikonvulsi lain 25.000
-5.1.23 Antihisthamin, Difenhidramin 25.000
-5.1.24 Antihisthamin, Klorfeniramin 25.000
-5.1.25 Antihisthamin, Prometazin 25.000
-5.1.26 Antihisthamin, Siproheptadin 25.000
-5.1.27 Antihisthamin lain 25.000
-5.1.28 Antimalaria, Antiparasit,
-Cinchonidin 25.000
-5.1.29 Antimalaria, Antiparasit,
-Dietilkarbamazin 25.000
-5.1.30 Antimalaria, Antiparasit,
-Kinina 25.000
-5.1.31 Antimalaria, Antiparasit,
-Kloroquin 25.000
+Obat | 5.1.1 | Analgesik, Antipiretik, Anti reumatik, Aminofenazon | 25.000
+ | 5.1.2 | Analgesik, Antipiretik, Anti reumatik, Antalgin | 25.000
+ | 5.1.3 | Analgesik, Antipiretik, Anti reumatik, Asetasol | 25.000
+ | 5.1.4 | Analgesik, Antipiretik, Anti reumatik, Asam Mefenamat | 25.000
+ | 5.1.5 | Analgesik, Antipiretik, Anti reumatik, Colchisin | 25.000
+ | 5.1.6 | Analgesik, Antipiretik, Anti reumatik, Fenilbutazon | 25.000
+ | 5.1.7 | Analgesik, Antipiretik, Anti reumatik, Indometasin | 25.000
+ | 5.1.8 | Analgesik, Antipiretik, Anti reumatik, parasetamol | 25.000
+ | 5.1.9 | Analgesik, Antipiretik, Anti reumatik, Peroksikam | 25.000
+ | 5.1.10 | Analgesik, Antipiretik, Anti reumatik, salisilamid | 25.000
+ | 5.1.11 | Analgesik, Antipiretik, Anti reumatik lain | 25.000
+ | 5.1.12 | Antidepresi, Amitriptilin | 25.000
+ | 5.1.13 | Antidepresi, Doksepin | 25.000
+ | 5.1.14 | Antidepresi, Imipramin | 25.000
+ | 5.1.15 | Antidepresi, Klomipramin | 25.000
+ | 5.1.16 | Antidepresi, Nortriphilin | 25.000
+ | 5.1.17 | Antidepresi lain | 25.000
+ | 5.1.18 | Antiepilepsi, Antikonvulsi, Fenobarbital | 25.000
+ | 5.1.19 | Antiepilepsi, Antikonvulsi, fenitoin | 25.000
+ | 5.1.20 | Antiepilepsi, Antikonvulsi, karbamazepin | 25.000
+ | 5.1.21 | Antiepilepsi, Antikonvulsi, asam Valproat | 25.000
+ | 5.1.22 | Antiepilepsi, Antikonvulsi lain | 25.000
+ | 5.1.23 | Antihisthamin, Difenhidramin | 25.000
+ | 5.1.24 | Antihisthamin, Klorfeniramin | 25.000
+ | 5.1.25 | Antihisthamin, Prometazin | 25.000
+ | 5.1.26 | Antihisthamin, Siproheptadin | 25.000
+ | 5.1.27 | Antihisthamin lain | 25.000
+ | 5.1.28 | Antimalaria, Antiparasit, Cinchonidin | 25.000
+ | 5.1.29 | Antimalaria, Antiparasit, Dietilkarbamazin | 25.000
+ | 5.1.30 | Antimalaria, Antiparasit, Kinina | 25.000
+ | 5.1.31 | Antimalaria, Antiparasit, Kloroquin | 25.000
 
 - 52 -
-1 2 3 4
-5.1.32 Antimalaria, Antiparasit
-lainnya 25.000
-5.1.33 Antipsikotik, Flufenazin 25.000
-5.1.34 Antipsikotik, Klorpromazin 25.000
-5.1.35 Antipsikotik, Promazin 25.000
-5.1.36 Antipsikotik, Tioridazin 25.000
-5.1.37 Antipsikotik lain 25.000
-5.1.38 Antiseptik sal, kemih,asam
-nalidiksat 25.000
-5.1.39 Antiseptik sal, kemih,
-Nitrofurantoin 25.000
-5.1.40 Antiseptik sal, kemih lain 25.000
-5.1.41 Antituberkulosis, etambutol 25.000
-5.1.42 Antituberkulosis, INH 25.000
-5.1.43 Antituberkulosis, Pirazinnamid 25.000
-5.1.44 Antituberkulosis lain 25.000
-5.1.45 Kardiovaskuler, Asebutotol 25.000
-5.1.46 Kardiovaskuler, Digoksin 25.000
-5.1.47 Kardiovaskuler, Kuinidin 25.000
-5.1.48 Kardiovaskuler, Propranolol 25.000
-5.1.49 Kardiovaskuler, Verapamil 25.000
-5.1.50 Kardiovaskuler lain 25.000
-5.1.51 Antituberkulosis, 25.000
-5.1.52 Rifampisin 25.000
-Bahan
-Napza 5.2.1 Amphetamin 25.000
-dan Doping 5.2.2 Barbiturate 25.000
-( Rapid Test) 5.2.3 Benzoadiazepin 25.000
-5.2.4 Canabinoid 25.000
-5.2.5 Cacaina 25.000
-5.2.6 Morfin 25.000
-5.2.7 Methadone 25.000
-5.2.8 Methaphetamine 25.000
-5.2.9 Alkohol 25.000
-5.2.10 Kanabinoid, Marijuana 25.000
-5.2.11 Narkotika, Methadone 25.000
-5.2.12 Narkotika, Morphine 25.000
-5.2.13 Stimulansia, Cocaine 25.000
-Stimulansia, Metamphetamine
-5.2.14 (D) 25.000
-Toksin 5.3.1 Aflatoksin 50.000
-(KLT/
-Spektro-
-fometri 5.3.2 Asam Bongkrek 25.000
-/Kolorimetri) 5.3.3 Toksalbumin 25.000
-5.3.4 Toksoflavin 25.000
+1 | 2 | 3 | 4
+ | 5.1.32 | Antimalaria, Antiparasit lainnya | 25.000
+ | 5.1.33 | Antipsikotik, Flufenazin | 25.000
+ | 5.1.34 | Antipsikotik, Klorpromazin | 25.000
+ | 5.1.35 | Antipsikotik, Promazin | 25.000
+ | 5.1.36 | Antipsikotik, Tioridazin | 25.000
+ | 5.1.37 | Antipsikotik lain | 25.000
+ | 5.1.38 | Antiseptik sal, kemih,asam nalidiksat | 25.000
+ | 5.1.39 | Antiseptik sal, kemih, Nitrofurantoin | 25.000
+ | 5.1.40 | Antiseptik sal, kemih lain | 25.000
+ | 5.1.41 | Antituberkulosis, etambutol | 25.000
+ | 5.1.42 | Antituberkulosis, INH | 25.000
+ | 5.1.43 | Antituberkulosis, Pirazinnamid | 25.000
+ | 5.1.44 | Antituberkulosis lain | 25.000
+ | 5.1.45 | Kardiovaskuler, Asebutotol | 25.000
+ | 5.1.46 | Kardiovaskuler, Digoksin | 25.000
+ | 5.1.47 | Kardiovaskuler, Kuinidin | 25.000
+ | 5.1.48 | Kardiovaskuler, Propranolol | 25.000
+ | 5.1.49 | Kardiovaskuler, Verapamil | 25.000
+ | 5.1.50 | Kardiovaskuler lain | 25.000
+ | 5.1.51 | Antituberkulosis, | 25.000
+ | 5.1.52 | Rifampisin | 25.000
+Bahan Napza dan Doping ( Rapid Test) | 5.2.1 | Amphetamin | 25.000
+ | 5.2.2 | Barbiturate | 25.000
+ | 5.2.3 | Benzoadiazepin | 25.000
+ | 5.2.4 | Canabinoid | 25.000
+ | 5.2.5 | Cacaina | 25.000
+ | 5.2.6 | Morfin | 25.000
+ | 5.2.7 | Methadone | 25.000
+ | 5.2.8 | Methaphetamine | 25.000
+ | 5.2.9 | Alkohol | 25.000
+ | 5.2.10 | Kanabinoid, Marijuana | 25.000
+ | 5.2.11 | Narkotika, Methadone | 25.000
+ | 5.2.12 | Narkotika, Morphine | 25.000
+ | 5.2.13 | Stimulansia, Cocaine | 25.000
+ | 5.2.14 | Stimulansia, Metamphetamine (D) | 25.000
+Toksin (KLT/ Spektro- fometri /Kolorimetri) | 5.3.1 | Aflatoksin | 50.000
+ | 5.3.2 | Asam Bongkrek | 25.000
+ | 5.3.3 | Toksalbumin | 25.000
+ | 5.3.4 | Toksoflavin | 25.000
 
 - 53 -
 1 2 3 4

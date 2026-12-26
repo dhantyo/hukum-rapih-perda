@@ -15,12 +15,21 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 2886
-  known: 0.863
+  words: 2865
+  known: 0.891
   low_pages: []
-  doubtful_pages: [2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
-  blank_pages: [1]
+  doubtful_pages: [2, 4, 6, 7, 8, 9, 10, 12, 13]
+  blank_pages: []
   maps: []
   languages: {}
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-26'
+  same: []
+  read: [1, 5, 11]
+  unreadable: []
+  edge_rows:
+    5: [29, 57, 58]
+    11: [25, 26, 50, 51]
 verdict: poor
-problems: [86% of the words are known, 'page 1: a picture and no text']
+problems: [89% of the words are known]

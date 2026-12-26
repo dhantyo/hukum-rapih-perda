@@ -59,7 +59,10 @@ Pages called blank are drawn again with a second PDF tool, and a page whose pict
 - A stamp that approves, legalises or promulgates the regulation (`DISAHKAN`, `DIUNDANGKAN`, with a date
   or number) is copied at the end of the page, each of its lines opened by `⟦cap⟧ `, handwritten dates
   and numbers in it included. Until 2026-12-25 pages were read without this rule.
-- Leave out other stamps, signatures, logos, QR codes and handwriting. A number or date written by hand into
+- Handwriting that completes or changes the regulation's own text (an added sentence, pasal or
+  `Ditetapkan di ...`) is copied where it belongs, its line opened by `⟦tangan⟧ `. Until 2026-12-26 pages
+  were read without this rule (found on `perda-prov-jambi_5_1996` page 6).
+- Leave out other stamps, signatures, logos, QR codes, initials and archive notes. A number or date written by hand into
   the printed text is copied.
 - On a map: the title, the legend and the large labels only.
 - A back page that shows only the front shining through, in mirror writing, has nothing printed.

@@ -10,11 +10,19 @@ read_on: '2026-12-26'
 pages: 32
 quality:
   words: 4489
-  known: 0.987
-  low_pages: [25]
+  known: 0.998
+  low_pages: []
   doubtful_pages: []
   blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 25: under 70% of its words known']
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-26'
+  same: []
+  read: [25]
+  unreadable: []
+  edge_rows:
+    25: [30]
+verdict: ok
+problems: []

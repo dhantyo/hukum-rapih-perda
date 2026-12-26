@@ -9,13 +9,21 @@ judge_version: 4
 read_on: '2026-12-25'
 pages: 8
 quality:
-  words: 1993
-  known: 0.801
-  low_pages: [6, 8]
+  words: 2124
+  known: 0.875
+  low_pages: []
   doubtful_pages: []
   blank_pages: []
   maps: []
   languages: {}
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-26'
+  same: []
+  read: [6, 8]
+  unreadable: []
+  edge_rows:
+    6: [0]
+    8: [0]
 verdict: poor
-problems: [80% of the words are known, 'page 6: under 70% of its words known', 'page 8: under 70% of its
-    words known']
+problems: [88% of the words are known]

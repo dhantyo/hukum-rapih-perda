@@ -17,14 +17,20 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 2967
-  known: 0.824
-  low_pages: [11, 12, 13, 14, 15, 16]
-  doubtful_pages: [11, 12, 13, 14, 15, 16]
+  words: 2975
+  known: 0.901
+  low_pages: [12, 13, 14]
+  doubtful_pages: [12, 13, 14]
   blank_pages: []
   maps: []
   languages: {}
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-26'
+  same: []
+  read: [11, 15, 16]
+  unreadable: []
+  edge_rows: {}
 verdict: poor
-problems: [82% of the words are known, 'page 11: under 70% of its words known', 'page 12: under 70% of
-    its words known', 'page 13: under 70% of its words known', 'page 14: under 70% of its words known',
-  'page 15: under 70% of its words known', 'page 16: under 70% of its words known']
+problems: ['page 12: under 70% of its words known', 'page 13: under 70% of its words known', 'page 14:
+    under 70% of its words known']
