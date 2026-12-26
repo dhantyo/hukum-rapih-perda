@@ -1,0 +1,26 @@
+id: perda-kab-balangan_2_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-balangan_2_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/274687/perda%20no.%202%20pencabutan%20perda%20no%204%20thn%202007%20edit.pdf
+sha256: 0860c763f39431ff2cd1746dabcf9ac04a9505a0f50f2decd56399be0434c13c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 472
+  known: 0.949
+  low_pages: []
+  doubtful_pages: [3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

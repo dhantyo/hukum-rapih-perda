@@ -1,0 +1,26 @@
+id: perda-kab-lahat_3_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-lahat_3_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/229511/Perda-No.-3-Tahun-2016-tentang-Perubahan-APBD-TA-2016.pdf
+sha256: 4a5c0b472a411ed56844b73806e167d28971c6f6eef16ea632eb1524cec47c5b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1848
+  known: 0.956
+  low_pages: []
+  doubtful_pages: [15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

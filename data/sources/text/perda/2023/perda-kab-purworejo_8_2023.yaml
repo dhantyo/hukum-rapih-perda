@@ -1,0 +1,29 @@
+id: perda-kab-purworejo_8_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-purworejo_8_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/328205/PERDA%20Pwj%208_2023.pdf
+sha256: b24f9bf83dad83b80aba3977c2fe47f67ef234e4867bbca3867a8a7607d173c6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 277
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 44170
+  known: 0.934
+  low_pages: [43, 54, 79, 80, 112, 151, 159, 160]
+  doubtful_pages: [12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 43: under 70% of its words known', 'page 54: under 70% of its words known', 'page 79:
+    under 70% of its words known', 'page 80: under 70% of its words known', 'page 112: under 70% of its
+    words known', 'page 151: under 70% of its words known', 'page 159: under 70% of its words known',
+  'page 160: under 70% of its words known']

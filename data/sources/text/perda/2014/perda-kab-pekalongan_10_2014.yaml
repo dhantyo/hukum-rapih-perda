@@ -1,0 +1,26 @@
+id: perda-kab-pekalongan_10_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-pekalongan_10_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/329902/Perda%20Kab.%20Pekalongan%20Tahun%202014%20No%2010_ocr.pdf
+sha256: 59d0d86ffe5dd79e2195768df15c56663d962b5128281c8d82a7a05354eb8727
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2400
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

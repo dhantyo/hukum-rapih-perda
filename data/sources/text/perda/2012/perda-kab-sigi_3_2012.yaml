@@ -1,0 +1,20 @@
+id: perda-kab-sigi_3_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-sigi_3_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/64191/Perda%20Nomor%203.pdf
+sha256: 02253c2b40e2cbc5f3747dff071e8e9e8bde6fd24f3f6c26d8cd938fb9261853
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 1231
+  known: 0.975
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-pemalang_2_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-pemalang_2_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/66032/Perda_2_2017.pdf
+sha256: 9be2e91537648f5214b8a4dcc89fe7ed2789f17d3ebf68c7f06e9dae34d922ca
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 697
+  known: 0.973
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

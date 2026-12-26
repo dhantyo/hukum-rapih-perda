@@ -1,0 +1,20 @@
+id: perda-prov-maluku_2_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-prov-maluku_2_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/288780/PERDA%20NO.2%20TAHUN%202022.pdf
+sha256: 0bcc2a1c74d8190cf8c1814e4e768d0d63bd0a9bed2385cc34dbe63ba176d915
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 25
+quality:
+  words: 5095
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

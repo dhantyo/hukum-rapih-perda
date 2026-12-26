@@ -1,0 +1,26 @@
+id: perda-kab-musi-banyuasin_14_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-musi-banyuasin_14_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/96145/NOMOR%2014-PERUBAHAN%20ATAS%20PERATURAN%20DAERAH%20NOMOR%203%20TAHUN%202010%20TENTANG%20PAJAK%20REKLAME.pdf
+sha256: 97b66e5cbb845d0cd95e78c40030542eef5e1fb14ddca774bb62a263810af33a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1202
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

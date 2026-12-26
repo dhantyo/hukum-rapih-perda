@@ -1,0 +1,26 @@
+id: perda-kota-metro_11_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kota-metro_11_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382114/Pw%20No.%2011%20Tahun%202009%20ttg%20Pedoman%20Pelaksanaan%20Program%20Pemberdayaan%20Masyarakat%20Komet%20TA%202009.pdf
+sha256: e9875c007375ee51b6e7cea6314b1f75af4edbd17a52da4d0ab1519ebc0463ca
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4575
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
