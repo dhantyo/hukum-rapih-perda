@@ -1,0 +1,28 @@
+id: perda-kab-rokan-hilir_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-rokan-hilir_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/229615/Perda_nomor_1_tahun_2021_tentang_anggaran_pendapatan_dan_belanja_daerah_kabupaten_rokan_hilir_ta._2021_salinan.pdf
+sha256: 1e73ca98e39f89e9acb251cd375ed77b020364bfb468324c022fe2a663bc369d
+bpk_sha256: 365beff1f8ce171d8ab1eb537d0ca99259f42997e69343b5331af4ff84212e86
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3134
+  known: 0.987
+  low_pages: []
+  doubtful_pages: [12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

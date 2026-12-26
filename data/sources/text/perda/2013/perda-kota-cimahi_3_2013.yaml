@@ -1,0 +1,20 @@
+id: perda-kota-cimahi_3_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kota-cimahi_3_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/198020/159_Nomor%203%20Tahun%202013_Peraturan%20Daerah%20Kota%20Cimahi%20tentang%20.pdf
+sha256: 5c209b54ca50cdef499d7e984a55204ecf42823b941206716482d87f4f849358
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 46
+quality:
+  words: 7099
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

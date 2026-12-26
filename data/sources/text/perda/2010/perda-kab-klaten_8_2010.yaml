@@ -1,0 +1,26 @@
+id: perda-kab-klaten_8_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-klaten_8_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/287619/PerDa_8th2010_klaten.pdf
+sha256: c72f6bbe0b10b62edf3c794625fefdebd6049acb299d95e16ce67de83698287f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4325
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-binjai_8_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-binjai_8_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/92989/7No.8%20TNH%202017%20jdih.pdf
+sha256: c29830a7de4da3dce4acd30e62c53ac313bd2af1774453568f90d8526b08c09d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+quality:
+  words: 1336
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

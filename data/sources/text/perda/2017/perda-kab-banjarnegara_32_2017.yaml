@@ -1,0 +1,20 @@
+id: perda-kab-banjarnegara_32_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-banjarnegara_32_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/67166/LD%2032%20Rencana%20Pembangunan%20RPJMD.pdf
+sha256: 9bae13163f46edb21f814816fa748272bf59abfb29ce07992d452b2c280042a9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 19
+quality:
+  words: 1996
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

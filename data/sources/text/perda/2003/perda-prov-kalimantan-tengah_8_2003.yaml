@@ -1,0 +1,27 @@
+id: perda-prov-kalimantan-tengah_8_2003
+jenis: perda
+tahun: '2003'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2003/perda-prov-kalimantan-tengah_8_2003.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/276675/Perda%208%20tahun%202003.PDF
+sha256: 50ff83ff3a93d54a10015ff1dd9746a405afcda6fdc1061c7f5087ce30940187
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 38
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 9857
+  known: 0.971
+  low_pages: []
+  doubtful_pages: [15, 16, 30]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
