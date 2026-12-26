@@ -1,0 +1,20 @@
+id: perda-kab-pangandaran_7_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-pangandaran_7_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/161246/PERDA%20NOMOR%207%20TAHUN%202020.pdf
+sha256: abc826584d02b9cd3c5455868f58b9e58ca3762c5c1092e9c696be9b768a260e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+quality:
+  words: 1851
+  known: 0.973
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

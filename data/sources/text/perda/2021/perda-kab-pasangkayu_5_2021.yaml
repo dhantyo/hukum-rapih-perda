@@ -1,0 +1,26 @@
+id: perda-kab-pasangkayu_5_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-pasangkayu_5_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/231816/Peraturan%20Daerah%20Nomor%20%205%20TAHUN%202021%20tentang%20RENCANA%20PEMBANGUNAN%20JANGKA%20MENENGAH%20DAERAH%20KABUPATEN%20PASANGKAYU%20TAHUN%202021-2026.pdf
+sha256: 67d5d703b6d21826bcc882a3aa277d5df66801bc9a39bdb3a0fa9591cfc2e811
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2193
+  known: 0.971
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

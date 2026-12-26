@@ -1,0 +1,20 @@
+id: perda-kota-cimahi_11_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-cimahi_11_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/52793/Perda%20Kota%20Cimahi%20No.%2011%20Tahun%202014.pdf
+sha256: 486d92e424b385c76fad1e80e603a9c581f5cf35b1d60d3eea246b14cdc6cbcd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 39
+quality:
+  words: 3213
+  known: 0.986
+  low_pages: [1]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1: under 70% of its words known']

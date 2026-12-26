@@ -1,0 +1,20 @@
+id: perda-kab-paser_2_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-paser_2_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/174589/2%20PENYERTAAN%20MODAL%20PEMERINTAH%20DAERAH%20PADA%20PERUSAHAAN%20DAERAH%20AIR%20MINUM%20TIRTA%20KANDILO%20KABUPATEN%20PASER.pdf
+sha256: 8fdb104922e70f1f9452dd8791c94076f9d371c962dd73f0081179979b477692
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+quality:
+  words: 767
+  known: 0.971
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

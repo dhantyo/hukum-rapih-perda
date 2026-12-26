@@ -1,0 +1,28 @@
+id: perda-kab-kepulauan-talaud_8_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-kepulauan-talaud_8_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/263941/Perda%20No.%208%20Tahun%202009.pdf
+sha256: 3497091b41a19e7583492b6eca5eb56ad37b993dbd07aa08b0dae20fe5c9984f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1281
+  known: 0.668
+  low_pages: [3, 4, 6, 7, 8]
+  doubtful_pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [67% of the words are known, 'page 3: under 70% of its words known', 'page 4: under 70% of its
+    words known', 'page 6: under 70% of its words known', 'page 7: under 70% of its words known', 'page
+    8: under 70% of its words known']

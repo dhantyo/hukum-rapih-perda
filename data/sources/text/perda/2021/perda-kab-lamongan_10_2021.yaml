@@ -1,0 +1,26 @@
+id: perda-kab-lamongan_10_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-lamongan_10_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/213036/10%20RENCANA%20PEMBANGUNAN%20JANGKA%20MENENGAH%20DAERAH%20KABUPATEN%20LAMONGAN%20TAHUN%202021-2026.pdf
+sha256: 036f8f164ab62cef21abc447052f625134649d858a54678b2fa0e488598e8d07
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2746
+  known: 0.973
+  low_pages: []
+  doubtful_pages: [8, 14, 15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
