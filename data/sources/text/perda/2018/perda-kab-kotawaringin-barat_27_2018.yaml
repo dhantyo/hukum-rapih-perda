@@ -1,0 +1,26 @@
+id: perda-kab-kotawaringin-barat_27_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-kotawaringin-barat_27_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/205719/Perda%20Kobar%20No.%2027%20Tahun%202018%20ttg%20Bea%20Perolehan%20Hak%20atas%20Tanah%20dan%20Bangunan.pdf
+sha256: 28ca5d7bb2675caafd5ae6875acc6b5633bd3fde61959495e236557b69855ef5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5513
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

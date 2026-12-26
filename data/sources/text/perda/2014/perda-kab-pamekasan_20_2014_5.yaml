@@ -1,0 +1,28 @@
+id: perda-kab-pamekasan_20_2014_5
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-pamekasan_20_2014_5.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/49450/PERDA%20NOMOR%2020%20TAHUN%202014-Lampiran%20III.4.Koperasi%20dan%20UKM,%20Penanaman%20Modal,%20Kepemudaan%20dan%20Olahraga,%20Kesatuan%20Bangsa%20dan%20Politik.pdf
+sha256: 27ea25ba66746a78ebce6c68fa32acc92d5cf4e8f04da711b5bcf0567ec17ae1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 29
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2694
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [20, 25, 29]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 20: a picture and no text', 'page 25: a picture and no text', 'page 29: a picture and
+    no text']
