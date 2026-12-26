@@ -1,0 +1,20 @@
+id: perda-kab-gresik_15_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-gresik_15_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/140124/PERDA_15_2019%20APBD%202020.pdf
+sha256: 52d69923788e04ccf6adb71391772fd0786582eee1695655cbc5a80e5df490d1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 2454
+  known: 0.971
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

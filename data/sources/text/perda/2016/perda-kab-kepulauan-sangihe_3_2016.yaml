@@ -1,0 +1,26 @@
+id: perda-kab-kepulauan-sangihe_3_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-kepulauan-sangihe_3_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/9431/PERDA-NO-3-TENTANG-BANGUNAN-GEDUNG-.pdf
+sha256: fdac630358efe3f2642bbd61bf9a31db2ca4b088ac05dc6a2301b72ac5911ee7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 174
+ocr:
+  engine: indra
+  version: 1
+  pages: [173]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 30361
+  known: 0.994
+  low_pages: []
+  doubtful_pages: [173]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

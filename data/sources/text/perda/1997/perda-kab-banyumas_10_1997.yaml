@@ -1,0 +1,26 @@
+id: perda-kab-banyumas_10_1997
+jenis: perda
+tahun: '1997'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1997/perda-kab-banyumas_10_1997.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/352503/Perda%20Kab%20Kebumen%20Tahun%201997%20No%2010_ocr.pdf
+sha256: 0898e40e3ddf65a479f245db53a1ce094e227a96e1fd82042b0cc4e91f8680fa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 24
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2760
+  known: 0.968
+  low_pages: []
+  doubtful_pages: [24]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

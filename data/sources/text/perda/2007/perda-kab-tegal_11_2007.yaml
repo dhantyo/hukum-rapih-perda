@@ -1,0 +1,22 @@
+id: perda-kab-tegal_11_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-tegal_11_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/373613/Peraturan%20Daerah%20Kab%20Tegal%20Nomor%2011%20Tahun%202007.pdf
+sha256: d61309b745b08776e1c9f8d9222ac4f1810a7cd866253b9e6b7410e4be6e8bf6
+bpk_sha256: 9e6960f3b81a82b0444398b7628df5786ee453faa6f072256a9da16c1ea3f750
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+quality:
+  words: 890
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

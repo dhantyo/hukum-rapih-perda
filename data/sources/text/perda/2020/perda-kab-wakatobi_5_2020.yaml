@@ -1,0 +1,26 @@
+id: perda-kab-wakatobi_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-wakatobi_5_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/283303/PERDA%20NO.%205%20TAHUN%202020.pdf
+sha256: 073dc58d774dbf6e967c5574f57fbb37d74096d0346e16dea3600fc184e311b4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1152
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
