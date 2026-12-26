@@ -1,0 +1,20 @@
+id: perda-kab-blora_6_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-blora_6_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/338348/PERDA-6-2023-PDRD.pdf
+sha256: ad2af2dadaeaeabcdefe64edb40ca96ff14362d1bd4c3f9b29724f94428150a9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 291
+quality:
+  words: 47868
+  known: 0.968
+  low_pages: [276]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 276: under 70% of its words known']

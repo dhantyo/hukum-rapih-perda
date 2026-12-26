@@ -1,0 +1,21 @@
+id: perda-kota-tangerang_6_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-tangerang_6_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/160794/Perda_No_6_Tahun_2020.pdf
+sha256: 4ec8699963bd4e384160bba8538320d9fbc0b41be59883f1e13f7d8e64c0f5c0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+quality:
+  words: 3643
+  known: 0.836
+  low_pages: [18, 19, 20, 21]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [84% of the words are known, 'page 18: under 70% of its words known', 'page 19: under 70% of
+    its words known', 'page 20: under 70% of its words known', 'page 21: under 70% of its words known']

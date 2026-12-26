@@ -1,0 +1,20 @@
+id: perda-kab-bangka_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-bangka_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/150135/Salinan%20Perda%20No.%201%20Tahun%202020%20ttg%20Perusahaan%20Umum%20Daerah%20Air%20Minum%20Tirta%20Bangka.pdf
+sha256: c152f0f48a2fbcf09fb2ae0436691fc68381e317ce345fc1fdc6575274ffff9c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 35
+quality:
+  words: 9228
+  known: 0.976
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
