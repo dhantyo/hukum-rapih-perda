@@ -1,0 +1,27 @@
+id: perda-kab-banyumas_9_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-banyumas_9_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/349954/Peraturan-Nomor-9-Tahun-2001-tentang-peraturan-daerah-kabupaten-banyumas-nomor-9-tahun-2001-tentang-retribusi-ijin-gangguan-OCR.pdf
+sha256: 28a0250e9b3136ac9e6389ca45d7c81ac20b966316dec474d89803ec64959ab5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 29
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3152
+  known: 0.95
+  low_pages: []
+  doubtful_pages: [2, 4, 20, 27]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

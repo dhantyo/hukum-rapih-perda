@@ -1,0 +1,20 @@
+id: perda-kab-pangandaran_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-pangandaran_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/134356/PMhSCMywe888fkvpadEAqtewW.pdf
+sha256: fe867be7252b6b00bbededebb6518459719b0a3e808941de9a483e69c7394b31
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 3535
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

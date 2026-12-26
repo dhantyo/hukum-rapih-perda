@@ -1,0 +1,27 @@
+id: perda-prov-gorontalo_11_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-prov-gorontalo_11_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/240250/Perda%20No.%2011%20th%202014%20ttg%20Pengelolaan%20Daerah%20Aliran%20Sungai%20Prov%20Gto.pdf
+sha256: 97408a5b1f5e73fc471ab9eb3fb6b25ab7cdfb19e61303541b1ad5c8581469e1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 31
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5537
+  known: 0.988
+  low_pages: []
+  doubtful_pages: [25, 31]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

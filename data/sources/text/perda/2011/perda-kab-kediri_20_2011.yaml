@@ -1,0 +1,20 @@
+id: perda-kab-kediri_20_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-kediri_20_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/20247/KAB_KEDIRI_20_2011.pdf
+sha256: bbd91c7e90ee818d5bcd5e1d710340ff69d415639aca4b2b5d7e962c87dc887e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 2472
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
