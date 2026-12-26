@@ -1,0 +1,20 @@
+id: perda-kota-sungai-penuh_4_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-sungai-penuh_4_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/63795/4.%20IUJK.pdf
+sha256: 9f80297e8c6d3aeba1df4748c43e219776788c6e35f08ba7e9e36a9badadaa9b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 31
+quality:
+  words: 3954
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

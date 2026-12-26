@@ -1,0 +1,20 @@
+id: perda-kab-poso_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-poso_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/16752/PERDA%20NO%202%20TAHUN%202015%20TTG%20PDAM.pdf
+sha256: 3c0622d65b49f5b9c570bac344748fbdd92adad47b1f373e6e027f9aadc6a4de
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+quality:
+  words: 816
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

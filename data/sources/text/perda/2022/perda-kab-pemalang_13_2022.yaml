@@ -1,0 +1,26 @@
+id: perda-kab-pemalang_13_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-pemalang_13_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/296549/Perda_No_13_Tahun_2022.pdf
+sha256: c1e913a6592c9409ef657a40e09a23e1b7b9afdf83bef438ea0fd6c47e614d43
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4842
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

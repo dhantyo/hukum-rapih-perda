@@ -1,0 +1,27 @@
+id: perda-kab-temanggung_19_1994
+jenis: perda
+tahun: '1994'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1994/perda-kab-temanggung_19_1994.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/333137/PERDA%20kab.%20No%2019%20Tahun%201994%20tentang%20PENANGGULANGAN%20BAHAYA%20KEBAKARAN%20DALAM%20WILAYAH%20KABUPATEN%20DATI%20II%20TEMANGGUNG_compressed_ocr.pdf
+sha256: d223c4b03ad647657324fe1796c8211c3af5c49956a27f8fe11d92f6fd4bbd14
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 32
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 9935
+  known: 0.976
+  low_pages: []
+  doubtful_pages: [32]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

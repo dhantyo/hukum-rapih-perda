@@ -1,0 +1,20 @@
+id: perda-kab-temanggung_1_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kab-temanggung_1_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/331881/perda%202006%201%20ocr.pdf
+sha256: 29a874121f3a168cb70ce24a442f3e4b947afebd673ea14e60405ae85170a7fd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 1617
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
