@@ -1,0 +1,26 @@
+id: perda-kab-ogan-komering-ulu_11_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-ogan-komering-ulu_11_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/69061/perbup%20oku%20no%2011%20tahun%202018.pdf
+sha256: 7352f2bb675b2c4fae8f237ba43d5677329b906991e34ada0b8931dcb386f051
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2452
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

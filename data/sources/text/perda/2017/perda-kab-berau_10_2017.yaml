@@ -1,0 +1,26 @@
+id: perda-kab-berau_10_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-berau_10_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/89703/PERDA%20NOMOR%2010%20TAHUN%202017%20TENTANG%20APBD%20TA%202018%20(1).pdf
+sha256: 84e7d4bb22da5c980c886a42ed9153265e0b117e278868da10e4b53f64c82cef
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1018
+  known: 0.988
+  low_pages: []
+  doubtful_pages: [7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

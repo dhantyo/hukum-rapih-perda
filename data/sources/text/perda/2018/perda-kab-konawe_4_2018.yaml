@@ -1,0 +1,26 @@
+id: perda-kab-konawe_4_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-konawe_4_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/146688/PERDA%20NOMOR%204%20TAHUN%202018.pdf
+sha256: cfc9e96c156f8963977feb3f5d1f3497867d84a60150f12e87a5c3141cc165f4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1812
+  known: 0.874
+  low_pages: []
+  doubtful_pages: [1, 4, 5, 6, 7, 9, 11, 12, 13, 14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [87% of the words are known]

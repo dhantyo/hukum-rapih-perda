@@ -1,0 +1,26 @@
+id: perda-kab-pinrang_13_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-pinrang_13_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/398174/Peraturan%20Bupati%20Pinrang%20Nomor%2013-2015.pdf
+sha256: 4f104f1752766359a0b6f353ae691795772e02010fc9ff971fc2232cafa1778a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1792
+  known: 0.973
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

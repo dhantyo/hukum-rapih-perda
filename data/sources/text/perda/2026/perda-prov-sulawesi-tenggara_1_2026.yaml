@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-tenggara_1_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-prov-sulawesi-tenggara_1_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/407853/PERDA%20NOMOR%201%20TAHUN%202026.pdf
+sha256: c1e098c02592a4d7c1da07f82f19fb9ea4f424e9423410c0bfaa4882866e641b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3084
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

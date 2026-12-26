@@ -1,0 +1,26 @@
+id: perda-kab-sintang_19_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-sintang_19_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/278659/Perda%2019%20Tahun%202007%20Tentang%20Pemekaran%20Desa%20di%20Kecamatan%20Ambalau%20ocr.pdf
+sha256: 46c2ef79c883e99bcc1696688d52867106b9f6b264c642ae0963e13a5e849a5e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2228
+  known: 0.944
+  low_pages: [9, 12]
+  doubtful_pages: [9, 10, 11, 12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 9: under 70% of its words known', 'page 12: under 70% of its words known']

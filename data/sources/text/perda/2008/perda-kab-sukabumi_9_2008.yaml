@@ -1,0 +1,21 @@
+id: perda-kab-sukabumi_9_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-sukabumi_9_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/223766/60perda-no-9-ttg-pemecahan-desa-mangun-jaya-menjadi-desa-mangun-jaya.pdf
+sha256: 3804c1e04be9f024a0e810b43bf5e6f716f75d7a072aebc109f7dc3a9f2d3376
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 1828
+  known: 0.904
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [9, 10, 11, 12]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 9: a picture and no text', 'page 10: a picture and no text', 'page 11: a picture and
+    no text', 'page 12: a picture and no text']
