@@ -1,0 +1,20 @@
+id: perda-kab-blora_7_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-blora_7_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/150971/PERBUP-7-2019-PERUB2-PERBUP%20BANSOS.pdf
+sha256: 5d3bdcd3ee506e53f2f7ae8ee9b3c59d761ba79abe9d2e995b408f663003b7fd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+quality:
+  words: 1254
+  known: 0.963
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
