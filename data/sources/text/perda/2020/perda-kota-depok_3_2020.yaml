@@ -1,0 +1,34 @@
+id: perda-kota-depok_3_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-depok_3_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/142570/3.%20PERUBAHAN%20ATAS%20PERATURAN%20DAERAH%20KOTA%20DEPOK%20NO%208%20TAHUN%202015%20TTG%20TARIF%20LAYANAN%20KESEHATAN%20KELAS%20III%20RUMAH%20SAKIT%20UMUM%20DAERAH%20KOTA%20DEPOK.pdf
+sha256: 039e4b7bc3f2868274dd3afef6e1a823940cd160caf8eaeda95eedc8e7539436
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 63
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 22, 23, 24, 25, 26, 27,
+    28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 50, 51, 52, 53, 54, 55, 56,
+    57, 58, 59, 60, 61, 62, 63]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 9131
+  known: 0.865
+  low_pages: [15, 16, 23, 24, 39, 40, 41]
+  doubtful_pages: [8, 9, 11, 12, 13, 14, 15, 16, 19, 22, 23, 24, 25, 26, 27, 28, 30, 31, 32, 38, 39, 40,
+    41, 42, 44, 45, 50, 52, 53, 56, 57, 59, 63]
+  blank_pages: [3, 21, 46, 47, 48, 49]
+  maps: []
+  languages: {}
+verdict: poor
+problems: [86% of the words are known, 'page 15: under 70% of its words known', 'page 16: under 70% of
+    its words known', 'page 23: under 70% of its words known', 'page 24: under 70% of its words known',
+  'page 39: under 70% of its words known', 'page 40: under 70% of its words known', 'page 41: under 70%
+    of its words known', 'page 3: a picture and no text', 'page 21: a picture and no text', 'page 46:
+    a picture and no text', 'page 47: a picture and no text', 'page 48: a picture and no text', 'page
+    49: a picture and no text']

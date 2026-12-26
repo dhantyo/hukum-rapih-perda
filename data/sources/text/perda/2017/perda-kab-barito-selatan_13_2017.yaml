@@ -1,0 +1,20 @@
+id: perda-kab-barito-selatan_13_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-barito-selatan_13_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/122854/PERDA%20NOMOR%2013%20TAHUN%202017.pdf
+sha256: 386bced75509f11cca389f9c88953d3e84ed07ac545c6fcbf5fee8f76f83f343
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 358
+quality:
+  words: 66453
+  known: 0.976
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [12]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 12: a picture and no text']

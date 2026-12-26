@@ -1,0 +1,20 @@
+id: perda-kota-pasuruan_1_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kota-pasuruan_1_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/415489/PERDA_KOTA%20PASURUAN_NO_1_TAHUN_2026.pdf
+sha256: b66b9f4693eecfd374f430332702056dc4fa844cbfc5cf710591f4bd3a472314
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 25
+quality:
+  words: 4250
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
