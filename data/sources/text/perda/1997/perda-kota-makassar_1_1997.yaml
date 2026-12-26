@@ -1,0 +1,22 @@
+id: perda-kota-makassar_1_1997
+jenis: perda
+tahun: '1997'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1997/perda-kota-makassar_1_1997.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/37881/PERDA-NO.6-1996-PENOMORAN-RUMAH-BANGUNAN.pdf
+sha256: d571ef0df3166d008a4016cf278a670598c54a71cdff85fbbd03abeb2d3a4c1f
+bpk_sha256: a421c55e40eb0b1bffa159b5a5adb4134c92d516cd3e4521d398ab75dd71dbc1
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+quality:
+  words: 1060
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
