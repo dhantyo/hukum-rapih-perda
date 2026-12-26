@@ -1,0 +1,20 @@
+id: perda-kota-kediri_12_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-kediri_12_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/32595/FINAL%20PERDA%20RPJMD.pdf
+sha256: ad4e14522c0f395983229444cb23f33bd9752714e5ee46d963e5960a2107fb92
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 2367
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
