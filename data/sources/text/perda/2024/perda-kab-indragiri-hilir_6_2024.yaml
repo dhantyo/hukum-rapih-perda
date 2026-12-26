@@ -1,0 +1,26 @@
+id: perda-kab-indragiri-hilir_6_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-indragiri-hilir_6_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/387421/6%20Tahun%202024.pdf
+sha256: 197381819eb03c2c5c7351dcb1a09793a29517a843a8aff6f3d050f59d8b4030
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1696
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

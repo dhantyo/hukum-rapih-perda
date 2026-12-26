@@ -1,0 +1,20 @@
+id: perda-kota-tasikmalaya_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-tasikmalaya_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/87190/Perda%20No%201%20Tahun%202018.pdf
+sha256: 6eacb837c04a8a699b330ec5758b51c06da9c99345485f1890aa0c46185497e9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 19
+quality:
+  words: 3302
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

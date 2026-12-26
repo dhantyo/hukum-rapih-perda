@@ -1,0 +1,26 @@
+id: perda-kab-sragen_4_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-sragen_4_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/98803/PERDA%20NO%204%20TH%202018.pdf
+sha256: 63cf64169b5108fb5d6404156c96e087608c0100e94a61bd641ae6f0f8613e1f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1880
+  known: 0.968
+  low_pages: []
+  doubtful_pages: [5, 11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

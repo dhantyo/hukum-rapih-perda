@@ -1,0 +1,26 @@
+id: perda-kab-kuningan_1_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-kuningan_1_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/237697/Perda-Kab-Kuningan-1-2016-IZIN%20TENAGA%20KESEHATAN%20DAN%20YANKES.pdf
+sha256: 9b17b23ab5759ea502906de9814641fe878ef89ee5ec6f5b972f0beb033acb46
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2568
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kota-subulussalam_1_2023_2
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-subulussalam_1_2023_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/338589/Lampiran%20Qanun%20Kota%20Subulussalam%20No%201%20Tahun%202023.pdf
+sha256: b0ebd057ffa7861813cf781b99985f51ea54331e7a6682de3fbfa454f8d1dcd9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 2
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 444
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

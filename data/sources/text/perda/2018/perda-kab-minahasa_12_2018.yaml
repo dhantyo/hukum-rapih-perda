@@ -1,0 +1,26 @@
+id: perda-kab-minahasa_12_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-minahasa_12_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/113968/Perbup%20no.12%20thn%202018.pdf
+sha256: 0c05b6ca5cd145b75d1808f8cffbb407bda815e44049b403de4c27ada1c56571
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2542
+  known: 0.985
+  low_pages: []
+  doubtful_pages: [12, 13, 14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

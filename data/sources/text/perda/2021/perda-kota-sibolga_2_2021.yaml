@@ -1,0 +1,26 @@
+id: perda-kota-sibolga_2_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-sibolga_2_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/257566/PerDaKotaSibolgaNo.2Tahun2021%20Tentang%20APBD%20TA%202020.pdf
+sha256: f2872a7ca91c6ac40746f9e1a4327fb19bb4c4f257e48b9dd650edca17d3f962
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1583
+  known: 0.975
+  low_pages: []
+  doubtful_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
