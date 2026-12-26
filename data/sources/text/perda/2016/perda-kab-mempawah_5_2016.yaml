@@ -1,0 +1,26 @@
+id: perda-kab-mempawah_5_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-mempawah_5_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/277686/PERDA-NO-5-TAHUN-2016-TTG-ocr.pdf
+sha256: f32103492c67ae0eb6ba72fabdafdd940ecb17d10caeca16bfb06ef5304fd439
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3018
+  known: 0.974
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

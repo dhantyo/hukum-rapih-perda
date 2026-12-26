@@ -1,0 +1,20 @@
+id: perda-kab-purwakarta_3_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-purwakarta_3_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/133692/PERDA_NO_3_THN_2016_PENGELOLAAN_SAMPAH.pdf
+sha256: ca4f8c21e14ec4b5b609098cf7eae09fa32948ac451d28035e06aed823335ac0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 32
+quality:
+  words: 5220
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
