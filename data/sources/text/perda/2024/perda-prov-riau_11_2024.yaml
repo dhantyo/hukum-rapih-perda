@@ -1,0 +1,27 @@
+id: perda-prov-riau_11_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-prov-riau_11_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/371860/Perda%20No%2011%20Tahun%202024%20Salinan_ok.pdf
+sha256: 7f681bb30a64a54bf4caea1de8161f39dba353cfa8a24e1450151cc4123e6ffc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 38
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 7661
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

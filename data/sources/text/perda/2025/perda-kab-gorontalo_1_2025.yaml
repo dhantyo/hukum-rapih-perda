@@ -1,0 +1,26 @@
+id: perda-kab-gorontalo_1_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-gorontalo_1_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/403564/PERDA%20NO%201%20TAHUN%202025.pdf
+sha256: 7917a3529d4e50be32718c8322dcb85a7bcf1aa73c3d617dd12cb9b2c3a8a702
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2900
+  known: 0.977
+  low_pages: []
+  doubtful_pages: [17]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

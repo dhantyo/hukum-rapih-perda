@@ -1,0 +1,26 @@
+id: perda-kab-bima_2_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-bima_2_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/121331/02.%20perda%20No.%202%20Tahun%202019%20tentang%20Pertanggungjawaban%20Pelaksanaan%20Anggaran%20Pendapatan%20dan%20Belanja%20Daerah.pdf
+sha256: 3e4d2c63b0221b8d533c37fe6df56ed4f900453dda78b4e67bc34849098cb04e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1929
+  known: 0.957
+  low_pages: []
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
