@@ -1,0 +1,26 @@
+id: perda-kab-lampung-utara_03_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-lampung-utara_03_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/276846/Peraturan%20Daerah%20(PERDA)%20Kabupaten%20Lampung%20Utara%20No%2003%20Tahun%202017.pdf
+sha256: a1a1f83b1ca9927994d88e72a9e182913fe192f247822c9430e0fe941d401f79
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4409
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

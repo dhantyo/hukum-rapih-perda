@@ -1,0 +1,26 @@
+id: perda-prov-gorontalo_2_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-prov-gorontalo_2_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/208740/PERDA%20No.%202%20Tahun%202021.pdf
+sha256: f46ef21968d321627ff8de2167623bec3cfde376d8c5cf3734f84f4df5d75d3c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2320
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

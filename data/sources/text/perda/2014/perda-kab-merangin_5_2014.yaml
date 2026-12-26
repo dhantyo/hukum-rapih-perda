@@ -1,0 +1,20 @@
+id: perda-kab-merangin_5_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-merangin_5_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/42664/Perda_No.5_Tahun_2014.pdf
+sha256: cefe42532945cbecbcbd12d7be831e92d9833e00deb59d5f7066fa471f4b9c79
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 22
+quality:
+  words: 2525
+  known: 0.962
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [12]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 12: a picture and no text']

@@ -1,0 +1,20 @@
+id: perda-kota-pekalongan_4_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kota-pekalongan_4_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/308775/perda%20kota%20pekalongan%204%202009%20ocr.pdf
+sha256: e98d36c333375681d20d8a2686be6f889cdbc4c3705b30e31288239153acd269
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+quality:
+  words: 2050
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

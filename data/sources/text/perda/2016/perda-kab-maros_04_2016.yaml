@@ -1,0 +1,20 @@
+id: perda-kab-maros_04_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-maros_04_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/108691/Perda%20No.%204%20Tahun%202016%20tentang%20RPJMD%20Tahun%202016-2021.pdf
+sha256: c9f21bce6de83b751bbde6c3dd07f36688e82683ffecda07fbae6db36aedd69b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+quality:
+  words: 2143
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
