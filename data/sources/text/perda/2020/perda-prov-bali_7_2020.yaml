@@ -1,0 +1,20 @@
+id: perda-prov-bali_7_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-bali_7_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/140242/Perda%20Provinsi%20No.%207%20Tahun%202020.pdf
+sha256: 25393cee43568cb5a25321cdc2f833d9a1242b9c3ca1c9674e941d806bd13078
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 1942
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-cimahi_4_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kota-cimahi_4_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/197832/099_Nomor%204%20Tahun%202009_Peraturan%20Daerah%20Kota%20Cimahi%20tentang%20.pdf
+sha256: 62a1803c060a091898b82846a672c6b70f03f7e4ddb385d7e82929097dec148f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 27
+quality:
+  words: 2926
+  known: 0.973
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

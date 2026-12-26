@@ -1,0 +1,26 @@
+id: perda-prov-jawa-tengah_11_1994
+jenis: perda
+tahun: '1994'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1994/perda-prov-jawa-tengah_11_1994.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/360372/Perda%20Prov%20Jateng%20Tahun%201994%20No%2011_ocr.pdf
+sha256: ccb65f04c69984582274c3a5d53600c324d3e225c6f5e1f0ba52d66e1133e644
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1207
+  known: 0.981
+  low_pages: []
+  doubtful_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

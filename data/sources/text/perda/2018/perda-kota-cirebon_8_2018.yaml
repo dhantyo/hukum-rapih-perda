@@ -1,0 +1,20 @@
+id: perda-kota-cirebon_8_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-cirebon_8_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/168607/PERDA82018.pdf
+sha256: a73c44cf2d30b9189a8204a0c1c470467b6ea79c20e8a345ce7196b44b292f61
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 29
+quality:
+  words: 4493
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

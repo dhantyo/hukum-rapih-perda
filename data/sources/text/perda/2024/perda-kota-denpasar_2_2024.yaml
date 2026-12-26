@@ -1,0 +1,20 @@
+id: perda-kota-denpasar_2_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kota-denpasar_2_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/421344/Peraturan%20Daerah%20Kota%20Denpasar%20Nomor%202%20Tahun%202024%20tentang%20Pertanggungjawaban%20Pelaksanaan%20Anggaran%20Pendapatan%20dan%20Belanja%20Daerah%20Tahun%20Anggaran%202023.pdf
+sha256: 5b5063acbc6f50a220d8b3844d45819962f2e2b842298f0bf8ed338da3252534
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 1533
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [10]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 10: a picture and no text']

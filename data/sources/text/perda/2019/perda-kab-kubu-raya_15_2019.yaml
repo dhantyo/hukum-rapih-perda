@@ -1,0 +1,26 @@
+id: perda-kab-kubu-raya_15_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-kubu-raya_15_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/274101/Perda-nomor-15-tahun-2019%20ttg%20Perubahan%20Pembentukan%20dan%20Susunan%20Perangkat%20Daerah%20ocr.pdf
+sha256: 4bbb62ffad89f9fad2de2f90536770d2443b615e2358bf4ac1f441df8bcaea39
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1891
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

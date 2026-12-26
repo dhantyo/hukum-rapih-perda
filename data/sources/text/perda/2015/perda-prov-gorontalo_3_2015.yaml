@@ -1,0 +1,26 @@
+id: perda-prov-gorontalo_3_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-prov-gorontalo_3_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/58143/Perda%20Prov%20Gorontalo%20No%203%20th%202015%20ttg%20Pembelajaran%20Ilmu%20Gizi%20Berbasis%20Makanan.pdf
+sha256: e552a42274416e5d5428c576775eb9843f7dfab9656f8f9b0bcabd00833220ed
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3258
+  known: 0.955
+  low_pages: [17]
+  doubtful_pages: [11, 16, 17]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 17: under 70% of its words known']
