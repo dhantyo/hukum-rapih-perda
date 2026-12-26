@@ -1,0 +1,20 @@
+id: perda-kab-kepulauan-anambas_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-kepulauan-anambas_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/319519/PERDA%20Kep.%20Anambas%20No.%202%20Tahun%202023.pdf
+sha256: f3aba5a527f3df17c92be4820bf120af24cf1170559df437247806fcb9c372ce
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 151
+quality:
+  words: 13521
+  known: 0.948
+  low_pages: [53]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 53: under 70% of its words known']

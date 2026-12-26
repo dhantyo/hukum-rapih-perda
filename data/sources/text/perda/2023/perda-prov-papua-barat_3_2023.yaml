@@ -1,0 +1,26 @@
+id: perda-prov-papua-barat_3_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-prov-papua-barat_3_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/334544/PERDA%20PAPUA%20BARAT%20No%203%20Tahun%202023%20Tentang%20USULAN%20PINJAMAN%20DAN%20HIBAH%20LUAR%20NEGERI.pdf
+sha256: 2f091cbb620b1d46e790b3292451224c368a448c2deebc261e881192a79fe0f2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3183
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

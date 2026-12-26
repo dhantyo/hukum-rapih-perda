@@ -1,0 +1,22 @@
+id: perda-kab-buleleng_13_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-buleleng_13_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/79117/Pajak%20Penerangan%20Jalan_538687.pdf
+sha256: f681faca720aaf1aa20209b07a6f896d6bc4d2895289d22cd69d0821a1543bd3
+bpk_sha256: 1581dc4fc0687851db66afcec6be5181e2bf784376ba74d214a73b023c4ed023
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+quality:
+  words: 2768
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kota-pekalongan_13_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-pekalongan_13_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/270642/2016perda3375013.pdf
+sha256: a56ab4f768098a6e934f42539bcc72e4d74d4ab5665f8613a1baed8a21eb62c5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1365
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

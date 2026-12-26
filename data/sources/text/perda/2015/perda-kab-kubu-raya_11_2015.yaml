@@ -1,0 +1,26 @@
+id: perda-kab-kubu-raya_11_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-kubu-raya_11_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/277872/PERDA-NO-11-TAHUN-2015-TTG-RETRIBUSI%20BIAYA%20CETAK%20KTP%20DAN%20AKTA%20CAPIL.pdf
+sha256: c3a8e891bcdeb092455d9320f9f69ae2bbb0bbd33c6c77d43b9af6f15ec45652
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 585
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

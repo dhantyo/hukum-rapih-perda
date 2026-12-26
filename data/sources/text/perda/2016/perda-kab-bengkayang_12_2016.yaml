@@ -1,0 +1,26 @@
+id: perda-kab-bengkayang_12_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-bengkayang_12_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/328187/Perda%20No%2012%20Tahun%202016%20tentang%20%20RPJMD%202016-2021.pdf
+sha256: 593c5b423c0d468c5cf22fa614fb65c2df96f6ced69f7308230e1cacb73c032b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 424
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 48864
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

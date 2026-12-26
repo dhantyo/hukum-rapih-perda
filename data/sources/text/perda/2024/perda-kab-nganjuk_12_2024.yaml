@@ -1,0 +1,26 @@
+id: perda-kab-nganjuk_12_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-nganjuk_12_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/390549/(SALINAN)_PERDA_12_2024_TTG_PERUSAHAAN_PERSEROAN_DAERAH_BPR_ANJUK_LADANG.pdf
+sha256: 0f443d8fdd66540a1a5308aa52e7e6cc7b8db16fb6de26cb8c539bad54906a7b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3341
+  known: 0.943
+  low_pages: []
+  doubtful_pages: [10, 11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,22 @@
+id: perda-kab-demak_6_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-demak_6_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/156162/perda-no-6-tahun-2020%20demak.pdf
+sha256: 4fabedbcb1616dbf7bbdc6be637044e3368291a92998822b9120b4b173a30229
+bpk_sha256: d100eae3d5e9913835342b7aa0fe4c565ee48a3e7101f18db965b41edf82ea37
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 63
+quality:
+  words: 8988
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,22 @@
+id: perda-kota-gorontalo_11_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-gorontalo_11_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/5048/perda%20no%2011%20tahun%202011%20tentang%20capil.pdf
+sha256: 5d4f32041bf6614ad1849576393bbcdc0d2c517d4eb01b3932017eff4a225901
+bpk_sha256: 93530e8b9130ce8c47283b9a37fc48499e74f18467ae911920a6e5f357445a22
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+quality:
+  words: 3842
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

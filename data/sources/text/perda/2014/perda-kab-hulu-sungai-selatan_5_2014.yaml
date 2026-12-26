@@ -1,0 +1,26 @@
+id: perda-kab-hulu-sungai-selatan_5_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-hulu-sungai-selatan_5_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/13102/Perda%20No.%205%20Tahun%20%202014%20ttg%20Sumbangan%20Pihak%20Ke-3%20Kepada%20Daerah.pdf
+sha256: e3c5423a5c47bebfe4e5db592e21e643e9d6eb9c374a6edef9922981603330f6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1729
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

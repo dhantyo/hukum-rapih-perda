@@ -1,0 +1,28 @@
+id: perda-kab-rokan-hilir_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-rokan-hilir_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/370959/Perda%20No.%201%20Tahun%202024%20ttng%20APBD%20Kab.%20Rohil%20TA.%202024.pdf
+sha256: 632cfea55ce3f62b35b43728d8ac46dd81bc4dfb5c07f7cb3bd074a7929e12f2
+bpk_sha256: aa7fe15c737bde37f0bc4af4aac9e99f062146578619dc2f5ccdd0748f883042
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2875
+  known: 0.914
+  low_pages: []
+  doubtful_pages: [2, 3, 9, 10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,32 @@
+id: perda-kab-luwu-timur_9_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-luwu-timur_9_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/14912/perda-no-9-2013.pdf
+sha256: 75058c6c23afdd07a76efad80a56323b87f51074e7b6bdff1ddaa0016407f970
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 33
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3573
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [2, 4, 6, 9, 11, 13, 17, 19, 21, 23, 25, 27, 29, 31, 33]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 2: a picture and no text', 'page 4: a picture and no text', 'page 6: a picture and no
+    text', 'page 9: a picture and no text', 'page 11: a picture and no text', 'page 13: a picture and
+    no text', 'page 17: a picture and no text', 'page 19: a picture and no text', 'page 21: a picture
+    and no text', 'page 23: a picture and no text', 'page 25: a picture and no text', 'page 27: a picture
+    and no text', 'page 29: a picture and no text', 'page 31: a picture and no text', 'page 33: a picture
+    and no text']

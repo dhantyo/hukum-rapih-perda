@@ -1,0 +1,20 @@
+id: perda-kota-palembang_1_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-palembang_1_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/1245/PERDA-1-2012.pdf
+sha256: 6a1c23e3572101f411648409994464675b7c0164c2da1d0e129b1cd6f52f3979
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+quality:
+  words: 6
+  known: 1.0
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

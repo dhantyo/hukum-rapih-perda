@@ -1,0 +1,26 @@
+id: perda-kota-tangerang-selatan_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-tangerang-selatan_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/171585/Perda%20Nomor%201.pdf
+sha256: 01b9a5275e7254e5688e3f811e3d58da57e1b4b55fb359e377f9ecb3a3e56e97
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3455
+  known: 0.992
+  low_pages: []
+  doubtful_pages: [15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

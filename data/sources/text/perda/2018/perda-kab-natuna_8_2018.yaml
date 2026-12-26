@@ -1,0 +1,26 @@
+id: perda-kab-natuna_8_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-natuna_8_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/95918/PERATURAN%20DAERAH%20KABUPATEN%20NATUNA%20NOMOR%208%20TAHUN%202O18%20TENTANG%20PERUBAHAN%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20KABUPATEN%20NATUNA%20TAHUN%20ANGGARAN%202018.pdf
+sha256: ba8e118e6f4ea0e8a893e3d9bd3f93f8aaf53dd991e519ac1bbd48636dd372ba
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1492
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

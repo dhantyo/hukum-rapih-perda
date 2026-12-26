@@ -1,0 +1,20 @@
+id: perda-kab-cilacap_8_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-cilacap_8_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/104102/Perda_Clp_2018_08.pdf
+sha256: 679e17d4f55245b10a4cf59d1c48f7e1acefbf4bd7041acad32739c9a0f0363f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 72
+quality:
+  words: 16533
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

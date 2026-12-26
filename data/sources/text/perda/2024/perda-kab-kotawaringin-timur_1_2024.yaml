@@ -1,0 +1,28 @@
+id: perda-kab-kotawaringin-timur_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-kotawaringin-timur_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/356492/Perda%20Kotim%20No.%201%20Tahun%202024.pdf
+sha256: 136ded9626e661a9db446d0ad303a5a969b9951f9a1ab56c531c806d0d254782
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 279
+ocr:
+  engine: indra
+  version: 1
+  pages: [89, 210, 268, 279]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 47504
+  known: 0.955
+  low_pages: [132, 143, 158, 159, 176, 245, 254]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 132: under 70% of its words known', 'page 143: under 70% of its words known', 'page 158:
+    under 70% of its words known', 'page 159: under 70% of its words known', 'page 176: under 70% of its
+    words known', 'page 245: under 70% of its words known', 'page 254: under 70% of its words known']

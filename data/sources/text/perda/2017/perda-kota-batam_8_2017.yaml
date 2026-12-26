@@ -1,0 +1,26 @@
+id: perda-kota-batam_8_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-batam_8_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/97848/PERATURAN%20DAERAH%20KOTA%20BATAM%20NOMOR%208%20TAHUN%202017%20TENTANG%20PENYELENGGARAAN%20PENGEMBANGAN%20ANAK%20USIA%20DINI%20HOLISTIK%20INTEGRATIF.pdf
+sha256: b7be47010ab44fc3c32928ccb0f4fc04aa9390e73fa6633952c321206a21aa24
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 25
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4855
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

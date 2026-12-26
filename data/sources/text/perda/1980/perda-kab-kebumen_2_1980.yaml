@@ -1,0 +1,30 @@
+id: perda-kab-kebumen_2_1980
+jenis: perda
+tahun: '1980'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1980/perda-kab-kebumen_2_1980.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/364785/Perda%20Kab%20Kebumen%20Tahun%201980%20No%202_ocr.pdf
+sha256: dc56d73c85f86ce4da9ffff176a51dd3a9bfb67a4bdcadc1fb97e57d7edb9670
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4527
+  known: 0.711
+  low_pages: [2, 3, 5, 6, 7, 8, 10, 11, 12, 13]
+  doubtful_pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [71% of the words are known, 'page 2: under 70% of its words known', 'page 3: under 70% of its
+    words known', 'page 5: under 70% of its words known', 'page 6: under 70% of its words known', 'page
+    7: under 70% of its words known', 'page 8: under 70% of its words known', 'page 10: under 70% of its
+    words known', 'page 11: under 70% of its words known', 'page 12: under 70% of its words known', 'page
+    13: under 70% of its words known']

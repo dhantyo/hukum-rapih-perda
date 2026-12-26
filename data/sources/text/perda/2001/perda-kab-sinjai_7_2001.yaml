@@ -1,0 +1,20 @@
+id: perda-kab-sinjai_7_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-sinjai_7_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/100721/KAB_SINJAI_7_2001.pdf
+sha256: 03a08dc983b71a46b2e381baa0455205dc8878ffd97003cb49dd809dcbd05127
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+quality:
+  words: 1067
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

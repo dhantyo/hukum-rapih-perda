@@ -1,0 +1,20 @@
+id: perda-kota-tomohon_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-tomohon_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/337258/Perda%20No.%201%20Tahun%202023.pdf
+sha256: 869818b20012acc213bf1e11608481c4c7d4bb8325c38be2725abf62bc9e626a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 23
+quality:
+  words: 4132
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-prov-bali_12_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-prov-bali_12_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/408993/pergub-bali-12-2025.pdf
+sha256: 0a6ba7120646f9a8cb0ed64e241c7851698d8d97b34cdae3bf73a06a6f514015
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+quality:
+  words: 4851
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [21]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 21: a picture and no text']

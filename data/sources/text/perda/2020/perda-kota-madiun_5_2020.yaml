@@ -1,0 +1,20 @@
+id: perda-kota-madiun_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-madiun_5_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/179504/Perda%20Nomor%205%20Tahun%202020%20ttg%20Kedudukan%20Protokoler%20Pimpinan%20dan%20Anggota%20Dewan%20Perwakilan%20Rakyat%20Daerah.pdf
+sha256: 9100ceb5ffc766812e95296df237c0daf9525e3679b0e7f3a43eaa783a5743e8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 23
+quality:
+  words: 3737
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

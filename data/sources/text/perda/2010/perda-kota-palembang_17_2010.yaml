@@ -1,0 +1,26 @@
+id: perda-kota-palembang_17_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-palembang_17_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/226590/Peraturan-Daerah-Kota-Palembang-Nomor-17-Tahun-2010-tentang-Pajak-Parkir.pdf
+sha256: 96f88ae93a5a070457fc713582a1c741f6cfd0a7a65e6eb68113d9d7e849a620
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3660
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

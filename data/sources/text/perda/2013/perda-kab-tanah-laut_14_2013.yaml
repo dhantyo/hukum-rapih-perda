@@ -1,0 +1,26 @@
+id: perda-kab-tanah-laut_14_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-tanah-laut_14_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/11664/no%2014%20perda%20IMB.pdf
+sha256: f318b3f0468ee4ce19edd489ac467ae7d2e9bbbd1b81c5db69a9302974f6d371
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 23
+ocr:
+  engine: indra
+  version: 1
+  pages: [23]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4565
+  known: 0.982
+  low_pages: []
+  doubtful_pages: [23]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

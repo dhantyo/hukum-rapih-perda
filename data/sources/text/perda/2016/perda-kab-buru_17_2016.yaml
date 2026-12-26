@@ -1,0 +1,26 @@
+id: perda-kab-buru_17_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-buru_17_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/84366/17%20Pembentukan%20dan%20Susunan%20Perangkat%20Daerah.pdf
+sha256: 22bfd45b026f9701d1aa9e3c842313cc94282d18e9f3defab1133ec85bd70fdf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2039
+  known: 0.986
+  low_pages: []
+  doubtful_pages: [9, 10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

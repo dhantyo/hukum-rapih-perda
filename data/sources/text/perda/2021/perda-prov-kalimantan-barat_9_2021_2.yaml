@@ -1,0 +1,22 @@
+id: perda-prov-kalimantan-barat_9_2021_2
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-prov-kalimantan-barat_9_2021_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/425518/Lampiran%20I.pdf
+sha256: 6861aebf235d674a391e87270b807b973b78272fb88cfbc8dede99cf2d113eea
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 85
+quality:
+  words: 12444
+  known: 0.937
+  low_pages: [33, 34, 35, 36, 37, 38, 39]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 33: under 70% of its words known', 'page 34: under 70% of its words known', 'page 35:
+    under 70% of its words known', 'page 36: under 70% of its words known', 'page 37: under 70% of its
+    words known', 'page 38: under 70% of its words known', 'page 39: under 70% of its words known']
