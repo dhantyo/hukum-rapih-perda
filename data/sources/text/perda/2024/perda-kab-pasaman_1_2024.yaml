@@ -1,0 +1,26 @@
+id: perda-kab-pasaman_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-pasaman_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/371123/Perda%201%20tahun%202024.pdf
+sha256: 484c35db30e98c602b891537ca740fe301adbf8625686d57ef624e593ff6beda
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 147
+ocr:
+  engine: indra
+  version: 1
+  pages: [55, 114, 116, 117, 118, 119, 120, 121, 122, 125, 127, 136, 146, 147]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 26669
+  known: 0.968
+  low_pages: [77]
+  doubtful_pages: [55, 116]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 77: under 70% of its words known']
