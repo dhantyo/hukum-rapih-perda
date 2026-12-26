@@ -1,0 +1,26 @@
+id: perda-prov-gorontalo_13_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-prov-gorontalo_13_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/58170/Perda%20Prov%20Gorontalo%20No%2013%20th%202015%20ttg%20APBD%20TA%202016.pdf
+sha256: ca2a2ac61cccd67ce8f6bf67ca51f68cfaaf36e10c840b7f8e388d40c766a04e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1832
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
