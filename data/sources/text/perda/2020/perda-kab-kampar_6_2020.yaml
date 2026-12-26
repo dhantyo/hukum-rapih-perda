@@ -1,0 +1,26 @@
+id: perda-kab-kampar_6_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-kampar_6_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/320254/perda-no-6-tahun-2020-salinan-1-1640333072.pdf
+sha256: 4b0f3983150d5d886cae57ea6fe2f2f74bbc0db06631e167cb4c47e135fc318c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1238
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

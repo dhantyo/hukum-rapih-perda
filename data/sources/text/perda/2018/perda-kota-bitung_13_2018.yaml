@@ -1,0 +1,20 @@
+id: perda-kota-bitung_13_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-bitung_13_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/113103/Perda%20No.%2013.pdf
+sha256: 4d05c35a272e155a920dbf632dac530873a90ceebce915e710aed6ac710cf194
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+quality:
+  words: 4571
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

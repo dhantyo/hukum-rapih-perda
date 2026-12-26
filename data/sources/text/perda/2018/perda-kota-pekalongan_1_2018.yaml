@@ -1,0 +1,26 @@
+id: perda-kota-pekalongan_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-pekalongan_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/89200/Perda%20No%201%20Tahun%202018%20Izin%20Usaha%20Industri.pdf
+sha256: 52c99f7c92aeada03242042cb6324ebd16e762077fd4c80bfac3b68cfb6b8579
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 24
+ocr:
+  engine: indra
+  version: 1
+  pages: [18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4259
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

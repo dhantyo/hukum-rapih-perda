@@ -1,0 +1,29 @@
+id: perda-kab-donggala_8_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-donggala_8_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/61718/PERDA%20NO.8%20THN%202010.pdf
+sha256: 9326000bbea9e0669f11edee40cf3b2a8d5577e7c01951b4638100626415af49
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 40
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4704
+  known: 0.851
+  low_pages: [29, 31, 34, 35, 38, 39]
+  doubtful_pages: [29, 31, 32, 34, 35, 37, 38, 39, 40]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [85% of the words are known, 'page 29: under 70% of its words known', 'page 31: under 70% of
+    its words known', 'page 34: under 70% of its words known', 'page 35: under 70% of its words known',
+  'page 38: under 70% of its words known', 'page 39: under 70% of its words known']
