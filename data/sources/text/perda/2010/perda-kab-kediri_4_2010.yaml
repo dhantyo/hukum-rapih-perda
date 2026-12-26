@@ -1,0 +1,26 @@
+id: perda-kab-kediri_4_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-kediri_4_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/32205/no%204%20thn%202010.pdf
+sha256: 9b8271be3923373621fff42fb0fb47a7e10439a1cbb5c6384d1861b195b25ab9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2270
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
