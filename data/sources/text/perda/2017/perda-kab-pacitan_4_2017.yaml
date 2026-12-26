@@ -1,0 +1,26 @@
+id: perda-kab-pacitan_4_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-pacitan_4_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/86716/PERDA%20NO%204%20TAHUN%202017%20PENCABUTAN%20PERATURAN%20DAERAH%20NOMOR%2015%20T.pdf
+sha256: 40cf53c98140871f5d1972b375de6273c11b8eb3907be66229acfa1c84597b53
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 596
+  known: 0.946
+  low_pages: []
+  doubtful_pages: [3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

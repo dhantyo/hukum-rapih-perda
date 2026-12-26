@@ -1,0 +1,20 @@
+id: perda-kota-blitar_3_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-blitar_3_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/10208/PERDA%20PENYERTAAN%20MODAL.pdf
+sha256: a72c10fffab46e4516cb5c5dbb2e49de2550a91db5b248348ec2081f09500904
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 1548
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

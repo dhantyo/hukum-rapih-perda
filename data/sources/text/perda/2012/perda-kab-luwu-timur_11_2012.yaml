@@ -1,0 +1,31 @@
+id: perda-kab-luwu-timur_11_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-luwu-timur_11_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/15020/perda-no-11-2012.pdf
+sha256: 94c28691867fa03464844f75f4257e448d3e4297e65a7a22220eba7f2a19c414
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 28
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2309
+  known: 0.883
+  low_pages: []
+  doubtful_pages: [9, 15, 17, 19, 21, 23, 25, 27]
+  blank_pages: [2, 4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26]
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known, 'page 2: a picture and no text', 'page 4: a picture and no text',
+  'page 6: a picture and no text', 'page 8: a picture and no text', 'page 10: a picture and no text',
+  'page 12: a picture and no text', 'page 14: a picture and no text', 'page 16: a picture and no text',
+  'page 18: a picture and no text', 'page 20: a picture and no text', 'page 22: a picture and no text',
+  'page 24: a picture and no text', 'page 26: a picture and no text']
