@@ -1,0 +1,20 @@
+id: perda-kab-purworejo_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-purworejo_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/126899/NOMOR%201%20TAHUN%202019%20(HARI%20JADI%20KABUPATEN%20PURWOREJO).pdf
+sha256: 7c227ab15cf8d7cb113cabf0f9254586f514db2af99ebf6ce340aa2e193494d5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+quality:
+  words: 1227
+  known: 0.927
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

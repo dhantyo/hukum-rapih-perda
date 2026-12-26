@@ -1,0 +1,26 @@
+id: perda-kab-kutai-kertanegara_18_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-kutai-kertanegara_18_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/248334/PERDA%20NO%2018%20TAHUN%202016%20TENTANG%20PENGELOLAAN%20RAWA%20DAN%20GAMBUT.pdf
+sha256: c3364038805adc904dadfc544b03d5f06e435398b7a87a8b4018d32e838abc31
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2149
+  known: 0.987
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

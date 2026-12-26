@@ -1,0 +1,26 @@
+id: perda-kab-batang_8_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-batang_8_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/316527/ph000602-peraturan-daerah-no-8-tahun-2014.pdf
+sha256: 4465fb8988490cdd26883ba58d2ab809cfa2cbe12037445e9f173a74790a433b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2868
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
