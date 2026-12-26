@@ -1,0 +1,26 @@
+id: perda-kab-pati_2_1997
+jenis: perda
+tahun: '1997'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1997/perda-kab-pati_2_1997.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/277374/PERDA%20NO%202%20TH%201997%20PERUBAHAN%20KEDUA%20PERDA%20KAB%20DAERAH%20II%20PATI%20NO%202%20TH%201975%20TENTANG%20MENGADAKAN%20MEMUNGUT%20PAJAK%20KENDARAAN%20TIDAK%20BERMOTOR.pdf
+sha256: b1faa96827a7c350c5ea28a6840ba092115ccb041684702e03240b7c19b97660
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 803
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
