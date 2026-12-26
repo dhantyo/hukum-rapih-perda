@@ -1,0 +1,26 @@
+id: perda-kab-kapuas-hulu_11_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-kapuas-hulu_11_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/96668/PERDA%20NO%2011%20TAHUN%202018%20NARKOTIKA.pdf
+sha256: 4256c62b91be603a4420d653dc6625abbebf5200f718c5f71b04a3871d468545
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3155
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
