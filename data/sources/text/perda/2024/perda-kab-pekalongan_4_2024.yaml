@@ -1,0 +1,29 @@
+id: perda-kab-pekalongan_4_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-pekalongan_4_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/364745/1726493937-2024pd3326004.pdf
+sha256: db1592346b8bac668b724a1e3e6863372ac33654b2d931e9d0bcc89adcd4ba41
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1226
+  known: 0.773
+  low_pages: [6, 7, 8, 9, 10, 11, 12, 13]
+  doubtful_pages: [4, 6, 7, 8, 9, 10, 11, 12, 13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [77% of the words are known, 'page 6: under 70% of its words known', 'page 7: under 70% of its
+    words known', 'page 8: under 70% of its words known', 'page 9: under 70% of its words known', 'page
+    10: under 70% of its words known', 'page 11: under 70% of its words known', 'page 12: under 70% of
+    its words known', 'page 13: under 70% of its words known']

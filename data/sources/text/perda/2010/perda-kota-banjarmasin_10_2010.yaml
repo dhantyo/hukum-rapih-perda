@@ -1,0 +1,20 @@
+id: perda-kota-banjarmasin_10_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-banjarmasin_10_2010.doc
+bpk_url: https://peraturan.bpk.go.id/Download/26238/Peraturan%20Daerah%20Nomor%2010%20Tahun%202010.doc
+sha256: 503030e3f6e9d991a878378bd4d4161502ad2fce0cf26a684db5f2ddff128e7b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 2502
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [12]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 12: a picture and no text']

@@ -1,0 +1,20 @@
+id: perda-kota-cirebon_5_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-cirebon_5_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/316182/PERDA%205%20TAHUN%202023.pdf
+sha256: 80738d567c6d5d6c4e77213b1b117a27620567fc87b066bf736ad8d84a174a83
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 137
+quality:
+  words: 21449
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

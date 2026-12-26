@@ -1,0 +1,26 @@
+id: perda-kab-bekasi_5_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-bekasi_5_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/312988/5%20Peraturan%20Daerah%20Nomor%205%20Tahun%202021%20Tentang%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TAHUN%20ANGGARAN%202022.pdf
+sha256: b78248d8600fb2c45217ec7e3989ec543d157e3ded67421f08322f691f23309e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3061
+  known: 0.994
+  low_pages: []
+  doubtful_pages: [12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

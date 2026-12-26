@@ -1,0 +1,22 @@
+id: perda-kab-karo_4_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-karo_4_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/258459/PerdaKaro04_2015.pdf
+sha256: ecf871082c9d3807a9755c996302b250a3836bc990a67520a1b88ad644dd14a8
+bpk_sha256: 03f648e3ad54be0c7122227fe80d57cbec7e153333811df96489aa3d5ae1cd19
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 25
+quality:
+  words: 6291
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
