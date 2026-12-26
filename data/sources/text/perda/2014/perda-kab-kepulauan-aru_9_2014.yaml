@@ -1,0 +1,26 @@
+id: perda-kab-kepulauan-aru_9_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-kepulauan-aru_9_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/244668/Perda%20Kep.%20Aru%20No%209%20Tahun%202014%20(ekstrak).pdf
+sha256: cd471004b3dd13b02265b33193c134c72f479a707e6429902551244d37064986
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2355
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

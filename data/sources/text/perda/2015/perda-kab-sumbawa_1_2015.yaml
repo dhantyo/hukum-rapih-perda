@@ -1,0 +1,20 @@
+id: perda-kab-sumbawa_1_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-sumbawa_1_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/63870/01.%20Perda%20No.%201%20Th.%202015%20ttg%20Kepala%20Desa%20.pdf
+sha256: b52ded735074def1a4c6deca601fe8d24187c233c1cc521086712a93d6e651a6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 43
+quality:
+  words: 10366
+  known: 0.999
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
