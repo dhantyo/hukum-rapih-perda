@@ -1,0 +1,21 @@
+id: perda-prov-sulawesi-selatan_10_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-prov-sulawesi-selatan_10_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/33919/PERDA-No.-10-THN-2015-TENTANG-PENGELOLAAN-DAS.pdf
+sha256: 72bc9f79bd3e2ffdec4a9a0a3dd1730f214ef2faf12828bde5b5fbed538ea86b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 49
+quality:
+  words: 8079
+  known: 0.926
+  low_pages: [43, 44, 45]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 43: under 70% of its words known', 'page 44: under 70% of its words known', 'page 45:
+    under 70% of its words known']

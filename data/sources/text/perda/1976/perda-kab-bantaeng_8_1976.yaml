@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_8_1976
+jenis: perda
+tahun: '1976'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1976/perda-kab-bantaeng_8_1976.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401294/PERDA%20NOMOR%2008%20TAHUN%201976%20Tentang%20Pajak%20Potong%20Hewan.pdf
+sha256: 770cdbf16dcb0a6eabed23003f6e5df0a2e5b42826c7b3583f8b4225c267b474
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 882
+  known: 0.768
+  low_pages: []
+  doubtful_pages: [1, 2, 3, 4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [77% of the words are known]

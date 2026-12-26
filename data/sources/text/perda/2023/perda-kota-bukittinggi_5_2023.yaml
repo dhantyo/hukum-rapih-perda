@@ -1,0 +1,20 @@
+id: perda-kota-bukittinggi_5_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-bukittinggi_5_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/371587/2023pd1317005.pdf
+sha256: f001a6619c6a7fa1561ac4ba61f3a00c38e330a82f1c3e5bab4eac65f19d2dda
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 33
+quality:
+  words: 7078
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

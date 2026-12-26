@@ -1,0 +1,26 @@
+id: perda-prov-lampung_25_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-prov-lampung_25_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/380234/Perda%20Nomor%2025%20Tahun%202017.pdf
+sha256: fc4a13ccf2bc19a3d9315ea44dbe8b1b646e676b6ea63ea991d14a892c42acc1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2204
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
