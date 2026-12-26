@@ -1,0 +1,26 @@
+id: perda-kab-pacitan_11_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-pacitan_11_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/110711/PERDA%20NO%2011%20TAHUN%202018%20PERUBAHAN%20ATAS%20PERATURAN%20DAERAH%20NOMOR%209%20TAHUN%202016%20TENTANG%20PEMILIHAN%20KEPALA%20DESA.pdf
+sha256: 006c4d9d94538312713c6f351cc89b2664f26a07cab885f2ad99b8d9bee1e494
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3404
+  known: 0.986
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
