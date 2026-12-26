@@ -1,0 +1,26 @@
+id: perda-kab-kediri_6_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-kediri_6_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/210282/rencana-pembangunan-jangka-menengah-daerah-kabupaten-kediri-tahun-2021-2026.pdf
+sha256: a85682909dd001116fcc4aeb905a854af3761014a03c9bf9f6f043865091b8ea
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 536
+ocr:
+  engine: indra
+  version: 1
+  pages: [536]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 103760
+  known: 0.968
+  low_pages: [73]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 73: under 70% of its words known']
