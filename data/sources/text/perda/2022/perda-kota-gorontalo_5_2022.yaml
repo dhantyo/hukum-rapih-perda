@@ -1,0 +1,26 @@
+id: perda-kota-gorontalo_5_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-gorontalo_5_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/331967/PERDA%20NOMOR%205%20TAHUN%202022%20TTG%20PERUBAHAN%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH.pdf
+sha256: b83e3cdcbfe83b4d7cd8723d70ab5231c892b22462f70fdc0337023e613435f8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1870
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

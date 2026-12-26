@@ -1,0 +1,28 @@
+id: perda-kab-pesisir-barat_72_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-pesisir-barat_72_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382732/Perbup%2072%20tahun%202018%20ttg%20Pedoman%20Penyusunan%20Anggaran%20Pendapatan%20dan%20Belanja%20Pekon_53%2071%2018%20(NXPowerLite%20Copy).pdf
+sha256: e49ce83b6ba01c022c20f6ee6c45d597eaf4cea8c411f92c8a7f3b25bd1f5218
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 53
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 12123
+  known: 0.976
+  low_pages: []
+  doubtful_pages: [42]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

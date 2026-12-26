@@ -1,0 +1,26 @@
+id: perda-kab-batanghari_06_1972
+jenis: perda
+tahun: '1972'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1972/perda-kab-batanghari_06_1972.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/25620/Perda-Nomor-6-Tahun-1972.pdf
+sha256: 14fc594fb3aaa2a22678359f6ad614fa7082c20b023b0a0105cf8a65d20151a0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 542
+  known: 0.78
+  low_pages: [2]
+  doubtful_pages: [1, 2, 3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [78% of the words are known, 'page 2: under 70% of its words known']

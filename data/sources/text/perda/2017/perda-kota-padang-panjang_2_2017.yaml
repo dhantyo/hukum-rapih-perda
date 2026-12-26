@@ -1,0 +1,20 @@
+id: perda-kota-padang-panjang_2_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-padang-panjang_2_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/66714/PERDA%20NO%202%20TAHUN%202017%20ttg%20Pertanggungjawaban%20Pelaksanaan%20APBD%20Kota%20Padang%20Panjang%20Tahun%20Anggaran%202016.pdf
+sha256: b6bff28090b44cb065b8620c634cab093dbcb7ef0b88d9f39a4e4cbe3284337c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 1601
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

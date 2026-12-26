@@ -1,0 +1,20 @@
+id: perda-kab-wajo_1_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-wajo_1_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/56951/PERDA%20NO.%201%20TTG%20DESA.pdf
+sha256: b7a3841648cc49de98bddb2a5b7fc82e20523f252432d8d60e13a8d38a6fcc55
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 33
+quality:
+  words: 7622
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-prov-kepulauan-riau_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-prov-kepulauan-riau_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/362676/Perda%20Prov%20Kepri%20No%201%20Tahun%202024.pdf
+sha256: a16816d3871c8affe44cb5fc9b172f717e203968fe6bb757ddc816b8da4bf401
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 238
+quality:
+  words: 39975
+  known: 0.949
+  low_pages: [59, 60]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 59: under 70% of its words known', 'page 60: under 70% of its words known']

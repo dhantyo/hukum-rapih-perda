@@ -1,0 +1,20 @@
+id: perda-kota-samarinda_7_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-samarinda_7_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/348879/perda%20samarinda%207-2023%20ttg%20RENCANA%20TATA%20RUANG%20WILAYAH%20KOTA%20SAMARINDA.pdf
+sha256: 4b239410b466109447d9bdff14006d5050ce2188e1731cc81c76346ba6e2c93a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 190
+quality:
+  words: 46828
+  known: 0.944
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

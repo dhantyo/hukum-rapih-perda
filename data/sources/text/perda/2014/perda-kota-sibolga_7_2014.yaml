@@ -1,0 +1,26 @@
+id: perda-kota-sibolga_7_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-sibolga_7_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/248470/PERDA%20KOTA%20SIBOLGA%20NO.%207%20TAHUN%202014.pdf
+sha256: 65670fc51b7e7fa4c025566af9ecc5372c58d2db3208952465e47a4029f52be5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 769
+  known: 0.948
+  low_pages: []
+  doubtful_pages: [4, 6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

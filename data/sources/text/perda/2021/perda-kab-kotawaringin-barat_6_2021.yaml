@@ -1,0 +1,26 @@
+id: perda-kab-kotawaringin-barat_6_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-kotawaringin-barat_6_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/201612/Perda%20Kobar%20No.%206%20Thn%202021%20ttg%20Perubahan%20Perda%20Kobar%20No.%208%20Thn%202019%20ttg%20Retribusi%20Pengujian%20Kendaraan%20Bermotor.pdf
+sha256: a414271c75621373bec5f739b68bdfeb169bc81c86a4b6d56af58360e1eb5c80
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1791
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
