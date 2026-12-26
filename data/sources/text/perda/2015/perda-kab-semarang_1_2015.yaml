@@ -1,0 +1,20 @@
+id: perda-kab-semarang_1_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-semarang_1_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/213809/Peraturan_Daerah_1_2015.pdf
+sha256: 8235088bf5820f4be77e96c5f10eaa60aff74a9cd97ae0e0680a211ab96afb7e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 24
+quality:
+  words: 4343
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
