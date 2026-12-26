@@ -1,0 +1,26 @@
+id: perda-kab-toba-samosir_5_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-toba-samosir_5_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/248756/PERDA%20KAB.TOBA%20SAMOSIR%20NO.5%20TAHUN%202008.pdf
+sha256: 9089e3a10914249b5880f30aa7f5640f51f42aabf94ca422c679915adce2c334
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1806
+  known: 0.865
+  low_pages: []
+  doubtful_pages: [3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [86% of the words are known]

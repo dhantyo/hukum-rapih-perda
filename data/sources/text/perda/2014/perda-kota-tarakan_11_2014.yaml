@@ -1,0 +1,26 @@
+id: perda-kota-tarakan_11_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-tarakan_11_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/426235/Perda%20Tarakan%2011-2014.pdf
+sha256: 9ac0dcc8e213fa7ea730ca58e3c3247464c78c45e4d9623df88d28396d74af79
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2237
+  known: 0.987
+  low_pages: []
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

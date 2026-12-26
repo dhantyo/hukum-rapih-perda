@@ -1,0 +1,22 @@
+id: perda-kab-pemalang_20_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kab-pemalang_20_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/354466/Perda%20Kab.%20Pemalang%20Tahun%202006%20No%2020_ocr.pdf
+sha256: 470ac4eba3d8f03b315c4bccd4d0420f3b0d686fb77b2549a73144c43774938d
+bpk_sha256: 67317efa650f6c6f8e19fdfdb2195e836c75cf01449ddcebd68eacf7b5bd67a8
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 35
+quality:
+  words: 7916
+  known: 0.971
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

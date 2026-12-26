@@ -1,0 +1,20 @@
+id: perda-kota-balikpapan_4_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-balikpapan_4_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/69028/perda_balikpapan_4_2012_menara_telekomunikasi.pdf
+sha256: 0c4e92af9a7608e3bcd287ddc1f4a1b2e35292de4593e5aae31423e2eb6a58d2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 24
+quality:
+  words: 4256
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

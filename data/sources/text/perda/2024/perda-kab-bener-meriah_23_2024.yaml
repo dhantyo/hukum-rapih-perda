@@ -1,0 +1,26 @@
+id: perda-kab-bener-meriah_23_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-bener-meriah_23_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/418866/2024_Perbup_Bener_Meriah_Nomor_23_Tahun_2024_tentang_Penyelenggaraan_Program_Jaminan_Sosial_Ketenagakerjaan_Bagi_Pekerja_Perkebunan_Sawit_dan_Pekerja_Di_Ekosistem_Perk.pdf
+sha256: 457f39b18646b0aad70ea58c99ca91ee1a9af84bdd945214630919a25f882d86
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2620
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

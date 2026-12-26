@@ -1,0 +1,20 @@
+id: perda-kab-tabanan_21_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-tabanan_21_2017.doc
+bpk_url: https://peraturan.bpk.go.id/Download/77592/PERDA%20NO.%2021%20TH.%202017%20TTG%20E-PLANNING.doc
+sha256: eff8f5fa821dfed5d650f14c94994256db2ac87ccfb8db0752f7b9b7cbfebd69
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+quality:
+  words: 2856
+  known: 0.965
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [16]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 16: a picture and no text']
