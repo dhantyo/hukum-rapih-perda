@@ -1,0 +1,26 @@
+id: perda-kab-sukabumi_3_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kab-sukabumi_3_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/288103/PERDA%20NO%203%20THN%202006.pdf
+sha256: 8fa381f54d58456c8685cb089caa3b92827922b23895cc3f1d19b4aa0ef64cf7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 937
+  known: 0.903
+  low_pages: [7]
+  doubtful_pages: [4, 5, 7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 7: under 70% of its words known']
