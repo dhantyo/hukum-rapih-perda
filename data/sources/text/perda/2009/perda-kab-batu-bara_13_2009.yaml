@@ -1,0 +1,26 @@
+id: perda-kab-batu-bara_13_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-batu-bara_13_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/251557/perda%20batu%20bara%20no.%2013%20thn%202009_compare.pdf
+sha256: c9401ae23e7e91b25f1e009a2f89c1fc9b73ad344a2a01249e924759286e4fef
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2895
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

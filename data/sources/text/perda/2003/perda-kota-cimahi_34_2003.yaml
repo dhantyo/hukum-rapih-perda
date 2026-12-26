@@ -1,0 +1,20 @@
+id: perda-kota-cimahi_34_2003
+jenis: perda
+tahun: '2003'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2003/perda-kota-cimahi_34_2003.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/197583/Nomor%2034%20Tahun%202003_Peraturan%20Daerah%20Kota%20Cimahi%20tentang%20RET.pdf
+sha256: 19ca35799936685733b5168e30268a01cf46f971a528af8f559ba538018239df
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 31
+quality:
+  words: 6541
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

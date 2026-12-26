@@ -1,0 +1,32 @@
+id: perda-prov-jawa-tengah_13_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-jawa-tengah_13_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/192993/perda_13_th_2018.pdf
+sha256: 85d8a43cf827022ab8670f35956b1269559a4371511002a1065fa1cce65e4f33
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 150
+ocr:
+  engine: indra
+  version: 1
+  pages: [10, 15, 16, 17, 18, 22, 23, 25, 27, 30, 35, 41, 42, 43, 45, 48, 56, 58, 59, 60, 61, 62, 63,
+    64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88,
+    89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110,
+    111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130,
+    131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 14702
+  known: 0.967
+  low_pages: [58, 112]
+  doubtful_pages: [58, 112, 116, 117, 118, 124, 134]
+  blank_pages: []
+  maps: [59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82,
+    83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105,
+    106, 107, 108, 109, 110, 111]
+  languages: {}
+verdict: poor
+problems: ['page 58: under 70% of its words known', 'page 112: under 70% of its words known']

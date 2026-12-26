@@ -1,0 +1,26 @@
+id: perda-kab-kotawaringin-barat_11_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-kotawaringin-barat_11_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/201617/Perda%20Kobar%20No.%2011%20Thn%202021%20ttg%20Perubahan%20APBD%20TA%202021.pdf
+sha256: 46e54c82d26819879717f71155728f44f397f6071bfcd26ef60712294dd50522
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2845
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
