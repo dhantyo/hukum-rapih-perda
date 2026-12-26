@@ -1,0 +1,20 @@
+id: perda-kota-ternate_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-ternate_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/308758/PERDA%20Nomor%202%20Tahun%202023%20Ttg%20Penyelenggaran%20SPBE%20Di%20Lingkungan%20Pemkot%20Ternate.pdf
+sha256: 2031e3f8244ee09f4b6df692ed087a0c5a1b6aaf19747eef0dee62595b5b1d50
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 40
+quality:
+  words: 8213
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
