@@ -1,0 +1,22 @@
+id: perda-prov-jawa-barat_12_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-prov-jawa-barat_12_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/222640/Perda%20No.12%20Tahun%202006.pdf
+sha256: 2bd4047cc9da05021b6fbe7deec5054390f5cefb4e2bf907c45129fa69f95bc2
+bpk_sha256: c08ac5b4d79f0a3b1a32451db1a98f897a7b5fb6251fb2cb4fe16c0561610e88
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 30
+quality:
+  words: 2615
+  known: 0.975
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

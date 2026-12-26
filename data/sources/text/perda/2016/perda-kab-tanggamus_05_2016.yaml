@@ -1,0 +1,26 @@
+id: perda-kab-tanggamus_05_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-tanggamus_05_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/280133/Peraturan%20Daerah%20(PERDA)%20Kabupaten%20Tanggamus%20No%2005%20Tahun%202016.pdf
+sha256: bfe871ef9099dd30ab4af49c4ad822dae91b476615c0f6b7f08330cb4f8c2ce3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1764
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
