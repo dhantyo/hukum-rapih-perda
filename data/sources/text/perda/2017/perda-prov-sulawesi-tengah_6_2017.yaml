@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-tengah_6_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-prov-sulawesi-tengah_6_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/51926/Perda%20Sulteng%202017_06.pdf
+sha256: dcd7f716e9c613e6c4a8604cf56d285afc6f007639f5a595f4aa2ab78c474fcf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1344
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

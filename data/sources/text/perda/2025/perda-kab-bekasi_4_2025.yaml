@@ -1,0 +1,26 @@
+id: perda-kab-bekasi_4_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-bekasi_4_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/396179/Perda%20Kab%20Bekasi%20Nomor%204%20Tahun%202025.pdf
+sha256: 16f4845f58a254dd43ef94350c1f33de4fbd74470cd5810cba24464696cdd089
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1586
+  known: 0.989
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

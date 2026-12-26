@@ -1,0 +1,26 @@
+id: perda-prov-sumatera-utara_4_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-prov-sumatera-utara_4_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/65699/P_SUMUT_4_2012.pdf
+sha256: 13760157196e4acd84ed8376d6a2873ad482cb7ac6e9df5ed2763c91a027b222
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1589
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
