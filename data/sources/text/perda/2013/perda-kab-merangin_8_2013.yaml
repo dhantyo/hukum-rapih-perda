@@ -1,0 +1,26 @@
+id: perda-kab-merangin_8_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-merangin_8_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/251394/360.%20Perda-No.08-Th-2013.pdf
+sha256: cbac394b432afca499638118ccad7b0e25f6c018e200afe34b322d39f3bb3e14
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2471
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
