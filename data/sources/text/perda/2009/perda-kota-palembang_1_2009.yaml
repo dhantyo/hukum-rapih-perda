@@ -1,0 +1,22 @@
+id: perda-kota-palembang_1_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kota-palembang_1_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/226395/PERDA-NO.-1-TH-2009-ANGGARAN-PENDAPATAN-DAN-BELANJA-DAERAH-TAHUN-ANGGARAN-2009.pdf
+sha256: 5df4b7a58075add0656e9d326a5db03d0b75f6a0ab50ee0dd0b35e3c924d3634
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+quality:
+  words: 1389
+  known: 0.533
+  low_pages: [1, 2, 3, 4, 5, 6]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [53% of the words are known, 'page 1: under 70% of its words known', 'page 2: under 70% of its
+    words known', 'page 3: under 70% of its words known', 'page 4: under 70% of its words known', 'page
+    5: under 70% of its words known', 'page 6: under 70% of its words known']

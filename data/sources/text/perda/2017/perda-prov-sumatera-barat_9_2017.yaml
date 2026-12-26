@@ -1,0 +1,20 @@
+id: perda-prov-sumatera-barat_9_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-prov-sumatera-barat_9_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/425336/Perda%209%20tahun%202017.pdf
+sha256: 6e41136d288fc67b7cf46d5f53f681bf04e89f8a9f9f53f97cd6c226ed6e12af
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 31
+quality:
+  words: 5361
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

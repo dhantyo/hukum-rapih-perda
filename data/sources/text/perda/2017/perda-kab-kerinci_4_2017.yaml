@@ -1,0 +1,26 @@
+id: perda-kab-kerinci_4_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-kerinci_4_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/258503/635.%20Perda%20Kab%20No%204%20Kerinci%20TA%202017.pdf
+sha256: 1d0938cf9e21e542da573f3ec17be47e592100ad701f0b8369c9932da7b9e059
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 664
+  known: 0.976
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

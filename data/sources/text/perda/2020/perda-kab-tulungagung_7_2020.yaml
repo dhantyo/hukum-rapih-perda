@@ -1,0 +1,26 @@
+id: perda-kab-tulungagung_7_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-tulungagung_7_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/158850/PERDA%20NOMOR%207%20TAHUN%202020%20TENTANG%20PERUBAHAN%20APBD%20TAHUN%20ANGGARAN%202020.pdf
+sha256: a0e9a6d05da67a27529a244fac05cb5b7aa30fe8b2861d3d6a22af7531adfc25
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2065
+  known: 0.977
+  low_pages: []
+  doubtful_pages: [12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

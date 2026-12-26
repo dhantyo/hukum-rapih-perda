@@ -1,0 +1,26 @@
+id: perda-kab-ngawi_1_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-ngawi_1_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/416832/Perda%20Ngawi%20No.1%20Tahun%202026%20Tentang%20Pemberian%20Insentif%20Dan%20Kemudahan%20Investasi_OCR.pdf
+sha256: 595eff3f8ddd6e9d323e1eb8e85559c579c3808dd54c35e01c7f868a1314bae2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2396
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-tuban_3_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-tuban_3_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/199151/3%202020%20perumda%20migas.pdf
+sha256: 93b9ae1208092ea2d526afcb4091aaeaba790dc9ca95c9393d71a2ba6868fc41
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 54
+quality:
+  words: 8544
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
