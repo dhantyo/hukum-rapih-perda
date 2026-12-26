@@ -1,0 +1,20 @@
+id: perda-prov-jawa-tengah_10_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-prov-jawa-tengah_10_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/215413/perda_10_th_2014.pdf
+sha256: d8326ccfd5445e3411c5ca973592665a457b15c3dcd9316f325700eba517ab5f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+quality:
+  words: 5294
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

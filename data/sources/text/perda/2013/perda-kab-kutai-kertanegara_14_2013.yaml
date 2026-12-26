@@ -1,0 +1,26 @@
+id: perda-kab-kutai-kertanegara_14_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-kutai-kertanegara_14_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/63815/PERDA%20No.%20014%20Tahun%202013%20Perubahan%20APBD.pdf
+sha256: 703fd36e40bfa414afc7b9e24ffca680f98e6a732ab497df761969549b16b0ca
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2032
+  known: 0.985
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

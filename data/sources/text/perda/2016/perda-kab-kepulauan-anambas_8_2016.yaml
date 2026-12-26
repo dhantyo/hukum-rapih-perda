@@ -1,0 +1,21 @@
+id: perda-kab-kepulauan-anambas_8_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-kepulauan-anambas_8_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/54104/PERDA_Kab%20Kep%20Anambas%20NOMOR_8_TAHUN_2016_PERUBAHAN_PERDA_NO_3_TAHUN_2011.pdf
+sha256: 26d5c6f4b29c6420461c87e77fbbf9edd5334ae29b9a30d7bf6c055242e6bbc3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 155
+quality:
+  words: 27800
+  known: 0.899
+  low_pages: [102, 106]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [90% of the words are known, 'page 102: under 70% of its words known', 'page 106: under 70%
+    of its words known']

@@ -1,0 +1,20 @@
+id: perda-kab-wajo_5_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-wajo_5_2012.docx
+bpk_url: https://peraturan.bpk.go.id/Download/40762/Perda-Pertambangan.doc
+sha256: 7d691a94965cb30e13c0c17a44c07b5ddaed8ae98b381e13be7ed7e81abc770c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 32
+quality:
+  words: 6208
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [32]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 32: a picture and no text']

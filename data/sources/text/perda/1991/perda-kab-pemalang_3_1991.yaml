@@ -1,0 +1,28 @@
+id: perda-kab-pemalang_3_1991
+jenis: perda
+tahun: '1991'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1991/perda-kab-pemalang_3_1991.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/362714/Perda%20Kab.%20Pemalang%20Tahun%201991%20No%203_ocr.pdf
+sha256: 942078562b4792bdb57bb421f644b5373de00741a02528d489e07947245969fa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 713
+  known: 0.6
+  low_pages: [1, 2, 3, 4, 5, 6]
+  doubtful_pages: [1, 2, 3, 4, 5, 6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [60% of the words are known, 'page 1: under 70% of its words known', 'page 2: under 70% of its
+    words known', 'page 3: under 70% of its words known', 'page 4: under 70% of its words known', 'page
+    5: under 70% of its words known', 'page 6: under 70% of its words known']
