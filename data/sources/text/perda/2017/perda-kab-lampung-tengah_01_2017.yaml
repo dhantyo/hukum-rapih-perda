@@ -1,0 +1,26 @@
+id: perda-kab-lampung-tengah_01_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-lampung-tengah_01_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/24033/Perda%20No.%2001%20Lembaga%20Adat.pdf
+sha256: 82cda83cc0f358ffc0ef9f04a8db0ffdf39386c1d3a590cdc4550df3dad0b3a6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3350
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [19]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 19: a picture and no text']

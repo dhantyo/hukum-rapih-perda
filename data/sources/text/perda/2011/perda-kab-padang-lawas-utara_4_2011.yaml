@@ -1,0 +1,26 @@
+id: perda-kab-padang-lawas-utara_4_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-padang-lawas-utara_4_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/245633/Perda%204_2011_%20Pajak%20Parkir_ok.pdf
+sha256: 5fc24187abe4335284228a69175583f53c08b72bee46ab35a7f100a6d0f494d3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 25
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6475
+  known: 0.991
+  low_pages: []
+  doubtful_pages: [16, 17]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
