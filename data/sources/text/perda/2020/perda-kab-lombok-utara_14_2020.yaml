@@ -1,0 +1,26 @@
+id: perda-kab-lombok-utara_14_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-lombok-utara_14_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/130780/PERDA%20NOMOR%2014%20TAHUN%202020%20TENTANG%20PEMBENTUKAN%20DESA%20PANSOR%20KECAMATAN%20KAYANGAN%20KABUPATEN%20LOMBOK%20UTARA.pdf
+sha256: 349f8fa2978c48360d5c05bb55679c58e2ecd3487ab96e738abbc23a65706abd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2524
+  known: 0.922
+  low_pages: []
+  doubtful_pages: [1, 5, 6, 10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

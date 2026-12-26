@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-tenggara_9_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-prov-sulawesi-tenggara_9_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/119302/NO%209%20TAHUN%202019%20TTG%20RENCANA%20PEMBANGUNAN%20JANGKA%20MENENGAH%20DAERAH%20PROVINSI%20SULAWESI%20TRENGGARA%20TAHUN%202018-2019.pdf
+sha256: 28688e7f9ebd9b8472f4f04ee5bdffdc0cfaeb5d7c7b7a41a0adfe7a906fa4bd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1496
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
