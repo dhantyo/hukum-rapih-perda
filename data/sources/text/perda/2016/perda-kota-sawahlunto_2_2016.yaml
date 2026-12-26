@@ -1,0 +1,20 @@
+id: perda-kota-sawahlunto_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-sawahlunto_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/17716/Perda%20No.%202%20Tahun%202016.pdf
+sha256: 0b590b978678f6b98ba47b2aeb3dcba296779b0f4baf964d51b4335e242ebb3b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 30
+quality:
+  words: 6222
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-pinrang_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-pinrang_5_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/399829/Peraturan%20Daerah%20Pinrang%20NOMOR%205%20TAHUN%202020.pdf
+sha256: 3e124b32c8ccb1a448e08d9026cac166d287d3c4a770f60026dfb80b5ba597e9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2321
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

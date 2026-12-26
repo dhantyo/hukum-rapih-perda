@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-utara_3_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-prov-sulawesi-utara_3_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/284501/Perda%20No.%203%20Tahun%202012.pdf
+sha256: 74187cddf2208d207c7f1ff7ca9bffa3c1596fdea3826e18791f82ce496ac5f6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1501
+  known: 0.867
+  low_pages: []
+  doubtful_pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [87% of the words are known]
