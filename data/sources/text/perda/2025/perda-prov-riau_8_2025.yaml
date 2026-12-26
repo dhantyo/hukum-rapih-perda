@@ -35,19 +35,37 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 77230
-  known: 0.95
+  words: 77451
+  known: 0.953
   low_pages: [266, 268, 269]
-  doubtful_pages: [53, 62, 111, 115, 119, 120, 121, 123, 154, 155, 157, 158, 160, 161, 221, 222, 223,
-    228, 229, 233, 234, 235, 236, 237, 240, 266, 268, 269, 349, 350, 351, 405, 430]
-  blank_pages: [50, 78, 80, 205, 215, 260, 263, 265, 285, 288, 293, 308, 313, 321, 322, 323, 324, 342,
-    347, 348, 353, 387, 389, 398, 403, 409, 414, 416, 421, 422, 431, 433, 435, 436]
+  doubtful_pages: [155, 157, 158, 160, 161, 221, 222, 223, 228, 229, 233, 234, 235, 236, 237, 240, 266,
+    268, 269, 349, 350, 351, 405, 430]
+  blank_pages: [205, 215, 260, 263, 265, 285, 288, 293, 308, 313, 321, 322, 323, 324, 342, 347, 348, 353,
+    387, 389, 398, 403, 409, 414, 416, 421, 422, 431, 433, 435, 436]
   maps: []
   languages: {}
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-26'
+  same: []
+  read: [50, 53, 62, 78, 80, 111, 115, 119, 120, 121, 123, 154]
+  unreadable: []
+  edge_rows:
+    50: [0, 1, 45]
+    53: [0, 1, 40]
+    62: [0, 1, 54]
+    78: [0, 1, 58]
+    80: [0, 1, 37]
+    111: [0, 1, 42]
+    115: [0, 1, 44]
+    119: [0, 1, 44]
+    120: [0, 1, 43]
+    121: [0, 1, 41]
+    123: [0, 1, 44]
+    154: [0, 1, 33]
 verdict: poor
 problems: ['page 266: under 70% of its words known', 'page 268: under 70% of its words known', 'page 269:
-    under 70% of its words known', 'page 50: a picture and no text', 'page 78: a picture and no text',
-  'page 80: a picture and no text', 'page 205: a picture and no text', 'page 215: a picture and no text',
+    under 70% of its words known', 'page 205: a picture and no text', 'page 215: a picture and no text',
   'page 260: a picture and no text', 'page 263: a picture and no text', 'page 265: a picture and no text',
   'page 285: a picture and no text', 'page 288: a picture and no text', 'page 293: a picture and no text',
   'page 308: a picture and no text', 'page 313: a picture and no text', 'page 321: a picture and no text',

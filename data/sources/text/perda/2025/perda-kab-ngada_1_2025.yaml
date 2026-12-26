@@ -28,28 +28,57 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 56236
-  known: 0.919
-  low_pages: [140, 141, 142, 147, 148, 164, 165, 166, 167, 168, 171, 186, 187, 225, 226, 227, 228, 230,
-    355, 361, 367, 368, 373, 379, 385, 389]
+  words: 56242
+  known: 0.93
+  low_pages: [140, 141, 142, 147, 148, 164, 165, 166, 167, 168, 171, 186, 187, 355, 361, 367, 368, 373,
+    379, 385]
   doubtful_pages: [140, 141, 142, 143, 144, 145, 146, 147, 148, 155, 156, 157, 164, 165, 166, 167, 168,
     169, 170, 171, 172, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 216, 217,
-    220, 221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 235, 236, 237, 238, 239, 240, 241,
-    242, 243, 244, 245, 246, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261,
-    262, 263, 264, 265, 266, 267, 268, 269, 270, 272, 273, 274, 276, 293, 294, 296, 299, 301, 304, 305,
-    309, 320, 321, 331, 332, 333, 334, 335, 353, 355, 361, 367, 368, 373, 379, 385, 389]
+    220, 247, 248, 249, 250, 251, 252, 253, 254, 255, 256, 257, 258, 259, 260, 261, 262, 263, 264, 265,
+    266, 267, 268, 269, 270, 272, 273, 274, 276, 293, 294, 296, 299, 301, 304, 305, 309, 320, 321, 331,
+    332, 333, 334, 335, 353, 355, 361, 367, 368, 373, 379, 385]
   blank_pages: []
   maps: []
   languages: {}
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-26'
+  same: []
+  read: [221, 222, 223, 224, 225, 226, 227, 228, 229, 230, 231, 232, 235, 236, 237, 238, 239, 240, 241,
+    242, 243, 244, 245, 246, 389]
+  unreadable: []
+  edge_rows:
+    221: [3]
+    222: [8]
+    223: [5]
+    224: [7]
+    225: [2]
+    226: [2]
+    227: [2]
+    228: [2]
+    229: [4]
+    230: [2]
+    231: [4]
+    232: [11]
+    235: [2]
+    236: [3]
+    237: [2]
+    238: [3]
+    239: [2]
+    240: [5]
+    241: [2]
+    242: [3]
+    243: [2]
+    244: [3]
+    245: [2]
+    246: [5]
 verdict: poor
 problems: ['page 140: under 70% of its words known', 'page 141: under 70% of its words known', 'page 142:
     under 70% of its words known', 'page 147: under 70% of its words known', 'page 148: under 70% of its
     words known', 'page 164: under 70% of its words known', 'page 165: under 70% of its words known',
   'page 166: under 70% of its words known', 'page 167: under 70% of its words known', 'page 168: under
     70% of its words known', 'page 171: under 70% of its words known', 'page 186: under 70% of its words
-    known', 'page 187: under 70% of its words known', 'page 225: under 70% of its words known', 'page
-    226: under 70% of its words known', 'page 227: under 70% of its words known', 'page 228: under 70%
-    of its words known', 'page 230: under 70% of its words known', 'page 355: under 70% of its words known',
-  'page 361: under 70% of its words known', 'page 367: under 70% of its words known', 'page 368: under
-    70% of its words known', 'page 373: under 70% of its words known', 'page 379: under 70% of its words
-    known', 'page 385: under 70% of its words known', 'page 389: under 70% of its words known']
+    known', 'page 187: under 70% of its words known', 'page 355: under 70% of its words known', 'page
+    361: under 70% of its words known', 'page 367: under 70% of its words known', 'page 368: under 70%
+    of its words known', 'page 373: under 70% of its words known', 'page 379: under 70% of its words known',
+  'page 385: under 70% of its words known']
