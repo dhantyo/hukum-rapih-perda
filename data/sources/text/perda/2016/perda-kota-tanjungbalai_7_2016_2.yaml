@@ -1,0 +1,20 @@
+id: perda-kota-tanjungbalai_7_2016_2
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-tanjungbalai_7_2016_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/86453/perda-Tjbalai-7-tahun-2016-Penjelasan.pdf
+sha256: 192897de15958ac4045878dd06b907758c96ff6a2ca542610d810caf392eb70f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+quality:
+  words: 358
+  known: 0.975
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

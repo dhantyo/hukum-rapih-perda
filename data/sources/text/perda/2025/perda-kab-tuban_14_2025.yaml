@@ -1,0 +1,26 @@
+id: perda-kab-tuban_14_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-tuban_14_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/414603/Perda%20Tuban%20No%2014%20Tahun%202025%20tentang%20Rencana%20Induk%20Pembangunan%20Kepariwisataan%20Daerah%20Tahun%202025-2045.pdf
+sha256: 7a3ef29da6503fa18d158252ea1fa218f4d4a99e40fadea7c51e45a39d9ea65b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 217
+ocr:
+  engine: indra
+  version: 1
+  pages: [59]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 29404
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
