@@ -1,0 +1,22 @@
+id: perda-kab-maluku-tenggara_5_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-maluku-tenggara_5_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/22596/5_PAJAK%20PBB-PP.pdf
+sha256: d723dc05607cd1ed7dbc0b351f99c48c08db95f1dde50d1d0fa52b0226593f0c
+bpk_sha256: f3337072fafb47a594360556ebf7bb0d128a68737b649cbe0fb272618ffec0f6
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 3197
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

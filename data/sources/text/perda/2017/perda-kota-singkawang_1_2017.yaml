@@ -1,0 +1,27 @@
+id: perda-kota-singkawang_1_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-singkawang_1_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/279502/PERDA-NO-1-TAHUN-2017-ocr.pdf
+sha256: 7155341eba80081c0cb4ff1e853455014560304f06557eafd2f91460faea3763
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 30
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4673
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

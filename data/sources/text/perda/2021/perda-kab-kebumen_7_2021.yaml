@@ -1,0 +1,27 @@
+id: perda-kab-kebumen_7_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-kebumen_7_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/263661/7.%20Rencana%20Pembangunan%20Jangka%20Menengah%20Daerah%20Kabupaten%20Kebumen%20Tahun%202021-2026%20(1).pdf
+sha256: f36913cb72e8c529e14cdad6e7b39d73af6f62d61828eb58f011329f70fe2887
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 538
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 538]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 149150
+  known: 0.974
+  low_pages: [89, 137, 151, 371]
+  doubtful_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 89: under 70% of its words known', 'page 137: under 70% of its words known', 'page 151:
+    under 70% of its words known', 'page 371: under 70% of its words known']

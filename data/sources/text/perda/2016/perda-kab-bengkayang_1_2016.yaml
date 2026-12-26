@@ -1,0 +1,26 @@
+id: perda-kab-bengkayang_1_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-bengkayang_1_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/237905/PERDA%20NOMOR%201%20TAHUN%202016%20ocr.pdf
+sha256: e47751a26929b4ab102ed85a684aa26ba1d9b10579329f0d028bcff0916e8d5f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 924
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-pakpak-bharat_3_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-pakpak-bharat_3_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/346094/2023pd1215003.pdf
+sha256: 5b15023ae829594e6e4c641082133bc79fd010798e2b5a0d64d315b2a1445cff
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 75
+quality:
+  words: 16433
+  known: 0.97
+  low_pages: [75]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 75: under 70% of its words known']

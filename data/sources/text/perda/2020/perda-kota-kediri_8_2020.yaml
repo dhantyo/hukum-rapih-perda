@@ -1,0 +1,20 @@
+id: perda-kota-kediri_8_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-kediri_8_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/157519/PERDA_8_Penanggulangan_TB-HIV_NOREG.pdf
+sha256: f3834b823c34781c7730fc8a7b06f57a9a85a284c6037cea6d4566670565789a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 39
+quality:
+  words: 6982
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

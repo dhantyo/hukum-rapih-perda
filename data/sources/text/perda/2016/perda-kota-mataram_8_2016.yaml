@@ -1,0 +1,20 @@
+id: perda-kota-mataram_8_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-mataram_8_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/64979/PERDA%20Nomor%208%20Tahun%202016%20tentang%20PERUBAHAN%20PERDA%20MPBM.pdf
+sha256: f9e6a4646afb31775e92f549cd7d74154e15ef24080c9e76cdc2fe4b88aea704
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 2345
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

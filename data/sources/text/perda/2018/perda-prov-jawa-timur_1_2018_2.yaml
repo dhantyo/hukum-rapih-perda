@@ -1,0 +1,20 @@
+id: perda-prov-jawa-timur_1_2018_2
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-jawa-timur_1_2018_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/76032/Lampiran%20I%20Peta%20Alokasi%20Ruang.pdf
+sha256: f1dc0721a7137c7671bfae977c325017fda9468d70395ff422c9a32bf418183d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+quality:
+  words: 28
+  known: 0.964
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

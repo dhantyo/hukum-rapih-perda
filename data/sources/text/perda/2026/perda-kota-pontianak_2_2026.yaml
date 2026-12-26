@@ -1,0 +1,26 @@
+id: perda-kota-pontianak_2_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kota-pontianak_2_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/417053/Kota%20Pontianak_NO%202%20TH%202026.pdf
+sha256: 61b448577a89594c11a10fa335437995f131a62fa37ac04bb683bc825089b73e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 195
+ocr:
+  engine: indra
+  version: 1
+  pages: [37, 70, 98, 149, 181]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 36946
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

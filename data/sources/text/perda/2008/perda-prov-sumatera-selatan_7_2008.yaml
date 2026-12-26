@@ -1,0 +1,29 @@
+id: perda-prov-sumatera-selatan_7_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-prov-sumatera-selatan_7_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/249968/Perda%20Sumsel%20No%207%20Tahun%202008.pdf
+sha256: d7459a5ae97e679b1967653bf8537e61d202b5a33ac63374fa2730f289d7280b
+bpk_sha256: 844294f6b17e693900d5b28b2248c0d3e04ea0e11a2d1ebd2a164c544c24951e
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 29
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5066
+  known: 0.937
+  low_pages: [29]
+  doubtful_pages: [9, 10, 19, 21, 27]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 29: under 70% of its words known']

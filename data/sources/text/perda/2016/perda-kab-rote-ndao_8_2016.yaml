@@ -1,0 +1,26 @@
+id: perda-kab-rote-ndao_8_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-rote-ndao_8_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/257957/Perda%20Rote%20Ndao%20No.%208%20Tahun%202016.pdf
+sha256: 93cbd1e0bc122475955b4d208d79ce72db95f5baf790de0100e4ec326ae1acec
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1379
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
