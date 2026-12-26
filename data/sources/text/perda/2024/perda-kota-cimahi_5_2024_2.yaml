@@ -1,0 +1,26 @@
+id: perda-kota-cimahi_5_2024_2
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kota-cimahi_5_2024_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/376790/Perda%20Kota%20Cimahi%20Nomor%205%20Tahun%202024.PDF
+sha256: 77bc07c20f24ad775b2ff9ebe5b1f08b2b33a51b51bed5f424f65fa8442250a5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 515
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

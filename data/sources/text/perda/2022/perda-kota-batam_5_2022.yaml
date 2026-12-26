@@ -1,0 +1,26 @@
+id: perda-kota-batam_5_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-batam_5_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/300579/Peraturan%20Daerah%20(PERDA)%20Batam%20Nomor%205%20Tahun%202022.pdf
+sha256: c4d0a6662b16367fa3a796fc6991f6d64a6c3c84244faffc897c3579f18764fa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2352
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
