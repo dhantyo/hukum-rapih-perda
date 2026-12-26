@@ -1,0 +1,22 @@
+id: perda-kab-semarang_15_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-semarang_15_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/301291/Perda%20Kab%20Semarang%20Nomor%2015%20Tahun%202016.pdf
+sha256: 8aeeb1f3d14711bb0348f9542896384c4a727b2ff9362707c3222c9d6cb5e26e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 460
+quality:
+  words: 105703
+  known: 0.965
+  low_pages: [84, 85, 86, 87, 88]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 84: under 70% of its words known', 'page 85: under 70% of its words known', 'page 86:
+    under 70% of its words known', 'page 87: under 70% of its words known', 'page 88: under 70% of its
+    words known']
