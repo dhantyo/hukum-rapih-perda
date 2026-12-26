@@ -1,0 +1,20 @@
+id: perda-kab-wajo_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-wajo_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/298846/PERDA_NOMOR_1_TAHUN_2021_TENTANG_RETRIBUSI_PELAYANAN_PASAR.pdf
+sha256: 9b7cddf203fcdacae534566223abddf973e53e61a51b6dabbb59ca64b7044b51
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+quality:
+  words: 3985
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
