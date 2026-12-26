@@ -1,0 +1,26 @@
+id: perda-kota-metro_10_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-metro_10_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/105195/PERDA%20METRO%2010.2016%20PENCABUTAN%20PERDA%20KOTA%20METRO%20NO%206%20TAHUN%202011%20RETRIBUSI%20PENGGANTIAN%20BIAYA%20CETAK%20KTP%20DAN%20AKTA%20CAPIL.pdf
+sha256: 62abde7b9ece9ecfae1ccd91263fdb2241642ee1d2769356ffccdab42e276d51
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 613
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

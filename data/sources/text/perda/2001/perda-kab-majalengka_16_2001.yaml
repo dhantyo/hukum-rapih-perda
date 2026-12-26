@@ -1,0 +1,26 @@
+id: perda-kab-majalengka_16_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-majalengka_16_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/342238/Peraturan%20Daerah%20Nomor%2016%20Tahun%202001%20tentang%20Pembentukan,%20Penghapusan%20dan%20Penggabungan%20kelurahan.pdf
+sha256: c09b97beae0c4f7c7f7ceec0b5a0ce7aa810cdcb2a3e7e704458517c95945e1a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 932
+  known: 0.969
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
