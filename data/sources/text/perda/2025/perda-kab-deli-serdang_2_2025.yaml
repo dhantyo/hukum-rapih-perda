@@ -1,0 +1,26 @@
+id: perda-kab-deli-serdang_2_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-deli-serdang_2_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/383696/PERDA%20DELI%20SERDANG%20NO%202%20THN%202025.pdf
+sha256: e39986d3e47026ecb4a706143318253bce14eee8bda34eb412679daad32bcfe4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3373
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

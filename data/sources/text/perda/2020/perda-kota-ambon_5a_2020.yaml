@@ -1,0 +1,26 @@
+id: perda-kota-ambon_5a_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-ambon_5a_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/233586/PERDA%20NO%205.a%20TAHUN%202020.pdf
+sha256: 68fad9f7db7c6dce8ef6ac6600a0d1e88d5df1f2be5310e7a6e1f8a1bf069d61
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1520
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

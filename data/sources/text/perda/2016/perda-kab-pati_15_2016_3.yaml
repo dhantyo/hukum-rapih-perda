@@ -1,0 +1,20 @@
+id: perda-kab-pati_15_2016_3
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-pati_15_2016_3.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/44335/lamp%202%20perda.pdf
+sha256: 9e49f657214698449eba5b452b89370caa29ddb35d5634105e9410f228438cab
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+quality:
+  words: 987
+  known: 0.884
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known]

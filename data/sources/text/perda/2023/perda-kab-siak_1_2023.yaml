@@ -1,0 +1,26 @@
+id: perda-kab-siak_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-siak_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/330752/PERDA%20NOMOR%201%20TAHUN%202023%20TENTANG%20INDUSTRI.pdf
+sha256: e657bd61cccb4e3bb58e899ec9edbba033d104036e881e7e690299440aeac0fd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3973
+  known: 0.978
+  low_pages: []
+  doubtful_pages: [7, 17, 18, 19]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,31 @@
+id: perda-prov-banten_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-prov-banten_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/368387/2024pd0036001_1706586699.pdf
+sha256: a20e0577e219e130bcb6e444085909647e735db7547cb44fb18867f73ed7dc43
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 306
+quality:
+  words: 42105
+  known: 0.904
+  low_pages: [76, 87, 88, 90, 91, 92, 93, 94, 107, 108, 111, 112, 115, 140, 141, 142, 175, 179, 180, 181,
+    184, 186, 187, 221, 224, 226]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 76: under 70% of its words known', 'page 87: under 70% of its words known', 'page 88:
+    under 70% of its words known', 'page 90: under 70% of its words known', 'page 91: under 70% of its
+    words known', 'page 92: under 70% of its words known', 'page 93: under 70% of its words known', 'page
+    94: under 70% of its words known', 'page 107: under 70% of its words known', 'page 108: under 70%
+    of its words known', 'page 111: under 70% of its words known', 'page 112: under 70% of its words known',
+  'page 115: under 70% of its words known', 'page 140: under 70% of its words known', 'page 141: under
+    70% of its words known', 'page 142: under 70% of its words known', 'page 175: under 70% of its words
+    known', 'page 179: under 70% of its words known', 'page 180: under 70% of its words known', 'page
+    181: under 70% of its words known', 'page 184: under 70% of its words known', 'page 186: under 70%
+    of its words known', 'page 187: under 70% of its words known', 'page 221: under 70% of its words known',
+  'page 224: under 70% of its words known', 'page 226: under 70% of its words known']
