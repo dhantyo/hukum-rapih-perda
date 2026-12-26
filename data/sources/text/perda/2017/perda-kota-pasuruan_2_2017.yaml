@@ -1,0 +1,20 @@
+id: perda-kota-pasuruan_2_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-pasuruan_2_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/36515/Perda.2-2017.Rubah%20No.18-2015.Investasi%20Pemkot.%20pd.%20PT.%20BPD%20.pdf
+sha256: dd3e0dc6633971c98f88284cfe344291cc98bb193cce115100f31eca20091adb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+quality:
+  words: 1684
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

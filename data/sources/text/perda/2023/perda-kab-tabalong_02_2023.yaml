@@ -1,0 +1,26 @@
+id: perda-kab-tabalong_02_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-tabalong_02_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/365176/PERDA%20NO%2002%20TAHUN%202023.pdf
+sha256: 8fd19d1743844be910698695e7ce9dc0b0df5cd1984137eb10740a36b123f24f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2221
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

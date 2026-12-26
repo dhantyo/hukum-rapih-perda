@@ -1,0 +1,26 @@
+id: perda-kab-kebumen_7_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-kebumen_7_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/271646/Perda%207-2022.pdf
+sha256: 3d08479548c6be60b9e393a7a4c3cd6fb92a35925773481828c176c7bf937261
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 1074
+ocr:
+  engine: indra
+  version: 1
+  pages: [5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 179272
+  known: 0.983
+  low_pages: [1055]
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1055: under 70% of its words known']

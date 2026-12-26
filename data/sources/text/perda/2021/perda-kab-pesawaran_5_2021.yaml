@@ -1,0 +1,26 @@
+id: perda-kab-pesawaran_5_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-pesawaran_5_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/187576/400-Peraturan%20Daerah%20Nomor%205%20Tahun%202021_compressed%20(2).pdf
+sha256: 916221a65b0dd592f7c15772c79174e97cddff1a7c56d155e08f644330226cb9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 122
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 98, 122]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 31348
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

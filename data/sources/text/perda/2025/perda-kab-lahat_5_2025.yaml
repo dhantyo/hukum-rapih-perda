@@ -1,0 +1,26 @@
+id: perda-kab-lahat_5_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-lahat_5_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/391956/Perda%20Kab.%20Lahat%20No%205%20Tahun%202025.pdf
+sha256: f653a2480bf47beddb8a92c2521d30f4971e3712648a9b04ecfab1e6cd0a5785
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1301
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
