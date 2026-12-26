@@ -1,0 +1,27 @@
+id: perda-kab-balangan_7_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-balangan_7_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/398625/2024%20PD%20NO.%207%20PENYELENGGARAAN%20PENANGGULANGAN%20BENCANA%20DAERAH.pdf
+sha256: 3f807d3f45a933917c225fa1c035ea8db6005655a73c76454dd41d7e044079c2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 47
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 9445
+  known: 0.992
+  low_pages: []
+  doubtful_pages: [41]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

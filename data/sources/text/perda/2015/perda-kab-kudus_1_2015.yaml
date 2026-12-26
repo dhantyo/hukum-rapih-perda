@@ -1,0 +1,22 @@
+id: perda-kab-kudus_1_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-kudus_1_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/10565/Perda%201%20ttg.Pembentukan,%20Penghapusan,%20Penggabungan,%20Perubahan%20Status%20Desa%20mjd%20Kel..pdf
+sha256: e727f745f3c538efd7ef30047745befb9051ae295ab875441717002bfb5df840
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 24
+quality:
+  words: 3495
+  known: 0.967
+  low_pages: [20, 21, 22, 23, 24]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 20: under 70% of its words known', 'page 21: under 70% of its words known', 'page 22:
+    under 70% of its words known', 'page 23: under 70% of its words known', 'page 24: under 70% of its
+    words known']

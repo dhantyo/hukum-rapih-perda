@@ -1,0 +1,26 @@
+id: perda-kota-metro_12_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kota-metro_12_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382185/Perda%20No.%2012%20Tahun%202000%20ttg%20Retribusi%20Tempat%20Parkir%20Khusus.pdf
+sha256: 75ece4fd3ada3f41fd3fe6b6a5f6261cf5a97486a6755e251998da918311e702
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 26
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2774
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

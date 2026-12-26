@@ -1,0 +1,26 @@
+id: perda-kota-binjai_1_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-binjai_1_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/251613/Perda%20Binjai%20No%201%20Thn%202014.pdf
+sha256: 5e02e98d3efd97316cab5447ea96a1b604fee9c0634d106815429fa4d8f513b4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1201
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
