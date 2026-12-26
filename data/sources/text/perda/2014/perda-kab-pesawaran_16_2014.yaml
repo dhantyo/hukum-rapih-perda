@@ -1,0 +1,20 @@
+id: perda-kab-pesawaran_16_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-pesawaran_16_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/106462/PERDA_16_2014.pdf
+sha256: f6db1ea3ccf467b397a2253632b02730f434c3b6f838f0a8520933fd74504eaf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 1936
+  known: 0.975
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

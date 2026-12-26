@@ -1,0 +1,27 @@
+id: perda-kab-rote-ndao_4_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-rote-ndao_4_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/257970/Perda%20Rote%20Ndao%20No.%204%20Tahun%202012.pdf
+sha256: fbf295f9105b7324c9b21c4ed36c191e4a3c632e92dce6e31b2d4c2e72fbd223
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 27
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4747
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-melawi_12_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-melawi_12_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/277898/PERDA%20NO%2012%20TAHUN%202017%20TTG%20RETRIBUSI%20PEMAKAIAN%20KEKAYAAN%20DAERAH%20ocr.pdf
+sha256: 0c1216db6566da033dda838ed1eddaf9d30a7135c1d552b070ad0e2034f7743d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 694
+  known: 0.948
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
