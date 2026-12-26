@@ -1,0 +1,26 @@
+id: perda-kab-kepulauan-anambas_6_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-kepulauan-anambas_6_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/249305/Perda%20Kepulauan%20Anambas%20Nomor%206%20Tahun%202018.pdf
+sha256: f58020901aef7c3418bcd4dfc7d6d6f84924dc57513ce80fd30c74c01b809095
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1224
+  known: 0.968
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

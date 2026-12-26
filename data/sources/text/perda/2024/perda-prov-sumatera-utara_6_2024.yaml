@@ -1,0 +1,26 @@
+id: perda-prov-sumatera-utara_6_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-prov-sumatera-utara_6_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/378057/1740452170214_PERDA_NOMOR_6_TAHUN_2024%20(1).pdf
+sha256: d4e6cab45ef9a712321834149a479f9fcb77d49d901ae19c6c802c0bf20cb342
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 214
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 5, 214]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 67008
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

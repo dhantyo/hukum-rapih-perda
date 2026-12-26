@@ -1,0 +1,20 @@
+id: perda-prov-maluku_14_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-prov-maluku_14_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/20510/14%20PERDA%20TENAGA%20KERJA.pdf
+sha256: 8be4595598eaae95ae26de3fc6ed1e7a3ed018eb233108a20fb617a0b93738f3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 28
+quality:
+  words: 5967
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

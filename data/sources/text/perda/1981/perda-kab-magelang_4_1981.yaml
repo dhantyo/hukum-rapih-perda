@@ -1,0 +1,26 @@
+id: perda-kab-magelang_4_1981
+jenis: perda
+tahun: '1981'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1981/perda-kab-magelang_4_1981.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/415814/Perda%204%20Th%201981.pdf
+sha256: 1c09e2cb69e1e6ea1f7bd86e7ff8d55b33da90840cd7ea29e53c433e880368e6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2710
+  known: 0.854
+  low_pages: [17]
+  doubtful_pages: [1, 2, 3, 5, 6, 7, 8, 9, 10, 11, 12, 14, 16, 17, 18, 19, 20]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [85% of the words are known, 'page 17: under 70% of its words known']
