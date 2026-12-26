@@ -1,0 +1,26 @@
+id: perda-kab-musi-banyuasin_32_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-musi-banyuasin_32_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/11110/Perda-No.32-Thn-2008-ttg-Pedoman-Penetapan-Remunerasi-RSUD-Sekayu-yang-Menerapkan-Pola-Pengelolaan-Keuangan-Badan-Layanan-Umum-Daerah-Kabupaten-Musi-Banyuasin.pdf
+sha256: 03fc8bfa50c573d06387c71e62191254f7927c25969268e14334dd2ee69bda23
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1381
+  known: 0.962
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
