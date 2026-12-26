@@ -1,0 +1,20 @@
+id: perda-kota-cimahi_7_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kota-cimahi_7_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/197609/044_Nomor%207%20Tahun%202004_Peraturan%20Daerah%20Kota%20Cimahi%20tentang%20.pdf
+sha256: 36c04cb424334902320f31cea81a2fc5f8fd23ed9c9aefd2ec38ce64d7bb7b61
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 22
+quality:
+  words: 2724
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

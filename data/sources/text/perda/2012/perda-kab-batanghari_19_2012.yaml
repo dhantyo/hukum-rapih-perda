@@ -1,0 +1,26 @@
+id: perda-kab-batanghari_19_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-batanghari_19_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/264524/1003.%20PERDA%20NOMOR%2019%20TAHUN%202012.pdf
+sha256: 6156d2e1ad3a9d938d735216640459506565a2ecacce6fb2649bfa10cdd331aa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1663
+  known: 0.978
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: [12]
+  languages: {}
+verdict: ok
+problems: []

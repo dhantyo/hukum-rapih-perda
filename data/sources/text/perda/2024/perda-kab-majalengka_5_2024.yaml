@@ -1,0 +1,26 @@
+id: perda-kab-majalengka_5_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-majalengka_5_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/391870/Perda%202024_5%20Perubahan%20APBD%20TA%202024.pdf
+sha256: 5902292f06737b501ba5eef0bcb86b95b8e61f27173246e6f5aefc57344d7c80
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3413
+  known: 0.989
+  low_pages: []
+  doubtful_pages: [14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
