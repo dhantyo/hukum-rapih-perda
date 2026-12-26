@@ -1,0 +1,20 @@
+id: perda-kota-tasikmalaya_5_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-tasikmalaya_5_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/52550/URUSAN%20PEMERINTAHAN%20YANG%20MENJADI%20KEWENANGAN%20PEMERINTAHAN%20KOTA%20TASIKMALAYA%20.pdf
+sha256: f754346dd37b0395e359b787d96f4e141bf23ca087bd9a4c05a2f495746d5e73
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 27
+quality:
+  words: 4885
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,27 @@
+id: perda-kab-bengkalis_6_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-bengkalis_6_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/229479/PERDA_NO_6_TAHUN_2021.pdf
+sha256: e310e08e66eb7e556b2bdeacfd313f7b1c0467668d3c50f5d67315de90c3a2e5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 36
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 7204
+  known: 0.973
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
