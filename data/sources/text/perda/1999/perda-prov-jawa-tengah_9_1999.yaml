@@ -1,0 +1,29 @@
+id: perda-prov-jawa-tengah_9_1999
+jenis: perda
+tahun: '1999'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1999/perda-prov-jawa-tengah_9_1999.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/223453/perda_9_th_1999.pdf
+sha256: cfa5b539e6d0225651695feb0fb6a5558dc19345b931ad5c1b5a4b5b468a9fe4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 67
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 7823
+  known: 0.947
+  low_pages: [57, 58, 61]
+  doubtful_pages: [42, 49, 56, 57, 58, 59, 60, 61, 62, 63]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 57: under 70% of its words known', 'page 58: under 70% of its words known', 'page 61:
+    under 70% of its words known']

@@ -1,0 +1,26 @@
+id: perda-kab-kendal_13_2013_2
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-kendal_13_2013_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/287473/1_PLANTUNGAN.pdf
+sha256: bd7978591e500c2210f786960f01e6cec17ed41ea8301ab0e85da59ba3d96565
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 1
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 147
+  known: 0.878
+  low_pages: []
+  doubtful_pages: [1]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known]

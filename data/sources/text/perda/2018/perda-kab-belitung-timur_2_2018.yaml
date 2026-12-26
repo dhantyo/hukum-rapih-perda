@@ -1,0 +1,26 @@
+id: perda-kab-belitung-timur_2_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-belitung-timur_2_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/236862/PERDA%20Kab.%20Belitung%20Timur%20No.2%20Tahun%202018.pdf
+sha256: 46958787b60fb487c23c0b14fcebbdd87f2ef65837d2b4d22b46c924c099e343
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 2
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 395
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

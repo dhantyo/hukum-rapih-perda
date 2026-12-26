@@ -1,0 +1,27 @@
+id: perda-kab-buton_1_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-buton_1_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/278043/PERDA%20SCAN%20NOMOR%201%20TAHUN%202022%20TENTANG%20PENYELENGGARAAN%20BANTUAN%20HUKUM%20BAGI%20MASYARAKAT%20MISKIN.pdf
+sha256: 3546d2eef94700325c888b83b6e0be8915ca67527e822e274be2f60b4ce4285e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 40
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5740
+  known: 0.994
+  low_pages: []
+  doubtful_pages: [24]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

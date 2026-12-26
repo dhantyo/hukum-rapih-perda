@@ -1,0 +1,20 @@
+id: perda-kota-madiun_2_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-madiun_2_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/85230/Perda%20No%202%20tentang%20pedoman%20penyelenggaraan%20badan%20layanan%20umum%20daerah.pdf
+sha256: affcc6ca4c640011ca6f9328f00070c9d8bde404ae911ee781a29d29694ebc8a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 78
+quality:
+  words: 12200
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

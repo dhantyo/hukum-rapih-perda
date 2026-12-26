@@ -1,0 +1,26 @@
+id: perda-kota-sawahlunto_7_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-sawahlunto_7_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/295294/Perda_No_7_Tahun_2021_Tentang_Anggaran_Pendapatan_dan_Belanja_Daerah_Tahun_Anggaran_2022.pdf
+sha256: e1785c150a0f7aeb7e56561b587e629a4a4cd0e00a378af89915941c6b19422c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2750
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

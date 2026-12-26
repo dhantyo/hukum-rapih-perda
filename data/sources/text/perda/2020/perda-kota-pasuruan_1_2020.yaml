@@ -1,0 +1,26 @@
+id: perda-kota-pasuruan_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-pasuruan_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/225161/Perda.1-2020.Pertanggungjwb.%20Pelaks.%20APBD%202019.pdf
+sha256: 0ea64f6bc729b43253c17e7c26513906b1e61211fb316f01231a933cfde887ea
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2170
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

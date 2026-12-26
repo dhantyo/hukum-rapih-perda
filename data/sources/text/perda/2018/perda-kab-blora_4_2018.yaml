@@ -1,0 +1,20 @@
+id: perda-kab-blora_4_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-blora_4_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/82827/PERDA%204%202018%20-%20PENDIDIKAN.pdf
+sha256: 4315c0e3fd4093694e9212a331d1a7da327e40b29a4198f5e0e9f7f34a5e56c0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 49
+quality:
+  words: 8515
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

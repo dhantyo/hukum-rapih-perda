@@ -1,0 +1,20 @@
+id: perda-kab-bekasi_14_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-bekasi_14_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/344463/Perda%20Nomor%2014%20Tahun%202001%20ttg%20RENCANA%20TATA%20RUANG%20KAWASAN%20IBUKOTA%20KABUPATEN%20BEKASI%20DAN%20DAERAH%20SEKITARNYA%20(KORIDOR%20TIMUR%20-%20BARAT).pdf
+sha256: bf81b9921f0a6947d2feb601ecad5d8774606eeeb3c399d477e8c79f2026d5b8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 36
+quality:
+  words: 7893
+  known: 0.974
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

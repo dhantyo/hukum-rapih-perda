@@ -1,0 +1,26 @@
+id: perda-prov-jambi_1_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-prov-jambi_1_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/25677/Perda-Prov.-Jambi-No.1-Th-2000-ttg-Perubahan-APBD-TA-1999-2000.pdf
+sha256: 64687df1538130f792bd387a787f7bc27e77d6c2ef816bac0e6850c3a46f8283
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 963
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

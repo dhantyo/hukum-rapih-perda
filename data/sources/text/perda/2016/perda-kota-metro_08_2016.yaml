@@ -1,0 +1,26 @@
+id: perda-kota-metro_08_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-metro_08_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/105190/PERDA%20METRO%2008.2016%20PENGELOLAAN%20DAN%20PENYELENGGARAAN%20JALAN%20DAERAH.pdf
+sha256: 3f158cf79669b7bc3df8121735845371c1c42b3dcc45c73a99269a01976efbe1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 24
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5969
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

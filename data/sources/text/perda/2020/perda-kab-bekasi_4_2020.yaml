@@ -1,0 +1,26 @@
+id: perda-kab-bekasi_4_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-bekasi_4_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/341038/Nomor%204%20Tahun%202020%20-%20Perubahan%20APBD%20TA%202020.pdf
+sha256: 857cf45f943547ef452f70be20c25860a85c20f694aaa8dc254415d91242f28d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3104
+  known: 0.909
+  low_pages: [15, 16]
+  doubtful_pages: [14, 15, 16]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 15: under 70% of its words known', 'page 16: under 70% of its words known']

@@ -1,0 +1,26 @@
+id: perda-kab-luwu_4_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-luwu_4_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/38811/NOMOR-4-TAHUN-2015-PHD.pdf
+sha256: b78b3d0c6772d7986f0f4003d176f3724961f54cc590a8675db8671daaed143e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 48
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 41]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6657
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
