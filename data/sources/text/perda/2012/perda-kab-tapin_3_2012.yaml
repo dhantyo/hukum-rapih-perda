@@ -1,0 +1,26 @@
+id: perda-kab-tapin_3_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-tapin_3_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/1498/PERDA%2003%20THN%202012%20(3)%20-%20rezise.pdf
+sha256: ef24bd3a7b22c29bcb3a1266e94991d9b9c73e39e8de00c6f2427c16b9e72479
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1941
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
