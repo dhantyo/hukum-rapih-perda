@@ -1,0 +1,26 @@
+id: perda-prov-papua-barat_6_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-prov-papua-barat_6_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/334546/PERDA%20PAPUA%20BARAT%20No%206%20Tahun%202023%20Tentang%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TAHUN%20ANGGARAN%202023.pdf
+sha256: c7e3f173095a7815bc3007e839a2bfb5f70b71d693fa8cee1f2d8eb2a2d70735
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3265
+  known: 0.992
+  low_pages: []
+  doubtful_pages: [16]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

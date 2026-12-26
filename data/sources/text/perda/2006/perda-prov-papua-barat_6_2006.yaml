@@ -1,0 +1,27 @@
+id: perda-prov-papua-barat_6_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-prov-papua-barat_6_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/262482/Perda%20PB%20Nomor%206%20Tahun%202006%20tentang%20SOTK%20Lembaga%20Teknis%20Daerah%20IJB.pdf
+sha256: 97bab02c47a2f6a0e92b0dea335f0c885f6cfc65494f4a80dcd2ab311a471678
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 38
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5529
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [33, 36]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 33: a picture and no text', 'page 36: a picture and no text']

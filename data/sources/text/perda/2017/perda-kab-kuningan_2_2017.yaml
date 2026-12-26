@@ -1,0 +1,26 @@
+id: perda-kab-kuningan_2_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-kuningan_2_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/237716/Perda-kab-kuningan-2-2017-retribusi-telekomuniksai.pdf
+sha256: f0878c6e8376242976d2e23ba59f9bbc7822355b79e982ca134583d700b8b6c5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1127
+  known: 0.965
+  low_pages: []
+  doubtful_pages: [7, 8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
