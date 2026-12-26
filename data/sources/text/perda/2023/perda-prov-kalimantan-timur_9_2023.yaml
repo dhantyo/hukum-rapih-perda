@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-timur_9_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-prov-kalimantan-timur_9_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/348060/Perda%20Kaltim%2009-2023%20ttg%20Penyelenggaraan%20Pendidikan%20Pancasila%20Dan%20Wawasan%20Kebangsaan.pdf
+sha256: 45511a519dab791d5bdf395b2a04beba04d6328c0b4a9642209e79f6077291c8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1841
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
