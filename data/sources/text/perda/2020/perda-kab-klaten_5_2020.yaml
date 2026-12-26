@@ -1,0 +1,26 @@
+id: perda-kab-klaten_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-klaten_5_2020.docx
+bpk_url: https://peraturan.bpk.go.id/Download/158575/Perda-Nomor-5-Tahun-2020-Tentang-Peruahan-Atas-Peraturan-Daerah-Kabupaten-Klaten-Nomor-16-Tahun-2017-Tentang-Pembentukan-Produk-Hukum-Daerah.docx
+sha256: 505502ae404fbeba6e9d35d278438e02080ebd17f074b919ec13be7d8d208b70
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2640
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
