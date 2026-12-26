@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-timur_8_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-kalimantan-timur_8_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/178665/Perda%20Provinsi%208-2018.pdf
+sha256: 82c35ea8a32b44ed89f39145d29f8907b264e614bfb6021ed9192497bc8b8315
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1668
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
