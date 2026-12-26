@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-timur_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-prov-kalimantan-timur_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/169619/PERDA.1.2021.pdf
+sha256: 438024d1be18dc6cbe30a87c0561381473fa3dafc1a4989c41b579399d5b1c83
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2378
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

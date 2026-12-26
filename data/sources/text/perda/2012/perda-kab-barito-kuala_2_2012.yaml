@@ -1,0 +1,20 @@
+id: perda-kab-barito-kuala_2_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-barito-kuala_2_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/13201/Peraturan%20Daerah%20Nomor%202%20Tahun%202012.pdf
+sha256: 237f8df601c9da749dba3ff32286f4b66f12a9a7c1464f59ca1af1f161334ede
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 94
+quality:
+  words: 14091
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

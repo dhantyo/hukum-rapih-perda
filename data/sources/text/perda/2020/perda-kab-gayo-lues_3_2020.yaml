@@ -1,0 +1,26 @@
+id: perda-kab-gayo-lues_3_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-gayo-lues_3_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/281045/Qanun%20No%203%20Tahun%202020.pdf
+sha256: 146163c953914afd3509157e88c5314999728dc55fab704f1829ade4dfa7765e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4041
+  known: 0.987
+  low_pages: []
+  doubtful_pages: [17]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

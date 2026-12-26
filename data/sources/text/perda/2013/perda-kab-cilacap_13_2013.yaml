@@ -1,0 +1,20 @@
+id: perda-kab-cilacap_13_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-cilacap_13_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/405200/Perda%20Cilacap%20Tahun%202013%20Nomor%2013_ocr.pdf
+sha256: 2526e5c7379d3a54db890d439875ca9ebd49455789ea819b77650d74ab4af676
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 46
+quality:
+  words: 10522
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-tulungagung_10_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-tulungagung_10_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/350218/PERDA%20NOMOR%2010%20TAHUN%202023%20TENTANG%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20KABUPATEN%20TULUNGAGUNGUNG%20TAHUN%202024.pdf
+sha256: 2070a8faab22f8708c22fae72dccf9ba4c87304878ba676d443efcb24e9a6178
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2573
+  known: 0.986
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

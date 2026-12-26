@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-tenggara_9_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-prov-sulawesi-tenggara_9_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/3136/Perda%20Provinsi%20Sultra%20No.09%20Tahun%202012.pdf
+sha256: 1f6838dea07e1ed4cd491bb54a82bd38dd01c677654db2191f8770fa64df319b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2559
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

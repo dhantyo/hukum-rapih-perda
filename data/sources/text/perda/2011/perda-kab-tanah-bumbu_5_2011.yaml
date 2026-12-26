@@ -1,0 +1,20 @@
+id: perda-kab-tanah-bumbu_5_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-tanah-bumbu_5_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/14091/PERDA%20NO%205%20TAHUN%202011.pdf
+sha256: 93b4fc047673b0c7bcf183710213dc3cdd556427a874eced7e6fe91ff178ec69
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+quality:
+  words: 3401
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [14]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 14: a picture and no text']

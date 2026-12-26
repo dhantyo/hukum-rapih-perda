@@ -1,0 +1,26 @@
+id: perda-kota-palembang_4_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kota-palembang_4_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/226463/PERDA-4-2006.pdf
+sha256: d02c61c9ad3bb1dc0204351514f5c8552c7988142c04be6505825fce2c0ee2b5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1534
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

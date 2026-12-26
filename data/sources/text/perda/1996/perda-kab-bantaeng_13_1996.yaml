@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_13_1996
+jenis: perda
+tahun: '1996'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1996/perda-kab-bantaeng_13_1996.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/390425/PERDA%20NO%2013%20TAHUN%201996.pdf
+sha256: 8d645a09085e47088937d67d9cb769c91214219e9adc7cf12604a5236f4760aa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 842
+  known: 0.785
+  low_pages: [3]
+  doubtful_pages: [1, 2, 3, 4, 5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [78% of the words are known, 'page 3: under 70% of its words known']
