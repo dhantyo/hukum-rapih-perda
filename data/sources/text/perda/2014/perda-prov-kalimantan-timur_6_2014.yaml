@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-timur_6_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-prov-kalimantan-timur_6_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/239365/PERDA.06.2014.pdf
+sha256: d6826f7ec4b9ae71d7866158de749c6038c561928ff70fdce9b2855fea00e41f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 751
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

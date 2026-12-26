@@ -1,0 +1,20 @@
+id: perda-kab-nganjuk_1_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-nganjuk_1_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/76529/PERDA%201-2017%20TTG%20PENYELENGGARAAN%20PENDIDIKAN.pdf
+sha256: ef45907d5615d46bc46d49d27e8eb53d16908711e99fc649fa2c2f43ea7dba10
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 64
+quality:
+  words: 13522
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
