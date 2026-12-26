@@ -1,0 +1,26 @@
+id: perda-kota-depok_6_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-depok_6_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/242787/perda%20nomor%206%20thn%202015%20ttg%20perubahan%20apbd.pdf
+sha256: b76f8bdb61bcdb6171b59dc4df71b164c531ff232186ca31cdb64a1ab37516d1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3528
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
