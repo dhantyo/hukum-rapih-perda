@@ -1,0 +1,26 @@
+id: perda-kab-kapuas-hulu_6_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-kapuas-hulu_6_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/363582/2021perda006.pdf
+sha256: d92bd08fbac9d076cc3710073314c8672a2744807e0cfccde4cb47f8027b3d3b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1338
+  known: 0.981
+  low_pages: []
+  doubtful_pages: [7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

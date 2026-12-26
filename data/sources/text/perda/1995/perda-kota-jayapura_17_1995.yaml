@@ -1,0 +1,20 @@
+id: perda-kota-jayapura_17_1995
+jenis: perda
+tahun: '1995'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1995/perda-kota-jayapura_17_1995.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/80860/PERDA%2017%20TAHUN%201995.pdf
+sha256: 8b5eee5027e9edde4f6c277acc65b9889859bf2e8ebaa9af6075502bebf9cbe8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+quality:
+  words: 1744
+  known: 0.971
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
