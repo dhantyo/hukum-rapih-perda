@@ -1,0 +1,27 @@
+id: perda-prov-jawa-tengah_5_1992
+jenis: perda
+tahun: '1992'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1992/perda-prov-jawa-tengah_5_1992.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/360865/Perda%20Prov%20Jateng%20Tahun%201992%20No%205_ocr.pdf
+sha256: 90426c5bd5114a9cd5878c6d4701d75077a17d336546ad1fd00236d115c24060
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 51
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4889
+  known: 0.956
+  low_pages: []
+  doubtful_pages: [13, 24, 32, 35, 47, 48]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

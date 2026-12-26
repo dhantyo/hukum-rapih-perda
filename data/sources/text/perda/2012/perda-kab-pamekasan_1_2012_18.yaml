@@ -1,0 +1,26 @@
+id: perda-kab-pamekasan_1_2012_18
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-pamekasan_1_2012_18.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/49902/PERDA%20NOMOR%201%20TAHUN%202012-LAMPIRAN%20III.15.Pemerintahan%20Umum.pdf
+sha256: b2d6846a14cef16af066821ceac21c5b81bd8b3ba05d5446f6bf258a91708af9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1982
+  known: 0.974
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [7]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 7: a picture and no text']

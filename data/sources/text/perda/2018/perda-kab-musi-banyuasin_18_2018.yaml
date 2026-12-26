@@ -1,0 +1,26 @@
+id: perda-kab-musi-banyuasin_18_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-musi-banyuasin_18_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/96152/NOMOR%2018-PERUBAHAN%20ATAS%20PERATURAN%20DAERAH%20NOMOR%207%20TAHUN%202010%20TENTANG%20PAJAK%20RESTORAN.pdf
+sha256: b6cf72b5b0c4deed5e7484a6616abea4ba9e2301924ec7bcba7846e12f8ae2da
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1348
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

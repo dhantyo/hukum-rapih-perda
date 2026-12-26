@@ -1,0 +1,26 @@
+id: perda-kab-sarolangun_3_2003
+jenis: perda
+tahun: '2003'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2003/perda-kab-sarolangun_3_2003.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/250398/292.%20perda-no-03-tahun-2003.pdf
+sha256: b8faf62e118d02120fef012c459a12f18d813256d1de42b90343c67836ba5fc9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 878
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

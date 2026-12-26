@@ -1,0 +1,27 @@
+id: perda-kab-kendal_13_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kab-kendal_13_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/289304/PERDA%20NO.%2013%20TAHUN%202006.pdf
+sha256: 8ea3c04de5f2ddd60f432ba6109b48467ce632e1f23b67d34e982e3fbde420ad
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 39
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6175
+  known: 0.947
+  low_pages: []
+  doubtful_pages: [11, 14, 22, 26]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

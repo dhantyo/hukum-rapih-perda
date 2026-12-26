@@ -1,0 +1,20 @@
+id: perda-kab-kapuas_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-kapuas_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/354863/Perda%20Nomor%201%20Tahun%202024.pdf
+sha256: 73b5bdc966955b739aceeff29d68b7b9665a89faeb61931fba64adf6dbd59de2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 121
+quality:
+  words: 25638
+  known: 0.956
+  low_pages: [67, 77]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 67: under 70% of its words known', 'page 77: under 70% of its words known']

@@ -1,0 +1,20 @@
+id: perda-kota-banjar_13_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kota-banjar_13_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/368441/perda%2013%202006.pdf
+sha256: ad3eefa3aecdc1c9c3c82b37756ac8a7d6960fecfcf736be425e6cb9bb87e99d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+quality:
+  words: 1099
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

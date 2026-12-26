@@ -1,0 +1,21 @@
+id: perda-kab-hulu-sungai-selatan_9_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-hulu-sungai-selatan_9_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/366306/2023pd6306009.pdf
+sha256: 917e81cc7e85389d97854d62b97b928ca3cc14508344a6a3dc18570ff34b79ce
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 334
+quality:
+  words: 47432
+  known: 0.932
+  low_pages: [130, 207, 208, 292]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 130: under 70% of its words known', 'page 207: under 70% of its words known', 'page 208:
+    under 70% of its words known', 'page 292: under 70% of its words known']

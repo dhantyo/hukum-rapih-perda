@@ -1,0 +1,20 @@
+id: perda-kota-pasuruan_1_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-pasuruan_1_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/11879/PERDA%20KOTA%20PASURUAN%20NOMOR%201%20TAHUN%202012%20TENTANG%20RTRW%20TAHUN%202011-2031.pdf
+sha256: 8106f51c260cc8f643aef44545bf5edf1ef1b93d3e7cbdb83ebaae8eaa03d954
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 126
+quality:
+  words: 22970
+  known: 0.944
+  low_pages: [19, 20]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 19: under 70% of its words known', 'page 20: under 70% of its words known']
