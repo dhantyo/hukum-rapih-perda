@@ -1,0 +1,26 @@
+id: perda-kab-majalengka_7_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-majalengka_7_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/112212/No%207%20Thn%202017%20ttg%20Perubahan%20Ketiga%20Atas%20Perda%20No%205%20Thn%201977%20ttg%20PD%20Apotek%20Silih%20Asih.pdf
+sha256: 358ffb9392b07f69addee3eff8fa76bb25b33367631523d174764b25ef0b0d5e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2426
+  known: 0.957
+  low_pages: []
+  doubtful_pages: [3, 11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
