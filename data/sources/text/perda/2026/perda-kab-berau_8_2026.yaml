@@ -1,0 +1,26 @@
+id: perda-kab-berau_8_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-berau_8_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/416105/Peraturan%20Bupati%20Berau%20Nomor%208%20Tahun%202026%20tentang%20Teknis%20Pemberian%20Tunjangan%20Hari%20Raya%20dan%20Gaji%20ketiga%20Belas%20yang%20BErsumber%20dari%20Anggaran.pdf
+sha256: 37340567ec8308d63c35eacf3bb5a7f0ca31b33296603d11aa64efb4f62360e3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1569
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

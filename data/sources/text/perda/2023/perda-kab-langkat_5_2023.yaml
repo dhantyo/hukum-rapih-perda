@@ -1,0 +1,26 @@
+id: perda-kab-langkat_5_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-langkat_5_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/361036/perda-no-5-tahun-2023-oke.pdf
+sha256: eca1e7ab2eda5e24c2181c7e8efdc9927dcc51351506bdd4379d012dab3c13f8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3383
+  known: 0.991
+  low_pages: []
+  doubtful_pages: [14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

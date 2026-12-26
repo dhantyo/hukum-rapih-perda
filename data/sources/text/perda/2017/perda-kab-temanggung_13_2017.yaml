@@ -1,0 +1,27 @@
+id: perda-kab-temanggung_13_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-temanggung_13_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/236674/PERDA%20kab.%20No%2013%20Tahun%202017%20tentang%20PENGELOLAAN%20AIR%20LIMBAH%20DOMESTIK.pdf
+sha256: e2a76cb54813f83d7aee9b3ce792b806021244b1bc88c5a3c15d477ef762df11
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 29
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5815
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

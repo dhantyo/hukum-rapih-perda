@@ -1,0 +1,26 @@
+id: perda-kab-sekadau_5_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-sekadau_5_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/244781/Perda-No.-5-Tahun-2014%20ocr.pdf
+sha256: 82c71a14f38919888238cd5a55f8be962ee806f9ff7c5c643747c5cae98c9b02
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2330
+  known: 0.965
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-ngawi_3_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-ngawi_3_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/416834/Perda%20Ngawi%20No.%203%20Thn%202026%20Ttg%20Perubahan%20Perda%20No.%208%20Thn%202021%20Ttg%20Perangkat%20Daerah%20Kabupaten%20Ngawi_OCR.pdf
+sha256: 6c8596b35789624125ae3976d258a1c3d52072b648f54aafa1dd675bd26f3e20
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 826
+  known: 0.959
+  low_pages: []
+  doubtful_pages: [4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

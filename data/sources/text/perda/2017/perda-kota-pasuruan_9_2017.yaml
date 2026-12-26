@@ -1,0 +1,20 @@
+id: perda-kota-pasuruan_9_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-pasuruan_9_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/84463/Perda.9-2017.Penyelenggaraan%20Kearsipan.pdf
+sha256: b02196493aa79a5ad7fde556cdbc0e1f387f2b4898387e192391479958dd38dd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 59
+quality:
+  words: 9030
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

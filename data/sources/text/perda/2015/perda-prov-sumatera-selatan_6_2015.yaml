@@ -1,0 +1,22 @@
+id: perda-prov-sumatera-selatan_6_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-prov-sumatera-selatan_6_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/225895/PERDA%20NO.6%20TAHUN%202015.pdf
+sha256: 2e50347164728e4e0bebf3b23d243273e0ba8ac68643f88d32daa4e3e84f4d73
+bpk_sha256: 9ec7885d7abfea32e71e62fc539346494ded0581c0ff5b5f2f42f2c649ecc3e1
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 1256
+  known: 0.914
+  low_pages: [9, 10]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 9: under 70% of its words known', 'page 10: under 70% of its words known']
