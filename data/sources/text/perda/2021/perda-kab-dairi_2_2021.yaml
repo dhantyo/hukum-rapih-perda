@@ -1,0 +1,29 @@
+id: perda-kab-dairi_2_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-dairi_2_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/256316/PERDA%20NOMOR%202%20TAHUN%202021%20RENCANA%20INDUK%20PEMBANGUNAN%20KEPARIWISATAAN%20KABUPATEN%20DAIRI_OCR.pdf
+sha256: 990f13fb22c4e2d92ab8c37d162517b23dbd454e40c990ce76c3eab79c707922
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 79
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76,
+    77, 78, 79]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 12995
+  known: 0.962
+  low_pages: []
+  doubtful_pages: [19, 20, 23, 37, 38, 42, 44, 47]
+  blank_pages: [48, 49]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 48: a picture and no text', 'page 49: a picture and no text']

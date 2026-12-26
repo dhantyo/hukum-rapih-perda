@@ -1,0 +1,20 @@
+id: perda-prov-daerah-istimewa-yogyakarta_4_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-prov-daerah-istimewa-yogyakarta_4_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/409661/Perda%20DIY%20Nomor%204%20Tahun%202026.pdf
+sha256: c3aebb1a79879fb93d24ea08455a80998711f5721bce0a6a3f1ff021f16e004e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 32
+quality:
+  words: 5224
+  known: 0.897
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [90% of the words are known]

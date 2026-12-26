@@ -1,0 +1,26 @@
+id: perda-prov-jawa-tengah_1_1985
+jenis: perda
+tahun: '1985'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1985/perda-prov-jawa-tengah_1_1985.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/387102/perda_1_th_1985.pdf
+sha256: 658eaf37d1a09d4784cf6a034b124e368f7036345e0992b1b94ac744698df370
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1931
+  known: 0.976
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

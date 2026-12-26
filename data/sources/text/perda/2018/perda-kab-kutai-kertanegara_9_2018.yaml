@@ -1,0 +1,26 @@
+id: perda-kab-kutai-kertanegara_9_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-kutai-kertanegara_9_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/247913/PERDA%20NO.%2009%20TAHUN%202018%20TENTANG%20PERUBAHAN%20ATAS%20PERATURAN%20DAERAH%20NOMOR%202%20TAHUN%202011%20TENTANG%20PAJAK%20DAERAH.pdf
+sha256: 1e5cd6cbdf2e1a3c88a8186fc6ffa18ea95e34815e6b3c85954bc68ad0f8c8a5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 437
+  known: 0.947
+  low_pages: []
+  doubtful_pages: [3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-pati_8_1998
+jenis: perda
+tahun: '1998'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1998/perda-kab-pati_8_1998.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/277708/PERDA%20NO%208%20TH%201998%20PENCABUTAN%20PERATURAN%20DAERAH%20YANG%20MENGATUR%20PAJAK_DAERAH_DAN_RETRIBUSI_DAERAH_KABUPATEN_DAERAH_TINGKAT_II_PATI_YANG_PENGUTANNYA_HARUS_DIHENTIKAN_TERHITUNG_SEJAK_TANGGAL_23_MEI_1998.pdf
+sha256: 43345aeca8979f90cc2e08622a7cd849d988b7e526e38c396ea30b3a1387a5c8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 836
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

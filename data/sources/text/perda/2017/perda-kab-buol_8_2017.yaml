@@ -1,0 +1,26 @@
+id: perda-kab-buol_8_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-buol_8_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/109217/PERDA%20NO%208%20TAHUN%202017%20TENTANG%20PENERTIBAN%20TERNAK_Compressed.pdf
+sha256: 254174ebda51c6ba91be53f8753c5f55edeebf50d0dcef8c9ba10e1b9dba8517
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1796
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

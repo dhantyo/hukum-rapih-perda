@@ -1,0 +1,26 @@
+id: perda-kab-ngada_2_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-ngada_2_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/264318/PERDA%20NGADA%20NO%202%20TAHUN%202018.pdf
+sha256: 8faaea4770c2fc8a616099a78a6a123739dacce525e25126cac3d83f73e6b89a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1532
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

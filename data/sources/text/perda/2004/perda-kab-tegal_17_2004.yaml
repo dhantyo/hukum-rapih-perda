@@ -1,0 +1,27 @@
+id: perda-kab-tegal_17_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kab-tegal_17_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/374403/Peraturan%20Daerah%20Kab%20Tegal%20Nomor%2017%20Tahun%202004.pdf
+sha256: d32453f31dbcf663008661705752fab0788b2bd64f73af8cab697040cd215495
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 27
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3429
+  known: 0.917
+  low_pages: []
+  doubtful_pages: [6, 9, 14, 20, 21, 22, 23, 25, 27]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-banyumas_2_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-banyumas_2_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/212638/jdih_2507191159595d39374fcc368.pdf
+sha256: 1342c2d80f11fe32b10cd76af6f668965b44d9c177830e4c24cb94dad0ac2412
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 26
+quality:
+  words: 5337
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

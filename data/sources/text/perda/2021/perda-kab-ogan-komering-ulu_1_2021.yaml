@@ -1,0 +1,26 @@
+id: perda-kab-ogan-komering-ulu_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-ogan-komering-ulu_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/167823/PERDA%20NO.%201%20TAHUN%202021%20TENTANG%20PERUBAHAN%20BENTUK%20BADAN%20HUKUM%20PT.%20BPR%20BTA.pdf
+sha256: 23b302a35fc259ccd6bb7bfb34b0b95e15bab31f4e428c9cdcaf0858b29f3a79
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2755
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

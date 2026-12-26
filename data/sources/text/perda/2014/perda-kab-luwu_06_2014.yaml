@@ -1,0 +1,20 @@
+id: perda-kab-luwu_06_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-luwu_06_2014.doc
+bpk_url: https://peraturan.bpk.go.id/Download/109736/LD%20NOMOR%206%20TAHUN%202014.doc
+sha256: d76098fab1b5bcc49ee84ebc4014f2c7df7f4bc341fc5935f6eb3cb57e627a01
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 64
+quality:
+  words: 7368
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [58]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 58: a picture and no text']

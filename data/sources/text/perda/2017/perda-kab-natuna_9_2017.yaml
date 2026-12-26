@@ -1,0 +1,26 @@
+id: perda-kab-natuna_9_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-natuna_9_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/98002/PERATURAN%20DAERAH%20KABUPATEN%20NATUNA%20NOMOR%209%20TAHUN%202017%20TENTANG%20PENCABUTAN%20PERATURAN%20DAERAH%20KABUPATEN%20NATUNA%20NOMOR%204%20TAHUN%202AI4%20TENTANG%20PENGELOLAAN%20PERTAMBANGAN%20MINERAL%20DAN%20BATUBARA.pdf
+sha256: 523956ccfbb6189f949ce4e437e1aa83759d3f02cbc094164dc2ff5c412ccfb4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 442
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

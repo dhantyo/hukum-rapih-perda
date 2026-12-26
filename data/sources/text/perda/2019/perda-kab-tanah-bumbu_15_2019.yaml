@@ -1,0 +1,26 @@
+id: perda-kab-tanah-bumbu_15_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-tanah-bumbu_15_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/182049/Perda%20No%2015%20tahun%202019.pdf
+sha256: 826d156684e842e56fb8840bf3b9d042a8964744bda78f6c72e5075e543d3878
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1389
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

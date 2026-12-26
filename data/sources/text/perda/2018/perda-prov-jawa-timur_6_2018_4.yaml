@@ -1,0 +1,20 @@
+id: perda-prov-jawa-timur_6_2018_4
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-jawa-timur_6_2018_4.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/95423/LAMPIRAN%20III.pdf
+sha256: 1a7903a0b503fd60ac5238ee011a5239265cf2d5f70ddb13127f14f7fd0fb110
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+quality:
+  words: 1375
+  known: 0.874
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [87% of the words are known]

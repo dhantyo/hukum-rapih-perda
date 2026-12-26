@@ -1,0 +1,27 @@
+id: perda-kab-kapuas_4_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kab-kapuas_4_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/233091/PERATURAN%20DAERAH%20%20NO.4%202005%20TENTANG%20KEPENDUDUKAN%20DAN%20CATATAN%20SIPIL.pdf
+sha256: bb59df98f69ff4848bb309fae63866aa7680f5c522661df9d372d66af203f415
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 46
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 9455
+  known: 0.952
+  low_pages: []
+  doubtful_pages: [32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 43, 44, 45]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
