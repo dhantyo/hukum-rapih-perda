@@ -1,0 +1,22 @@
+id: perda-kab-buton_7_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-buton_7_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/1837/Perda%20Buton%20No.07%20Tahun%202011.pdf
+sha256: 46fbebddd1df5cff3d59b020ad2901cda7fdbbaaa9a2e147fca9c8a5b81c784d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 27
+quality:
+  words: 5181
+  known: 0.9
+  low_pages: [21, 22, 23, 24, 26]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 21: under 70% of its words known', 'page 22: under 70% of its words known', 'page 23:
+    under 70% of its words known', 'page 24: under 70% of its words known', 'page 26: under 70% of its
+    words known']
