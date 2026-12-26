@@ -1,0 +1,26 @@
+id: perda-kab-berau_1_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-berau_1_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/66377/SALINAN%20PERDA%20NOMOR%201%20TAHUN%202016%20TENTANG%20PENGENDALIAN%20TERNAK%20SAPI%20%26%20KERBAU%20BETINA%20PRODUKTIF.pdf
+sha256: 8bcd1223b964cee2f11893a567a263490718be16011a17a7fc51f5894b68f174
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2555
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-musi-rawas-utara_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-musi-rawas-utara_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/113122/Perda%20Nomor%201%20Tahun%202019.pdf
+sha256: b74b00b1fa91b68cafa7817d0d6c24d3b11b7833092d16e147f5db9f310d8e2e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1097
+  known: 0.949
+  low_pages: []
+  doubtful_pages: [7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

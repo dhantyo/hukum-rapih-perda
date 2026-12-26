@@ -1,0 +1,20 @@
+id: perda-kab-ciamis_5_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-ciamis_5_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/328651/Perda%20No.%205%20Tahun%202012%20%20ttg%20Retribusi%20Alat%20Pemadam%20Kebakaran.pdf
+sha256: 0fc1da3e070bb353bb99d153151dbf91e491971bce474807b4a6bb6597f250e5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 3365
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

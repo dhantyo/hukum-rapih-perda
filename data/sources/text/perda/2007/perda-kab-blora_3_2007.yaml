@@ -1,0 +1,26 @@
+id: perda-kab-blora_3_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-blora_3_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/345973/3.2005.pdf
+sha256: 9d0fc0c49528191c11b06f71737be545808ccb54997b9fdf5865e2a181b82c50
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 845
+  known: 0.944
+  low_pages: []
+  doubtful_pages: [4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
