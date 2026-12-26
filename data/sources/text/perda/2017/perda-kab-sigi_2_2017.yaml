@@ -1,0 +1,20 @@
+id: perda-kab-sigi_2_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-sigi_2_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/51922/Perda%20Nomor%202%20Tahun%202017%20%20tentang%20Perubahan%20Perda%20Nomor%2013%20Tahun%202010%20tentang%20Pajak%20Penerangan%20Jalan.pdf
+sha256: 24ca6b6b0561c1a3974b3a3a13c7cb3bff2f0c369a2409d528ee52db719eadcc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+quality:
+  words: 552
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
