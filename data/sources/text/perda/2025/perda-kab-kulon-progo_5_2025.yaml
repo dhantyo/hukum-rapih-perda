@@ -1,0 +1,30 @@
+id: perda-kab-kulon-progo_5_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-kulon-progo_5_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/392249/Perda%20Kulon%20Progo%20Nomor%205%20Tahun%202025.pdf
+sha256: f61fc6050a7bfc37468954b03af413512fb858aa9a4067c80180c28a3ed325be
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 599
+ocr:
+  engine: indra
+  version: 1
+  pages: [7, 598]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 130584
+  known: 0.96
+  low_pages: [61, 62, 63, 64, 72, 115, 217, 218, 219, 265, 287]
+  doubtful_pages: [598]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 61: under 70% of its words known', 'page 62: under 70% of its words known', 'page 63:
+    under 70% of its words known', 'page 64: under 70% of its words known', 'page 72: under 70% of its
+    words known', 'page 115: under 70% of its words known', 'page 217: under 70% of its words known',
+  'page 218: under 70% of its words known', 'page 219: under 70% of its words known', 'page 265: under
+    70% of its words known', 'page 287: under 70% of its words known']
