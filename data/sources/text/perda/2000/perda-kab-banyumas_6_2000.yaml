@@ -1,0 +1,27 @@
+id: perda-kab-banyumas_6_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-banyumas_6_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/349784/Peraturan-Nomor-6-Tahun-2000-tentang-peraturan-daerah-kabupaten-banyumas-nomor-6-tahun-2000-tentang-peraturan-desa-OCR.pdf
+sha256: d3a280002650814d19080653e332eae3a2e72acea0d21528bbde127fdded9913
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 27
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1763
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
