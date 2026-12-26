@@ -1,0 +1,26 @@
+id: perda-kab-pati_9_1999
+jenis: perda
+tahun: '1999'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1999/perda-kab-pati_9_1999.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/277782/PERDA%20NO%209%20TH%201999%20RETRIBUSI_TERMINAL.pdf
+sha256: 1c4e4df950245689d0370bd156fbc2f2027f53545087709a9850f9cd72a760be
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 25
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2960
+  known: 0.965
+  low_pages: [20]
+  doubtful_pages: [20]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 20: under 70% of its words known']

@@ -1,0 +1,21 @@
+id: perda-kab-semarang_6_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-semarang_6_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/219865/Peraturan_Daerah_6_2012.pdf
+sha256: 93dc0e005bcbdfa4a9acb07c99d9ab0585250652dfed64a3a955360396c05cdc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 135
+quality:
+  words: 23188
+  known: 0.96
+  low_pages: [105, 119, 120, 121]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 105: under 70% of its words known', 'page 119: under 70% of its words known', 'page 120:
+    under 70% of its words known', 'page 121: under 70% of its words known']

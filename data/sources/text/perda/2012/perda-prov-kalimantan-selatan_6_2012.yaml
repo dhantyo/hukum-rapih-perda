@@ -1,0 +1,20 @@
+id: perda-prov-kalimantan-selatan_6_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-prov-kalimantan-selatan_6_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/172/PERDA_PROV_2012_6%20TTG%20RETRIBUSI%20JASA%20USAHA.pdf
+sha256: 7707a6259272a836ae5da5339cb95b114d0b1444c395c71bc49b8c7c56aae941
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 99
+quality:
+  words: 19066
+  known: 0.946
+  low_pages: [71]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 71: under 70% of its words known']
