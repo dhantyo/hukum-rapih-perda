@@ -1,0 +1,28 @@
+id: perda-kab-rokan-hilir_2_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-rokan-hilir_2_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/229133/Perda_nomor_2_tahun_2020_tentang_pertanggungjawaban_pelaksanaan_anggaran_pendapatan_dan_belanja_daerah_ta._2019_salinan.pdf
+sha256: ed6f17f9d9806366f2d749e25450f72ba79d9457083525e2dfcdb46fb9774fbc
+bpk_sha256: b08c63f9a304d03160b28bba49111edbfbe0221e6bd529b74f9b95eb6ef8ae68
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1291
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
