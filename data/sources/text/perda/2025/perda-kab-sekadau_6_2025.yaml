@@ -1,0 +1,26 @@
+id: perda-kab-sekadau_6_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-sekadau_6_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/420179/Kabupaten%20Sekadau_NO%206%20TH%202025.pdf
+sha256: ec6c7f4a3030d1b95f4a00270d0f9b17b20db14288c3888d735ad269739b7e63
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4321
+  known: 0.988
+  low_pages: [16]
+  doubtful_pages: [16]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 16: under 70% of its words known']

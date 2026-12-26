@@ -1,0 +1,26 @@
+id: perda-kota-lubuk-linggau_9_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-lubuk-linggau_9_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/247518/Perda%20Nomor%209%20Tahun%202017.pdf
+sha256: 3e808117c315a920c7e2e901b28518f0cee506b4c30cee87d043f21984e9c9ef
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 2
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 342
+  known: 0.912
+  low_pages: []
+  doubtful_pages: [2]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

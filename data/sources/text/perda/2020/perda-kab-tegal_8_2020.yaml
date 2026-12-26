@@ -1,0 +1,26 @@
+id: perda-kab-tegal_8_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-tegal_8_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/243993/Perda%20No%208%20Tahun%202020.pdf
+sha256: 0977748a626e7ae9cc89a11988d1e64517a196b0cd741234bdb7c46aabea2b90
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 23
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4713
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

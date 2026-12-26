@@ -1,0 +1,26 @@
+id: perda-kab-mahakam-ulu_07_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-mahakam-ulu_07_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/239553/Perda%20Mahulu%2007-2018%20ttg%20Pengakuan,%20Perlindungan,%20Pemberdayaan%20Masyarakat%20Hukum%20Adat%20dan%20Lembaga%20Adat.pdf
+sha256: 753e871d5ee2ef724bfdeebb84aa2497f578a8e13de71b8838b2ab1242c30aa1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2080
+  known: 0.975
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

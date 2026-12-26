@@ -1,0 +1,20 @@
+id: perda-kota-dumai_8_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-dumai_8_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/325626/8prd19.pdf
+sha256: 121c00c2220dc569b010345cab97ee2aa355e1728b15d340fcac6f0693a37a65
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 2097
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
