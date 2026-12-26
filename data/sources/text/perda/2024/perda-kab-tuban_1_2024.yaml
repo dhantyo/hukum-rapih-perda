@@ -1,0 +1,26 @@
+id: perda-kab-tuban_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-tuban_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/364842/peraturan-daerah-kabupaten-tuban-nomor-1-tahun-2024-tentang-anggaran-pendapatan-dan-belanja-daerah-tahun-anggaran-2024-1707964062.pdf
+sha256: 808632b8f02c45551b96be1028e44e8e46c329308aab884060544f45d35536e1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 1198
+ocr:
+  engine: indra
+  version: 1
+  pages: [13, 18, 55, 516, 971, 977, 984, 994, 1166, 1169, 1173, 1178, 1181, 1185, 1189, 1193, 1197]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 259222
+  known: 0.977
+  low_pages: []
+  doubtful_pages: [55]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

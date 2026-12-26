@@ -1,0 +1,26 @@
+id: perda-kab-lahat_9_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-lahat_9_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/135974/Perda%20Lahat%20Nomor%209%20Tahun%202018.pdf
+sha256: 359a5f40924b44afe3fec535fd9e8ee36493e6745746b5ad8b65e6973a901122
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1905
+  known: 0.957
+  low_pages: []
+  doubtful_pages: [13, 15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

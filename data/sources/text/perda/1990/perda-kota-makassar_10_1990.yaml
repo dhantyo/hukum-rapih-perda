@@ -1,0 +1,22 @@
+id: perda-kota-makassar_10_1990
+jenis: perda
+tahun: '1990'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1990/perda-kota-makassar_10_1990.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/37900/PERDA-NO-10-THN-1990-PK-5.pdf
+sha256: c80f903f3799cfb7fa077402bfb06cfd2ced6c388a37f0927cd16ccd1099a183
+bpk_sha256: f502efc827743d38431f6f43e7ee565b58fee61f9b2910807e0cecad07369e4a
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+quality:
+  words: 1365
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
