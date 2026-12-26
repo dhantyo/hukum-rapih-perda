@@ -1,0 +1,20 @@
+id: perda-kab-tasikmalaya_6_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-tasikmalaya_6_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/317248/PERDA%20NOMOR%206%20TAHUN%202001.pdf
+sha256: 9dae03f130339495e00263a774917f53515cde4048fdcc2d139de5a5a9d19d61
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+quality:
+  words: 1057
+  known: 0.868
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [87% of the words are known]

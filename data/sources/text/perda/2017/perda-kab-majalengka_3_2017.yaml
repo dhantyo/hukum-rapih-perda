@@ -1,0 +1,26 @@
+id: perda-kab-majalengka_3_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-majalengka_3_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/112203/No%203%20Thn%202017%20ttg%20Perubahan%20Atas%20Perda%20No%2010%20Thn%202011%20ttg%20Menara%20Telekomunikasi.pdf
+sha256: f55f943e535d427008a7a648f6012c4106f35d596f2cafe38d91ce5211cbac04
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2251
+  known: 0.976
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

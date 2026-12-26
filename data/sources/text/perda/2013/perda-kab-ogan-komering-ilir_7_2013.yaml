@@ -1,0 +1,26 @@
+id: perda-kab-ogan-komering-ilir_7_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-ogan-komering-ilir_7_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/233310/PERDA-NO-7-TAHUN-2013_opt.pdf
+sha256: b39bee0bfbb353b9408c7266fb6036fa6687fd8b1c7fa22d7de8e5f998b75e6f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5263
+  known: 0.947
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
