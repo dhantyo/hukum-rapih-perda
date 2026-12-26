@@ -1,0 +1,28 @@
+id: perda-kab-pekalongan_14_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-pekalongan_14_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/323384/PD%2014%20th%202001.pdf
+sha256: 0ddbd8e372bf642f369f3d34b0f5f9d002b9649c5969377e1838ff2c1c5ac856
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1480
+  known: 0.829
+  low_pages: [6, 11, 13, 14, 15, 16]
+  doubtful_pages: [1, 5, 6, 7, 8, 9, 11, 13, 14, 15, 16]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [83% of the words are known, 'page 6: under 70% of its words known', 'page 11: under 70% of
+    its words known', 'page 13: under 70% of its words known', 'page 14: under 70% of its words known',
+  'page 15: under 70% of its words known', 'page 16: under 70% of its words known']

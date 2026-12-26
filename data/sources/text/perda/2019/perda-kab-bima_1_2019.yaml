@@ -1,0 +1,20 @@
+id: perda-kab-bima_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-bima_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/381860/Perda%20Kab.%20Bima%20Nomor%201%20Tahun%202019.pdf
+sha256: d933290121668c11789e28d845e78f88ee5f1a8ca23fced4ffd7e01a088baf4b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 80
+quality:
+  words: 22518
+  known: 0.971
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

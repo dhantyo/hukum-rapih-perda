@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_7_1976
+jenis: perda
+tahun: '1976'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1976/perda-kab-bantaeng_7_1976.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/396176/PERDA%20NOMOR%2007%20TAHUN%201976%20Tentang%20Pajak%20Izin%20Pejualan%20Minuan%20Keras%20(1).pdf
+sha256: 75e91d763d287ffdde5d9b12275c5b618ce84859b2692116ad45cacda1bfa8a6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 521
+  known: 0.877
+  low_pages: []
+  doubtful_pages: [1, 2, 4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known]

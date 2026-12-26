@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_9_1995
+jenis: perda
+tahun: '1995'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1995/perda-kab-temanggung_9_1995.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/333020/PERDA%20kab.%20No%209%20Tahun%201995_ocr.pdf
+sha256: 67cc30a771c206089cedb6d128f0c093f389ad099a8c0d9e96a95570c9163572
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 452
+  known: 0.965
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

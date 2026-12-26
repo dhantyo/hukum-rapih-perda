@@ -1,0 +1,22 @@
+id: perda-kab-pemalang_4_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-pemalang_4_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/15403/PERDA%20NO%204%20TH%202016.pdf
+sha256: 2f5cbca13d932a168d3e3ea69b1e4979673d9225f087c3dcedb50d3b0e06d130
+bpk_sha256: 08cf310210f0d927f763a816b007a9efd7bbf3a488f76ab6548575711e468e42
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 32
+quality:
+  words: 6649
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

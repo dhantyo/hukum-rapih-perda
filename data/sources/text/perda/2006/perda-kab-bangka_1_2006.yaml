@@ -1,0 +1,20 @@
+id: perda-kab-bangka_1_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kab-bangka_1_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12901/Perda_Kab_Bangka_2006_01.pdf
+sha256: 4201bdd64c214bf4ace9bce1e334d4117636445cd6e5dadee4f971fc37be0b2b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+quality:
+  words: 1119
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
