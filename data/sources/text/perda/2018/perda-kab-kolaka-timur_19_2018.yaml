@@ -1,0 +1,23 @@
+id: perda-kab-kolaka-timur_19_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-kolaka-timur_19_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/100417/Perda%20No.19%20Tahun%202018.pdf
+sha256: 57422f871471a7c2e29a572ee786486aceb2dc1e5a5010045cd76cbff1cff1d0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+quality:
+  words: 2083
+  known: 0.733
+  low_pages: [5, 6, 8, 9, 11, 12, 13, 14, 15]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [73% of the words are known, 'page 5: under 70% of its words known', 'page 6: under 70% of its
+    words known', 'page 8: under 70% of its words known', 'page 9: under 70% of its words known', 'page
+    11: under 70% of its words known', 'page 12: under 70% of its words known', 'page 13: under 70% of
+    its words known', 'page 14: under 70% of its words known', 'page 15: under 70% of its words known']

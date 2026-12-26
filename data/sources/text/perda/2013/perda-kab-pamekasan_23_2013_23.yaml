@@ -1,0 +1,26 @@
+id: perda-kab-pamekasan_23_2013_23
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-pamekasan_23_2013_23.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/49884/PERDA%20NOMOR%2023%20TAHUN%202013-LAMPIRAN-LAMPIRAN.pdf
+sha256: 31889b95d1b870ec5320643c7dee3ed451b6426c2fb1ae9873aaa964364d1577
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2614
+  known: 0.897
+  low_pages: []
+  doubtful_pages: [6, 7, 8, 10, 14, 15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [90% of the words are known]

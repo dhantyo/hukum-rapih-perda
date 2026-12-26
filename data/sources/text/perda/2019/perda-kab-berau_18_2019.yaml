@@ -1,0 +1,26 @@
+id: perda-kab-berau_18_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-berau_18_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/305517/PERDA%20NOMOR%2018%20TAHUN%202019%20TENTANG%20PERUBAHAN%20APBD%20TA%202019.pdf
+sha256: 65be97fb1f4cf3fecb3889b59f422f382bb9cac2cb1010bcdba3986d85937402
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1339
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

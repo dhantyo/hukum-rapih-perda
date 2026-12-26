@@ -1,0 +1,26 @@
+id: perda-kab-cilacap_160_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-cilacap_160_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401639/2020pb3301160_OCR.pdf
+sha256: 08167049d973130d5620c9b5a22c411cc146fc925894066cd6765844139dcb0b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1537
+  known: 0.96
+  low_pages: [7]
+  doubtful_pages: [6, 7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 7: under 70% of its words known']

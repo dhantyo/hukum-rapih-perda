@@ -1,0 +1,26 @@
+id: perda-kab-batanghari_9_1972
+jenis: perda
+tahun: '1972'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1972/perda-kab-batanghari_9_1972.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/41143/Perda-Nomor-9-Tahun-1972.pdf
+sha256: c25c3ea214ed90b540321162d5c0bc21233065f2b00c2a0b976f6b4fc1da029e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1583
+  known: 0.8
+  low_pages: []
+  doubtful_pages: [1, 2, 3, 4, 5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [80% of the words are known]
