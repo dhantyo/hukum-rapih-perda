@@ -1,0 +1,25 @@
+id: perda-prov-jawa-tengah_12_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-prov-jawa-tengah_12_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/336562/2023pd0033012.pdf
+sha256: 9c424686981eaf8184b25501bd23c7f45d2238cd28fb9528430c1c8dcf0d8dcc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 1073
+quality:
+  words: 192455
+  known: 0.927
+  low_pages: [846, 847, 848, 849, 850, 863, 871, 877, 878, 879, 880, 1034]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 846: under 70% of its words known', 'page 847: under 70% of its words known', 'page 848:
+    under 70% of its words known', 'page 849: under 70% of its words known', 'page 850: under 70% of its
+    words known', 'page 863: under 70% of its words known', 'page 871: under 70% of its words known',
+  'page 877: under 70% of its words known', 'page 878: under 70% of its words known', 'page 879: under
+    70% of its words known', 'page 880: under 70% of its words known', 'page 1034: under 70% of its words
+    known']

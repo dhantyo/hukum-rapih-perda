@@ -1,0 +1,26 @@
+id: perda-kab-gayo-lues_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-gayo-lues_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/301285/QANUN_GAYO_LUES_NOMOR_1_TAHUN_2023.pdf
+sha256: 296fcb0b16243e460d55d923ca230928cb1d76d36e447ec65827954f3b62766d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3216
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

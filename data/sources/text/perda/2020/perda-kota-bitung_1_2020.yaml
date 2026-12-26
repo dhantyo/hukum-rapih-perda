@@ -1,0 +1,26 @@
+id: perda-kota-bitung_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-bitung_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/285960/Perda%20No.%201%20Tahun%202020.pdf
+sha256: 08772a894db0ded31db3ee66973f117cd7aa03d9996b7ac05d05c46115e806ee
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1275
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

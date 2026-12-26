@@ -1,0 +1,22 @@
+id: perda-kab-kuningan_16_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-kuningan_16_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/198100/16%20TAHUN%202011%20(LPSE).pdf
+sha256: 2007bdfe0265f9c0577556223495f2d28d33748e025d11211801cb0227c42567
+bpk_sha256: cbc30cd6cfa280ce142495d62c3ce4af8f81475b4f7b3b27f3b3a0ecbe48a3df
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+quality:
+  words: 2026
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-klaten_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-klaten_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/302352/Perda%20Klaten%201_2023.pdf
+sha256: d04e79824fbda6223d31c401e236ee0e20de525d803b6e6f7181fa7ceaedf7ae
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 36
+quality:
+  words: 6113
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

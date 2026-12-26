@@ -1,0 +1,27 @@
+id: perda-kab-indragiri-hilir_9_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-indragiri-hilir_9_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/407915/9%20Tahun%202010.pdf
+sha256: a25a8399823c812d1d212ca91ab9daee6b82fc29cda5e63df1fd83ace9e44f61
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 30
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4331
+  known: 0.991
+  low_pages: []
+  doubtful_pages: [22]
+  blank_pages: [28, 29]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 28: a picture and no text', 'page 29: a picture and no text']
