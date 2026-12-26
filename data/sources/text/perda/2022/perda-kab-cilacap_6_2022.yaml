@@ -1,0 +1,47 @@
+id: perda-kab-cilacap_6_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-cilacap_6_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/261264/Perda%20no%206%20th%202022.pdf
+sha256: cf5142870b47885c3973a537ab571a2a9096861b3795b9c261bf266a4544bbcd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 1052
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 199656
+  known: 0.914
+  low_pages: [1, 700, 701, 713, 714, 715, 718, 719, 720, 721, 722, 723, 724, 725, 726, 727, 728, 729,
+    734, 735, 736, 737, 738, 796, 797, 800, 801, 802, 803, 804, 805, 806, 807, 808, 810, 812, 813, 905,
+    908, 910, 962, 964, 976, 977, 1001, 1002, 1025]
+  doubtful_pages: [1]
+  blank_pages: []
+  maps: [970, 973]
+  languages: {}
+verdict: poor
+problems: ['page 1: under 70% of its words known', 'page 700: under 70% of its words known', 'page 701:
+    under 70% of its words known', 'page 713: under 70% of its words known', 'page 714: under 70% of its
+    words known', 'page 715: under 70% of its words known', 'page 718: under 70% of its words known',
+  'page 719: under 70% of its words known', 'page 720: under 70% of its words known', 'page 721: under
+    70% of its words known', 'page 722: under 70% of its words known', 'page 723: under 70% of its words
+    known', 'page 724: under 70% of its words known', 'page 725: under 70% of its words known', 'page
+    726: under 70% of its words known', 'page 727: under 70% of its words known', 'page 728: under 70%
+    of its words known', 'page 729: under 70% of its words known', 'page 734: under 70% of its words known',
+  'page 735: under 70% of its words known', 'page 736: under 70% of its words known', 'page 737: under
+    70% of its words known', 'page 738: under 70% of its words known', 'page 796: under 70% of its words
+    known', 'page 797: under 70% of its words known', 'page 800: under 70% of its words known', 'page
+    801: under 70% of its words known', 'page 802: under 70% of its words known', 'page 803: under 70%
+    of its words known', 'page 804: under 70% of its words known', 'page 805: under 70% of its words known',
+  'page 806: under 70% of its words known', 'page 807: under 70% of its words known', 'page 808: under
+    70% of its words known', 'page 810: under 70% of its words known', 'page 812: under 70% of its words
+    known', 'page 813: under 70% of its words known', 'page 905: under 70% of its words known', 'page
+    908: under 70% of its words known', 'page 910: under 70% of its words known', 'page 962: under 70%
+    of its words known', 'page 964: under 70% of its words known', 'page 976: under 70% of its words known',
+  'page 977: under 70% of its words known', 'page 1001: under 70% of its words known', 'page 1002: under
+    70% of its words known', 'page 1025: under 70% of its words known']

@@ -1,0 +1,26 @@
+id: perda-kab-majalengka_2_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-majalengka_2_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/223996/Perda%20No%202%20thn%202020%20ttg%20Pertanggungjawaban%20pelaksanaan%20APBD%20TA%202019.pdf
+sha256: 73e30cd21a916b784c7f4f6311d391691b5194fdbfd7ae98e31ac770a7e350c3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2360
+  known: 0.98
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kota-baubau_5_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-baubau_5_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/357864/2023pd%207417%20005.pdf
+sha256: 34a646b65447871db0c7160abe9728be815afb2a30f939a6fc1fe45d31ed7ea6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2686
+  known: 0.977
+  low_pages: []
+  doubtful_pages: [10, 12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

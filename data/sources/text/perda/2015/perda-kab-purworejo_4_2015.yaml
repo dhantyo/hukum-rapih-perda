@@ -1,0 +1,20 @@
+id: perda-kab-purworejo_4_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-purworejo_4_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/208358/PERDA%20NO%204%20TH%202015%20(PPLH).pdf
+sha256: c3fc00cf21dfb490023a6a658f9690cbb90989a3bdb31610f2829a21d18e8e1c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 81
+quality:
+  words: 15652
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

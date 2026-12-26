@@ -1,0 +1,26 @@
+id: perda-kab-bolaang-mongondow-utara_29_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-bolaang-mongondow-utara_29_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/45060/Perda_29_2008.pdf
+sha256: 935de997ce61aeb2151bee2c14538de376b1810d9fe21eb056a59cc3c0606bd8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1861
+  known: 0.943
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

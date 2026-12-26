@@ -1,0 +1,26 @@
+id: perda-kab-maros_3_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-maros_3_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/393536/PERATURAN%20DAERAH%20MAROS%203%202017.pdf
+sha256: 020bb9140462bd20f8bb33abbcdf6dccb2d09a5288b853911684aa6cb6bd8ca8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 816
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

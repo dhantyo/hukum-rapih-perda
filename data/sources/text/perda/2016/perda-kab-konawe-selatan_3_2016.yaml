@@ -1,0 +1,26 @@
+id: perda-kab-konawe-selatan_3_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-konawe-selatan_3_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/5092/Perda%20Konawe%20Selatan%20No.%2003%20Tahun%202016.pdf
+sha256: b0956440e0fc0c86897bd1f6c385aa3a13f7bed9eb19f9fdd4f69dfd669fea8e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1694
+  known: 0.988
+  low_pages: []
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

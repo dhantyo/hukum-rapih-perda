@@ -1,0 +1,20 @@
+id: perda-kab-batang_2_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-batang_2_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/317288/ph000701-peraturan-daerah-no-2-tahun-2012.pdf
+sha256: 876a40d1c65c74303ecf279c54d1d848894227d20523a5b4374728dd159120b8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+quality:
+  words: 1748
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

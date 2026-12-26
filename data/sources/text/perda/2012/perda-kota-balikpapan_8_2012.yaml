@@ -1,0 +1,26 @@
+id: perda-kota-balikpapan_8_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-balikpapan_8_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/69448/perda_balikpapan_8_2012.PDF
+sha256: 0eb3d11679d495c9aeba91327194d33bbd2c2871246d7edaacea3fc7945c5a73
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2477
+  known: 0.955
+  low_pages: [16]
+  doubtful_pages: [16]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 16: under 70% of its words known']
