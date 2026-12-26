@@ -1,0 +1,26 @@
+id: perda-kab-mamasa_1_2024_2
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-mamasa_1_2024_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/352773/Lamp.%20Perda%20Mamasa%20Nomor%201%20Tahun%202024.pdf
+sha256: fa7f085abcca6cbc0ae6f62675f0f94285a01987d3a43c823e4688b3ef80e740
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 76
+quality:
+  words: 6591
+  known: 0.852
+  low_pages: [28, 30, 31, 33, 34, 35, 36, 37, 38, 42, 43, 44, 45, 46, 47]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [85% of the words are known, 'page 28: under 70% of its words known', 'page 30: under 70% of
+    its words known', 'page 31: under 70% of its words known', 'page 33: under 70% of its words known',
+  'page 34: under 70% of its words known', 'page 35: under 70% of its words known', 'page 36: under 70%
+    of its words known', 'page 37: under 70% of its words known', 'page 38: under 70% of its words known',
+  'page 42: under 70% of its words known', 'page 43: under 70% of its words known', 'page 44: under 70%
+    of its words known', 'page 45: under 70% of its words known', 'page 46: under 70% of its words known',
+  'page 47: under 70% of its words known']

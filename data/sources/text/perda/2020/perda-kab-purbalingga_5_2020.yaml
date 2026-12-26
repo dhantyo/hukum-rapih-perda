@@ -1,0 +1,26 @@
+id: perda-kab-purbalingga_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-purbalingga_5_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/250034/PERDA_NO_5_TAHUN_2020.pdf
+sha256: 16d98beaa774775821f9d72e3c3780e0439b4097eaded1cd2d27cde290a8f6f0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 792
+  known: 0.938
+  low_pages: []
+  doubtful_pages: [4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

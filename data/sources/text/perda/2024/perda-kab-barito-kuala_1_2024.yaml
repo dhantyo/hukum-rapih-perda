@@ -1,0 +1,26 @@
+id: perda-kab-barito-kuala_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-barito-kuala_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/345044/Perda%20Kab%20Batola%20no%201%20Tahun%202024%20fix.pdf
+sha256: a1edac1279ea4029469886f2c0d58b2323a07a8fd922aae5a719d3e7bc7d771b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 139
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 57, 117, 131, 139]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 30365
+  known: 0.953
+  low_pages: []
+  doubtful_pages: [117]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

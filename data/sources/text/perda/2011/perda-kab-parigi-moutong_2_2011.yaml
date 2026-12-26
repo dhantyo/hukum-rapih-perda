@@ -1,0 +1,30 @@
+id: perda-kab-parigi-moutong_2_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-parigi-moutong_2_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/100082/KAB_PARIGI%20MOUTONG_2_2011.pdf
+sha256: 4e59403f9541806f3628a20c391797d240fa5c04bdab007ef3f0bb76d39afda6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 97
+ocr:
+  engine: indra
+  version: 1
+  pages: [46]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 19358
+  known: 0.906
+  low_pages: [25, 64, 65, 66, 67, 71, 73, 74, 75, 82, 83]
+  doubtful_pages: [46]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 25: under 70% of its words known', 'page 64: under 70% of its words known', 'page 65:
+    under 70% of its words known', 'page 66: under 70% of its words known', 'page 67: under 70% of its
+    words known', 'page 71: under 70% of its words known', 'page 73: under 70% of its words known', 'page
+    74: under 70% of its words known', 'page 75: under 70% of its words known', 'page 82: under 70% of
+    its words known', 'page 83: under 70% of its words known']

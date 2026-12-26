@@ -1,0 +1,26 @@
+id: perda-kab-hulu-sungai-selatan_10_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-hulu-sungai-selatan_10_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/13119/Perda%20No.%2010%20Tahun%20%202014%20tentang%20PEDOMAN%20PENYERAHAN%20PSU%20PERUMAHAN%20DAN%20PERMUKIMAN.pdf
+sha256: c3308ee7e45761958105192b5b3eab4e88ea1617e458e3087dc0bceb452ff4e3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3584
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

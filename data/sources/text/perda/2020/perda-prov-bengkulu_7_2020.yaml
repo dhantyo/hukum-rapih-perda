@@ -1,0 +1,26 @@
+id: perda-prov-bengkulu_7_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-bengkulu_7_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/154896/Perda%20Provinsi%20Bengkulu%202020-7%20Perubahan%20APBD%20TA%202020.pdf
+sha256: b29efae0910bfa6eef86f449f50ad3d9e6c90501132d80deb790d9570e1fff0e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1654
+  known: 0.97
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

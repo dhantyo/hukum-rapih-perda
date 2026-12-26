@@ -1,0 +1,26 @@
+id: perda-kota-metro_4_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kota-metro_4_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382558/Perda%20No.%2004%20Tahun%202006%20ttg%20Perhitungan%20APBD%20TA%202005.pdf
+sha256: 052528d0f31770bd7e6d43cd03842324af99505a570137ef764851b91691df6a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 723
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-nganjuk_2_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-nganjuk_2_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/76530/PERDA%202-2017%20TTG%20SISTEM%20KESEHATAN%20DAERAH.pdf
+sha256: cc0dd5e67feac30ae1c1ade3245b67e841f9e106fbef7aca579a1869db246b1b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 43
+quality:
+  words: 8990
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
