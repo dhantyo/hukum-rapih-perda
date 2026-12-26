@@ -1,0 +1,26 @@
+id: perda-kab-brebes_9_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-brebes_9_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/321172/1677958752_664bfb5fbb57aa922a31.pdf
+sha256: 8931c7355f2ac33d207ceecb3fe84e7bc4126a785f0d52704c5f450f12e2768d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2507
+  known: 0.911
+  low_pages: []
+  doubtful_pages: [5, 7, 9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

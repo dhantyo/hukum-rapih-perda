@@ -1,0 +1,20 @@
+id: perda-kota-bogor_13_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-bogor_13_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/201312/PERATURAN%20DAERAH%20NO%2013%20TAHUN%202012.pdf
+sha256: ab0dd20f04309ebd873780dce3628900443f72b691e35b3f3274a7187c1bf8d3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 40
+quality:
+  words: 6623
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

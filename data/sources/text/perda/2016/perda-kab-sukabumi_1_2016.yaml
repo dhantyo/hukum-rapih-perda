@@ -1,0 +1,20 @@
+id: perda-kab-sukabumi_1_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-sukabumi_1_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/132434/49perbup-no.-40-tahun-2019.pdf
+sha256: 09ef1db35e140ce16e58fdc65feff34ddd749285305e1668a7ce1a2b391b252e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+quality:
+  words: 3192
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
