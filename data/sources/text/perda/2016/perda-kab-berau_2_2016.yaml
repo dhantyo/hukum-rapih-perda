@@ -1,0 +1,26 @@
+id: perda-kab-berau_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-berau_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/66388/SALINAN%20PERDA%20NOMOR%202%20TAHUN%202016%20TENTANG%20PENCABUTAN%20PERDA%20NOMOR%2014%20TAHUN%202013%20TENTANG%20PENYERTAAN%20MODAL.pdf
+sha256: 06a430c2ee202c20e1204d4bc63d1057c15ca1077310f1063c2e739c67dff0bd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 2
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 367
+  known: 0.962
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
