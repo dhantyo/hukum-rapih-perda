@@ -1,0 +1,20 @@
+id: perda-kota-banjarmasin_7_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-banjarmasin_7_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/282151/PERDA%20NO%207%20TAHUN%202019%20edit%20searchable.pdf
+sha256: 2a807f3f820756394a433962ead3fab9bbc9cd473d1b55e4130acab0006991dd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 34
+quality:
+  words: 8786
+  known: 0.883
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known]

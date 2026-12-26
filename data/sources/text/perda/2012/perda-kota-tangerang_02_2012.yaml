@@ -1,0 +1,20 @@
+id: perda-kota-tangerang_02_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-tangerang_02_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/7892/Perda-Nomor-2-Tahun-2012.pdf
+sha256: 78f82948d69f4bdc696ae5c35c350ce00a98e3dfdebb40c24abe9b4780a9eb5d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+quality:
+  words: 1046
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

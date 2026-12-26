@@ -1,0 +1,20 @@
+id: perda-kab-kendal_2_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-kendal_2_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/353314/Perda%20Kab.%20Kendal%20Tahun%202012%20No%202_ocr.pdf
+sha256: dfdc0b588b003372d1fc9c94ec996da6e1385754af2ebd01e26f92cb9f877bf7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 2281
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

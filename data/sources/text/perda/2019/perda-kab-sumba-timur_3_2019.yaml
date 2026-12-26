@@ -1,0 +1,21 @@
+id: perda-kab-sumba-timur_3_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-sumba-timur_3_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/267868/Perda%20Sumba%20Timur%20no%203%20Tahun%202019.pdf
+sha256: 2da61dd942299b2e641ad6cdd6748eef019c0ac2e80795ab7c25d008b746c27b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 2435
+  known: 0.803
+  low_pages: [3, 4, 7, 9]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [80% of the words are known, 'page 3: under 70% of its words known', 'page 4: under 70% of its
+    words known', 'page 7: under 70% of its words known', 'page 9: under 70% of its words known']

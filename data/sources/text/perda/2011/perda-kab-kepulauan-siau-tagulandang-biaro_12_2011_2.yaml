@@ -1,0 +1,28 @@
+id: perda-kab-kepulauan-siau-tagulandang-biaro_12_2011_2
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-kepulauan-siau-tagulandang-biaro_12_2011_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/283080/Perda%20No.%2012%20Tahun%202011.pdf
+sha256: b7834deb1cb9310a388661745643f5cd59aca79022142bd225c0c18db7ff36c2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1564
+  known: 0.74
+  low_pages: [5, 6, 7, 8, 9]
+  doubtful_pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [74% of the words are known, 'page 5: under 70% of its words known', 'page 6: under 70% of its
+    words known', 'page 7: under 70% of its words known', 'page 8: under 70% of its words known', 'page
+    9: under 70% of its words known']
