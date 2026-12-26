@@ -1,0 +1,20 @@
+id: perda-kab-pasaman_1_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-pasaman_1_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/65898/PERDA%20NO%201%20TAHUN%202017%20ttg%20Nagari.pdf
+sha256: 0fdb8b2cba0d6134ea5a961630729341e689900f72e9c9f0bafcb698a0e60d48
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 73
+quality:
+  words: 8430
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [73]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 73: a picture and no text']

@@ -1,0 +1,26 @@
+id: perda-kab-timor-tengah-selatan_1_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-timor-tengah-selatan_1_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/383367/Perda.%20TTS%20No.%201%20Tahun%202025.pdf
+sha256: 4af87ebc01d6854846a44dfe0658c958e929f12853a95211831afe6278488b08
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1258
+  known: 0.972
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-kendal_13_2013_12
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-kendal_13_2013_12.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/287483/11_PEGANDON.pdf
+sha256: 36f88cd03cefb03f9c4734ac60a81ad0d45b982979ec4e25b8e0581030a7cf8b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 1
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 154
+  known: 0.838
+  low_pages: []
+  doubtful_pages: [1]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [84% of the words are known]
