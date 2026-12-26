@@ -1,0 +1,27 @@
+id: perda-prov-nusa-tenggara-timur_15_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-prov-nusa-tenggara-timur_15_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/408237/Perda%20NTT%20No.%2015%20Tahun%202025.pdf
+sha256: dfb84900f5885c89f928df442a63b40da69dcf15e6d77b6c0a58d332160ad70e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 1590
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 13, 15, 29, 632, 1287, 1291, 1296, 1304, 1571, 1583, 1584, 1585, 1586, 1587, 1588, 1589,
+    1590]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 328048
+  known: 0.982
+  low_pages: []
+  doubtful_pages: [1571]
+  blank_pages: [1590]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1590: a picture and no text']
