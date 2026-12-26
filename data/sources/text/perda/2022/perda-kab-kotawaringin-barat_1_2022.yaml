@@ -1,0 +1,26 @@
+id: perda-kab-kotawaringin-barat_1_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-kotawaringin-barat_1_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/201608/Perda%20Kab.%20Kobar%20No.%201%20Thn%202022%20ttg%20Perubahan%20atas%20Perda%20No.%208%20Thn%202014%20ttg%20Pengelolaan%20dan%20Penyelenggaraan%20Pendidikan.pdf
+sha256: 84af371c46e15af995f509be9d227821fda71148635b09a7f0dfdc8c34def773
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4317
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

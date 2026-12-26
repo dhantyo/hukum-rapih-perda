@@ -1,0 +1,26 @@
+id: perda-kab-banyumas_25_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-banyumas_25_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/350330/Peraturan-Nomor-25-Tahun-2009-tentang-organisasi-dan-tata-kerja-sekretariat-daerah-dan-sekretariat-dewan-perwakilan-rakyat-daerah-kabupaten-banyumas-OCR.pdf
+sha256: 12da2c4773a9f88a272cdbbeddbc36304f4250e4c6a310a81ccf398ce5693ed9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [3, 4, 5, 6, 7, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1808
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-prov-sumatera-utara_4_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-prov-sumatera-utara_4_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/220948/Perda%20No.%204%20Tahun%202022.pdf
+sha256: b3b6eb69f8d9eb37143b96bfaf0f88f82f7e3dc88458b447bf2a2f6b8adff98a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 91
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 11, 79, 91]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 15207
+  known: 0.973
+  low_pages: [45]
+  doubtful_pages: [11, 79]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 45: under 70% of its words known']

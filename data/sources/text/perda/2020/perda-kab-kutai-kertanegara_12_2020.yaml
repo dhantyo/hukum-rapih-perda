@@ -1,0 +1,26 @@
+id: perda-kab-kutai-kertanegara_12_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-kutai-kertanegara_12_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/313221/PERDA%20NO%20%2012%20TAHUN%202020%20TENTANG%20PERUBAHAN%20ATAS%20PERATURAN%20DAERAH%20NO%2020%20TH%202013%20TENTANG%20PENYELENGGARAAN%20PERLINDUNGAN%20ANAK.pdf
+sha256: 611e12742865431975692aed97ded728e85d848c2ce5317db9e211040ae00696
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 901
+  known: 0.966
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

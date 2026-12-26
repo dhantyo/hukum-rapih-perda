@@ -1,0 +1,26 @@
+id: perda-prov-banten_01_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-prov-banten_01_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/271905/64Perda-No.-1-Tahun-2016-gabung-1.pdf
+sha256: b47f5ccdb98ee5a28299195eb927b17ae9dbd0105f6bb72cd1fad26e93b15074
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 116
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 7641
+  known: 0.945
+  low_pages: [23]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 23: under 70% of its words known']

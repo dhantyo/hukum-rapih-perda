@@ -1,0 +1,26 @@
+id: perda-kota-tangerang-selatan_22_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kota-tangerang-selatan_22_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/246162/Perwal%20no.%2022%20Tahun%202013.pdf
+sha256: d9880cdd919d48c482396e04f4df6402c0354c2335d9f809966d87c89612f786
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1900
+  known: 0.961
+  low_pages: []
+  doubtful_pages: [12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

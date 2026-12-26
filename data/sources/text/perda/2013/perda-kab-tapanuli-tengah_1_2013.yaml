@@ -1,0 +1,26 @@
+id: perda-kab-tapanuli-tengah_1_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-tapanuli-tengah_1_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/250516/PERDA%20TAPANULI%20TENGAH%20NO.%201%20TAHUN%202013_ok.pdf
+sha256: 3a67b650d1fa7581b1fb6f0ee32daaa1a1da2810659e08f051026e31e668c4f6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1210
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

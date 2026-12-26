@@ -1,0 +1,26 @@
+id: perda-kab-majalengka_11_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-majalengka_11_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/197472/No%2011%20Thn%202016%20ttg%20Perubahan%20Atas%20Perda%20No%205%20Thn%202012%20ttg%20Retribusi%20Pasar.pdf
+sha256: ed864ab29e21f47345b0966d74bc21929404cf21f192b8e07c9b22cd57f29efb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1848
+  known: 0.966
+  low_pages: []
+  doubtful_pages: [8]
+  blank_pages: [12]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 12: a picture and no text']
