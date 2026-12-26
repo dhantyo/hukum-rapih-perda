@@ -1,0 +1,20 @@
+id: perda-kota-cirebon_5_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-cirebon_5_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/164409/PERDA%20NO.%205%20TH%202021.pdf
+sha256: e7af36b6928b24048850f29872142fcc1cf84077c367296d251ebca3cb6574e6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 23
+quality:
+  words: 3460
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
