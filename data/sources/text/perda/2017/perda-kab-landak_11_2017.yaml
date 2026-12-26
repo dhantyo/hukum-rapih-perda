@@ -1,0 +1,27 @@
+id: perda-kab-landak_11_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-landak_11_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/277027/PERDA-NO-11-TAHUN-2017-ocr.pdf
+sha256: 93376ee650fb77fa9bbdfe70248f580f9844e6c00f2a675b342019c2cb32ed4e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 36
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6107
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

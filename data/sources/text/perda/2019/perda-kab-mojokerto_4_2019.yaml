@@ -1,0 +1,27 @@
+id: perda-kab-mojokerto_4_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-mojokerto_4_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/225275/Perda%20No%204%202019%20ttg%20Kabupaten%20Layak%20Anak.pdf
+sha256: 050068f2c97ddbd6c16a99bc7a76ebd26ac4ffcd3e3fbf8a1f744567e677c315
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 28
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6607
+  known: 0.988
+  low_pages: []
+  doubtful_pages: [24]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

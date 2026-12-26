@@ -1,0 +1,21 @@
+id: perda-prov-daerah-khusus-ibukota-jakarta_6_1999
+jenis: perda
+tahun: '1999'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1999/perda-prov-daerah-khusus-ibukota-jakarta_6_1999.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/377729/Perda%206%20Tahun%201999%20-%20RTRW.pdf
+sha256: 6f8c1382103015363e6007fcba35a41c9c4b510d99de195938ca38ac6502d95e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 160
+quality:
+  words: 15601
+  known: 0.92
+  low_pages: [154, 157, 159]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 154: under 70% of its words known', 'page 157: under 70% of its words known', 'page 159:
+    under 70% of its words known']

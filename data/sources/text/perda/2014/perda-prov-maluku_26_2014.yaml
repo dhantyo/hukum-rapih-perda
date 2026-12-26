@@ -1,0 +1,20 @@
+id: perda-prov-maluku_26_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-prov-maluku_26_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/20913/26%20PERDA%20KOMUNIKASI%20DAN%20INFORMATIKA.pdf
+sha256: e13140b0e0e4fe1de3503830f13c96bb0184cd179c5e0650ba28aa7cfb8550d3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 26
+quality:
+  words: 6464
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

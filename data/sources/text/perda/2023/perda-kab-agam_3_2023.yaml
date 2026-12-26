@@ -1,0 +1,26 @@
+id: perda-kab-agam_3_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-agam_3_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/346336/PERDA%20NO.%203%20%20APPB%20P%202023.pdf
+sha256: ef1d66644745e8470b8cbdfc2c33cca56a8cb7702eef1d4af065612f6a450d7a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4087
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

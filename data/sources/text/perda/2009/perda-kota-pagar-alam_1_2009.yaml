@@ -1,0 +1,20 @@
+id: perda-kota-pagar-alam_1_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kota-pagar-alam_1_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/21979/Perda-1_2009-APBD-20091.pdf
+sha256: 170f748a08e814a9e70091b96812d10bacbb4aa02a65fde4836b138a00730b16
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+quality:
+  words: 1428
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

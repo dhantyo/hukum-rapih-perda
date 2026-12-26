@@ -1,0 +1,22 @@
+id: perda-kab-banjarnegara_4_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-banjarnegara_4_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/298626/LD%2012%20(PEMBENTUKAN%20BUMDES)%20TAHUN%202011.pdf
+sha256: 0db8be6fe0d830beaa1429affe5482f1fe1a03e5743e9cad58d66b2c1fe6b3f7
+bpk_sha256: d541582f0277ff20ad93f116dcf33aa0988b88cb1d0b812a3552ed42baec04c2
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 39
+quality:
+  words: 4250
+  known: 0.958
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,28 @@
+id: perda-kab-maros_9_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-maros_9_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/297853/perda%20kab%20maros%20no%209.pdf
+sha256: 107fc01314501287d62fb653911db59405d0d38ede08acabafe8f8acfb22bcfb
+bpk_sha256: 9f041d5ff5f7b109e4db650cfc8f64b3bd97c39df95e4d4c6faded430c32f107
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3092
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

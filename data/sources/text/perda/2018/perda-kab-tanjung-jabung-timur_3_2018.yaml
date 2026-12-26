@@ -1,0 +1,26 @@
+id: perda-kab-tanjung-jabung-timur_3_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-tanjung-jabung-timur_3_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/98212/Perda%20No%203%20Tahun%202018%20tentang%20inzin%20mempekerjakan%20tenga%20kerja%20asing.pdf
+sha256: 9e0a64050cc37651607367d80d71202b956e1c05b456e1e0d3403f0a0c706602
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2679
+  known: 0.993
+  low_pages: []
+  doubtful_pages: [12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

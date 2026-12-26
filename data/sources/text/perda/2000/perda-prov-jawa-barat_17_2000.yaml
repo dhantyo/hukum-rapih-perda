@@ -1,0 +1,20 @@
+id: perda-prov-jawa-barat_17_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-prov-jawa-barat_17_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/388894/Perda%20Jabar%20No.%2017%20Tahun%202000.pdf
+sha256: fa532a783a0a299bf900942698008043ae75190e5821ee143ea19c8e4be35fd5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 33
+quality:
+  words: 4376
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,32 @@
+id: perda-kota-tangerang-selatan_1_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kota-tangerang-selatan_1_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/383271/perda-1-tahun-2025-bt-lamp-ok.pdf
+sha256: 1f9f0c46562841a6c0e85b212348915b580b71d1c31967217d9ee87974685bb6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 269
+ocr:
+  engine: indra
+  version: 1
+  pages: [11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 29580
+  known: 0.88
+  low_pages: [41, 44, 51, 81, 98, 138, 139, 152, 153, 154, 155, 156, 172, 174, 175]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known, 'page 41: under 70% of its words known', 'page 44: under 70% of
+    its words known', 'page 51: under 70% of its words known', 'page 81: under 70% of its words known',
+  'page 98: under 70% of its words known', 'page 138: under 70% of its words known', 'page 139: under
+    70% of its words known', 'page 152: under 70% of its words known', 'page 153: under 70% of its words
+    known', 'page 154: under 70% of its words known', 'page 155: under 70% of its words known', 'page
+    156: under 70% of its words known', 'page 172: under 70% of its words known', 'page 174: under 70%
+    of its words known', 'page 175: under 70% of its words known']

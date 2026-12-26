@@ -1,0 +1,20 @@
+id: perda-kab-belitung-timur_2_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-belitung-timur_2_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/128980/Perda_Kab_Belitung%20Timur_2013_02.pdf
+sha256: d590c204b3442b96002aa22eb8427e23b1cffec90cae37d43bc77dadd5b7d4a1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+quality:
+  words: 1410
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [9]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 9: a picture and no text']
