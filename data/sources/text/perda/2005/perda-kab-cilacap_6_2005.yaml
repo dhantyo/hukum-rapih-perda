@@ -1,0 +1,20 @@
+id: perda-kab-cilacap_6_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kab-cilacap_6_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/404234/Perda%20Cilacap%20Tahun%202005%20Nomor%206_ocr.pdf
+sha256: c86ddc61938a46b5ccfff8f2f45be434eb312b8163b485edc12e254f1cf06a06
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+quality:
+  words: 1006
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-lamongan_15_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-lamongan_15_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/212411/15%20PENGARUSUTAMAAN%20GENDER.pdf
+sha256: 9013abffdcc346f411c1528243eded5f68e32950e610f1d8fe49e540cc7aa660
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3751
+  known: 0.985
+  low_pages: []
+  doubtful_pages: [15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

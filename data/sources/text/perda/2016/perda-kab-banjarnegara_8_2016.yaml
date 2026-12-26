@@ -1,0 +1,20 @@
+id: perda-kab-banjarnegara_8_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-banjarnegara_8_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/9272/LD%2016%20(PPNS).pdf
+sha256: 45e90ca1c57512c08653bb14ba821d22840c2314371e3f0a88e2491895b7f513
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 33
+quality:
+  words: 4225
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

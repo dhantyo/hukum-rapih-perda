@@ -1,0 +1,26 @@
+id: perda-kab-banjarnegara_4_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-banjarnegara_4_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/167604/PERDA_4_PENCABUTAN_PERDA_14_TAHUN_2010__opt.pdf
+sha256: ceca9b029a2708c6b71a6a20408b26f7a40835f41ecdbfdb23519b1eeff9890c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 719
+  known: 0.926
+  low_pages: []
+  doubtful_pages: [3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

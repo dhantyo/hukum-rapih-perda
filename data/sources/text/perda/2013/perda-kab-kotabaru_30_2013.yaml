@@ -1,0 +1,26 @@
+id: perda-kab-kotabaru_30_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-kotabaru_30_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12395/KAB_KOTA_BARU_30_2013.pdf
+sha256: d12abc047dfcd14c925d50781604c9b2b40aebfb83585eb8004e24a429b641f9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2617
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

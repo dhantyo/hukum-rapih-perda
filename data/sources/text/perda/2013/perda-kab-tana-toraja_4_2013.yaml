@@ -1,0 +1,26 @@
+id: perda-kab-tana-toraja_4_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-tana-toraja_4_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/398440/04.pdf
+sha256: 818a81cf4d500cbfef32cd878f70ab71aef24512d58cdbacd193793915bc4c4c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4389
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

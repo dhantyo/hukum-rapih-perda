@@ -1,0 +1,26 @@
+id: perda-kota-baubau_4_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kota-baubau_4_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/5685/Perda%20Kota%20Baubau%20No.%2004%20Tahun%202004.pdf
+sha256: 9f071d47d24529939a8f7cf0651c866cb7013488a66ce7806a43b423f526043e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2037
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
