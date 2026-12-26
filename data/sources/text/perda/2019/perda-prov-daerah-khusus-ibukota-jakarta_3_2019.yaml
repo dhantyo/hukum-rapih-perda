@@ -1,0 +1,26 @@
+id: perda-prov-daerah-khusus-ibukota-jakarta_3_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-prov-daerah-khusus-ibukota-jakarta_3_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/118263/PERDA_NO.3_TH_2019.pdf
+sha256: 445c37c22521d7151645badd99990b7dacc5c03d64e403ac82391f722e8475ae
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 450
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,13 @@
+id: perda-prov-kalimantan-selatan_3_2018_8
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-kalimantan-selatan_3_2018_8.xls
+bpk_url: https://peraturan.bpk.go.id/Download/93208/Lampiran%20VI.xls
+sha256: e663be777a2441917da57f862c805b92c1618091dcf4826477ab6a12c64ceea0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 0
+verdict: failed
+problems: ['RuntimeError: pymupdf.FileDataError: Failed to open file ''/tmp/tmpe6gtzat9/perda-prov-kalimantan-selatan_3_2018_8.pdf''
+    as type pdf.']

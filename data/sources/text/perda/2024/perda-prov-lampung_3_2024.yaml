@@ -1,0 +1,26 @@
+id: perda-prov-lampung_3_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-prov-lampung_3_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/349998/PERDA%20Prov.%20Lampung%20Nomor%203%20Tahun%202024.pdf
+sha256: c2e34d7acbe15bf0c8b411a016c7533301ab37e32f67993a16ac2923923f1fdc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3818
+  known: 0.966
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [14]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 14: a picture and no text']

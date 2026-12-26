@@ -1,0 +1,26 @@
+id: perda-kab-kepulauan-anambas_4_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-kepulauan-anambas_4_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/409968/Perda%20Anambas%204-2025.pdf
+sha256: f08170ac88f8fdddc9177a013581a05ea793deedcfc6abb564e6c4493ad74096
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3351
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kota-makassar_5_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-makassar_5_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/298988/RENCANA%20PEMBANGUNAN%20,JANGKA%20MENENGAH%20DAERAH%20TAHUN%202021%202026%20.pdf
+sha256: 15b85c3017bd1ec91b874c2b713e47bd1c2c9a362a0b1cc06c62bc204a4c476c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3331
+  known: 0.929
+  low_pages: []
+  doubtful_pages: [5, 6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

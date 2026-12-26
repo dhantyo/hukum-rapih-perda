@@ -1,0 +1,26 @@
+id: perda-kota-batam_03_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-batam_03_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/242527/Perda%20Kota%20Batam%20Nomor%203%20TA%202016.pdf
+sha256: cfe57887754611f43dc99801d26b8cdb6a0213f644acefd433e8918afca3da76
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1213
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

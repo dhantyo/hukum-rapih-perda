@@ -1,0 +1,26 @@
+id: perda-kab-pamekasan_2_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-pamekasan_2_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/405662/PERDA_NOMOR_2_TAHUN_2025-Pengelolaan_Keuangan_Daer.pdf
+sha256: dbc0f290bd3855ec9865a62cb09639f60a136da336ff4a16fd69db7bd882b1c6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 102
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 83]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 24187
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-prov-jambi_13_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-prov-jambi_13_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/244582/76.%20Perda%20No.13-Th-2001.pdf
+sha256: dfce1968c3e5e17382828f7fd503d742be626fb6a339fef517e9cb7a772146ec
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1881
+  known: 0.869
+  low_pages: []
+  doubtful_pages: [4, 5, 6, 9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [87% of the words are known]

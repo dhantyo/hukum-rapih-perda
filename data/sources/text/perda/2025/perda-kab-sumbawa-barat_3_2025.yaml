@@ -1,0 +1,26 @@
+id: perda-kab-sumbawa-barat_3_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-sumbawa-barat_3_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/415220/PERDA%20KSB%20NOMOR%203%20TAHUN%202025%20TENTANG%20PERUBAHAN%20APBD%20TA%202025.pdf
+sha256: 66663845f16758b9037eca44cf94c641731b42e326f17ccddc2d3f48cd87815c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2052
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

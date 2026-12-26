@@ -1,0 +1,26 @@
+id: perda-kab-morowali_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-morowali_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/316566/PERDA%20NO%202%20TAHUN%202023%20TENTANG%20Perubahan%20Atas%20Perda%20No%205%20Tahun%202020%20tentang%20Pemilihan,%20Pengangkatan%20dan%20Pemberhentian%20Kepala%20Desa.pdf
+sha256: 2d7d1b4aa54042782d650762c44f5412ba82db36125e58ea40452ac9324e9849
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2170
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
