@@ -1,0 +1,26 @@
+id: perda-kab-mahakam-ulu_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-mahakam-ulu_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/280099/Perda%20Mahulu%2001-2019%20ttg%20Bentuk%20%26%20Tata%20Cara%20Penggunaan%20Lambang%20Daerah%20Kab.Mahulu.pdf
+sha256: 0b5c229ef38055488ed551359a58a50fb425594ba391e2724fab2f47297368a3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1682
+  known: 0.951
+  low_pages: []
+  doubtful_pages: [8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

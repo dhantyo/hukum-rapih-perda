@@ -1,0 +1,26 @@
+id: perda-kab-murung-raya_4_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-murung-raya_4_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/239690/Perda%204%20tahun%202017.pdf
+sha256: 56e0fd03b991dab2ddab3845047bd69d1b73532f3b494003d97a99b1d92d4c41
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2535
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

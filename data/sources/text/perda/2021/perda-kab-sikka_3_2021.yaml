@@ -1,0 +1,20 @@
+id: perda-kab-sikka_3_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-sikka_3_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/220334/Perda%203%202021%20Sistem%20Kesehatan%20Daerah.pdf
+sha256: 5d33de54d10b428ea79f891b35a08118f6608d57792eaa842912bf55bd57465b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 134
+quality:
+  words: 19929
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

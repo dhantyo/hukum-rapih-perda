@@ -1,0 +1,26 @@
+id: perda-kab-luwu-timur_24_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-luwu-timur_24_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/396153/PERBUP%20NO.24%20TAHUN%202012%20TTG%20ALOKASI%20DANBAN%20PEMKAB.LUTIM%20KEPADA%20PEMDES%20DARI%20PPB%20%26%20BANGDES%20%26%20PERKOTAAN_01.pdf
+sha256: e91f78ecd871e70948e3f91618dc7147f27d2a35b06508bf284571ed8af3e2e5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1128
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

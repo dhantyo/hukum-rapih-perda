@@ -1,0 +1,26 @@
+id: perda-kab-nganjuk_5_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-nganjuk_5_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/369326/PERDA_2023-5_TTG_APBD_2024.pdf
+sha256: 77575b7bd9e3a9d08f5bae0b247db5321c7da5028c45b888b7ec3d9530f1e03f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2985
+  known: 0.987
+  low_pages: []
+  doubtful_pages: [12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

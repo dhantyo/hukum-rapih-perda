@@ -1,0 +1,26 @@
+id: perda-kab-tapin_06_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-tapin_06_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/131958/PERDA%2006%20TAHUN%202019.pdf
+sha256: 65b05cff785cedce52c4474a5751ad3d39603e37aca34e826f13b6248e5512a0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2552
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
