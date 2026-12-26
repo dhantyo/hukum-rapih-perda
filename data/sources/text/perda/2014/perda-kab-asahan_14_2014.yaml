@@ -1,0 +1,21 @@
+id: perda-kab-asahan_14_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-asahan_14_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/20399/Perda%2014_2014_Perubahaan%20Perda%2012_2011_Retribusi%20jasa%20umum.pdf
+sha256: 0dffb6ca354fc21e8ff1bcd808164921cc531be0ac0fbcd0baa39b04202b2bd2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+quality:
+  words: 4079
+  known: 0.89
+  low_pages: [20, 21]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [89% of the words are known, 'page 20: under 70% of its words known', 'page 21: under 70% of
+    its words known']

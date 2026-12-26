@@ -1,0 +1,26 @@
+id: perda-kab-konawe-selatan_1_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-konawe-selatan_1_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/5102/Perda%20Konawe%20Selatan%20No.%2001%20Tahun%202014.pdf
+sha256: 5349cb151fb27e168572af3f94e4a0ebb587c2f80025cf8c2f915a0117b737c6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2562
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-bandar-lampung_05_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-bandar-lampung_05_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/378814/Peraturan%20Daerah%20Kota%20Bandar%20Lampung%20Nomor%2005%20Tahun%202012%20Tentang%20Pinjaman%20Daerah.pdf
+sha256: 3bdb2c16e7e28361b6442206d1985e3054d0e34dde067e1a89b026e8be69721f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 1894
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

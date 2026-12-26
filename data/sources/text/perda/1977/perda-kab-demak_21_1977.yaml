@@ -1,0 +1,26 @@
+id: perda-kab-demak_21_1977
+jenis: perda
+tahun: '1977'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1977/perda-kab-demak_21_1977.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/353049/Perda%20Kab.%20Demak%20Tahun%201977%20No%2021_ocr.pdf
+sha256: 1ccf4cb213f563ae41d015db886f99a0d7383f3895afcebb2f2f4a9d0d342ec2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2368
+  known: 0.803
+  low_pages: []
+  doubtful_pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [80% of the words are known]

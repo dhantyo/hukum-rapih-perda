@@ -1,0 +1,26 @@
+id: perda-kab-kepulauan-anambas_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-kepulauan-anambas_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/326809/PERBUP%20Kep.%20Anambas%20No.%201%20Tahun%202021.pdf
+sha256: 22acd3fc82caa6bf06479ce833e740068722f52484ff024348baa14a5ac33095
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2769
+  known: 0.977
+  low_pages: []
+  doubtful_pages: [7, 15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
