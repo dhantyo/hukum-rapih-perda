@@ -1,0 +1,26 @@
+id: perda-kab-pakpak-bharat_2_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-pakpak-bharat_2_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/410886/Perda%20Pakpak%20Bharat%20No%202%20Tahun%202026.pdf
+sha256: 9a3244e12ce8fac7e819c6615e95094521819e77f0da76939dcb2199bf09b98c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 43
+ocr:
+  engine: indra
+  version: 1
+  pages: [34, 41, 42]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 7685
+  known: 0.931
+  low_pages: []
+  doubtful_pages: [41, 42]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

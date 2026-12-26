@@ -1,0 +1,20 @@
+id: perda-prov-sumatera-barat_8_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-prov-sumatera-barat_8_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/255405/Perda%20Sumbar%202019-8.pdf
+sha256: 4215c5b3117c95fb2d693132b450ececce3ed6b8632f2183d021f6e742381ed8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 42
+quality:
+  words: 5990
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

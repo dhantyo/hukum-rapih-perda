@@ -1,0 +1,20 @@
+id: perda-prov-bali_2_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-prov-bali_2_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/5419/perda-2-2017.pdf
+sha256: f61deffbef0f3f7307c5dd6a8f2ec57697183b716498010240b07df320acaf3f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 1584
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
