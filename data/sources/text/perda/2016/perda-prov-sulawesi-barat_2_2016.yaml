@@ -1,0 +1,20 @@
+id: perda-prov-sulawesi-barat_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-prov-sulawesi-barat_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/18857/Perda%20No.%202%20Tahun%202016.pdf
+sha256: 2d8cb5b01abde968c19663ca588fce68f6b84e286c4d7e13c69c55f38d20f7cd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 54
+quality:
+  words: 11370
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

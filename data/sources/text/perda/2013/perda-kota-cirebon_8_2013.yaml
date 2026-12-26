@@ -1,0 +1,20 @@
+id: perda-kota-cirebon_8_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kota-cirebon_8_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/193685/PERDA82013.pdf
+sha256: 9620a147cb426fefb08a3558d01f9e5c500ee172b0daa058b10ea3e7ad131877
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 26
+quality:
+  words: 5816
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

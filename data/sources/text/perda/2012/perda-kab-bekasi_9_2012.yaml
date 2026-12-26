@@ -1,0 +1,20 @@
+id: perda-kab-bekasi_9_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-bekasi_9_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/341407/LD%20PERDA%20No.%209%20-%20Peningkatan%20kemampuan%20baca%20tulis%20Al-quran.pdf
+sha256: 908511c6c5dcf929e0e6178ac7b9fa2dce4788ec74a611c9a8926188cb10f02a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 2468
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

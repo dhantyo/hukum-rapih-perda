@@ -1,0 +1,20 @@
+id: perda-kab-sinjai_1_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-sinjai_1_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/100352/PERDA-NO.-1-TAHUN-2016.pdf
+sha256: e718c65ac1da82523d25fd8989f06009ed56b58f85ac16d7a6adeada45e984a5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 19
+quality:
+  words: 4123
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

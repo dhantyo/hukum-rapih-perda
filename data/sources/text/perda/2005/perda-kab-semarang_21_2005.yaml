@@ -1,0 +1,26 @@
+id: perda-kab-semarang_21_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kab-semarang_21_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/355926/Perda%20Kab.%20Semarang%202005%20No%2021_ocr.pdf
+sha256: 06246119d699fc54f4f5579993450eac19cb5f2053f2248c0dbf2d6845483b89
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1654
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
