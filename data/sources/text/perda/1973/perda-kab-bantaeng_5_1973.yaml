@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_5_1973
+jenis: perda
+tahun: '1973'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1973/perda-kab-bantaeng_5_1973.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401261/PERDA%20NOMOR%2005%20TAHUN%201973%20TENTANG%20RETRIBUSI%20STASIUN%20BENDI.pdf
+sha256: f7e1aa40f0c3fbd2f0480fff8ca90dca20dbdc044e345298413795ca124057fb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 2
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 198
+  known: 0.788
+  low_pages: []
+  doubtful_pages: [1, 2]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [79% of the words are known]
