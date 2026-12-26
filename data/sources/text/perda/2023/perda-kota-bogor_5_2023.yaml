@@ -1,0 +1,20 @@
+id: perda-kota-bogor_5_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-bogor_5_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/367944/20240216100529.pdf
+sha256: e3a6ed9e12c7ea5a7f3eca9f3104acb574bd47779ea24f66e239725b907cbe13
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 2333
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

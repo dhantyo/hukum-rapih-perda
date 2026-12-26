@@ -1,0 +1,26 @@
+id: perda-kab-bengkulu-tengah_16_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-bengkulu-tengah_16_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/265735/2016-16%20Perda.pdf
+sha256: 4be67bcb6a08963fb6c1dcc4de4681ae0d918e397c53d92bffcfdb333886f9be
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1261
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

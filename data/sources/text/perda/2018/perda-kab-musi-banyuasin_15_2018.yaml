@@ -1,0 +1,26 @@
+id: perda-kab-musi-banyuasin_15_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-musi-banyuasin_15_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/96146/NOMOR%2015-PERUBAHAN%20ATAS%20PERATURAN%20DAERAH%20NOMOR%204%20TAHUN%202010%20TENTANG%20PAJAK%20AIR%20TANAH.pdf
+sha256: 093969deee2eaf42e5dcd45aee3f4482a0e0843eb4dde2d964ce4d612a9b4c89
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1121
+  known: 0.989
+  low_pages: []
+  doubtful_pages: [7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

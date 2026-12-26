@@ -1,0 +1,26 @@
+id: perda-kab-buru_1_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-buru_1_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/21860/Perda%20Kabupaten%20Buru%20Nomor%201%20Tahun%202012.pdf
+sha256: c02b5a66f61eed666da5a3d79ebed52f9625d5bf51f94529ee9e966f2b0df25f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1739
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
