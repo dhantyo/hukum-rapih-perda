@@ -1,0 +1,26 @@
+id: perda-kab-natuna_7_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-natuna_7_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/98003/PERATURAN%20DAERAH%20KABUPATEN%20NATUNA%20NOMOR%207%20TAHUN%202017%20TENTANG%20PENCABUTAN%20PERATURAN%20DAERAH%20NOMOR%2040%20TAHUN%202008%20TENTANG%20RETRIBUSI%20IZIN%20PENGAMBILAN%20HASIL%20HUTAN%20IKUTAN%20NON%20KAYU.pdf
+sha256: 71be65cd4185ee800c3ee38182504b5979e4b9234b36933dfc333006aab9821f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 450
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
