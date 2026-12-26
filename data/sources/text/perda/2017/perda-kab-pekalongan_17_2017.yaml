@@ -1,0 +1,26 @@
+id: perda-kab-pekalongan_17_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-pekalongan_17_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/329903/Perda%20Kab.%20Pekalongan%20Tahun%202017%20No%2017_ocr.pdf
+sha256: 42d3cc6d917bdcfaf6830aede2361036d5b5cccbfe5c16b361cb549109ef9f99
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 322
+ocr:
+  engine: indra
+  version: 1
+  pages: [13, 15, 19, 208, 312, 314, 315, 316, 317, 318, 319, 320, 321, 322]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 46199
+  known: 0.984
+  low_pages: []
+  doubtful_pages: [19, 314]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

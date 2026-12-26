@@ -1,0 +1,27 @@
+id: perda-kab-nganjuk_4_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-nganjuk_4_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/244956/PERDA%204-2018%20SALINAN.pdf
+sha256: 409b05ecc0b30e0ad7246bf23b2f29c3039db06cb20d4e7bf2b7616ebf3452fd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 37
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 7124
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

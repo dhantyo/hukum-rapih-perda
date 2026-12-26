@@ -1,0 +1,26 @@
+id: perda-prov-jambi_9_1996
+jenis: perda
+tahun: '1996'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1996/perda-prov-jambi_9_1996.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/41863/Perda-Prov.-Jambi-No.9-Th-1996-ttg-Perubahan-APBD-TA-1996-1997.pdf
+sha256: eb4e30cd033b44ee5a3b4c388f9560e4307bdfb777fe705e84e94dd8bb14a825
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 533
+  known: 0.957
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

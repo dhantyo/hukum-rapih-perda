@@ -1,0 +1,26 @@
+id: perda-prov-bengkulu_6_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-bengkulu_6_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/154895/Perda%20Provinsi%20Bengkulu%202020-6%20Perubahan%20Ketiga%20Perda%209%202011%20Retribusi%20Jasa%20Umum.pdf
+sha256: c662d4038e788959065b59dd110468f23f269ea4888167c6578c67b1560c0d34
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 925
+  known: 0.954
+  low_pages: []
+  doubtful_pages: [4, 6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-ciamis_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-ciamis_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/323361/2%20TAHUN%202016%20ubah%207%20Tahun%202012%20RETRIBUSI%20PEMAKAIAN%20KEKAYAAN%20DAERAH.pdf
+sha256: d52e5a31350b4f1ac490b86303a07fd5de173d5c583324315ff8ea2afa71a66a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 2127
+  known: 0.957
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

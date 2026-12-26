@@ -1,0 +1,20 @@
+id: perda-kota-bandar-lampung_7_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-bandar-lampung_7_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/105506/PERDA%20B.LAMPUNG%2007.2015.pdf
+sha256: 13a5da83983d7e4a24f693beedde36b7e16af610b0f4b20cad890d9a83fab915
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 22
+quality:
+  words: 4325
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

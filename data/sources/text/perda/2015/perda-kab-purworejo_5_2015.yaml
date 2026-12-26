@@ -1,0 +1,20 @@
+id: perda-kab-purworejo_5_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-purworejo_5_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/208359/PERDA%20NO%205%20TH%202015%20(BENCANA).pdf
+sha256: 6deb1fbcfbae6cb6c61ec55033e83dbb2fbf4b8df1257d12e2ccf6aa5bddf20f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 45
+quality:
+  words: 8708
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

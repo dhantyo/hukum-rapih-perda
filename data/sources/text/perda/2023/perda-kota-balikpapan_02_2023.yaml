@@ -1,0 +1,26 @@
+id: perda-kota-balikpapan_02_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-balikpapan_02_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/329191/Perda%20Balikpapan%2002-2022%20ttg%20Pencabutan%20Perda%205-2012%20ttg%20Administrasi%20Kependudukan.pdf
+sha256: 44407a69982ab3dc889e2eec733b80144c2f64b7442d303d58a1b3f916b44d42
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 435
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-prov-daerah-khusus-ibukota-jakarta_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-prov-daerah-khusus-ibukota-jakarta_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/323247/Perda%20DKI%20Jakarta%20No.%202%20Tahun%202023.pdf
+sha256: 31ce55c06a3cf49774e0750b48a862a7195302a705e00aa6bbe57ab1ae9464e3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1658
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
