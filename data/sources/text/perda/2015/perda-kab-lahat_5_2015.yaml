@@ -1,0 +1,20 @@
+id: perda-kab-lahat_5_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-lahat_5_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/1327/Perda-No.-5-Tentang-perubahan-APBD-TA-2015.pdf
+sha256: 4a831b8dc0ea60b6d2fe06fe02699b8e32bc04754742666c152b722a317b753f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+quality:
+  words: 2053
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [11]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 11: a picture and no text']

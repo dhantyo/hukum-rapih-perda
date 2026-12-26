@@ -1,0 +1,26 @@
+id: perda-kab-tuban_18_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-tuban_18_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/233252/Tahun%202013%20No%2018.pdf
+sha256: 1f514c073697add5303bc8b7a01e9c19c15ec55c1f7098a6185d6cbb9dc89b21
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1874
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
