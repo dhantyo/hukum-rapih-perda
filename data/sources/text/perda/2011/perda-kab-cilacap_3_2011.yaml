@@ -1,0 +1,26 @@
+id: perda-kab-cilacap_3_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-cilacap_3_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/360989/Perbup%20Kab%20Cilacap%20Tahun%202011%20No%203_ocr.pdf
+sha256: 5fb2f3c0e34a5f90833310afce456b3eef4e3bfc99f883878cd16f2fff7bce7f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 956
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

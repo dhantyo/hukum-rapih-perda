@@ -1,0 +1,20 @@
+id: perda-kota-bogor_8_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-bogor_8_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/312420/8.%20PERDA%20NOMOR%208%20TAHUN%202022%20TENTANG%20PERIZINAN%20BERUSAHA.pdf
+sha256: d357a2fb748533701dd1009290e9df72cd33f9642e7755980021facbc673bf91
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 35
+quality:
+  words: 4588
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

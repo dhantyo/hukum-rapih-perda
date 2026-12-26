@@ -1,0 +1,20 @@
+id: perda-kota-cimahi_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-cimahi_5_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/190363/Perda%20Nomor%205%20Tahun%202020%20tentang%20Penyelenggaraan%20Sistem%20Informasi%20Jasa%20Konstruksi(security).pdf
+sha256: b6d14dd15519120d10e8e522a45e9d0f382419c4b103685e00ceab32248b2077
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 951
+  known: 0.976
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
