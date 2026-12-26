@@ -1,0 +1,20 @@
+id: perda-kota-banjar_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-banjar_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/127870/PERDA%20NOMOR%201%20TAHUN%202019%20TTG%20PENYELENGGARAAN%20Kesejahteraan%20Sosial.pdf
+sha256: f3131749468645078ac11a76cd2c9cb1a7f592fdf3c7193fe82fe0899e0033ca
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 35
+quality:
+  words: 6117
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
