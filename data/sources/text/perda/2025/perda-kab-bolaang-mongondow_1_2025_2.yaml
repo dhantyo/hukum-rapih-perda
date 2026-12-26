@@ -1,0 +1,20 @@
+id: perda-kab-bolaang-mongondow_1_2025_2
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-bolaang-mongondow_1_2025_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/400081/Perda%20No.%201%20Tahun%202025%20Lamp.pdf
+sha256: 14e5684a0b2d380b57792032a1c09b27972bc73e1efd9a0be661eb8dc6727ce3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 379
+quality:
+  words: 75290
+  known: 0.973
+  low_pages: [47, 141]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 47: under 70% of its words known', 'page 141: under 70% of its words known']

@@ -1,0 +1,42 @@
+id: perda-prov-bali_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-prov-bali_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/319468/2023pd0051002prov.pdf
+sha256: a4b90bdfe721893528f71b888a4e0b1032a3f8a749027efe6dcb7ade76529073
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 323
+quality:
+  words: 73337
+  known: 0.951
+  low_pages: [22, 23, 24, 25, 269, 270, 271, 272, 283]
+  doubtful_pages: []
+  blank_pages: [165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182,
+    183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 307, 308, 309,
+    310, 311, 312, 313, 314, 315, 316, 317, 318, 319, 320, 321, 322]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 22: under 70% of its words known', 'page 23: under 70% of its words known', 'page 24:
+    under 70% of its words known', 'page 25: under 70% of its words known', 'page 269: under 70% of its
+    words known', 'page 270: under 70% of its words known', 'page 271: under 70% of its words known',
+  'page 272: under 70% of its words known', 'page 283: under 70% of its words known', 'page 165: a picture
+    and no text', 'page 166: a picture and no text', 'page 167: a picture and no text', 'page 168: a picture
+    and no text', 'page 169: a picture and no text', 'page 170: a picture and no text', 'page 171: a picture
+    and no text', 'page 172: a picture and no text', 'page 173: a picture and no text', 'page 174: a picture
+    and no text', 'page 175: a picture and no text', 'page 176: a picture and no text', 'page 177: a picture
+    and no text', 'page 178: a picture and no text', 'page 179: a picture and no text', 'page 180: a picture
+    and no text', 'page 181: a picture and no text', 'page 182: a picture and no text', 'page 183: a picture
+    and no text', 'page 184: a picture and no text', 'page 185: a picture and no text', 'page 186: a picture
+    and no text', 'page 187: a picture and no text', 'page 188: a picture and no text', 'page 189: a picture
+    and no text', 'page 190: a picture and no text', 'page 191: a picture and no text', 'page 192: a picture
+    and no text', 'page 193: a picture and no text', 'page 194: a picture and no text', 'page 195: a picture
+    and no text', 'page 196: a picture and no text', 'page 197: a picture and no text', 'page 198: a picture
+    and no text', 'page 199: a picture and no text', 'page 307: a picture and no text', 'page 308: a picture
+    and no text', 'page 309: a picture and no text', 'page 310: a picture and no text', 'page 311: a picture
+    and no text', 'page 312: a picture and no text', 'page 313: a picture and no text', 'page 314: a picture
+    and no text', 'page 315: a picture and no text', 'page 316: a picture and no text', 'page 317: a picture
+    and no text', 'page 318: a picture and no text', 'page 319: a picture and no text', 'page 320: a picture
+    and no text', 'page 321: a picture and no text', 'page 322: a picture and no text']

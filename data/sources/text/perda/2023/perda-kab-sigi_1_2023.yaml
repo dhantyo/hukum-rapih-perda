@@ -1,0 +1,20 @@
+id: perda-kab-sigi_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-sigi_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/330729/Perda_Nomor_1_Tahun_2023_tentang_Fasilitasi_Penyelenggaraan_Pesantren.pdf
+sha256: d633677035afe649602875ede8ab8508d3d5481e5388201f4b96f16acecc01d8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+quality:
+  words: 4065
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
