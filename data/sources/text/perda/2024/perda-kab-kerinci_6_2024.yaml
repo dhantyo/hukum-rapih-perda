@@ -1,0 +1,27 @@
+id: perda-kab-kerinci_6_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-kerinci_6_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/373655/Perda%20Kerinci%20Nomor%206%20Tahun%202024.pdf
+sha256: 6bf4587e130d25c404f9d3c42d6ff0e22e6660bb354904b1678dffd4270c48a5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 37
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6667
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

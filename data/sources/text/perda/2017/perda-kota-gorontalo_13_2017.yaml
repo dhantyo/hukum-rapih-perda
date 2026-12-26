@@ -1,0 +1,26 @@
+id: perda-kota-gorontalo_13_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-gorontalo_13_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/57311/Perda%20Kota%20Gorontalo%20No%2013%20th%202017%20ttg%20Pertanggungjawaban%20Pelaksanaan%20APBD%20TA%202016.pdf
+sha256: 5c087d46fb9f8ce6be37d42aa9d84e48b8069a3c2ac3852f24a3220bc6fd3f89
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1495
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

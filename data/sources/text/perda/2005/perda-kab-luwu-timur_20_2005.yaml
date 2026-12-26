@@ -1,0 +1,26 @@
+id: perda-kab-luwu-timur_20_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kab-luwu-timur_20_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/404490/PERDA%20NO.20%20TAHUN%202005%20TTG%20RETRIBUSI%20USAHA%20PERINDUSTRIAN%20%26%20PERDAGANGAN_01.pdf
+sha256: 0cd98f9d70102acefcc9ac30ebd9f47b655e5f75cbcd161b2c4b52d308fac2dd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3729
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
