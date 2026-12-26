@@ -1,0 +1,26 @@
+id: perda-kab-pamekasan_18_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-pamekasan_18_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/49984/PERDA%20NOMOR%2018%20TAHUN%202012-PERUBAHAN%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TAHUN%20ANGGARAN%202012.pdf
+sha256: 6d19f6057a58fa78e27bfdb8be9cc80110778dec833b555da140eda74eeadca1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2199
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

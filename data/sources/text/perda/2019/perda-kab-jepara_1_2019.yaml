@@ -1,0 +1,20 @@
+id: perda-kab-jepara_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-jepara_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/201005/Peraturan%20Daerah%20Nomor%201%20Tahun%202019%20Tentang%20Penyelenggaraan%20Perhubungan.pdf
+sha256: 7b08deba3676a1cd9c081a5e110979af9752607380cc557593fad9553977e823
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 74
+quality:
+  words: 17717
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

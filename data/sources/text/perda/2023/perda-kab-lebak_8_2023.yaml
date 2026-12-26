@@ -1,0 +1,21 @@
+id: perda-kab-lebak_8_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-lebak_8_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/346056/SALINAN%20PERDA%20NOMOR%208%20TAHUN%202023%20TENTANG%20PAJAK%20DAERAH%20DAN%20RETRIBUSI%20DAERAH.pdf
+sha256: b50262ddc4d793d51c5469a5cac024376302a7711a588879e689a9a8c3c6e72d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 282
+quality:
+  words: 31853
+  known: 0.939
+  low_pages: [179, 243, 246]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 179: under 70% of its words known', 'page 243: under 70% of its words known', 'page 246:
+    under 70% of its words known']

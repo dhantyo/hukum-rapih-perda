@@ -1,0 +1,22 @@
+id: perda-kota-gorontalo_2_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-gorontalo_2_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/5039/perda%20no%202%20tahun%202011%20tentang%20pajak%20reklame.pdf
+sha256: db1aaa29a34546008c4fc3cc14205f416aa43b30c951109966639acf6efbe719
+bpk_sha256: 872dc41c7f62407cdfcd162003bf4e76c1dde0970629e6cee4fc6e9c78e0749a
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 24
+quality:
+  words: 4665
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
