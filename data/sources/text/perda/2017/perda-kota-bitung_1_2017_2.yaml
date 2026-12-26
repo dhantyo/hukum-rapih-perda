@@ -1,0 +1,26 @@
+id: perda-kota-bitung_1_2017_2
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-bitung_1_2017_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/285908/Perda%20No.%201%20Tahun%202016.pdf
+sha256: e12b3fdd48416806b6fc2243fc9e22184c36fa57f641849009812b8ffc0aca03
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 848
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-pamekasan_5_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-pamekasan_5_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/49921/PERDA%20NOMOR%205%20TAHUN%202012-KESEJAHTERAAN%20LANJUT%20USIA.pdf
+sha256: 13c3d10dfc7ff71f42af8e5255a2bff16c52235ec28e725fc3611a17fd7d446f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4315
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

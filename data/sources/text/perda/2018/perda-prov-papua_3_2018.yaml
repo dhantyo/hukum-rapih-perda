@@ -1,0 +1,20 @@
+id: perda-prov-papua_3_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-papua_3_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/116404/PERDA%20NOMOR%203%20TAHUN%202018.pdf
+sha256: d1c2bb7abfb34802513699152e578b2396d7cba310ec02c84279267c98f9a861
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+quality:
+  words: 2235
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

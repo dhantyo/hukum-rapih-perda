@@ -1,0 +1,23 @@
+id: perda-prov-sumatera-selatan_9_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-prov-sumatera-selatan_9_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/226979/PERDA%20NO.9%20THN%202009.pdf
+sha256: 678fd78b9be5ddae4e1ccf7d63b000248d74915764ebf0dcd3f90385df45dce7
+bpk_sha256: 44540b26a9c2e43d733e22bbbe718f42e2ce9de6f7ecf0aaaf49fec7ce163a01
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 1780
+  known: 0.756
+  low_pages: [6, 12]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [76% of the words are known, 'page 6: under 70% of its words known', 'page 12: under 70% of
+    its words known']

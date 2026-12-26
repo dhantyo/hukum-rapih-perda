@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-tengah_2_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-prov-sulawesi-tengah_2_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/258092/(216)%20(%20NOMOR%202%20TAHUN%202011%20)%20PERTANGGUNGJAWABAN%20PELAKSANAAN%20APBD%20PROPINSI%20SULAWESI%20TENGAH%20TAHUN%20ANGGARAN%202010.pdf
+sha256: 5673800ee8eee78981c06a541ab840f13abcfd17aa0f22fe3fca05af97f55f9c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1399
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

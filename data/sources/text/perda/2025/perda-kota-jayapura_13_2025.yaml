@@ -1,0 +1,26 @@
+id: perda-kota-jayapura_13_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kota-jayapura_13_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/397729/Perwal%20Nomor%2013%20Tahun%202025.pdf
+sha256: 07c0c48f5e546310a5d819a6b3b737c9abdf2f88390ae277a5d4d69edad141d0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1208
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

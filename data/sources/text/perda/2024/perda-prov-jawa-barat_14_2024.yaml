@@ -1,0 +1,27 @@
+id: perda-prov-jawa-barat_14_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-prov-jawa-barat_14_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/376274/2024pd0320014.pdf
+sha256: 0a567d6cb0d42cbdcde311a8d5e70d9bdabc0cbe6f35820823339e9b5402cbd2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 2984
+ocr:
+  engine: indra
+  version: 1
+  pages: [10, 11, 12, 14, 34, 1194, 2455, 2460, 2468, 2478, 2920, 2969, 2971, 2973, 2976, 2978, 2981,
+    2983]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 614047
+  known: 0.98
+  low_pages: []
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

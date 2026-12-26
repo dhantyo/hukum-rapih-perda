@@ -1,0 +1,26 @@
+id: perda-kab-kutai-kertanegara_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-kutai-kertanegara_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/351051/Perda%20Kukar%2001-2023%20ttg%20PENYELENGGARAAN%20PERPUSTAKAAN%27.pdf
+sha256: 92ac42afadac84cc04fc94deb70020e641b14a584360e51dda8d649983b33164
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 26
+ocr:
+  engine: indra
+  version: 1
+  pages: [21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4482
+  known: 0.99
+  low_pages: []
+  doubtful_pages: [21]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
