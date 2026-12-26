@@ -1,0 +1,25 @@
+id: perda-kab-tabanan_9_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-tabanan_9_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/407890/peraturan-daerah-9-tbn-2025.pdf
+sha256: 8797af427277633fe25548fafb09091b5880128567c75a972257db2163ed389a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 322
+quality:
+  words: 69203
+  known: 0.917
+  low_pages: [56, 64, 65, 66, 67, 72, 74, 77, 79, 80, 111, 112, 114, 148]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 56: under 70% of its words known', 'page 64: under 70% of its words known', 'page 65:
+    under 70% of its words known', 'page 66: under 70% of its words known', 'page 67: under 70% of its
+    words known', 'page 72: under 70% of its words known', 'page 74: under 70% of its words known', 'page
+    77: under 70% of its words known', 'page 79: under 70% of its words known', 'page 80: under 70% of
+    its words known', 'page 111: under 70% of its words known', 'page 112: under 70% of its words known',
+  'page 114: under 70% of its words known', 'page 148: under 70% of its words known']

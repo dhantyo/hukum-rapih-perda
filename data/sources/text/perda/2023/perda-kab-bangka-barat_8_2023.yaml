@@ -1,0 +1,26 @@
+id: perda-kab-bangka-barat_8_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-bangka-barat_8_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/347179/PERDA%20Nomor%208%20Tahun%202023%20Perubahan%20Anggaran%20Pendapatan%20dan%20Belanja%20Daerah%20Tahun%20Anggaran%202023.pdf
+sha256: 9243da3d6654b10ddfae627065fda3171e4020083aa1bf1a987a48bc69c09d6b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2700
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
