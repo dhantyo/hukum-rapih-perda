@@ -1,0 +1,26 @@
+id: perda-prov-papua-barat_4_2009_3
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-prov-papua-barat_4_2009_3.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/117544/Perda%20PB%20Nomor%204%20Tahun%202009%20-%20Lampiran.pdf
+sha256: d740f6f20f58c110b6075d0193a10637bd25eb946fad84da709a731da42a6c98
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1989
+  known: 0.923
+  low_pages: []
+  doubtful_pages: [3, 13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

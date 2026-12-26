@@ -1,0 +1,26 @@
+id: perda-kab-kutai-timur_04_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-kutai-timur_04_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/238057/PERDA%204-2016%20ttg%20Pengelolaan%20Zakat%20di%20Kabupaten%20Kutai%20Timur.pdf
+sha256: b2686baecfd7071c23ecf00a411a387adbb2ed9fd609a4e4fd63723f87b886fd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2149
+  known: 0.939
+  low_pages: []
+  doubtful_pages: [8, 9, 10, 12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

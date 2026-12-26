@@ -1,0 +1,26 @@
+id: perda-kab-batang_10_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-batang_10_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/6384/Perda%20Kab%20Batang%20Nomor%2010%20Tahun%202016.pdf
+sha256: 8cc12d42cf3b77646fdb179a59829c2aff93fe246e77a78c66178a98fc572fd8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1952
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

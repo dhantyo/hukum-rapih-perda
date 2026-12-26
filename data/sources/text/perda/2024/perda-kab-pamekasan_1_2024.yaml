@@ -1,0 +1,26 @@
+id: perda-kab-pamekasan_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-pamekasan_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/355533/PERDA_NOMOR_1_TAHUN_2024-Pajak_Daerah_dan_Retribus1.pdf
+sha256: ce1bdc47ef0f859eb4f087ec2397441673278f0f50263021d7f9e2b33d5b3c3c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 135
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 51, 97, 105, 106, 108, 109, 110, 111, 112, 116, 119, 125, 134, 135]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 23828
+  known: 0.977
+  low_pages: []
+  doubtful_pages: [105, 108]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

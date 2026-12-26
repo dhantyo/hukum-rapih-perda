@@ -1,0 +1,20 @@
+id: perda-kota-mojokerto_14_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-mojokerto_14_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/77178/PERDA%2014-2017%20TTG%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TAHUN%20ANGGARAN%202018.pdf
+sha256: 60b4ac46976e5c095bddc181166dbd2aaeab82baca0220706bf145963782f771
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 1677
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

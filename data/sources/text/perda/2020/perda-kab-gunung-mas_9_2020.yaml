@@ -1,0 +1,26 @@
+id: perda-kab-gunung-mas_9_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-gunung-mas_9_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/268469/Perda%20Kab%20Gunung%20Mas%20No%209%20Tahun%202020.pdf
+sha256: d9b3ed63624c28c65995c72e25cf04b9cecbf0e83b6f113274160e4db9685ee5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3426
+  known: 0.978
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

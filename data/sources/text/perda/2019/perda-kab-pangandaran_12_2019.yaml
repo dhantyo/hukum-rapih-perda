@@ -1,0 +1,20 @@
+id: perda-kab-pangandaran_12_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-pangandaran_12_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/161280/PERDA%20NOMOR%2012%20TAHUN%202019.pdf
+sha256: 709fd92440cacd8e990262b41761d0b0da69473f80a8fc54d87695633a5916b4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 2192
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

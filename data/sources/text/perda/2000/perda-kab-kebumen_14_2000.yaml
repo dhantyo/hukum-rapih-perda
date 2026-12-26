@@ -1,0 +1,32 @@
+id: perda-kab-kebumen_14_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-kebumen_14_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/352859/Perda%20Kab%20Kebumen%20Tahun%202000%20No%2014_ocr.pdf
+sha256: 88c753af618f3e3d1a2b5f892b367f2c8c079f3aa70ee080022cc44ea887d70d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 32
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2705
+  known: 0.684
+  low_pages: [4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 26, 28]
+  doubtful_pages: [4, 6, 8, 10, 12, 14, 16, 18, 20, 22, 24, 25, 26, 28]
+  blank_pages: [2]
+  maps: []
+  languages: {}
+verdict: bad
+problems: [68% of the words are known, 'page 4: under 70% of its words known', 'page 6: under 70% of its
+    words known', 'page 8: under 70% of its words known', 'page 10: under 70% of its words known', 'page
+    12: under 70% of its words known', 'page 14: under 70% of its words known', 'page 16: under 70% of
+    its words known', 'page 18: under 70% of its words known', 'page 20: under 70% of its words known',
+  'page 22: under 70% of its words known', 'page 24: under 70% of its words known', 'page 26: under 70%
+    of its words known', 'page 28: under 70% of its words known', 'page 2: a picture and no text']

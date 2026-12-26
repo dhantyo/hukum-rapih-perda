@@ -1,0 +1,20 @@
+id: perda-kab-gresik_2_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-gresik_2_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/115964/PERDA_2_2019-Pedoman-Pengelolaan-Barang-Milik-Daerah.pdf
+sha256: 2d0124eae684dfd5de135a44c3f3f24767747d64c420290b08aa10ac7604148d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 263
+quality:
+  words: 45848
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
