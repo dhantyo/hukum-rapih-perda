@@ -1,0 +1,26 @@
+id: perda-kab-sarolangun_18_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-sarolangun_18_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/269132/371.%20PERDA-NO-18-TAHUN-2012.pdf
+sha256: 2162368108d54d90fe785f6657a07a0e3b84dac782b4d5a1c7f7d9d590ec7474
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2941
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

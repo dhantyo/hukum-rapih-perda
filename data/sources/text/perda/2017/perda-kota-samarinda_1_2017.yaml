@@ -1,0 +1,20 @@
+id: perda-kota-samarinda_1_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-samarinda_1_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/63909/LD.%20Perda%20No.1%20Th.2017%20Ttg%20Anggaran%20Pendapatan%20dan%20Belanja%20Daerah%20Tahun%20Anggaran%202017.Salinan.pdf
+sha256: 7c59adcabd420eaf409602a2e7b8b55df6cb855082e149b44a3ce375f8cf65bc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+quality:
+  words: 895
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

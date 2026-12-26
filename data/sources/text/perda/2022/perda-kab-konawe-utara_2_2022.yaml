@@ -1,0 +1,26 @@
+id: perda-kab-konawe-utara_2_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-konawe-utara_2_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/272271/PERDA%20KAB.%20KONUT%20NO%202%20TAHUN%202022.pdf
+sha256: b64a1d6c6ee6612b264788e11086592af9aacfddbad5c36d506ccb27fc30fc44
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1304
+  known: 0.94
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

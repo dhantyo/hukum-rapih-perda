@@ -1,0 +1,26 @@
+id: perda-kab-pamekasan_19_2013_5
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-pamekasan_19_2013_5.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/49836/PERDA%20NOMOR%2019%20TAHUN%202013-LAMPIRAN%20III.4.Kesatuan%20Bangsa%20dan%20Politik,%20Pemerintahan%20Umum.pdf
+sha256: 24f3058b9df9f0d5219acce568e9810c07c7a6540b797dfaa3426ebd43100b06
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1295
+  known: 0.973
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
