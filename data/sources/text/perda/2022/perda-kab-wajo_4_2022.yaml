@@ -1,0 +1,20 @@
+id: perda-kab-wajo_4_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-wajo_4_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/214375/PERBUP%20NOMOR%204%20TAHUN%202022%20TENTANG%20TP4%20MONITORING%20DAN%20EVALUASI%20BELANJA%20TIDAK%20TERDUGA.pdf
+sha256: 3326ff15f9a0fbb1c601661caf102c5d4efb0c046a94bf2ec1a0cecc6468f4c5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 2497
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
