@@ -1,0 +1,20 @@
+id: perda-kota-pasuruan_2_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-pasuruan_2_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/11892/Perda.02-2012.Pembentukan%20Perda.pdf
+sha256: d2682a783c9df888af912d70fc5bddc48b312c3b2e1ec4f64deab5f3d8eb84ed
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 65
+quality:
+  words: 15506
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-prov-maluku-utara_01_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-prov-maluku-utara_01_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/18812/PERATURAN%20DAERAH%20PROPINSI%20MALUKU%20UTARA%20NOMOR%20%2001%20TAHUN%202010%20TENTANG%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20PROPINSI%20MALUKU%20UTARA%20TAHUN%20ANGGARAN%202OIO.pdf
+sha256: 6f60881dd5959c8a4e21f8c932e8e45aaf0bd8c41f09793d561e851577427f0f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1361
+  known: 0.985
+  low_pages: []
+  doubtful_pages: [8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

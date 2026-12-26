@@ -1,0 +1,26 @@
+id: perda-kab-tapanuli-selatan_10_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-tapanuli-selatan_10_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/9191/PERDA%20NO%2010%20TAHUN%202016%20Tentang%20Gotong%20Royong%20Masyarakat%20Kab.Tapsel%20TA.2016.pdf
+sha256: 1d946dad73130b36e535f70ccf52bb505d8b65f386dfb8f0f967882612a7644c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3417
+  known: 0.977
+  low_pages: []
+  doubtful_pages: [12, 13, 14]
+  blank_pages: [22]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 22: a picture and no text']

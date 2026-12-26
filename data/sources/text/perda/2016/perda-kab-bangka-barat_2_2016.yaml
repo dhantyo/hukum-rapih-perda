@@ -1,0 +1,20 @@
+id: perda-kab-bangka-barat_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-bangka-barat_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/842/PERDA%20No.%202%20Tahun%202016_Perangkat%20Desa.pdf
+sha256: 465dd02e4dc6cf3fd844c975e396a7c5463c66889105ae9b6a00fc4600bfb2ca
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 2018
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
