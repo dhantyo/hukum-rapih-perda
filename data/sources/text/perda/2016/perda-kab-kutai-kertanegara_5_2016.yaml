@@ -1,0 +1,26 @@
+id: perda-kab-kutai-kertanegara_5_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-kutai-kertanegara_5_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/248352/PERDA%20NO%205%20TAHUN%202016%20TENTANG%20KEMITRAAN%20PELAKU%20USAHA%20DENGAN%20PELAKU%20OLAH%20RAGA.pdf
+sha256: 6406a707b4f711a3ea114a8684fa7efbf6f84993a004277aae6b4e14e7f24ca8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2684
+  known: 0.986
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

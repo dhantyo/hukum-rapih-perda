@@ -1,0 +1,20 @@
+id: perda-kab-ciamis_6_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-ciamis_6_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/193083/peraturan-daerah-kabupaten-ciamis-nomor-6-tahun-2015-tentang-penetapan-desa.pdf
+sha256: a087d3ca7eb34c093079658ecd1d3dcde92ecc0cb05327dfd353b124e2dbb4a4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 1877
+  known: 0.861
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [86% of the words are known]

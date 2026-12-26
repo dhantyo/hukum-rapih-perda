@@ -1,0 +1,26 @@
+id: perda-kab-kudus_10_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-kudus_10_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/293616/perda_nomor_10_tahun_2000.pdf
+sha256: 6729ec42bbf36ce3cb70947f2b45d6481128af5e54e313b32120bd795d6f40e2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2013
+  known: 0.973
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

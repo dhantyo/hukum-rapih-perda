@@ -1,0 +1,20 @@
+id: perda-kab-kerinci_5_2003
+jenis: perda
+tahun: '2003'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2003/perda-kab-kerinci_5_2003.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/30497/LD.PENERANGAN-JALAN.pdf
+sha256: 6f15842a1a54e9c719725b90358d249d44ea43f997d853eba027ee1c0d4f7614
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 33
+quality:
+  words: 3929
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

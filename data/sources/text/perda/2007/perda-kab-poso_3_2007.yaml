@@ -1,0 +1,20 @@
+id: perda-kab-poso_3_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-poso_3_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/111555/Perda%20No.%203%20Tahun%202007%20ttg%20Kec.%20Lore%20Timur.pdf
+sha256: d44ab1a23c1353bd92c8f3b81bbd899ee554f2e51e31e75515467e9d068d1eec
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+quality:
+  words: 789
+  known: 0.978
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
