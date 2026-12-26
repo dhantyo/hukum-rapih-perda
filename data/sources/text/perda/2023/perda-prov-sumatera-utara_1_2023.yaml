@@ -1,0 +1,26 @@
+id: perda-prov-sumatera-utara_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-prov-sumatera-utara_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/300989/Perda_1_2023_Sumut_Perusahaan%20Perseroan%20Daerah%20Penjamin%20Kredit%20Daerah%20Provinsi%20Sumatera%20Utara.pdf
+sha256: aa5fe82548bcf1780316f723457ba0040606ae6269bebcb9c20f47af92a9a738
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 53
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 47]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 8609
+  known: 0.946
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

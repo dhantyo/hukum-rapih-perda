@@ -1,0 +1,31 @@
+id: perda-kab-kotawaringin-timur_1_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-kotawaringin-timur_1_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/385265/Perda%20Kotim%20No.%201%20Tahun%202025.pdf
+sha256: fffe937c4209a1804a663be0b02eff4eb1fa4ce0611d5bfd30e74b3bc839d112
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 196
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 125, 126, 185, 186,
+    196]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 26905
+  known: 0.917
+  low_pages: [34, 45, 61, 62, 64, 66, 72, 87, 89, 161, 170]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 34: under 70% of its words known', 'page 45: under 70% of its words known', 'page 61:
+    under 70% of its words known', 'page 62: under 70% of its words known', 'page 64: under 70% of its
+    words known', 'page 66: under 70% of its words known', 'page 72: under 70% of its words known', 'page
+    87: under 70% of its words known', 'page 89: under 70% of its words known', 'page 161: under 70% of
+    its words known', 'page 170: under 70% of its words known']

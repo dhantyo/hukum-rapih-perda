@@ -1,0 +1,20 @@
+id: perda-kab-seruyan_9_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-seruyan_9_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/14763/PERDA%20NO%209%20TAHUN%202013%20Pencabutan%20Perda%20Nomor%2013%20Tahun%202006%20tentang%20Izin%20Usaha%20Jasa%20Konstruksi.pdf
+sha256: 2b6afcebddb318d87fd5d0da6c28fd794bd8c981c6abfb91f8c3f500e4a9234c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+quality:
+  words: 806
+  known: 0.96
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [5]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 5: a picture and no text']

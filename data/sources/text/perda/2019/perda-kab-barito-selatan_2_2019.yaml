@@ -1,0 +1,26 @@
+id: perda-kab-barito-selatan_2_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-barito-selatan_2_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/300131/Perda%20Barsel%20Nomor%202%20Tahun%202019.pdf
+sha256: 93c1809ff3421ea0923fefd1b51bc72cfce78db7bcfda173f8a8eed26170bfaa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2426
+  known: 0.994
+  low_pages: []
+  doubtful_pages: [12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

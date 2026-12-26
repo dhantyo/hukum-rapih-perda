@@ -1,0 +1,20 @@
+id: perda-kota-dumai_3_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-dumai_3_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/208984/3_PRD_2021.pdf
+sha256: bd1cbd90d6dc8e8216c849a895eef548edd01cf64d177817b0eb56d8f63bacaf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 24
+quality:
+  words: 5352
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
