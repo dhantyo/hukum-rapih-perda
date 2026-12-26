@@ -1,0 +1,20 @@
+id: perda-kab-ciamis_19_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-ciamis_19_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/322444/PERDA%2019%20Tahun%202019%20RENCANA%20PEMBANGUNAN%20INDUSTRI.pdf
+sha256: 0a3d2072e79806a1e36e0c300dbd138ae27ac01da363c146192d799954b73a5f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+quality:
+  words: 2345
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

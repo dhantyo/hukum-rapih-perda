@@ -1,0 +1,27 @@
+id: perda-kab-paser_5_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-paser_5_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/361676/perda-nomor-5-tahun-2024-tentang-penyelenggaraan-keolahragaan-daerah.pdf
+sha256: bccede48e38e0d557cfd8dfef782eee28763fbc3bf65a5d8c3dd68cac1b7517d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 32
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 7075
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [6]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 6: a picture and no text']
