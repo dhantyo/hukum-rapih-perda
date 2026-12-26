@@ -16,16 +16,19 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 1808
-  known: 0.951
-  low_pages: [4]
-  doubtful_pages: [4, 7]
-  blank_pages: [2, 6, 8, 14, 18, 21, 23, 25, 29, 31, 33, 37]
+  words: 1770
+  known: 0.968
+  low_pages: []
+  doubtful_pages: [7]
+  blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 4: under 70% of its words known', 'page 2: a picture and no text', 'page 6: a picture
-    and no text', 'page 8: a picture and no text', 'page 14: a picture and no text', 'page 18: a picture
-    and no text', 'page 21: a picture and no text', 'page 23: a picture and no text', 'page 25: a picture
-    and no text', 'page 29: a picture and no text', 'page 31: a picture and no text', 'page 33: a picture
-    and no text', 'page 37: a picture and no text']
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-26'
+  same: []
+  read: [2, 4, 6, 8, 14, 18, 21, 23, 25, 29, 31, 33, 37]
+  unreadable: []
+  edge_rows: {}
+verdict: ok
+problems: []

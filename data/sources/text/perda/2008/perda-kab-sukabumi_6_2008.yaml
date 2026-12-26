@@ -9,13 +9,22 @@ judge_version: 4
 read_on: '2026-12-25'
 pages: 9
 quality:
-  words: 1535
-  known: 0.907
+  words: 1809
+  known: 0.921
   low_pages: []
   doubtful_pages: []
-  blank_pages: [7, 8, 9]
+  blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 7: a picture and no text', 'page 8: a picture and no text', 'page 9: a picture and no
-    text']
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-26'
+  same: []
+  read: [7, 8, 9]
+  unreadable: []
+  edge_rows:
+    7: [43, 44, 45]
+    8: [0, 42, 43, 44]
+    9: [42, 43, 44]
+verdict: ok
+problems: []

@@ -11,12 +11,20 @@ judge_version: 4
 read_on: '2026-12-26'
 pages: 11
 quality:
-  words: 1799
-  known: 0.963
+  words: 2072
+  known: 0.968
   low_pages: []
   doubtful_pages: []
-  blank_pages: [4]
+  blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 4: a picture and no text']
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-26'
+  same: []
+  read: [4]
+  unreadable: []
+  edge_rows:
+    4: [0]
+verdict: ok
+problems: []

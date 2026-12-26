@@ -36,6 +36,12 @@ The queue files hold OCR's rows; the model is not shown them, so that it does no
 - Side-by-side signature blocks: the whole left one, then the whole right one.
 - A word cut off by the edge of the scan: copy the letters that show and put `⟦?⟧` for the rest
   (`Dae⟦?⟧`). Do not complete it, however obvious.
+- Read every value from its own place. Never fill a cell or row from another because they look alike or
+  should be equal, and never write transcripts with a script. A table too small to read is
+  `⟦tidak terbaca⟧` below its legible headings, and its page is drawn larger and read again.
+- An organisation chart is copied box by box, top level first. Of a photo of two facing pages, the whole
+  left page comes first; a facing page in mirror writing is left out. A page scanned upside down,
+  sideways or mirrored in full, dark print is read as it was printed.
 - `~` opens a line that is only a running header, footer, page number, catchword (`Pasal 11 ....`),
   scanner mark or website address.
 - A stamp that approves, legalises or promulgates the regulation (`DISAHKAN`, `DIUNDANGKAN`, with a date

@@ -15,19 +15,36 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 2915
-  known: 0.513
-  low_pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
-  doubtful_pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  words: 2896
+  known: 0.995
+  low_pages: []
+  doubtful_pages: [18]
   blank_pages: []
   maps: []
   languages: {}
-verdict: bad
-problems: [51% of the words are known, 'page 1: under 70% of its words known', 'page 2: under 70% of its
-    words known', 'page 3: under 70% of its words known', 'page 4: under 70% of its words known', 'page
-    5: under 70% of its words known', 'page 6: under 70% of its words known', 'page 7: under 70% of its
-    words known', 'page 8: under 70% of its words known', 'page 9: under 70% of its words known', 'page
-    10: under 70% of its words known', 'page 11: under 70% of its words known', 'page 12: under 70% of
-    its words known', 'page 13: under 70% of its words known', 'page 14: under 70% of its words known',
-  'page 15: under 70% of its words known', 'page 16: under 70% of its words known', 'page 17: under 70%
-    of its words known']
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-26'
+  same: []
+  read: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  unreadable: []
+  edge_rows:
+    1: [32, 33]
+    2: [36, 37]
+    3: [34, 35]
+    4: [36, 37]
+    5: [34, 35]
+    6: [35]
+    7: [33, 34]
+    8: [33, 34]
+    9: [33, 34]
+    10: [32, 33]
+    11: [33, 34]
+    12: [32, 33]
+    13: [34, 35]
+    14: [32, 33]
+    15: [33, 34]
+    16: [38]
+    17: [24]
+verdict: ok
+problems: []

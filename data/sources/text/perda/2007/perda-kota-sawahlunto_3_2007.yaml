@@ -18,13 +18,21 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 15451
+  words: 15683
   known: 0.973
   low_pages: []
   doubtful_pages: [12, 13, 14, 16]
-  blank_pages: [3, 18, 31, 32]
+  blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 3: a picture and no text', 'page 18: a picture and no text', 'page 31: a picture and
-    no text', 'page 32: a picture and no text']
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-26'
+  same: []
+  read: [3, 18, 31, 32]
+  unreadable: []
+  edge_rows:
+    18: [27]
+    32: [26]
+verdict: ok
+problems: []

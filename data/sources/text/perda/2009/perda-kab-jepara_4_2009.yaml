@@ -22,5 +22,12 @@ quality:
   blank_pages: [8]
   maps: []
   languages: {}
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-26'
+  same: []
+  read: []
+  unreadable: [8]
+  edge_rows: {}
 verdict: poor
 problems: ['page 8: a picture and no text']

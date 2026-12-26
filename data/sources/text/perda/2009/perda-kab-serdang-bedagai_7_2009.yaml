@@ -15,12 +15,20 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 1973
-  known: 0.965
+  words: 1964
+  known: 0.992
   low_pages: []
-  doubtful_pages: [2]
-  blank_pages: [12]
+  doubtful_pages: []
+  blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 12: a picture and no text']
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-26'
+  same: []
+  read: [2, 12]
+  unreadable: []
+  edge_rows:
+    2: [39]
+verdict: ok
+problems: []

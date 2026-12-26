@@ -18,16 +18,23 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 21191
-  known: 0.935
+  words: 21641
+  known: 0.936
   low_pages: [39, 41, 43, 44]
   doubtful_pages: [38, 39, 40, 41, 43, 44, 46, 47]
-  blank_pages: [25, 42, 57, 67, 88]
+  blank_pages: [42]
   maps: []
   languages:
     zh: [4]
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-26'
+  same: []
+  read: [25, 57, 67, 88]
+  unreadable: []
+  edge_rows:
+    25: [32, 69]
 verdict: poor
 problems: ['page 39: under 70% of its words known', 'page 41: under 70% of its words known', 'page 43:
-    under 70% of its words known', 'page 44: under 70% of its words known', 'page 25: a picture and no
-    text', 'page 42: a picture and no text', 'page 57: a picture and no text', 'page 67: a picture and
-    no text', 'page 88: a picture and no text']
+    under 70% of its words known', 'page 44: under 70% of its words known', 'page 42: a picture and no
+    text']

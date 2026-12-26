@@ -15,12 +15,19 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 1652
-  known: 0.993
+  words: 1754
+  known: 0.994
   low_pages: []
   doubtful_pages: []
-  blank_pages: [13]
+  blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 13: a picture and no text']
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-26'
+  same: []
+  read: [13]
+  unreadable: []
+  edge_rows: {}
+verdict: ok
+problems: []

@@ -16,14 +16,19 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 1788
-  known: 0.965
-  low_pages: [28]
-  doubtful_pages: [28]
-  blank_pages: [7, 9, 14, 16, 22, 24, 26]
+  words: 1762
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 28: under 70% of its words known', 'page 7: a picture and no text', 'page 9: a picture
-    and no text', 'page 14: a picture and no text', 'page 16: a picture and no text', 'page 22: a picture
-    and no text', 'page 24: a picture and no text', 'page 26: a picture and no text']
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-26'
+  same: []
+  read: [7, 9, 14, 16, 22, 24, 26, 28]
+  unreadable: []
+  edge_rows: {}
+verdict: ok
+problems: []

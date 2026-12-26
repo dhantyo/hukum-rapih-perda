@@ -20,13 +20,15 @@ quality:
   known: 0.955
   low_pages: []
   doubtful_pages: [38, 40, 44]
-  blank_pages: [2, 12, 16, 18, 21, 23, 26, 28, 30, 34, 36, 39, 42, 45, 47, 51]
+  blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 2: a picture and no text', 'page 12: a picture and no text', 'page 16: a picture and
-    no text', 'page 18: a picture and no text', 'page 21: a picture and no text', 'page 23: a picture
-    and no text', 'page 26: a picture and no text', 'page 28: a picture and no text', 'page 30: a picture
-    and no text', 'page 34: a picture and no text', 'page 36: a picture and no text', 'page 39: a picture
-    and no text', 'page 42: a picture and no text', 'page 45: a picture and no text', 'page 47: a picture
-    and no text', 'page 51: a picture and no text']
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-26'
+  same: []
+  read: [2, 12, 16, 18, 21, 23, 26, 28, 30, 34, 36, 39, 42, 45, 47, 51]
+  unreadable: []
+  edge_rows: {}
+verdict: ok
+problems: []

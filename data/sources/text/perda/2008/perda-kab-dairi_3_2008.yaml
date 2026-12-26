@@ -17,13 +17,19 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 9262
-  known: 0.983
+  words: 9385
+  known: 0.986
   low_pages: []
-  doubtful_pages: [17, 46, 61]
-  blank_pages: [16, 18, 19, 20, 30]
+  doubtful_pages: [46]
+  blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 16: a picture and no text', 'page 18: a picture and no text', 'page 19: a picture and
-    no text', 'page 20: a picture and no text', 'page 30: a picture and no text']
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-26'
+  same: []
+  read: [16, 17, 18, 19, 20, 30, 61]
+  unreadable: []
+  edge_rows: {}
+verdict: ok
+problems: []

@@ -15,16 +15,30 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 1596
-  known: 0.49
-  low_pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
-  doubtful_pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  words: 1689
+  known: 1.0
+  low_pages: []
+  doubtful_pages: []
   blank_pages: []
   maps: []
   languages: {}
-verdict: bad
-problems: [49% of the words are known, 'page 1: under 70% of its words known', 'page 2: under 70% of its
-    words known', 'page 3: under 70% of its words known', 'page 4: under 70% of its words known', 'page
-    5: under 70% of its words known', 'page 6: under 70% of its words known', 'page 7: under 70% of its
-    words known', 'page 8: under 70% of its words known', 'page 9: under 70% of its words known', 'page
-    10: under 70% of its words known', 'page 11: under 70% of its words known']
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-26'
+  same: []
+  read: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  unreadable: []
+  edge_rows:
+    1: [28]
+    2: [0, 32]
+    3: [0, 32]
+    4: [0, 32]
+    5: [0, 28]
+    6: [0, 28]
+    7: [0, 27]
+    8: [0, 33]
+    9: [0, 35]
+    10: [0, 32]
+    11: [0]
+verdict: ok
+problems: []
