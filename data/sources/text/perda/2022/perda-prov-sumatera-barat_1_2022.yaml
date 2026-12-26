@@ -1,0 +1,20 @@
+id: perda-prov-sumatera-barat_1_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-prov-sumatera-barat_1_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/211189/1651033456_PERDANOMOR1TAHUN2022OK-1.pdf
+sha256: 338cefddf211c84236d8ec691213e2c517877a90b31b595500c58afc0842a5e7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 54
+quality:
+  words: 7885
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

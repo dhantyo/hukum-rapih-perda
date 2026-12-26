@@ -1,0 +1,26 @@
+id: perda-kab-toba-samosir_10_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-toba-samosir_10_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/253157/KAB_TOBA%20SAMOSIR_10_2000_OCR.pdf
+sha256: 63cd8cca10b1d38055986b7f4e9d70647c04e8a3f4f21bd977b75a8f8d72bf32
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 993
+  known: 0.899
+  low_pages: []
+  doubtful_pages: [4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [90% of the words are known]

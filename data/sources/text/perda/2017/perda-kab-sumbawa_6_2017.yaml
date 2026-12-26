@@ -1,0 +1,20 @@
+id: perda-kab-sumbawa_6_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-sumbawa_6_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/53329/06.%20PERDA%20PRODUK%20LOKAL.pdf
+sha256: e9be6c1bc861c8072594fa11e241950ab667f4866a91e0deac213c164360b85c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+quality:
+  words: 2006
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

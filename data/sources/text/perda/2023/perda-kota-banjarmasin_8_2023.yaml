@@ -1,0 +1,26 @@
+id: perda-kota-banjarmasin_8_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-banjarmasin_8_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/345609/PERDA%20NO%208%20TAHUN%202023%20input.pdf
+sha256: 8980b9ab9a30b976b5fac621eec1f9c1131ed4be28fa2781723cc54be85b1bc8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 13, 14, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3534
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

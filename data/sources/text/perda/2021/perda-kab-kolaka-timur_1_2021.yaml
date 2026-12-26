@@ -1,0 +1,26 @@
+id: perda-kab-kolaka-timur_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-kolaka-timur_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/278033/Perda%20No.%201%20Tahun%202021.pdf
+sha256: 5a2b3ee7d5c6abf6cb9c801bd99a430640ac9d9d856a0411b89277460183cd6f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 23
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4775
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

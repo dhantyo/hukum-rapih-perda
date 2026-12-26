@@ -1,0 +1,26 @@
+id: perda-kab-pesawaran_9_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-pesawaran_9_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/67314/PERATURAN%20DAERAH%20KABUPATEN%20PESAWARAN%20NOMOR%209%20TAHUN%202015%20PERIZINAN%20DI%20BIDANG%20KESEHATAN.pdf
+sha256: 07f198642abb7ddce9f56233acbe98896e293e840a39994853a13b32a1e04759
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4002
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

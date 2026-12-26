@@ -1,0 +1,26 @@
+id: perda-kota-tanjungbalai_8_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kota-tanjungbalai_8_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/408014/Perda%20Tanjung%20Balai%20No%208%20Tahun%202025.pdf
+sha256: 8863646f3490e6d7f39bf69b24f6871b3054235760c1b4b7d78882eac9a78f14
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 895
+ocr:
+  engine: indra
+  version: 1
+  pages: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 185663
+  known: 0.985
+  low_pages: []
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

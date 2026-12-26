@@ -1,0 +1,20 @@
+id: perda-kota-madiun_30_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-madiun_30_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12537/Perda%20No%2030%20Thn%202011%20Retribusi%20RPH.pdf
+sha256: 5f691cb4ef1b2866550c8412b5a1543a5ba91112e010df3fc3b95e5a979799cb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+quality:
+  words: 3281
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

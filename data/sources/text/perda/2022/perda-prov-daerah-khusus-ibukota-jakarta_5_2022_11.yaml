@@ -1,0 +1,26 @@
+id: perda-prov-daerah-khusus-ibukota-jakarta_5_2022_11
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-prov-daerah-khusus-ibukota-jakarta_5_2022_11.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/303846/Lampiran%2010%20Perda%20APBD%20TA%202023.pdf
+sha256: 8eca9554450a2c670244eecdbec7ff4a037b3e53424f5861a50a1ae4afc7bb8d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 2
+ocr:
+  engine: indra
+  version: 1
+  pages: [2]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1210
+  known: 0.959
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
