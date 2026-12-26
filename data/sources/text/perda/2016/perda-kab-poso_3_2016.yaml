@@ -1,0 +1,20 @@
+id: perda-kab-poso_3_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-poso_3_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/16788/PERDA%20NO%203%20TAHUN%202016%20TTG%20PARIWISATA.pdf
+sha256: 9646731fd9dc2c2107f649d05cc9628940f61288bb14353d0333472dc57b96ab
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 66
+quality:
+  words: 19389
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
