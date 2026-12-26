@@ -1,0 +1,20 @@
+id: perda-kab-pati_6_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-pati_6_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/281570/PERDA%20NO%206%20TAHUN%202020.pdf
+sha256: 1c3329bb17df4fa496dcf71e46e2722e8e931e111798b7302f02925590f08ac4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 144
+quality:
+  words: 23296
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
