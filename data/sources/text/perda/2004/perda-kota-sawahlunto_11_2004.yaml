@@ -1,0 +1,26 @@
+id: perda-kota-sawahlunto_11_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kota-sawahlunto_11_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/249760/11%202004.pdf
+sha256: d77fe71ca1063968279400f84b432008e44cab9ac5c19f57464e7ace1bb3e9d9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2069
+  known: 0.986
+  low_pages: []
+  doubtful_pages: [15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

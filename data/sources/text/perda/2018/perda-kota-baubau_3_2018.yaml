@@ -1,0 +1,26 @@
+id: perda-kota-baubau_3_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-baubau_3_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/268461/Perda%20Baubau%20No.%203%20Tahun%202018.pdf
+sha256: 623ae616070dd7dc9b87b549ed289ced4d3a41c72f2cc2d90f7ac85b162cf355
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 767
+  known: 0.954
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

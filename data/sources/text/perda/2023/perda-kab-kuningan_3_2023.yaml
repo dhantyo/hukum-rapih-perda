@@ -1,0 +1,26 @@
+id: perda-kab-kuningan_3_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-kuningan_3_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/335353/3%20TAHUN%202023%20(%20PERTANGGUNGJAWABAN%20PELAKSANAAN%20APBD%20TAHUN%20ANGGARAN%202022...pdf
+sha256: 29605dbb214e629f29c85a6462b1f3cd87fd40b242a777b00c5ad236d5f2c478
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1349
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

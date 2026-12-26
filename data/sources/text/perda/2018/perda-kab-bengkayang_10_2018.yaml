@@ -1,0 +1,26 @@
+id: perda-kab-bengkayang_10_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-bengkayang_10_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/237086/PERDA%20NOMOR%2010%20TAHUN%202018%20ocr.pdf
+sha256: 4d57686ba42cb069c1514d7492a11404decd25c34c09c3a3a5e183626044d241
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 435
+  known: 0.975
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-purworejo_11_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-purworejo_11_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/10710/PERDA%2011%20TAHUN%202016.pdf
+sha256: 201d04dd1f29308da576cb76ffb25df41d638d7fa57b6395550dea94c4bcbcae
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+quality:
+  words: 801
+  known: 0.96
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

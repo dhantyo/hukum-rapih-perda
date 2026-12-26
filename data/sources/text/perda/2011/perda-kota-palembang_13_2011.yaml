@@ -1,0 +1,26 @@
+id: perda-kota-palembang_13_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-palembang_13_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/255312/PERDA-13-2011.pdf
+sha256: b32b393ddbeea0b07ab97c6aa649bcffe6540453d718ebfb324d1cb01a95853c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1654
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

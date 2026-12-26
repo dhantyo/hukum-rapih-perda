@@ -1,0 +1,26 @@
+id: perda-kab-blora_12_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-blora_12_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/300561/PERDA-12-2010-Ret-t4-Rekreasi%26OR.pdf
+sha256: c92f22ba74851ecb1b27dbf84920e88573179da70709cf96d856ed4e3888e468
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3896
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

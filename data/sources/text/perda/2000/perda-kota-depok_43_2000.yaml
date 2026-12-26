@@ -1,0 +1,20 @@
+id: perda-kota-depok_43_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kota-depok_43_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/336570/Tahun%202000%20Nomor%2043%20Tentang%20Retribusi%20Izin%20Trayek.pdf
+sha256: 4c23aeb3014bd42993dcd6bdb1cc12f7e7de74747c27fe1dd4c62c9f1ac2fcaa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 26
+quality:
+  words: 3668
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

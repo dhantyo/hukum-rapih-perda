@@ -1,0 +1,26 @@
+id: perda-kab-kuningan_7_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-kuningan_7_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/237708/Perda-Kab-Kuningan-7-2016-penyertaan-modal-PDAM.pdf
+sha256: b7e53d84d015cea5696ac10d6b081ae8520b1dff9b5a3b29950f6ddeb28ffa01
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1424
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

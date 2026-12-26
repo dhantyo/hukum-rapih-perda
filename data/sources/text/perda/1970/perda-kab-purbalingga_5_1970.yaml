@@ -1,0 +1,20 @@
+id: perda-kab-purbalingga_5_1970
+jenis: perda
+tahun: '1970'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1970/perda-kab-purbalingga_5_1970.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/314610/Perda%20Nomor%205%20Tahun%201970%20ocr.pdf
+sha256: b26665b42dff35f325ed50976c36a1a64d0c098450275f7038932f1b611744c1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 2
+quality:
+  words: 333
+  known: 0.946
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

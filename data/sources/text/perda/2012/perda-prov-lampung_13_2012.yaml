@@ -1,0 +1,26 @@
+id: perda-prov-lampung_13_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-prov-lampung_13_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/278589/Peraturan%20Daerah%20(PERDA)%20Provinsi%20Lampung%20No%2013%20Tahun%202012.pdf
+sha256: c1509fa6296749bb729cfb37733b9a6f99cd7868748454f9660e5c904f03262d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 3, 4, 5, 6, 7, 8, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2669
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

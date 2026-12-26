@@ -1,0 +1,22 @@
+id: perda-kab-pemalang_5_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-pemalang_5_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/15468/PERDA%20NO%205%20TH%202016%20TTG%20PUJK.pdf
+sha256: a77094435104d724d5db88021d12bde237178bfb6fb953d10f2a8e1c811c48f1
+bpk_sha256: de043f8be8bd969452b405a60b5a0c8cb166d91e5c9cf043b1dd307502020559
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 30
+quality:
+  words: 7273
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

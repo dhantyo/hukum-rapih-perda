@@ -1,0 +1,22 @@
+id: perda-kota-gorontalo_16_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-gorontalo_16_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/5053/perda%20no%2016%20tahun%202011%20tentang%20retribusi%20pelayanan%20persampahan%20kebersihan.pdf
+sha256: 02ddd84b77fa5b62d8e149fd46771c691aa7cbfc8dd9b97fece8e78644b5295a
+bpk_sha256: ac4b5c52aa6f3dc6989228e976d693fd04809dd2cecc874ad1dc59545aaea42f
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 22
+quality:
+  words: 3478
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

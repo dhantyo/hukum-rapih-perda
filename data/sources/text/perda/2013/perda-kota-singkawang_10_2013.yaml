@@ -1,0 +1,26 @@
+id: perda-kota-singkawang_10_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kota-singkawang_10_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/24300/2013_10.pdf
+sha256: 7bed51145545ec4df85f4afb3534f50fb8948148d6a1cce0fe8169e168ba93a1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 678
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 115563
+  known: 0.96
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [9, 11]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 9: a picture and no text', 'page 11: a picture and no text']

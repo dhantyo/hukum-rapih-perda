@@ -1,0 +1,20 @@
+id: perda-kab-blora_3_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-blora_3_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/202545/PERDA-3-2014.pdf
+sha256: 71224641654861a990d9bb2301b5b66b958ff7c56810720fd7ba5d248653c599
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 73
+quality:
+  words: 10764
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

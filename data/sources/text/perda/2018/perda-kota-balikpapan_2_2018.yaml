@@ -1,0 +1,27 @@
+id: perda-kota-balikpapan_2_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-balikpapan_2_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/115404/PERDA%20NO%202%20TENTANG%20PENYELENGGARAAN%20PENANGGULANGAN%20BENCANA%20DAERAH.pdf
+sha256: 34a8d9093b22054717f7df4e93fe04e6bb6c6671c6c40290e52bb234d3499620
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 36
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 8525
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
