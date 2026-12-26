@@ -1,0 +1,26 @@
+id: perda-kab-melawi_2_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-melawi_2_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/245166/Perda%20No%202%20Tahun%202014%20tentang%20Retribusi%20pemakaian%20Kekayaan%20Daerah.pdf
+sha256: 0e1f51abc792362520b8e8433fc3272fb380b69cb18228c5210f57f3ad297e15
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2666
+  known: 0.976
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

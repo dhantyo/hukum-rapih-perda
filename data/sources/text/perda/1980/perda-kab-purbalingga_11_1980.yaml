@@ -1,0 +1,20 @@
+id: perda-kab-purbalingga_11_1980
+jenis: perda
+tahun: '1980'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1980/perda-kab-purbalingga_11_1980.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/315797/Perda%20No%2011%20Tahun%201980%20ocr.pdf
+sha256: 6e03ff6377b7e470709f8f74da93dc9ff5ca20189f29caca8ae95d9af5dbad44
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+quality:
+  words: 387
+  known: 0.933
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-madiun_18_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-madiun_18_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/85277/Perda%20No%2018%20tentang%20Identitas%20Daerah.pdf
+sha256: 76cf935d2c3f09655cbcdfe2cfce64b74e3f7e5c7a440b83588156eba36ad314
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 25
+quality:
+  words: 3339
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

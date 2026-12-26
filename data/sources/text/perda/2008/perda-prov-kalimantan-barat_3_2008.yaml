@@ -1,0 +1,20 @@
+id: perda-prov-kalimantan-barat_3_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-prov-kalimantan-barat_3_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/64183/Perda%20no.%203-2008%20ttg%20pengelolaan%20barang%20milik%20daerah.pdf
+sha256: ce00e18db6a1292ea4a6174a1f519a3b864dd292cd852e9255a13df7351ed043
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 30
+quality:
+  words: 8372
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

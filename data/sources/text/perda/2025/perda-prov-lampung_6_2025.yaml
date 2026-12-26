@@ -1,0 +1,26 @@
+id: perda-prov-lampung_6_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-prov-lampung_6_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/408273/pergub%20nomor%206%20tahun%202025_OCR.pdf
+sha256: 587b89e6428ce7a9dfb18568176272e2ef213da5151f2b0ded6c01f727210ea1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 26
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4986
+  known: 0.93
+  low_pages: []
+  doubtful_pages: [10, 11, 12, 16, 17]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

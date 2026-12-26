@@ -1,0 +1,20 @@
+id: perda-kab-majene_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-majene_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/358945/Perda%20Majene%20Nomor%201%20Tahun%202024.pdf
+sha256: 4e359aee3545965e28d1f95e2db9927f0ce2e34f1ade27085701f22026348915
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 127
+quality:
+  words: 23460
+  known: 0.956
+  low_pages: [118]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 118: under 70% of its words known']
