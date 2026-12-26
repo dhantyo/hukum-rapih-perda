@@ -1,0 +1,22 @@
+id: perda-kota-gorontalo_17_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-gorontalo_17_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/5054/perda%20no%2017%20tahun%202011%20tentang%20retribusi%20pelayanan%20pasar.pdf
+sha256: d79ca7434fd94f073c3876e0fbd8936fcf56ea2dc568558c3e271143d6cb3cff
+bpk_sha256: 478395d8244bfc8caae57df4c026975f8298711b695eff991c83824fd351cdc1
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+quality:
+  words: 3462
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

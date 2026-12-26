@@ -1,0 +1,28 @@
+id: perda-kab-bantaeng_7_1981
+jenis: perda
+tahun: '1981'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1981/perda-kab-bantaeng_7_1981.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401362/PERDA%20NOMOR%2007%20TAHUN%201981%20TENTANG%20KDDKAN%20KEUANGAN%20KETUA%20WAKIL%20%20DPR%20%20BTG.pdf
+sha256: fb9ce8ffe288759a520a27eab163d7ebf41dd3da4fcbf2dc82b9e239e56da661
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1001
+  known: 0.758
+  low_pages: [5, 7, 9]
+  doubtful_pages: [2, 3, 4, 5, 7, 9]
+  blank_pages: [6, 8]
+  maps: []
+  languages: {}
+verdict: poor
+problems: [76% of the words are known, 'page 5: under 70% of its words known', 'page 7: under 70% of its
+    words known', 'page 9: under 70% of its words known', 'page 6: a picture and no text', 'page 8: a
+    picture and no text']

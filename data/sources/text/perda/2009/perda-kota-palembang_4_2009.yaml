@@ -1,0 +1,26 @@
+id: perda-kota-palembang_4_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kota-palembang_4_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/226948/Perda-No-4_2009-tentang-Retr-Pemakaian-Kekayaan-Daer0001.pdf
+sha256: c15388d9a3e208f31251ca283fd9b67b7d3f006e228911b81f256e6e038013fa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3283
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

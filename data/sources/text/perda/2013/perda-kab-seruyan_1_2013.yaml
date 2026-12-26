@@ -1,0 +1,22 @@
+id: perda-kab-seruyan_1_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-seruyan_1_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/14707/PERDA%20NO%201%20TAHUN%202013%20Pertanggungjawban%20APBD%20Tahun%202012.pdf
+sha256: 08e98b4f00e1c0e03bae060252e3f321c97845630914d34539eeaabd9f729a0e
+bpk_sha256: d4242524e110bb078db53ad55845a964521f7fd81f09b5005a343c6ccc3c66bb
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+quality:
+  words: 1220
+  known: 0.973
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

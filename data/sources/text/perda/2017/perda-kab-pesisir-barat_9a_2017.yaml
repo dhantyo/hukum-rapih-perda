@@ -1,0 +1,26 @@
+id: perda-kab-pesisir-barat_9a_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-pesisir-barat_9a_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382618/09A%20tahun%202017%20ttg%20Penghasilan%20Tetap,%20Tunjangan%20dan%20Penerimaan%20Lain%20yang%20Sah%20Pemerintah%20Pekon.pdf
+sha256: 836111aaa71da9f32a18bc8fc902de9ad84514f20fb3d74e6e74faf28f2c2b4c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1779
+  known: 0.924
+  low_pages: []
+  doubtful_pages: [8, 9, 10, 11, 12, 13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
