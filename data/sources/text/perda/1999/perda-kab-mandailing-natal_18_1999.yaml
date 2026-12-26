@@ -1,0 +1,26 @@
+id: perda-kab-mandailing-natal_18_1999
+jenis: perda
+tahun: '1999'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1999/perda-kab-mandailing-natal_18_1999.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/252609/perda%20mandailing%20natal%20no.18%20thn%201999_ok.pdf
+sha256: 99a17ebefbd93ae73ecac5de8e9c8e39064b345cc70639960099fe9d6fbbe178
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1851
+  known: 0.962
+  low_pages: []
+  doubtful_pages: [13, 14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

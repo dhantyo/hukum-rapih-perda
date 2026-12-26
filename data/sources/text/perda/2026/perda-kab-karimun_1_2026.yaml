@@ -1,0 +1,26 @@
+id: perda-kab-karimun_1_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-karimun_1_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/412804/Perda%20Karimun%20No%201%20Tahun%202026.pdf
+sha256: 1e4c9349f750c59b66232a458ceb820efe1584f02cb10d1119872e13f3aafef1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4532
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

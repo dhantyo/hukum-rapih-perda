@@ -1,0 +1,20 @@
+id: perda-kota-solok_02_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-solok_02_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/34526/PERDA%20NO%202%20TH%2015.pdf
+sha256: 691428991b2654149394f5e0d12ba29d858948de14b60b6e3ded2ba8f26cdb5b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 32
+quality:
+  words: 2594
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

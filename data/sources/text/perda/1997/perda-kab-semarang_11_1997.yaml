@@ -1,0 +1,27 @@
+id: perda-kab-semarang_11_1997
+jenis: perda
+tahun: '1997'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1997/perda-kab-semarang_11_1997.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/363397/Perda%20Kab.%20Semarang%201997%20No%2011_ocr.pdf
+sha256: 1463633b9bbeeec60288d04a79d1cc206773526ead841d2900e18d2cac56891d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 27
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4679
+  known: 0.944
+  low_pages: []
+  doubtful_pages: [6, 14, 24]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-kapuas_14_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-kapuas_14_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/234871/PERDA%20KAB%20KPS%20NO14_%20TENTANG%20PUNGUTAN%20DAERAH%20ATAS%20PENGANGKUTAN%20DAN%20ATAU%20PENJUALAN%20HASIL%20PERTANIAN%20.pdf
+sha256: 738dc399f670c5272d939c2bd12667172dbf7b9e853a395d60ed778b0efdcd74
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1184
+  known: 0.886
+  low_pages: []
+  doubtful_pages: [3, 4, 5, 6, 8, 9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [89% of the words are known]

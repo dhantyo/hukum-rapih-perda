@@ -1,0 +1,26 @@
+id: perda-kab-pelalawan_3_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-pelalawan_3_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/399172/3%20Tahun%202025%20ttg%20RPJMD%20KAB.%20PELALAWAN%202025-2029.pdf
+sha256: 2e9d8e82a8fd777939d318d6c86d230ab362f3589bcb4eb2553a490339f74e23
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1671
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

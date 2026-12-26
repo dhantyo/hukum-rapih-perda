@@ -1,0 +1,20 @@
+id: perda-prov-sulawesi-barat_3_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-prov-sulawesi-barat_3_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/66600/PERDA%20NO%203%20THN%202017%20TTG%20PERENCANAAN%20DAN%20PEMBANGUNAN.pdf
+sha256: 04c390cba36f2e426372a1b3299593561084820f5891e28f998537e1568a7662
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 85
+quality:
+  words: 21157
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

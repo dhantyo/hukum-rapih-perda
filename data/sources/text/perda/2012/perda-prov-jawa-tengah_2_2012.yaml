@@ -1,0 +1,22 @@
+id: perda-prov-jawa-tengah_2_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-prov-jawa-tengah_2_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/216476/perda_2_th_2012.pdf
+sha256: 90919e134edbc922d506d83daca7176d4cd7c3585f9c0fa67e9a3772815e11ee
+bpk_sha256: dee072e19b14723269930f69fd77a8d87369013e24165cb7cdb0d97ebb2e518f
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 28
+quality:
+  words: 5550
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
