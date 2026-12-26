@@ -1,0 +1,20 @@
+id: perda-kab-kutai-barat_3_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-kutai-barat_3_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/178581/Perda%20Kubar%203-2018%20ttg%20APBD%20TA.%202019.pdf
+sha256: 10d8b08406424f1ab48876f30035b0282e4ead8def942baeeac861d5235972db
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+quality:
+  words: 1003
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

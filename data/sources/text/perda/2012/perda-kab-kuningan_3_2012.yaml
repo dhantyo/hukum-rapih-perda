@@ -1,0 +1,22 @@
+id: perda-kab-kuningan_3_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-kuningan_3_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/197959/3%20TAHUN%202012%20(tanggungjwb%20sosial%20perusahaan).pdf
+sha256: 7ad2031f0e0645e8793ec1ebc798a2b62b7cfcd730f6d7dd814f65c746a11226
+bpk_sha256: 8dd76db403aca7b7e3511e0e7e4a1116970cadc717091ffc2fc42b25a7e9039e
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+quality:
+  words: 3268
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

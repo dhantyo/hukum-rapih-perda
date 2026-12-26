@@ -1,0 +1,26 @@
+id: perda-kota-cimahi_7_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kota-cimahi_7_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/374505/7.%20PERDA%20NOMOR%207%20Tahun%202024%20TENTANG%20APBD%202025.pdf
+sha256: c429f37b57213278d81826c864e7d65bec740b6d8e963c33ab62aa7f5035773e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 884
+ocr:
+  engine: indra
+  version: 1
+  pages: [13, 17, 25, 371, 718, 722, 728, 735, 864, 874, 876, 877, 878, 880, 882, 883, 884]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 193965
+  known: 0.984
+  low_pages: [718, 878]
+  doubtful_pages: [17, 371, 718, 722, 728, 864, 878, 884]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 718: under 70% of its words known', 'page 878: under 70% of its words known']
