@@ -1,0 +1,26 @@
+id: perda-kab-kapuas-hulu_13_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-kapuas-hulu_13_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/88860/perda-no-13-tahun-2017.pdf
+sha256: 42c0b0cae53a07300c5a1e2e09f749b8bdb97bda1615ee8c5b25e7caac18b7d1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1112
+  known: 0.977
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
