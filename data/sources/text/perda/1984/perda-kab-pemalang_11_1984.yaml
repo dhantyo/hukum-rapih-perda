@@ -1,0 +1,26 @@
+id: perda-kab-pemalang_11_1984
+jenis: perda
+tahun: '1984'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1984/perda-kab-pemalang_11_1984.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/362242/Perda%20Kab.%20Pemalang%20Tahun%201984%20No%2011_ocr.pdf
+sha256: 3331232062a71b61ca08e4897b571b1d5ba184d0812cb38b6d6df148c436c149
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 441
+  known: 0.853
+  low_pages: []
+  doubtful_pages: [1, 2, 3, 4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [85% of the words are known]

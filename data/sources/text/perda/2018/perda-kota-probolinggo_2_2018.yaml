@@ -1,0 +1,20 @@
+id: perda-kota-probolinggo_2_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-probolinggo_2_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/84146/Perda%20No.%202%20Tahun%202018%20Tentang%20Pencabutan%20Perda%20Nomor%2013%20Tahun%202012%20tentang%20Penataan%20Kawasan%20Pantai.pdf
+sha256: 5d0eee64337eb5077a7b9f71ff72fb3e8b45a7f8ffa6cd72c344f575d22fe435
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+quality:
+  words: 764
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

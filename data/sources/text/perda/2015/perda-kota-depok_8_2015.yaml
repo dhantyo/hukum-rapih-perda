@@ -1,0 +1,30 @@
+id: perda-kota-depok_8_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-depok_8_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/261876/perda%20nomor%208%20thn%202015%20ttg%20tarif%20pelayan%20kesehatan%20kelas%20III_compressed.pdf
+sha256: 3a21999a6e97f67809afbb7cb3c5ee786f8a7c16dfb5c2aafb699903248085d6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 52
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 8339
+  known: 0.878
+  low_pages: [24, 29, 36, 40]
+  doubtful_pages: [19, 20, 21, 22, 23, 24, 25, 26, 28, 29, 30, 31, 32, 34, 35, 36, 37, 38, 39, 40, 41,
+    42, 43, 44, 45, 46, 49, 50, 52]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known, 'page 24: under 70% of its words known', 'page 29: under 70% of
+    its words known', 'page 36: under 70% of its words known', 'page 40: under 70% of its words known']

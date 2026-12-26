@@ -1,0 +1,26 @@
+id: perda-prov-daerah-khusus-ibukota-jakarta_7_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-prov-daerah-khusus-ibukota-jakarta_7_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/366055/2008PERDA0031007.pdf
+sha256: c2dea71d64e3463b67a9283cbd012afaf9f8e8a9b42024d0f870266441c0ba1a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1882
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [12]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 12: a picture and no text']

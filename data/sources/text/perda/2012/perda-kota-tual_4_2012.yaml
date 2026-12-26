@@ -1,0 +1,20 @@
+id: perda-kota-tual_4_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-tual_4_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/22008/Perda%20Kota%20Tual%20Nomor%2004%20Tahun%202012_Perpustakaan%20dan%20Arsip.pdf
+sha256: ff066855fd0ecd206cb9ca289413cc686f215158668759262af23e1cc6b78305
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 1668
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
