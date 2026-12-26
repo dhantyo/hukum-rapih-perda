@@ -1,0 +1,22 @@
+id: perda-kota-pontianak_9_2017_2_3
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-pontianak_9_2017_2_3.xlsx
+bpk_url: https://peraturan.bpk.go.id/Download/50716/PERDA-NO-9-TAHUN-2017-LAMPIRAN.rar
+sha256: 858fe10b04e3bd1ab85c6aeb8dd3873139bad837c4c5608225397f28b8aa4100
+bpk_sha256: 76ec4de5c1bdef4e70744696efd8e5ec0c97aa432810c4d0b3ec83369712c8c2
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 663
+quality:
+  words: 45590
+  known: 0.975
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

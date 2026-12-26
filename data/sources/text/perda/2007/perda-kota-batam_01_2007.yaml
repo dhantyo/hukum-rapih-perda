@@ -1,0 +1,26 @@
+id: perda-kota-batam_01_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kota-batam_01_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/164493/Perda_Btm-2007_no_1.pdf
+sha256: 72f637f0e69c3374474da74e886df5918586ecf936fd58292a925d01a609d277
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [2]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3126
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [2]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 2: a picture and no text']

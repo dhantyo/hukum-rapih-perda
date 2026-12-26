@@ -1,0 +1,26 @@
+id: perda-kab-badung_6_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-badung_6_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/408107/Perda.%20No.%206%20Tahun%20%202025%20OCR.pdf
+sha256: 83658c4275cbb3d7924020f9a73106bf8461fd218526a92f5b9fdb0507b1b765
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1540
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
