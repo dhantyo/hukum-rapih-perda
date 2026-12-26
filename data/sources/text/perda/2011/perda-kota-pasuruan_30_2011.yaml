@@ -1,0 +1,20 @@
+id: perda-kota-pasuruan_30_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-pasuruan_30_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/11863/Perda.30-2011.Perubahan%20APBD%202011.pdf
+sha256: a177105c755cd165323cbb59747f6cd2816e4c77e18cde71e7a50638e4e1d273
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 2293
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
