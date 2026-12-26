@@ -1,0 +1,26 @@
+id: perda-kab-luwu-timur_21_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kab-luwu-timur_21_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/395223/PERDA%20NO.21%20TAHUN%202006%20TTG%20PEDOMAN%20PENYUSUNAN%20ORGANISASI%20DAN%20TATA%20KERJA%20PEMDES_01.pdf
+sha256: f4ce26670d970a16a1d6e5ebc9f10839f34d641c52b26cf970ab5f5dd6da5de8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1954
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-bengkulu-utara_2_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-bengkulu-utara_2_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/407532/Perda_Nomor_2_Tahun_2025.pdf
+sha256: ff918f6cd2a382bd861186ba4146750087f68f8c7bffc98f2d62d9c1dec6028f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1485
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

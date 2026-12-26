@@ -1,0 +1,26 @@
+id: perda-kota-pekalongan_14_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-pekalongan_14_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/416231/Perda%20Kota%20Pekalongan%20Tahun%202021%20No%2014.pdf
+sha256: 43fbe7ff276c5b699c0a7d44d9dfb5cba17d44d00c3d3370a9503010f21b0328
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 452
+ocr:
+  engine: indra
+  version: 1
+  pages: [9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 78773
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

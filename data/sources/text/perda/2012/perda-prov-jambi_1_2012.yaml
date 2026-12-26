@@ -1,0 +1,20 @@
+id: perda-prov-jambi_1_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-prov-jambi_1_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/9954/Perda%20No.%201%20Th%202012%20(final).pdf
+sha256: f1feb9740c3a1ccecb1061f0cf3e00ccccd9571e53d0f9e4923e78685a23ba1e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 39
+quality:
+  words: 6618
+  known: 0.907
+  low_pages: [30]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 30: under 70% of its words known']

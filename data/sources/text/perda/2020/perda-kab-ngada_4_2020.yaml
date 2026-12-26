@@ -1,0 +1,30 @@
+id: perda-kab-ngada_4_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-ngada_4_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/183291/PERDA%20NO%204%20TAHUN%202020.pdf
+sha256: 985c30da79a7d84461daba24637de9e62b4c3dbd768127c90a8cdfcad3dbf16e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 535
+ocr:
+  engine: indra
+  version: 1
+  pages: [19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 83620
+  known: 0.936
+  low_pages: [53, 76, 86, 120, 174, 234, 276, 306, 398, 534]
+  doubtful_pages: [19]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 53: under 70% of its words known', 'page 76: under 70% of its words known', 'page 86:
+    under 70% of its words known', 'page 120: under 70% of its words known', 'page 174: under 70% of its
+    words known', 'page 234: under 70% of its words known', 'page 276: under 70% of its words known',
+  'page 306: under 70% of its words known', 'page 398: under 70% of its words known', 'page 534: under
+    70% of its words known']

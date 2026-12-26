@@ -1,0 +1,20 @@
+id: perda-prov-jawa-timur_8_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-prov-jawa-timur_8_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/20466/PERDA.NOMOR_8_.TAHUN_2009_.TENTANG_PERUBAHAN_ANGGARAN_PENDAPATAN_DAN_BELANJA_DAERAH_PROVINSI_JAWA_TIMUR_TAHUN_ANGGARAN_2009_.pdf
+sha256: 55724d90a645e387e19279007aab820aae0ef856ce5bb0c61edcb3df69bbfff3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+quality:
+  words: 2049
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
