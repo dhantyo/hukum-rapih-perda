@@ -1,0 +1,20 @@
+id: perda-kab-poso_4_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-poso_4_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/102816/Perda%20No%204%20Tahun%202013%20LD%20ttg%20Perubahan%20Kedua%20Dinas.pdf
+sha256: 05d1827e2acd3775fdf3354d06ee5065744e68b82c6356acd54df0bf0e87c0aa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+quality:
+  words: 1233
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

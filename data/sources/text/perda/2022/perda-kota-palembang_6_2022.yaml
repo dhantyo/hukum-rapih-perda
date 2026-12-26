@@ -1,0 +1,26 @@
+id: perda-kota-palembang_6_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-palembang_6_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/263322/Perda%20No%206%20Tahun%202022.pdf
+sha256: 4564f5db96afd6ac6e6addba71373dbefad39d254cadcf6fa2eaf1cde29247e3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1055
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

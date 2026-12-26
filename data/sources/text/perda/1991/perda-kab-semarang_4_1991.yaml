@@ -1,0 +1,31 @@
+id: perda-kab-semarang_4_1991
+jenis: perda
+tahun: '1991'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1991/perda-kab-semarang_4_1991.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/363399/Perda%20Kab.%20Semarang%201991%20No%204_ocr.pdf
+sha256: 6a8a437019239520774a521a417dfdf06bb8d57d3973c9880b97c8674936b63a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1863
+  known: 0.551
+  low_pages: [1, 2, 3, 4, 7, 8, 9, 10, 11, 12, 13, 14]
+  doubtful_pages: [1, 2, 3, 4, 6, 7, 8, 9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [55% of the words are known, 'page 1: under 70% of its words known', 'page 2: under 70% of its
+    words known', 'page 3: under 70% of its words known', 'page 4: under 70% of its words known', 'page
+    7: under 70% of its words known', 'page 8: under 70% of its words known', 'page 9: under 70% of its
+    words known', 'page 10: under 70% of its words known', 'page 11: under 70% of its words known', 'page
+    12: under 70% of its words known', 'page 13: under 70% of its words known', 'page 14: under 70% of
+    its words known']

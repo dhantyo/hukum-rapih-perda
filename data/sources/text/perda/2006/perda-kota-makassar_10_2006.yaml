@@ -1,0 +1,22 @@
+id: perda-kota-makassar_10_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kota-makassar_10_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/37997/PERDA-NO.-10-2006-Makassar.pdf
+sha256: 834e4b3bcc6b9a1e953d38409f17d6e0ced60e4d6e93bcc50759e90bb3b0f3b6
+bpk_sha256: c823a1e3471c31aafef5e8b4275978b5f7563a48547891fb4daf1d5279c42a40
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 1519
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,22 @@
+id: perda-kota-makassar_1_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kota-makassar_1_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/37872/PERDA-NOMOR-1-TAHUN-2000.pdf
+sha256: 5ceadc067a99f264c0064da989818f32750040e964318aa283600ca57144cb93
+bpk_sha256: 7726b7bb4850719e71728b51de357fb043b5d87bf22a275b14ec5db4889e4622
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+quality:
+  words: 1111
+  known: 0.955
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

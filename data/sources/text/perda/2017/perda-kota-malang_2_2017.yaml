@@ -1,0 +1,20 @@
+id: perda-kota-malang_2_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-malang_2_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/38958/SALINAN-PERDA-2-TAHUN-2017-TENTANG-PENGELOLAAN-AIR-LIMBAH-DOMESTIK.pdf
+sha256: ec30ba0a42de171c034420418798068544e2c78fec5fc9ee8cd6ce5f04ad7acc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 25
+quality:
+  words: 3565
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

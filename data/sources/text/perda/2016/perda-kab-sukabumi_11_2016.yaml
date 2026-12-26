@@ -1,0 +1,20 @@
+id: perda-kab-sukabumi_11_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-sukabumi_11_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/163432/Perda%20Nomor%2011%20Tahun%202016%20tentang%20Penyelenggaraan%20Kepariwisataan.pdf
+sha256: c6bf547eb798515dcb99567bf53c487442b24337762e7a8eca74430083198340
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 26
+quality:
+  words: 5318
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [26]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 26: a picture and no text']

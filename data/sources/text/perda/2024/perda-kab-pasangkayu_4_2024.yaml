@@ -1,0 +1,28 @@
+id: perda-kab-pasangkayu_4_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-pasangkayu_4_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/373050/Perda%20Pasangkayu%20Nomor%204%20Tahun%202024.pdf
+sha256: 62286843b43330943ce6958e12980f20b0134f96fa209f792e5909401e981a4b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 180
+ocr:
+  engine: indra
+  version: 1
+  pages: [180]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 35627
+  known: 0.945
+  low_pages: [25, 37, 41, 131, 132]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 25: under 70% of its words known', 'page 37: under 70% of its words known', 'page 41:
+    under 70% of its words known', 'page 131: under 70% of its words known', 'page 132: under 70% of its
+    words known']

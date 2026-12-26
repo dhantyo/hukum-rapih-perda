@@ -1,0 +1,26 @@
+id: perda-kota-pematang-siantar_4_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-pematang-siantar_4_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/248823/PERDA%20KOTA%20PEMATANG%20SIANTAR%20NO.%204%20TAHUN%202014%20(1).pdf
+sha256: 4d5232596f1ceb3bf3ac2873c014eb550249a55d552a9ea4502780b839f7bf15
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2116
+  known: 0.975
+  low_pages: []
+  doubtful_pages: [5, 14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
