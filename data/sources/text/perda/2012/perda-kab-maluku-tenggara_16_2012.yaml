@@ -1,0 +1,22 @@
+id: perda-kab-maluku-tenggara_16_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-maluku-tenggara_16_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/22602/Perda%2016-2012%20TTG%20PAJAK%20AIR%20TANAH.pdf
+sha256: c707543797d925225d982e4619e0ae017b164e1f15481be91690c253dab0c0fd
+bpk_sha256: 60281a7c7dc6d7621297bb9341a124d987ab9c592d4b752dca4092098a13c253
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+quality:
+  words: 3967
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

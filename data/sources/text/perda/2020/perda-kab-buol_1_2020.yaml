@@ -1,0 +1,26 @@
+id: perda-kab-buol_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-buol_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/131417/PERDA%20NOMOR%201%20TAHUN%202020%20TENTANG%20PERUBAHAN%20ATAS%20PERDA%20KABUPATEN%20BUOL%20NOMOR%2009%20TAHUN%202018%20TENTANG%20PBB.pdf
+sha256: a2147cc2528ba6b8e223afe3b1945d46257e342c0598243631021df6bd0f3bbe
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 595
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

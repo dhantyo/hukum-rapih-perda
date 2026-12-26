@@ -1,0 +1,26 @@
+id: perda-kab-sarolangun_11_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kab-sarolangun_11_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/257257/564.%20perda%20no%2011%20tahun%202006.pdf
+sha256: 13ad086a89e83f1c1c1eb7470d3a9a25f4a46c1f57b8dd48459c8f87f6fbec66
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1984
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

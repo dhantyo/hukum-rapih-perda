@@ -1,0 +1,28 @@
+id: perda-kab-tasikmalaya_124_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-tasikmalaya_124_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/322189/PERBUP%20NOMOR%20124%20TAHUN%202021.pdf
+sha256: 8d4d78120955e7e4fc10c27efc2dca1d800eddee03984a16b38a2fde7ab016b3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 54
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 11761
+  known: 0.984
+  low_pages: []
+  doubtful_pages: [35]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

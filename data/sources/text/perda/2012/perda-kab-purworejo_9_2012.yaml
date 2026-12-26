@@ -1,0 +1,20 @@
+id: perda-kab-purworejo_9_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-purworejo_9_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/209155/PERDA%209%20TAHUN%202012.pdf
+sha256: 89f5e324fd243803d3987dd922472ec613bba03768cda437a51416e76767cd77
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 43
+quality:
+  words: 7209
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

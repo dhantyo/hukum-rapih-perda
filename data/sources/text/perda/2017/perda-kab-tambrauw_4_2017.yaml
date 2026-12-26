@@ -1,0 +1,20 @@
+id: perda-kab-tambrauw_4_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-tambrauw_4_2017.docx
+bpk_url: https://peraturan.bpk.go.id/Download/75147/SAL%204%20PERDA%20PENATAAN%20DISTRIK%20DAN%20KAMPUNG.docx
+sha256: fd094d92c94b22810c4abf2e89d8f45b011cc32117409d5509e2b6f801d50bf6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 23
+quality:
+  words: 3385
+  known: 0.859
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [86% of the words are known]

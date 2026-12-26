@@ -1,0 +1,26 @@
+id: perda-kab-paser_03_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-paser_03_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/328461/Perda%20Paser%2003-2023%20ttg%20Tanggung%20Jawab%20Sosial%20dan%20Lingkungan%20Perusahaan%20di%20Daerah.pdf
+sha256: c515cf6e3c78ae8bb7deedb17dca27c51c7556ba8a195f293acacde53fb09b97
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 23
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3461
+  known: 0.988
+  low_pages: []
+  doubtful_pages: [16]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

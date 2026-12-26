@@ -1,0 +1,20 @@
+id: perda-kab-bone_2_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-bone_2_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/100809/Perda%20Nomor%202%20Tahun%202015%20tentang%20Badan%20Permusyarawatan%20Desa.pdf
+sha256: b00d88307a8ca2396f6d1945daf7d642736940cc57753b1e09f5c7f55c8372a6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 34
+quality:
+  words: 7684
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

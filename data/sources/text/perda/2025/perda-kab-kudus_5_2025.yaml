@@ -1,0 +1,26 @@
+id: perda-kab-kudus_5_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-kudus_5_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/387531/2025pd3319005_sign.pdf
+sha256: 10b75d4f680679ffd37d580334e22d5c5b640bc0f2dae667bceb71e23377a6ce
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2840
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
