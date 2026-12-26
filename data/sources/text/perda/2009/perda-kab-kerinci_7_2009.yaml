@@ -1,0 +1,26 @@
+id: perda-kab-kerinci_7_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-kerinci_7_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/28891/Perda-Kab.-Kerinci-No.7-Th-2009-ttg-Perubahan-Kedua-Retribusi-Kekayaan.pdf
+sha256: 2184dc265897736fd93a8c87d30dbccdfed82ffd097a857b72f9c72096caae4e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2048
+  known: 0.951
+  low_pages: []
+  doubtful_pages: [12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
