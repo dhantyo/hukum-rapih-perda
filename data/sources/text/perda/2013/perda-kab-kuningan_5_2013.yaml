@@ -1,0 +1,22 @@
+id: perda-kab-kuningan_5_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-kuningan_5_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/198178/5%20TAHUN%202013%20_KEU.pdf
+sha256: 70c58a1c01e8c22d5551d66aa7cd6f3b04c339ccb289f7cbaf502eb32c231068
+bpk_sha256: 86aac4b2aa77f2030b93ce36bedba35562dcea4751ffe24ecd1832ee3620ae50
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+quality:
+  words: 835
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

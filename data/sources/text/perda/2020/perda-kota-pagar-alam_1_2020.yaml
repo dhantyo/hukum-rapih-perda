@@ -1,0 +1,20 @@
+id: perda-kota-pagar-alam_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-pagar-alam_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/146020/2020Perda001.pdf
+sha256: 3eb0d7ddbb49e06147d21342a8073274054fb317dc09ccb779d3fc8e10b9c3bd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 19
+quality:
+  words: 2520
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

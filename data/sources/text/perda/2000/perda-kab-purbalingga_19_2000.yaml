@@ -1,0 +1,20 @@
+id: perda-kab-purbalingga_19_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-purbalingga_19_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/320555/perda%20no%2019%20tahun%202000%20ocr.pdf
+sha256: 404f88b12dbbb9ea96a09163811bf2067888ecc39d584c5a027603fe0d378120
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 1650
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
