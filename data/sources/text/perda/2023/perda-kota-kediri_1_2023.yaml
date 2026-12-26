@@ -1,0 +1,20 @@
+id: perda-kota-kediri_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-kediri_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/318408/1_PERUBAHAN_KEDUA_ATAS_PERATURAN_DAERAH_NOMOR_7_TAHUN_2016_TENTANG_PEMBENTUKAN_DAN_SUSUNAN_PERANGKAT_DAERAH_KOTA_KEDIRI.pdf
+sha256: abbb55e6263b7b44bc209be9d0a2b172e742bbdefff33bd511fccd6f15ccac51
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 1948
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

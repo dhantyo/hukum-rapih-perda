@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_2_1981
+jenis: perda
+tahun: '1981'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1981/perda-kab-bantaeng_2_1981.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401345/PERDA%20NOMOR%2002%20TAHUN%201981TENTANG%20PERUBAHAN%20PERDA%20NO%2033%20TH%201969%20TTG%20PAJAK%20BANGSA%20ASING.pdf
+sha256: 5c57f5e10fdc5603aa312eeff1fbf4f43715e7522ae9cb9774b66f2206850f1e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 138
+  known: 0.841
+  low_pages: []
+  doubtful_pages: [3, 4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [84% of the words are known]
