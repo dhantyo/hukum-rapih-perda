@@ -1,0 +1,20 @@
+id: perda-kab-wajo_1_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-wajo_1_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/57227/NO.%201%20PERUB%20MENARA%20TELEKOMUNIKASI.pdf
+sha256: f0941717901702826ab9803afd986e88bbd3d89614a5439dcd1c12c9f84cab39
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 1033
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
