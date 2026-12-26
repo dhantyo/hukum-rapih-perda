@@ -1,0 +1,26 @@
+id: perda-kab-magelang_4_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-magelang_4_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/406487/Perda%204%202000-OCR.pdf
+sha256: 30a2727362bcc4e3698fe386619ab739d1a1963aa261bcf5448067acd6193a60
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1951
+  known: 0.884
+  low_pages: [13]
+  doubtful_pages: [1, 2, 6, 7, 8, 9, 10, 12, 13, 16]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known, 'page 13: under 70% of its words known']
