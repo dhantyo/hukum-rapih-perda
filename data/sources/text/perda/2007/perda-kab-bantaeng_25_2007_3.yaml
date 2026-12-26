@@ -1,0 +1,20 @@
+id: perda-kab-bantaeng_25_2007_3
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-bantaeng_25_2007_3.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/389659/PERDA%20NO%2025%20TAHUN%202007%20Lampiran%20Bagan%20Struktur.pdf
+sha256: 4abe629d6cd0b492d5a8df335f8906122500929091b86e77183cfb8c79b6980d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+quality:
+  words: 128
+  known: 0.789
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [79% of the words are known]

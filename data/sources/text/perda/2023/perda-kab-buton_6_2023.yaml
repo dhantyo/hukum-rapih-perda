@@ -1,0 +1,24 @@
+id: perda-kab-buton_6_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-buton_6_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/362400/PERDA%20NO%206%20TAHUN%202023.pdf
+sha256: 83740a104682c22e20560bc694f5d2ff6fb8022ebb1e276ddb2b6ea2f2c19e38
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 150
+quality:
+  words: 22417
+  known: 0.954
+  low_pages: [101, 102, 103, 104, 105, 106, 107, 108, 110, 116]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 101: under 70% of its words known', 'page 102: under 70% of its words known', 'page 103:
+    under 70% of its words known', 'page 104: under 70% of its words known', 'page 105: under 70% of its
+    words known', 'page 106: under 70% of its words known', 'page 107: under 70% of its words known',
+  'page 108: under 70% of its words known', 'page 110: under 70% of its words known', 'page 116: under
+    70% of its words known']

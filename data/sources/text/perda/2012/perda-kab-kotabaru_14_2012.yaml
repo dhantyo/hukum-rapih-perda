@@ -1,0 +1,26 @@
+id: perda-kab-kotabaru_14_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-kotabaru_14_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12430/kotabaru_2012_14-perda%20Penanggulangan%20kemiskinan.pdf
+sha256: df80b5b10227ce04336868049ea1c3b6203ca4267e2b8e5e47ffd0ba3532a22f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3562
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
