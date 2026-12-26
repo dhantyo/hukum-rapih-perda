@@ -1,0 +1,21 @@
+id: perda-kota-palembang_8_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-palembang_8_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/225732/Peraturan-Daerah-Kota-Palembang-Nomor-8-tahun-2012-tentang-Pertanggungjawaban-Pelaksanaan-Anggaran-Pendapatan-dan-Belanja-Daerah-Tahun-Anggaran-20112(1).pdf
+sha256: 1a853e87980b0f611fc2f0d10747b4767e04e1616b994f4f47c9447e6023c8ff
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+quality:
+  words: 1376
+  known: 0.676
+  low_pages: [2, 4, 5, 6]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [68% of the words are known, 'page 2: under 70% of its words known', 'page 4: under 70% of its
+    words known', 'page 5: under 70% of its words known', 'page 6: under 70% of its words known']

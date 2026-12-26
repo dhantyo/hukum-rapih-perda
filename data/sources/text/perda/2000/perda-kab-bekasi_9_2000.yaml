@@ -1,0 +1,20 @@
+id: perda-kab-bekasi_9_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-bekasi_9_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/339336/Perda%20Nomor%2009%20Tahun%202000%20ttg%20TATA%20CARA%20PEMILIHAN%20DAN%20ATAU%20PENGANGKATAN%20PERANGKAT%20DESA.pdf
+sha256: 2d462d3811db224811523525a358773e2ef86c391066163f799047c32ee4ec7e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 1216
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

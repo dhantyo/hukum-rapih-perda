@@ -1,0 +1,27 @@
+id: perda-kab-minahasa-tenggara_3_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-minahasa-tenggara_3_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/400717/Perda%20No.%203%20Tahun%202025.pdf
+sha256: e9e4ed327fc22d72372704d05659b08ae28c78629d990ebbaeeeb00734e03784
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 1002
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 29, 489, 771, 776,
+    782, 801, 947, 973, 974, 975, 976, 996, 997, 998, 999, 1000, 1001, 1002]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 244806
+  known: 0.994
+  low_pages: []
+  doubtful_pages: [17]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

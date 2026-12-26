@@ -1,0 +1,27 @@
+id: perda-kab-bantaeng_11_1981
+jenis: perda
+tahun: '1981'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1981/perda-kab-bantaeng_11_1981.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401375/PERDA%20NOMOR%2011%20TAHUN%201981%20TENTANG%20TATA%20CARA%20PENGAMBILAN%20SUMPAH%20KADES.pdf
+sha256: a58ddaa51f47a7a40267077e3ba71cd462527d3c521742f8f4fad969eb7e8d4b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 915
+  known: 0.82
+  low_pages: [4, 5]
+  doubtful_pages: [3, 4, 5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [82% of the words are known, 'page 4: under 70% of its words known', 'page 5: under 70% of its
+    words known']

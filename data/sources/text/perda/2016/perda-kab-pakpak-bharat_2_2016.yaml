@@ -1,0 +1,26 @@
+id: perda-kab-pakpak-bharat_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-pakpak-bharat_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/62479/PERDA%20NOMOR%202%20TAHUN%202016%20TENTANG%20TATA%20CARA%20PENCALONAN,%20PEMILIHAN,%20PELANTIKAN%20DAN%20PEMBERHENTIAN%20KEPALA%20DESA.pdf
+sha256: acf19e8cf9ab31add605f25f1786df5244b4ce118beab734ed841a80077ed209
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 33
+ocr:
+  engine: indra
+  version: 1
+  pages: [26]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 8748
+  known: 0.993
+  low_pages: []
+  doubtful_pages: [26]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

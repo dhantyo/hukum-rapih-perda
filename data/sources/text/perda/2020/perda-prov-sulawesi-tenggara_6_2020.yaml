@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-tenggara_6_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-sulawesi-tenggara_6_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/319088/PERDA%206%202020%20PENYELENGGARAAN%20CADANGAN%20PANGAN.pdf
+sha256: 549225416a099ada4fc4a4d76839f938a1c34a527bc64497c5bc86c9b3e9ba39
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2409
+  known: 0.993
+  low_pages: []
+  doubtful_pages: [16]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

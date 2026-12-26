@@ -1,0 +1,27 @@
+id: perda-kab-deli-serdang_8_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-deli-serdang_8_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/383695/PERATURAN%20DAERAH%20DELI%20SERDANG%20NOMOR%208%20THN%202025.pdf
+sha256: eaedd27a4135b306932d629900bea9db96df48b59e00c06e0441d918074dfca8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 31
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 8420
+  known: 0.88
+  low_pages: []
+  doubtful_pages: [16, 17, 18, 19, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known]

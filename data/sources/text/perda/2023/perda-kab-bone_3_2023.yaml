@@ -1,0 +1,26 @@
+id: perda-kab-bone_3_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-bone_3_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/339350/PERDA%20NO.%203%20TAHUN%202023%20TENTANG%20PERTANGGUNGJAWABAN%20PELAKSANAAN%20APBD%20TAHUN%20ANGGARAN%202022.pdf
+sha256: 153c49088aa056b95e8ec1f4fe4ae84740a23e85e05ae5c490782201eba789c9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1967
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

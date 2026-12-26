@@ -1,0 +1,26 @@
+id: perda-kab-blora_8_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-blora_8_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/330622/Perda%20Kab.%20Blora%20Tahun%202000%20No%208_ocr.pdf
+sha256: c7e52ce5d9e7e121318eccb39b229d1adba0d6f055f9c60b5920f83475bb3ae7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 701
+  known: 0.923
+  low_pages: []
+  doubtful_pages: [1]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
