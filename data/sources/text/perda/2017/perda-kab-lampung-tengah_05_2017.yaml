@@ -1,0 +1,26 @@
+id: perda-kab-lampung-tengah_05_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-lampung-tengah_05_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/24062/Perda%20No.05%20waralaba%20Toko%20Swalayan.pdf
+sha256: eaf8256d6d6c86fcff15880a8c7cd7cd641a43e60e9a32a68981b5f684f86494
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2144
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
