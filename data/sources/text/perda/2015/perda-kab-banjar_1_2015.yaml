@@ -1,0 +1,20 @@
+id: perda-kab-banjar_1_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-banjar_1_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/2951/perda%20no.1%20th.2015%20ttg%20penerangan%20jalan%20umum.pdf
+sha256: 3062538b71f112ad3802961ff37c9fc58ec0fae3d1773af8878671c3ea4a938f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 3484
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
