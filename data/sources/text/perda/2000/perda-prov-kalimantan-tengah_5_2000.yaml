@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-tengah_5_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-prov-kalimantan-tengah_5_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/239037/Perda%205%20tahun%202000.PDF
+sha256: 7d313c15fdb171f0d2cf53aa79629c3fb41645c1480931575e0ebce4fdc81fe1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1251
+  known: 0.978
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [1]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1: a picture and no text']

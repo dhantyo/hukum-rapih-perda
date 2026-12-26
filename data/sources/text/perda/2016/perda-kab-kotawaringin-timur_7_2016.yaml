@@ -1,0 +1,26 @@
+id: perda-kab-kotawaringin-timur_7_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-kotawaringin-timur_7_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/226307/Perda%20No.7%20Thn%202016%20ttg%20Pencabutan%20Perda%20Kota%20Wringin%20Timur%20No.21%20Thn%202002%20ttg%20Usaha%20Bidang%20BBM%20dan%20Gas%20Bumi.pdf
+sha256: 3e9d322175d8fd63f94cc69d7827b8960a93b90a8549aed6c640178a722cd433
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 754
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
