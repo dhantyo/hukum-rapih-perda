@@ -1,0 +1,20 @@
+id: perda-kab-bone_1_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-bone_1_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401607/Peraturan%20Daerah%20Nomor%201%20Tahun%202010.pdf
+sha256: 6a7eceb79de14392a8eb241675dec497fb0a8add4edc5ad3fe625c57875ceae1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+quality:
+  words: 941
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
