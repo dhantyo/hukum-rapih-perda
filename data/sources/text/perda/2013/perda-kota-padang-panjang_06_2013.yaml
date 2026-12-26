@@ -1,0 +1,26 @@
+id: perda-kota-padang-panjang_06_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kota-padang-panjang_06_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/38321/Perda%206%20tahun%202013%20tentang%20Pemberian%20Bantuan%20Keuangan%20pada%20Parpol%20Pemenang%20Pemilu%202004.pdf
+sha256: 04b60e000fdfa01769c05f92a5ef30e793c3fdb8536111fe172cf7cc3a015470
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 559
+  known: 0.975
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

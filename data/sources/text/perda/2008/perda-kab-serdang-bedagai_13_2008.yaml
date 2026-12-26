@@ -1,0 +1,20 @@
+id: perda-kab-serdang-bedagai_13_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-serdang-bedagai_13_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/253281/KAB_SERDANG%20BEDAGAI_13_2008_ok.pdf
+sha256: 2cf4e5e2baa224fc537dc2a5eed1126461fd477a492f0b172d24abd949e67020
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 40
+quality:
+  words: 5787
+  known: 0.939
+  low_pages: [21, 31]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 21: under 70% of its words known', 'page 31: under 70% of its words known']

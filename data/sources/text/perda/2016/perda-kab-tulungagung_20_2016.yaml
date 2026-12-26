@@ -1,0 +1,26 @@
+id: perda-kab-tulungagung_20_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-tulungagung_20_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/230539/PERDA%20NOMOR%2020%20TAHUN%202016%20TENTANG%20PEMBENTUKAN%20DAN%20SUSUNAN%20PERANGKAT%20DAERAH%20KABUPATEN%20TULUNGAGUNG.pdf
+sha256: a55a8249378d45faa6820afaefeaf3005a4709aecfefe5949c6bbe20fb25bfc8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2040
+  known: 0.975
+  low_pages: []
+  doubtful_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

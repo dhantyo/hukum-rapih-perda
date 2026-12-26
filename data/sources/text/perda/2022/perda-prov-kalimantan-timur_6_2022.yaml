@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-timur_6_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-prov-kalimantan-timur_6_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/283703/PERDA%206-20222%20ttg%20Perubahan%20Atas%20Peraturan%20Daerah%20Nomor%204%20Tahun%202016%20Tentang%20Penyelenggaraan%20Ketenagalistrikan.pdf
+sha256: 5250f81e010b3550b493758655a487da871d28d458b42d0ad61bb6b03fab965b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4255
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
