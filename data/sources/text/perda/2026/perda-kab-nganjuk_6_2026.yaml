@@ -1,0 +1,31 @@
+id: perda-kab-nganjuk_6_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-nganjuk_6_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/426017/PERDA_2026-6_TTG_DESA001_SIAP_UPLOAD.pdf
+sha256: e79a93dad0ed7a8cbfed2d607851cb317a426e423a5111d2508a824a2bec7d8a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 86
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76,
+    77, 78, 79, 80, 81, 82, 83, 84, 85, 86]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 17960
+  known: 0.985
+  low_pages: [80, 81, 82, 83, 84, 85, 86]
+  doubtful_pages: [64, 80, 81, 82, 83, 84, 85, 86]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 80: under 70% of its words known', 'page 81: under 70% of its words known', 'page 82:
+    under 70% of its words known', 'page 83: under 70% of its words known', 'page 84: under 70% of its
+    words known', 'page 85: under 70% of its words known', 'page 86: under 70% of its words known']

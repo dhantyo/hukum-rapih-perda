@@ -1,0 +1,22 @@
+id: perda-kab-pemalang_3_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-pemalang_3_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/355132/Perda%20Kab.%20Pemalang%20Tahun%202000%20No%203_ocr.pdf
+sha256: 06656b7adb94ff9b6f0e66105f129ef286ff99c7ae801a5796857addea31f632
+bpk_sha256: 5068f752c5a10328cebed2509d1da075e6d774813555d77a048acdaa9b9f5ed8
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+quality:
+  words: 984
+  known: 0.96
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

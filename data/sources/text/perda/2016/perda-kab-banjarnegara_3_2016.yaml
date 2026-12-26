@@ -1,0 +1,20 @@
+id: perda-kab-banjarnegara_3_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-banjarnegara_3_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/348677/Perda%203%202016-%20OCR.pdf
+sha256: 7d075771fd28c1541a1d1cdcbbaed448717eaf78e98a47505a704bca6cb340d7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+quality:
+  words: 2210
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,28 @@
+id: perda-kab-temanggung_4_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-temanggung_4_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/233320/Perda%20Nomor%204%20Tahun%202017.pdf
+sha256: 51573074854b96aa885856bed9db631e99e635403ace39dd0fc04361ec7f3d07
+bpk_sha256: 99ca2ca3182751ed9d8ce2abe47e056ec0d84e8aec84f5b1d32f8bd441049897
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1351
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

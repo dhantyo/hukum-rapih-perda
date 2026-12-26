@@ -1,0 +1,26 @@
+id: perda-kota-tarakan_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-tarakan_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/83215/(ASLI)%20KOTA_TARAKAN_1_2018_TTG%20PENYERTAAN%20MODAL%20PEMDA%20KOTA%20TARAKAN%20PADA%20PERUSDA%20AIR%20MINUM%20TIRTA%20ALAM%20KOTA%20TARAKAN.pdf
+sha256: 2dcdd2b9f932ffef90c1dfef2feccf36f9bda369f9571dcd6192d76b8dcc70ed
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2926
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

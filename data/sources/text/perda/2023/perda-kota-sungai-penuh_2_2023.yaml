@@ -1,0 +1,20 @@
+id: perda-kota-sungai-penuh_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-sungai-penuh_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/311638/Perda%20No.2%20Tahun%202023.pdf
+sha256: 53cbc3eb6b1053568018a68e725de00678868503747603ff5163d94c4dd43974
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 96
+quality:
+  words: 29091
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

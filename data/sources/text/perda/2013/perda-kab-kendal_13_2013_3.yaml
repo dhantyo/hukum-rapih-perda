@@ -1,0 +1,26 @@
+id: perda-kab-kendal_13_2013_3
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-kendal_13_2013_3.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/287474/2_SUKOREJO.pdf
+sha256: e99f268c970f3fae26aa595c2e5a26ab9853eb4ad868be190be4380b0cf5dc49
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 1
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 146
+  known: 0.877
+  low_pages: []
+  doubtful_pages: [1]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known]

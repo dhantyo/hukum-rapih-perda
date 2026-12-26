@@ -1,0 +1,26 @@
+id: perda-kab-mamuju_5_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-mamuju_5_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/359816/Perda%20Mamuju%20Nomor%205%20Tahun%202023.pdf
+sha256: d603c5aa1280f4b38a89f946b4031db0bb9b8502af92967a1b3118d3e5a422ab
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1882
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
