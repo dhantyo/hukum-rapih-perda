@@ -1,0 +1,20 @@
+id: perda-kab-tasikmalaya_6_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-tasikmalaya_6_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/181144/PERDA%20NOMOR%206%20TAHUN%202013.pdf
+sha256: d98b6a1333fa941e26f5106a50c220e74820dd597ed9e81de323696d4d75ff0d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+quality:
+  words: 800
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

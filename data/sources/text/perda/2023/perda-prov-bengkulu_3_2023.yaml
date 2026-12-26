@@ -1,0 +1,30 @@
+id: perda-prov-bengkulu_3_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-prov-bengkulu_3_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/324934/Perda%203%20Tahun%202023%20Tentang%20Rencana%20Tata%20Ruang%20Wilayah%20Provinsi%20Bengkulu%20Tahun%202023%20-%202043.pdf
+sha256: 15d2c246c62d1654232f8026c605e953ed3d5c81c542bb1f05a50313294a4056
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 188
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 92, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 153, 154, 155, 156,
+    157, 158, 159, 160, 161, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176,
+    177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 53195
+  known: 0.955
+  low_pages: [113, 177, 187]
+  doubtful_pages: [92, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 153, 156, 157,
+    158, 159, 161, 162, 163, 168, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 113: under 70% of its words known', 'page 177: under 70% of its words known', 'page 187:
+    under 70% of its words known']

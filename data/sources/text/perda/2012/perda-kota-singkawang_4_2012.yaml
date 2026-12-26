@@ -1,0 +1,20 @@
+id: perda-kota-singkawang_4_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-singkawang_4_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/23950/2012_04.pdf
+sha256: a2c724a6777d91c2137cf201080eacf1c6e77fc1bc6c037fab40315e0ff37b27
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 25
+quality:
+  words: 4831
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

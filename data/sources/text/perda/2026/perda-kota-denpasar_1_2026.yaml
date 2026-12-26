@@ -1,0 +1,20 @@
+id: perda-kota-denpasar_1_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kota-denpasar_1_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/409484/2026pd-01.pdf
+sha256: 7aaa5e4f46ba7680d1f7c505e22ac3a701ba115ff9697177cde6726f73ead347
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 25
+quality:
+  words: 5134
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

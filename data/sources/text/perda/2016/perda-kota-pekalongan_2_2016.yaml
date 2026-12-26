@@ -1,0 +1,20 @@
+id: perda-kota-pekalongan_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-pekalongan_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/10976/LD%20Perda%20Gemar%20membaca.pdf
+sha256: 40aebbbc146aa0ab45810cbd48f2c42c53d5a7551e909477933ffec70da25c80
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 2212
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
