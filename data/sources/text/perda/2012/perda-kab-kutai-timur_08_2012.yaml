@@ -1,0 +1,20 @@
+id: perda-kab-kutai-timur_08_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-kutai-timur_08_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/77657/PERDA%20NO%208%20TAHUN%202012.pdf
+sha256: 35ef2d22c02ae327194dbfff97e13f860d34b87947feb40de2e0e8dafd38c28e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 57
+quality:
+  words: 8086
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,27 @@
+id: perda-kota-gorontalo_11_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-gorontalo_11_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/57309/Perda%20Kota%20Gorontalo%20No%2011%20th%202017%20ttg%20Tt%20Cara%20Penyusunan%20Perencanaan%20Pembangunan%20Daerah.pdf
+sha256: c5dabd46df9339300290bcd13bd145fd3f42a0934d64460e8ff691f700981417
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 43
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6071
+  known: 0.978
+  low_pages: []
+  doubtful_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,22 @@
+id: perda-kab-tegal_9_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kab-tegal_9_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/373723/Peraturan%20Daerah%20Kab%20Tegal%20Nomor%209%20Tahun%202006.pdf
+sha256: c68665b2d720539a48240336674b64c4a51b7164ad282622143a00e9ffad31d2
+bpk_sha256: 0c527f097c4195321c34f04a0152f0c7b87d36a620b5504d915c65fc3aae3855
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+quality:
+  words: 1710
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

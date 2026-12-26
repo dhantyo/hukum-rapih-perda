@@ -1,0 +1,20 @@
+id: perda-kab-pakpak-bharat_22_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kab-pakpak-bharat_22_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/253214/KAB_PAKPAK%20BARAT_22_2006_OCR.pdf
+sha256: 673ffd5886acefd19690ea979c4014bbc7647b195ab11815ada18a7fbb7e33de
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 2040
+  known: 0.855
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [86% of the words are known]
