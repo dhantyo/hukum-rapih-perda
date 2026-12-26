@@ -1,0 +1,26 @@
+id: perda-kab-barito-timur_4_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-barito-timur_4_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/15446/Perda%20Nomor%204%20Tahun%202015%20Sistem%20Perencanaan%20Pembangunan%20Partisipatif%20Daerah.pdf
+sha256: e381e5e86fe08015235a8e08aa7f6f96f7090ccbc3cf5438b50e6c16009a0eed
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3970
+  known: 0.974
+  low_pages: []
+  doubtful_pages: [18]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

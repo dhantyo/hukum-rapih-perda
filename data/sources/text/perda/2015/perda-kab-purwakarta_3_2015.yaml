@@ -1,0 +1,22 @@
+id: perda-kab-purwakarta_3_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-purwakarta_3_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/196676/PERDA%20NO%203%20THN%202015%20TTG%20PERUBAHAN%20PERDA%20PENYELENGGARAAN%20PERPARKIRAN.pdf
+sha256: 8fea364ff2d71542f91af653bb0d4dfe4d13f30304e00413d45ee3c3c65b38d9
+bpk_sha256: 363b847c7f6cb3a1baa911d06a3085cb85e80f0b0886d191449744d8eee48425
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+quality:
+  words: 1472
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

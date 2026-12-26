@@ -1,0 +1,26 @@
+id: perda-kab-luwu-timur_7_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-luwu-timur_7_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/395329/PERDA%20NO%207%20THN%202009%20-%20PENCEGAHAN%20PENANGANAN%20HIV%20DAN%20AIDS%20(2).pdf
+sha256: b563854d958a208f3aab0606aa0869c2678ef074e0cf7bf90c893b983f7df2f7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3730
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

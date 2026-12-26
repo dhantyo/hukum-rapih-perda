@@ -1,0 +1,20 @@
+id: perda-kab-sukabumi_10_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-sukabumi_10_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/223769/64perda-no-10-ttg-pemecahan-desa-gunung-batu.pdf
+sha256: 7a4893a4b33f4836e286abaa75a4103567194c20fe8777bd49e4eb82fd4fdb72
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 2007
+  known: 0.88
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known]

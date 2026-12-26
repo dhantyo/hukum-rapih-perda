@@ -1,0 +1,26 @@
+id: perda-kab-pemalang_23_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-pemalang_23_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/188801/Perbup_No_23_Tahun_2021.pdf
+sha256: a69810117e6cfebf74c5325ab2f33f79ef74d5153ee5ba03f9e8b20828bbde64
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3341
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
