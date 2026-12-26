@@ -1,0 +1,26 @@
+id: perda-kab-bengkayang_6_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-bengkayang_6_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/280168/perda%206%202017-Hak%20dan%20Keuangan%20Administratif%20Pimpinan%20dan%20Angota%20DPRD%20ocr.pdf
+sha256: ab0e79cd07a38caec4b685961dd1cdebf0682428f98d5deede8417811e09b577
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3792
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

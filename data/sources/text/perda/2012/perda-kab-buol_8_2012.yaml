@@ -1,0 +1,26 @@
+id: perda-kab-buol_8_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-buol_8_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/69640/Perda%20Buol%20Nomor%208%20Tahun%202012%20Retirbusi%20IMB.pdf
+sha256: 513f4c2662789c6c59f0072ccd6e7b290929598836aff757bc1eb23f521b7a36
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3195
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
