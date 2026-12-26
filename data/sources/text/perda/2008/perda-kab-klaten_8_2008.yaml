@@ -1,0 +1,26 @@
+id: perda-kab-klaten_8_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-klaten_8_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/245361/Perda-Nomor-8-Tahun-2008-klaten.pdf
+sha256: fbb51001cd570228dcef0edb0d84331fac73011157858c7620ccc3faa741e185
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1815
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

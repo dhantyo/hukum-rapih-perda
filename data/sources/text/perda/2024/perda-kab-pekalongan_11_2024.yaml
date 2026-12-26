@@ -1,0 +1,26 @@
+id: perda-kab-pekalongan_11_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-pekalongan_11_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/372485/1734931556-2024pd3326011.pdf
+sha256: 6172796278da91b998081d4e200af6fce40389a734d09e97d209d9426f3a3bc3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 869
+ocr:
+  engine: indra
+  version: 1
+  pages: [14, 18, 27, 433, 699, 704, 709, 719, 851, 862, 863, 864, 865, 866, 867, 868, 869]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 198525
+  known: 0.99
+  low_pages: []
+  doubtful_pages: [14, 18, 27, 851, 865]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

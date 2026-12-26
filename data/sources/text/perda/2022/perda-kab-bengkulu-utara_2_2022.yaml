@@ -1,0 +1,26 @@
+id: perda-kab-bengkulu-utara_2_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-bengkulu-utara_2_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/302251/perda_no_2_th_2022.pdf
+sha256: 2bbe0c7472168d130b04e9fa1eb325bea7e8ff5e61127fa5264d826c363f9fbe
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 730
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

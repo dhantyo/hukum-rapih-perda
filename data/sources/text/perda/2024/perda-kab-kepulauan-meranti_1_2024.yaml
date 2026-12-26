@@ -1,0 +1,28 @@
+id: perda-kab-kepulauan-meranti_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-kepulauan-meranti_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/371903/PERDA%20NOMOR%201%20TAHUN%202024%20(PDRD).pdf
+sha256: b60d34c7bdc854ce2f8db096cb52a4ecd713bc49e6578fae95800e9beb0ee552
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 135
+ocr:
+  engine: indra
+  version: 1
+  pages: [46, 114, 125, 126, 135]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 27328
+  known: 0.952
+  low_pages: [96, 98, 99, 100, 101, 102, 104]
+  doubtful_pages: [46]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 96: under 70% of its words known', 'page 98: under 70% of its words known', 'page 99:
+    under 70% of its words known', 'page 100: under 70% of its words known', 'page 101: under 70% of its
+    words known', 'page 102: under 70% of its words known', 'page 104: under 70% of its words known']
