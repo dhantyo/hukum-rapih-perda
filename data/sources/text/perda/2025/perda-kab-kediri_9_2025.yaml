@@ -1,0 +1,33 @@
+id: perda-kab-kediri_9_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-kediri_9_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/413769/2025Pd3506009.pdf
+sha256: ca4bedd320f428b5316e1a3625ab0e08cbe59888d309eb6d735c24b757007457
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 266
+ocr:
+  engine: indra
+  version: 1
+  pages: [44, 206, 209, 210, 212, 214, 215, 216, 218, 222, 241, 256, 266]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 45160
+  known: 0.908
+  low_pages: [81, 83, 162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 179, 180]
+  doubtful_pages: [209, 215, 241, 266]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 81: under 70% of its words known', 'page 83: under 70% of its words known', 'page 162:
+    under 70% of its words known', 'page 163: under 70% of its words known', 'page 164: under 70% of its
+    words known', 'page 165: under 70% of its words known', 'page 166: under 70% of its words known',
+  'page 167: under 70% of its words known', 'page 168: under 70% of its words known', 'page 169: under
+    70% of its words known', 'page 170: under 70% of its words known', 'page 171: under 70% of its words
+    known', 'page 172: under 70% of its words known', 'page 173: under 70% of its words known', 'page
+    174: under 70% of its words known', 'page 179: under 70% of its words known', 'page 180: under 70%
+    of its words known']

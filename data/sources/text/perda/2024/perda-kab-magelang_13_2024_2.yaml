@@ -1,0 +1,24 @@
+id: perda-kab-magelang_13_2024_2
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-magelang_13_2024_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/375312/Perda%20Kab%20Magelang%2013%202024%20Lampiran.pdf
+sha256: b26c15fc5276a39abafb67f4bed2c58ff668f782d69041a288a4c878a638866c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 240
+quality:
+  words: 51679
+  known: 0.927
+  low_pages: [16, 27, 35, 38, 39, 40, 119, 121, 122, 131, 144]
+  doubtful_pages: []
+  blank_pages: []
+  maps: [79]
+  languages: {}
+verdict: poor
+problems: ['page 16: under 70% of its words known', 'page 27: under 70% of its words known', 'page 35:
+    under 70% of its words known', 'page 38: under 70% of its words known', 'page 39: under 70% of its
+    words known', 'page 40: under 70% of its words known', 'page 119: under 70% of its words known', 'page
+    121: under 70% of its words known', 'page 122: under 70% of its words known', 'page 131: under 70%
+    of its words known', 'page 144: under 70% of its words known']

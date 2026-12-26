@@ -1,0 +1,26 @@
+id: perda-kab-ngada_1_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-ngada_1_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/321264/PERDA%20NO%201%20-%202022.pdf
+sha256: 1a1156acffa35785a778a5eee86c25df9a6a0f67bfcf27277833f765a1904a84
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3229
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

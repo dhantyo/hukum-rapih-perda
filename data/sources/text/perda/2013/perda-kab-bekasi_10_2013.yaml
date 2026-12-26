@@ -1,0 +1,20 @@
+id: perda-kab-bekasi_10_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-bekasi_10_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/341234/LD%20PERDA%20No.%2010%20-%20IMB.pdf
+sha256: 1aaea455618bf61a520fae47242f889f52b2a598e165cb8156e7cd0a723c982a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 19
+quality:
+  words: 4354
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
