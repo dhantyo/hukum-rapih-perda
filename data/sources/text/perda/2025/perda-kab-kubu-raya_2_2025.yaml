@@ -1,0 +1,26 @@
+id: perda-kab-kubu-raya_2_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-kubu-raya_2_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/408173/20260121174900_PERDA_NO.2_TAHUN_2025.pdf
+sha256: 5282015620812123dc8053d8d2104c3e2a6af029a236b764c72073e331d0bb2d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1086
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

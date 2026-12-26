@@ -1,0 +1,26 @@
+id: perda-kab-sarolangun_5_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-sarolangun_5_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/249268/262.%20PERDA%20NO%205%20TAHUN%202016.pdf
+sha256: 6a5c2aece3a0d8b8a64a6ab693b5c4af3f4d11b8ebe0165e0c859a04458273dd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2029
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

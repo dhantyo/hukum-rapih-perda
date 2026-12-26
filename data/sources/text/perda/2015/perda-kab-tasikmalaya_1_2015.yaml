@@ -1,0 +1,26 @@
+id: perda-kab-tasikmalaya_1_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-tasikmalaya_1_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/317239/PERDA%20NOMOR%201%20TAHUN%202015.pdf
+sha256: 40f094219083d4d347a6beea96a5c8ec18847cb44dabca7f0513b7bcc81cf0ec
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 710
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

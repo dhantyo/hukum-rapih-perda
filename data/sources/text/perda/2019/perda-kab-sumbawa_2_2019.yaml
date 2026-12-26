@@ -1,0 +1,26 @@
+id: perda-kab-sumbawa_2_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-sumbawa_2_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/288788/PERDA%20Kab.%20Sumbawa%20No%202%20Tahun%202019.pdf
+sha256: 013c8e9c112f9ab581692cc6f912e014ab321a4978f3e12a22798eb784909b2b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 949
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

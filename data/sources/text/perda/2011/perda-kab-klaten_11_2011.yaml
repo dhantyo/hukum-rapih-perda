@@ -1,0 +1,26 @@
+id: perda-kab-klaten_11_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-klaten_11_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/287708/Perda-Nomor-11-Tahun-2011-klaten.pdf
+sha256: 9bf9ae11565e57f0da1eec3be3b7ba92a5daed876f465c75ff073ba74fa4f79a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 98
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 25079
+  known: 0.975
+  low_pages: [22]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 22: under 70% of its words known']
