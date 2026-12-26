@@ -1,0 +1,26 @@
+id: perda-prov-papua-barat_4_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-prov-papua-barat_4_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/262246/PERDA%20Papua%20Barat%20No%204%20Tahun%202010%20tentang%20Perubahan%20Nama%20Dewan%20Perwakilan%20Rakyat%20Daerah%20Provinsi%20Papua%20Barat%20Menjadi%20Dewan%20Perwakilan%20Rakyat%20Papua%20Barat.pdf
+sha256: 444b9848c95f8ea323c5aec4eb21daf9ee68231b648949a69f4a3c4e0a618c25
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 690
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

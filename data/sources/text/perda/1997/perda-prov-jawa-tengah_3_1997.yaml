@@ -1,0 +1,27 @@
+id: perda-prov-jawa-tengah_3_1997
+jenis: perda
+tahun: '1997'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1997/perda-prov-jawa-tengah_3_1997.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/360088/Perda%20Prov%20Jateng%20Tahun%201997%20No%203_ocr.pdf
+sha256: 219535f2a22b9de2f86e018c88d923ccb17991a95f2842c55e55c185883f12f1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 41
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5044
+  known: 0.982
+  low_pages: []
+  doubtful_pages: [41]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

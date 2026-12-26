@@ -1,0 +1,26 @@
+id: perda-kab-barito-utara_9_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-barito-utara_9_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/185267/Perda%20Kab.Barito%20Utara%20No.9%20Tahun%202020%20ttg%20Anggaran%20Pendapatan%20Dan%20Belanja%20Daerah%20Tahun%20Anggaran%202021.pdf
+sha256: f169c1fb85e76a0fbc374c9a4429cb82207ef297b38ade1e638b2092a9f0f1b9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2786
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

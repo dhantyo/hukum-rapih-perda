@@ -1,0 +1,20 @@
+id: perda-kab-pati_7_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-pati_7_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/6395/PERDA%20Pati%20-NO-7-TH-2016.pdf
+sha256: 3a17fb1425d4e3293e0240c6dddcf1c94c23ef1d9e449bd9642f34bf0fb137c1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 23
+quality:
+  words: 3384
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

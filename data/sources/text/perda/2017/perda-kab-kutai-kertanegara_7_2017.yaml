@@ -1,0 +1,26 @@
+id: perda-kab-kutai-kertanegara_7_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-kutai-kertanegara_7_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/361334/Perda%20Kukar%207-2017%20tentang%20Hak%20Keuangan%20dan%20Administratif%20DPRD.pdf
+sha256: 5ceed28cf9ebad0cfaec4836beb65986c17357d12d828bc9a6c2e0e2f72d05ea
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3927
+  known: 0.99
+  low_pages: []
+  doubtful_pages: [13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

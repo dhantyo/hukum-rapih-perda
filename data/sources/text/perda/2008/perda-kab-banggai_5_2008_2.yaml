@@ -1,0 +1,20 @@
+id: perda-kab-banggai_5_2008_2
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-banggai_5_2008_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/63152/LAMPIRAN%20PERDA%205-2008%20ttg%20STRUKTUR%20LEMBAGA%20TEKNIS%20DAERAH.pdf
+sha256: cbd0cfaa38bed32775498e8f1d82900cda8581249eb214f83cd1dfa469734f02
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+quality:
+  words: 968
+  known: 0.97
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [9]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 9: a picture and no text']

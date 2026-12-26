@@ -1,0 +1,20 @@
+id: perda-kota-banjarmasin_1_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-banjarmasin_1_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/281222/perda%20no%201%20th%202017%20edit%20searchable.pdf
+sha256: df8c0dd64a479eaa9759ffab4cb6791d5863fd31bfc36a770df8493b40b53e90
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 37
+quality:
+  words: 8066
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

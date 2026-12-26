@@ -1,0 +1,27 @@
+id: perda-kab-labuhan-batu_2_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-labuhan-batu_2_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/252606/PERDA%20KAB.%20LABUHANBATU%20NO.%2002%20TAHUN%202008.pdf
+sha256: 5ebdeaceaf9faef3856e6d5cbb6de4505060e8a6bab7c7ab8a1b02d021fb1b64
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 34
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3366
+  known: 0.982
+  low_pages: []
+  doubtful_pages: [34]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

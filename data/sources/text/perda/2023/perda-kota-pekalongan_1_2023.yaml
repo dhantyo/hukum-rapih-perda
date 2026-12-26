@@ -1,0 +1,26 @@
+id: perda-kota-pekalongan_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-pekalongan_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/311586/Perda%20Pkl%201_2023.pdf
+sha256: d9db507d07193f20b06d4b0a5a16d210b29df6b9771dd37e8cedfef995e64aa7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4033
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
