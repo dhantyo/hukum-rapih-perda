@@ -1,0 +1,26 @@
+id: perda-kab-bone_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-bone_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/301217/PERDA%20NO.%201%20TAHUN%202020%20TENTANG%20PENATAAN%20DAN%20PEMBERDAYAAN%20PEDAGANG%20KAKI%20LIMA%20(1).pdf
+sha256: 5c97a2c7cf113325d598030759cdc90dddd360882615e116ea28755012fe06f4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3495
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

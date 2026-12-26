@@ -1,0 +1,26 @@
+id: perda-kab-wonosobo_5_1987
+jenis: perda
+tahun: '1987'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1987/perda-kab-wonosobo_5_1987.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/299237/20161114112819_Perda_Nomor_5_Tahun_1987_tentang_Pemberian_Nama_Jalan.pdf
+sha256: 94a6759502963ccc9dba4043e472671629bcc7c108c8bef033317e75fe193cbf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1959
+  known: 0.788
+  low_pages: []
+  doubtful_pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [79% of the words are known]

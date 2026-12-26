@@ -1,0 +1,20 @@
+id: perda-kab-nias_3_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-nias_3_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/224885/Perda%20Nomor%203%20Tahun%202018_Pedoman%20Pengelolaan%20BMD.pdf
+sha256: 827f47eab81ae7ecf1e1d457531481384daa13ff5faf7422b7d67af5735406fd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 311
+quality:
+  words: 65243
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

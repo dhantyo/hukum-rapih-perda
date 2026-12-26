@@ -1,0 +1,26 @@
+id: perda-kab-lampung-barat_11_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-lampung-barat_11_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/272977/Peraturan%20Daerah%20(PERDA)%20Kabupaten%20Lampung%20Barat%20No%2011%20Tahun%202021.pdf
+sha256: 795f805e1678735c55842629f875a47ad1403ade6c3856c70f864f6196b4ddd7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 896
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

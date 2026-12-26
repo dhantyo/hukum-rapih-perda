@@ -1,0 +1,26 @@
+id: perda-kab-lahat_1_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-lahat_1_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/45617/Perda%201%20Tahun%202017.pdf
+sha256: 84eb4c35a242ca988bdf397fc59011b9b2f07af7a866e3fd39300bfb704cbbce
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1742
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
