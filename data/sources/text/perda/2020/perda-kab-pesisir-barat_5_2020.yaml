@@ -1,0 +1,20 @@
+id: perda-kab-pesisir-barat_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-pesisir-barat_5_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382757/202010005.pdf
+sha256: 128b1268cb92b035ae0b303debb52e99dc5443323b8dda886cf33f9db95b9945
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+quality:
+  words: 5560
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
