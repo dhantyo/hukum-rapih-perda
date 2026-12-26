@@ -1,0 +1,26 @@
+id: perda-kab-sarolangun_30_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-sarolangun_30_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/250462/296.%20Perda-no-30-tahun-2007.pdf
+sha256: 182e49363a1b4d397257cd6ee16f956265f65b3ed1649535c6bcca53da69a639
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1831
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

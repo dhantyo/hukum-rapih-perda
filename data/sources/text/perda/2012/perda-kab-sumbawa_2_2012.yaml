@@ -1,0 +1,20 @@
+id: perda-kab-sumbawa_2_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-sumbawa_2_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/99036/Perda%20No.2%20Tahun%202012.pdf
+sha256: 727a9abd12102c78d39a02badff0b5a3269ff4869026e7c95746e2d2b04e77a0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 64
+quality:
+  words: 11020
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

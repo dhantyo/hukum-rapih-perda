@@ -1,0 +1,26 @@
+id: perda-kab-batanghari_10_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-batanghari_10_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/353782/PERDA%20NOMOR%2010%20TAHUN%202022%20(1).pdf
+sha256: fda57445f59b5d81a99211e54e9e2f0cb3cfea72c97804a7e527d94e3ea9e86b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2746
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

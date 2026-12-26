@@ -1,0 +1,20 @@
+id: perda-kota-bandar-lampung_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-bandar-lampung_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/149325/Perda%20Nomor%201%20Tahun%202020.pdf
+sha256: ac2a43a5800501128f86c33da466e300ca592186e3223cc35243c71699fbce5e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 50
+quality:
+  words: 8743
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [50]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 50: a picture and no text']
