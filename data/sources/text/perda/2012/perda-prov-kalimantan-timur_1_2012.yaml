@@ -1,0 +1,28 @@
+id: perda-prov-kalimantan-timur_1_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-prov-kalimantan-timur_1_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/280143/Perda%20Kaltim%2001-2012%20ttg%20Retribusi%20Jasa%20Umum.pdf
+sha256: 8a1a1731efba8b7f5dd80d4e8478e8c9416c8e2c1cb6100b33345efe11934fab
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 62
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 12933
+  known: 0.921
+  low_pages: [38]
+  doubtful_pages: [21, 22, 25, 32, 33, 34, 35, 37, 38, 39, 40, 41, 42, 43, 44, 45, 53, 54, 55, 59]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 38: under 70% of its words known']

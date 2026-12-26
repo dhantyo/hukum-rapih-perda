@@ -1,0 +1,26 @@
+id: perda-kab-lombok-barat_12_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-lombok-barat_12_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/273753/Perda%20Lobar%20No%2012%20TH%202019.pdf
+sha256: bd55f4edc70401e2d4559a2a291ac2cb593a8c9693f1f46036d4d7d1185e9ac6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2381
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

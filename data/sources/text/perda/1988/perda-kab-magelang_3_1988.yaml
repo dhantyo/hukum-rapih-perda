@@ -1,0 +1,26 @@
+id: perda-kab-magelang_3_1988
+jenis: perda
+tahun: '1988'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1988/perda-kab-magelang_3_1988.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/415940/Perda%203%20Th%201988.pdf
+sha256: 2cb04a68d62f23163d6d8293d4ba629c41e95c8601daf091a1e00f59210f0bb2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 735
+  known: 0.72
+  low_pages: []
+  doubtful_pages: [1, 2, 3, 4, 5, 6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [72% of the words are known]

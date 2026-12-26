@@ -1,0 +1,26 @@
+id: perda-kab-berau_2_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-berau_2_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/89521/Perda%20Berau%2002-2018%20ttg%20Pencabutan%20Perda%20Kab%20Berau.pdf
+sha256: 5d09c6094bc89121c86d8a1cdb0df3e439f8ada669235388ba0ffc633139e9c5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 525
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

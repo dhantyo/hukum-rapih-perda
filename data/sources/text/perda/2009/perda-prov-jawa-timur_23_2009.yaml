@@ -1,0 +1,22 @@
+id: perda-prov-jawa-timur_23_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-prov-jawa-timur_23_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/21119/PERBUB%20TUPOKSI%20UPT%20BDN%20PP%20%26%20KB%2009.zip
+sha256: 4b2ef2a9e9777d05d66769c40f0d7a1b19185316b30a0d5a73b4287c840c6758
+bpk_sha256: d3afba91b645dba19e204d5b12d578f8398c4d72d558013cd1bb2828060b3d82
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+quality:
+  words: 1648
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-prov-sulawesi-barat_10_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-sulawesi-barat_10_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/303360/Perda%20Provinsi%20Sulbar%20Nomor%2010%20Tahun%202020.pdf
+sha256: 62c45ca58a230f0040132abe70d34c60c828a113a9eca96068da595c77ae92d6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 3500
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

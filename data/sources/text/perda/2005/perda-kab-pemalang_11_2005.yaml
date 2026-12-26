@@ -1,0 +1,22 @@
+id: perda-kab-pemalang_11_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kab-pemalang_11_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/354636/Perda%20Kab.%20Pemalang%20Tahun%202005%20No%2011_ocr.pdf
+sha256: 8c57500f03acd2b364cdd2cd46aa3b3988d43c03716030dc8c107e8c3afd5e69
+bpk_sha256: 517db7c7db45d7a32b63e99ddfd654c065e9850e9de71b89546b3e6bfe07ea1d
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+quality:
+  words: 2744
+  known: 0.963
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

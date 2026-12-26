@@ -1,0 +1,26 @@
+id: perda-kab-klaten_9_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-klaten_9_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/332835/PERDA_9th2007_PENYELENGGARAAN%20REKLAME-OCR.pdf
+sha256: 29edead2c547b5a978d84b03d01b2a2bd71507d3f808c76deb58634fb512d21a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4167
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
