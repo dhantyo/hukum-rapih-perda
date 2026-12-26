@@ -1,0 +1,26 @@
+id: perda-kota-palembang_6_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-palembang_6_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/235032/Perda%20Kota%20Palembang%20No%206%20Tahun%202019%20s.pdf
+sha256: 505e8e470b7dc8a954bfd399edfb453b958cd5ed2f04bbfd5f72e060481838cd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 606
+  known: 0.949
+  low_pages: []
+  doubtful_pages: [4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

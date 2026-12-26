@@ -1,0 +1,26 @@
+id: perda-kab-gorontalo_1_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-gorontalo_1_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/232967/PERDA%20No%201%20Th%202016%20ttg%20Pembentukan%20Organisasi%20Dan%20Tata%20Kerja%20Sekertariat%20Dewan%20Pengurus%20KORPRI%20Kab%20Gorontalo.pdf
+sha256: 1a0c401be00063788260548a9ca6cf06cedcb4616344b960a0c5b852397777c0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1044
+  known: 0.971
+  low_pages: []
+  doubtful_pages: [8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

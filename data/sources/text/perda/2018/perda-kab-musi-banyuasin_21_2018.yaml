@@ -1,0 +1,26 @@
+id: perda-kab-musi-banyuasin_21_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-musi-banyuasin_21_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/96165/Perda-Prov.-Sumsel-No-21-Tahun-2014.pdf
+sha256: 8b6bb84b66ce7e7d4da0d12e44804023b16434beefab3ca6c15539869c63b82b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1784
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

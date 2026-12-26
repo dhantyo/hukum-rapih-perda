@@ -1,0 +1,26 @@
+id: perda-prov-sumatera-utara_3_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-prov-sumatera-utara_3_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/114731/PERDA_Nomor_3_Tahun_2019.pdf
+sha256: 8ed1929b9647c93727af902ecc579325eb801f83ac8dbfd9ba78b4c3d8cf3bd3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 35
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 24]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5242
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
