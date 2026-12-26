@@ -1,0 +1,25 @@
+id: perda-kab-nganjuk_3_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-nganjuk_3_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/405409/RPJMD_Kabupaten_Nganjuk_Tahun_2025-20293%20(1).pdf
+sha256: 1c732a8aa50cf362d6d33f9641a9f1af6da455caef0166836bea8c63da40d851
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 874
+quality:
+  words: 149305
+  known: 0.961
+  low_pages: [35, 39, 40, 49, 50, 101, 103, 258, 261, 262, 332, 593, 594, 595]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 35: under 70% of its words known', 'page 39: under 70% of its words known', 'page 40:
+    under 70% of its words known', 'page 49: under 70% of its words known', 'page 50: under 70% of its
+    words known', 'page 101: under 70% of its words known', 'page 103: under 70% of its words known',
+  'page 258: under 70% of its words known', 'page 261: under 70% of its words known', 'page 262: under
+    70% of its words known', 'page 332: under 70% of its words known', 'page 593: under 70% of its words
+    known', 'page 594: under 70% of its words known', 'page 595: under 70% of its words known']

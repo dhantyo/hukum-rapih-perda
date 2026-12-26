@@ -1,0 +1,20 @@
+id: perda-kota-probolinggo_2_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-probolinggo_2_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/313263/2021PerdaProboKota002.pdf
+sha256: b4101fbeeaa486d7d2cdf503b4d5063d6a7be3860be2077e881d3ee373e45e4c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 2817
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

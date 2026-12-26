@@ -1,0 +1,26 @@
+id: perda-kab-bengkayang_3_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-bengkayang_3_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/280159/PERDA%203%202016-PENCABUTAN%20PERDA%20ocr.pdf
+sha256: 5f88af61b694e954749e6bb7a2032c8cc7a73c7bf3bf8f07484411ae62bc092c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1904
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

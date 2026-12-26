@@ -1,0 +1,20 @@
+id: perda-kab-maros_12_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-maros_12_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/403404/Perda%20No.12%20tahun%202000%20TTG%20TATA%20CARA%20PEMILIHAN%20DAN%20ATAU%20PENG.pdf
+sha256: 2a8e6d877e01f215008a82632bfa7cfa628e4d2a6a1261aff2bdb4a3784e464a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 3908
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

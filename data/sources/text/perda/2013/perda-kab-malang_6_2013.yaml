@@ -1,0 +1,26 @@
+id: perda-kab-malang_6_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-malang_6_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/231346/6%20Dana%20Cadangan%20Pekan%20Nasional%20Kontak%20tani%20Nelayan%20Andalan.pdf
+sha256: c6855e3d3ce61a301c6780c2403b1702c616eb12629caa6279ab90319014c55c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1757
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
