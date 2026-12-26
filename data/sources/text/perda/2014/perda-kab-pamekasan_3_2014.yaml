@@ -1,0 +1,26 @@
+id: perda-kab-pamekasan_3_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-pamekasan_3_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/49430/PERDA%20NOMOR%203%20TAHUN%202014-PENCABUTAN%20PERDA%20NOMOR%205%20TAHUN%202002%20TENTANG%20PENERIMAAN%20SUMBANGAN%20PIHAK%20KETIGA%20KEPADA%20PEMERINTAH%20KABUPATEN%20PAMEKASAN.pdf
+sha256: f7a16737e492b0bf4d653952016868514e2500d0a1c4a89c178bffdfdf3e5d26
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 2
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 402
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

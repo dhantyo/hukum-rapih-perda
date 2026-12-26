@@ -1,0 +1,26 @@
+id: perda-kota-metro_6_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kota-metro_6_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382502/Perda%20No.%2006%20Tahun%202008%20ttg%20Urusan%20Pemerintahan%20Yang%20Menjadi%20Kewenangan%20Pemkot%20Metro.pdf
+sha256: 20a9fda19dda3447cb405980b70559fdb2a1532dd1961bc2ed66156759b8ffd7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1475
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

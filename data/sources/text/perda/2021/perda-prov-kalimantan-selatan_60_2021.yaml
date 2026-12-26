@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-selatan_60_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-prov-kalimantan-selatan_60_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/330422/PG%20Th%202021%20No%20060.pdf
+sha256: d1fa8238f42c2926d89949d75ecdc6b7844b72600f6274c361717528ff08b98c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4495
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

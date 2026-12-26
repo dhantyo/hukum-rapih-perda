@@ -1,0 +1,25 @@
+id: perda-kab-wajo_11_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-wajo_11_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/56174/Perda%20NO.%2011%20TTG%20Pelayanan%20Kesehatan.pdf
+sha256: 9dc6dc663b2f6b759df2976432b9189862be133c7c6ecb7d4e753414040b6d65
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 135
+quality:
+  words: 11670
+  known: 0.899
+  low_pages: [25, 50, 52, 55, 70, 72, 73, 93, 94, 95, 97, 98]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [90% of the words are known, 'page 25: under 70% of its words known', 'page 50: under 70% of
+    its words known', 'page 52: under 70% of its words known', 'page 55: under 70% of its words known',
+  'page 70: under 70% of its words known', 'page 72: under 70% of its words known', 'page 73: under 70%
+    of its words known', 'page 93: under 70% of its words known', 'page 94: under 70% of its words known',
+  'page 95: under 70% of its words known', 'page 97: under 70% of its words known', 'page 98: under 70%
+    of its words known']

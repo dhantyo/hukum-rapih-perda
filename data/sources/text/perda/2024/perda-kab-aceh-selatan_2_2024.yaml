@@ -1,0 +1,28 @@
+id: perda-kab-aceh-selatan_2_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-aceh-selatan_2_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/353753/_uploads_1z6m_dokumen_uu_2024_06_Qanun_Nomor_2_Tahun_2024_ttg_PDRD_(1).pdf
+sha256: be7f20ce7c8ea6a583cf08f13d03e554164ae65a467a40c20eaeecc386513ae9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 142
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 23014
+  known: 0.938
+  low_pages: [80, 86, 87, 90, 91, 100, 103]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 80: under 70% of its words known', 'page 86: under 70% of its words known', 'page 87:
+    under 70% of its words known', 'page 90: under 70% of its words known', 'page 91: under 70% of its
+    words known', 'page 100: under 70% of its words known', 'page 103: under 70% of its words known']

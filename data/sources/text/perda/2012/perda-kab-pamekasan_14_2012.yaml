@@ -1,0 +1,26 @@
+id: perda-kab-pamekasan_14_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-pamekasan_14_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/11985/PERDA%20NOMOR%2014%20TAHUN%202012-RETRIBUSI%20JASA%20USAHA.pdf
+sha256: 1b4ed81832be9efae7b16542c3e5a1c9f155b90859d8792471bf6518a00d022c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4318
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

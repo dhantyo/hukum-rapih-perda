@@ -1,0 +1,20 @@
+id: perda-kab-badung_2_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-badung_2_2017.doc
+bpk_url: https://peraturan.bpk.go.id/Download/57616/Perda%202%20Tahun%202017.doc
+sha256: 13e7fc7e7487e86614fad9029d8237cb541c2d39e2b9a15d1001ec111c5aee4a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 36
+quality:
+  words: 7248
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
