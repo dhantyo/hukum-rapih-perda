@@ -1,0 +1,26 @@
+id: perda-kota-baubau_3_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kota-baubau_3_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/359677/PERDA%20NOMOR%203%20TAHUN%202024.pdf
+sha256: 281e020583347b7317b41fdfc7a5e0d94a14938be179684c90ea07d792eb497b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 812
+  known: 0.933
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

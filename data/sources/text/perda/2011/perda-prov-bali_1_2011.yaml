@@ -1,0 +1,20 @@
+id: perda-prov-bali_1_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-prov-bali_1_2011.doc
+bpk_url: https://peraturan.bpk.go.id/Download/5755/Perda%20Nomor%201%20Tahun%202011.doc
+sha256: afaee594245914941f60ef2f2ab765865b4af5d1e4e0b0c742bf48b75b9a2652
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 50
+quality:
+  words: 8815
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [50]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 50: a picture and no text']
