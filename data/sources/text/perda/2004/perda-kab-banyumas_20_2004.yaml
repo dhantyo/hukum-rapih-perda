@@ -1,0 +1,26 @@
+id: perda-kab-banyumas_20_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kab-banyumas_20_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/350423/PEF94B~1.PDF
+sha256: c0296db33268100093e15ca50fa4b2ac8cd88cab8e894584158f8f1d5ccd0ab7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1098
+  known: 0.966
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

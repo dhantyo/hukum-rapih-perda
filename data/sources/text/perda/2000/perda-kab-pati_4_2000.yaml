@@ -1,0 +1,26 @@
+id: perda-kab-pati_4_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-pati_4_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/278255/PERDA%20NO%204%20TH%202000%20PEMBENTUKAN_ORGANISASI_SEKRETARIAT_DAERAH_KABUPATEN_PATI.pdf
+sha256: f507bc58b4f5a9f2b5983482c96bee5bcbafd07d8622ddef0c67668d75d53351
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 26
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2637
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

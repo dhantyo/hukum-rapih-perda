@@ -1,0 +1,26 @@
+id: perda-kab-batang_6_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-batang_6_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/219520/ph000461-peraturan-daerah-no-6-tahun-2015.pdf
+sha256: 458ce4254aa4f731776d6d8ab3aec5e8ee325f27c83c451937d720fd0d4b7ed5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1994
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

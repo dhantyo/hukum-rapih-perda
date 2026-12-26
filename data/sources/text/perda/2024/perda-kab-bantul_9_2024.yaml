@@ -1,0 +1,28 @@
+id: perda-kab-bantul_9_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-bantul_9_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/366893/perda%20bantul%20nomor%209%20tahun%202024.pdf
+sha256: d8b3f13bfcad78dea079f6f8729379f94d7af75f9f9f01e9902246f263aa2b6f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 388
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 388]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 85109
+  known: 0.964
+  low_pages: [35, 42, 185, 186, 193, 280]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 35: under 70% of its words known', 'page 42: under 70% of its words known', 'page 185:
+    under 70% of its words known', 'page 186: under 70% of its words known', 'page 193: under 70% of its
+    words known', 'page 280: under 70% of its words known']

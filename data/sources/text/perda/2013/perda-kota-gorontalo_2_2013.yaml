@@ -1,0 +1,26 @@
+id: perda-kota-gorontalo_2_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kota-gorontalo_2_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/239664/Perda_No._02_th_2013_ttg_Pertanggungjawaban_Pelaksanaan_APBD_TA_2012%5B1%5D.pdf
+sha256: 9ad442a6960d843606f42b166638291577433473f5ae29e6c5297570eecc2809
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1415
+  known: 0.962
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [1]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1: a picture and no text']
