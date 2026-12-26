@@ -1,0 +1,26 @@
+id: perda-kab-kotabaru_7_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-kotabaru_7_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/315683/Peraturan%20Daerah%20Kabupaten%20Kotabaru%20Nomor%207%20Tahun%202021%20tentang%20Perubahan%20Ketiga%20Atas%20Peraturan%20Daerah%20Kabupaten%20Kotabaru%20Nomor%2002%20Tahun%202012%20tentang%20Ret.%20Jasa%20Usaha.pdf
+sha256: 210e34160f37f5839db0763db320ceb44c6185762264edf1d75d865bdf240209
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2676
+  known: 0.952
+  low_pages: []
+  doubtful_pages: [7, 9, 15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
