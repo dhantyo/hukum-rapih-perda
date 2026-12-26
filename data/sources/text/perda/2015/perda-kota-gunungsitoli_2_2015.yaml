@@ -1,0 +1,26 @@
+id: perda-kota-gunungsitoli_2_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-gunungsitoli_2_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/262249/PERDA%20KOTA%20GUNUNGSITOLI%20NO.2%20TAHUN%202015_ok.pdf
+sha256: df553bf117d43d4b3f189d133c2d06d9946f53b0367fe023e40decad203b616d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 26
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4474
+  known: 0.986
+  low_pages: []
+  doubtful_pages: [21]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
