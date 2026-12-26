@@ -1,0 +1,26 @@
+id: perda-kab-toba-samosir_1_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-toba-samosir_1_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/243208/Perda%201_2013_PBB%20Perdesaan-dan-Perkotaan_ok.pdf
+sha256: 13a8da2fdd0b021a448c2be8b04570a51eb127a3ea9ed9d5ec9b123c5dcdad80
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5291
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,29 @@
+id: perda-kab-buton_3_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-buton_3_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/2756/Perda%20Buton%20No.03%20Tahun%202010.pdf
+sha256: 681b6111bb1515147f8e07e1350e52274a2f626766cd8134e2dec846eb4c2641
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6289
+  known: 0.854
+  low_pages: [12, 14, 15, 16, 17, 18, 19, 20]
+  doubtful_pages: [12, 14, 15, 16, 17, 18, 19, 20]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [85% of the words are known, 'page 12: under 70% of its words known', 'page 14: under 70% of
+    its words known', 'page 15: under 70% of its words known', 'page 16: under 70% of its words known',
+  'page 17: under 70% of its words known', 'page 18: under 70% of its words known', 'page 19: under 70%
+    of its words known', 'page 20: under 70% of its words known']

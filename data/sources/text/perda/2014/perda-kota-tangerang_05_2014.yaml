@@ -1,0 +1,20 @@
+id: perda-kota-tangerang_05_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-tangerang_05_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/27920/Perda%20Nomor%205%20Tahun%202014-2.pdf
+sha256: 645e91773baece549b3777d74a2616ed1f7640473c713ffee5475eda0dd490fc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 3396
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

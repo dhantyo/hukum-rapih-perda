@@ -1,0 +1,23 @@
+id: perda-kab-kebumen_4_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-kebumen_4_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/167820/4.%20Sistem%20Perencanaan%20Pembangunan%20Daerah.pdf
+sha256: ba343dbb550d33311002f0ea37a4d938a74190f5f95df57341c38787d74b6587
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 110
+quality:
+  words: 23195
+  known: 0.974
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [101, 102, 103, 104, 105, 106, 107, 108, 109, 110]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 101: a picture and no text', 'page 102: a picture and no text', 'page 103: a picture
+    and no text', 'page 104: a picture and no text', 'page 105: a picture and no text', 'page 106: a picture
+    and no text', 'page 107: a picture and no text', 'page 108: a picture and no text', 'page 109: a picture
+    and no text', 'page 110: a picture and no text']

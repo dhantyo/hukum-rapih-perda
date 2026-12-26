@@ -1,0 +1,26 @@
+id: perda-kab-buton_7_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-buton_7_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/399110/Perda%20Buton%20No.%207%20Tahun%202019.pdf
+sha256: 65c3c5607d33899ab2735bb0f730e96f4e7560df9393dfa47455b9a1bbc7745a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 33
+ocr:
+  engine: indra
+  version: 1
+  pages: [24]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5260
+  known: 0.994
+  low_pages: []
+  doubtful_pages: [24]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

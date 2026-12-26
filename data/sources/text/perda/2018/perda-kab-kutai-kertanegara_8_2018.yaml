@@ -1,0 +1,26 @@
+id: perda-kab-kutai-kertanegara_8_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-kutai-kertanegara_8_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/247912/PERDA%20NO.%2008%20TAHUN%202018%20TENTANG%20PERUBAHAN%20ATAS%20PERATURAN%20DAERAH%20NOMOR%2013%20TAHUN%202015%20TENTANG%20PENYELENGGARAAN%20ADMINISTRASI%20~1.pdf
+sha256: 59abb5e845a22c80b34ee4858fd49a7e1a318409b4d89941eabf5acbb1961023
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1800
+  known: 0.968
+  low_pages: []
+  doubtful_pages: [7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-kebumen_1_1986
+jenis: perda
+tahun: '1986'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1986/perda-kab-kebumen_1_1986.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/365278/Perda%20Kab%20Kebumen%20Tahun%201986%20No%201_ocr.pdf
+sha256: 6ae606b15f11d713318637c8136bba038f62eb653639172f75d2fd8ffb951f0b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1007
+  known: 0.895
+  low_pages: []
+  doubtful_pages: [5, 6, 7, 8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [90% of the words are known]

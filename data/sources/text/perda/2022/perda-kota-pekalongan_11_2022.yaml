@@ -1,0 +1,28 @@
+id: perda-kota-pekalongan_11_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-pekalongan_11_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/308885/1.1.%20Perda%20No%2011%20Tahun%202022%20-%20Anggaran%20Pendapatan%20dan%20Belanja%20Daerah%20Tahun%20Anggaran%202023.pdf
+sha256: 887565e2a4a2f51cc2d1d70dc0ba61a17646837e8a44393a12e8d25ffc1ad9a9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 410
+ocr:
+  engine: indra
+  version: 1
+  pages: [8, 11, 16, 27, 35, 42, 48, 53, 57, 63, 69, 73, 79, 85, 90, 94, 99, 104, 112, 119, 124, 131,
+    137, 141, 145, 152, 156, 160, 164, 168, 172, 176, 180, 273, 276, 281, 287, 390, 400, 401, 403, 405,
+    407, 408, 409, 410]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 86657
+  known: 0.99
+  low_pages: [407]
+  doubtful_pages: [8, 16, 35, 48, 63, 85, 119, 407]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 407: under 70% of its words known']

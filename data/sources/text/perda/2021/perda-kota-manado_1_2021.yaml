@@ -1,0 +1,20 @@
+id: perda-kota-manado_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-manado_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/284649/Perda%20No.%201%20Tahun%202021.pdf
+sha256: 086b9236628c8a8bd71feb2150cc95a43759e7a56b51abddb789449898ce4747
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 28
+quality:
+  words: 5767
+  known: 0.967
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
