@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-barat_11_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-prov-kalimantan-barat_11_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/22870/PerdaNo11-tahun%202013.pdf
+sha256: 64403fde304335ed978add09c6fb5f1272ea6c533e200b4002318a9a62df7b3d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1176
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-banyumas_4_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-banyumas_4_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/82813/Perda%20No.%204%20Tahun%202017.pdf
+sha256: b294f23709262ebc33a632a50be0b8df059cf1f509b18a140ac716b9fbda9e11
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+quality:
+  words: 1050
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-tulang-bawang-barat_4_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-tulang-bawang-barat_4_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/150610/PERDA%20NMR%204%20THN%202020.pdf
+sha256: aa01ce78098be5d2037732b6610f1e11bf6c63b16fb4f2349674c8a1a83fd8aa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2060
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

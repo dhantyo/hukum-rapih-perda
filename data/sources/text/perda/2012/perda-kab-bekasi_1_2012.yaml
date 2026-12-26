@@ -1,0 +1,20 @@
+id: perda-kab-bekasi_1_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-bekasi_1_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/341402/LD%20PERDA%20No.%201%20-%20AIR%20TANAH.pdf
+sha256: 664038ce2d5d14200393b81ba8b8a02c6d357869e7dea828313fb2631e42f6ca
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 30
+quality:
+  words: 7180
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

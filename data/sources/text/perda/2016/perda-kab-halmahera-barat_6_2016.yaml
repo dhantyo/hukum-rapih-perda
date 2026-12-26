@@ -1,0 +1,26 @@
+id: perda-kab-halmahera-barat_6_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-halmahera-barat_6_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/47153/PEMBENTUKAN%20DAN%20SUSUNAN%20PERANGKAT%20DAERAH%20KABUPATEN%20HALMAHERA%20BARAT.pdf
+sha256: 54597832963f9277a3147d1f9ffd5f42bafd674c97dc41138a7326e78a27f7e7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2551
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

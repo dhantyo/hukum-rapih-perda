@@ -1,0 +1,20 @@
+id: perda-kab-sigi_10_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-sigi_10_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/64151/Perda%20Nomor%2010%20Tahun%202013.pdf
+sha256: 091170729caa0822eb6308519f7bca98a096c8f9fe36a02c33d8a9de94e2f9bc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+quality:
+  words: 1036
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [6]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 6: a picture and no text']

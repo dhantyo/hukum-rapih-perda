@@ -1,0 +1,26 @@
+id: perda-kota-banjarmasin_3_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-banjarmasin_3_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/85662/88536-edit_perda_no_3_2018.pdf
+sha256: 75b16057b0559f8b2d7be44a8b23ff15fcb8ea3e337fdc14e089ec26377a7e95
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1204
+  known: 0.969
+  low_pages: []
+  doubtful_pages: [7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

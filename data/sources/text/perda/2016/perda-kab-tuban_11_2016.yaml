@@ -1,0 +1,26 @@
+id: perda-kab-tuban_11_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-tuban_11_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/229852/1486022590-24792272.pdf
+sha256: 3efdeaa878fd73b7c176bb9494e4609d9a520eb7a067e7458819e5296a2ebf63
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2060
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

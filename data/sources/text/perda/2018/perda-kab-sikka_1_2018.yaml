@@ -1,0 +1,20 @@
+id: perda-kab-sikka_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-sikka_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/131650/Perda%20Nomor%201%202018%20Ketertiban%20Umum.pdf
+sha256: 53da3c3ac263212cc712eeb0329a17036246d6cae97687393f91f7f6b33af78b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 42
+quality:
+  words: 8100
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

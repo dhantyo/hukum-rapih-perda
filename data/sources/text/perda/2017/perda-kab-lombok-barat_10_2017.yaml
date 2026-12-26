@@ -1,0 +1,26 @@
+id: perda-kab-lombok-barat_10_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-lombok-barat_10_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/99284/79JdihLobarPerdaNo.10Tahun2017.pdf
+sha256: db0f29998d212087905d4bd13d6b47707c5ec0b7258c48f6221f0b6619275ed6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1961
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-barito-selatan_2_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-barito-selatan_2_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/14136/Perda%20No.2Th.2015%20ttg%20Retribusi%20Perpanjangan%20Izin%20Memperkerjakan%20Tenaga%20Kerja%20Asing.pdf
+sha256: dc85d0bee57e43545684e76681a6a8882df5fb27c158ba902abe016e367244ef
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3405
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
