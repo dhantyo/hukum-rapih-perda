@@ -1,0 +1,28 @@
+id: perda-prov-sumatera-selatan_2_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-prov-sumatera-selatan_2_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/253586/Perda%20Sumsel%20No%202%20Tahun%202021.pdf
+sha256: 62c3b9a18722789d0068b2bbb9e220ab69d68646f7ac6048327e8070aafc7e2e
+bpk_sha256: 3999f69e2e4c2cd045ecd9130dc93401b8d0ba612bc0ac1d751a0eae125171ec
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2065
+  known: 0.936
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
