@@ -1,0 +1,26 @@
+id: perda-kab-barito-timur_6_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-barito-timur_6_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/167091/Perda%20No%206%20Tahun%202020%20ttg%20Pencabutan%20Perda%20Kab%20Bartim%20No%202%20Tahun%202012%20ttg%20Pembentukan%20Perusahaan%20Daerah%20Bank%20Perkreditan%20Rakyat%20Sasameh%20Pangarawah.pdf
+sha256: 65796f159b78f51a39067bad96f11cd9574b0eeebed34850068aa8ec9f93eb61
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1239
+  known: 0.96
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
