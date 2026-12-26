@@ -1,0 +1,26 @@
+id: perda-kab-kotawaringin-barat_12_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-kotawaringin-barat_12_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/201618/Perda%20Kobar%20No.%2012%20Thn%202021%20ttg%20Pemilihan%20Bupati%20dan%20Wakil%20Bupati%20Kotawaringin%20Barat.pdf
+sha256: 598ae54cc0d32cf5b457842502e2901ef9cb3fd8866fb3104f34d9c23dffe3f4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2331
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

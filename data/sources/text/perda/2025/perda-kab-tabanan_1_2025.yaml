@@ -1,0 +1,33 @@
+id: perda-kab-tabanan_1_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-tabanan_1_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/407865/peraturan-daerah-1-tbn-2025%20OCR.pdf
+sha256: 228a03acf75d03e0df60a65b5a67d925c3daa5e10a5bf62c30a06fb808ae7509
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 972
+ocr:
+  engine: indra
+  version: 1
+  pages: [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88,
+    89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110,
+    111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130,
+    131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 150]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 211820
+  known: 0.973
+  low_pages: [667, 676, 825, 826, 881, 882, 883, 885, 970, 971, 972]
+  doubtful_pages: [17, 19, 149, 150]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 667: under 70% of its words known', 'page 676: under 70% of its words known', 'page 825:
+    under 70% of its words known', 'page 826: under 70% of its words known', 'page 881: under 70% of its
+    words known', 'page 882: under 70% of its words known', 'page 883: under 70% of its words known',
+  'page 885: under 70% of its words known', 'page 970: under 70% of its words known', 'page 971: under
+    70% of its words known', 'page 972: under 70% of its words known']

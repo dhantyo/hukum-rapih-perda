@@ -1,0 +1,20 @@
+id: perda-kota-pasuruan_24_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-pasuruan_24_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/11931/Perda.24-2012.Pelesatarian%20Cagar%20Budaya.pdf
+sha256: 8aa366ddbae51f38d8c517c69ccaeeeebdedca04942d372531c8699702e2f5a0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 30
+quality:
+  words: 6942
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-karimun_8_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-karimun_8_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/97968/PERATURAN%20DAERAH%20KABUPATEN%20KARIMUN%20NOMOR%208%20TAHUN%202017%20TENTANG%20PERUBAHAN%20ATAS%20PERATURAN%20DAERAH%20NOMOR%205%20TAHUN%202016%20TENTANG%20RENCANA%20PEMBANGUNAN%20JANGKA%20MENENGAH%20DAERAH%20(RPJMD)%20KABUPATEN%20KARIMUN%20TA.pdf
+sha256: f257808b2ed82ba2f6058bbf74131d3f87a0b256eb4f9e98966f0a16632d02b5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 895
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
