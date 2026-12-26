@@ -1,0 +1,26 @@
+id: perda-kab-pinrang_3_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-pinrang_3_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/343233/Peraturan%20Daerah%20kab%20Pinrang%20Nomor%203%20Tahun%202023.pdf
+sha256: 49fe91094354986ccc9b4b945b80ac9b29211498e25bf497e61b69afa627d3b9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 55
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 43, 44]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 8370
+  known: 0.953
+  low_pages: []
+  doubtful_pages: [43]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
