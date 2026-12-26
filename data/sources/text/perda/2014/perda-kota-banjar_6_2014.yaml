@@ -1,0 +1,20 @@
+id: perda-kota-banjar_6_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-banjar_6_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/52765/LEMDA%20NOMOR%206%20TAHUN%202014%20TTG%20PERTANGGUNGJAWABAN%20APBD%202013%20KOTA%20BANJAR12345678.pdf
+sha256: 2ad7cae01807a8c7a306ce44f4e07a1f352ce0dc5a4ce940baa3da9c102d89c6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+quality:
+  words: 2256
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

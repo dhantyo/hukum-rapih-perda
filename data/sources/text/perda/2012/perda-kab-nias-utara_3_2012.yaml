@@ -1,0 +1,26 @@
+id: perda-kab-nias-utara_3_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-nias-utara_3_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/243289/Perda%203_2012_Retribusi-Daerah_ok.pdf
+sha256: 8c03398e70755e92a2d4cf1cd1ddf332ad836f60b220b9e1017375cf097f60d1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 128
+quality:
+  words: 17836
+  known: 0.858
+  low_pages: [72, 98, 107, 108, 110, 111, 112, 115, 116, 117, 118, 119, 120, 121, 124]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [86% of the words are known, 'page 72: under 70% of its words known', 'page 98: under 70% of
+    its words known', 'page 107: under 70% of its words known', 'page 108: under 70% of its words known',
+  'page 110: under 70% of its words known', 'page 111: under 70% of its words known', 'page 112: under
+    70% of its words known', 'page 115: under 70% of its words known', 'page 116: under 70% of its words
+    known', 'page 117: under 70% of its words known', 'page 118: under 70% of its words known', 'page
+    119: under 70% of its words known', 'page 120: under 70% of its words known', 'page 121: under 70%
+    of its words known', 'page 124: under 70% of its words known']

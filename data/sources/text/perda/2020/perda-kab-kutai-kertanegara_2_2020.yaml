@@ -1,0 +1,26 @@
+id: perda-kab-kutai-kertanegara_2_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-kutai-kertanegara_2_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/246951/PERDA%20NO%20%202%20%20TAHUN%202020%20TENTANG%20PERTANGGUNGJAWABAN%20PELAKSANAAN%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TAHUN%202019.pdf
+sha256: c89bb48131dd61de661cfb49b6594d2378b5ffb9c7078ceb4af70905f0a5d5b9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2321
+  known: 0.984
+  low_pages: []
+  doubtful_pages: [12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

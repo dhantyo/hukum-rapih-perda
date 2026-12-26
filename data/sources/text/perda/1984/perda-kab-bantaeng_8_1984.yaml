@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_8_1984
+jenis: perda
+tahun: '1984'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1984/perda-kab-bantaeng_8_1984.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/396226/PERDA%20NOMOR%2008%20TAHUN%201984%20TENTANG%20PENETAPAN%20APBD%20TAHU%20ANGGARAN%2019841985.pdf
+sha256: 38eb4ba7b8670749bef3b76095bcd15610a62616ff64c60a215030b8e21f1e4c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 448
+  known: 0.864
+  low_pages: [4]
+  doubtful_pages: [1, 4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [86% of the words are known, 'page 4: under 70% of its words known']

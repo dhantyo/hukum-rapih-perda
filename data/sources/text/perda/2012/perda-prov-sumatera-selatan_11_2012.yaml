@@ -1,0 +1,22 @@
+id: perda-prov-sumatera-selatan_11_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-prov-sumatera-selatan_11_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/226579/Perda-No.-11-Tahun-2012-ttg-perubahan-keempat-atas-perda-no-9-tahun-2008-ttg-organisasi-dan-tata-kerja.pdf
+sha256: 7073d284feea917234d857b3b88c96a167cc8246b030bd808b7c6f9ced4a8be4
+bpk_sha256: 6199371e3d58a91704df9f414f3b40a54239bda3e96ea67f0c76b780e9a59f56
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+quality:
+  words: 1232
+  known: 0.881
+  low_pages: [8]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known, 'page 8: under 70% of its words known']

@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_6_1977
+jenis: perda
+tahun: '1977'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1977/perda-kab-bantaeng_6_1977.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401304/PERDA%20Nomor%2006%20Tahun%201977%20Tentang%20Merubah%20Pertama%20kalinya%20PERDA%20Tk%20II%20Bantaen%20No%202%20Tahun%201975%20Tentang%20Pajak%20Penerangan%20Jalan.pdf
+sha256: ade6cefe1235b6eda835b6173aa91f73ae2318ea3e28d08a734f4a8aaa6544a4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 287
+  known: 0.704
+  low_pages: [1]
+  doubtful_pages: [1, 2, 3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [70% of the words are known, 'page 1: under 70% of its words known']

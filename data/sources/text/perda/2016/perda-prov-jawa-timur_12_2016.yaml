@@ -1,0 +1,20 @@
+id: perda-prov-jawa-timur_12_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-prov-jawa-timur_12_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/14411/PD_12-2016.pdf
+sha256: c5fd07cb79a7da65d7052992793b86ffbb3d7206ef476a09f4ace20897ec196e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+quality:
+  words: 3327
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

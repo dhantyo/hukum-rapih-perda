@@ -1,0 +1,24 @@
+id: perda-kota-cilegon_3_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kota-cilegon_3_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/59591/KOTA_CILEGON_11_2001.pdf
+sha256: b89fd10df7d7377e1a37cc151c72bdad4104e18883b8a7b2ebe4421298f7c83f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 2127
+  known: 0.245
+  low_pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [24% of the words are known, 'page 1: under 70% of its words known', 'page 2: under 70% of its
+    words known', 'page 3: under 70% of its words known', 'page 4: under 70% of its words known', 'page
+    5: under 70% of its words known', 'page 6: under 70% of its words known', 'page 7: under 70% of its
+    words known', 'page 8: under 70% of its words known', 'page 9: under 70% of its words known', 'page
+    10: under 70% of its words known']
