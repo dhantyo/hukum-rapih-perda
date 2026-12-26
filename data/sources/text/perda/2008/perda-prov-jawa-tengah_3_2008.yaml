@@ -1,0 +1,22 @@
+id: perda-prov-jawa-tengah_3_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-prov-jawa-tengah_3_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/218552/perda_3_th_2008.pdf
+sha256: a000b1f2765dafa14448976613e71fbed05dd37df27ac8a8a8b0bf64f55218fa
+bpk_sha256: ec56aac726945a260351bd304acd1d93b0048dafc3fd8e6f217a9a27c89531d0
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 1470
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
