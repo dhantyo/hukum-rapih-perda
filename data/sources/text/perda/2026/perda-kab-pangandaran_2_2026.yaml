@@ -1,0 +1,23 @@
+id: perda-kab-pangandaran_2_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-pangandaran_2_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/417357/Peraturan%20Bupati%20Pangandaran%20No%202%20Tahun%202026.pdf
+sha256: 0f72a3ed9844f42dbe5963c0bc3309f82491a118b11ff3e40d8b3f1f024a3c29
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 46
+quality:
+  words: 6888
+  known: 0.928
+  low_pages: [24, 25, 26, 28, 29, 30, 31, 32, 33]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 24: under 70% of its words known', 'page 25: under 70% of its words known', 'page 26:
+    under 70% of its words known', 'page 28: under 70% of its words known', 'page 29: under 70% of its
+    words known', 'page 30: under 70% of its words known', 'page 31: under 70% of its words known', 'page
+    32: under 70% of its words known', 'page 33: under 70% of its words known']

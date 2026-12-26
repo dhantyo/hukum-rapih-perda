@@ -1,0 +1,28 @@
+id: perda-kab-hulu-sungai-selatan_5_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-hulu-sungai-selatan_5_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12915/Perda%20No.%205%20Tahun%202013%20TENTANG%20IZIN%20USAHA%20PERKEBUNAN.pdf
+sha256: 8a582e73f20471eec8f3dc13cf9d18ca9441aceed55bed93e7f788fdfd2ae2d9
+bpk_sha256: 83ffe8035f0119982e8755a496205c820fed5e6ef6801dd96bbc1a2ba6020933
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [15, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4361
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

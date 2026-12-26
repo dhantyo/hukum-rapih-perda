@@ -1,0 +1,26 @@
+id: perda-kab-pacitan_2_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-pacitan_2_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/425718/PERDA%20Pacitan%20No.%202%20Thn%202026%20ttg%20PEMILIHAN%20KEPALA%20DESA.pdf
+sha256: cb0fab7d758fa89bf7fd9a73750ef35005fbe836b6e18f560a9dd5d934c28109
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4874
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
