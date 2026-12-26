@@ -1,0 +1,20 @@
+id: perda-kota-pontianak_13_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-pontianak_13_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/50761/PERDA-NO-13-TAHUN-2011-TTG%20PERUBAHAN%20KEDUA%20PERDA%20NOMOR%2011%20TAHUN%202008%20TTG%20OPD%20KOTA%20PONTIANAK.pdf
+sha256: 7bf3c611c1e3c2a77193ea1ddb3527ebf7c755e0f87ec7a64182c18111b1adcf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+quality:
+  words: 5234
+  known: 0.974
+  low_pages: [18]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 18: under 70% of its words known']
