@@ -1,0 +1,26 @@
+id: perda-kota-tarakan_7_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-tarakan_7_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/44056/KOTA_TARAKAN_7_2016_TTG%20ANGGARAN%20PENDAPATAN%20%26%20BELANJA%20DAERAH%20TA%202017.pdf
+sha256: 3315054f147e4fa6261cd890539523834e14eecbd701360c5b3e4784a21c2bd2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1089
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

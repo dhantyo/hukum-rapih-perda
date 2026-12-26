@@ -1,0 +1,28 @@
+id: perda-kab-bolaang-mongondow-utara_10_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-bolaang-mongondow-utara_10_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/410924/Perda%20No.%2010%20Tahun%202025.pdf
+sha256: 9268617cc30f2846b0295ee0757590f69932a30aeb2093631b535c5e77e48b57
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 648
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 32,
+    326, 494, 500, 507, 524, 620, 629, 630, 631, 632, 633, 634, 635, 636, 637, 638, 639, 640, 641, 642,
+    643, 644, 645, 646, 647, 648]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 140568
+  known: 0.995
+  low_pages: []
+  doubtful_pages: [1, 25, 629, 635]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

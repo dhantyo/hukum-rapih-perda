@@ -1,0 +1,26 @@
+id: perda-kab-aceh-utara_4_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-aceh-utara_4_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/418081/_uploads_iasf_dokumen_uu_2025_07_Peraturan_Bupati_Nomor_4_Tahun_2025_001.pdf
+sha256: 8aa761b9ebdc87aa0c1f2f2a0a8b7a52799692d0d03e09081060ccf89c427911
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1490
+  known: 0.988
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
