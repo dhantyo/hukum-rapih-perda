@@ -1,0 +1,26 @@
+id: perda-prov-jawa-tengah_11_1981
+jenis: perda
+tahun: '1981'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1981/perda-prov-jawa-tengah_11_1981.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/360759/Perda%20Prov%20Jateng%20Tahun%201981%20No%2011_ocr.pdf
+sha256: 2db6a0686142edb98f0953be60c6e145f9d1e2f5e9d59270861a7171478e0bf0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2149
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
