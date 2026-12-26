@@ -1,0 +1,26 @@
+id: perda-kab-mahakam-ulu_03_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-mahakam-ulu_03_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/239569/Perda%20Mahulu%2003-2019%20ttg%20Maskot%20Kab.Mahulu.pdf
+sha256: 640ea3138e508101301cc33721c2bfeaa06f29919ff5fabdc30cad1a23a7d1d7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 698
+  known: 0.937
+  low_pages: []
+  doubtful_pages: [3, 4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

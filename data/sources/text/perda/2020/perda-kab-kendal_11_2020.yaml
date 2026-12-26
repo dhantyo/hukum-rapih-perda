@@ -1,0 +1,32 @@
+id: perda-kab-kendal_11_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-kendal_11_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/282626/Perda%20Kendal%2011_2020.pdf
+sha256: 07c65de8663e157707c6333d7d9db69122b69bb33375df7001d4c5cb80166289
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 40
+ocr:
+  engine: indra
+  version: 1
+  pages: [10, 12, 20, 29, 31, 32, 35, 36, 37, 38]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4008
+  known: 0.791
+  low_pages: [10, 11, 12, 14, 20, 22, 27, 29, 30, 31, 32, 35, 36, 37, 38, 40]
+  doubtful_pages: [10, 12, 20, 29, 31, 32, 35, 36, 37, 38]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [79% of the words are known, 'page 10: under 70% of its words known', 'page 11: under 70% of
+    its words known', 'page 12: under 70% of its words known', 'page 14: under 70% of its words known',
+  'page 20: under 70% of its words known', 'page 22: under 70% of its words known', 'page 27: under 70%
+    of its words known', 'page 29: under 70% of its words known', 'page 30: under 70% of its words known',
+  'page 31: under 70% of its words known', 'page 32: under 70% of its words known', 'page 35: under 70%
+    of its words known', 'page 36: under 70% of its words known', 'page 37: under 70% of its words known',
+  'page 38: under 70% of its words known', 'page 40: under 70% of its words known']

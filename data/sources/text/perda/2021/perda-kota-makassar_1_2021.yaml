@@ -1,0 +1,20 @@
+id: perda-kota-makassar_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-makassar_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/203216/perdanomor1tahun2021bpr.pdf
+sha256: a659e19b8c31c0b87422bdccad08d2e37022f38d8b66d7318e8ed85e737a82b4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 28
+quality:
+  words: 5042
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

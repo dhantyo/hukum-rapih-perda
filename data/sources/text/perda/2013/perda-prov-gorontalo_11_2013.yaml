@@ -1,0 +1,26 @@
+id: perda-prov-gorontalo_11_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-prov-gorontalo_11_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/98142/PERDA%20Gorontalo%20No%2011%20th%202013%20ttg%20SOTK%20Sekretariat%20Daerah%20dan%20Sekretariat%20DPRD.pdf
+sha256: 9c5b9a500688f03b35320aa2d5e60ce1f19f3aeea5efd001dcf825e760fa091b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3174
+  known: 0.968
+  low_pages: []
+  doubtful_pages: [18, 19]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
