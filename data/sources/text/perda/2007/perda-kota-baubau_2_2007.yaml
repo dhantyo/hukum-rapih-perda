@@ -1,0 +1,20 @@
+id: perda-kota-baubau_2_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kota-baubau_2_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/5646/Perda%20Kota%20Baubau%20No.%2002%20Tahun%202007.pdf
+sha256: 881c66fa822b52d909920bb8463da170e73119dba10a505469a84cfc0f074794
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+quality:
+  words: 1337
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
