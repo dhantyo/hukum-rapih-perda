@@ -1,0 +1,27 @@
+id: perda-kab-batu-bara_11_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-batu-bara_11_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/244226/Perda_Batubara_Nomor%2011%20Tahun%202014.pdf
+sha256: 54bae60f16789990e29789a719aa8e86f937b3c0f12ae379909260d8b9cb050c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 29
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5087
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

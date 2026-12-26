@@ -1,0 +1,20 @@
+id: perda-prov-riau_8_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-riau_8_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/131781/Perda%20Riau%20No.%208%20Tahun%202018_Perubahan%20Perda%20No.2%20Tahun%202015%20ttg%20Pembentukan%20Perda.pdf
+sha256: 2659075b8396549b02b89f07ca09476bd53197e00560cc4bf320c435cb4a2306
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 28
+quality:
+  words: 4359
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

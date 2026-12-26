@@ -1,0 +1,20 @@
+id: perda-kab-barito-utara_1_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-barito-utara_1_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12156/PERDA%20NO%201%20TAHUN%202014%20tentang%20PERUBAHAN%20ATAS%20PERATURAN%20DAERAH%20KABUPATEN.pdf
+sha256: e2b0d8eae4b3cd55b03cf6b7767e46e642e81b81bb0a3188f0014b660648664a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+quality:
+  words: 968
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
