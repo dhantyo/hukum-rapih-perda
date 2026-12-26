@@ -1,0 +1,26 @@
+id: perda-kab-halmahera-barat_25_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-halmahera-barat_25_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/268243/Perbup%2025%202020%20PELAKSANAAN%20PENGADAAN%20BARANG%20DAN%20JASA%20PADA%20BADAN%20USAHA%20MILIK%20DAERAH%20(BUMD)%20LINGKUP%20PEMERINTAH%20KABUPATEN%20HALMAHERA%20BARAT.pdf
+sha256: 23c5d4eddaf36a5192b417371abf577a4479b082a7cd4735463fdb9305695e86
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1355
+  known: 0.987
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

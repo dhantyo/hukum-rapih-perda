@@ -1,0 +1,20 @@
+id: perda-kab-bekasi_4_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-bekasi_4_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/344420/Perda%20Nomor%2004%20Tahun%202001%20ttg%20RETRIBUSI%20TANDA%20DAFTAR%20PERUSAHAAN.pdf
+sha256: f4efb06a5697c96d43cf7c17260fb3b6a0b6fc5f9e8b66aa7ce330e6e90470a0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+quality:
+  words: 1695
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

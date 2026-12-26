@@ -1,0 +1,26 @@
+id: perda-kota-tangerang-selatan_3_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-tangerang-selatan_3_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/228913/Perda%20No.%203.pdf
+sha256: 1f8e9328250fad9c0a2cc5f315158b18a9389882a57be6b0a7546aba5b0dfa0a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1967
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

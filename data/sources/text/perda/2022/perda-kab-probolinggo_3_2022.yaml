@@ -1,0 +1,27 @@
+id: perda-kab-probolinggo_3_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-probolinggo_3_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/310642/PERDA-NO-3-TAHUN-2022-TENTANG-PERUBAHAN-ATAS-PERATURAN-DAERAH-NOMOR-6-TAHUN-2019-TENTANG-RENCANA-PEMBANGUNAN-JANGKA-MENENGAH-DAERAH-RPJM-DAERAH-KAB.pdf
+sha256: 55bd1fb90f224cd4585d1cd92f2df741b4b0bb637b4cda68b7feda77c5c66824
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 630
+ocr:
+  engine: indra
+  version: 1
+  pages: [12, 35, 59, 315, 366, 446, 465, 483, 485, 486, 488, 489, 490, 491, 492, 493, 556, 620, 627,
+    630]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 107355
+  known: 0.969
+  low_pages: []
+  doubtful_pages: [483, 486, 489, 491, 492]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

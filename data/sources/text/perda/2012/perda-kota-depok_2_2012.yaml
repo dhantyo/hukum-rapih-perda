@@ -1,0 +1,20 @@
+id: perda-kota-depok_2_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-depok_2_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/155677/PERDA%20KOTA%20DEPOK%20THN%202012%20NO%2002%20TTG%20PENYELENGGARAAN%20BIDANG%20PERHUBUNGAN.pdf
+sha256: cfe39cb497726ee5679e66b21610e1a156626a97ff2470bbab205d3997f26bdc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 46
+quality:
+  words: 9657
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

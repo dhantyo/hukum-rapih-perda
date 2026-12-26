@@ -1,0 +1,24 @@
+id: perda-prov-bali_3_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-bali_3_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/138693/2020perda0051003.pdf
+sha256: bf370abb2a0396923858066be57ea796e617c1a7f1339996102913932e958e04
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 219
+quality:
+  words: 42370
+  known: 0.925
+  low_pages: [29, 136, 156, 165, 166, 167, 168, 171, 172, 192]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 29: under 70% of its words known', 'page 136: under 70% of its words known', 'page 156:
+    under 70% of its words known', 'page 165: under 70% of its words known', 'page 166: under 70% of its
+    words known', 'page 167: under 70% of its words known', 'page 168: under 70% of its words known',
+  'page 171: under 70% of its words known', 'page 172: under 70% of its words known', 'page 192: under
+    70% of its words known']

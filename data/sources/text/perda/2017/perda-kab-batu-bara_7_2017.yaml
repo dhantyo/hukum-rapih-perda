@@ -1,0 +1,26 @@
+id: perda-kab-batu-bara_7_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-batu-bara_7_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/249171/PERDA%20BATUBARA%20NO.7%20TAHUN%202017.pdf
+sha256: 298d102a7abd90a575991af975fba45323c6a0054c8970d808060e878bb7a642
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3161
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

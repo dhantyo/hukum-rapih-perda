@@ -1,0 +1,26 @@
+id: perda-kota-metro_07_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-metro_07_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/83825/No.7%20TAHUN%202017%20ttg%20PERUBAHAN%20APBD%202017.pdf
+sha256: b032ac37622e3d37ea6b1c3ebf63bafa874c41ee133ad5fb2614878bd7be3de3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1783
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

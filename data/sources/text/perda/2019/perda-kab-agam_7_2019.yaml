@@ -1,0 +1,26 @@
+id: perda-kab-agam_7_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-agam_7_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/249759/PERDA%20NOMOR%207%20TAHUN%202019.pdf
+sha256: c941bf49aa7daecf107c4c920e246cbaa62608bdabddc2aeec139601d491aa57
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1891
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

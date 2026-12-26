@@ -1,0 +1,20 @@
+id: perda-kota-tomohon_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-tomohon_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/285333/Perda%20No.%201%20Tahun%202020.pdf
+sha256: 62677a3c201a5cc466e1179111cda4b21b12f384cf94d39793fb8b2e680b56c0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 25
+quality:
+  words: 4686
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

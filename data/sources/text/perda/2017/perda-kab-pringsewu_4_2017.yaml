@@ -1,0 +1,26 @@
+id: perda-kab-pringsewu_4_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-pringsewu_4_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/86093/perda%20nomor%2004%20tahun%202017.ok.pdf
+sha256: a0d2c921764545d73b2ecf2a57359bac2283857fe4652b32179098ef0390f9b4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2039
+  known: 0.961
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

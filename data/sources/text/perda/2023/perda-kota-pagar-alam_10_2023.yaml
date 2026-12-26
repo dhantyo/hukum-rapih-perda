@@ -1,0 +1,26 @@
+id: perda-kota-pagar-alam_10_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-pagar-alam_10_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/336132/PERDA%20No%2010%20Tahun%202023.pdf
+sha256: d0ab9fcabb3d050dab0858c70bc09bcee65b81660f08d0e7bdd6063a40e49521
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 10, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1820
+  known: 0.974
+  low_pages: [12]
+  doubtful_pages: [12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 12: under 70% of its words known']
