@@ -1,0 +1,20 @@
+id: perda-kota-blitar_5_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kota-blitar_5_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/10185/PERDA%20PBB.pdf
+sha256: 44757cd7ee886d2a27a1a33db4ee958d3c61222a4c2155676b941cdb9813f101
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 39
+quality:
+  words: 6750
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

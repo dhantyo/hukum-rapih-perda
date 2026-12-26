@@ -1,0 +1,20 @@
+id: perda-kota-malang_8_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-malang_8_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/38980/SALINAN%20PERDA%20NOMOR%208%20TAHUN%202014%20TENTANG%20PERUBAHAN%20SO%20STAF%20AHLI.pdf
+sha256: ae4ae7badd5f9cf5a55ca64e80843357392b95bccf3b54582e9170ee76e67862
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+quality:
+  words: 946
+  known: 0.834
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [83% of the words are known]

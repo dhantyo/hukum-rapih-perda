@@ -1,0 +1,26 @@
+id: perda-kab-sragen_7_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-sragen_7_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/412269/Perda%20Kabupaten%20Sragen%20Tahun%202025%20Nomor%207.pdf
+sha256: 052a795b04ed1d4407e04dd1de1f07e8ff0e9cc1516de86f324df1d20a19052a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2798
+  known: 0.985
+  low_pages: []
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

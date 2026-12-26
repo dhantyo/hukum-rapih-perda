@@ -1,0 +1,26 @@
+id: perda-kab-tulungagung_11_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-tulungagung_11_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/230530/PERDA%20NOMOR%2011%20TAHUN%202016%20TENTANG%20PERUBAHAN%20ATAS%20PERDA%20NO%202%20TAHUN%202015%20TENTANG%20KEPALA%20DESA.pdf
+sha256: 457b8d529935bb1762cdd1c089c943d5182882d01e76a9b12fb5066072003565
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2606
+  known: 0.984
+  low_pages: []
+  doubtful_pages: [13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

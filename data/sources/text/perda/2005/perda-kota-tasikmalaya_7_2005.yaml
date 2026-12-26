@@ -1,0 +1,20 @@
+id: perda-kota-tasikmalaya_7_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kota-tasikmalaya_7_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/215501/2005_7%20KETENTRAMAN%20DAN%20KETERTIBAN%20UMUM.pdf
+sha256: e0b6b488414e8d542ced14929d5fd4297d24c02f0497f5ac590e2c1f0daf8131
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 25
+quality:
+  words: 6092
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [17]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 17: a picture and no text']
