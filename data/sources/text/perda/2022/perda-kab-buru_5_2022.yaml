@@ -1,0 +1,26 @@
+id: perda-kab-buru_5_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-buru_5_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/306875/PERDA%20NO%205%20TAHUN%202022.pdf
+sha256: d89d2ce4f5b506b8092eef43847da3fe75ac89e628ad4e300ecd6a21194a3d1a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1996
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

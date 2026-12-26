@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_2_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-temanggung_2_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/209261/PERDA_kab__No_2_Tahun_2014_tentang_PERLINDUNGAN_LAHAN_PERTANIAN_PANGAN_BERKELANJUTAN_compressed.pdf
+sha256: 0a17a6c4191eb86979a5c46df8bfdcd5f23b42a321b4a3cf554d7db75d94c0ef
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4615
+  known: 0.973
+  low_pages: []
+  doubtful_pages: [7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

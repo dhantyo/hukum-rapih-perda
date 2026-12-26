@@ -1,0 +1,20 @@
+id: perda-kab-pesisir-barat_09_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-pesisir-barat_09_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/105768/PERDA_9_2016%20Pengelolaan%20Pasar.pdf
+sha256: 8df9414ac3aa6c524ef2b607bbe5ada5dcc65860b3e70b870087144c12f69319
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 31
+quality:
+  words: 6876
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-jepara_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-jepara_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/335345/PERDA_NOMOR_1_TH_2024_WORD.pdf
+sha256: e89434a785cf324c112a0e4c94a6472cfa410c00a433aa4d5f9b241991ee4a9b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 150
+quality:
+  words: 27076
+  known: 0.957
+  low_pages: [116]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 116: under 70% of its words known']

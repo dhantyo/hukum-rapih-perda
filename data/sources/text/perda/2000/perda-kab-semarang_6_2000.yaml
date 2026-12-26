@@ -1,0 +1,27 @@
+id: perda-kab-semarang_6_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-semarang_6_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/362974/Perda%20Kab.%20Semarang%202000%20No%206_ocr.pdf
+sha256: 6759d0e5761ca059670046face7e321b3ffe434e132fa4b4ac0289d2f7059a12
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 27
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4923
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
