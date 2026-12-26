@@ -1,0 +1,20 @@
+id: perda-prov-riau_3_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-riau_3_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/131736/Perda%20Riau%20No.%203%20Tahun%202018_Pola%20Pembiayaan%20Kerjasama%20Pemerintah%20Daerah%20dan%20Swasta.pdf
+sha256: c65b8238195c9c1bd51e0e997be735d0419e8a7088e8d5bef4ae4b7ad77a90d3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 34
+quality:
+  words: 4833
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

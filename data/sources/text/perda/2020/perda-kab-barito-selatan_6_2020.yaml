@@ -1,0 +1,26 @@
+id: perda-kab-barito-selatan_6_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-barito-selatan_6_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/166938/Perda%20No%206%20Tahun%202020%20ttg%20Pencabutan%20Perda%20Kab%20Barsel%20No%203%20Tahun%202015%20ttg%20Pedoman%20Pembentukan%20RT%20Dan%20RW.pdf
+sha256: 96fa8776ba0f51b7d8a59428f79e48e4112a1469d123ba2e0ad1b7b4aa790ea4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 658
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

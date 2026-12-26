@@ -1,0 +1,26 @@
+id: perda-kab-tabalong_11_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-tabalong_11_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/5182/NO%2011%202015%20APBD%20TA%202016.pdf
+sha256: b0e7263f6f1d519e447515b7ddd100c2217214c2775a6862f7d597454aab5042
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1975
+  known: 0.983
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
