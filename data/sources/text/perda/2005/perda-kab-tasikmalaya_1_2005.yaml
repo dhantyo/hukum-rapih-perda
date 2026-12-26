@@ -1,0 +1,26 @@
+id: perda-kab-tasikmalaya_1_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kab-tasikmalaya_1_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/317702/PERDA%20NOMOR%201%20TAHUN%202005.pdf
+sha256: 2b9964e3606cfd6d0751cb8f5406306f06467b99cecc580946dada5b1a186270
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 900
+  known: 0.987
+  low_pages: []
+  doubtful_pages: [4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

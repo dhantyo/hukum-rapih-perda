@@ -1,0 +1,26 @@
+id: perda-kota-tual_01_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-tual_01_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/170442/PERDA%20KOTA%20TUAL%20NOMOR%2001%20TAHUN%202021.pdf
+sha256: 194bb5ffaa2107e9845a564a993e413cd191c5df3a4f7d834293f7e8afcd4b38
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 38
+ocr:
+  engine: indra
+  version: 1
+  pages: [32]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 8914
+  known: 0.966
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

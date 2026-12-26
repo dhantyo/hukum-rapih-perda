@@ -1,0 +1,26 @@
+id: perda-kab-pati_4_1998
+jenis: perda
+tahun: '1998'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1998/perda-kab-pati_4_1998.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/277529/PERDA%20NO%204%20TH%201998%20PAJAK_PENERANGAN_JALAN.pdf
+sha256: 4f74af18f01a8377caff2d4473ea339ceef84522e9dfd361b033fad7eaabf7da
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 26
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3569
+  known: 0.987
+  low_pages: []
+  doubtful_pages: [23]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

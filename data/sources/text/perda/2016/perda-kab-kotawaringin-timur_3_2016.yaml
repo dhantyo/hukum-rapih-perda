@@ -1,0 +1,26 @@
+id: perda-kab-kotawaringin-timur_3_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-kotawaringin-timur_3_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/226295/Perda%20No.3%20Thn%202016%20ttg%20Pemberdayaan%20Tenaga%20Kerja%20Lokal.pdf
+sha256: 179cb75a86e9ee7fcd495cf3ea8e217a3f363fab39c26069fa92c59f647a0783
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4012
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [6]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 6: a picture and no text']
