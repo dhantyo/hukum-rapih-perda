@@ -1,0 +1,20 @@
+id: perda-prov-papua-barat_8_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-prov-papua-barat_8_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/111254/apbd%20ta%202017.pdf
+sha256: 54c34204c5979b512ee28ccb75533b7513ecdc413f1fdd30c06a74ce8724c5f0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 19
+quality:
+  words: 57
+  known: 0.667
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [67% of the words are known]

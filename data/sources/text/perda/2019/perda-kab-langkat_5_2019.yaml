@@ -1,0 +1,26 @@
+id: perda-kab-langkat_5_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-langkat_5_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/125888/Perda-No-5-Tahun-2019.pdf
+sha256: 00b3383f13fdad36ef96e5693bf94d9b00bfe775604178dacdf5d1af48ac334a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1381
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
