@@ -1,0 +1,20 @@
+id: perda-kab-gresik_2_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-gresik_2_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/10227/2.%20PERDA%20PERUBAHAN%20Organisasi%20Lembaga%20Lain.pdf
+sha256: 2165d056c22b4aa7196236661672490d601c8c74cff79fad8438bfbcc6dfda9a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+quality:
+  words: 928
+  known: 0.964
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

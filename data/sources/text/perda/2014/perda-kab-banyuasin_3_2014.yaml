@@ -1,0 +1,26 @@
+id: perda-kab-banyuasin_3_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-banyuasin_3_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/19818/Perda-Banyuasin-No.-3-Tahun-2014.pdf
+sha256: f12c59be609d27cd9b3261c75b5bf0abe11839560f249ee36a2ef06aea79fb0c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1490
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,22 @@
+id: perda-kab-kerinci_11_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-kerinci_11_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/29495/Perda-Kab.-Kerinci-No.11-Th-2007-ttg-Retribusi-Pelayanaan-RSU.pdf
+sha256: b585c670724d3add13e2837d92ef5976fd13817a3e3fa13fd545acf4ccb4d292
+bpk_sha256: e4887cc5ff8e860902e776fe5bfd7b411bae39c8c5bae2794e8186303ca4ef35
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 45
+quality:
+  words: 6298
+  known: 0.962
+  low_pages: [42]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 42: under 70% of its words known']

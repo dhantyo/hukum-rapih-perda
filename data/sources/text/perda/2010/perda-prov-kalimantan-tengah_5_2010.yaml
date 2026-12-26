@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-tengah_5_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-prov-kalimantan-tengah_5_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/239744/Perda%205%20tahun%202010.pdf
+sha256: d6397d5e1134bcad28d4dc2ba57bd7be2f97d69d4040611fbe0eba3426607393
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1578
+  known: 0.942
+  low_pages: [1]
+  doubtful_pages: [1, 10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1: under 70% of its words known']

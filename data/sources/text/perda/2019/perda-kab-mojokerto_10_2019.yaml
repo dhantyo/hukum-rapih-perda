@@ -1,0 +1,27 @@
+id: perda-kab-mojokerto_10_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-mojokerto_10_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/140971/Perda%20No%2010%202019%20ttg%20Perusahaan%20Umum%20Daerah%20Air%20Minum%20Mojopahit%20Mojokerto%20PDAM.pdf
+sha256: 69fda76111ae89e832bacdd2f102502354a8902feb11162335bdc14b8c11ab8c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 47
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 8001
+  known: 0.973
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
