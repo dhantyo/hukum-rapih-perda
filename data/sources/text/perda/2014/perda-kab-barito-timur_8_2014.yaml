@@ -1,0 +1,26 @@
+id: perda-kab-barito-timur_8_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-barito-timur_8_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/15479/Perda%20No.%208%20Tahun%202014%20Perubahan%20atas%20Perda%20Nomor%205%20Tahun%202013%20tentang%20Pokok-Pokok%20Pengelolaan%20Keuangan%20Daerah.pdf
+sha256: 43f08aa5515ddd666d75053d48a53650249b4b21a80f357623895c85a7fb6341
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3643
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

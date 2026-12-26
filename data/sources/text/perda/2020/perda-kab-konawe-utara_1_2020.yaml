@@ -1,0 +1,26 @@
+id: perda-kab-konawe-utara_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-konawe-utara_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/279930/PERDA%20NOMOR%201%20TAHUN%202020.pdf
+sha256: 74fbc9ccc21a76cc5a7a395532ea160916c10e8593b8435f284dd409fc9e4225
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1542
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
