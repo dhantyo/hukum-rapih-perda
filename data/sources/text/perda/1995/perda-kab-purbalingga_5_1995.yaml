@@ -1,0 +1,20 @@
+id: perda-kab-purbalingga_5_1995
+jenis: perda
+tahun: '1995'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1995/perda-kab-purbalingga_5_1995.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/318649/Perda%20no%205%20tahun%201995%20ocr.pdf
+sha256: f4ff520ced7511e26869f423c2d46144621f7a7e36880c560fd558c9b576d64f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+quality:
+  words: 1224
+  known: 0.964
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

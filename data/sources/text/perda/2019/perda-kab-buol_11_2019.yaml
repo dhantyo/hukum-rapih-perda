@@ -1,0 +1,26 @@
+id: perda-kab-buol_11_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-buol_11_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/131414/PERDA%20NOMOR%2011%20TAHUN%202019%20TENTANG%20PENGENDALIAN%20TERNAK%20SAPI%20DAN%20KERBAU%20BATINA%20PRODUKTIF.pdf
+sha256: 5fe3ff740af3174b607d0bb44b61d1306f40d5121f3f3f54a2415e67286289ee
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3313
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

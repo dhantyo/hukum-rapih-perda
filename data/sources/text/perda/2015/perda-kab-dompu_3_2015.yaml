@@ -1,0 +1,26 @@
+id: perda-kab-dompu_3_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-dompu_3_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/61411/Perda%20Dompu%203%20Tahun%202015.pdf
+sha256: 9702f4939ea9027fe05a4032e4f50f008f9fcdd7540544188fdb063dcc412674
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2320
+  known: 0.969
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

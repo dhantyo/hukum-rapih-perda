@@ -1,0 +1,26 @@
+id: perda-kota-balikpapan_4_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-balikpapan_4_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/304781/Perda%20Balikpapan%204-2022%20ttg%20Perubahan%20atas%20Peraturan%20Daerah%20Nomor%2013%20Tahun%202015%20tentang%20Pengelolaan%20Sampah%20Rumah%20Tangga%20dan%20Sampah....pdf
+sha256: 908c5ad8d6ba517229e9ecc56f9895be686ddd6468e4f1c2d2c7e791fafbb420
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2070
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

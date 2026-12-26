@@ -1,0 +1,20 @@
+id: perda-kab-majalengka_3_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-majalengka_3_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/197528/Peraturan%20Daerah%20Nomor%203%20Tahun%202012%20tentang%20Sisrengbangda.pdf
+sha256: 6b4276a8f15c2d5042452f0f2a0bd28654c8adcd80b98327894bd0a67e90f35c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 88
+quality:
+  words: 12344
+  known: 0.967
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

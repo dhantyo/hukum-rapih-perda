@@ -1,0 +1,27 @@
+id: perda-kab-magelang_4_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-magelang_4_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/205838/1978369280-perda-4-2015-ripparda.pdf
+sha256: 93f53265b982bb10a7b058db01dc77b90bced128bcd4a37eec6567d9857c13fe
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 54
+ocr:
+  engine: indra
+  version: 1
+  pages: [31, 32, 33, 34]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 7844
+  known: 0.933
+  low_pages: [31, 33, 34]
+  doubtful_pages: [31, 33, 34]
+  blank_pages: []
+  maps: [32]
+  languages: {}
+verdict: poor
+problems: ['page 31: under 70% of its words known', 'page 33: under 70% of its words known', 'page 34:
+    under 70% of its words known']

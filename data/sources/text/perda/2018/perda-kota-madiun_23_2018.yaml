@@ -1,0 +1,20 @@
+id: perda-kota-madiun_23_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-madiun_23_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/101914/Perda%2024%202018.pdf
+sha256: 84473be91c69a46ff8ac90c63fffc6d43253ff679714303f9d9327ba7321db90
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 51
+quality:
+  words: 8721
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

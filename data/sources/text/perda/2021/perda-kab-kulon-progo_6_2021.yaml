@@ -1,0 +1,26 @@
+id: perda-kab-kulon-progo_6_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-kulon-progo_6_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/169040/Perda%20Kab.%20Kulon%20Progo%20No%206%20Tahun%202021%20ttg%20Perusahaan%20Umum%20Daerah%20Aneka%20Usaha%20Kulon%20Progo.pdf
+sha256: eb14ed03d0cd1fca0cc8b28040054b680480abba06f1f20639bc1698c5ef2bc7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 39
+ocr:
+  engine: indra
+  version: 1
+  pages: [31]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5450
+  known: 0.954
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

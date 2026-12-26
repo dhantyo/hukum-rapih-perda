@@ -1,0 +1,26 @@
+id: perda-kota-ternate_19_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-ternate_19_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/116096/PERATURAN%20DAERAH%20KOTA%20TERNATE%20NO.%2019%20TAHUN%202011%20TENTANG%20RETRIBUSI%20TEMPAT%20PELELANGAN%20IKAN.pdf
+sha256: d95f6b44953570d52b505648d7b3d24ee55cfe50e7d554c17a1fae12576c0504
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3077
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
