@@ -1,0 +1,20 @@
+id: perda-kota-lubuk-linggau_1_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-lubuk-linggau_1_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/249769/Perda%20Nomor%201%20Tahun%202014.pdf
+sha256: ff6dba2125deb4405f0b5adc6d139dfd85b253c49b1fa2db0bbb0da89e353c19
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 90
+quality:
+  words: 14105
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-prov-maluku_25_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-prov-maluku_25_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/20886/25%20PERDA%20LEMBAGA%20LAIN.pdf
+sha256: f72fe9c6d9028eb11d3582780679376231592444126a3a8880683447c6e80089
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 4089
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
