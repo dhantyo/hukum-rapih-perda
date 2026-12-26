@@ -1,0 +1,20 @@
+id: perda-kota-depok_10_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-depok_10_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/337055/10.%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TAHUN%20ANGGARAN%202024.pdf
+sha256: 0eda9087e76b7e219484fb751414bba8a7350ff4e83f34354c0c12dde7c1d6d9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+quality:
+  words: 3752
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
