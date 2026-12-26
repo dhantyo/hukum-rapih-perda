@@ -1,0 +1,26 @@
+id: perda-kab-kepulauan-anambas_2_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-kepulauan-anambas_2_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/249200/Perda%20Kepulauan%20Anambas%20Nomor%202%20Tahun%202017.pdf
+sha256: f777ed2baff6e88e1d85c9cf2f73c855a9a0b616fe005c6a66cb9ee11d4b5d0f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 515
+  known: 0.951
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [4]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 4: a picture and no text']

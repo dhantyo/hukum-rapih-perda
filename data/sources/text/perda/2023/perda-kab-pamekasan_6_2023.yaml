@@ -1,0 +1,26 @@
+id: perda-kab-pamekasan_6_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-pamekasan_6_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/369162/PERDA%20NOMOR%206%20TAHUN%202023-APBD%202024.pdf
+sha256: b1f015e12d38744b13f9492a682aef8c9327621d6491b2d7387839cbb3a107c2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1587
+  known: 0.991
+  low_pages: []
+  doubtful_pages: [7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
