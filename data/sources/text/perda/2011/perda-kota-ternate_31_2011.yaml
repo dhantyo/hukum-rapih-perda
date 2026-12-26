@@ -1,0 +1,20 @@
+id: perda-kota-ternate_31_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-ternate_31_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/24424/PERDA%20NOMOR%2031%20TAHUN%202011.pdf
+sha256: 163729f6c05b6bf81d84e9535eed5c8a9040280bd6717c549fc96f5571be15ef
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+quality:
+  words: 1050
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
