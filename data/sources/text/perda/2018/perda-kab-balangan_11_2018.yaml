@@ -1,0 +1,26 @@
+id: perda-kab-balangan_11_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-balangan_11_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/280716/PERDA%20NO%2011%20PERUBAHAN%20PERDA%20RETRIBUSI%20PEMAKAIAN%20KEKAYAAN%20DAERAH%20edit.pdf
+sha256: 500dc602d12e978fc937c237b97e6abb58096892239bc278466598713815873d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1104
+  known: 0.944
+  low_pages: []
+  doubtful_pages: [4, 8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
