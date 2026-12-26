@@ -1,0 +1,26 @@
+id: perda-kab-pulau-taliabu_3_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-pulau-taliabu_3_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/102820/Perda%20No%203%20Tahun%202018%20tentang%20Pajak%20Hiburan.pdf
+sha256: 54824f407203515991f40bf6a019c59be9d3587709a4d1197832b6216b348ea2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4712
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
