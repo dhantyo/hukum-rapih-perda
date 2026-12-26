@@ -1,0 +1,20 @@
+id: perda-kota-cimahi_3_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-cimahi_3_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/80397/LD%20PERDA%20NO.%203%20TAHUN%202018%20TENTANG%20PENYELENGGARAAN%20PENANGGULANGAN%20BENCANA%20DI%20KOTA%20CIMAHI.pdf
+sha256: 585b88ae5882f0418ae95ee9cc4eddfa80a9b38f5afe61a763889005fea10d82
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 30
+quality:
+  words: 6445
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

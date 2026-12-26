@@ -1,0 +1,22 @@
+id: perda-kab-purbalingga_5_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-purbalingga_5_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/219777/Perda-Nomor-5-Tahun-2008_tentang_Pajak_Parkir.pdf
+sha256: 190b0a1f35fc02e5fa9b716bbcd54cb8ab9fbf2202ecf5d3d246db3689bbbf7d
+bpk_sha256: 39b5edcae6b1c42aea73b735d44c7abbc89cd656ce2f0919b78f38a88ffc9ece
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 18
+quality:
+  words: 3603
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

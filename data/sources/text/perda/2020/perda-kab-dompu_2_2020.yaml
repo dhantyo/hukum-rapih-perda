@@ -1,0 +1,26 @@
+id: perda-kab-dompu_2_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-dompu_2_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/287645/PERDA%20Dompu%20No%2002%20Tahun%202020.pdf
+sha256: aa6cec55e5ec5a3b0d5e86f1abb372018eaa36eb552777768243f5fa336bbbfd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2806
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

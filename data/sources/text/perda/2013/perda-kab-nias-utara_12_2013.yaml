@@ -1,0 +1,34 @@
+id: perda-kab-nias-utara_12_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-nias-utara_12_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/247870/Perda%20Nomor%2012%20Tahun%202013%20Tentang%20Organisasi%20dan%20Tata%20Kerja%20Perangkat%20Daerah.pdf
+sha256: 3e7281dda9079f0b7961fd4281ea477e30b174970c2dcabace18f21697a388bf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 84
+ocr:
+  engine: indra
+  version: 1
+  pages: [34, 35, 38, 49, 56, 58, 59, 60, 61, 62, 63, 64, 65]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 12456
+  known: 0.911
+  low_pages: [54, 57, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84]
+  doubtful_pages: [58, 59, 60, 61, 62, 63, 64, 65]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 54: under 70% of its words known', 'page 57: under 70% of its words known', 'page 66:
+    under 70% of its words known', 'page 67: under 70% of its words known', 'page 68: under 70% of its
+    words known', 'page 69: under 70% of its words known', 'page 70: under 70% of its words known', 'page
+    71: under 70% of its words known', 'page 72: under 70% of its words known', 'page 73: under 70% of
+    its words known', 'page 74: under 70% of its words known', 'page 75: under 70% of its words known',
+  'page 76: under 70% of its words known', 'page 77: under 70% of its words known', 'page 78: under 70%
+    of its words known', 'page 79: under 70% of its words known', 'page 80: under 70% of its words known',
+  'page 81: under 70% of its words known', 'page 82: under 70% of its words known', 'page 83: under 70%
+    of its words known', 'page 84: under 70% of its words known']

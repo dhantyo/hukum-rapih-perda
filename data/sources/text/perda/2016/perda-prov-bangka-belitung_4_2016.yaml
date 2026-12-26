@@ -1,0 +1,20 @@
+id: perda-prov-bangka-belitung_4_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-prov-bangka-belitung_4_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/254/PERDA%20No.%204%20Tahun%202016_Pengelolaan%20dan%20Penyelenggaraan%20Pendidikan.pdf
+sha256: 1366e74b9db269d364a201341d0088e3a82971718fefba601b6101c2ca61db29
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 30
+quality:
+  words: 4706
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
