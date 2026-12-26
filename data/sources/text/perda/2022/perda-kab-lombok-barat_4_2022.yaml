@@ -1,0 +1,26 @@
+id: perda-kab-lombok-barat_4_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-lombok-barat_4_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/298179/Perda%20No.%204%20Tahun%202022%20Tentang%20Penyelenggaraan%20Perizinan%20Berusaha%20Berbasis%20Resiko.pdf
+sha256: 4b25ba0234c3690d5053f7a925e01c8dbc8dbd0b1ee5cf92d774ad8a7e418ada
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3501
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-banjar_6_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-banjar_6_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/52767/LEMDA%20NOMOR%206%20TAHUN%202016%20TTG%20PERTANGGUNGJAWABAN%20APBD%202015.pdf
+sha256: 5abddbf38fc44b87f125106de5a1d0862c223dc056dd5e4acc81e684cc9b60a3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 19
+quality:
+  words: 2201
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

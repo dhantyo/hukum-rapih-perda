@@ -1,0 +1,20 @@
+id: perda-kab-barito-kuala_1_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-barito-kuala_1_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/282415/Perda%20Batola%20no%201%20Tahun%202022.pdf
+sha256: c98074279ce1af2acd8c136852a1864db1c969b486f99ea816c5b1322d44173f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 18
+quality:
+  words: 3151
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

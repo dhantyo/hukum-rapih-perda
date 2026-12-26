@@ -1,0 +1,26 @@
+id: perda-kab-pulang-pisau_3_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-pulang-pisau_3_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/183483/PERDA%20Kab.%20Pulang%20Pisau%20No.3%20Tahun%202018%20ttg%20Perubahan%20Anggaran%20Pendapatan%20Dan%20Belanja%20Daerah%20Tahun%20Anggaran%202018.pdf
+sha256: 8ad573f6b41ae12221d07eb210dd41b6e59e5fdef8136fd30f363add3e0137ef
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2087
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

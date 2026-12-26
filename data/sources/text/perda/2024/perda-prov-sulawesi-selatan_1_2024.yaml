@@ -1,0 +1,20 @@
+id: perda-prov-sulawesi-selatan_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-prov-sulawesi-selatan_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/399099/PERDA%201%20TAHUN%202024%20dan%20Lampiran-%20PAJAK%20DAERAH%20DAN%20RETRIBUSI%20DAERAH.pdf
+sha256: d515d5838de557733161175ede9f7545d7cd1b30cb49e8c695d2f7eecda5dd4d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 273
+quality:
+  words: 46537
+  known: 0.926
+  low_pages: [250, 251]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 250: under 70% of its words known', 'page 251: under 70% of its words known']
