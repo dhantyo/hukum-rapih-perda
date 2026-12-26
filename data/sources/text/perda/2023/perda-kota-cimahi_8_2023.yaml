@@ -1,0 +1,26 @@
+id: perda-kota-cimahi_8_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-cimahi_8_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/347457/Perda%20Cimahi%208%202023.pdf
+sha256: 8a29cd22be4b7b4965cd46bc2fb7d0d8c7d03ea0ffaee14ef7fa19d0b999fcde
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 352
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 46, 315, 337, 352]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 66935
+  known: 0.942
+  low_pages: [241, 242]
+  doubtful_pages: [337]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 241: under 70% of its words known', 'page 242: under 70% of its words known']

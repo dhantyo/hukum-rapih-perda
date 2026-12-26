@@ -1,0 +1,30 @@
+id: perda-kab-mojokerto_3_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-mojokerto_3_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/261483/Perda%20No%203%202021%20ttg%20Perubahan%20ketiga%20atas%20perda%20No%205%20thn%202011%20ttg%20retribusi%20jasa%20umum.pdf
+sha256: e9f5cb79b3fada8fe2a777811ad992b510973237f619cef07822446f3c214e41
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 79
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76,
+    77, 78, 79]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 11551
+  known: 0.924
+  low_pages: [26, 49]
+  doubtful_pages: [4, 18, 25, 26, 27, 29, 30, 32, 33, 34, 35, 36, 37, 38, 42, 43, 44, 45, 46, 47, 48,
+    49, 51, 52, 66, 67, 68, 78]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 26: under 70% of its words known', 'page 49: under 70% of its words known']

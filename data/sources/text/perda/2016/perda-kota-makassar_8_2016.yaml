@@ -1,0 +1,20 @@
+id: perda-kota-makassar_8_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-makassar_8_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/9809/PERDA%20No.8%202016%20ttg%20PEMBENTUKAN%20DAN%20SUSUNAN%20PERANGKAT%20DAERAH.pdf
+sha256: a193d7da582eed5eb92605df118adcd298c919772742f879c640ad2eec33ab79
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 22
+quality:
+  words: 5520
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

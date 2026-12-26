@@ -1,0 +1,26 @@
+id: perda-kab-balangan_3_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-balangan_3_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/102634/PERDA%20NO%203%20RPJMD%20KAB.%20BALANGAN%20TAHUN%202016-2021-REVISI.pdf
+sha256: 96234810716612b8274fa4697662cbe4c3b7cdafa9f74c2d95c64eb9a8a00778
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 119
+ocr:
+  engine: indra
+  version: 1
+  pages: [2, 3, 4, 5, 6, 7, 8, 27]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 31791
+  known: 0.952
+  low_pages: []
+  doubtful_pages: [8, 27]
+  blank_pages: [1]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1: a picture and no text']

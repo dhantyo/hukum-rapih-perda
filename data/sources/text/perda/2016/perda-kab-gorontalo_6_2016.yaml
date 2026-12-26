@@ -1,0 +1,26 @@
+id: perda-kab-gorontalo_6_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-gorontalo_6_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/6836/PERDA%20NO%206%20TH%202016%20TTG%20PERTANGGUNGJAWABAN%20PELAKSANAAN%20APBD%20TH%20ANGGARAN%202015.pdf
+sha256: 106b5499b828a85739886c980d3914a254a9e6f9aca38d2c926dec589505f210
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1404
+  known: 0.985
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

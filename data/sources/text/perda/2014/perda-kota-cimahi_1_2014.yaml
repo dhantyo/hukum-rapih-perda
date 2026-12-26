@@ -1,0 +1,20 @@
+id: perda-kota-cimahi_1_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-cimahi_1_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/198049/Nomor%2001%20Tahun%202014_LD%20Perda%20tentang%20Penyelenggaraan%20Peterna.pdf
+sha256: ba5321bac73a8524c1aaf381fb08715eb257074511366e03e947b0b9d33799fb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 73
+quality:
+  words: 5786
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

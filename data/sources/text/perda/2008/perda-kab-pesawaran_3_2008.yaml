@@ -1,0 +1,20 @@
+id: perda-kab-pesawaran_3_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-pesawaran_3_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/380085/Peraturan%20Daerah%20Kabupaten%20Pesawaran%20Nomor%203%20Tahun%202008.pdf
+sha256: 81f54070941a100867f9247594274ff683ef6ed9bde62f356bb8d60115b17586
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 51
+quality:
+  words: 8193
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
