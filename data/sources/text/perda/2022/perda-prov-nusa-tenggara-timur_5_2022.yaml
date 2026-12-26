@@ -1,0 +1,26 @@
+id: perda-prov-nusa-tenggara-timur_5_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-prov-nusa-tenggara-timur_5_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/300891/Perda%20No%205%202022.pdf
+sha256: b0719dc4f3c6ce30694cce581a9b0533c156ca3c80d809706cd0ac1dbd132281
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2130
+  known: 0.973
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

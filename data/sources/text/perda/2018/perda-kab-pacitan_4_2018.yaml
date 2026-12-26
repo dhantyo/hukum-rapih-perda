@@ -1,0 +1,26 @@
+id: perda-kab-pacitan_4_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-pacitan_4_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/86687/PERDA%20NO%2004%20TAHUN%202018%20PENYELENGGARAAN%20REKLAME.pdf
+sha256: 49a7c8e6f0bb2ddfe6a6057803c14e546aa4be6dfc81b526f5bc9d12dcd52f24
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4097
+  known: 0.978
+  low_pages: []
+  doubtful_pages: [15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

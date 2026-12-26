@@ -1,0 +1,20 @@
+id: perda-kota-surabaya_3_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kota-surabaya_3_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/11781/perda_674.pdf
+sha256: e2a70fc21a86120eb83450ad7899acdf000dbe7aca5e1d4190e23593d2e7072a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 47
+quality:
+  words: 8432
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

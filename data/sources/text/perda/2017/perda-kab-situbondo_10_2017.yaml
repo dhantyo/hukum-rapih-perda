@@ -1,0 +1,26 @@
+id: perda-kab-situbondo_10_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-situbondo_10_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/267242/PERDA%20NOMOR%2010%20TAHUN%202017.pdf
+sha256: 32eb20d2bcf0a73df78b8336445446524976bb698f9b6a97f0db1f3b8537a058
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2015
+  known: 0.977
+  low_pages: []
+  doubtful_pages: [12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

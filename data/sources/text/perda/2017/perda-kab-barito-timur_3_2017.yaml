@@ -1,0 +1,26 @@
+id: perda-kab-barito-timur_3_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-barito-timur_3_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/101708/Perda%20Nomor%203%20Tahun%202017%20ttg%20prtggjwbn%20APBD.pdf
+sha256: 23113af87f5fa3eca73f97366f6a178acd00caf4cc7642b5fc4fce8677b168cd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2497
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

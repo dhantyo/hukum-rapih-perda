@@ -1,0 +1,26 @@
+id: perda-kab-sukabumi_2_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kab-sukabumi_2_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/288074/PERDA%20NO%202%20THN%202005.pdf
+sha256: 9a20dfbf8db42646b362c08a78b6a90e8d8d8a8818c73157533f9e09bd79d955
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3414
+  known: 0.956
+  low_pages: []
+  doubtful_pages: [10, 13, 14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

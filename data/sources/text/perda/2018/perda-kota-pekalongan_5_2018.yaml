@@ -1,0 +1,20 @@
+id: perda-kota-pekalongan_5_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-pekalongan_5_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/89207/Perda%20No%205%20Tahun%202018.pdf
+sha256: 234ce242b70464b3ea35ba09be5e325c1d73fd737ef73c968ee76bd803d3d0f9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 888
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [3, 8]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 3: a picture and no text', 'page 8: a picture and no text']
