@@ -1,0 +1,20 @@
+id: perda-prov-papua_5_2016_8
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-prov-papua_5_2016_8.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/49556/BAB%20VII,%20HAL%20399-423.pdf
+sha256: ba1b96eb16fe306946408e762a1803f4fa9b08837b8865d95cc64fba56837f20
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 25
+quality:
+  words: 3490
+  known: 0.968
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

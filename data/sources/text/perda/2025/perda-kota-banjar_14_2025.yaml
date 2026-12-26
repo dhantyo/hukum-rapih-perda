@@ -1,0 +1,23 @@
+id: perda-kota-banjar_14_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kota-banjar_14_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/407112/perda%20kota%20banjar%20nomor%2014%20tahun%202025.pdf
+sha256: 6b70aef228e0eec550985347404f46a09121f80e84c23bb5d1a2f347881aa661
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 194
+quality:
+  words: 28288
+  known: 0.874
+  low_pages: [20, 21, 28, 30, 44, 112, 116]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [87% of the words are known, 'page 20: under 70% of its words known', 'page 21: under 70% of
+    its words known', 'page 28: under 70% of its words known', 'page 30: under 70% of its words known',
+  'page 44: under 70% of its words known', 'page 112: under 70% of its words known', 'page 116: under
+    70% of its words known']

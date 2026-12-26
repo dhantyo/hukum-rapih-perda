@@ -1,0 +1,26 @@
+id: perda-kota-gorontalo_4_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-gorontalo_4_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/5172/Perda%20No.%2004%20th%202014%20ttg%20Anggaran%20Pendapatan%20%26%20Belanja%20Daerah%20TA%202015.pdf
+sha256: b59a7a0df61f3524f6eb0144f8583d5ebca5e56d0153abff65794fe8313cee06
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1401
+  known: 0.991
+  low_pages: []
+  doubtful_pages: [12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

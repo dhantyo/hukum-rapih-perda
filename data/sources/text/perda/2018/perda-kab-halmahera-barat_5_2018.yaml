@@ -1,0 +1,26 @@
+id: perda-kab-halmahera-barat_5_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-halmahera-barat_5_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/267052/Perda%205%202018%20PERTANGGUNGJAWABAN%20PELAKSANAAN%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20KABUPATEN%20HALMAHERA%20BARAT.pdf
+sha256: 933732f00762f27c931f653459c75b246295b4cbba849a63dcdbb3e759c8024d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1683
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
