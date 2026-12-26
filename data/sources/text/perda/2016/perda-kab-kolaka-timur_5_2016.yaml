@@ -1,0 +1,26 @@
+id: perda-kab-kolaka-timur_5_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-kolaka-timur_5_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/268985/Perda%20No.05%20Tahun%202016.pdf
+sha256: 2a325913a881093f1979c24b4c83b4cc544eda07cfd3ca346089051527e4857a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2777
+  known: 0.99
+  low_pages: []
+  doubtful_pages: [14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

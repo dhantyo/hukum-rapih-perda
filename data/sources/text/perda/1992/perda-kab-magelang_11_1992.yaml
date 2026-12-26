@@ -1,0 +1,26 @@
+id: perda-kab-magelang_11_1992
+jenis: perda
+tahun: '1992'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1992/perda-kab-magelang_11_1992.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401136/Perda%2011%201992_OCR.pdf
+sha256: edf2aa869955051f3c3c663d253e6e9f58fc4167cbcef6b1b3596c8db99c4d12
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 893
+  known: 0.897
+  low_pages: []
+  doubtful_pages: [3, 4, 6, 7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [90% of the words are known]

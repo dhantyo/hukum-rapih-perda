@@ -1,0 +1,26 @@
+id: perda-kab-tabalong_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-tabalong_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/115462/PERDA%201-2019%20RETRIBUSI%20PENGENDALIAN%20MENARA%20TELEKOMUNIKASI.pdf
+sha256: 40a0e7841f6f7517fa62ce43a8f536f93c571cb6a73b955539fb98c7184b7c79
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3842
+  known: 0.996
+  low_pages: []
+  doubtful_pages: [14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

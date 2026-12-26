@@ -1,0 +1,20 @@
+id: perda-kota-depok_13_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-depok_13_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/159427/PERDA%20KOTA%20DEPOK%20THN%202011%20NO%2013%20TTG%20RPJMD.pdf
+sha256: 1688315cb611d9d54eb9e9402ca2bcec80645da36720198c8154fe5547f84d1e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 2432
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-prov-riau_3_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-prov-riau_3_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/188917/perda-no-3-tahun-2021-penambahan%20penyertaan%20modal%20PT%20Bank%20Riau%20Kepri%20dan%20PT%20Penjaminan%20Kredit%20Daerah.PDF
+sha256: 705b8a000b741e3d353fb82c478b88770825b182f0b4ef1f1844c4cdf7b23586
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2020
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
