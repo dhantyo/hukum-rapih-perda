@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_10_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-temanggung_10_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/334151/PERDA_kab__No_10_Tahun_2001_tentang_KEDUDUKAN_KEUANGAN_KEPALA_DESA_DAN_PERANGKAT_DESA1_ocr.pdf
+sha256: 8c77ce25acdab3d153c08a00cd1957581da5e1f54e33294a8dcb44fe004ca8ae
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1038
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

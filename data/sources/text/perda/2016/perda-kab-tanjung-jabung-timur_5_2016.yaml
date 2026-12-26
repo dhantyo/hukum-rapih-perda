@@ -1,0 +1,27 @@
+id: perda-kab-tanjung-jabung-timur_5_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-tanjung-jabung-timur_5_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/80402/PERDA%20NO%205%20TAHUN%202016%20Tentang%20Disabilitas.pdf
+sha256: a29ec5251756c57bbdb0092b3230d1fa440d8506691fc59bc82f2eb77601ff8b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 45
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6796
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

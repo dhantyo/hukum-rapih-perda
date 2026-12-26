@@ -1,0 +1,20 @@
+id: perda-kab-tabalong_1_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-tabalong_1_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/5303/tabalong_2012_01_PENAMBAHAN%20PENYERTAAN%20MODAL%20DAERAH%20PADA%20PT%20BANK%20KALSEL.pdf
+sha256: c98478c73b5ddfc255bd639eef74dc37629f4377176cc1e02c6b64ed511d93eb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+quality:
+  words: 903
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

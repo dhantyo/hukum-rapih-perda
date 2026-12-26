@@ -1,0 +1,20 @@
+id: perda-kota-banjar_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-banjar_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/52749/LEMDA%20NOMOR%202%20TAHUN%202016%20TT%20PERLINDUNGAN%20DAN%20PENGELOLAAN%20LINGKUNGAN%20HIDUP%20DI%20KOTA%20BANJAR.pdf
+sha256: 6469cbdd91c3495b0978fc1183ff07f083397987e6ab9fc9f6417f4af6b5f547
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 102
+quality:
+  words: 10293
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

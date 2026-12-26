@@ -1,0 +1,20 @@
+id: perda-kota-binjai_3_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-binjai_3_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/4645/Perda%2003%202016.pdf
+sha256: ba82cda144876f0c8eaa6e353cd0605ebbeb4b35ae4351bb0d43e75360bc37e9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 2036
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

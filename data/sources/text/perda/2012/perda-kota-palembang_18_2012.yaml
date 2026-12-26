@@ -1,0 +1,26 @@
+id: perda-kota-palembang_18_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-palembang_18_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/225834/Perda-Prov.-Sumsel-No-18-Tahun-20122.pdf
+sha256: ac7159f748944d63a347eb89da25581824b21020569143d99e5abcfdfc33ef62
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1665
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

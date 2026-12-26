@@ -1,0 +1,26 @@
+id: perda-kab-lembata_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-lembata_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/258145/Perda%20Lembata%20No.1%20Tahun%202020.pdf
+sha256: 3dc2fac269077d618ac17f3e86715af31d16e1146c953179c76c0e4694f95327
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1402
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
