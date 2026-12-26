@@ -1,0 +1,27 @@
+id: perda-kab-ngawi_3_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-ngawi_3_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/224823/PERDA%203%20THN%202019.pdf
+sha256: 3e90a7c8c584a65b0822cd4d8444da8f973199185c52cd383283e638e9bc4d46
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 40
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 8290
+  known: 0.986
+  low_pages: []
+  doubtful_pages: [32]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

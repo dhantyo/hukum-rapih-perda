@@ -1,0 +1,21 @@
+id: perda-kab-sijunjung_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-sijunjung_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/372113/PERDA%20PDRD-Kab.%20Sijunjung%20(Salinan).pdf
+sha256: 3e381a0b2337631f55cd6bd367814eeb0481b95a332b9ea4ee728f598161e081
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 295
+quality:
+  words: 53589
+  known: 0.919
+  low_pages: [86, 119, 144, 151]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 86: under 70% of its words known', 'page 119: under 70% of its words known', 'page 144:
+    under 70% of its words known', 'page 151: under 70% of its words known']

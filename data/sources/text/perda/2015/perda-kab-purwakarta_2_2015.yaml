@@ -1,0 +1,22 @@
+id: perda-kab-purwakarta_2_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-purwakarta_2_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/196670/PERDA%20NO%202%20THN%202015%20TTG%20PENYERTAAN%20MODAL%20BPR.pdf
+sha256: 5c5898b2343c456b10cec4feb40b2f9c9ff31655529f1c5dc787ff7db6a7532b
+bpk_sha256: 382362501f05eb374631d16e04666223f173d65581b46dedb843ce1fed793aeb
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 1884
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

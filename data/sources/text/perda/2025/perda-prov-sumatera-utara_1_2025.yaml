@@ -1,0 +1,26 @@
+id: perda-prov-sumatera-utara_1_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-prov-sumatera-utara_1_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/376468/1740020829578_PERDA_NOMOR_1_TAHUN_2025.pdf
+sha256: d89c8461f2e1c6e0c74f67e47ee2a980d20d402c25b818a9e2c45eb8a3f20c5f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 59
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 51]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 10747
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

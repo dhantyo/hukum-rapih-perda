@@ -1,0 +1,26 @@
+id: perda-kab-kutai-kertanegara_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-kutai-kertanegara_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/246961/PERDA%20NO.%20%201%20TAHUN%202019%20TENTANG%20PERUBAHAN%20ATAS%20PERATURAN%20DAERAH%20NO%2017%20TAHUN%202016%20TENTANG%20RETRIBUSI%20JASA%20UMUM.pdf
+sha256: 04fa922b97b186a85f9fc17a2bdbb62b5765e79a5c397db46d9d085c9d644c28
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2671
+  known: 0.975
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_2_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-temanggung_2_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/236460/PERDA%20kab.%20No%202%20Tahun%202018%20tentang%20PENYELENGGARAAN%20BENGKEL%20UMUM.pdf
+sha256: cfe52ce84b711e890138c96eeab321abe2c7a0ab8a9883e3da475794af05c939
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2199
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

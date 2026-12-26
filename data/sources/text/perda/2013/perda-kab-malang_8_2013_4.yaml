@@ -1,0 +1,32 @@
+id: perda-kab-malang_8_2013_4
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-malang_8_2013_4.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/10116/Lampiran%20IB%20PERDA%20%20nomor%208%20Tahun%202013.pdf
+sha256: 0509dc909742652939bc6aaabecce84c8e4dbb7e85e58df86bf63c181dd0f5d9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 53
+quality:
+  words: 13911
+  known: 0.694
+  low_pages: [7, 8, 12, 13, 17, 18, 19, 20, 23, 25, 27, 28, 31, 32, 33, 37, 38, 39, 40, 41, 42, 43, 44,
+    46, 48, 49, 50, 51]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [69% of the words are known, 'page 7: under 70% of its words known', 'page 8: under 70% of its
+    words known', 'page 12: under 70% of its words known', 'page 13: under 70% of its words known', 'page
+    17: under 70% of its words known', 'page 18: under 70% of its words known', 'page 19: under 70% of
+    its words known', 'page 20: under 70% of its words known', 'page 23: under 70% of its words known',
+  'page 25: under 70% of its words known', 'page 27: under 70% of its words known', 'page 28: under 70%
+    of its words known', 'page 31: under 70% of its words known', 'page 32: under 70% of its words known',
+  'page 33: under 70% of its words known', 'page 37: under 70% of its words known', 'page 38: under 70%
+    of its words known', 'page 39: under 70% of its words known', 'page 40: under 70% of its words known',
+  'page 41: under 70% of its words known', 'page 42: under 70% of its words known', 'page 43: under 70%
+    of its words known', 'page 44: under 70% of its words known', 'page 46: under 70% of its words known',
+  'page 48: under 70% of its words known', 'page 49: under 70% of its words known', 'page 50: under 70%
+    of its words known', 'page 51: under 70% of its words known']
