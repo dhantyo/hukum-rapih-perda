@@ -1,0 +1,26 @@
+id: perda-kab-tulungagung_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-tulungagung_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/158537/PERDA%20NOMOR%201%20TAHUN%202020%20TENTANG%20PERUBAHAN%20KEDUA%20ATAS%20PERDA%20NO%202%20TAHUN%202012%20TTG%20PENYELENGGARAAN%20DAN%20PELAYANAN%20PASAR.pdf
+sha256: 1ee92ba235c6696c7778791c17cf824768b1e28b00e6f3d531a4cf418df636e8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2173
+  known: 0.972
+  low_pages: []
+  doubtful_pages: [9, 11, 12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-pemalang_3_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-pemalang_3_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/186674/Perda%20Nomor%203%20Tahun%202020.pdf
+sha256: c1c1a0b56dc09b02a52284c9219a7964fa9fdbbbaae92f38b584c821b6d07d2e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1081
+  known: 0.973
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

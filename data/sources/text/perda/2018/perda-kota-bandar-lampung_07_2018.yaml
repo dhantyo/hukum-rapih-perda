@@ -1,0 +1,20 @@
+id: perda-kota-bandar-lampung_07_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-bandar-lampung_07_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/84283/Perda%20kota%20No%2007%20Tahun%202018.pdf
+sha256: a7baae6245fda2c972dc7269db953d24004962f154899a819bd1221fca91982d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 18
+quality:
+  words: 3365
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-probolinggo_2_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-probolinggo_2_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/13998/PERDA%202015%20-%2002%20Perubahan%20Keempat%20atas%20Perda%20No%204%20Tahun%202011%20tentang%20Retribusi%20Jasa%20Usaha.pdf
+sha256: 92f6139b89534f1593236cf1d2998e7b8f9e36a9a08757ff9bf1ec510bb125ff
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+quality:
+  words: 1999
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

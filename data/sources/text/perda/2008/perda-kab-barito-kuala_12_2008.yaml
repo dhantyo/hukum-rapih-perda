@@ -1,0 +1,20 @@
+id: perda-kab-barito-kuala_12_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-barito-kuala_12_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/28054/Perda%2012%20Thn%202008%20SOTK%20Dinas%20HUTBUN.pdf
+sha256: fe35f0dab77a80646e5867d1487b1ed68628cadc9192209b216c99f4a968c368
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+quality:
+  words: 1909
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [9]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 9: a picture and no text']

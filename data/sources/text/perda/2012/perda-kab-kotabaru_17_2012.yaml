@@ -1,0 +1,26 @@
+id: perda-kab-kotabaru_17_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-kotabaru_17_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12440/kotabaru_2012_17-SOTK%20LEMTEK%20PERUBAHAN.pdf
+sha256: 1db92e6d5235cdc3f73a02b2c54dbacdf1f3032515f7b4b3ba216b54a4d4f7d0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 946
+  known: 0.982
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

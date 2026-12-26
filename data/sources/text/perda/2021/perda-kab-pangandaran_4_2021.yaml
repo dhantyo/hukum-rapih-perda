@@ -1,0 +1,26 @@
+id: perda-kab-pangandaran_4_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-pangandaran_4_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/222015/PERDA%204%202021.pdf
+sha256: 642f9f69112f120983063ad26983e55e9cff84336b6f4b0ca4805f13934dea33
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 345
+ocr:
+  engine: indra
+  version: 1
+  pages: [12, 21, 35, 149, 180, 249, 264, 294, 326, 341, 345]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 65881
+  known: 0.97
+  low_pages: [12]
+  doubtful_pages: [12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 12: under 70% of its words known']

@@ -1,0 +1,22 @@
+id: perda-kab-buton_13_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-buton_13_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/399670/Perda%20Buton%2013-2008.pdf
+sha256: 05f7e93fe4c7a6b1a0ad017b346586962952e0c1a580bacce7ffa555140c928b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+quality:
+  words: 4741
+  known: 0.892
+  low_pages: [16, 17, 18, 19, 21]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [89% of the words are known, 'page 16: under 70% of its words known', 'page 17: under 70% of
+    its words known', 'page 18: under 70% of its words known', 'page 19: under 70% of its words known',
+  'page 21: under 70% of its words known']

@@ -1,0 +1,26 @@
+id: perda-kab-musi-rawas_3_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-musi-rawas_3_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/8568/Perda-Kab.-Musi-Rawas-Nomor-3-Tahun-2012-Tentang-Retribusi-Penggantian-Biaya-Cetak-KTP-dan-Akta-Catatan-Sipil.pdf
+sha256: f29809a0e9605c1da6544a30afb389e9b3d3fe9c80c56300f1e09549c55fa255
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2859
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

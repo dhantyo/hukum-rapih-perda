@@ -1,0 +1,26 @@
+id: perda-kab-majalengka_11_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-majalengka_11_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/342201/Peraturan%20Daerah%20Nomor%2011%20Tahun%202001%20tentang%20Perubahan%20Kedua%20KK,%20KTP.pdf
+sha256: 939e46ae31063c0d4587829ecba04e201c0e6ac9793f083dbbcc02c8f5dc656b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 478
+  known: 0.927
+  low_pages: []
+  doubtful_pages: [2, 3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
