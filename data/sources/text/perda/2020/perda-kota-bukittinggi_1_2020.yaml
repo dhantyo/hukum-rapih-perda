@@ -1,0 +1,26 @@
+id: perda-kota-bukittinggi_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-bukittinggi_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/147911/perda%201%20th%202020.pdf
+sha256: 13c4a957b76209156f054a1399a88f35ff90918444325045062a98679ae47f67
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 593
+ocr:
+  engine: indra
+  version: 1
+  pages: [497]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 89817
+  known: 0.953
+  low_pages: [241]
+  doubtful_pages: [497]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 241: under 70% of its words known']

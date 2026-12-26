@@ -1,0 +1,26 @@
+id: perda-kab-gowa_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-gowa_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/369767/Peraturan%20Bupati%20Nomor%201%20Tahun%202018.pdf
+sha256: 0dc784654ca075c7b5e48d1f56667478142b7b35c5cce7b799706f043d74d881
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1506
+  known: 0.903
+  low_pages: []
+  doubtful_pages: [1, 5, 7, 8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

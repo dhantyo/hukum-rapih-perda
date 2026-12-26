@@ -1,0 +1,20 @@
+id: perda-kab-lahat_1_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-lahat_1_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/1687/Perda-Pasar-Desa.pdf
+sha256: 14f53cce79e3ec250198cb8093d42f3d03779837bb674f792fe5ce8846403646
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 1300
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
