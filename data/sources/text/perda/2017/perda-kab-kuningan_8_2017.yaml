@@ -1,0 +1,26 @@
+id: perda-kab-kuningan_8_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-kuningan_8_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/237741/Perda-kab-kuningan-8-2017-hak-keuangan-dprd.pdf
+sha256: 0d003bee033ee514e8440235b79329adfaf6d1ac45bc81814962b5194b71dd94
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 24
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5094
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
