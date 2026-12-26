@@ -1,0 +1,26 @@
+id: perda-kota-tarakan_3_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-tarakan_3_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/336078/PERDA%20NOMOR%203%20TAHUN%202022%20TENTANG%20PERTANGGUNGJAWABAN%20PELAKSANAAN%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TAHUN%20ANGGARAN%202021.pdf
+sha256: 38890bd7a596eb039eafc1a333213466e26df83fced4ec755f21bf2b4efd9fba
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1232
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

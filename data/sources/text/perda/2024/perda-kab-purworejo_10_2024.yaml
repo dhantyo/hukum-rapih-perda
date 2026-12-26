@@ -1,0 +1,21 @@
+id: perda-kab-purworejo_10_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-purworejo_10_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/370756/PERDA%2010%20TAHUN%202024.pdf
+sha256: 31055f4b349a25f6efb3baa7cf33d4c452d1cf83482c26b80ab704726f046297
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 356
+quality:
+  words: 84107
+  known: 0.951
+  low_pages: [33, 173, 174, 191]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 33: under 70% of its words known', 'page 173: under 70% of its words known', 'page 174:
+    under 70% of its words known', 'page 191: under 70% of its words known']

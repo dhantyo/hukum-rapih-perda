@@ -1,0 +1,20 @@
+id: perda-kab-cilacap_16_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-cilacap_16_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/220050/Perda_Clp_2014_16.pdf
+sha256: d93f6a31dd424182f5fbcf56534dc97a18ef17f2aab76997974df831bc09a4af
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+quality:
+  words: 3440
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

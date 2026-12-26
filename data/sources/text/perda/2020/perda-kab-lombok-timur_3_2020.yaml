@@ -1,0 +1,29 @@
+id: perda-kab-lombok-timur_3_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-lombok-timur_3_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/288491/PERDA%20LOMBOK%20TIMUR%20NOMOR%203%20TAHUN%202020.pdf
+sha256: f9d511234c2eac93b67a717f3439f89c97aa3a06d0c81476a11a8b4ea956364a
+bpk_sha256: 49e94200b0e799cffb0e4c809e11aba6c1e2e96d03c724c70d81b572e8292894
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 32
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5264
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
