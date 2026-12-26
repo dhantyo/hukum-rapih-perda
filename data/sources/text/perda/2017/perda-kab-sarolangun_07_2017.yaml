@@ -1,0 +1,26 @@
+id: perda-kab-sarolangun_07_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-sarolangun_07_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/257719/594.%20perda_No_7_tahun_2017.pdf
+sha256: b908a1a8190aadd2e58592ba80a23294860c8902d21ed809a669b209ecc96ad4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2826
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
