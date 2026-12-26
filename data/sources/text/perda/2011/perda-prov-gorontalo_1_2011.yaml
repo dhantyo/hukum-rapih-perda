@@ -1,0 +1,20 @@
+id: perda-prov-gorontalo_1_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-prov-gorontalo_1_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/5383/PERDA%20NO%201%20TH%202011%20TTG%20PERTANGGUNGJAWABAN%20APBD%202010.pdf
+sha256: 35595919fb387538087abed2e3424731fea51f25d734c331435ea6f66eefb070
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+quality:
+  words: 1463
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

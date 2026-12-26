@@ -1,0 +1,20 @@
+id: perda-kab-kudus_3_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-kudus_3_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/156278/Perda_Nomor_3_Tahun_2020_tentang_Pengelolaan_Barang_Daerah.pdf
+sha256: bfd51572167f94c42a8ca493f6b2586772861aded2f3b591f785661181f01159
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 40
+quality:
+  words: 8117
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

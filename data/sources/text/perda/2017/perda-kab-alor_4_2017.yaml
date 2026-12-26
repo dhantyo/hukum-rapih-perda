@@ -1,0 +1,21 @@
+id: perda-kab-alor_4_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-alor_4_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/107773/PERDA%204%20TAHUN%202017%20TENTANG%20RDTR%20DAN%20PERATURAN%20ZONASI%20KOTA%20KALABAHI%20TAHUN%202017-2037.pdf
+sha256: 8f57b1644a7f7ede089ecb7d8ab45994f4aa89ab33d0c73aa03c40490e402085
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 85
+quality:
+  words: 29983
+  known: 0.964
+  low_pages: [17, 22, 28]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 17: under 70% of its words known', 'page 22: under 70% of its words known', 'page 28:
+    under 70% of its words known']
