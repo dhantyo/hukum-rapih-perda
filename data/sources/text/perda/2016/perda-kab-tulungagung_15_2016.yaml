@@ -1,0 +1,26 @@
+id: perda-kab-tulungagung_15_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-tulungagung_15_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/45232/PERDA%20NOMOR%2015%20TAHUN%202016%20TENTANG%20ANALISIS%20DAMPAK%20LALU%20LINTAS.pdf
+sha256: 3a51f3bf402386cc5b82274c406a2cb2147cdc55d5549159f608b09ce5f0c70e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2799
+  known: 0.966
+  low_pages: []
+  doubtful_pages: [13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

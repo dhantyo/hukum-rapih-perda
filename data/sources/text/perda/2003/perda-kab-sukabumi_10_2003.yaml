@@ -1,0 +1,26 @@
+id: perda-kab-sukabumi_10_2003
+jenis: perda
+tahun: '2003'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2003/perda-kab-sukabumi_10_2003.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/288167/PERDA%20NO%2010%202003%20OK.pdf
+sha256: 4429342648774999ef4e189fe29fda02613586ada5cda04f4f9ff6e035f70168
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1189
+  known: 0.926
+  low_pages: [10]
+  doubtful_pages: [5, 6, 9, 10, 11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 10: under 70% of its words known']

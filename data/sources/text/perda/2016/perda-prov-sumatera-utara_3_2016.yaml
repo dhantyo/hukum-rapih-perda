@@ -1,0 +1,26 @@
+id: perda-prov-sumatera-utara_3_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-prov-sumatera-utara_3_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/1286/Perda%20Nomor%203%20TAhun%202016%20Tentang%20Pertanggungjawaban%20Pelaksanaan%20APBD%20SUMUT%20TA.2016.pdf
+sha256: 98e3f95ad367f6a2a7ded7741a7fb1dc5d93af682da69b4a1056ffb9fbb5409f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1830
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

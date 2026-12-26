@@ -1,0 +1,26 @@
+id: perda-kab-magelang_3_1979
+jenis: perda
+tahun: '1979'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1979/perda-kab-magelang_3_1979.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/415714/Perda%203%20Th%201979%20OCR.pdf
+sha256: 92077ce74bc2e88333347595f6e49857fa11ca38b2da4a42a06a4e5db2adb3a7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2063
+  known: 0.857
+  low_pages: []
+  doubtful_pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [86% of the words are known]

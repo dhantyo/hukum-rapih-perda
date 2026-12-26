@@ -1,0 +1,26 @@
+id: perda-kota-mojokerto_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-mojokerto_5_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/225307/PERDA-2020-5-Perubahan_Kedua_Tentang_Pembentukan_Perangkat_Daerah_001408_opt.pdf
+sha256: 691606912d869a04cc90926f9c5bc7e8ea902a3eb710488099bb6b81b7e33ad2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1457
+  known: 0.971
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

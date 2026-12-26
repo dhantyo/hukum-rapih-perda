@@ -1,0 +1,26 @@
+id: perda-kota-ambon_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-ambon_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/88105/PERDA%20NOMOR%201%20TAHUN%202018_ELIMINASI%20MALARIA.PDF
+sha256: a397d18ccd8508d94449a885cc37d9f6709a317b536492e9685092590864f092
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 26
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5870
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

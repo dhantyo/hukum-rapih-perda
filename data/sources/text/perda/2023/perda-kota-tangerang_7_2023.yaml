@@ -1,0 +1,20 @@
+id: perda-kota-tangerang_7_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-tangerang_7_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/338763/produkhukum-65129f3735a60.pdf
+sha256: e539d46fb2253280284cbb7c24568b593102c8ddcd1fc3c6b7a9a69f81b2e2ef
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 307
+quality:
+  words: 46075
+  known: 0.989
+  low_pages: [49, 51]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 49: under 70% of its words known', 'page 51: under 70% of its words known']

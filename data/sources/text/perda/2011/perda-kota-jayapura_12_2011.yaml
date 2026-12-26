@@ -1,0 +1,20 @@
+id: perda-kota-jayapura_12_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-jayapura_12_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/80819/PERDA%20BPBD%20TERAKHIR.pdf
+sha256: adf39374e3dc7568eaa8a71fedca1b985156b2bf12fe612cd84fcc8f9e678ff1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 1362
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

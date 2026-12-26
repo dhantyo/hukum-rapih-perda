@@ -1,0 +1,26 @@
+id: perda-kab-pulau-taliabu_10_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-pulau-taliabu_10_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/114941/Perda%20Taliabu%20No%2010%20tahun%202018%20tentang%20Pembentukan%20Perusahaan%20Perseroan%20Daerah.pdf
+sha256: deffbb935567f3aca68a7fe6ed54caa33e9727994bc4a4da8156a7d35efbb7f7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2819
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

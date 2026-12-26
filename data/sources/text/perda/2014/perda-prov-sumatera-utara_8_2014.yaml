@@ -1,0 +1,27 @@
+id: perda-prov-sumatera-utara_8_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-prov-sumatera-utara_8_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/10633/PERDA%20NO%208%20TAHUN%202014%20Tentang%20Pemberiaan%20Insentif%20dan%20Kemudahaan%20Penanam%20Modal.pdf
+sha256: b25af9d3ddb8074f64c829e47cf1133f42cc1beee553c3a2272d83b00e86053e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 33
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5610
+  known: 0.993
+  low_pages: []
+  doubtful_pages: [33]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

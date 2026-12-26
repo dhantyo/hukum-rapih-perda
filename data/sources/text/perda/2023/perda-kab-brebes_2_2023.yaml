@@ -1,0 +1,23 @@
+id: perda-kab-brebes_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-brebes_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/325610/Perda%20Brb%202_2023.pdf
+sha256: 8c1f852491b0223638c01c2807727a2e6f3b27f58aae0eed287e8b40900cc8aa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 1143
+  known: 0.738
+  low_pages: [6, 7, 8, 9, 10, 11, 12, 13, 14]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [74% of the words are known, 'page 6: under 70% of its words known', 'page 7: under 70% of its
+    words known', 'page 8: under 70% of its words known', 'page 9: under 70% of its words known', 'page
+    10: under 70% of its words known', 'page 11: under 70% of its words known', 'page 12: under 70% of
+    its words known', 'page 13: under 70% of its words known', 'page 14: under 70% of its words known']

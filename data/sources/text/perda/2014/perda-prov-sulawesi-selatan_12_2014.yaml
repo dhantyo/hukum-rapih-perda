@@ -1,0 +1,21 @@
+id: perda-prov-sulawesi-selatan_12_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-prov-sulawesi-selatan_12_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/37381/Perda-Nomor-12-Tahun-2014-Tentang-Perubahan-Perda-Nomor-17-Tahun-2011-ttg-Jasa-Umum.pdf
+sha256: a16cb2876f42e77b272b0afcc267ce70f2096cfb9e014f46f732cfc8af6ed8fd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 36
+quality:
+  words: 5287
+  known: 0.869
+  low_pages: [16, 28, 31]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [87% of the words are known, 'page 16: under 70% of its words known', 'page 28: under 70% of
+    its words known', 'page 31: under 70% of its words known']

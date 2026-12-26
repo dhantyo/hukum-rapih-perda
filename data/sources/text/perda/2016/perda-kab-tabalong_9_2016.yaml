@@ -1,0 +1,26 @@
+id: perda-kab-tabalong_9_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-tabalong_9_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/237306/Perda%20No%209%20Tahun%202016%20edit%20searchable.pdf
+sha256: c08365fdcf0debd8fb825d11db16e3b1b5bbdc34bb2c6dad5a38102deaa279d9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3945
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

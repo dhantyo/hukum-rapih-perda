@@ -1,0 +1,20 @@
+id: perda-kota-metro_01_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-metro_01_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/277227/Peraturan%20Daerah%20(PERDA)%20Kota%20Metro%20No%2001%20Tahun%202017.pdf
+sha256: b366171c74a9a86aed7732d6b7937a5df6be241a82a913c9506882d1b51fcef8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 1792
+  known: 0.974
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
