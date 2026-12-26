@@ -1,0 +1,26 @@
+id: perda-kab-kolaka-utara_10_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-kolaka-utara_10_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/362770/PERDA%20NO%2010%20TAHUN%202020.pdf
+sha256: fbaa146b82e99f054ca53ab9c2d616cf3915c12db61feb991d1491912f133c85
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 39
+ocr:
+  engine: indra
+  version: 1
+  pages: [39]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 8250
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

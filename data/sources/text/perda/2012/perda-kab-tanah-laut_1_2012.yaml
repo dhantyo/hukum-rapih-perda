@@ -1,0 +1,20 @@
+id: perda-kab-tanah-laut_1_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-tanah-laut_1_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/11670/LD%20Nomor%201%20Tahun%202012%20tentang%20Retribusi%20Biaya%20Cetak%20KTP.pdf
+sha256: 44b0b8f609ca3697984dc15b670186e30aec4793d3babe39f03b8b725dfa0164
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 46
+quality:
+  words: 4615
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-surabaya_12_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-surabaya_12_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12413/perda_759.pdf
+sha256: 3e1d2103116f5ad139a0766e4763d8c09bfaeda7afdb76cb8028f246c873a6cf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 23
+quality:
+  words: 4420
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

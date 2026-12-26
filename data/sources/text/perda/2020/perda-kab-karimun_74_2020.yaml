@@ -1,0 +1,26 @@
+id: perda-kab-karimun_74_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-karimun_74_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/164344/perbub%20%20no%2074%20thn%202020%20%20jdihkarimun(323).pdf
+sha256: 9ece4bcf59bb41867f7c670c5b57af503716e5320ecdf0941080f5825d247384
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 914
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

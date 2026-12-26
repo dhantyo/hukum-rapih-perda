@@ -1,0 +1,31 @@
+id: perda-kota-bandar-lampung_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kota-bandar-lampung_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/363530/PERATURAN%20DAERAH%20KOTA%20BANDAR%20LAMPUNG%20NOMOR%201%20TAHUN%202024%20TENTANG%20PAJAK%20DAERAH%20DAN%20RETRIBUSI%20DAERAH.pdf
+sha256: f19f6a90ce44f2408205819f61a85a81e3f5ccf2bc99955464755f9158499a18
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 132
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 3, 4, 10, 11, 27, 28, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91,
+    92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113,
+    114, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 22703
+  known: 0.965
+  low_pages: [76, 77, 78, 79, 90]
+  doubtful_pages: [76, 77, 78, 79, 80, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 97, 101, 108, 109, 113,
+    119]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 76: under 70% of its words known', 'page 77: under 70% of its words known', 'page 78:
+    under 70% of its words known', 'page 79: under 70% of its words known', 'page 90: under 70% of its
+    words known']

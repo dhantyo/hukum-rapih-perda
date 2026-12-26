@@ -1,0 +1,20 @@
+id: perda-kab-paser_9_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-paser_9_2016.docx
+bpk_url: https://peraturan.bpk.go.id/Download/65641/9.%20PERDA%20PENAMBAHAN%20PENYERTAAN%20MODAL%20BPD%202016%2022%20Maret.docx
+sha256: 14217675f6c3504b74166d6ed3c27d1fef4646e048e068a206405cfd8216021b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 1177
+  known: 0.974
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [5]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 5: a picture and no text']

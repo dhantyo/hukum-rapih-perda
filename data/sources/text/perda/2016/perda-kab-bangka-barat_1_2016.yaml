@@ -1,0 +1,20 @@
+id: perda-kab-bangka-barat_1_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-bangka-barat_1_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/835/PERDA%20No.%201%20Tahun%202016_Pemilihan%20Kepala%20Desa.pdf
+sha256: 51169fb0e0078126b2672a9127842bc5351e991a7265e12e26b8540fd23eb08c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 33
+quality:
+  words: 6258
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

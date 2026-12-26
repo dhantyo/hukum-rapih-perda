@@ -1,0 +1,26 @@
+id: perda-kab-lamongan_1_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-lamongan_1_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/228436/1%20PENYELENGGARA%20DAN%20RETRIBUSI%20PENGEDALIAN%20MENARA%20TELEKOMUNIKASI.pdf
+sha256: 2d65e5597a6237691d563fae23b82eeee9c08d5fc388dfe4470a1bac5666d33a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1280
+  known: 0.955
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
