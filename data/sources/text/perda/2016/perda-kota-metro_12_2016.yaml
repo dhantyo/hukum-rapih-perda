@@ -1,0 +1,26 @@
+id: perda-kota-metro_12_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-metro_12_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/105202/PERDA%20METRO%2012.2016%20KESEHATAN%20LINGKUNGAN.pdf
+sha256: 24ec84a7a472807ff6f97784b31b1b3a15cec1c6373e413e9d941d4616ca0807
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3501
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

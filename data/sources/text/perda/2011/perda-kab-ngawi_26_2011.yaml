@@ -1,0 +1,22 @@
+id: perda-kab-ngawi_26_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-ngawi_26_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/32915/PERDA%202011%20NO%2026%20TTG%20PAJAK%20HIBURAN.pdf
+sha256: b91826dfba92aa8a7c866dfa8717dbb7702e64c5c1d4fe4a0efbd12ec419eb18
+bpk_sha256: 0af7a1ca50c401166ddeaec61be9dfd69077dc5f7dfa31194f990bd7bcd64c45
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 42
+quality:
+  words: 4211
+  known: 0.989
+  low_pages: [38]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 38: under 70% of its words known']

@@ -1,0 +1,26 @@
+id: perda-kab-musi-banyuasin_8_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-musi-banyuasin_8_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/119472/NOMOR%208-ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TAHUN%20ANGGARAN%202020.pdf
+sha256: 914ffd456b248742801e5959a9e9209daf9be6577f9e1db6ea97082822249eb0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1985
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

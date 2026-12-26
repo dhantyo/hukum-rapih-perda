@@ -1,0 +1,20 @@
+id: perda-kota-depok_14_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-depok_14_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/191526/14.%20PENGELOLAAN%20DAN%20PENYELENGGARAAN%20PENDIDIKAN.pdf
+sha256: 1e59145ac4895ce58f3b89e0a66ec7cb9e95a6483ac7c9c36803d1aaa42111a0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 85
+quality:
+  words: 12885
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

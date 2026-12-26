@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-tengah_10_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-prov-kalimantan-tengah_10_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/242900/Perda%20Prov%20Kalimantan%20Tengah%20No%2010%20Th%202000%20ttg%20Pembentukan,%20Susunan%20Organisasi%20daan%20Tata%20Kerja%20Sekretariat%20Dewan%20Perwakilan%20Rakyat%20Daerah%20Provinsi%20kalimantan%20Tengah.PDF
+sha256: 3ac27b49bf9d7065e940ed43e2a03d7506f2134be3a18d184120b09ff569f27e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1124
+  known: 0.972
+  low_pages: []
+  doubtful_pages: [8, 9]
+  blank_pages: [1]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1: a picture and no text']

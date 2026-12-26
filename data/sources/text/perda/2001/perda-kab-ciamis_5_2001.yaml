@@ -1,0 +1,26 @@
+id: perda-kab-ciamis_5_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-ciamis_5_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/357338/PERDA%205%20TAHUN%202001%20PENGENDALIAN%20DAN%20IZIN%20PEMBUANGAN%20LIMBAH%20CAIR.pdf
+sha256: 0f370110053a548033a085e2d789c29de0a205027e24efc7c485fded87b4a136
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1822
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

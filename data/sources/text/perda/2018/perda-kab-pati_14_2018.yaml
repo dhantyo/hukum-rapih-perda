@@ -1,0 +1,20 @@
+id: perda-kab-pati_14_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-pati_14_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/110165/14.%20PERDA%20NO%2014%20TH%202018%20TTG%20PERUB%20KEDUA%20PERDA%2013%20TH%202011%20TTG%20RETRIBUSI%20JASA%20UMUM.pdf
+sha256: f1fbdd1f65936522c84b19ca3bc2757c8def3e6f93c532730259ce9719c31d12
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 22
+quality:
+  words: 3703
+  known: 0.95
+  low_pages: [15, 16]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 15: under 70% of its words known', 'page 16: under 70% of its words known']

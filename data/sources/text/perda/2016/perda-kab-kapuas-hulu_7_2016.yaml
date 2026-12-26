@@ -1,0 +1,26 @@
+id: perda-kab-kapuas-hulu_7_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-kapuas-hulu_7_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/97211/perda-no-7-tahun-2016.pdf
+sha256: ceaca6224936a2c45415cb352d8d6d62678823edcaef7a118dc701781d68a221
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2983
+  known: 0.987
+  low_pages: []
+  doubtful_pages: [12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-sukabumi_15_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-sukabumi_15_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/358335/PERDA%20NOMOR%2015%20TAHUN%202023%20PDRD.pdf
+sha256: 9ecabe967b0d8fb8197bd648c3046e3b2baed38a001142e3055a6d06c8ad55ee
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 152
+ocr:
+  engine: indra
+  version: 1
+  pages: [77, 122, 142]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 32561
+  known: 0.974
+  low_pages: [141]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 141: under 70% of its words known']

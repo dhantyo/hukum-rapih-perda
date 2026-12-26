@@ -1,0 +1,26 @@
+id: perda-kab-bolaang-mongondow_2_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-bolaang-mongondow_2_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/285554/Perbup%20No.%202%20Tahun%202017.pdf
+sha256: c452316ef7465d9cbefdfb8d34240116f89560093f83905dc221e2cca5b8c8a7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1827
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

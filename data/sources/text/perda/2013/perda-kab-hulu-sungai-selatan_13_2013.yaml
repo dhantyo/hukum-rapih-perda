@@ -1,0 +1,26 @@
+id: perda-kab-hulu-sungai-selatan_13_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-hulu-sungai-selatan_13_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12961/Perda%20No.%2013%20Tahun%202013%20tentang%20APBD%20TA.2014.pdf
+sha256: a45b5ede4ec544672d40e080126c20681e0e8239d1f01ab24c417f34472c4f8c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1829
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

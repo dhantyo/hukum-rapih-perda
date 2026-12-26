@@ -1,0 +1,26 @@
+id: perda-kab-barito-selatan_1_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-barito-selatan_1_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/14128/Perda%20No.1Th.2015%20ttg%20Perubahan%20%20Atas%20Perda%20Kabupaten%20%20Baritoselatan%20%20N0.17%20Th.2008%20ttg%20Organ%20Dan%20Kepegawaian%20%20Perusahaan%20%20Daerah%20Air%20%20Minum%20Kabupaten%20%20Ba.pdf
+sha256: 5e5ee4f6b266e8ae336ca306ac55bea23f5b4eef1ec1f29563303f51bb55e2b9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1353
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
