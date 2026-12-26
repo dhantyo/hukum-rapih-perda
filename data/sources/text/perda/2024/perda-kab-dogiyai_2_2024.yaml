@@ -1,0 +1,20 @@
+id: perda-kab-dogiyai_2_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-dogiyai_2_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/362962/Perda%20Nomor%202%20Tahun%202024.pdf
+sha256: 155772b16833d83f18df9e9a5f0b7b052d08bdc890efe65e0a0851bc1a6b43db
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 431
+quality:
+  words: 83386
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [24]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 24: a picture and no text']

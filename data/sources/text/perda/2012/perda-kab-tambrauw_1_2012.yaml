@@ -1,0 +1,26 @@
+id: perda-kab-tambrauw_1_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-tambrauw_1_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/113828/Perda%2001%202012.compressed.pdf
+sha256: 849d0719dd5330c5515e971747e83d1c26b7b0397be6c5ff3abae92c3208eac6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1653
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
