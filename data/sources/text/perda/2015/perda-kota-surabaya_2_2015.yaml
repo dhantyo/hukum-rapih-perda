@@ -1,0 +1,20 @@
+id: perda-kota-surabaya_2_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-surabaya_2_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12376/perda_744.pdf
+sha256: 92d4a88c5b0cec22f362da8a1d7878644b9c2438f34f2ffe405d88b866a1fd0f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+quality:
+  words: 3502
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
