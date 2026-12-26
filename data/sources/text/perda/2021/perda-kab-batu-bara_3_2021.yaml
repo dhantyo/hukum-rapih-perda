@@ -1,0 +1,20 @@
+id: perda-kab-batu-bara_3_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-batu-bara_3_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/192617/PERDA_NO_3_THN__2021_TTG_RETRIBUSI_DAERAH.pdf
+sha256: a948c665693664213c9bc61db2fe9e26f30a23c6c08f64af04f528011bbd2993
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 123
+quality:
+  words: 20288
+  known: 0.961
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

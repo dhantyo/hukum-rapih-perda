@@ -1,0 +1,20 @@
+id: perda-prov-jawa-barat_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-jawa-barat_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/167370/2020pd00320001.pdf
+sha256: b5f5e326d9ad019275096c307cd2cf27b765dd1d18366ed2f209aecc248f3726
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+quality:
+  words: 3107
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-cilacap_7_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-cilacap_7_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/404200/Perda%20Cilacap%20Tahun%202000%20Nomor%207_ocr.pdf
+sha256: a9d699d583eb45f0766608d6ab44adfafdc8ea8b1d5f17f077b1a70bfc0b8f48
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+quality:
+  words: 1830
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

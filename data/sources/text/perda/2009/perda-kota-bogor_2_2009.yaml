@@ -1,0 +1,20 @@
+id: perda-kota-bogor_2_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kota-bogor_2_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/212900/2009_02.pdf
+sha256: c45cb213d28843c21efe22069ab9ea7103bc0841b644bb6adcdb1890cc2eb7ea
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 23
+quality:
+  words: 3532
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
