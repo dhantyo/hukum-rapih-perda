@@ -1,0 +1,27 @@
+id: perda-kab-tana-tidung_18_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-tana-tidung_18_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/117043/Perda%20No.%2018%20tahun%202012%20Retribusi%20Jasa%20Usaha.pdf
+sha256: 1cfc29b1d7cfff4d248f745349300f6918fdcc0fbcf06c0cde3cb4cd09f08ba2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 28
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5415
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
