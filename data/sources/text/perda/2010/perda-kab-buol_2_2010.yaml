@@ -1,0 +1,26 @@
+id: perda-kab-buol_2_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-buol_2_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/61494/PERDA%20NO.02%20THN%202010.pdf
+sha256: 2a632eb435141c807052f71e441e14c07bc8252ada0ec412cf9acdebe85d31a8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 995
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

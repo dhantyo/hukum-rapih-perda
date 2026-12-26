@@ -1,0 +1,20 @@
+id: perda-prov-sulawesi-tengah_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-sulawesi-tengah_5_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/153325/PERDA_5_2020.pdf
+sha256: 9511ce57ec2384f035ce957f7a348003bc32206e46b73a0f4432afb7c8c4fa32
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+quality:
+  words: 1264
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
