@@ -1,0 +1,20 @@
+id: perda-kota-serang_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-serang_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/317893/Perda%201%20tahun%202023.pdf
+sha256: a2bda1170ed95301e7de5d93239449d0996fc1591b190ceac045f27b00e172c7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 27
+quality:
+  words: 5163
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
