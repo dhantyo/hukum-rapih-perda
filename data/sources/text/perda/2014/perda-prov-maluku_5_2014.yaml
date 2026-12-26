@@ -1,0 +1,20 @@
+id: perda-prov-maluku_5_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-prov-maluku_5_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/16498/5%20PERDA%20PANGAN%20LOKAL.pdf
+sha256: f5361408308c5614eb47bafc37df5e710074776d58ad97a92f073a3b3629db0b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 25
+quality:
+  words: 6830
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
