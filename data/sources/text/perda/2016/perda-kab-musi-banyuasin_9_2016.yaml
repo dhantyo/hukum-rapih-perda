@@ -1,0 +1,26 @@
+id: perda-kab-musi-banyuasin_9_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-musi-banyuasin_9_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12206/Perda-No.-9-Tahun-2016-tentang-Pembentukan-dan-Susunan-Perangkat-Daerah-1.pdf
+sha256: 436578a692e1da2700342486eadb656a82b7bfaf5c59c3e305dcf033caf5901e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1906
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

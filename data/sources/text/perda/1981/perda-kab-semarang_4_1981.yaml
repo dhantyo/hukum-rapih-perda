@@ -1,0 +1,26 @@
+id: perda-kab-semarang_4_1981
+jenis: perda
+tahun: '1981'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1981/perda-kab-semarang_4_1981.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/363143/Perda%20Kab.%20Semarang%201981%20No%204_ocr.pdf
+sha256: 90c108cbd7b42480766e14a90775e471b4321fff78216c03f27170c75a4100aa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 676
+  known: 0.948
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

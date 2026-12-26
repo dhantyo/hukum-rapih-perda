@@ -1,0 +1,26 @@
+id: perda-kab-mahakam-ulu_03_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-mahakam-ulu_03_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/218190/Perda%20Mahulu%2003-2018%20ttg%20Perubahan%20APBD%20TA%202018.pdf
+sha256: ed22c2a3b9e4f6d3d63e7a055f8553df9d164ffd06f436ecc686fdf0b47f15b5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1019
+  known: 0.969
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

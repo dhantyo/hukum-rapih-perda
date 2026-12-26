@@ -1,0 +1,26 @@
+id: perda-kab-melawi_9_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-melawi_9_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/44172/Peraturan%20Daerah_No.%209%20Tahun%202007.pdf
+sha256: 2b84a3cf43f9c105ae73bc21d971863fbb4836fe7ad853b4ccdcf2151532042a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2237
+  known: 0.976
+  low_pages: []
+  doubtful_pages: [1]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

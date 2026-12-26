@@ -1,0 +1,20 @@
+id: perda-prov-jawa-tengah_2_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-jawa-tengah_2_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/154196/perda_2_th_20202.pdf
+sha256: 2e0a361ad456730d34404b7e80b03d53b3ef611db9379d5ed203db3f00916a12
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 29
+quality:
+  words: 5287
+  known: 0.956
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

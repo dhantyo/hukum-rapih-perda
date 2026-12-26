@@ -1,0 +1,40 @@
+id: perda-kab-kubu-raya_29_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-kubu-raya_29_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/276630/PERBUP%20NO.29%20TAHUN%202018%20RZ%20ocr.pdf
+sha256: 19091e51742532321ff9903ad9b7db39c47bbd633275d66c1e46db873ce40fb6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 39
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 9275
+  known: 0.663
+  low_pages: [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31,
+    33, 34, 35, 36, 38, 39]
+  doubtful_pages: [6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27,
+    28, 29, 30, 31, 33, 34, 35, 36, 37, 38, 39]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [66% of the words are known, 'page 8: under 70% of its words known', 'page 9: under 70% of its
+    words known', 'page 10: under 70% of its words known', 'page 11: under 70% of its words known', 'page
+    12: under 70% of its words known', 'page 13: under 70% of its words known', 'page 14: under 70% of
+    its words known', 'page 15: under 70% of its words known', 'page 16: under 70% of its words known',
+  'page 17: under 70% of its words known', 'page 18: under 70% of its words known', 'page 19: under 70%
+    of its words known', 'page 20: under 70% of its words known', 'page 22: under 70% of its words known',
+  'page 23: under 70% of its words known', 'page 24: under 70% of its words known', 'page 25: under 70%
+    of its words known', 'page 26: under 70% of its words known', 'page 27: under 70% of its words known',
+  'page 28: under 70% of its words known', 'page 29: under 70% of its words known', 'page 30: under 70%
+    of its words known', 'page 31: under 70% of its words known', 'page 33: under 70% of its words known',
+  'page 34: under 70% of its words known', 'page 35: under 70% of its words known', 'page 36: under 70%
+    of its words known', 'page 38: under 70% of its words known', 'page 39: under 70% of its words known']

@@ -1,0 +1,26 @@
+id: perda-kota-sibolga_6_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-sibolga_6_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/248719/PERDA%20KOTA%20SIBOLGA%20NO.%206%20TAHUN%202010_compare.pdf
+sha256: 7260c1967d0207729f90bfd49f5119c9ab682b422882e12d27a1c24f95a15ed2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1892
+  known: 0.976
+  low_pages: []
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

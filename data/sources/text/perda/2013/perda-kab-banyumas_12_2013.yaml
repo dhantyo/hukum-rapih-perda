@@ -1,0 +1,20 @@
+id: perda-kab-banyumas_12_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-banyumas_12_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/227387/perda%2012%20th%202013.pdf
+sha256: 190fb9fb0944fe90ec9d0b29b453d3898b993b2ae1805dcd638c4aaa8f3c1c7d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 36
+quality:
+  words: 5155
+  known: 0.961
+  low_pages: [33, 34]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 33: under 70% of its words known', 'page 34: under 70% of its words known']
