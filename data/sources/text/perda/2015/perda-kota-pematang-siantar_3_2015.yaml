@@ -1,0 +1,26 @@
+id: perda-kota-pematang-siantar_3_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-pematang-siantar_3_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/243093/Perda%203_2015_Perubahan%20APBD%20TA%202015_ok.pdf
+sha256: 4d4f1df95b7acb35a6cc0ac06aa61691cc7524086c3a1443d9cecacb12d73181
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2293
+  known: 0.979
+  low_pages: []
+  doubtful_pages: [6, 17]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

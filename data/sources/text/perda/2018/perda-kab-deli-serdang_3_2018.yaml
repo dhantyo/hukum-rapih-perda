@@ -1,0 +1,26 @@
+id: perda-kab-deli-serdang_3_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-deli-serdang_3_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/254640/Perda%20No.%203%20tahun%202018.pdf
+sha256: 56a266e34a4f2e55e83c2b19ade0714d365cfe26919c3cdf8edbb03e56f27e53
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4259
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

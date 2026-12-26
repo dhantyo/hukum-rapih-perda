@@ -1,0 +1,26 @@
+id: perda-kab-kapuas_3_2008_3
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-kapuas_3_2008_3.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/234202/Lamp%203%20tahun%202008%20Bagan%20struktur%20organisasi%20sekretariat.pdf
+sha256: dfb8a2f6add41497e50b07ba190054b20b2f35bc6be683e9da9fda7151289be0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 1
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 299
+  known: 0.853
+  low_pages: []
+  doubtful_pages: [1]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [85% of the words are known]

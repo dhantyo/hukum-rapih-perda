@@ -1,0 +1,26 @@
+id: perda-prov-daerah-khusus-ibukota-jakarta_14_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-prov-daerah-khusus-ibukota-jakarta_14_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/62820/Perda%20DKI%20Nomor%2014%20Tahun%202014.pdf
+sha256: 78f18bd5448c13a2c26894f3354cec834d71a3817142b6166a402ffba0702d92
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 780
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

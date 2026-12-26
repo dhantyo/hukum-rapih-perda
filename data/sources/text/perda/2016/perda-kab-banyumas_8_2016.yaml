@@ -1,0 +1,31 @@
+id: perda-kab-banyumas_8_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-banyumas_8_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/225277/PD%20Banyumas%208-2016.pdf
+sha256: f9d8a21bd29d12a493a6f82513e2d658021fb80b7a8b5239a6bc7c793b74e189
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2130
+  known: 0.685
+  low_pages: [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  doubtful_pages: [3, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [68% of the words are known, 'page 8: under 70% of its words known', 'page 9: under 70% of its
+    words known', 'page 10: under 70% of its words known', 'page 11: under 70% of its words known', 'page
+    12: under 70% of its words known', 'page 13: under 70% of its words known', 'page 14: under 70% of
+    its words known', 'page 15: under 70% of its words known', 'page 16: under 70% of its words known',
+  'page 17: under 70% of its words known', 'page 18: under 70% of its words known', 'page 19: under 70%
+    of its words known', 'page 20: under 70% of its words known']

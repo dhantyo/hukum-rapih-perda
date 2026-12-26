@@ -1,0 +1,20 @@
+id: perda-kota-depok_18_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-depok_18_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/158252/PERDA%20KOTA%20DEPOK%20THN%202012%20NO%2018%20TTG%20USAHA%20MIKRO,%20KECIL,%20DAN%20MENENGAH.pdf
+sha256: d2200bf0da3e9d6324e9c756ec8db7198db331f0041f4619585b8b09d0004b5b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+quality:
+  words: 3738
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

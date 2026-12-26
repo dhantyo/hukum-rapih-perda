@@ -1,0 +1,26 @@
+id: perda-kab-kutai-kertanegara_8_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-kutai-kertanegara_8_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/239841/PERDA%20NO%20%208%20TAHUN%202021%20PERUBAHAN%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TAHUN%20ANGGARAN%202021.pdf
+sha256: 6969cea146ff4a8291732a5c6d551b24802aa765fe80d9322dd0a1040552b5e6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1663
+  known: 0.986
+  low_pages: []
+  doubtful_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

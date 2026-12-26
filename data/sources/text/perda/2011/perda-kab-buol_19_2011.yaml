@@ -1,0 +1,26 @@
+id: perda-kab-buol_19_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-buol_19_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/62828/PERDA%20NO.19%20THN%202011.pdf
+sha256: 53da2429e075099ca6fd45e7740b3186cfffcf7476f24763e55e95100e4bb655
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 950
+  known: 0.96
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-teluk-bintuni_4_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-teluk-bintuni_4_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/263466/Peraturan%20Daerah%20Teluk%20Bintuni%20Nomor%204%20tahun%202016%20Tentang%20Pembentukan%20Organisasi%20Perangkat%20Daerah%20Badan%20Penanggulangan%20Bencana%20Daerah.pdf
+sha256: 5cfba50e6dad5d079a0a6514c6c633489137dfa52c7603c9b64739c18a7f6c68
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1745
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [9]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 9: a picture and no text']

@@ -1,0 +1,26 @@
+id: perda-kab-deli-serdang_2_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-deli-serdang_2_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/257087/Perda_No.%202%20Tahun%202021_OCR.pdf
+sha256: 1a13828d1c66bbe5539eee2e9be995896202e2e0c2e128259ce1bdc0203c88d5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3763
+  known: 0.978
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

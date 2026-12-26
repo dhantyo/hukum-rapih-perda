@@ -1,0 +1,26 @@
+id: perda-kab-mahakam-ulu_05_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-mahakam-ulu_05_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/239758/Perda%20Mahulu%2005-2021%20ttg%20Perubahan%20Ke2%20Atas%20Perda%2014-2016%20ttg%20Pembentukan%20dan%20Susunan%20Perangkat%20Daerah.pdf
+sha256: 0691ae54dfcf18e47b5d3ad0261393e161c56f3923458d69814941a914531a3d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1265
+  known: 0.952
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
