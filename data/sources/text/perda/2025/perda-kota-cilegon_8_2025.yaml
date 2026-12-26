@@ -1,0 +1,26 @@
+id: perda-kota-cilegon_8_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kota-cilegon_8_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/416771/LD%20no%208%20perda%20no%208%20thn%202025%20ttg%20APBD%202026.PDF
+sha256: 2769e482ec55b279742357e8a3c4b5bf19242e1a8c440569d67516a57f862cac
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2610
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

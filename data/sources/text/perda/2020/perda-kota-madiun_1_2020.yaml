@@ -1,0 +1,20 @@
+id: perda-kota-madiun_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-madiun_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/141501/Perda%201%20Tahun%202020%20ttg%20Pemanfaatan%20dan%20Penggunaan%20Bagian%20Jalan%20Daerah%20FIX.pdf
+sha256: 89f4382ce455c2a474443cd6ccd42fa0b65ed36143fffac5367438d79d8478d3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 33
+quality:
+  words: 5530
+  known: 0.976
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

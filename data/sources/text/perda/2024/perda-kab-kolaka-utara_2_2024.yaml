@@ -1,0 +1,26 @@
+id: perda-kab-kolaka-utara_2_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-kolaka-utara_2_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/369735/PERDA%20NO%202%20TAHUN%202024.pdf
+sha256: b31e4326839a977cf03ec5e608787f69c719fb0e73a881c142a543244023f822
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1754
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [3]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 3: a picture and no text']

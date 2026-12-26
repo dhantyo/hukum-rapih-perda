@@ -1,0 +1,20 @@
+id: perda-kota-surabaya_8_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-surabaya_8_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/11801/PERATURAN%20WALIKOTA%20NOMOR%208%20TAHUN%202015.pdf
+sha256: 8f17c4d25c63ffe8169060c3462df5a4c84d83c05f7d2f3bbf58b6f1e0c5af1e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 1727
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

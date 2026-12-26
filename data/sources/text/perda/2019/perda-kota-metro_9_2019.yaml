@@ -1,0 +1,26 @@
+id: perda-kota-metro_9_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-metro_9_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382342/Perda%20No.%209%20Tahun%202019%20ttg%20Pembentukan%20dan%20Susunan%20Perangkat%20Daerah%20Komet26092019%20(Recovered)%20(Recovered)%20(Recovered)%20(Recovered).pdf
+sha256: 03f1a6650d5506d4a0e89089c613abc85fd881807a3c4e54db650660bc05dcfa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1705
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
