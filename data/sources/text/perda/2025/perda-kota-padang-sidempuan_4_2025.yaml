@@ -1,0 +1,30 @@
+id: perda-kota-padang-sidempuan_4_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kota-padang-sidempuan_4_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/407924/Perda%20padangsidimpuan%20no%204%20tahun%202025.pdf
+sha256: c12e62997818d836535cc9c601321a107067c109db71194ed5c87f226eb3d759
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 1265
+ocr:
+  engine: indra
+  version: 1
+  pages: [1086, 1087, 1088, 1089, 1090, 1091, 1092, 1093, 1094, 1095, 1096, 1097, 1098, 1099, 1100, 1101,
+    1102, 1103, 1104, 1105, 1106, 1107, 1108, 1109, 1110, 1111, 1112, 1113, 1114]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 171505
+  known: 0.966
+  low_pages: [1008, 1009, 1010, 1011, 1012, 1013, 1014, 1071, 1084]
+  doubtful_pages: [1087, 1088, 1092, 1108]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1008: under 70% of its words known', 'page 1009: under 70% of its words known', 'page
+    1010: under 70% of its words known', 'page 1011: under 70% of its words known', 'page 1012: under
+    70% of its words known', 'page 1013: under 70% of its words known', 'page 1014: under 70% of its words
+    known', 'page 1071: under 70% of its words known', 'page 1084: under 70% of its words known']

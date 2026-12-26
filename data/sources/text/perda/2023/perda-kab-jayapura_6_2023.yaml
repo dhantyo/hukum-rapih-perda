@@ -1,0 +1,22 @@
+id: perda-kab-jayapura_6_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-jayapura_6_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/354479/PERDA%206%202023.pdf
+sha256: 457bff36079d5a0bbbf3df2c000a03ccd15582308112944d14e7440436b1f663
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 123
+quality:
+  words: 24020
+  known: 0.954
+  low_pages: [70, 71, 72, 73, 74]
+  doubtful_pages: []
+  blank_pages: []
+  maps: [91, 93, 95, 97]
+  languages: {}
+verdict: poor
+problems: ['page 70: under 70% of its words known', 'page 71: under 70% of its words known', 'page 72:
+    under 70% of its words known', 'page 73: under 70% of its words known', 'page 74: under 70% of its
+    words known']

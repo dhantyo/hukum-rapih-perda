@@ -1,0 +1,26 @@
+id: perda-kab-nias-utara_13_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-nias-utara_13_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/247869/Perda%20Nomor%2013%20Tahun%202013%20Tentang%20Pengelolaan%20Barang%20Milik%20Daerah%20Kab%20Nias%20Utara.pdf
+sha256: be969cdfb2f127b7ef696d11d797aceba4d2a60a8afd6645314ec590eda63ac9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 52
+ocr:
+  engine: indra
+  version: 1
+  pages: [10, 49, 50]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 9410
+  known: 0.943
+  low_pages: [11]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 11: under 70% of its words known']

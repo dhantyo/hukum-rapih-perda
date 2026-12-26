@@ -1,0 +1,20 @@
+id: perda-kota-surabaya_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-surabaya_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/158115/3793_PERDA_01-2021.pdf
+sha256: 8610ed475beb2aed9afd408bd50f2468378d3da7e87390575b4e7e820bfa3a01
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+quality:
+  words: 3544
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

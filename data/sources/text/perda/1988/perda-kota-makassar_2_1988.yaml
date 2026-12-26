@@ -1,0 +1,22 @@
+id: perda-kota-makassar_2_1988
+jenis: perda
+tahun: '1988'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1988/perda-kota-makassar_2_1988.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/37924/PERDA-NO.-2-TAHUN-1988-TTG-PPNS.pdf
+sha256: 14d7ceaedbeb9ae9712404210ed7b567af5912e78c9ca04d3602710a33ce6d1d
+bpk_sha256: 12ec956731e9c117ec7fa2898be7e512ee7edf1dda5e7962afa089a41eede3b7
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 1251
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
