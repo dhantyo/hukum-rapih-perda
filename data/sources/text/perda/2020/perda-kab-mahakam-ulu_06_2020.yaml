@@ -1,0 +1,26 @@
+id: perda-kab-mahakam-ulu_06_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-mahakam-ulu_06_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/239721/Perda%20Mahulu%2006-2020%20ttg%20Penyelenggaraan%20Perlindungan%20Anak.pdf
+sha256: 26bc952ea750f3e8c6db6e5c29e754a035db8da9350227cd11ca23a763a0d3e5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2987
+  known: 0.982
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

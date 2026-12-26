@@ -1,0 +1,20 @@
+id: perda-kota-malang_8_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-malang_8_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/40114/SALINAN%20PERDA%20NOMOR%208%20TAHUN%202012%20TENTANG%20ORGANISASI%20DAN%20TATA%20KERJA%20SATPOL%20PP.pdf
+sha256: 85688748c6c0047759c65073d741fe0fcc25e64c3f47d9506b0b70dab1bb1a1d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 23
+quality:
+  words: 4956
+  known: 0.802
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [80% of the words are known]

@@ -1,0 +1,26 @@
+id: perda-prov-sumatera-utara_4_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-prov-sumatera-utara_4_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/1289/Perda%20Nomor%204%20Tahun%202016%20Tentang%20Penyertaan%20Modal%20ke%20PDAM%20Tirtanadi%20Sumut.pdf
+sha256: f79a40c3fbb6e88a7ef494fe593044b47767b28058ad228ff1920d923e1ec0ef
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 904
+  known: 0.972
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
