@@ -1,0 +1,27 @@
+id: perda-kab-ngada_1_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-ngada_1_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/422283/Perda.%20Kab.%20Ngada%20No.%201%20Tahun%202026.pdf
+sha256: 551415c771d5e3cdacfcb257cdf1573599a570c6736d197a560ec40deb48e1e4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 516
+ocr:
+  engine: indra
+  version: 1
+  pages: [10, 18, 149, 170, 300, 301, 303, 304, 306, 308, 500, 501, 502, 503, 505, 506, 508, 510, 511,
+    512, 513, 514, 515, 516]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 123723
+  known: 0.983
+  low_pages: []
+  doubtful_pages: [505, 508, 510, 514]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
