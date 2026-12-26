@@ -1,0 +1,23 @@
+id: perda-kab-serang_03_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-serang_03_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/35090/PERDA%20NOMOR%203%20TAHUN%202016%20TENTANG%20PENETAPAN%20DESA.pdf
+sha256: cf09f9288444ebe69a6120bda79c1bd73d3917fb1fda4c35b6878a7a71efee5a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+quality:
+  words: 1585
+  known: 0.815
+  low_pages: [7, 8, 9, 10, 11, 12, 13, 14]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [82% of the words are known, 'page 7: under 70% of its words known', 'page 8: under 70% of its
+    words known', 'page 9: under 70% of its words known', 'page 10: under 70% of its words known', 'page
+    11: under 70% of its words known', 'page 12: under 70% of its words known', 'page 13: under 70% of
+    its words known', 'page 14: under 70% of its words known']

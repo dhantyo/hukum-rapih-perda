@@ -1,0 +1,26 @@
+id: perda-kab-landak_6_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-landak_6_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/280219/PERDA-NO-6-TAHUN-2016-TTG-RETRIBUSI%20PENGENDALIAN%20MENARA%20TELEKOMUNIKASI%20ocr.pdf
+sha256: d094c12a7684a1c74bc3579d6938dfb799d9996d9933bf1f6be116549ed4b84a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1030
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
