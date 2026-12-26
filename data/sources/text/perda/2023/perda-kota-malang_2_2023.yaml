@@ -1,0 +1,20 @@
+id: perda-kota-malang_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-malang_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/350259/2023pd3532002.pdf
+sha256: 4007369f6cc81514e7cbb0fd4f96443fdf272bb88d627adde9af8146849910f1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 2282
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

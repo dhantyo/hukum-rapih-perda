@@ -1,0 +1,26 @@
+id: perda-kab-kuningan_7_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-kuningan_7_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/253395/peraturan-daerah-kabkuningan-no-7-thn-2021-ttng-penyertaan-modal-daerah-kepada-pt-bank-pembangunan.pdf
+sha256: 95bed103073699c03f3e59c8b4f8aa0a51ed0d586253dec0e4e5aee4009ff6d4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1421
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-maros_2_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-maros_2_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/37461/Perda-Nomor-02-Tahun-2015-Tentang-Perencanaan-Penganggaran-Terpadu.pdf
+sha256: 6338ea24b8623c8789a0020e85083b2e47d65e2a2c6dadc2490a8e9c3b6aa9a8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 98
+quality:
+  words: 23805
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

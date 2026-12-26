@@ -1,0 +1,20 @@
+id: perda-kota-samarinda_4_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-samarinda_4_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/348877/Perda%20Samarinda%2004-2023%20ttg%20Perubahan%20Anggaran%20Pendapatan%20dan%20Belanja%20Daerah%20Thn%20Anggaran%202023.pdf
+sha256: 2888f25e191bec48b76db59378bad232bde8c4ed64281710c229361cc09fc7f1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+quality:
+  words: 1525
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
