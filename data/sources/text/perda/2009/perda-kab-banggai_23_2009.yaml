@@ -1,0 +1,20 @@
+id: perda-kab-banggai_23_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-banggai_23_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/63340/KabupatenBanggai-2009-23.pdf
+sha256: ad10521d79551bffe7cd1b64b94d726224f149bbca9747dab72a8fbecb37657c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+quality:
+  words: 3537
+  known: 0.879
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known]

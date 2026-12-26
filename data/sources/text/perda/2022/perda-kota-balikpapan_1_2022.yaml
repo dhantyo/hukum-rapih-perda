@@ -1,0 +1,26 @@
+id: perda-kota-balikpapan_1_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-balikpapan_1_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/304768/Perda%20Balikpapan%201-2022%20ttg%20Pelayanan%20Kepemudaan.pdf
+sha256: e6ee8e4f9f97e5cd63d096165e5808632f45da9f5f1402b9737037f082928b24
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3256
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
