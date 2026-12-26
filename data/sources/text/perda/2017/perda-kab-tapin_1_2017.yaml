@@ -1,0 +1,20 @@
+id: perda-kab-tapin_1_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-tapin_1_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/13186/PERDA%2001%20THN%202017.pdf
+sha256: 26d96319a9baacf2ab0653ed355fc0886f23ec599306455632deec3191e5f44c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+quality:
+  words: 392
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
