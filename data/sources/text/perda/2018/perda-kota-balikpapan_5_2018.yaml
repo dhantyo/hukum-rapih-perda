@@ -1,0 +1,26 @@
+id: perda-kota-balikpapan_5_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-balikpapan_5_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/182231/PERDA%20NO%205%20TENTANG%20IZIN%20GANGGUAN.pdf
+sha256: c3a593ce25e7a2cf2f6cecb162ce0fb52dee8ee28dafceec47ce1cacb7bd76df
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 480
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-kerinci_4_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-kerinci_4_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/96513/PERDA_NO_4_TAHUN_2018.pdf
+sha256: ab807eaa33f7867c65375a9d1f043a0fe05f6e54add75461bca214a0ac93da9c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4555
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
