@@ -1,0 +1,26 @@
+id: perda-kota-batu_7_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-batu_7_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/169101/perda-no-7-pertanggungjawaban-APBD-TA-2019.pdf
+sha256: 26265fe05d5afcc7eae012d66e1c6a8484f1b2e2919888b3e4e83157c6781a1a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2302
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

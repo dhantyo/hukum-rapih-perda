@@ -1,0 +1,20 @@
+id: perda-kab-banyumas_10_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-banyumas_10_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/351403/Perda%2010%202008-OCR.pdf
+sha256: 8f986df7a2d2b9c3a6dcb93d4d7446114d7dc04b55ba04124b70cb37d6d3c8fd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+quality:
+  words: 2227
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

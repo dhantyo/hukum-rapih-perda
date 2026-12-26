@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_1_1976
+jenis: perda
+tahun: '1976'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1976/perda-kab-bantaeng_1_1976.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401289/PERDA%20NOMOR%2001%20TAHUN%201976%20Tentang%20Penetapan%20Sisa%20(Sementara)%20Perhitungan%20APBD%20Tk%20II%20Bantaeng%20TA%201974-1975.pdf
+sha256: d367d248fc1e7957bc5b98101848690a82920daaf28a510398a831a455de4848
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 193
+  known: 0.886
+  low_pages: []
+  doubtful_pages: [3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [89% of the words are known]

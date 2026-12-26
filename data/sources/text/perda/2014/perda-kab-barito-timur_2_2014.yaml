@@ -1,0 +1,26 @@
+id: perda-kab-barito-timur_2_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-barito-timur_2_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/15461/Perda%20No.%202%20Tahun%202014%20Pertanggungjawaban%20APBD%202013.PDF
+sha256: 0b57c7c265194c52f52427cdef3b3aafcaf10d4c081d94291f20d6afdcdaee34
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1509
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

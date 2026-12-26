@@ -1,0 +1,20 @@
+id: perda-kota-depok_3_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-depok_3_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/416466/perda%20Depok%20no.3%202010.pdf
+sha256: fd0aa1087d4018f5e177104d0d888ead63c0a3db0d1c5288b08c9e09a28ca087
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 25
+quality:
+  words: 3788
+  known: 0.976
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
