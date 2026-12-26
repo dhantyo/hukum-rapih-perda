@@ -1,0 +1,26 @@
+id: perda-kab-maros_6_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-maros_6_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/238311/PERDA%20NOMOR%206%20TAHUN%202020%20MAROS.pdf
+sha256: c946f64669df2a282ba3fead124f5d6f30db292c8b0423e38677db4b2cef8a56
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4498
+  known: 0.967
+  low_pages: []
+  doubtful_pages: [20]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
