@@ -1,0 +1,23 @@
+id: perda-kab-tuban_3_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-tuban_3_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/200962/3%202021%20penetapan%20desa.pdf
+sha256: e22a9eb794ea211cca8808da9c38cedf4dad53d0c60581e0db23e0ffe34b31e0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+quality:
+  words: 1265
+  known: 0.772
+  low_pages: [7, 8, 9, 10, 11, 12, 13]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [77% of the words are known, 'page 7: under 70% of its words known', 'page 8: under 70% of its
+    words known', 'page 9: under 70% of its words known', 'page 10: under 70% of its words known', 'page
+    11: under 70% of its words known', 'page 12: under 70% of its words known', 'page 13: under 70% of
+    its words known']
