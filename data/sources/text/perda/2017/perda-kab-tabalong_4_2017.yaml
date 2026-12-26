@@ -1,0 +1,26 @@
+id: perda-kab-tabalong_4_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-tabalong_4_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/237334/PERDA%20No%204%20Tahun%20201722062017%20edit%20searchable.pdf
+sha256: 695b0fd4a1d02c01341671ea996b8ef03bc9f227dc34ec617bcab2f33bd79ada
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1847
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

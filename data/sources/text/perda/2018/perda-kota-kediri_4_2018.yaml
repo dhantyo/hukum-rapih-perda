@@ -1,0 +1,20 @@
+id: perda-kota-kediri_4_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-kediri_4_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/77468/4%20PERDA%202018%20ttg%20%20PERUBAHAN%20PENYELENGGARAAN%20ADMINDUK_dispendukcapil.pdf
+sha256: c3467f8bd93a86b88bfcdd2b8c9e6efcae725bf97364248352ab0104e8c62abc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 2940
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

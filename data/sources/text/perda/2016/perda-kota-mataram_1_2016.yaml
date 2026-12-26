@@ -1,0 +1,20 @@
+id: perda-kota-mataram_1_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-mataram_1_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/64968/Peraturan%20Daerah%20Nomor%201%20Tahun%202016%20tentang%20Penyelenggaraan%20Perizinan.pdf
+sha256: b09367927e12d2c3369eb1772ed12f86863985248e2d6c7afebf4df8108fc23b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 128
+quality:
+  words: 25800
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

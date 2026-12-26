@@ -1,0 +1,22 @@
+id: perda-kab-tegal_12_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-tegal_12_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/373499/Peraturan%20Daerah%20Kab%20Tegal%20Nomor%2012%20Tahun%202009.pdf
+sha256: a4b302ef5dd84c17c8c9a35183558e156a64c222de5f943f78ee23d61c70e37f
+bpk_sha256: e4d71cfb5fe53e0680cf9151a7137c03df2a74404802b1a125823a58fcfd3cd5
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 27
+quality:
+  words: 7381
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

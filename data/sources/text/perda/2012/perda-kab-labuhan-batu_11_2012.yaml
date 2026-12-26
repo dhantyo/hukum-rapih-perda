@@ -1,0 +1,20 @@
+id: perda-kab-labuhan-batu_11_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-labuhan-batu_11_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/245099/Perbup_Labuhanbatu_Nomor%2011%20Tahun%202012.pdf
+sha256: e42c47b5ba0a08d82b83236f79a2cb099adf526bbd44b73fbf594272e6c0b4da
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 1347
+  known: 0.936
+  low_pages: [12]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 12: under 70% of its words known']

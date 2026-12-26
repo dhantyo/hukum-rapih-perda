@@ -1,0 +1,20 @@
+id: perda-kab-maros_5_1977
+jenis: perda
+tahun: '1977'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1977/perda-kab-maros_5_1977.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/403137/Perda%20No.%205%20Tahun%201977%20tentang%20Lambang%20Daerah.pdf
+sha256: 763ee7f517c4a87953d96904d7cfbeb436925001213b4713d81f78837694167a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+quality:
+  words: 629
+  known: 0.978
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [6]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 6: a picture and no text']

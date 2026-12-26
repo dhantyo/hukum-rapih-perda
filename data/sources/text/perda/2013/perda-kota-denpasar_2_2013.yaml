@@ -1,0 +1,26 @@
+id: perda-kota-denpasar_2_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kota-denpasar_2_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/252711/PERDA%202%20TAHUN%202013.pdf
+sha256: b9ab2ff1b6c74d81b1d560f7df1fa6f01c552a186dc771206d0297336a578c49
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2631
+  known: 0.964
+  low_pages: []
+  doubtful_pages: [8, 11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
