@@ -1,0 +1,26 @@
+id: perda-kab-malang_4_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-malang_4_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/9886/4%20perub%20ke3%20atas%20perda%20no%2010%20tahun%202010%20ttg%20retribusi%20jasa%20umum.pdf
+sha256: 4359f6f3b224a54dc6bf4c528fcfaf691697a11ae984c969843dc7d5df427f66
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 24
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4239
+  known: 0.978
+  low_pages: []
+  doubtful_pages: [22]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
