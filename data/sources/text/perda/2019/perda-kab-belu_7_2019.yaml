@@ -1,0 +1,20 @@
+id: perda-kab-belu_7_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-belu_7_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/144544/Perda%20Nomor%207%20Tahun%202019.pdf
+sha256: 1d1eeebfc05c2a3b7542cc3a10dc355331285090d6137f445ebd63e012a6954a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 60
+quality:
+  words: 9361
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
