@@ -1,0 +1,26 @@
+id: perda-prov-gorontalo_3_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-prov-gorontalo_3_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/229668/PERDA%20Gorontalo%20No%203%20th%202019%20ttg%20Perubahan%20PERDA%20No%204%20th%202014%20ttg%20Penyelenggaraan%20JAMKESDA%20yg%20Terintegrasi%20dg%20JAMKESMAS-ocr.pdf
+sha256: 966757922f79624ebfb92961eb78186ced36b6850d540625ec0c763bb917c703
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1668
+  known: 0.894
+  low_pages: [7]
+  doubtful_pages: [7, 8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [89% of the words are known, 'page 7: under 70% of its words known']

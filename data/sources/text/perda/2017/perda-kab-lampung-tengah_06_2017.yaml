@@ -1,0 +1,26 @@
+id: perda-kab-lampung-tengah_06_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-lampung-tengah_06_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/24069/Perda%20No.06%20Bina%20Lingkungan%20Sekolah.pdf
+sha256: 233c53a13851025a31ae6f77bdbf28ba7f862f0b5b5e6fe44d47b41082b8eba3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2465
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

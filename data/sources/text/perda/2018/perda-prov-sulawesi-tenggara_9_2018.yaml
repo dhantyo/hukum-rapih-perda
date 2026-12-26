@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-tenggara_9_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-sulawesi-tenggara_9_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/326898/PERDA%20NO%209%20TAHUN%202018.pdf
+sha256: 2cd1a47dcd9c557a8f6a897d6a1ce274aa399b631856cb084c0387b2b7ef9127
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 310
+ocr:
+  engine: indra
+  version: 1
+  pages: [95, 96, 97, 98, 99, 100, 101, 102, 103]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 78394
+  known: 0.943
+  low_pages: []
+  doubtful_pages: [96, 97, 98, 99, 100, 101, 102, 103]
+  blank_pages: []
+  maps: [165]
+  languages: {}
+verdict: ok
+problems: []

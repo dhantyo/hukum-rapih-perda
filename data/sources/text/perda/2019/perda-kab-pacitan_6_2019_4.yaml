@@ -1,0 +1,70 @@
+id: perda-kab-pacitan_6_2019_4
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-pacitan_6_2019_4.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/140750/PERDA%20NO%2006%20TAHUN%202019%20LAMPIRAN%20I.c.pdf
+sha256: 822d0b94596ea45db94bd3624adcb04849c375085c581914f89782b3d96695b5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 220
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76,
+    77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101,
+    102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121,
+    122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141,
+    142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161,
+    162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181,
+    182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201,
+    202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 44956
+  known: 0.731
+  low_pages: [3, 7, 19, 22, 33, 35, 37, 39, 40, 48, 52, 56, 61, 62, 65, 68, 69, 73, 77, 90, 92, 101, 108,
+    115, 120, 121, 132, 137, 138, 143, 145, 147, 149, 150, 154, 161, 165, 171, 173, 174, 177, 187, 188,
+    189, 190, 193, 195, 197, 198, 199, 202, 203, 205, 208, 210, 216, 217, 218, 219, 220]
+  doubtful_pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 17, 18, 19, 20, 21, 22, 23, 24,
+    25, 26, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50,
+    51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75,
+    76, 77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100,
+    101, 102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120,
+    121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140,
+    141, 142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 156, 157, 158, 159, 160, 161,
+    162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181,
+    182, 183, 184, 185, 186, 187, 188, 189, 190, 191, 192, 193, 194, 195, 196, 197, 198, 199, 200, 201,
+    202, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [73% of the words are known, 'page 3: under 70% of its words known', 'page 7: under 70% of its
+    words known', 'page 19: under 70% of its words known', 'page 22: under 70% of its words known', 'page
+    33: under 70% of its words known', 'page 35: under 70% of its words known', 'page 37: under 70% of
+    its words known', 'page 39: under 70% of its words known', 'page 40: under 70% of its words known',
+  'page 48: under 70% of its words known', 'page 52: under 70% of its words known', 'page 56: under 70%
+    of its words known', 'page 61: under 70% of its words known', 'page 62: under 70% of its words known',
+  'page 65: under 70% of its words known', 'page 68: under 70% of its words known', 'page 69: under 70%
+    of its words known', 'page 73: under 70% of its words known', 'page 77: under 70% of its words known',
+  'page 90: under 70% of its words known', 'page 92: under 70% of its words known', 'page 101: under 70%
+    of its words known', 'page 108: under 70% of its words known', 'page 115: under 70% of its words known',
+  'page 120: under 70% of its words known', 'page 121: under 70% of its words known', 'page 132: under
+    70% of its words known', 'page 137: under 70% of its words known', 'page 138: under 70% of its words
+    known', 'page 143: under 70% of its words known', 'page 145: under 70% of its words known', 'page
+    147: under 70% of its words known', 'page 149: under 70% of its words known', 'page 150: under 70%
+    of its words known', 'page 154: under 70% of its words known', 'page 161: under 70% of its words known',
+  'page 165: under 70% of its words known', 'page 171: under 70% of its words known', 'page 173: under
+    70% of its words known', 'page 174: under 70% of its words known', 'page 177: under 70% of its words
+    known', 'page 187: under 70% of its words known', 'page 188: under 70% of its words known', 'page
+    189: under 70% of its words known', 'page 190: under 70% of its words known', 'page 193: under 70%
+    of its words known', 'page 195: under 70% of its words known', 'page 197: under 70% of its words known',
+  'page 198: under 70% of its words known', 'page 199: under 70% of its words known', 'page 202: under
+    70% of its words known', 'page 203: under 70% of its words known', 'page 205: under 70% of its words
+    known', 'page 208: under 70% of its words known', 'page 210: under 70% of its words known', 'page
+    216: under 70% of its words known', 'page 217: under 70% of its words known', 'page 218: under 70%
+    of its words known', 'page 219: under 70% of its words known', 'page 220: under 70% of its words known']

@@ -1,0 +1,20 @@
+id: perda-kota-lubuk-linggau_3_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-lubuk-linggau_3_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/1192/PERDA-LUBUK-LINGGAU-Bangunan-Gedung-edit-Mei-2015.pdf
+sha256: e9335e9f049a3327ce15a56bc1aeb1e2dec799437951360fe88f2e88d2fde283
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 98
+quality:
+  words: 23637
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [98]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 98: a picture and no text']

@@ -1,0 +1,26 @@
+id: perda-kab-kubu-raya_4_2008_2
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-kubu-raya_4_2008_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/277727/PERDA-NO-4-TAHUN-2008-ocr.pdf
+sha256: 65fe4db8d9ae99d24a17df1565ee576454187546b54a29c8ed696c80714fb02f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1065
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
