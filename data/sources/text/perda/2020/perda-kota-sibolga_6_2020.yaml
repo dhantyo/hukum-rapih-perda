@@ -1,0 +1,27 @@
+id: perda-kota-sibolga_6_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-sibolga_6_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/257718/PerdaKotaSibolgaNo.6TentangKawasanTanpaRokok%20(2)_compressed.pdf
+sha256: b1ad7054b2d5ed5632e39120fd907bc34869932fbbe16c51f24f4966aa552152
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 37
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6939
+  known: 0.981
+  low_pages: []
+  doubtful_pages: [27]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

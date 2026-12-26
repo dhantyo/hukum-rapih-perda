@@ -1,0 +1,28 @@
+id: perda-kab-parigi-moutong_7_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-parigi-moutong_7_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/102953/PERDA%20RDTR%20PERKOTAAN%20PARIGI-dikompresi.pdf
+sha256: e797a3b495a8175b2358012601f8df3b69064c471168fc4dc3ba898d61b0a8b2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 97
+ocr:
+  engine: indra
+  version: 1
+  pages: [35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57,
+    58, 59, 60]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 20705
+  known: 0.927
+  low_pages: [59]
+  doubtful_pages: [35, 36, 37, 39, 40, 41, 42, 43, 44, 46, 47, 48, 49, 50, 51, 52, 54, 57, 58, 59, 60]
+  blank_pages: [24, 97]
+  maps: [53, 55, 56]
+  languages: {}
+verdict: poor
+problems: ['page 59: under 70% of its words known', 'page 24: a picture and no text', 'page 97: a picture
+    and no text']

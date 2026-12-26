@@ -1,0 +1,21 @@
+id: perda-kab-kapuas_5_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kab-kapuas_5_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/76281/PERATURAN%20DAERAH%20NO.5%202006%20TENTANG%20PERHITUNGAN%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20ANGGARAN%2020.pdf
+sha256: 9193d12747dbabaf45d431f5dbfd2a875c30f72159114c95570a04ecf59b504c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+quality:
+  words: 46
+  known: 0.957
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [1, 5, 6, 7]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1: a picture and no text', 'page 5: a picture and no text', 'page 6: a picture and no
+    text', 'page 7: a picture and no text']

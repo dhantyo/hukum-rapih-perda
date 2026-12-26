@@ -1,0 +1,27 @@
+id: perda-kab-pacitan_6_2019_7
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-pacitan_6_2019_7.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/140753/PERDA%20NO%2006%20TAHUN%202019%20LAMPIRAN%20I.f.pdf
+sha256: b5a8dd39a0218357644a902b0107d0dcdd69922123957ac75a8aa75095cbc983
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2987
+  known: 0.774
+  low_pages: [7, 12]
+  doubtful_pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [77% of the words are known, 'page 7: under 70% of its words known', 'page 12: under 70% of
+    its words known']
