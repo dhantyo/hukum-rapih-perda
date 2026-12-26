@@ -1,0 +1,26 @@
+id: perda-kab-musi-banyuasin_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-musi-banyuasin_5_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/134060/PERDA%20MUBA%20NOMOR%205-PERTANGGUNG%20JAWABAN%20PELAKSANAAN%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TAHUN%202019.pdf
+sha256: e0a656ff45a9cca968fe1d0ed962f56f35fa3689490389cd88d801a530582cf5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1361
+  known: 0.991
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

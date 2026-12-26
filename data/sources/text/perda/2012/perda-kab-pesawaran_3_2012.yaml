@@ -1,0 +1,20 @@
+id: perda-kab-pesawaran_3_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-pesawaran_3_2012.docx
+bpk_url: https://peraturan.bpk.go.id/Download/105309/Perda%20Nomor%203%20Tahun%202012.doc
+sha256: fa6a9aa2f6bfe652f9c9600748a4d2ac08727c8bd3c84d0eb4f4e8ecc4df9576
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 33
+quality:
+  words: 5529
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [33]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 33: a picture and no text']

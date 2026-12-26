@@ -1,0 +1,20 @@
+id: perda-kota-pontianak_10_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-pontianak_10_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/372306/Perda%2010_23%20TTG%20PDRD.pdf
+sha256: 003e43eb8571f0b057da8b10f84ee9ab44e524126c62157b0ac88c34091c6e76
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 256
+quality:
+  words: 37176
+  known: 0.936
+  low_pages: [161]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 161: under 70% of its words known']

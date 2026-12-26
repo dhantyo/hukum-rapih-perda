@@ -1,0 +1,20 @@
+id: perda-kab-banjar_1_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-banjar_1_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/2799/Perda%20no%201%20th%202017%20ttg%20Pemerintahan%20Desa.pdf
+sha256: ca4b5ebe9296d1b586775170d9fa714f4ca714d597f55e7d1d7a8edd9cd95444
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 35
+quality:
+  words: 9412
+  known: 0.975
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,27 @@
+id: perda-kab-luwu-timur_2_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-luwu-timur_2_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/14351/perda-no-2-tahun-201508102016091828.pdf
+sha256: 3037b79e84948dc2813dfed7a69fe82f4f7b0444aa5e04670e1c4b82a0e1c448
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1913
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [2, 4, 9, 11, 15]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 2: a picture and no text', 'page 4: a picture and no text', 'page 9: a picture and no
+    text', 'page 11: a picture and no text', 'page 15: a picture and no text']

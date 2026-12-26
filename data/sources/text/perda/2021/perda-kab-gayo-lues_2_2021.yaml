@@ -1,0 +1,26 @@
+id: perda-kab-gayo-lues_2_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-gayo-lues_2_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/280330/Qanun%20No%202%20Tahun%202021.pdf
+sha256: d84306ee44d5a8a026f44cd85550dfb26f5c610beed3048a4567f1d07aa6053e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1170
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
