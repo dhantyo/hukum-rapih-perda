@@ -1,0 +1,20 @@
+id: perda-kab-bekasi_1_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kab-bekasi_1_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/345051/Perda%20Nomor%2001%20Tahun%202005%20ttg%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20KABUPATEN%20BEKASI%20TAHUN%20ANGGARAN%202005.pdf
+sha256: 0bc8eae4e01372d1554d8b13c622080cb48d5a62c1887462a8c555c737d0e445
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+quality:
+  words: 741
+  known: 0.973
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

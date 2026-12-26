@@ -1,0 +1,26 @@
+id: perda-kota-pagar-alam_8_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-pagar-alam_8_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/316552/Perda%20Kota%20Pagaralam%20No%208%20Tahun%202022.pdf
+sha256: f86327b77af6655d23915e913e4a8c169723ecd9164ff9881e59f47e28137074
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 432
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

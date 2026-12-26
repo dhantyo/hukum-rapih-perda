@@ -1,0 +1,27 @@
+id: perda-kab-blora_10_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-blora_10_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/203453/10%20.pdf
+sha256: 4d3673022147d88dc190f10e93fdf43de0f20f0051790dcd9494fb5226f4a9e5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 40
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 8080
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [40]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 40: a picture and no text']

@@ -1,0 +1,26 @@
+id: perda-kota-metro_7_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-metro_7_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382340/Perda%20No.%207%20Tahun%202019%20ttg%20Perubahan%20Keempat%20atas%20Perda%20Komet%20No.%2002%20Th%202012%20ttg%20Pajak%20Daerah.pdf
+sha256: a51bb577b38067fc3f674003f159821e46e00c0e7fbf5a94c4ced4edf448d70a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1012
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

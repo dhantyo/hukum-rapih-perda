@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_6_1981
+jenis: perda
+tahun: '1981'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1981/perda-kab-bantaeng_6_1981.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401358/PERDA%20NOMOR%2006%20TAHUN%201981%20TENTANG%20PERUBAHAN%20PERDA%20NO%207%20TH%201977.pdf
+sha256: 8ba1951b4659edb1ebf85fc8ebd1cab6b11d54ed1661db5816a31417e454024c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 267
+  known: 0.723
+  low_pages: []
+  doubtful_pages: [2, 3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [72% of the words are known]

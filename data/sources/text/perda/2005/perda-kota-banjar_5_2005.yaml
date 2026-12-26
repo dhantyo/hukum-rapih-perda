@@ -1,0 +1,20 @@
+id: perda-kota-banjar_5_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kota-banjar_5_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/285429/Lemda%205%20Pengelolaan,%20Pengendalian%20Lingkungan%20dan%20Limbah%20Cair.pdf
+sha256: a0b711ce3bebd0da8e976b88f01ad6b97c17a05054e290db0bf17b50a64ccde8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 29
+quality:
+  words: 3435
+  known: 0.97
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
