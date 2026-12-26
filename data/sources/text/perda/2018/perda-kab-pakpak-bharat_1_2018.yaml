@@ -1,0 +1,20 @@
+id: perda-kab-pakpak-bharat_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-pakpak-bharat_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/86496/18pdppb001.pdf
+sha256: 36ff8887195ec71628a0c1f498d5a1ff4c66cb66395dda0fecc0dc775aaecc58
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+quality:
+  words: 4166
+  known: 0.978
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
