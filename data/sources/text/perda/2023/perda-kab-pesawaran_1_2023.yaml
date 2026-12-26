@@ -1,0 +1,26 @@
+id: perda-kab-pesawaran_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-pesawaran_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/370821/PERDA%20NO%201%20TAHUN%202023.pdf
+sha256: c846aac2fa122a6b4730483dc8443cf3e865b88bfe661e913b7dff4b61c09e0d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2015
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

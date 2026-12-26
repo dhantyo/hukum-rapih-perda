@@ -1,0 +1,26 @@
+id: perda-kab-buol_2_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-buol_2_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/64638/Perda%20Buol%20Nomor%202%20Tahun%202009%20Penetapan%20Kota%20Terpadu.pdf
+sha256: a152af0a64cd92e85c87d98424d0dda34d9cacf07f9924e878a6b8c8c84f567f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2128
+  known: 0.944
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

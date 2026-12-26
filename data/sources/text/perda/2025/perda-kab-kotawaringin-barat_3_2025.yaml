@@ -1,0 +1,31 @@
+id: perda-kab-kotawaringin-barat_3_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-kotawaringin-barat_3_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/396494/Perda%20Kobar%20No.%203%20Tahun%202025.pdf
+sha256: 67e60d597986a52c066bb43357ff08bc135eb4e1b388ed4f2adc6d5542b5b7e8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 1017
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 561, 562, 998]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 208977
+  known: 0.98
+  low_pages: [984, 986, 987, 988, 989, 991, 992, 993, 994, 996, 997]
+  doubtful_pages: []
+  blank_pages: [1001, 1002, 1003]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 984: under 70% of its words known', 'page 986: under 70% of its words known', 'page 987:
+    under 70% of its words known', 'page 988: under 70% of its words known', 'page 989: under 70% of its
+    words known', 'page 991: under 70% of its words known', 'page 992: under 70% of its words known',
+  'page 993: under 70% of its words known', 'page 994: under 70% of its words known', 'page 996: under
+    70% of its words known', 'page 997: under 70% of its words known', 'page 1001: a picture and no text',
+  'page 1002: a picture and no text', 'page 1003: a picture and no text']
