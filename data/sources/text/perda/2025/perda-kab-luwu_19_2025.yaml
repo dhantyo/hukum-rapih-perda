@@ -1,0 +1,26 @@
+id: perda-kab-luwu_19_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-luwu_19_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/397634/Perbu%20No%2019%20Tahun%202025%20ttg%20penjabaran%20Pertanggunjawaban%20APBD%20TA%202024.pdf
+sha256: 7b3652b69dd38559a007f0c0e4cedc090fd18a615d9d5a0d7e3bb2cbd4d547f6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1258
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

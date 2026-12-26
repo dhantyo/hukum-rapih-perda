@@ -1,0 +1,20 @@
+id: perda-kab-purbalingga_5_1975
+jenis: perda
+tahun: '1975'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1975/perda-kab-purbalingga_5_1975.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/315449/Perda%20Nomor%205%20Tahun%201975%20ocr.pdf
+sha256: 50518bbc0ff8901289b6716fc7952eb96f468902a6cdfb3270185424b3eaff49
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 2
+quality:
+  words: 355
+  known: 0.924
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
