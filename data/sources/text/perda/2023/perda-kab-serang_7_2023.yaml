@@ -1,0 +1,20 @@
+id: perda-kab-serang_7_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-serang_7_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/349067/PERDA%20NOMOR%207%20TAHUN%202023%20TENTANG%20PAJAK%20DAERAH%20DAN%20RETRIBUSI%20DAERAH%20FIX%20(2).pdf
+sha256: e6da10cd157d31499d26e32fe77eec0ae838281e6dc49151eb0c00104c8d39a0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 835
+quality:
+  words: 152725
+  known: 0.921
+  low_pages: [587]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 587: under 70% of its words known']

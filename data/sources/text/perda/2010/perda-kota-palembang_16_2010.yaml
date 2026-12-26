@@ -1,0 +1,26 @@
+id: perda-kota-palembang_16_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-palembang_16_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/226617/Peraturan-Daerah-Kota-Palembang-Nomor-16-Tahun-2010-tentang-Pajak-Mineral-Bukan-Logam-dan-Batuan.pdf
+sha256: aefa6d9c82aee49a4cbc4ca825de8f351cea95c7608058a510446b96158aaefc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3859
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

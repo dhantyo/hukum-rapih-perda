@@ -1,0 +1,20 @@
+id: perda-kab-pesawaran_7_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-pesawaran_7_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/380042/Peraturan%20Daerah%20Kabupaten%20Pesawaran%20Nomor%207%20Tahun%202019.pdf
+sha256: f891d4a143c912172fddd8d3e253cbcc6d64592e67d90b4788d07d7da4f31e26
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+quality:
+  words: 2517
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [14]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 14: a picture and no text']

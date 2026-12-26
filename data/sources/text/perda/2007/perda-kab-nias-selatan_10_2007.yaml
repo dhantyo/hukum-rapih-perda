@@ -1,0 +1,26 @@
+id: perda-kab-nias-selatan_10_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-nias-selatan_10_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/252352/Perda%20nias%20selatan%20no.%2010%20thn%202007_ok.pdf
+sha256: e7e9304c21d51885de3b69f9080cfb0d2de7d455dc825f47207a15f8e860df21
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 26
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3970
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

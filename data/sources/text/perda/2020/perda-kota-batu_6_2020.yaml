@@ -1,0 +1,20 @@
+id: perda-kota-batu_6_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-batu_6_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/140245/6.%20PERDA%20RETRIBUSI%20PEMAKAIAN%20KEKAYAAN%20DAERAH%20BATU.pdf
+sha256: 79fa206a794fc0457c4c91b83ac83d3e97035b6da029a272f7609f5acd696722
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 22
+quality:
+  words: 3813
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

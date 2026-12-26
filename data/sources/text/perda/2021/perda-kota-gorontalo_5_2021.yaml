@@ -1,0 +1,26 @@
+id: perda-kota-gorontalo_5_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-gorontalo_5_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/178170/PERDA%20NOMOR%205%20TAHUN%202021%20TTG%20PERUBAHAN%20ATAS%20PERDA%20KOTA%20GORONTALO%20NO%2010%20TAHUN%202019%20TTG%20RENCANA%20PEMBANGUNAN%20JANGKA%20MENENGAH%20DAERAH%20KOTA%20GORONTALO%20TAHUN%202019-2024.pdf
+sha256: 018094046ec5274ed9716c21d6c911183612b5a3e6b59d3532e4886a08327e49
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1230
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

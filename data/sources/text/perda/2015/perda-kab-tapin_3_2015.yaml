@@ -1,0 +1,26 @@
+id: perda-kab-tapin_3_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-tapin_3_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/1230/PERDA%20TAPIN%2003%20TH%202015%20%20Pencabutan%20-%20PD%20Ruhui%20Rahayu.pdf
+sha256: 1179b0c43967e98d580bce428196a5765c91051b2d324532c0e99c5c0306b44e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 666
+  known: 0.973
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

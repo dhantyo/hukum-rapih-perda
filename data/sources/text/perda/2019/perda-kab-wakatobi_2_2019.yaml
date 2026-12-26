@@ -1,0 +1,26 @@
+id: perda-kab-wakatobi_2_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-wakatobi_2_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/138803/PERDA%20NO%202%20TAHUN%202019%20TENTANG%20PENCABUTAN%20PERATURAN%20DAERAH%20NOMOR%2017%20TAHUN%202013%20%20TENTANG%20RETRIBUSI%20IZIN%20GANGGUAN.pdf
+sha256: a7f45333872d2cbde7a9c9991c3cc72044b0264d07e252671c39bd342da2eb7a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 437
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-tabanan_8_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-tabanan_8_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/407888/peraturan-daerah-8-tbn-2025.pdf
+sha256: 56e7cd6f763998af75ae03606ae718057d8922d0b870c0a96db0198d942e8593
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 415
+quality:
+  words: 81924
+  known: 0.985
+  low_pages: [376]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 376: under 70% of its words known']

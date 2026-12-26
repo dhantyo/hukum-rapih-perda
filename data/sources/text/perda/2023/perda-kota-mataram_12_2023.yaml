@@ -1,0 +1,26 @@
+id: perda-kota-mataram_12_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-mataram_12_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/352589/PERDA%20KOTA%20MATARAM%20NOMOR%2012%20TAHUN%202023%20tentang%20Pengelolaan%20Parkir.pdf
+sha256: bc3e1340650b7cbee485e39ab362cf6195424125159b726ac25224042b90d02e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4017
+  known: 0.99
+  low_pages: []
+  doubtful_pages: [17]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

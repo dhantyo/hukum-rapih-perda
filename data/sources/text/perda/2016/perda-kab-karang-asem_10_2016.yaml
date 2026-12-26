@@ -1,0 +1,26 @@
+id: perda-kab-karang-asem_10_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-karang-asem_10_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/5357/perda_10_2016.pdf
+sha256: 6a2f8ac4473b9b664e7f02c17a0c15e1217df0712ee4759cef6ca2d16ed6452d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1896
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-purwakarta_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-purwakarta_5_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/158620/PERDA%20NOMOR%205%20TAHUN%202020%20TENTANG%20BPR.pdf
+sha256: 51822d8a896707a6518aad6f77917dab619684ec73e345d01a9555dadffdc244
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 40
+quality:
+  words: 8203
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

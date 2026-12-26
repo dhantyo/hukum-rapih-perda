@@ -1,0 +1,26 @@
+id: perda-kab-kepulauan-sangihe_4_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-kepulauan-sangihe_4_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/9672/PERDA-NO-4-THN-2013-019_N.compressed.pdf
+sha256: 295e586d50faf29c679f1f659e6e77dc962df1df21999074438fad6647aaf628
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3089
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

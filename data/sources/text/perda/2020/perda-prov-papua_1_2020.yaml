@@ -1,0 +1,20 @@
+id: perda-prov-papua_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-papua_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/184078/PERDA%20NO.%201%20THN%202020%20TTG%20PERUBAHAN%20PERDASI%20DIVESTASI.pdf
+sha256: 711279e0816569f2678957ae90329ccac1e003a99211eebf38a68eb59c417bdd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 1867
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
