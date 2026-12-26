@@ -1,0 +1,26 @@
+id: perda-kab-maros_3_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-maros_3_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/368012/PERDA%20NO%203%20TAHUN%202024%20PERUBAHAN%20ATAS%20PERATURAN%20DAERAH%20NOMOR%203%20TAHUN%202021%20TENTANG%20PEMBENTUKAN%20DAN%20SUSUNAN%20PERANGKAT%20DAERAH.pdf
+sha256: 95fec964f09d3956adebb7eba7d31d62734bd4ed1f3e129dfa68ed6dd650874a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3841
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

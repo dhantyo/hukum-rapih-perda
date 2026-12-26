@@ -1,0 +1,22 @@
+id: perda-kab-pemalang_2_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-pemalang_2_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/354352/Perda%20Kab.%20Pemalang%20Tahun%202007%20No%202_ocr.pdf
+sha256: 4c7e8ad3cf6675463e203665d7a7645773323a7c9b56429db4944b373b915eed
+bpk_sha256: 1cfd69f3bb7ebc264f69fa78c25bd84c25fe3212b8e5ab737377e505573362b5
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 25
+quality:
+  words: 4601
+  known: 0.942
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
