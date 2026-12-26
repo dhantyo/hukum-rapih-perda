@@ -1,0 +1,20 @@
+id: perda-prov-bali_7_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-prov-bali_7_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/10966/perda-7-2013.pdf
+sha256: ddacc63d7845adc96cb3be28216109cfa618abb797d6bb5a5f8bdda55e8e1692
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+quality:
+  words: 1942
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

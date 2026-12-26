@@ -1,0 +1,20 @@
+id: perda-kab-blora_14_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-blora_14_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/199205/PERDA-14-2019-PMKS.pdf
+sha256: e0844d0aec8be20785b93e23aad0da1f0db72136b5afce057f54e25469c3ade0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 30
+quality:
+  words: 4705
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

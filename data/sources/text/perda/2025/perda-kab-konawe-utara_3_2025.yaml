@@ -1,0 +1,32 @@
+id: perda-kab-konawe-utara_3_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-konawe-utara_3_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/390298/PERDA%20NO%203%20THN%202025.pdf
+sha256: 9923c5f21b5ea281efac16ea6755d19abacdb6c0c33aa609e0d6073b008d2fa9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 449
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 9, 10, 11, 29, 48, 58, 134, 137, 141, 143, 172, 173, 175, 180, 191, 204, 213, 247, 248, 254,
+    257, 258, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336, 337, 338, 339, 340,
+    341, 444, 449]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 97554
+  known: 0.978
+  low_pages: [10, 95, 96, 97, 130, 147, 148, 150, 151, 152, 449]
+  doubtful_pages: [10, 323, 449]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 10: under 70% of its words known', 'page 95: under 70% of its words known', 'page 96:
+    under 70% of its words known', 'page 97: under 70% of its words known', 'page 130: under 70% of its
+    words known', 'page 147: under 70% of its words known', 'page 148: under 70% of its words known',
+  'page 150: under 70% of its words known', 'page 151: under 70% of its words known', 'page 152: under
+    70% of its words known', 'page 449: under 70% of its words known']

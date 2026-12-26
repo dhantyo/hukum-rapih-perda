@@ -1,0 +1,26 @@
+id: perda-kab-banyumas_15_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-banyumas_15_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/349933/Peraturan-Nomor-15-Tahun-2009-tentang-pajak-hotel-OCR.pdf
+sha256: ec54211431abbe2c27efb6e1b4e2c33b3f83a7c75480a055318312cfcd765122
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 23
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4317
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

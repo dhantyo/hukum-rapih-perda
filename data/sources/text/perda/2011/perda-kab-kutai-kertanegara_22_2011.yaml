@@ -1,0 +1,26 @@
+id: perda-kab-kutai-kertanegara_22_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-kutai-kertanegara_22_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/361674/Perda%20Kukar%2022-2011%20ttg%20APBD%202012.pdf
+sha256: 83e2bfe2cb6c17b0df938a7be863b27cb64332082a8e6cf3c65e5ecb5365e5fe
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1865
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

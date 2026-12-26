@@ -1,0 +1,20 @@
+id: perda-kab-poso_6_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-poso_6_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/63490/Perda%20No%206%20Tahun%202012%20ttg%20LPJ%20APBD%20TA%202011.pdf
+sha256: 44bf68ca3715742c148919ffb0459ff79885755952e15845b384fd57bdad6341
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+quality:
+  words: 1302
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

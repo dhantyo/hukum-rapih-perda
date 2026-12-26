@@ -1,0 +1,23 @@
+id: perda-kab-ciamis_4_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-ciamis_4_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/139330/peraturan-bupati-ciamis-nomor-4-tahun-2020-tentang-pedoman-teknis-kegiatan-yang-di-biayai-dari-dana-desa-tahun-2020.pdf
+sha256: 3b85ffd2413da3858557487db05cd9c6347a179df842eabdf4b163872f1aa79d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 91
+quality:
+  words: 15612
+  known: 0.955
+  low_pages: [84, 85, 86, 87, 88, 89, 90, 91]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 84: under 70% of its words known', 'page 85: under 70% of its words known', 'page 86:
+    under 70% of its words known', 'page 87: under 70% of its words known', 'page 88: under 70% of its
+    words known', 'page 89: under 70% of its words known', 'page 90: under 70% of its words known', 'page
+    91: under 70% of its words known']

@@ -1,0 +1,26 @@
+id: perda-prov-sumatera-utara_4_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-prov-sumatera-utara_4_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/10658/Perda%20Nomor%204%20Tahun%202014%20Tentang%20Penanaman%20Penyertaan%20Modal%20Provinsi%20Sumatera%20Utara%20ke%20dalam%20Modal%20Saham%20Perseroan%20Terbatas%20(PT)%20Perkebunan.pdf
+sha256: 4e8b373137f9ebad80d8815055ffb2ce5e8dae857bfd3d3c116d75a843a304c3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1203
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
