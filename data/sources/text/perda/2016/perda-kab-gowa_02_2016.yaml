@@ -1,0 +1,26 @@
+id: perda-kab-gowa_02_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-gowa_02_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/229802/PERDA-NOMOR-2-TAHUN-2016-TTG-PENYERTAAN-MODAL-DAERAH-KEPADA-PERUSAHAAN-DAERAH-AIR-MINUM-TIRTA-JENEBERANG.pdf
+sha256: c0d29d6615988b7269ee41196619e27176a05c012bb7631b2754a6a37e1a610c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1109
+  known: 0.965
+  low_pages: []
+  doubtful_pages: [13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-lamongan_9_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-lamongan_9_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/261788/9%20PERTANGGUNGJAWABAN%20PELAKSANAAN%20APBD%20TA%202020.pdf
+sha256: 9875ef0278d05cd5664d9488a8702ba5e589d70b1476fab08b3e5d3742513e29
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2389
+  known: 0.936
+  low_pages: []
+  doubtful_pages: [6, 8, 9, 18, 19]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
