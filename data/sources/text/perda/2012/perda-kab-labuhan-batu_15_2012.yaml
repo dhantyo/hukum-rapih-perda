@@ -1,0 +1,32 @@
+id: perda-kab-labuhan-batu_15_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-labuhan-batu_15_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/245535/Perbup_Labuhanbatu_Nomor%2015%20Tahun%202012.pdf
+sha256: 4abab0185c1dfb906d065794d6fb3dc57afd6f73f69cae49b0178a8c43b5164e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 54
+ocr:
+  engine: indra
+  version: 1
+  pages: [13, 30, 31, 32, 35, 36, 37, 38, 40, 41, 42, 43, 47, 48, 49, 50, 51, 52, 53, 54]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6148
+  known: 0.832
+  low_pages: [1, 24, 25, 26, 27, 29, 33, 34, 39, 45, 46, 51, 52, 53, 54]
+  doubtful_pages: [30, 31, 32, 35, 36, 37, 38, 40, 41, 42, 43, 47, 49, 50, 51, 52, 53, 54]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [83% of the words are known, 'page 1: under 70% of its words known', 'page 24: under 70% of
+    its words known', 'page 25: under 70% of its words known', 'page 26: under 70% of its words known',
+  'page 27: under 70% of its words known', 'page 29: under 70% of its words known', 'page 33: under 70%
+    of its words known', 'page 34: under 70% of its words known', 'page 39: under 70% of its words known',
+  'page 45: under 70% of its words known', 'page 46: under 70% of its words known', 'page 51: under 70%
+    of its words known', 'page 52: under 70% of its words known', 'page 53: under 70% of its words known',
+  'page 54: under 70% of its words known']

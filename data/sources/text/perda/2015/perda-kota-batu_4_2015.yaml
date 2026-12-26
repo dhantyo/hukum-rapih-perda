@@ -1,0 +1,20 @@
+id: perda-kota-batu_4_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-batu_4_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/9910/Perda%20Nomor%204%20Tahun%202015.pdf
+sha256: e795ef61af5af60dbe75c686c27a91c49bd05c6fd921ee9b50144ea0eb84354a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+quality:
+  words: 3433
+  known: 0.999
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

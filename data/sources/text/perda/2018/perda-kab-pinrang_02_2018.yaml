@@ -1,0 +1,26 @@
+id: perda-kab-pinrang_02_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-pinrang_02_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/238246/Peraturan%20Daerah%20Kab%20Pinrang%20No%202-2018.pdf
+sha256: d9b5f9c652267dfe172b93cb46a6c1e67ab82e382239d9f576b3d22f5e901834
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1848
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

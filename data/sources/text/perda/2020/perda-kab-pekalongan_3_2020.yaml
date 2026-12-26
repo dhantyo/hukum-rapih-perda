@@ -1,0 +1,30 @@
+id: perda-kab-pekalongan_3_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-pekalongan_3_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/152388/PD2020-3.pdf
+sha256: 835b882db754b50792547e00d49b9aa140c036ecbd7a0f268145c13111dc541c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 170
+ocr:
+  engine: indra
+  version: 1
+  pages: [123, 124, 125, 126, 127, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149,
+    150]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 32255
+  known: 0.945
+  low_pages: [128, 129, 130, 131, 132, 133, 134, 135]
+  doubtful_pages: [127, 142, 143, 144, 145, 147]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 128: under 70% of its words known', 'page 129: under 70% of its words known', 'page 130:
+    under 70% of its words known', 'page 131: under 70% of its words known', 'page 132: under 70% of its
+    words known', 'page 133: under 70% of its words known', 'page 134: under 70% of its words known',
+  'page 135: under 70% of its words known']
