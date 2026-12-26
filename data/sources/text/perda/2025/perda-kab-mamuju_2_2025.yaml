@@ -1,0 +1,31 @@
+id: perda-kab-mamuju_2_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-mamuju_2_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/391895/Perda%20Mamuju%20Nomor%202%20Tahun%202025.pdf
+sha256: 482515abca3cfc03e911dd36dec20b1a15edd5249828a121a4612996c51e6fb0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 125
+ocr:
+  engine: indra
+  version: 1
+  pages: [56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76, 77, 78,
+    79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101, 102,
+    103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121, 122,
+    123, 124, 125]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 13125
+  known: 0.987
+  low_pages: []
+  doubtful_pages: [87, 95, 115]
+  blank_pages: [68, 70, 98, 108, 116, 119, 123, 124]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 68: a picture and no text', 'page 70: a picture and no text', 'page 98: a picture and
+    no text', 'page 108: a picture and no text', 'page 116: a picture and no text', 'page 119: a picture
+    and no text', 'page 123: a picture and no text', 'page 124: a picture and no text']

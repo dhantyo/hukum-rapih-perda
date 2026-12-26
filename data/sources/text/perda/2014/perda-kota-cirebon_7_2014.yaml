@@ -1,0 +1,20 @@
+id: perda-kota-cirebon_7_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-cirebon_7_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/200229/PDF%20PERDA%20NO%207%20TH%202014%20TTG%20PERUBAHAN%20KEDUA%20PERDA%20TENTANG%20SETDA%20DAN%20SETWAN%202014.pdf
+sha256: 300f1370f7132291965a201a009f804639ae474b890f09578b6ffe36ab6eb267
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+quality:
+  words: 3214
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

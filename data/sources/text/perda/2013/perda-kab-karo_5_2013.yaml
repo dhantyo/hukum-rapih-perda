@@ -1,0 +1,22 @@
+id: perda-kab-karo_5_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-karo_5_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/28721/Perda%205_2013_Pajak%20Reklame.pdf
+sha256: 1846fdf0ca976afbb09f7326b4c7a4c674a8be7d07561af073976357b748fc5f
+bpk_sha256: 67f388b204bb73b58ec245597bb94f04609978bf0dcc0f1e9948eeb23d9f3860
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 4055
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

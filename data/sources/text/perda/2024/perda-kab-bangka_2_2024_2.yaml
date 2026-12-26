@@ -1,0 +1,28 @@
+id: perda-kab-bangka_2_2024_2
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-bangka_2_2024_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/370402/Salinan%20Perda%20Bangka%20No.%202%20Tahun%202024%20Lampiran.pdf
+sha256: 167c2c85f5fe34f056d931cb760580acbdfda9c637b33da05c188b620be72309
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 53
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 15, 16, 17, 18, 19, 20, 49, 51, 53]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 7424
+  known: 0.836
+  low_pages: [4, 7, 8, 13, 14, 19]
+  doubtful_pages: [1, 2, 3, 4, 15, 16, 17, 18, 19, 20, 49, 51]
+  blank_pages: []
+  maps: [53]
+  languages: {}
+verdict: poor
+problems: [84% of the words are known, 'page 4: under 70% of its words known', 'page 7: under 70% of its
+    words known', 'page 8: under 70% of its words known', 'page 13: under 70% of its words known', 'page
+    14: under 70% of its words known', 'page 19: under 70% of its words known']

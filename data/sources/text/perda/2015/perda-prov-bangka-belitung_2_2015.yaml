@@ -1,0 +1,26 @@
+id: perda-prov-bangka-belitung_2_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-prov-bangka-belitung_2_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/10714/PERDA%20No.%202%20Tahun%202015_Kawasan%20Tanpa%20Rokok.pdf
+sha256: 87ca7a6c7a90e4f29b0671c2422c75a39261ab52b8e0cbb38525d072306ad3e1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2617
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

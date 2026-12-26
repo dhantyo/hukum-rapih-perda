@@ -1,0 +1,26 @@
+id: perda-kab-sekadau_3_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-sekadau_3_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/421802/Kabupaten%20Sekadau_NO%203%20TH%202026.pdf
+sha256: ce4eb0e983c81a91e50edc76510b57f551f5d08e373f5ac8d1f3289907dd2504
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 340
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 70646
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
