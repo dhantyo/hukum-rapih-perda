@@ -1,0 +1,30 @@
+id: perda-kab-tapanuli-selatan_4_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-tapanuli-selatan_4_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/9169/PERDA%20NO%204%20TAHUN%202016%20Tentang%20Rencana%20Pembangunan%20Jangka%20Menengah%20Daerah%20Kab.Tapsel%20TA%202016-2021.pdf
+sha256: b12e5bf718e68d19663d7c38f348bb92e3f39ea0976a2d934326387e7021622e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 29
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2624
+  known: 0.827
+  low_pages: [4, 6, 8, 10, 14, 16, 27]
+  doubtful_pages: [4, 6, 8, 10, 14, 16, 20, 22, 24, 27]
+  blank_pages: [19]
+  maps: []
+  languages: {}
+verdict: poor
+problems: [83% of the words are known, 'page 4: under 70% of its words known', 'page 6: under 70% of its
+    words known', 'page 8: under 70% of its words known', 'page 10: under 70% of its words known', 'page
+    14: under 70% of its words known', 'page 16: under 70% of its words known', 'page 27: under 70% of
+    its words known', 'page 19: a picture and no text']

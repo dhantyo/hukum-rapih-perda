@@ -1,0 +1,26 @@
+id: perda-kab-buol_2_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-buol_2_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/63280/Perda%20Buol%20Nomor%202%20Tahun%202012%20Penyertaan%20Modal%20pada%20BPD.pdf
+sha256: f57861872e9c7ab80ff5eb01212f6446c45b4d4affe5501155b43e5f5a376697
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1383
+  known: 0.982
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
