@@ -1,0 +1,20 @@
+id: perda-kab-sragen_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-sragen_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/193861/PERDA%20NO%201%20TH%202021.pdf
+sha256: 16d583c54d3a7f750bc65da0e4a257f369d358580aa7c7aa08c0db134b7fe096
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+quality:
+  words: 2134
+  known: 0.97
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [13]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 13: a picture and no text']
