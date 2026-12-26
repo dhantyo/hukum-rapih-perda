@@ -1,0 +1,20 @@
+id: perda-kab-bekasi_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-bekasi_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/132390/PERDA%202%20Tahun%202016.pdf
+sha256: 85eac30b878f0135e576cdbb3472fc74070bed8b674cdee41971bd263ffcba98
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 1447
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
