@@ -1,0 +1,26 @@
+id: perda-kab-kudus_3_1999
+jenis: perda
+tahun: '1999'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1999/perda-kab-kudus_3_1999.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/294853/Perda_nomor_3_Th_1999.pdf
+sha256: 886b9064fd431887f98c5458f27920c6314c159099eb669f8a89306b2cdef2b1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2382
+  known: 0.959
+  low_pages: []
+  doubtful_pages: [9, 11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
