@@ -1,0 +1,26 @@
+id: perda-kab-kerinci_13_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-kerinci_13_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/29216/Perda-Kab.-Kerinci-No.13-Th-2008-ttg-Perubahan-Kedua-Retribusi-Pasar.pdf
+sha256: 1b370f6c6436159d7b7a8a75324bfccd142dd8a6cbfb9303ff3771101720ccea
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1525
+  known: 0.956
+  low_pages: []
+  doubtful_pages: [8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

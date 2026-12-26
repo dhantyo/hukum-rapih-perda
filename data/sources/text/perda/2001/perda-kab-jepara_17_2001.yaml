@@ -1,0 +1,26 @@
+id: perda-kab-jepara_17_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-jepara_17_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/325932/Perda%20Jepara%20Tahun%202001%20No%2017.pdf
+sha256: 6cb55f5698b16254f9e6da25d133c707de301a944868bcdd694271c752011a7f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1517
+  known: 0.915
+  low_pages: []
+  doubtful_pages: [6, 7, 8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

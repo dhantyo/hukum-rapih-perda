@@ -1,0 +1,26 @@
+id: perda-kab-banjar_13_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-banjar_13_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/11001/perda%20no.13%20th.2013%20ttg%20perub%20pajak%20daerah%20GABUNGAN.pdf
+sha256: d41717ffa88e8b91cd73cfa14699a119dc26b39155fed0e5c3e1b104ab51bda0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1295
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

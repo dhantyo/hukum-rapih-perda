@@ -1,0 +1,27 @@
+id: perda-kab-bantul_1_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-bantul_1_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/727/Perda%20Bantul%20No.%201%20Tahun%202015%20ttg%20Penetapan%20Desa.pdf
+sha256: b8b25d812916ed2a1350ee2cc1321879e778046a08ed2ccc482460a4bce1a41e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 26
+quality:
+  words: 2416
+  known: 0.663
+  low_pages: [9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 20, 21, 22, 23, 24, 25, 26]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [66% of the words are known, 'page 9: under 70% of its words known', 'page 10: under 70% of
+    its words known', 'page 11: under 70% of its words known', 'page 12: under 70% of its words known',
+  'page 13: under 70% of its words known', 'page 14: under 70% of its words known', 'page 15: under 70%
+    of its words known', 'page 16: under 70% of its words known', 'page 17: under 70% of its words known',
+  'page 18: under 70% of its words known', 'page 20: under 70% of its words known', 'page 21: under 70%
+    of its words known', 'page 22: under 70% of its words known', 'page 23: under 70% of its words known',
+  'page 24: under 70% of its words known', 'page 25: under 70% of its words known', 'page 26: under 70%
+    of its words known']

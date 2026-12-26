@@ -1,0 +1,26 @@
+id: perda-kab-barito-utara_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-barito-utara_5_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/128926/Perda%20Barut%20No%205%20Tahun%202020%20ttg%20Retribusi%20Perpanjangan%20Izin%20TKA.pdf
+sha256: 04d019b795fbeaf1c16b794b7fbc6b6a44ff45f51b963e144b8f7caaddb635f9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3413
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

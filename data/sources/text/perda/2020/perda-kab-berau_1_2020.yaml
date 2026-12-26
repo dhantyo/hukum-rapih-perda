@@ -1,0 +1,26 @@
+id: perda-kab-berau_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-berau_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/238691/PERDA%20BERAU%201-2020%20PENAMBAHAN%20MODAL%20PEMERINTAH%20DAERAH%20PADA%20PERUSAHAAN%20AIR%20MINUM%20DAERAH%20TIRTA%20SEGAH%20KABUPATEN%20BERAU.pdf
+sha256: cdcc5021de2627aa82ccf9fa07de4fb3f8ceea22a16e19b2ec948a6b8af0f475
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1076
+  known: 0.981
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

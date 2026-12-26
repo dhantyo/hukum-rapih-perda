@@ -1,0 +1,22 @@
+id: perda-kab-batang_4_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-batang_4_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/354920/ph001347-peraturan-daerah-no-4-tahun-2024.pdf
+sha256: 2d13d934fcaf33507ff69a35f503aa03f90d11df5b3c6d4bac1d17b9b4d7396f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 1399
+  known: 0.853
+  low_pages: [6, 7, 8, 9, 10]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [85% of the words are known, 'page 6: under 70% of its words known', 'page 7: under 70% of its
+    words known', 'page 8: under 70% of its words known', 'page 9: under 70% of its words known', 'page
+    10: under 70% of its words known']

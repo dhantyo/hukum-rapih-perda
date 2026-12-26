@@ -1,0 +1,26 @@
+id: perda-prov-lampung_7_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-prov-lampung_7_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/210814/PENYELENGGARAAN%20KESEJAHTERAAN%20SOSIAL%20BAGI%20PENYANDANG%20DISABILITAS.pdf
+sha256: b6efbd7a54dd8e8f060fba9665d90f534bb1154e769e7e6619db56f044cda60c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3543
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
