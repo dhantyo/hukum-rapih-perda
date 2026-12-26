@@ -1,0 +1,26 @@
+id: perda-kab-gorontalo_2_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-gorontalo_2_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/246113/PERDA%20Gorontalo%20No%202%20th%202018%20ttg%20Perusahaan%20Daerah%20Pembangunan%20Ekonomi%20Daerah_Pencabutan%20PERDA.pdf
+sha256: fb1fbc5e78a386dfaa01c29c93a1378a78940716bc8c6433983c28487509e48b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 645
+  known: 0.963
+  low_pages: []
+  doubtful_pages: [4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

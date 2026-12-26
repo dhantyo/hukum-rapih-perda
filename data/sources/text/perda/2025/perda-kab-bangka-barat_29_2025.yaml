@@ -1,0 +1,26 @@
+id: perda-kab-bangka-barat_29_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-bangka-barat_29_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/393653/PERBUP%20NOMOR%2029%20TAHUN%202025%20tentang%20RENCANA%20KERJA%20PEMERINTAH%20DAERAH%20KABUPATEN%20BANGKA%20BARAT%20TAHUN%202026.pdf
+sha256: 2f094dcb7d53f40abfbdf69c13a6bd535a37559199d053014b3d41474b937f5c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1214
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-karimun_6_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-karimun_6_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/95909/PERATURAN%20DAERAH%20KABUPATEN%20KARIMUN%20NOMOR%206%20TAHUN%202018%20TENTANG%20PERUBAHAN%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20KABUPATEN%20KARIMUN%20TAHUN%20ANGGARAN%202018%20.pdf
+sha256: 261ca40ddfc2820fe92b663e17e23ccc2c7139afaefa728449b1185eac325e19
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1802
+  known: 0.982
+  low_pages: []
+  doubtful_pages: [13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
