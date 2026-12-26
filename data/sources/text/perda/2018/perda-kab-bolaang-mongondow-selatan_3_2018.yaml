@@ -1,0 +1,26 @@
+id: perda-kab-bolaang-mongondow-selatan_3_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-bolaang-mongondow-selatan_3_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/284829/Perda%20No.%203%20Tahun%202018.pdf
+sha256: ac76fe1b29677f0f39f8a5e5e5c38ce971a25d4e6221f5568feea70b79e6aace
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 627
+  known: 0.982
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

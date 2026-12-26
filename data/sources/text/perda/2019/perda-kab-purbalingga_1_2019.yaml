@@ -1,0 +1,20 @@
+id: perda-kab-purbalingga_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-purbalingga_1_2019.doc
+bpk_url: https://peraturan.bpk.go.id/Download/106925/Perda%20Nomor%201%20Tahun%202019.doc
+sha256: 4c2919445872b1a86ea37aa82af5fac02a0cd82a7943218a8836c3b95d652476
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 2047
+  known: 0.96
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [12]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 12: a picture and no text']

@@ -1,0 +1,27 @@
+id: perda-kota-sawahlunto_8_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-sawahlunto_8_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/408012/peraturan_145410_24%20February%202026%2011_40_58_4bab0f22266548dc3e97d9b4f6c5e4ad_35195.PDF
+sha256: cbbc6935437eb777844e8ecc237131d31332270bb97c41785873f0d8084d3995
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 32
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5243
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

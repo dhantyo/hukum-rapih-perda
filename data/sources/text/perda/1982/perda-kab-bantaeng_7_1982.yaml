@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_7_1982
+jenis: perda
+tahun: '1982'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1982/perda-kab-bantaeng_7_1982.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401384/PERDA%20NOMOR%2007%20TAHUN%201982%20TENTANG%20PEMBENTUKAN%20ORGANISASI%20DINAS%20KESEHATAN.pdf
+sha256: 2279570ac850ddff3f72850b9c7da33280fad8bab2a34c9235a9cf34bec67aea
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1572
+  known: 0.812
+  low_pages: [8]
+  doubtful_pages: [1, 2, 3, 4, 5, 6, 7, 8, 10, 11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [81% of the words are known, 'page 8: under 70% of its words known']

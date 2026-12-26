@@ -1,0 +1,20 @@
+id: perda-kota-ambon_9_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-ambon_9_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/23157/Perda%20BPHTB.pdf
+sha256: 651703ef4aac7ae437cba881772367fe17110919df64a44e353b38fa6bb48060
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 33
+quality:
+  words: 5570
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

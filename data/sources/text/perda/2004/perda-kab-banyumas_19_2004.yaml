@@ -1,0 +1,23 @@
+id: perda-kab-banyumas_19_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kab-banyumas_19_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/230979/KAB_BANYUMAS_19_2004.pdf
+sha256: 3ad02eed5dd798c315f071bc659fdeb3f2c5a12fe32e2b37039e3d8e7f0fc01d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+quality:
+  words: 1401
+  known: 0.448
+  low_pages: [1, 2, 3, 4, 5, 6, 7]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [45% of the words are known, 'page 1: under 70% of its words known', 'page 2: under 70% of its
+    words known', 'page 3: under 70% of its words known', 'page 4: under 70% of its words known', 'page
+    5: under 70% of its words known', 'page 6: under 70% of its words known', 'page 7: under 70% of its
+    words known']

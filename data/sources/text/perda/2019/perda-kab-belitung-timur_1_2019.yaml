@@ -1,0 +1,26 @@
+id: perda-kab-belitung-timur_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-belitung-timur_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/113194/Perda%20Beltim%201%202019%20Perubahan%20Ketiga%20Retribusi%20Jasa%20Umum.pdf
+sha256: c504aaaedc17424464ff7355a2922a16895ffbbd998436ace6079fab3f02b990
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [9, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4180
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
