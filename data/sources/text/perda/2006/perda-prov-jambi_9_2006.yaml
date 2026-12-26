@@ -1,0 +1,27 @@
+id: perda-prov-jambi_9_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-prov-jambi_9_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/247754/213.%20Perda%20prov%20jamb_9_2006.pdf
+sha256: 1a22c0f9fd6fc6f809344ca8cd673dc7bdac7212480368121096799544be95d5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2656
+  known: 0.88
+  low_pages: [1, 19]
+  doubtful_pages: [1, 2, 3, 11, 17, 18, 19]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known, 'page 1: under 70% of its words known', 'page 19: under 70% of
+    its words known']

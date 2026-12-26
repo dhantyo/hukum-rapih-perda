@@ -1,0 +1,20 @@
+id: perda-kota-kediri_3_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-kediri_3_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/24992/Perda%20Nomor%2003%20Tahun%202011nttg%20Perizinan%20Usaha%20Jasa%20Konstruksi.pdf
+sha256: cbee5ec8be2f846b51acff3f2d45e40ede313fe6854ba65eb1aa2e907e0d3a89
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+quality:
+  words: 3761
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

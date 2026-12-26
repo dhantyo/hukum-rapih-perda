@@ -1,0 +1,26 @@
+id: perda-kab-tulungagung_21_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-tulungagung_21_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/230540/PERDA%20NOMOR%2021%20TAHUN%202016%20TENTANG%20PENYERTAAN%20MODAL%20PADA%20PDAM%20TIRTA%20CAHYA%20AGUNG%20UNTUK%20PENYESUAIAN%20HUTANG%20PERUSAHAAN%20DAERAH%20AIR%20MINUM%20KEPADA%20PEMERINTAH%20PUSAT%20SECARA%20NON%20KAS.pdf
+sha256: e7fd89fdbd698a7b8b5b05a0fd7377943dd2ed9a2431b0f3c4d5507d0598fe62
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1398
+  known: 0.977
+  low_pages: []
+  doubtful_pages: [7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
