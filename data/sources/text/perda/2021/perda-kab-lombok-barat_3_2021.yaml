@@ -1,0 +1,26 @@
+id: perda-kab-lombok-barat_3_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-lombok-barat_3_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/181814/PERDA%20No.%203%20Tahun%202020%20ttg%20Perubahan%20Anggaran%20Pendapatan%20dan%20Belanja%20Daerah%20TA%202020.pdf
+sha256: 099e33ffa9fe03b9a7fee961b310d6f99eb0ead27ae5e1d758005d6df053240c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1990
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kota-metro_9_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-metro_9_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382487/Perda%20No.%2009%20Tahun%202010%20ttg%20Penyertaan%20Modal%20Pemerintah%20Kota%20Metro%20pada%20Pihak%20%20%20%20Ke%20tiga.pdf
+sha256: 438ceb0c46dcf119e2e428a3e8513a2ae08860c36da971bab4aac046e9368c7d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1682
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

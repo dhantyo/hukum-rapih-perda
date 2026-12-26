@@ -1,0 +1,26 @@
+id: perda-kota-banjarmasin_7_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-banjarmasin_7_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/13646/PERDA%20NO%2007%202015%20-%20Transportasi%20Keberangkatan%20Jemaah%20Haji.pdf
+sha256: 05e97ad0a33f2eaeed4c4941c91cd1229c90b9df515c859b62bd5313aa24daaa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 850
+  known: 0.975
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

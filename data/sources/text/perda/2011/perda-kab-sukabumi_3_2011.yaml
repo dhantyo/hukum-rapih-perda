@@ -1,0 +1,20 @@
+id: perda-kab-sukabumi_3_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-sukabumi_3_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/163893/Perda%20No.%203%20ttg%20PD.%20AT.pdf
+sha256: ef33cfb0e534667631576a1f99db87cfc46383e335b53ff5577426f53fa523e8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 1974
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [10]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 10: a picture and no text']
