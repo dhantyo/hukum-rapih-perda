@@ -1,0 +1,20 @@
+id: perda-kab-kebumen_14_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-kebumen_14_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/154362/Perda%2014%20tahun%202020.pdf
+sha256: 1bef694ff92a65d0bdda1485f2b8e73e49932bd80ea8528eccbf80d0615ea14f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 749
+quality:
+  words: 112851
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [535]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 535: a picture and no text']
