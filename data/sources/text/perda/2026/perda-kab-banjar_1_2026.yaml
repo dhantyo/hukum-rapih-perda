@@ -1,0 +1,22 @@
+id: perda-kab-banjar_1_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-banjar_1_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/413064/peraturan%20daerah%20kabupaten%20banjar%20nomor%201%20tahun%20tentang%20perubahan%20pdrd.pdf
+sha256: 2af57b8d0edbb5ca414db0331bf5662a0c16b8a666686d32e51301fb28cbf331
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 161
+quality:
+  words: 22693
+  known: 0.954
+  low_pages: [59, 77, 97, 98, 99, 105]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 59: under 70% of its words known', 'page 77: under 70% of its words known', 'page 97:
+    under 70% of its words known', 'page 98: under 70% of its words known', 'page 99: under 70% of its
+    words known', 'page 105: under 70% of its words known']

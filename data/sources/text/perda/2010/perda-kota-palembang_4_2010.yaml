@@ -1,0 +1,26 @@
+id: perda-kota-palembang_4_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-palembang_4_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/259293/PERDA-4-2010.pdf
+sha256: 60065cc2c160e6c722a882ca6bffd96d61c526fdf43fd95326ac0b5bd9510ce2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 594
+  known: 0.958
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
