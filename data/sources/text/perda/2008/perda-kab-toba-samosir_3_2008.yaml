@@ -1,0 +1,32 @@
+id: perda-kab-toba-samosir_3_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-toba-samosir_3_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/248747/PERDA%20KAB.TOBA%20SAMOSIR%20NO.3%20TAHUN%202008.pdf
+sha256: 2e1393328893c371656af66fded7c839da6d37cb1c337b64284e687237463047
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 39
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5548
+  known: 0.822
+  low_pages: [13, 16, 17, 18, 20, 21, 22, 27, 31, 37, 38]
+  doubtful_pages: [4, 5, 6, 8, 9, 11, 12, 13, 14, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28,
+    29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [82% of the words are known, 'page 13: under 70% of its words known', 'page 16: under 70% of
+    its words known', 'page 17: under 70% of its words known', 'page 18: under 70% of its words known',
+  'page 20: under 70% of its words known', 'page 21: under 70% of its words known', 'page 22: under 70%
+    of its words known', 'page 27: under 70% of its words known', 'page 31: under 70% of its words known',
+  'page 37: under 70% of its words known', 'page 38: under 70% of its words known']

@@ -1,0 +1,26 @@
+id: perda-kab-pati_1_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-pati_1_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/337327/PERDA_NO_1_TH_2024.pdf
+sha256: 0e6be64c16f7d32346465e32ff691438f8b78bafd65914d111b59d339bfdf84a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 290
+quality:
+  words: 64452
+  known: 0.913
+  low_pages: [208, 209, 222, 224, 225, 226, 227, 230, 231, 233, 235, 240, 253, 258, 261]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 208: under 70% of its words known', 'page 209: under 70% of its words known', 'page 222:
+    under 70% of its words known', 'page 224: under 70% of its words known', 'page 225: under 70% of its
+    words known', 'page 226: under 70% of its words known', 'page 227: under 70% of its words known',
+  'page 230: under 70% of its words known', 'page 231: under 70% of its words known', 'page 233: under
+    70% of its words known', 'page 235: under 70% of its words known', 'page 240: under 70% of its words
+    known', 'page 253: under 70% of its words known', 'page 258: under 70% of its words known', 'page
+    261: under 70% of its words known']

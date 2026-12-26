@@ -1,0 +1,20 @@
+id: perda-kota-ternate_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-ternate_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/307323/PERDA%20Nomor%201%20Tahun%202023%20Ttg%20Pengelolaan%20Keuangan%20Daerah(1).pdf
+sha256: a6cee8ca444cc98199ef692b52966b45486fc10cfd151cd43694b83eaafdbe46
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 99
+quality:
+  words: 22489
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

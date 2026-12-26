@@ -1,0 +1,26 @@
+id: perda-kab-kerinci_9_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-kerinci_9_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/256716/552.%20perda%20no.9%20Tahun%202017.pdf
+sha256: 9a441cf6f2ce05c204a56bfb92ca6b98dec170e8c5f3c5ff5f50092e0b298f5b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1796
+  known: 0.974
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
