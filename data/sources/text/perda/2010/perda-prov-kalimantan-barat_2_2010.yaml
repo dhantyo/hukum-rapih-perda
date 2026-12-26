@@ -1,0 +1,20 @@
+id: perda-prov-kalimantan-barat_2_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-prov-kalimantan-barat_2_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/364605/2010perda002.pdf
+sha256: cc106534e0dadeb5079dcc00c48171ff48b888977dd916d07900319f3fcc34f6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 3652
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

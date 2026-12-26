@@ -1,0 +1,13 @@
+id: perda-kab-tanggamus_6_2012_2
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-tanggamus_6_2012_2.xls
+bpk_url: https://peraturan.bpk.go.id/Download/106015/Perda%20No.%2006%20tahun%202012%20LAMPIRAN%20I.xls
+sha256: e5387862c1f851be785dc4cc6e2f34aa77bd0e2d40273a339dc658a1b35b612b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 0
+verdict: failed
+problems: ['RuntimeError: pymupdf.FileDataError: Failed to open file ''/tmp/tmpj71l2uog/perda-kab-tanggamus_6_2012_2.pdf''
+    as type pdf.']

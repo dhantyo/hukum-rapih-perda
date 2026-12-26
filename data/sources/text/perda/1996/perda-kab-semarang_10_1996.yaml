@@ -1,0 +1,26 @@
+id: perda-kab-semarang_10_1996
+jenis: perda
+tahun: '1996'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1996/perda-kab-semarang_10_1996.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/363302/Perda%20Kab.%20Semarang%201996%20No%2010_ocr.pdf
+sha256: a6a5110a28aa144ee039a944fcb0307a5844d4b8c42831c8f6afaaa55640e72e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 852
+  known: 0.971
+  low_pages: []
+  doubtful_pages: [7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

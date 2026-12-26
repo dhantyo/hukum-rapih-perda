@@ -1,0 +1,20 @@
+id: perda-kab-batu-bara_24_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-batu-bara_24_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/193129/PERBUP_NO_24_TAHUN_2021_TTG_TUPOKSI_DKUKM.pdf
+sha256: 2926ebe43a64c4a2ea5b50a590d5be0ccd81de764c08dfc0a6f55c98aa986c73
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+quality:
+  words: 3524
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

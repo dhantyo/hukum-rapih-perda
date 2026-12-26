@@ -1,0 +1,27 @@
+id: perda-kab-tegal_2_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-tegal_2_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/364823/Perda%20Kab.%20Tegal%202_2024.pdf
+sha256: a8cc33e44a2c25d56752fcc61da91d730caf8c00eeffcd0d287f7a01ab1a1fc3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 601
+ocr:
+  engine: indra
+  version: 1
+  pages: [21, 22, 23, 303, 406, 407, 408, 409, 410, 411, 412, 413, 414, 415, 558, 559, 560, 561, 562,
+    563, 564, 565, 566, 567, 568, 569, 570, 571, 572, 573, 576, 601]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 98470
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

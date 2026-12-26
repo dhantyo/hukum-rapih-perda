@@ -1,0 +1,26 @@
+id: perda-kab-bireuen_4_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-bireuen_4_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/281260/Qanun%20%20Bireuen%20No%204%20Tahun%202020.pdf
+sha256: d3485805dd07f623457d9307be58894d31302c90b29210526c15a0b9fa7a287c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2443
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-pekalongan_4_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-pekalongan_4_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/249340/2011perda3375004.pdf
+sha256: 1e43b3d45bc36b8fc8167c421777fc757759664043611ff48095b0dd554b51f9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+quality:
+  words: 5363
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

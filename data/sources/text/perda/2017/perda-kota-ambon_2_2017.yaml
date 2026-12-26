@@ -1,0 +1,26 @@
+id: perda-kota-ambon_2_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-ambon_2_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/111282/PERDA%20NOMOR%202%20TAHUN%202017.pdf
+sha256: 76eaa8b36c53e5ed8727d85f76f078e091bb111f4f4507c1a9687dfc12e52df4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2501
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

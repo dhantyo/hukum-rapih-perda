@@ -1,0 +1,26 @@
+id: perda-kab-kotawaringin-barat_14_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-kotawaringin-barat_14_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/201620/Perda%20Kobar%20No.%2014%20Thn%202021%20ttg%20Penegakan%20Protokol%20Kesehatan%20dan%20Penanganan%20Covid-19.pdf
+sha256: 055c1e67296618323e84da6b8b3a2d3743daefe04dea2a70694834d64e0e0d9b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 26
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5573
+  known: 0.971
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

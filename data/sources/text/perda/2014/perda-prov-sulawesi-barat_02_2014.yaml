@@ -1,0 +1,20 @@
+id: perda-prov-sulawesi-barat_02_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-prov-sulawesi-barat_02_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/66803/PERDA%20NO.%202%20THN%202014.pdf
+sha256: b71bcee27489d510181d252ce27390c2e1fe86f9e931a5f9e46994561ea0e043
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+quality:
+  words: 36
+  known: 1.0
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-singkawang_1_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-singkawang_1_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/356992/2022pd6114001.pdf
+sha256: 8029bea64aa5744512eba04d7fdae53714c33aaa65d96a7c65c8171398c6ac6b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 206
+quality:
+  words: 34225
+  known: 0.973
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

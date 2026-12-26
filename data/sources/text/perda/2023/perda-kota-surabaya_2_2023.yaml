@@ -1,0 +1,20 @@
+id: perda-kota-surabaya_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-surabaya_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/311854/2023perda3578002.pdf
+sha256: 17c47f0e4059327de652ecdcb74941881a0aeabc2389d8e4b4d646d1f2ff85e0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 27
+quality:
+  words: 4450
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

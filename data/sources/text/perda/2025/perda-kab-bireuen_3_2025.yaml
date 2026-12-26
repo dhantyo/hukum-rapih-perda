@@ -1,0 +1,27 @@
+id: perda-kab-bireuen_3_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-bireuen_3_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/404742/Qanun%20Kabupaten%20Bireuen%20Nomor%203%20Tahun%202025.pdf
+sha256: 05f16d5f3832d6e70512ea01ee50d428656309be02ca08522303272adc365fbf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 45
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 9122
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

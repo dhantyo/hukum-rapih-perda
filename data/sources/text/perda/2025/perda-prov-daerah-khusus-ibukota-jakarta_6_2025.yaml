@@ -1,0 +1,26 @@
+id: perda-prov-daerah-khusus-ibukota-jakarta_6_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-prov-daerah-khusus-ibukota-jakarta_6_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/410553/PERDA%20No.%206%20Tahun%202025.pdf
+sha256: 32b1be0387b4e8f50b9bfcd979cd79dce27d270f360e9025124f52a4b66a5727
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2171
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
