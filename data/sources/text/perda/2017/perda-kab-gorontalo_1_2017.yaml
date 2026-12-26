@@ -1,0 +1,27 @@
+id: perda-kab-gorontalo_1_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-gorontalo_1_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/248094/Perda%20Kabgor%20No%201%20th%202017%20ttg%20Pemilihan%20Kepala%20Desa_Perubahan.pdf
+sha256: 469e138bfb9143e156613f86af3e488e7a4a900a5fbd2fb2a59af3e70cfbc731
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 27
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3256
+  known: 0.991
+  low_pages: []
+  doubtful_pages: [17, 27]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
