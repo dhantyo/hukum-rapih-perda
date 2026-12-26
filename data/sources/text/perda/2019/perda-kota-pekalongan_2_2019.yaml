@@ -1,0 +1,20 @@
+id: perda-kota-pekalongan_2_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-pekalongan_2_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/98996/LD%20Perda%202_2019%20ttg%20BPRS%20Bank%20Pekalongan.pdf
+sha256: 45b823efbbac2afd564c52c6ff22c2218da2e20b6840b4858fb164fb51792a9c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+quality:
+  words: 3294
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [15, 20]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 15: a picture and no text', 'page 20: a picture and no text']
