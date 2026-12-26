@@ -1,0 +1,26 @@
+id: perda-kab-pasaman_3_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-pasaman_3_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/312560/Perda%20no%203%20tahun%202021.pdf
+sha256: 25b26e84203e09e293eb2ccb84eb653aa089c462a1c5154c523d7f3199a74a0c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1434
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

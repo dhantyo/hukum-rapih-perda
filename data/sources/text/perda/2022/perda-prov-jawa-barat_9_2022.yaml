@@ -1,0 +1,36 @@
+id: perda-prov-jawa-barat_9_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-prov-jawa-barat_9_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/312386/2022pd00320009.pdf
+sha256: 57021091b8b8c0a8f5d75d611247a4850482b7702dffd9665b6a8c72062f8ec1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 528
+ocr:
+  engine: indra
+  version: 1
+  pages: [298, 299, 300, 301, 302, 303, 304, 305, 306, 307, 308, 309, 310, 311, 312, 313, 314, 315, 316,
+    317, 318, 319, 320, 321, 322, 323, 324, 325, 326, 327, 328, 329, 330, 331, 332, 333, 334, 335, 336,
+    337, 338, 339, 340, 341, 342, 343, 344, 345, 508, 509, 510, 511, 512, 513, 514, 515, 516, 517, 518,
+    519, 520, 521, 522, 523, 524, 525, 526, 527]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 124469
+  known: 0.934
+  low_pages: [19, 25, 31, 35, 36, 250, 253, 258, 387, 430, 432, 434, 435, 437, 438, 439, 440, 441, 442]
+  doubtful_pages: [514]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 19: under 70% of its words known', 'page 25: under 70% of its words known', 'page 31:
+    under 70% of its words known', 'page 35: under 70% of its words known', 'page 36: under 70% of its
+    words known', 'page 250: under 70% of its words known', 'page 253: under 70% of its words known',
+  'page 258: under 70% of its words known', 'page 387: under 70% of its words known', 'page 430: under
+    70% of its words known', 'page 432: under 70% of its words known', 'page 434: under 70% of its words
+    known', 'page 435: under 70% of its words known', 'page 437: under 70% of its words known', 'page
+    438: under 70% of its words known', 'page 439: under 70% of its words known', 'page 440: under 70%
+    of its words known', 'page 441: under 70% of its words known', 'page 442: under 70% of its words known']
