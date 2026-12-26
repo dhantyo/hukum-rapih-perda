@@ -1,0 +1,20 @@
+id: perda-kab-maros_1_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-maros_1_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/17274/PERDA-NO.01-TAHUN-2011-TTG-BPHTB.pdf
+sha256: c9ebd35b641a6adcf87ccf99e6f9a09f1f1d4ffe222c5c2451782289dbb1fec1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 23
+quality:
+  words: 6156
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

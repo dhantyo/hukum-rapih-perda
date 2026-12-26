@@ -1,0 +1,26 @@
+id: perda-kab-belitung-timur_8_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-belitung-timur_8_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/254992/2022Pd1906008.pdf
+sha256: f817640393e4c39bde045781f339a006e0ad2f3035f44871712e2b6cbef719c0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 65
+ocr:
+  engine: indra
+  version: 1
+  pages: [33, 46]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 10506
+  known: 0.966
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [33]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 33: a picture and no text']

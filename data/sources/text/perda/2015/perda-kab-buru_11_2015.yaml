@@ -1,0 +1,26 @@
+id: perda-kab-buru_11_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-buru_11_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/15815/11%20Tahun%202015_Perda%20Perubahan%20%20RPJMD.pdf
+sha256: e963cecb9e8b32297ab145c85bc3df945a8021665ef0c59de636481a967d9ac6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 879
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

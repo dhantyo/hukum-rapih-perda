@@ -1,0 +1,20 @@
+id: perda-kab-pesisir-barat_07_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-pesisir-barat_07_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/105763/PERDA_7_2016%20Pemilihan%20Peratin.pdf
+sha256: 496bbd54b592a49385952cdb1776c3201715bbd8d069d1a7b1b481d57a39a6ef
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 22
+quality:
+  words: 4657
+  known: 0.967
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

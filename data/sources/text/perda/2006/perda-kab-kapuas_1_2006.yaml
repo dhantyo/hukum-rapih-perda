@@ -1,0 +1,20 @@
+id: perda-kab-kapuas_1_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kab-kapuas_1_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/76189/PERATURAN%20DAERAH%20%20NO.1%202006%20TENTANG%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20KAB%20KAPUAS.pdf
+sha256: 95da1b3714a5c0b097c77985476b6c5dca55dad2261f2ef9fa33d24c3a6e534a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+quality:
+  words: 28
+  known: 1.0
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [1]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1: a picture and no text']

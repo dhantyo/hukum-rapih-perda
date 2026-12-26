@@ -1,0 +1,26 @@
+id: perda-kab-asahan_9_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-asahan_9_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/252642/No.%209.2000_ok.pdf
+sha256: fbba75110a03f26af4609b5eead09e4b9eaee34aed39bed0134cbb5e8e4ab36b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1845
+  known: 0.96
+  low_pages: []
+  doubtful_pages: [1]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kota-prabumulih_8_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-prabumulih_8_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/235950/Perda-No-8-Tahun-2014%20s.pdf
+sha256: 2634fc0f0095c497f600877327518dbb608adf27ac3a981a9c4f88a26ef7109a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1439
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

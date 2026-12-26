@@ -1,0 +1,26 @@
+id: perda-kab-pacitan_5_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-pacitan_5_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/25364/Perda%20No%205%20Th%202015.pdf
+sha256: c10d16c1d5b119d0c2561b1c846fda1a2f34f47f799692e06352df45620a306e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 2
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 357
+  known: 0.938
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

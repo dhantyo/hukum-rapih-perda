@@ -1,0 +1,26 @@
+id: perda-kab-belitung-timur_6_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-belitung-timur_6_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/244756/PERDA%20Kab.%20Belitung%20Timur%20No.6%20Tahun%202021.pdf
+sha256: 10dbfdbe0fb49ce57ca0de0a6f0195faf0a49576b059ea7c7c27756a53a65cbc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 761
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
