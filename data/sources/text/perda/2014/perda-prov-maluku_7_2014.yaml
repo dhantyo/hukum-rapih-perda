@@ -1,0 +1,20 @@
+id: perda-prov-maluku_7_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-prov-maluku_7_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/16582/7%20PERDA%20PT%20JAMKRIDA.pdf
+sha256: e036f5761dd2343b8378c685627e26aaf13ce93fec438ef23597cc77009b2bd4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 2092
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

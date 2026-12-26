@@ -1,0 +1,26 @@
+id: perda-kab-berau_13_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-berau_13_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/238772/PERDA%20BERAU%2013-2020%20PERLINDUNGAN%20CAGAR%20BUDAYA.pdf
+sha256: 6f17e1232868a226d0a054555a0e491801152c9c802ac8ceb7c2d31be72264b9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 24
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5371
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

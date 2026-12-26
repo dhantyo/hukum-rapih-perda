@@ -1,0 +1,26 @@
+id: perda-prov-jawa-tengah_11_1986
+jenis: perda
+tahun: '1986'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1986/perda-prov-jawa-tengah_11_1986.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/359846/Perda%20Prov%20Jateng%20Tahun%201986%20No%2011_ocr.pdf
+sha256: 29a36a31118a97673314bec34aa055383d178e0eb511dd639dd20243f31dfd19
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2012
+  known: 0.967
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

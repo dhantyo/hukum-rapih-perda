@@ -1,0 +1,22 @@
+id: perda-prov-jawa-barat_20_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-prov-jawa-barat_20_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/222715/PERDA%20NO.%2020%20TH%202008.pdf
+sha256: 0d9f7336791a711d18126e8806496daf69ab5e68683c2f440f01e6188389b444
+bpk_sha256: b855aa27b7148b5f40e3e3de70d46ad53fc2f29eb0da1219a0e5d24277678e64
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 44
+quality:
+  words: 3773
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

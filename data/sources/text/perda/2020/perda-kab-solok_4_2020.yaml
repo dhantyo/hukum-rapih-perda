@@ -1,0 +1,26 @@
+id: perda-kab-solok_4_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-solok_4_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/272374/Perda%20No%204%20Tahun%202020.pdf
+sha256: 094a8b444c1b1581311d7df849fb932af216ef0f12bae39c00a6126e78d3f263
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 24
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2315
+  known: 0.982
+  low_pages: []
+  doubtful_pages: [10]
+  blank_pages: [15]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 15: a picture and no text']

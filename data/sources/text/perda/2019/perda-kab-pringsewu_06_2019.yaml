@@ -1,0 +1,26 @@
+id: perda-kab-pringsewu_06_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-pringsewu_06_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382270/PERDA%20NOMOR%206%20TAHUN%202019.pdf
+sha256: 32eccedc8e53e35e2efe84a8c7c47ee57895cbd9e8655383cba7b3f47c29e60c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2526
+  known: 0.977
+  low_pages: []
+  doubtful_pages: [12, 16]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

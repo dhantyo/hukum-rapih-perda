@@ -1,0 +1,20 @@
+id: perda-kota-makassar_3_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-makassar_3_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/35032/PERDA-No.3-2016-ttg-AIR-SUSU-IBU-EKSLUSIF-1.pdf
+sha256: 5be6a7bd21fc93242fbc3bad5e6d3e856b553d09a78af0955a1466492ea2686f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+quality:
+  words: 3537
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

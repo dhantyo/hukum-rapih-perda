@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_9_1970
+jenis: perda
+tahun: '1970'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1970/perda-kab-bantaeng_9_1970.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401252/PERDA%20NOMOR%2009%20TAHUN%20%201970%20TENTANG%20KEWAJIBAN%20MENJALANKAN%20KENDARAAN%20BENDI%20GROBAK%20DAN%20RODA%20TIGA.pdf
+sha256: dc46f1f4224c429075cfccf25087bc9420a07fe24115ccd1c04fd8c91525f4cd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 907
+  known: 0.885
+  low_pages: []
+  doubtful_pages: [1, 3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known]

@@ -1,0 +1,27 @@
+id: perda-prov-kalimantan-barat_5_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-prov-kalimantan-barat_5_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/362626/2022perda005.pdf
+sha256: 5b8ddb235a5a065015c7317cbfdc44e77541746db10cf8fcd56d1ca93b9c1750
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 40
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 9096
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

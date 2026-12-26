@@ -1,0 +1,26 @@
+id: perda-prov-riau_5_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-prov-riau_5_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/44300/Perda%20No.5%20Tahun%202015.PDF
+sha256: 055b55232fd75ba7fa0de3f22b6738fd995e25ea92427997697b36c747db271a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4223
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [21]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 21: a picture and no text']

@@ -1,0 +1,57 @@
+id: perda-kab-konawe-selatan_8_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-konawe-selatan_8_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/350900/PERDA%20NO.%208%20TAHUN%202023.pdf
+sha256: 4e7a540a1e0130bea89b30c39e3c9302e6133b6354fc96250309fc582f373a5b
+bpk_sha256: 0487d529e094cd1c7d0917513d8725d8b06f3c65a0a21931746fdcf06d42239c
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 180
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76,
+    77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101,
+    102, 103, 104, 105, 106, 107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 118, 119, 120, 121,
+    122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141,
+    142, 143, 144, 145, 146, 147, 148, 149, 150, 151, 152, 153, 154, 155, 156, 157, 158, 159, 160, 161,
+    162, 163, 164, 165, 166, 167, 168, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 26038
+  known: 0.868
+  low_pages: [107, 108, 109, 110, 111, 112, 113, 114, 115, 116, 117, 119, 120, 122, 123, 124, 125, 126,
+    128, 129, 130, 131, 132, 133, 134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147,
+    149, 153, 154]
+  doubtful_pages: [38, 73, 92, 94, 95, 96, 97, 98, 99, 103, 105, 106, 107, 108, 109, 110, 111, 112, 113,
+    114, 115, 116, 117, 118, 119, 120, 121, 122, 123, 124, 125, 126, 127, 128, 129, 130, 131, 132, 133,
+    134, 135, 136, 137, 138, 139, 140, 141, 142, 143, 144, 145, 146, 147, 148, 149, 152, 153, 154, 155,
+    156, 157, 158, 160, 173, 174, 179]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [87% of the words are known, 'page 107: under 70% of its words known', 'page 108: under 70%
+    of its words known', 'page 109: under 70% of its words known', 'page 110: under 70% of its words known',
+  'page 111: under 70% of its words known', 'page 112: under 70% of its words known', 'page 113: under
+    70% of its words known', 'page 114: under 70% of its words known', 'page 115: under 70% of its words
+    known', 'page 116: under 70% of its words known', 'page 117: under 70% of its words known', 'page
+    119: under 70% of its words known', 'page 120: under 70% of its words known', 'page 122: under 70%
+    of its words known', 'page 123: under 70% of its words known', 'page 124: under 70% of its words known',
+  'page 125: under 70% of its words known', 'page 126: under 70% of its words known', 'page 128: under
+    70% of its words known', 'page 129: under 70% of its words known', 'page 130: under 70% of its words
+    known', 'page 131: under 70% of its words known', 'page 132: under 70% of its words known', 'page
+    133: under 70% of its words known', 'page 134: under 70% of its words known', 'page 135: under 70%
+    of its words known', 'page 136: under 70% of its words known', 'page 137: under 70% of its words known',
+  'page 138: under 70% of its words known', 'page 139: under 70% of its words known', 'page 140: under
+    70% of its words known', 'page 141: under 70% of its words known', 'page 142: under 70% of its words
+    known', 'page 143: under 70% of its words known', 'page 144: under 70% of its words known', 'page
+    145: under 70% of its words known', 'page 146: under 70% of its words known', 'page 147: under 70%
+    of its words known', 'page 149: under 70% of its words known', 'page 153: under 70% of its words known',
+  'page 154: under 70% of its words known']

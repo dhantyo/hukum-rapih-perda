@@ -1,0 +1,20 @@
+id: perda-kota-batam_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-batam_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/165293/Perda_btm_2018_no_01.pdf
+sha256: 71072afa56d68ae7d283ac75ae6acd1a960565db3cf8218b67a03b65d483f2b5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 41
+quality:
+  words: 7251
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

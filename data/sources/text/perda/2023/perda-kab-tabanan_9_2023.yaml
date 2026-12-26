@@ -1,0 +1,26 @@
+id: perda-kab-tabanan_9_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-tabanan_9_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/330520/perda-9-2023Tabanan_compressed.pdf
+sha256: 9453cbabb1707a021a224435e151ed0986b5c1ce94b94de4ba27082f332ab3d3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 782
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 15, 47, 53, 469, 612, 618, 627, 645, 761, 773, 776, 779, 782]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 130458
+  known: 0.98
+  low_pages: [53]
+  doubtful_pages: [15, 53, 612]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 53: under 70% of its words known']

@@ -1,0 +1,26 @@
+id: perda-kab-kudus_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-kudus_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/342962/Perda%20Kab.%20Kudus%20Tahun%202023%20No%201_ocr.pdf
+sha256: 5118bca38549902ffbf81636a53ddf0729c04c2fbb662d63d2e8357c72d4f793
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1267
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

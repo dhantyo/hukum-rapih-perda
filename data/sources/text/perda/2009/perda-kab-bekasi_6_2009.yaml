@@ -1,0 +1,26 @@
+id: perda-kab-bekasi_6_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-bekasi_6_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/341469/perda%20nomor%206%20tahun%202009%20Pengendalian%20Pemanfaatan%20ruang%20dan%20retribusi%20izin%20pemanfaatn%20ruang.pdf
+sha256: 568bc5bf000b3de4546e1dd1fa350e3b9d71990d91c67d8984d1ddb84a241dc7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 26
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6259
+  known: 0.95
+  low_pages: []
+  doubtful_pages: [25, 26]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

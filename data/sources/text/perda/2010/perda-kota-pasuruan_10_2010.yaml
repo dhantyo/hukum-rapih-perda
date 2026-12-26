@@ -1,0 +1,20 @@
+id: perda-kota-pasuruan_10_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-pasuruan_10_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/11453/Peraturan%20Daerah%20Nomor%2010%20Tahun%202010%20tentang%20Pajak%20Parkir.pdf
+sha256: 0c8c284490ed21d2a1f5dc38ad171ce2c3d495657155af18116aa72e7331b3ac
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+quality:
+  words: 4672
+  known: 0.999
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
