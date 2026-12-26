@@ -1,0 +1,26 @@
+id: perda-kota-metro_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-metro_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/148462/jdihZ0MI1sOYPWpnskISkP3c2020-PerdaNo.1Tahun2020ttgPertanggungjawabanPelaksanaanAPBDTA2019_opt.pdf
+sha256: 88dd68cdc01cc34eb8fb20336fb02593c94c86c17a386bf88f6c13a84b8494bd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1895
+  known: 0.927
+  low_pages: []
+  doubtful_pages: [6, 9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

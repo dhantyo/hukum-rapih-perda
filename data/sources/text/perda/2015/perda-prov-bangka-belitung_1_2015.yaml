@@ -1,0 +1,26 @@
+id: perda-prov-bangka-belitung_1_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-prov-bangka-belitung_1_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/10711/PERDA%20No.%201%20Tahun%202015_Bantuan%20Hukum%20bgi%20Masyarakat%20Miskin.pdf
+sha256: 092e62fef0d5c939d35963981330b4f01d7017e543049c8a1cbc9945cb20a183
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2856
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

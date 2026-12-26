@@ -1,0 +1,20 @@
+id: perda-kab-probolinggo_3_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-probolinggo_3_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/403738/1756280555_PERDA-NO-3-TAHUN-2025-PERTANGGUNGJAWABAN-APBD-TA.pdf
+sha256: 037e3397bb1000cd296b81b6aadc5bc5095e7f47b6f1de9a25bebf91091a9145
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 621
+quality:
+  words: 157727
+  known: 0.987
+  low_pages: [616]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 616: under 70% of its words known']

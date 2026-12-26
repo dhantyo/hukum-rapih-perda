@@ -1,0 +1,26 @@
+id: perda-kab-ciamis_4_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-ciamis_4_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/410505/Perda%20Ciamis%20Nomor%204%20Tahun%202025.pdf
+sha256: 9759ef0910f12e7c00f89cddbaf1dc7160def0408d29ee0b6fe770088a0bda2a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [13, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3148
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
