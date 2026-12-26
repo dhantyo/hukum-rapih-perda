@@ -1,0 +1,20 @@
+id: perda-kab-maros_01_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-maros_01_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/108682/Perda%20No.%201%20Tahun%202016%20tentang%20Pencabutan%20Perda%20ADD%20(BPMPDK).pdf
+sha256: 4fa73cad565c3099d5b3b6e27886cae96c79f5302d49d6129a10257d9b9f92d5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 2
+quality:
+  words: 402
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

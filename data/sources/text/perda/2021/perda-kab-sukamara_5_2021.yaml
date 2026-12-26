@@ -1,0 +1,26 @@
+id: perda-kab-sukamara_5_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-sukamara_5_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/208909/Perda%20No.%205%20Tahun%202021%20-%20tentang%20Penyertaan%20Modal%20PT.%20BSJ%20(Autentifikasi).pdf
+sha256: 8adc5f4e68d0aef384bd99017eeb53254d72b8631d9f9aa85377f770a552a645
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1612
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
