@@ -1,0 +1,26 @@
+id: perda-kota-mojokerto_7_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-mojokerto_7_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/77168/PERDA%207-2017%20TTG%20PERUBAHAN%20ATAS%20PERATURAN%20DAERAH%20KOTA%20MOJOKERTO%20NOMOR%2011%20TAHUN%202013%20TENTANG%20PERUSAHAAN%20DAERAH%20AIR%20MINUM%20MAJA%20TIRTA%20KOTA%20MOJOKERTO.pdf
+sha256: 2b80244477c02f5e078c3a4c10c50f0478b52d8ca6f821e326857258d4fd0798
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3861
+  known: 0.982
+  low_pages: []
+  doubtful_pages: [15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

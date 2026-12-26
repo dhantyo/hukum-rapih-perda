@@ -1,0 +1,26 @@
+id: perda-kab-lahat_5_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-lahat_5_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/185036/PERDA%20NO%2005%20TAHUN%202021.pdf
+sha256: 07ee5f97919f4c5cd2b1fc30bdcb34a0c7c2688b1e547a6b13429164ac5fabba
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2247
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

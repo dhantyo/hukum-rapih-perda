@@ -1,0 +1,27 @@
+id: perda-kab-pulau-taliabu_2_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-pulau-taliabu_2_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/102856/Perda%20Taliabu%20No%202%20tahun%202018%20tentang%20Bea%20Perolehan%20Hak%20atas%20Tanah%20dan%20Bangunan.pdf
+sha256: f967b477b6c948741c6c972893f609f797cecc5166a8f6af450fa8c9f7963e20
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 40
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 8564
+  known: 0.994
+  low_pages: []
+  doubtful_pages: [20]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

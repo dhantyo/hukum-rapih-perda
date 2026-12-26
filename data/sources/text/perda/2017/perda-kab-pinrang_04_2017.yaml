@@ -1,0 +1,26 @@
+id: perda-kab-pinrang_04_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-pinrang_04_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/237895/PERATURAN%20DAERAH%20KABUPATEN%20PINRANG%20NO%204-2017.pdf
+sha256: a1c9db16829ce38b86060c808516afb1fa6aef811cf0a77c944d80b943095fda
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 565
+  known: 0.945
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

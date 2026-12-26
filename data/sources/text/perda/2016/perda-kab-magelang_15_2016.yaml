@@ -1,0 +1,22 @@
+id: perda-kab-magelang_15_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-magelang_15_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/13937/MGLKAB%2015-2016-PENGANGKATAN-DAN-PEMBERHENTIAN-PERANGKAT-DESA.pdf
+sha256: 5dbc6025b8915c3e851410b036853e21adb13e5564baf60d5f675243b5316302
+bpk_sha256: f77e149509598d63b2f5f1fe564b9ece5eedc43386de9af8654ba02cb448dd24
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 23
+quality:
+  words: 5665
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

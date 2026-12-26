@@ -1,0 +1,26 @@
+id: perda-kab-boalemo_4_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-boalemo_4_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/57501/Perda%20Boalemo%20No%204%20th%202017%20ttg%20Pertanggungjawaban%20Pelaksanaan%20APBD%20th%202016.pdf
+sha256: efa6462f35d8ac6fff51c185527af8a0cd61f68ce2b21f4d4c45cd1944541ce9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1808
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

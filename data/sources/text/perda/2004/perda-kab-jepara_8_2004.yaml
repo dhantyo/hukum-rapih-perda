@@ -1,0 +1,26 @@
+id: perda-kab-jepara_8_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kab-jepara_8_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/325898/Perda%20Jepara%20Tahun%202004%20No%208.pdf
+sha256: 2522ce5e8a56ed1b525e11b744f3e0ebe53a429a30f875fecd0a3caa91c4a930
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2325
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
