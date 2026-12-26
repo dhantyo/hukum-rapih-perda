@@ -1,0 +1,26 @@
+id: perda-kab-kuningan_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-kuningan_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/237703/Perda-Kab-Kuningan-2-2016-KEPENGURUSAN%20KEPEG%20PDAM.pdf
+sha256: 98356715c5e24420acbbd90d3ea7316fd47a912bf75bdea00fd5d7acd011d5a7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1950
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
