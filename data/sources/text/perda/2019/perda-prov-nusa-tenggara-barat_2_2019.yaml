@@ -1,0 +1,20 @@
+id: perda-prov-nusa-tenggara-barat_2_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-prov-nusa-tenggara-barat_2_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/101235/Perda%202%20Tahun%202019%20ttg%20Kepemudaan.pdf
+sha256: 68bcc4cd6a49538623eb3567aabb5545c465216e336c265a043cb4c2f24096be
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 24
+quality:
+  words: 3941
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

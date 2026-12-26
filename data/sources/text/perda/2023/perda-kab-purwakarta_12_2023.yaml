@@ -1,0 +1,26 @@
+id: perda-kab-purwakarta_12_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-purwakarta_12_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/341398/Salinan%20Perda%20Nomor%2012%20Tahun%202023%20Tentang%20Bangunan%20Gedung.pdf
+sha256: 70d7d2b340f41b6ae93b4bd630cdb213425beb3e13acf8d832320ec765c5d40e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 81
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 74]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 11834
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
