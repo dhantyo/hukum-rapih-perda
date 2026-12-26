@@ -1,0 +1,26 @@
+id: perda-kab-tulungagung_16_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-tulungagung_16_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/230532/PERDA%20NOMOR%2016%20TAHUN%202016%20TENTANG%20PERTANGGUNGJAWABAN%20PELAKSANAAN%20APBD%20TAHUN%20ANGGARAN%202015.pdf
+sha256: 98ae87f10fc63e054add5bdc16163613082f12fada7902e032a027cf784daade
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1847
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

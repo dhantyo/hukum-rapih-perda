@@ -1,0 +1,20 @@
+id: perda-kota-cirebon_1_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-cirebon_1_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/200225/PDF%20PERDA%20NO%201%20TH%202014%20TTG%20SISTEM%20PERENCANAAN%20PEMBANGUNAN%20DAERAH%20KOTA%20CIREBON.pdf
+sha256: c2d85850caf9e3789274e8e6da80b9d8e1cf9c438fced83c52fce26f2004be60
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 42
+quality:
+  words: 8669
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

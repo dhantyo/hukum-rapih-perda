@@ -1,0 +1,20 @@
+id: perda-kota-batam_1_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kota-batam_1_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/413640/Perda%20Batam%20No%201%20Tahun%202026.pdf
+sha256: e8abc3a825e432dbf45a3826c4f00fdc9da41e866fe37f3481f6641f5088fa89
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 53
+quality:
+  words: 8929
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

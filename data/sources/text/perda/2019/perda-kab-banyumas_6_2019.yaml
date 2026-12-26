@@ -1,0 +1,26 @@
+id: perda-kab-banyumas_6_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-banyumas_6_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/144450/6%20Tahun%202019.pdf
+sha256: 98ef5133c98ed4ef94269a95b3ab12965f148dfaa6ec78ac20c9dfe79d87c3cf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 153
+ocr:
+  engine: indra
+  version: 1
+  pages: [124]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 28905
+  known: 0.956
+  low_pages: []
+  doubtful_pages: [124]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

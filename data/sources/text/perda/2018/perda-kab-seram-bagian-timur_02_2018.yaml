@@ -1,0 +1,20 @@
+id: perda-kab-seram-bagian-timur_02_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-seram-bagian-timur_02_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/120734/PERDA%20NO%2002%20TAHUN%202018.pdf
+sha256: 5fae46e115d6003d42842c02514b866d371d496ee0e3dd73bab5f641d34b3ed3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 204
+quality:
+  words: 31612
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [1]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1: a picture and no text']

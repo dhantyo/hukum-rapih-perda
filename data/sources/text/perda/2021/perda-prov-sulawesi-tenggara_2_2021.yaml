@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-tenggara_2_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-prov-sulawesi-tenggara_2_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/320215/PERDA%20NO%202%20TAHUN%202021.pdf
+sha256: 394ab65eb195e514788a7f01e7a23744290dc00f8cfb86845efca8cf14d2d595
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2930
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
