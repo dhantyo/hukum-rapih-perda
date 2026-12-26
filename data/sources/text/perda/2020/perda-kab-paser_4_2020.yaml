@@ -1,0 +1,20 @@
+id: perda-kab-paser_4_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-paser_4_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/174606/4%20PENYELENGGARAAN%20PERUMAHAN%20DAN%20KAWASAN%20PERMUKIMAN.pdf
+sha256: db55067b3c630c44835e45b7243400b2017f621462a52a15f250abc6a3e27088
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 46
+quality:
+  words: 9558
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

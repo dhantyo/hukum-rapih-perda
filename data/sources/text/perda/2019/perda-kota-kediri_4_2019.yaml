@@ -1,0 +1,20 @@
+id: perda-kota-kediri_4_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-kediri_4_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/114886/4%20PERDA%202019%20TENTANG%20Penyelenggaraan%20Perumahan%20dan%20Kawasan%20Permukiman.pdf
+sha256: 3d86af5c05653072f8ab847c3701837ac49c34292767846c023d75666265a8a9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 76
+quality:
+  words: 14254
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

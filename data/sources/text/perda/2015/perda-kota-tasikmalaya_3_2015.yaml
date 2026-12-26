@@ -1,0 +1,20 @@
+id: perda-kota-tasikmalaya_3_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-tasikmalaya_3_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/52516/ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TAHUN%20ANGGARAN%202015.pdf
+sha256: 9014ae2a8644508afde608523038be01455eced2e04ae240ad1c27a69fcc247c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 3386
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

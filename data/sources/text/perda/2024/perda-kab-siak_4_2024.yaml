@@ -1,0 +1,26 @@
+id: perda-kab-siak_4_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-siak_4_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/386746/PERDA%20NOMOR%204%20TAHUN%202024%20TT%20CARA%20PENCALONAN%20PNGHULU.pdf
+sha256: 0bd66ad4f596ee4a88d14e3a7b4c091973264d9d0e61ece7baf4ef905af3532b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2206
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
