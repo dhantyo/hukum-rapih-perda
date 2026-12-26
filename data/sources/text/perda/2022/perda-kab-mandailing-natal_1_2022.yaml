@@ -1,0 +1,26 @@
+id: perda-kab-mandailing-natal_1_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-mandailing-natal_1_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/257439/perda%20nomor%201%20tahun%202022.pdf
+sha256: 33ad247f24567cddf600603bc1d05ae89e2b71b3518c32a804664147394a7c33
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2983
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

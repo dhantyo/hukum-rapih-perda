@@ -1,0 +1,27 @@
+id: perda-kab-kutai-kertanegara_4_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-kutai-kertanegara_4_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/246953/PERDA%20NO%20%204%20%20TAHUN%202020%20TENTANG%20PERUBAHAN%20BENTUK%20HUKUM%20PERUSAHAAN%20DAERAH%20AIR%20MINIM%20TIRTA%20MAHAKAM%20MENJADI%20PERUSAHAAN%20UMUM%20~1.pdf
+sha256: b24cb20378d7c7e129a9be377254235905c85a73dd385e4df261ec2c4d7449ef
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 36
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 7050
+  known: 0.961
+  low_pages: []
+  doubtful_pages: [3, 25, 26]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-banjar_5_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kota-banjar_5_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/160759/PERATURAN%20DAERAH%20NOMOR%205%20TAHUN%202013%20TTG%20%20Pengendalian%20Menara%20Telkom%20(draft%20final).pdf
+sha256: 12a329851959171f6045e70e008ec17c2b57df2516d1b27525b3fe2bb5bea545
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+quality:
+  words: 3013
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

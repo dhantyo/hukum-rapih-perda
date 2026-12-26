@@ -1,0 +1,26 @@
+id: perda-kab-banggai-laut_8_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-banggai-laut_8_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/260892/(406)%20PERDA%20NO%208%20THN%202021.pdf
+sha256: e638a4aaa9d0832f01dba7604b42ab60694921379adf1585f4d5aa9bc8a87514
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1299
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

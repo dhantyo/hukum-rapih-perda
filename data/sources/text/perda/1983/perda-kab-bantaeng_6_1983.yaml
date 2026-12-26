@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_6_1983
+jenis: perda
+tahun: '1983'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1983/perda-kab-bantaeng_6_1983.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401403/PERDA%20NOMOR%2006%20TAHUN%201983%20TENTANG%20MERUBAH%20UNTUK%20PERTAMA%20KALINYA%20PERDA%20NO%206%20TH%201979%20TTG%20SUSUNAN%20ORGANISASI%20DAN%20TATA%20KERJA%20SETDA.pdf
+sha256: c5a7225da924864634a88fb5733ae7804dc3924e7b673030433ebbae9052502a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 858
+  known: 0.838
+  low_pages: []
+  doubtful_pages: [1, 2, 3, 5, 6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [84% of the words are known]

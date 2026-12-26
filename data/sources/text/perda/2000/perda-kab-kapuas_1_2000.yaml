@@ -1,0 +1,26 @@
+id: perda-kab-kapuas_1_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-kab-kapuas_1_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/234499/PERDA%20KAB%20KPS%20NO1_%20TENTANG%20PEMBENTUKAN%20DAN%20TATA%20KERJA%20DINAS%20SOSIAL%20KABUUPATEN%20KAPUAS.pdf
+sha256: e830e83b0ef1fd8272b7fa7545d40f81e80b0369b9d73c1b0ba7efe421a887ed
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1922
+  known: 0.912
+  low_pages: []
+  doubtful_pages: [4, 6, 8, 9, 10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

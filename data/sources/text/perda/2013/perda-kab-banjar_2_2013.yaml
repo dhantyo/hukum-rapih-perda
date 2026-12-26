@@ -1,0 +1,26 @@
+id: perda-kab-banjar_2_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-banjar_2_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/10967/perda%20no%202%20th%202013,%20penyertaan%20modal%20PD%20Pasar%20GABUNGAN.pdf
+sha256: 51ddba53bda1ed0ab6e4b22e83142234424ae5e1030d77fb622932fc7482fda3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1213
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-jepara_7_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kab-jepara_7_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/325889/Perda%20Jepara%20Tahun%202005%20No%207.pdf
+sha256: db28d64293eced4c7f268cb7bd339a1fd6ff7ffb8839f746d01fb75b21e7cace
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3302
+  known: 0.985
+  low_pages: []
+  doubtful_pages: [7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

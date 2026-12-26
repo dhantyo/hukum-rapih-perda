@@ -1,0 +1,26 @@
+id: perda-kab-lombok-utara_12_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-lombok-utara_12_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/130782/PERDA%20NOMOR%2012%20TAHUN%202020%20TENTANG%20PEMBENTUKAN%20DESA%20REMPEK%20DARUSSALAM%20KECAMATAN%20GANGGA%20KABUPATEN%20LOMBOK%20UTARA.pdf
+sha256: 9e633481ac04dea0bcb7c288f299df83550b7cd5338b816e993a784a52eda1a3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2500
+  known: 0.944
+  low_pages: []
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
