@@ -1,0 +1,20 @@
+id: perda-kab-purworejo_3_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-purworejo_3_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/208324/PERDA%20NO%203%20TH%202015%20%20(PENCABUTAN%20TARIF%20RSUD).pdf
+sha256: 1a109aa2dd88f301446eb197521edc99800c17f113eedb8f64e0c7ea89dfc0dc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+quality:
+  words: 389
+  known: 0.897
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [90% of the words are known]

@@ -1,0 +1,28 @@
+id: perda-kab-kapuas_3_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-kapuas_3_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/234200/Perda%20no.%203%20tahun%20%202008%20tentang%20Organisais%20dan%20TatakerjaSekretariat%20Daerah%20dan%20Sekretariat%20DPR%20Da.pdf
+sha256: e7e0f0825d52d039ca3fd99713d6f83adb235ad33dd5bb905a2fd201193a6517
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 249
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [3, 4, 5, 6, 7, 8, 9]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 3: a picture and no text', 'page 4: a picture and no text', 'page 5: a picture and no
+    text', 'page 6: a picture and no text', 'page 7: a picture and no text', 'page 8: a picture and no
+    text', 'page 9: a picture and no text']

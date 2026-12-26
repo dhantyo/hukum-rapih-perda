@@ -1,0 +1,20 @@
+id: perda-kota-depok_2_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-depok_2_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/396508/Perda%20Depok%20Nomor%202%20Tahun%202022.pdf
+sha256: 6cfaec235c5b256e003f1817df790830acf88a5eec5d39e209d7dd2542e754c1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+quality:
+  words: 3401
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

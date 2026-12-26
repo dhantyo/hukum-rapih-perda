@@ -1,0 +1,20 @@
+id: perda-prov-lampung_16_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-prov-lampung_16_2012.doc
+bpk_url: https://peraturan.bpk.go.id/Download/105117/PERDA%20NOMOR%2016%20TAHUN%202012.doc
+sha256: f7376de5761deb230d028b6bf5020c3f8ad5021420849a58341db87c56648965
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 3454
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

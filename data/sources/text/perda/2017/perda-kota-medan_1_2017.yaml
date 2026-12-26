@@ -1,0 +1,26 @@
+id: perda-kota-medan_1_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-medan_1_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/246071/Perda%20Nomor%201%20Tahun%202017%20Tentang%20Perda%20Nomor%2010%20Tahun%202011%20Tentang%20Pajak%20Parkir.pdf
+sha256: 20b70a2ce796b55b9e05eb1216b6a508f3951e7fe34da6a8e376bcf45dcbc5f9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1641
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

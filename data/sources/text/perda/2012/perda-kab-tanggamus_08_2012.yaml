@@ -1,0 +1,27 @@
+id: perda-kab-tanggamus_08_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-tanggamus_08_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/105908/PERDA%20TANGGAMUS%2008.2012%20RETRIBUSI%20IZIN%20GANGGUAN.pdf
+sha256: 59d4571a8d3a94e08d966d0b59fc4944d7c5a9c2df9c654ba0a440a50594f4cd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 27
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3137
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
