@@ -1,0 +1,26 @@
+id: perda-kab-musi-banyuasin_3_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-musi-banyuasin_3_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/298720/Perda%20MuBa%20No%203%20Tahun%202023.pdf
+sha256: 8121ac30598d915ee8d3d852d225cb6cdcb28eb3610186108321f4fbaddd228d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 795
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

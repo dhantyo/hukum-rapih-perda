@@ -1,0 +1,20 @@
+id: perda-kota-manado_25_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-manado_25_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/284620/Perwali%20No.%2025%20Tahun%202017.pdf
+sha256: 977fe401f4c3ccd05de4d9aceb8e10fa9a81fea8ba53698d4dabb628d14de977
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 2287
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

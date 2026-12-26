@@ -1,0 +1,20 @@
+id: perda-kab-gresik_4_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-gresik_4_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/42601/PERDA_4_2017%20ANDALALIN.pdf
+sha256: 3ab7f183a5c26088c990fbf81911215ed41e8626f723e3d6c272090fb95b02b6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 32
+quality:
+  words: 5216
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

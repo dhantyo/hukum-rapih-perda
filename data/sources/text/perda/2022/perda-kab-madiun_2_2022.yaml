@@ -1,0 +1,20 @@
+id: perda-kab-madiun_2_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-madiun_2_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/306108/2022pd3519002_KPBU_sign.pdf
+sha256: c806c8e0f48f294f126f0d6de3a075d9ca0c6b1d7828827ed5124d9c36a3e689
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+quality:
+  words: 3475
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

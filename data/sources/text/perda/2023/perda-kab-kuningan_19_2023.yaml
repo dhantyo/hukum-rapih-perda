@@ -1,0 +1,26 @@
+id: perda-kab-kuningan_19_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-kuningan_19_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/322037/peraturan-bupati-kabkuningan-nomor-19-tahun-2023.pdf
+sha256: 7ff11ad2eacc59e9804ee2a9dbfd5003a65813cef22ec8e1ab1f74e9e7f77fb5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1331
+  known: 0.996
+  low_pages: []
+  doubtful_pages: [8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

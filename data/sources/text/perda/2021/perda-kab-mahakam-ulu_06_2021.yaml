@@ -1,0 +1,26 @@
+id: perda-kab-mahakam-ulu_06_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-mahakam-ulu_06_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/239759/Perda%20Mahulu%2006-2021%20ttg%20APBD%20TA%202022.pdf
+sha256: 1ecbc5e6fcedb69a40783cf72a0cb66b38031bd6f0c9e0fab7989232c5b5ba6a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1684
+  known: 0.986
+  low_pages: []
+  doubtful_pages: [8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
