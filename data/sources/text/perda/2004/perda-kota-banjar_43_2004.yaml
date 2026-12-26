@@ -1,0 +1,20 @@
+id: perda-kota-banjar_43_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kota-banjar_43_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/285327/Perda%20No.43-2004%20(Retribusi%20Terminal-Perhubungan).pdf
+sha256: c8d8cbb941d0f023d15a0cacc2e47946e1c070e7a3af5cb707b1b0fa41a484a4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 1417
+  known: 0.976
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

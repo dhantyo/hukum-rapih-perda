@@ -1,0 +1,20 @@
+id: perda-kab-tegal_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-tegal_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/6687/Perda%20Tegal%20Nomor%202%20Tahun%202016.pdf
+sha256: ec258c258d296347f2bdeeef712cf2591e63a875bd1fbc9080bf60a97288c501
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+quality:
+  words: 2942
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

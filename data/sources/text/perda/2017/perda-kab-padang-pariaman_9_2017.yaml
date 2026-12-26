@@ -1,0 +1,26 @@
+id: perda-kab-padang-pariaman_9_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-padang-pariaman_9_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/65032/PERDA%20NO%209%20TAHUN%202017%20ttg%20Pertanggungjawaban%20Pelaksanaan%20Anggaran%20Pendapatan%20dan%20Belanja%20Daerah%20TA%202016.pdf
+sha256: c40f03a2a3b645a281a7f9e69a7942df85db32beb62db61604921f223026249c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1261
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
