@@ -1,0 +1,20 @@
+id: perda-kab-sragen_8_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-sragen_8_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/84217/8%20PERANGKAT%20DESA%20%202017.final.pdf
+sha256: 6db4a7758cdcf648403288345245f02af869a429163893e655c8d7d779509852
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 26
+quality:
+  words: 4936
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-sragen_3_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-sragen_3_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/205960/Perda%20SAMPAH%20.pdf
+sha256: 054d7778888e472333d1bc24df6a993fda67cd374b14ea9d002d15afa2797752
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 27
+quality:
+  words: 5036
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

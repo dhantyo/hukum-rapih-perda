@@ -1,0 +1,26 @@
+id: perda-kab-tulungagung_6_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-tulungagung_6_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/45143/PERDA%20NOMOR%206%20TAHUN%202016%20TENTANG%20PERUBAHAN%20ATAS%20PERDA%20NO%203%20TAHUN%202011%20TENTANG%20RETRIBUSI%20PEMAKAIAN%20KEKAYAAN%20DAERAH.pdf
+sha256: 3127ac41c5bba745ab2636cd35804078c1ec7ece060be2f97f65e4f37c12ac70
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1734
+  known: 0.888
+  low_pages: []
+  doubtful_pages: [4, 6, 7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [89% of the words are known]
