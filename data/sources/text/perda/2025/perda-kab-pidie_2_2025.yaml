@@ -1,0 +1,26 @@
+id: perda-kab-pidie_2_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-pidie_2_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/385828/QANUN%20NOMOR%202%20TAHUN%202025.pdf
+sha256: 6ff48c967bd9ab5047cf2c7d4e31b0a135a3fb21ff52e6f1bfc747928395b1c2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 26
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4313
+  known: 0.978
+  low_pages: []
+  doubtful_pages: [14, 15, 17, 20]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

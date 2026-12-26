@@ -1,0 +1,26 @@
+id: perda-kab-kendal_13_2013_13
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-kendal_13_2013_13.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/287484/12_NAMPEL.pdf
+sha256: 6889ce53e7fdb7f19caa7fb730a2ca6178128c2119b5be3a54fbbf4f775419b6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 1
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 150
+  known: 0.847
+  low_pages: []
+  doubtful_pages: [1]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [85% of the words are known]

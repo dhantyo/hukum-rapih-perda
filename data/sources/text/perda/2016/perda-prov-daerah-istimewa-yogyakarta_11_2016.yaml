@@ -1,0 +1,26 @@
+id: perda-prov-daerah-istimewa-yogyakarta_11_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-prov-daerah-istimewa-yogyakarta_11_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/14512/Perda%20DIY%20No.%2011%20Tahun%202016%20ttg%20Pengelolaan%20Daerah%20Aliran%20Sungai.pdf
+sha256: 3df389d1f957b230d873ba9a3e76f72a73df0af3eb3650d9818b21838330385a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 30
+ocr:
+  engine: indra
+  version: 1
+  pages: [30]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6363
+  known: 0.984
+  low_pages: []
+  doubtful_pages: [30]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

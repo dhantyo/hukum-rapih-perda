@@ -1,0 +1,29 @@
+id: perda-kab-konawe_4_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-konawe_4_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/146609/PERDA%20NOMOR%204%20TAHUN%202020.pdf
+sha256: 5716148c118699729d348ba5e48353b0b25758fc61df37f3aa8e393ae95eb533
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1312
+  known: 0.764
+  low_pages: [5, 6, 7, 8, 9, 10, 11]
+  doubtful_pages: [5, 6, 7, 8, 9, 10, 11, 12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [76% of the words are known, 'page 5: under 70% of its words known', 'page 6: under 70% of its
+    words known', 'page 7: under 70% of its words known', 'page 8: under 70% of its words known', 'page
+    9: under 70% of its words known', 'page 10: under 70% of its words known', 'page 11: under 70% of
+    its words known']

@@ -1,0 +1,20 @@
+id: perda-kota-banjar_92_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-banjar_92_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/212513/perwal%20nomor%2092%20tahun%202021%20ttg%20kebijakan%20akuntansi%20pemerintah%20kota%20banjar.pdf
+sha256: c7103b730f510c25913efbbcb680a1dd1b8ad2b3978b8a4b875a8540223f53be
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 138
+quality:
+  words: 35692
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

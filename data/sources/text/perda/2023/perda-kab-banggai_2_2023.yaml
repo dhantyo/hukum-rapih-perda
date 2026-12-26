@@ -1,0 +1,26 @@
+id: perda-kab-banggai_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-banggai_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/316360/Perda%20Banggai%20Nomor%202%20Tahun%202023.pdf
+sha256: 4ba0c2f2ca2282a058a1b0c8f8174ffeff18a6337e28cab4e7b44fd58a0b0846
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1441
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
