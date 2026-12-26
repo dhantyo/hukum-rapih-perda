@@ -1,0 +1,20 @@
+id: perda-kota-sibolga_7_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kota-sibolga_7_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/65609/KOTA_SIBOLGA_7_2008.pdf
+sha256: 09ce84d05a04ba05a35e3c1dd0b5cd6f3fb988f29598ba0db5241e4209ff5091
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+quality:
+  words: 683
+  known: 0.968
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

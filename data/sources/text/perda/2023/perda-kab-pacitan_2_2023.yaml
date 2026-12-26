@@ -1,0 +1,27 @@
+id: perda-kab-pacitan_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-pacitan_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/337405/PERDA_NO_2_TAHUN_2023_SALINAN_PERUBAHAN_ATAS_PERAT.pdf
+sha256: a0a689139841559ea5cceb4a56da1c2c9b8c9ca0344fd7bdee4914f1dd8da31a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1222
+  known: 0.847
+  low_pages: [5, 6, 7, 8]
+  doubtful_pages: [4, 5, 6, 7, 8, 9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [85% of the words are known, 'page 5: under 70% of its words known', 'page 6: under 70% of its
+    words known', 'page 7: under 70% of its words known', 'page 8: under 70% of its words known']
