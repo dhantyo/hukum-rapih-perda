@@ -1,0 +1,26 @@
+id: perda-kab-konawe-utara_6_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-konawe-utara_6_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/421880/Perda%20Konawe%20Utara%20No.%2006%20Tahun%202016.pdf
+sha256: 239e0fd660adfd1d942c7b854f9be5459309e870bbc31f35bc1a0e4b3f965d87
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2043
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

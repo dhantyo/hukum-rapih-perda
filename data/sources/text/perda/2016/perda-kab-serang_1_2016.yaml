@@ -1,0 +1,20 @@
+id: perda-kab-serang_1_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-serang_1_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/8414/PERDA-NOMOR-1-TAHUN-2016-TENTANG-RETRIBUSI-JASA-UMU.pdf
+sha256: 9dd8b1fb7043c64ed7d97b9eadb735dff9f8cb59181dfbd6800aa91cdf76a220
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 64
+quality:
+  words: 11400
+  known: 0.956
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

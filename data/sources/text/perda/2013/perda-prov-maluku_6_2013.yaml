@@ -1,0 +1,20 @@
+id: perda-prov-maluku_6_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-prov-maluku_6_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/21446/06.Perda%20Pencabutan%20Pihak%20Ketiga.pdf
+sha256: e35ea49ec0575681040ebd9392ece1f37915c8f0e7e9fb74bfd3ad4ae54cbf94
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+quality:
+  words: 585
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

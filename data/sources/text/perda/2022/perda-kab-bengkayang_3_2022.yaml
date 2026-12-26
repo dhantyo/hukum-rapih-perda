@@ -1,0 +1,27 @@
+id: perda-kab-bengkayang_3_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-bengkayang_3_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/236880/PERDA%20KAB.BENGKAYANG%20NOMOR%203%20TAHUN%202022ocr.pdf
+sha256: 4a34d9b829bcf8b8280dde955c3d569d7f0ab3ec6887486584cb757f6cb5c04b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 41
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 9641
+  known: 0.972
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

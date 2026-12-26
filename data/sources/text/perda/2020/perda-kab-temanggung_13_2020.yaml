@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_13_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-temanggung_13_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/163616/PERDA_NO_13_TAHUN_2020_TENTANG_PENYELENGGARAAN_KEARSIPAN.pdf
+sha256: cf59472c875499663fe2e49eedc53cb6b6bc134b16820978d0b43464e6491aa3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 45
+ocr:
+  engine: indra
+  version: 1
+  pages: [29]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 10195
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

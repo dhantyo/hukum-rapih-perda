@@ -1,0 +1,26 @@
+id: perda-prov-sumatera-utara_4_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-prov-sumatera-utara_4_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/65681/P_SUMUT_4_2011.pdf
+sha256: 3ec6b65a429a9d0041fb1c75adf3cbe7736365adc4174927f4c4ad0f22073376
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1875
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-balikpapan_7_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-balikpapan_7_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/67382/RAPERDA%20RSUD%2025.9.2013(3)%20FINAL.pdf
+sha256: fc6e9c899a6b19d6400be2f5f827ccb114d884e018fd67d5f814d103f571f70e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+quality:
+  words: 1342
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
