@@ -1,0 +1,26 @@
+id: perda-prov-papua-barat_2_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-prov-papua-barat_2_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/263513/Peraturan%20Daerah%20Papua%20Barat%20Nomor%202%20Tahun%202022%20Tentang%20PELAKSANAAN%20PROGRAM%20JAMINAN%20SOSIAL%20KETENAGAKERJAAN%20BAGI%20PEKERJA%20BUKAN%20PENERIMA%20UPAH%20ORANG%20ASLI%20PAPUA%20DI%20PROVINSI%20PAPUA%20BARAT.pdf
+sha256: 28069db672f0bee1ecf39487d93951df4b41aefdebf2a35626997fc3103e2cf7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3330
+  known: 0.993
+  low_pages: []
+  doubtful_pages: [13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

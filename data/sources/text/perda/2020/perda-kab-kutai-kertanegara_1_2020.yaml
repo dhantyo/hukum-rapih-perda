@@ -1,0 +1,26 @@
+id: perda-kab-kutai-kertanegara_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-kutai-kertanegara_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/246950/PERDA%20NO%20%201%20TAHUN%202020%20TENTANG%20PERUBAHAN%20ATAS%20PERATURAN%20DAERAH%20KABUPATEN%20KUKAR%20NO%2016%20TH%202016%20TENTANG%20RETRIBUSI%20JASA%20USAHA.pdf
+sha256: c236a0a88df6877ed3bd7d43942356ed6161fd3d58cbe4b8a673493528e0d2a9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 23
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5126
+  known: 0.957
+  low_pages: []
+  doubtful_pages: [7, 15, 23]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

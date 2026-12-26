@@ -1,0 +1,20 @@
+id: perda-prov-maluku_1_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-prov-maluku_1_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/21416/01.PERDA%20DANA%20CADANGAN.pdf
+sha256: 72a856d1564b3240f73c0c7e8b4499dfe70aff15fb482c335a509a15be0ea2b9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 1332
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-kebumen_15_1992
+jenis: perda
+tahun: '1992'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1992/perda-kab-kebumen_15_1992.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/364787/Perda%20Kab%20Kebumen%20Tahun%201992%20No%2015_ocr.pdf
+sha256: ac323e3f6a7e2af65a18ef35aa9d19303204613b20f0f4f06543757976e34995
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3031
+  known: 0.826
+  low_pages: [16]
+  doubtful_pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [83% of the words are known, 'page 16: under 70% of its words known']

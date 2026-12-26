@@ -1,0 +1,26 @@
+id: perda-kota-cirebon_12_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kota-cirebon_12_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/378845/Perda%20Kota%20Cirebon%20No%2012%20Tahun%202024.pdf
+sha256: d558c11a0844072bf1b45efa5932bcf53844f59f10dbe21ac1f3665199b25ea6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [13, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3364
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

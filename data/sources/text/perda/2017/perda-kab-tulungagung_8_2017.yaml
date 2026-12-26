@@ -1,0 +1,26 @@
+id: perda-kab-tulungagung_8_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-tulungagung_8_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/266756/PERDA%20NOMOR%208%20TAHUN%202017%20TENTANG%20PERUBAHAN%20ATAS%20PERATURAN%20DAERAH%20NOMOR%206%20TAHUN%202011%20TENTANG%20KETAH.pdf
+sha256: 7306424fe727d7473aa8495196c579e478b25f9b3479c79cbdbcdd1ef67e0134
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2965
+  known: 0.989
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
