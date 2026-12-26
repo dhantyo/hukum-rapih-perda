@@ -1,0 +1,20 @@
+id: perda-prov-maluku_7_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-prov-maluku_7_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/243062/PERDA%20MALUKU%20NO%207%20TAHUN%202012%20(ekstrak).pdf
+sha256: b6b6515a3a91656ad831e4a54dc26e934b16b777f309d161f05c46119a4653b0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 34
+quality:
+  words: 2026
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
