@@ -1,0 +1,20 @@
+id: perda-kota-makassar_1_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-makassar_1_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/35028/PERDA-No.1-2016-ttg-PENGELOLAAN-AIR-LIMBAH-DOMESTIK-1.pdf
+sha256: 13d979c6d2620d007d36c3cb8df997ef1d3daaae7dc87df6a76bca061a5eadb8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 3867
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
