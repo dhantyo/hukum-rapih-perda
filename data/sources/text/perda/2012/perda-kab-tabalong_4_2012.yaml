@@ -1,0 +1,26 @@
+id: perda-kab-tabalong_4_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-tabalong_4_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/237316/PERDA%20No%204%20Tahun%202012%20edit%20searchable.pdf
+sha256: 0302e1fc39f23b88ff2a3d7acdf22e0a611d364bd2b6f548d79d8d3f975a38c2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2332
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
