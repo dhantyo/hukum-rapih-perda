@@ -1,0 +1,26 @@
+id: perda-kota-mojokerto_6_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-mojokerto_6_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/24385/PERDA%206%20TAHUN%202017.pdf
+sha256: a874aa9f7e9c4eb7006ea55fd9bb15ee660dffe2288c41c5527c285657b2c52d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3108
+  known: 0.966
+  low_pages: []
+  doubtful_pages: [3, 12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

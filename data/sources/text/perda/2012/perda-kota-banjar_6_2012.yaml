@@ -1,0 +1,20 @@
+id: perda-kota-banjar_6_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-banjar_6_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/160898/LEMDA%20NOMOR%206%20TAHUN%202012%20TENTANG%20PERUBAHAN%20STATUS%20DESA%20SITUBATU.pdf
+sha256: 09a135f3c046c1ba03d9b7a3ea91d286f79bdc9bf10142b52c42cca3b971e727
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+quality:
+  words: 1638
+  known: 0.974
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

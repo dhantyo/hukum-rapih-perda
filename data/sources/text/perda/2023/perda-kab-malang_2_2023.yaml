@@ -1,0 +1,20 @@
+id: perda-kab-malang_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-malang_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/345311/Perda%20Kab.%20Malang%20Nomor%202%20Tahun%202023.pdf
+sha256: 45f9f428e751584402c5218fd29809212a3b9589ac7293cf6715aed03f43a825
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 34
+quality:
+  words: 5145
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

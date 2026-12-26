@@ -1,0 +1,26 @@
+id: perda-kab-kebumen_11_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-kebumen_11_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/413267/Perda%20Kabupaten%20Kebumen%20Tahun%202025%20Nomor%2011.pdf
+sha256: a8b2b553e9fd15f9939aaff1c046213c30344fd4c33fc57b9a12faa4dc886ec3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 1103
+ocr:
+  engine: indra
+  version: 1
+  pages: [12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 232330
+  known: 0.978
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
