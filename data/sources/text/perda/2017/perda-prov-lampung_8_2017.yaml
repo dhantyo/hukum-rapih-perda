@@ -1,0 +1,26 @@
+id: perda-prov-lampung_8_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-prov-lampung_8_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/104953/Perda%208_2017%20Kawasan%20Tanpa%20Rokok.pdf
+sha256: 45d0bb98b7a4a6bd8584b6fc64445203614a623ee35b8934d3ccfee87ef06b15
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3428
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
