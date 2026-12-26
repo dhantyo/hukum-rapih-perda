@@ -1,0 +1,26 @@
+id: perda-kab-poso_8_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-poso_8_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/261209/(423)%20Perda%20No.%2008%20Tahun%202021_Perencanaan,%20Pelaksanaan%20Pembangunan%20Kawasan%20Perdesaan,%20Pemanfaatan%20dan%20Pendayagunaan.pdf
+sha256: 833d2ec5d5e921295df42d41a9fdea03805c5732e366da68f4d7292fa2b291a4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1696
+  known: 0.97
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

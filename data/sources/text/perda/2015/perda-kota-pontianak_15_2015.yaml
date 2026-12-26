@@ -1,0 +1,20 @@
+id: perda-kota-pontianak_15_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-pontianak_15_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/9606/Perda%20No%2015%20Tahun%202015_Kota%20Pontianak.pdf
+sha256: 15ea83704aef11dd21a352fe1564889fb90fdd0164a208cd9c14744c96ed0bd9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 23
+quality:
+  words: 5122
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

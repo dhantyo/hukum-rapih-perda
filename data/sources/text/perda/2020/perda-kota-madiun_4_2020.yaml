@@ -1,0 +1,20 @@
+id: perda-kota-madiun_4_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-madiun_4_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/141829/Perwal%204%20tahun%202020%20SOTK%20Sekretariat%20Daerah.pdf
+sha256: 4c80b80fc460c559d8fdf7b108e86fde284a18fe11c326a742925161cf13c763
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 37
+quality:
+  words: 5691
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

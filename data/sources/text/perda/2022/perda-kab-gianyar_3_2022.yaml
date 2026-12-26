@@ -1,0 +1,20 @@
+id: perda-kab-gianyar_3_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-gianyar_3_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/210047/2022pd5104003.pdf
+sha256: 985e5dd0edd12a8e9e623ed83ecd5c392f18134bcfe0f62a0f3ad9f1893830bd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 31
+quality:
+  words: 3885
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [29, 30]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 29: a picture and no text', 'page 30: a picture and no text']

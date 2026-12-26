@@ -1,0 +1,20 @@
+id: perda-kab-ciamis_3_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-ciamis_3_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/170613/peraturan-daerah-kabupaten-ciamis-nomor-3-tahun-2021-tentang-kesejahteraan-lanjut-usia.pdf
+sha256: 0158d49148f1ec47a243f8c0150b04563f2b78dcccf3f7f229d2dc17fb40ac88
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+quality:
+  words: 4077
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-ciamis_11_2003
+jenis: perda
+tahun: '2003'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2003/perda-kab-ciamis_11_2003.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/356875/PERDA%2011%20TAHUN%202003%20RET%20PENYELENGGARAAN%20POS%20DAN%20TELEKOMUNIKASI.pdf
+sha256: 3d8b98f0c58fdd62c0642c525eb7c1c671e177f4c3c8c9ee0624ae2ea56dd2f5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 24
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2650
+  known: 0.983
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

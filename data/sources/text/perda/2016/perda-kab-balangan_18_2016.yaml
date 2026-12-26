@@ -1,0 +1,26 @@
+id: perda-kab-balangan_18_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-balangan_18_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/274664/PERDA%20NO.%2018%20TTG%20PENGANGKATAN%20PERANGKAT%20DESA%20edit.pdf
+sha256: 662941d68f2fac8124f09c3595664c2aefbc2fa1be3b188593b87434203a4be8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1988
+  known: 0.975
+  low_pages: []
+  doubtful_pages: [12]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

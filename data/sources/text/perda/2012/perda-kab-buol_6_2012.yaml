@@ -1,0 +1,26 @@
+id: perda-kab-buol_6_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-buol_6_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/66859/Perda%20Buol%20Nomor%206%20Tahun%202012%20Retirbusi%20HO.pdf
+sha256: a610d99e8c7dff3faca4a38728aae33e8fefb92ba02a3af00622237042b14a9d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3965
+  known: 0.955
+  low_pages: [13]
+  doubtful_pages: [8, 10, 11, 12, 13, 15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 13: under 70% of its words known']

@@ -1,0 +1,29 @@
+id: perda-kota-lubuk-linggau_3_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-lubuk-linggau_3_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/56814/Perda%20Nomor%203%20Tahun%202017%20tentang%20Penataan%20Lembaga%20Kemasyarakatan%20Kelurahan.pdf
+sha256: 0833c61bb00335cdabc1197b73033b8752cb23dd92419f72034bd1591c1f17c8
+bpk_sha256: 5b766dcf5bd79c04b4ff31877b4d170cfd1fb91d4290b7745ccd22e0acf19c48
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 34
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6356
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
