@@ -1,0 +1,27 @@
+id: perda-kab-temanggung_1_1998
+jenis: perda
+tahun: '1998'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1998/perda-kab-temanggung_1_1998.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/333667/PERDA_kab__No_1_Tahun_1998_compressed_ocr.pdf
+sha256: 90b08b91dec49a8ac7434e868e0947b944aa87e6c863c2130333e95b32b48091
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 27
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5491
+  known: 0.951
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
