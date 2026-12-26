@@ -1,0 +1,20 @@
+id: perda-kab-blitar_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-blitar_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/9940/Perda%20No%202%20th%202016%20ttg%20Penyelenggaraan%20Pendidikan.pdf
+sha256: 33ebe2bfb772b19153ac230489837a7b902ea2038189ad87f676a445e57c1346
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 24
+quality:
+  words: 4212
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
