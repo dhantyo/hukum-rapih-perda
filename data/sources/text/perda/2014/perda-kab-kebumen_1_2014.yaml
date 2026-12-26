@@ -1,0 +1,20 @@
+id: perda-kab-kebumen_1_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-kebumen_1_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/215454/Retribusi%20Pengolahan%20Limbah%20Cair.pdf
+sha256: c2cfae0e001a0351d73f96cda946b34710bc170e06720035c5e1d73a4c9e7c0a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+quality:
+  words: 3422
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
