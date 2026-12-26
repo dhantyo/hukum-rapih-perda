@@ -1,0 +1,26 @@
+id: perda-kota-banjarmasin_15_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-banjarmasin_15_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/70903/perda%20no%2015%20th%202017%20Pencabutan%20Perda%20Izin%20Gangguan.pdf
+sha256: 06061c0064151956f4c29a33d12691159155da7a55b124c5e0c2671b2dcf9c23
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 2
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 427
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

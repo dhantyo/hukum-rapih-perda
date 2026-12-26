@@ -1,0 +1,26 @@
+id: perda-prov-riau_4_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-riau_4_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/228411/perda%20no%204%20tahun%202009%20kuansing.pdf
+sha256: b41038f7950b1bc5d5572bcdc894b365cc471ff60dd9a148cab8fb66c95b66f2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5033
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

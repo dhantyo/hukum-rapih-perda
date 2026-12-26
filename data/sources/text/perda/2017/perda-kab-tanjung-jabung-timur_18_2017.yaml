@@ -1,0 +1,26 @@
+id: perda-kab-tanjung-jabung-timur_18_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-tanjung-jabung-timur_18_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/85272/42perda-no-18-tahun-2017-perlindungan-dan-pengelolaan-linkungan-hidup.pdf
+sha256: 49524ce116ef20161b0b444c13e787a595dd24a393f14589a8968bcce7d164d7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4749
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

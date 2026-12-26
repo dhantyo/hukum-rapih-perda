@@ -1,0 +1,20 @@
+id: perda-kab-gunung-mas_5_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-gunung-mas_5_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/903/PerdaNo.5%20Thn%202016%20ttg%20Penyertaan%20Modal%20Pemerintah%20Kab.%20Gunung%20Mas%20Pada%20PT%20Bank%20Pembangunan%20Daerah%20Kalteng.pdf
+sha256: 327cf3cf12a57b5ccad7e44e86c9d74acb03b8b410a0baedf51c5dae2875f8a5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+quality:
+  words: 1908
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

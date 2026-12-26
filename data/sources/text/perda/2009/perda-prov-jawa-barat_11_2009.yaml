@@ -1,0 +1,22 @@
+id: perda-prov-jawa-barat_11_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-prov-jawa-barat_11_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/389172/Perda%20Jabar%20No.%2011%20Tahun%202009.pdf
+sha256: 078ee178f3d8f194925040cd5a3016ca2b6b6e61cecd672f0b53bedd137a31f2
+bpk_sha256: 985e0ac0055e4536a2afc87025a2b8e625b123e7f553e50ce5a7a64fa2be1ebd
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+quality:
+  words: 2206
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

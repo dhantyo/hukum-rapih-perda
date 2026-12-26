@@ -1,0 +1,20 @@
+id: perda-kab-tanah-laut_3_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-tanah-laut_3_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/1800/PERDA%20RTRW%20TALA-2016.pdf
+sha256: 3dca10ed292e401d2f7d396ac9a3653104d2e03d7a3b6a555a5ca9b2af565a29
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 118
+quality:
+  words: 30027
+  known: 0.956
+  low_pages: [99]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 99: under 70% of its words known']

@@ -1,0 +1,22 @@
+id: perda-kab-kulon-progo_7_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-kulon-progo_7_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/298480/Perda%20Kulon%20Progo%20No%207%20th%202022.pdf
+sha256: 4cf1f14b3533a995e38a328e5fa9ded9dedb99bb804a58517478d93deb12bb39
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 98
+quality:
+  words: 16969
+  known: 0.944
+  low_pages: [43, 53, 54, 64]
+  doubtful_pages: []
+  blank_pages: [96]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 43: under 70% of its words known', 'page 53: under 70% of its words known', 'page 54:
+    under 70% of its words known', 'page 64: under 70% of its words known', 'page 96: a picture and no
+    text']

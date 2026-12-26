@@ -1,0 +1,26 @@
+id: perda-kab-konawe_5_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-konawe_5_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/266352/Perda%20Konawe%20No.%2005%20Tahun%202013.pdf
+sha256: 353e57fa1500ca6f879e5596c4ee2711ac4be2b95235b5f59a7b5e15c6dd865a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1204
+  known: 0.978
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
