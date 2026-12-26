@@ -1,0 +1,20 @@
+id: perda-kab-tanggamus_7_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kab-tanggamus_7_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/107898/Perda%20Nomor%2007%20Tahun%202006.pdf
+sha256: 30ecbcc7b4ce8e56e581b62cfe3d2c1c1b9226b47a61033fd47ec80ef40576d1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+quality:
+  words: 965
+  known: 0.978
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [6]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 6: a picture and no text']

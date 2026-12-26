@@ -1,0 +1,27 @@
+id: perda-kab-teluk-bintuni_4_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-teluk-bintuni_4_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/416334/PERDA%20TELUK%20BINTUNI%20NOMOR%204%20TAHUN%202025%20TENTANG%20RENCANA%20PEMBANGUNAN%20JANGKA%20MENENGAH%20DAERAH%20TAHUN%202025-2029.pdf
+sha256: cb5395780f4e1ddf3ff6d4232fb0a2e3f24ef3a88f96fed16247ba7ab2ded866
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 270
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 14, 24, 34, 134, 177, 267, 270]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 44874
+  known: 0.988
+  low_pages: [1, 14, 270]
+  doubtful_pages: [1, 14, 270]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1: under 70% of its words known', 'page 14: under 70% of its words known', 'page 270:
+    under 70% of its words known']

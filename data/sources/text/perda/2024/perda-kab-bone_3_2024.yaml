@@ -1,0 +1,26 @@
+id: perda-kab-bone_3_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-bone_3_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/369777/PERDA%20KABUPATEN%20BONE%20NOMOR%203%20TAHUN%202024%20TENTANG%20PERUBAHAN%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TA%202024.pdf
+sha256: a494b4292f27809d5e98ee93e0b1cc93a836660d1c9c366d1c70a954cf62a813
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2754
+  known: 0.993
+  low_pages: []
+  doubtful_pages: [16]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

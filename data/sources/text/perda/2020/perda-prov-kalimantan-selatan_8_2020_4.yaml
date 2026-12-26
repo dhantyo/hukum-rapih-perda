@@ -1,0 +1,20 @@
+id: perda-prov-kalimantan-selatan_8_2020_4
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-kalimantan-selatan_8_2020_4.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/286702/5%20LAMPIRAN%20V%20%20balai%20penerapan%20mutu%20perikanan%20fix.pdf
+sha256: 4d2eaff68e93c45b8a3dc598ba61cb6ef634ee53780266bf123f271e4c86fcd1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 1
+quality:
+  words: 286
+  known: 0.759
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [76% of the words are known]

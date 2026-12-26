@@ -1,0 +1,26 @@
+id: perda-kab-nias_1_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kab-nias_1_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/252965/KAB_NIAS_1_2005_compare.pdf
+sha256: 17c01a89b9acc33603ac2e6a30a53ef40220987ffa7e543ab042fa664cf76068
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 796
+  known: 0.966
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

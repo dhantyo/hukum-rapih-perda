@@ -1,0 +1,26 @@
+id: perda-kab-sarolangun_32_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-sarolangun_32_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/257778/606.%20PERBUP%20NO%2032%20TAHUN%202012.pdf
+sha256: fea2bc25fa5fd41965f44c5309530292d92a8afffdc75282df2c91940c1c4956
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2005
+  known: 0.943
+  low_pages: []
+  doubtful_pages: [7, 8, 9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

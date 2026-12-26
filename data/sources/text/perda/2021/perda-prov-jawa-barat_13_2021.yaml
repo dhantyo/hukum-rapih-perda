@@ -1,0 +1,21 @@
+id: perda-prov-jawa-barat_13_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-prov-jawa-barat_13_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/198699/2021pd0030013.pdf
+sha256: 17a202741accca3fc66de8dc2a97dd87a25f24ca098fbba5c6a7eade47d86d24
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 429
+quality:
+  words: 98615
+  known: 0.992
+  low_pages: [12, 14, 19, 22]
+  doubtful_pages: []
+  blank_pages: []
+  maps: [11, 18]
+  languages: {}
+verdict: poor
+problems: ['page 12: under 70% of its words known', 'page 14: under 70% of its words known', 'page 19:
+    under 70% of its words known', 'page 22: under 70% of its words known']

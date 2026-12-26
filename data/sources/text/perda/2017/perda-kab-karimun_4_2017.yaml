@@ -1,0 +1,26 @@
+id: perda-kab-karimun_4_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-karimun_4_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/97971/PERATURAN%20DAERAH%20KABUPATEN%20KARIMUN%20NOMOR%204%20TAHUN%202017%20TENTANG%20PERTANGGUNGJAWABAN%20PELAKSANAAN%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20KABUPATEN%20KARIMUN%20TAHUN%20ANGGARAN%202016.pdf
+sha256: 15ab0d51542560061bdef4292a7729a163de4900dbe703961b8c966843ed571f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1591
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-samarinda_2_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-samarinda_2_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/183203/LD.%20Perda%20No.2%20Th.2018%20Ttg%20Penataan%20Menara%20Telekomunikasi.pdf
+sha256: 020ef8abd668d64a398de3947414be26b6bf5ddcde10b2b397e711130c92d233
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 28
+quality:
+  words: 3917
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

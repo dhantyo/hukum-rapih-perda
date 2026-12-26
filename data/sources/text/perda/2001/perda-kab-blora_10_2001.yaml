@@ -1,0 +1,26 @@
+id: perda-kab-blora_10_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-blora_10_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/346092/10.%20Tata%20Cara%20.pdf
+sha256: 55c1c82c8be92c1d9714e936287a8d7228d2f4945104d2ce8a4b65fc09af7c50
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2431
+  known: 0.974
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

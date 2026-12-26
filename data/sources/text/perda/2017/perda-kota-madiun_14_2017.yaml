@@ -1,0 +1,20 @@
+id: perda-kota-madiun_14_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-madiun_14_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/85268/Perda%20No%2014%20tentang%20Penyediaan,%20Penyerahan%20dan%20Pengelolaan%20Prasarana,%20Sarana%20dan%20Utilitas%20Perumahan%20dan%20Permukiman.pdf
+sha256: 1d393a9e52ad3deabbd7de3f1b4b6cfa5ce1240adbb5e9b806e7829d4ca9972e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+quality:
+  words: 3103
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

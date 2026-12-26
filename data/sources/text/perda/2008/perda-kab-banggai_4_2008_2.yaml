@@ -1,0 +1,21 @@
+id: perda-kab-banggai_4_2008_2
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-banggai_4_2008_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/63151/LAMPIRAN%20PERDA%204-2008%20ttg%20STRUKTUR%20DINAS-DINAS.pdf
+sha256: 3bd195b55bfb1954e5d13eddb8876375b56bcdd1533ad822d723bfc444d60285
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+quality:
+  words: 1911
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [2, 3, 4, 5]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 2: a picture and no text', 'page 3: a picture and no text', 'page 4: a picture and no
+    text', 'page 5: a picture and no text']

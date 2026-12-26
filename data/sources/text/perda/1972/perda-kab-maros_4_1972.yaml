@@ -1,0 +1,20 @@
+id: perda-kab-maros_4_1972
+jenis: perda
+tahun: '1972'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1972/perda-kab-maros_4_1972.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/403083/Perda%20Nomor%204%20Tahun%201972.pdf
+sha256: 2d5d9781e15a0997d736c05b0ca4e48fb6a51daabb5f7513594f48320518f77e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+quality:
+  words: 579
+  known: 0.896
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [90% of the words are known]

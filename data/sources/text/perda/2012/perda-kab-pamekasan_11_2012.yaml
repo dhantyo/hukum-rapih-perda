@@ -1,0 +1,26 @@
+id: perda-kab-pamekasan_11_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-pamekasan_11_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/49968/PERDA%20NOMOR%2011%20TAHUN%202012-PERUBAHAN%20ATAS%20PERDA%203-2008%20TTG%20PENYERTAAN%20MODAL%20DAERAH%20PADA%20PERSEROAN%20TERBATAS%20BANK%20JATIM.pdf
+sha256: 7896d467c201809f1479a6fe7c92dfa00e7300ca71183be937a18d9f690ff26c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 815
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

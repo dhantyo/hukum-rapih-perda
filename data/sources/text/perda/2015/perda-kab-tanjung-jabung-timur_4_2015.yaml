@@ -1,0 +1,26 @@
+id: perda-kab-tanjung-jabung-timur_4_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-tanjung-jabung-timur_4_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/248216/229.%20Perda%20_4_2015.pdf
+sha256: 2424a00c70252399a55b92e46ddd41dfce78d35aa61966e70246c726a0b7b3d2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2131
+  known: 0.975
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

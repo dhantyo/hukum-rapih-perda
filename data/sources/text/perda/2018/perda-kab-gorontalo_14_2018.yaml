@@ -1,0 +1,26 @@
+id: perda-kab-gorontalo_14_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-gorontalo_14_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/263844/PERDA%20Gorontalo%20No%2014%20th%202018%20ttg%20Penyertaan%20Modal%20PT%20Global%20Gorontalo%20Gemilang-ocr.pdf
+sha256: 660b415fb495c1d49be36d3f464e2b4e8dbd6267649e174444ef92db4d42e2a0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 828
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

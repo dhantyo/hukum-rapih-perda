@@ -1,0 +1,26 @@
+id: perda-kab-magelang_7_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-magelang_7_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/299676/Perda%20Mgl%207_2022.pdf
+sha256: 327ef54ba98f1558f69f965aa786e7ea4af53ed7121f4185df7d4d2d9e58b4f8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1150
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-kepulauan-aru_11_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-kepulauan-aru_11_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/231786/PERDA%20ARU%20NO.%2011%20TAHUN%202017%20(ekstrak).pdf
+sha256: 150d57a25ebafcf7f7b35aa924e59dcf00f8ca9fb8c452d1215e810c8bcec44c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1363
+  known: 0.948
+  low_pages: []
+  doubtful_pages: [8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
