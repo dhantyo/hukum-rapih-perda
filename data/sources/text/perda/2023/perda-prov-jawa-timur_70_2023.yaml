@@ -1,0 +1,20 @@
+id: perda-prov-jawa-timur_70_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-prov-jawa-timur_70_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/328606/2023pg003500704.pdf
+sha256: 526a1552d4216d44a1523cfacaa2b203b0a9bd41ad63a175890a43a69305537f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 1718
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

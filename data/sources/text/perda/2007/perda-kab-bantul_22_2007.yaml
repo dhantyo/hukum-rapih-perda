@@ -1,0 +1,20 @@
+id: perda-kab-bantul_22_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-bantul_22_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/5334/Perda%20Kab%20Bantul%20No.%2022%20Tahun%202007%20tentang%20Pamong%20Desa.pdf
+sha256: 7a0761046a458e332597146da34f0913ab1d6a28a9e79b964c5e65bbcd49dc09
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+quality:
+  words: 5053
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [20]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 20: a picture and no text']
