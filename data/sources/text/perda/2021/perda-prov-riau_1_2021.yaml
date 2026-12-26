@@ -1,0 +1,26 @@
+id: perda-prov-riau_1_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-prov-riau_1_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/319269/Perda%20No%201%20Tahun%202021%20S.PDF
+sha256: 8a4169fcf0541cf9fdedd38ee72511d4f4d0416c0f27665f63a54b659ab98fdd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1507
+  known: 0.977
+  low_pages: []
+  doubtful_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-bukittinggi_4_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-bukittinggi_4_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/9540/Perda%20No.%205%20Tahun%202015.pdf
+sha256: b6908d05cf3d69e56eba544cf9daf9b5c14c7201f3276fb4ab584802ca8c9053
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+quality:
+  words: 776
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

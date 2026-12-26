@@ -1,0 +1,26 @@
+id: perda-kota-mojokerto_8_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-mojokerto_8_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/340505/PERWALI%20NOMOR%208%20TAHUN%202023%20TENTANG%20PEMBERIAN%20TAMBAHAN%20PENGHASILAN%20BAGI%20GURU%20DAN%20TENAGA%20KEPENDIDIKAN%20KOTA%20MOJOKERTO.pdf
+sha256: bdb17ee08c25108e1fcb9e116a09dbdd4f3eca9137fcb2b23664a537aa1e8d15
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1608
+  known: 0.978
+  low_pages: []
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-tomohon_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-tomohon_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/285253/Perda%20No.%201%20Tahun%202018.pdf
+sha256: 47235d5b63d13f288a8de1477f63ade076bef5d304930d546fc1f1280c2eca3a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 24
+quality:
+  words: 4000
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
