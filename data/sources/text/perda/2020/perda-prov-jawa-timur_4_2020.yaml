@@ -1,0 +1,20 @@
+id: perda-prov-jawa-timur_4_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-jawa-timur_4_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/312791/Perda%20No.%204%20Tahun%202020%20tentang%20PAPBD%202020.pdf
+sha256: 4bf6cce1b255a51c724e0810479825f67be1fea2cd10f00834f7821fe15fa6fc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 22
+quality:
+  words: 3761
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

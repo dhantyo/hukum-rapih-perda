@@ -1,0 +1,20 @@
+id: perda-kab-poso_10_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-poso_10_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/23444/LD%20Perda%20No%2010%20Tahun%202015.pdf
+sha256: 6e8e1ca87635c49a29a3ffc7512081edbc3a20cfabc89095b9bb9c10d83bdbbe
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+quality:
+  words: 2036
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

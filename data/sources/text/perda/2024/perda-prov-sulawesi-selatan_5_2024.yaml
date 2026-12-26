@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-selatan_5_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-prov-sulawesi-selatan_5_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/399076/PERDA%205%20TAHUN%202024-RENCANA%20PERLINDUNGAN%20DAN%20PENGELOLAAN%20LINGKUNGAN%20HIDUP%20.pdf
+sha256: 575d070c8c190de4f23e6d944f795c20e8e05aac11c79388d6cfa1ef3efb3b17
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3830
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
