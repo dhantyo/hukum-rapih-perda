@@ -1,0 +1,20 @@
+id: perda-kota-padang-panjang_01_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kota-padang-panjang_01_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/34384/PERDA%201%20TAHUN%202014%20tentang%20APBD%202014.pdf
+sha256: 4f341e639654268891a0e5377a282beeaf7773347537cd85b0c0f7fefc11678f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 1794
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

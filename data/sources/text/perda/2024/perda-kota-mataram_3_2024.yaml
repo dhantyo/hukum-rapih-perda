@@ -1,0 +1,26 @@
+id: perda-kota-mataram_3_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kota-mataram_3_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/375778/PERDA%20NOMOR%203%20TAHUN%202024%20tentang%20Penyelenggaraan%20Perlindungan%20Anak.pdf
+sha256: a5e5d6f8dd70ba68a6e9237cebb7edc8e4a1f8b3ff6e3acd88346bf6a3d59e9f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 30
+ocr:
+  engine: indra
+  version: 1
+  pages: [26]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6419
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

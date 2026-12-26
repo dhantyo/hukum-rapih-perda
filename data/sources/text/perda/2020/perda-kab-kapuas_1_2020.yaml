@@ -1,0 +1,26 @@
+id: perda-kab-kapuas_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-kapuas_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/346716/Perda%20Kapuas%20No%201%20Tahun%202020.pdf
+sha256: 7a9f05b40b0d636bd1c5f5c77a1bd15ee98959ccd2afe3eaca06e071eb7ecb53
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1735
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

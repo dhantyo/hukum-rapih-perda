@@ -1,0 +1,26 @@
+id: perda-kab-luwu_8_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-luwu_8_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/298703/perdakabluwunomor8tahun2019.pdf
+sha256: a3aa65d3c099d6ca828902ba520660c76c1983d4b4e246a84c1d5a37087291ca
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1903
+  known: 0.953
+  low_pages: []
+  doubtful_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
