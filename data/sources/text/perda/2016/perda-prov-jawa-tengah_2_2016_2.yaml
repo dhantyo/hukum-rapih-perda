@@ -1,0 +1,22 @@
+id: perda-prov-jawa-tengah_2_2016_2
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-prov-jawa-tengah_2_2016_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/10604/perda_2_th_2016_penjelasan.pdf
+sha256: f1a4f250d495e6530cf44414fff60e8673f2e3c79e5c50ef232fda2c3825d71f
+bpk_sha256: 78c9056545c696da7a292ef4bc019fd1aea1cd00f23150f0477864d306abb13e
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+quality:
+  words: 2345
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

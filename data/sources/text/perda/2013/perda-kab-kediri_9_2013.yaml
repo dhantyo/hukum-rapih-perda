@@ -1,0 +1,29 @@
+id: perda-kab-kediri_9_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-kediri_9_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/29575/PERDA%209%20TAHUN%202013.pdf
+sha256: 25323b9d78e72c4af7b7f65765eccf9bddfaa858d8e15b261b1cb4c43c541d1f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2589
+  known: 0.669
+  low_pages: [2, 4, 6, 8, 10, 12, 14, 16]
+  doubtful_pages: [2, 4, 6, 8, 10, 12, 14, 16]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: bad
+problems: [67% of the words are known, 'page 2: under 70% of its words known', 'page 4: under 70% of its
+    words known', 'page 6: under 70% of its words known', 'page 8: under 70% of its words known', 'page
+    10: under 70% of its words known', 'page 12: under 70% of its words known', 'page 14: under 70% of
+    its words known', 'page 16: under 70% of its words known']
