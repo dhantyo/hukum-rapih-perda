@@ -1,0 +1,26 @@
+id: perda-prov-lampung_10_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-prov-lampung_10_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/104948/Perda%2010_2017%20Bentuk%20%26%20Susun%20Organisasi%20Badan%20Penyelenggara%20KORPRI%20%26%20Layanan%20Barjas.pdf
+sha256: 496a78fbbd3b92d343d3f2b34808d68fe49cc43ca864dd375387e1912ce7dc30
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4059
+  known: 0.963
+  low_pages: []
+  doubtful_pages: [18]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

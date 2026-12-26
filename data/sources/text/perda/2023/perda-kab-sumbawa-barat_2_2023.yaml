@@ -1,0 +1,26 @@
+id: perda-kab-sumbawa-barat_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-sumbawa-barat_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/367485/PERDA%20KABUPATEN%20SUMBAWA%20BARAT%20NOMOR%202%20TAHUN%202023%20TENTANG%20PEMBERIAN%20NAMA%20JALAN%20DAN%20BANGUNAN.pdf
+sha256: 764e26868c53754e638e47062e51fbbfb64fcbc56f69b59b3b41d9b896214626
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2120
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

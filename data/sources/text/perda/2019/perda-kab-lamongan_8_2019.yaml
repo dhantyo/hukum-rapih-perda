@@ -1,0 +1,26 @@
+id: perda-kab-lamongan_8_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-lamongan_8_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/240633/8%20BADAN%20USAHA%20MILIM%20DESA.pdf
+sha256: 506deee7fa890a927fec3b08f18e0a9bfa90197d4259610cefe1d39fae2945d0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 26
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3765
+  known: 0.989
+  low_pages: []
+  doubtful_pages: [21]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
