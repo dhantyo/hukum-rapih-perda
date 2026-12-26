@@ -1,0 +1,26 @@
+id: perda-kota-ambon_16_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-ambon_16_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/322312/PERDA%20NO.%2016%20TAHUN%202022.pdf
+sha256: 98626ebda6ebf359bc136d561a3ee490d3f2b13c5711ab78a236591071a2f437
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2459
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

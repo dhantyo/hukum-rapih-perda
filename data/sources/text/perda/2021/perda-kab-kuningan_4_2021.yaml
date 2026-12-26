@@ -1,0 +1,28 @@
+id: perda-kab-kuningan_4_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-kuningan_4_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/253393/peraturan-daerah-kabkuningan-no-4-thn-2021-ttng-pertanggungjawaban-pelaksanaan-anggaran-pendapatan.pdf
+sha256: 8af57e0eb38dc339f3e430d66998e68e8209768bf1d35556fe27d7ae90b6f5ad
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 32
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3116
+  known: 0.97
+  low_pages: []
+  doubtful_pages: [15, 18]
+  blank_pages: [29, 30, 32]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 29: a picture and no text', 'page 30: a picture and no text', 'page 32: a picture and
+    no text']

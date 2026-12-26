@@ -1,0 +1,26 @@
+id: perda-kab-kepulauan-yapen_2_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-kepulauan-yapen_2_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/242140/Perbup%20Kepulauan%20Yapen%20Noomor%202%202014.pdf
+sha256: bc78e9911d2ae118ef40552a4c77150aea661b5b87a9060ec3b195b969e46f07
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1302
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
