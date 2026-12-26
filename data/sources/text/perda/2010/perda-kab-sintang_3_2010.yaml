@@ -1,0 +1,28 @@
+id: perda-kab-sintang_3_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-sintang_3_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/285390/Perda%203%20Tahun%202010%20Tentang%20Perubahan%20APBD%20TA%202010.pdf
+sha256: dcbec6f980d5bfb80e42616d137b557458d2bbfbddf5db29072fcf08b3261b16
+bpk_sha256: ead1908f51f361b515391bf596795eab2440e1b82dc98d3ff8e34cefb72bc32a
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2232
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

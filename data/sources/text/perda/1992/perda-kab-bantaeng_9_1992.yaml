@@ -1,0 +1,26 @@
+id: perda-kab-bantaeng_9_1992
+jenis: perda
+tahun: '1992'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1992/perda-kab-bantaeng_9_1992.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/396221/PERDA%20NOMOR%2009%20TAHUN%201992%20RENCANA%20UMUM%20TATA%20RUANG%20IBU%20KOTA%20KECAMATAN%20BANTAENG.pdf
+sha256: 8cbf5be34aa072d9b5d3d17e145c8752320f3c953a1f42a4d46122b36707e762
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1066
+  known: 0.889
+  low_pages: []
+  doubtful_pages: [1, 4, 7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [89% of the words are known]

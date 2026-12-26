@@ -1,0 +1,20 @@
+id: perda-kota-pasuruan_4_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-pasuruan_4_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/84455/Perda.4-2017.Hak%20Keuangan%20%26%20Administratif%20Pimpinan%20%26%20Anggota%20DPRD.pdf
+sha256: 93f615de42aed9ec54ea9c97829d6a1debcb08f52f9402fd1042231582211eb9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 31
+quality:
+  words: 5003
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

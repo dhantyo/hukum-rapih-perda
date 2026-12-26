@@ -1,0 +1,29 @@
+id: perda-kab-purbalingga_12_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-purbalingga_12_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/244947/NO%2012%20TAHUN%202019.pdf
+sha256: d756ae7e8e8d14dfbd7039fd84d2a900a2a199c17680dc55f88146785cb8218b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 36
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3923
+  known: 0.924
+  low_pages: [9]
+  doubtful_pages: [8, 9, 13, 17, 25, 27, 28, 30, 31, 33, 34, 35, 36]
+  blank_pages: [11, 14, 16, 18, 20, 22, 24]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 9: under 70% of its words known', 'page 11: a picture and no text', 'page 14: a picture
+    and no text', 'page 16: a picture and no text', 'page 18: a picture and no text', 'page 20: a picture
+    and no text', 'page 22: a picture and no text', 'page 24: a picture and no text']

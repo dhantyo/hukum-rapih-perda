@@ -1,0 +1,27 @@
+id: perda-kab-kerinci_4_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-kerinci_4_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/29210/Perda-Kab.-Kerinci-No.4-Th-2008-ttg-Organisasi-Dinas-Daerah.pdf
+sha256: 6d4240d7f3ac765637782b9da87f78b98d9b2d84781782e5d5d12d80cc3b9f8e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 28
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4647
+  known: 0.917
+  low_pages: [24]
+  doubtful_pages: [9, 10, 13, 24, 27]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 24: under 70% of its words known']

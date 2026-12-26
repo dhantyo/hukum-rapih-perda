@@ -1,0 +1,20 @@
+id: perda-prov-maluku_22_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-prov-maluku_22_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/20872/22%20PERDA%20SETDA.pdf
+sha256: 6a9e316a2276374515ed371eac2fe9bf01a45009362b928febc198995cd65ea2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 19
+quality:
+  words: 4952
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
