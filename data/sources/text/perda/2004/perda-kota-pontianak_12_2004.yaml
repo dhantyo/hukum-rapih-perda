@@ -1,0 +1,26 @@
+id: perda-kota-pontianak_12_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kota-pontianak_12_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/365488/2004perda012.pdf
+sha256: 1c52e82e9b17a2da3f8731c9353dcc7e7182ef719277fa6849052017f239954c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1217
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
