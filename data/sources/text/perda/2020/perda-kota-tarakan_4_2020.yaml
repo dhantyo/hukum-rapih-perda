@@ -1,0 +1,26 @@
+id: perda-kota-tarakan_4_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-tarakan_4_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/132189/KOTA%20TARAKAN_4_2020%20TTG%20PERUBAHAN%20ATAS%20PERATURAN%20DAERAH%20NOMOR%203%20TAHUN%202012%20TENTANG%20RETRIBUSI%20PERIZINAN%20TERTENTU.pdf
+sha256: 0b3c781bc267b09cfca5add4e8b27a404e5f374e304e69bb7935534440d4d26d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2092
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

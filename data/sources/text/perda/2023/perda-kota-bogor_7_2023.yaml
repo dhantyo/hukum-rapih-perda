@@ -1,0 +1,28 @@
+id: perda-kota-bogor_7_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-bogor_7_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/351851/PERDA%20NO%207%20TAHUN%202023%20TENTANG%20RNCANA%20PERLINDUNGAN%20DAN%20PENGELOLAAN%20LINGKUNGAN%20HIDUP%20TAHUN%202023-2053.pdf
+sha256: c5150206bb6ecb336ea32fbf09f5dec0480d93efae2bdd8f82e67fab1142afb1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 313
+ocr:
+  engine: indra
+  version: 1
+  pages: [16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 66331
+  known: 0.953
+  low_pages: [54, 86, 105, 113, 168, 169, 170]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 54: under 70% of its words known', 'page 86: under 70% of its words known', 'page 105:
+    under 70% of its words known', 'page 113: under 70% of its words known', 'page 168: under 70% of its
+    words known', 'page 169: under 70% of its words known', 'page 170: under 70% of its words known']

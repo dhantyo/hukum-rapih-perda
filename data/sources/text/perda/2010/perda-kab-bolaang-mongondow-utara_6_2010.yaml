@@ -1,0 +1,26 @@
+id: perda-kab-bolaang-mongondow-utara_6_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kab-bolaang-mongondow-utara_6_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/44864/Perda_6_2010.pdf
+sha256: b15c2ecab39a9dceeb4267434c751f4b1002f236eac4dd0f2ec7ee9ad9fb994d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1440
+  known: 0.985
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

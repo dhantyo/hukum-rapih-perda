@@ -1,0 +1,26 @@
+id: perda-kota-blitar_7_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-blitar_7_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/354935/Perda%20Kota%20Blitar%20No%207%20Tahun%202023.pdf
+sha256: 61e77a60c22f0c7f443ce3783d30dddb082f808d3817bfc440236f06b84076bc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2639
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

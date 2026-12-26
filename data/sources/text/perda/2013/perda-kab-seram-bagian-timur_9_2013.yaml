@@ -1,0 +1,21 @@
+id: perda-kab-seram-bagian-timur_9_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-seram-bagian-timur_9_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/25418/PERDA%20NO.%209%20TAHUN%202013_RETRIBUSI%20PELAYANAN%20KESEHATAN-rev.pdf
+sha256: 7dcfb283f50ffa6f34391e98d438c2e2110504bbcecdb0b88a881594a74d0813
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 41
+quality:
+  words: 4730
+  known: 0.941
+  low_pages: [29, 30, 31]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 29: under 70% of its words known', 'page 30: under 70% of its words known', 'page 31:
+    under 70% of its words known']

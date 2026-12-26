@@ -1,0 +1,26 @@
+id: perda-kab-luwu_79_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-luwu_79_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/242398/perbu%20no.%2079%20tahun%202018%20ttg%20rencana%20kerja%20pembangunan%20daerah.pdf
+sha256: b6827e2db688044b16451bdf94fb5516173d8896d142d617252bb68f46447d2c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1776
+  known: 0.977
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [9, 11]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 9: a picture and no text', 'page 11: a picture and no text']

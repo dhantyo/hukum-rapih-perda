@@ -1,0 +1,20 @@
+id: perda-kab-pati_3_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-pati_3_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/374610/PERDA%20KAB%20PATI%20NO%203%20Tahun%202012_ocr.pdf
+sha256: 372a79b2e2487b44258cf8abe3b0524264c4f243c9cb125883cf89c5f9deafef
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+quality:
+  words: 2457
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

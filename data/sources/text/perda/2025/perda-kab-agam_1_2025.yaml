@@ -1,0 +1,32 @@
+id: perda-kab-agam_1_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-agam_1_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/391079/Kab%20Agam__PERDANO1PERTANGGUNGJAWABANAPBD2024_compressed.pdf
+sha256: 49d5b0513d1a197361e9614bd62d8bcf1a670df93c547b19c54ed2e83df94090
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 862
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 12, 32, 35, 351, 467, 469, 472, 474, 477, 480, 748, 750, 752, 754, 756, 759, 761, 763,
+    765, 769, 771, 773, 776, 781, 782, 783, 784, 785, 786, 787, 788, 789, 790, 791, 792, 793, 794, 795,
+    796, 797, 798, 799, 800, 801, 802, 803, 804, 805, 807, 808, 809, 810, 811, 812, 813, 814, 815, 816,
+    817, 818, 819, 820, 821, 825, 826, 827, 828, 829, 830, 831, 832, 833, 857, 858, 859, 860, 861, 862]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 131284
+  known: 0.974
+  low_pages: [603, 605, 611, 618, 800, 801, 802, 860]
+  doubtful_pages: [759, 800, 801, 802, 803, 804, 809, 818, 857, 858, 859, 860, 861, 862]
+  blank_pages: [778]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 603: under 70% of its words known', 'page 605: under 70% of its words known', 'page 611:
+    under 70% of its words known', 'page 618: under 70% of its words known', 'page 800: under 70% of its
+    words known', 'page 801: under 70% of its words known', 'page 802: under 70% of its words known',
+  'page 860: under 70% of its words known', 'page 778: a picture and no text']

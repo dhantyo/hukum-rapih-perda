@@ -1,0 +1,20 @@
+id: perda-prov-jawa-barat_7_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-prov-jawa-barat_7_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/194047/perda%20no.7%20tahun%202014.pdf
+sha256: 5cfc8979ddb10237ad03d607d528aedb4f0541dfd235a365ccc0ac93ff391a4a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 33
+quality:
+  words: 8020
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

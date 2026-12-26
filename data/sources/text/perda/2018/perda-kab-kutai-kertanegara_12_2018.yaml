@@ -1,0 +1,26 @@
+id: perda-kab-kutai-kertanegara_12_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-kutai-kertanegara_12_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/247886/PERDA%20NO.%2012%20TAHUN%202018%20TENTANG%20PENYERTAAN%20MODAL%20PEMERINTAHAN%20DAERAH%20PADA%20BADAN%20USAHA%20MILIK%20DAERAH%20PERSEROAN%20TERBATAS%20MAH~1.pdf
+sha256: 7534098591f0a563637aa2a4b359e25bf24c19e414fb5e6b4520ab603266001c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2280
+  known: 0.965
+  low_pages: []
+  doubtful_pages: [7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

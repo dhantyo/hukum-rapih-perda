@@ -1,0 +1,20 @@
+id: perda-kab-batang_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-batang_5_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/155943/Peraturan_Daerah_5_2020.pdf
+sha256: 2a9b694f74003b53b31a4d39be607bd41d0380f925fa2592e7b5e632d0233617
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+quality:
+  words: 1729
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

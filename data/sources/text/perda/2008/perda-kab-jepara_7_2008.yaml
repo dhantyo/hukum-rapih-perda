@@ -1,0 +1,26 @@
+id: perda-kab-jepara_7_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-jepara_7_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/325681/Perda%20Jepara%20Tahun%202008%20No%207.pdf
+sha256: 43bd4dd613b0f2b881615b0329f3ceb891703ce59582088641e9b0909ec3c7d7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1566
+  known: 0.967
+  low_pages: []
+  doubtful_pages: [8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

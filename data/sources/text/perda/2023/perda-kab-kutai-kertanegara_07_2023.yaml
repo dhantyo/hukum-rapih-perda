@@ -1,0 +1,27 @@
+id: perda-kab-kutai-kertanegara_07_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-kutai-kertanegara_07_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/346673/Perda%20Kukar%2007-2023%20ttg%20Rencana%20Tata%20Ruang%20Wilayah%20Kabupaten%20Kutai%20Kartanegara%20Tahun%202023-2042.pdf
+sha256: c856faf1124a9489b0fdfe425caacbb971e39aed6750d712b6d5c78e1c10c57f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 201
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 135]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 42770
+  known: 0.951
+  low_pages: [22, 38, 148, 171]
+  doubtful_pages: [135]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 22: under 70% of its words known', 'page 38: under 70% of its words known', 'page 148:
+    under 70% of its words known', 'page 171: under 70% of its words known']

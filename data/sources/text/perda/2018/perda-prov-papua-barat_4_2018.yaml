@@ -1,0 +1,26 @@
+id: perda-prov-papua-barat_4_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-papua-barat_4_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/111265/apbd%20ta%202019.pdf
+sha256: aab413852b75619dcb1196ce2f93d83afa5d51088ccc27992c7e4d01f645f0f4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2285
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
