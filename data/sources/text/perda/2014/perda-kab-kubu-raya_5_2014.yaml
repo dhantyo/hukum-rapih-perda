@@ -1,0 +1,26 @@
+id: perda-kab-kubu-raya_5_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-kubu-raya_5_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/274580/PERDA-NO.5-TAHUN-2014-TTG-KETAHANAN%20PANGAN.pdf
+sha256: 1ef07489348498c9d40fb335a9c6b8646ea872e6a79f98b4f8c60b13b2842d39
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3200
+  known: 0.993
+  low_pages: []
+  doubtful_pages: [13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
