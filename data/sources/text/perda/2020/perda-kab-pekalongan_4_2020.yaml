@@ -1,0 +1,23 @@
+id: perda-kab-pekalongan_4_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-pekalongan_4_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/323149/2020PD004.pdf
+sha256: d26a7d07a70ac340e5ffe7aecc11966dfe99b697b8ce2aa64aa7f8f3c75b0f80
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 1060
+quality:
+  words: 153207
+  known: 0.973
+  low_pages: [36, 756, 758, 760, 762, 764, 959, 1009]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 36: under 70% of its words known', 'page 756: under 70% of its words known', 'page 758:
+    under 70% of its words known', 'page 760: under 70% of its words known', 'page 762: under 70% of its
+    words known', 'page 764: under 70% of its words known', 'page 959: under 70% of its words known',
+  'page 1009: under 70% of its words known']

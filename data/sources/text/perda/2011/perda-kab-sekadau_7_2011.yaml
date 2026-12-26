@@ -1,0 +1,22 @@
+id: perda-kab-sekadau_7_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-sekadau_7_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/51650/PERDA-NO-7-TAHUN-2011-TTG-RETRIBUSI%20JASA%20UMUM.pdf
+sha256: 9985ae66910c7736bd08d90ab85c4056b18aa992bc58c621a79acc1255e37338
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 68
+quality:
+  words: 11097
+  known: 0.941
+  low_pages: [18, 19, 21, 22, 24, 26, 27]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 18: under 70% of its words known', 'page 19: under 70% of its words known', 'page 21:
+    under 70% of its words known', 'page 22: under 70% of its words known', 'page 24: under 70% of its
+    words known', 'page 26: under 70% of its words known', 'page 27: under 70% of its words known']

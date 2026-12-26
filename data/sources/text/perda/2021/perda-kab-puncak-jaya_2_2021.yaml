@@ -1,0 +1,20 @@
+id: perda-kab-puncak-jaya_2_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-puncak-jaya_2_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/301924/PERDA%20Nomor%202%20Tahun%202021.pdf
+sha256: e4e2d2888dc31b354ba5f473138203245961437dbaa837e604d58a034a230db4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 66
+quality:
+  words: 12558
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

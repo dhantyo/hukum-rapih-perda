@@ -1,0 +1,20 @@
+id: perda-prov-jawa-barat_6_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-prov-jawa-barat_6_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/169181/79_Perda%206%20Tahun%202016.pdf
+sha256: 6ba774a0fd3ae35e98cfb5a3589e03edd18f018395cbff5f08329c3b9f72397e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 3462
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

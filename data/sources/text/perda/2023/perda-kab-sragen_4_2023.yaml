@@ -1,0 +1,20 @@
+id: perda-kab-sragen_4_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-sragen_4_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/328124/PERDA%20Srgn%204_2023.pdf
+sha256: f99153207814c4ddfc3aecb9db6271ffc8b9e204c3333ee4e756e691a13e84d9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+quality:
+  words: 2081
+  known: 0.951
+  low_pages: [14]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 14: under 70% of its words known']

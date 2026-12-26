@@ -1,0 +1,26 @@
+id: perda-kab-kediri_3_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-kediri_3_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/418119/2026Pd3506003.pdf
+sha256: 1d9b4d1dcaaaff44ece905c801d685f8adca9a9e32666115d6420dbd4e03adb5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 24
+ocr:
+  engine: indra
+  version: 1
+  pages: [19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4589
+  known: 0.996
+  low_pages: []
+  doubtful_pages: [19]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
