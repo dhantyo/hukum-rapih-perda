@@ -1,0 +1,20 @@
+id: perda-kota-blitar_4_2015_7
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-blitar_4_2015_7.doc
+bpk_url: https://peraturan.bpk.go.id/Download/10199/LAMPIRAN%20VI%20PERATURAN%20DAERAH%20KOTA%20BLITAR.doc
+sha256: 21b4e6638231f2a7f9efaeaee249fd646ca64e2369150fdfd5919f7cbaa76e2e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+quality:
+  words: 159
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
