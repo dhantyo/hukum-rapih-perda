@@ -1,0 +1,26 @@
+id: perda-kab-lamongan_2_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-lamongan_2_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/261780/2%20PENCABUTAN%20PERDA%2029%202007%20TENTANG%20ADMINISTRASI%20KEPENDUDUKAN.pdf
+sha256: a382070804597f0ca709af9efedf8087befbdf2ede7b7ba8d9df8b9b2c464485
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1091
+  known: 0.97
+  low_pages: []
+  doubtful_pages: [4]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
