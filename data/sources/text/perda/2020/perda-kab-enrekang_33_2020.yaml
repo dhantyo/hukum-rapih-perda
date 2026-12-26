@@ -1,0 +1,28 @@
+id: perda-kab-enrekang_33_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-enrekang_33_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/238610/RKPD-Pokok-2021-KAB.-ENREKANG.pdf
+sha256: 4d6f9258fe359d38f1186752f81b915e3e698159e0537ea69441e899b34daeea
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 379
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 101545
+  known: 0.951
+  low_pages: [323, 324, 334, 335, 353, 354]
+  doubtful_pages: [1]
+  blank_pages: []
+  maps: [329, 330, 364]
+  languages: {}
+verdict: poor
+problems: ['page 323: under 70% of its words known', 'page 324: under 70% of its words known', 'page 334:
+    under 70% of its words known', 'page 335: under 70% of its words known', 'page 353: under 70% of its
+    words known', 'page 354: under 70% of its words known']

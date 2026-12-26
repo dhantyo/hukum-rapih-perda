@@ -1,0 +1,20 @@
+id: perda-kab-pati_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-pati_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/305395/Pati%20Nomor%201%20Tahun%202023%20ocr.pdf
+sha256: c8a1ff58503269e79df17db2ec51d4d8908b2f0ddcf4d7e8c8568b0cff78762d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 22
+quality:
+  words: 3346
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

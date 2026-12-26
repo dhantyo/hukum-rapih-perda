@@ -1,0 +1,26 @@
+id: perda-kota-tual_9_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-tual_9_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/241619/PERDA%20KOTA%20TUAL%20NO.%209%20TAHUN%202017%20(ekstrak).pdf
+sha256: 00cc2c2d3b8918426bbcb53546cdc83bd7b4dc7b3b2a323b1b5ab4090be9ebb3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1547
+  known: 0.948
+  low_pages: []
+  doubtful_pages: [10, 11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

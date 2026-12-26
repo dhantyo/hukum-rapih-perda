@@ -1,0 +1,26 @@
+id: perda-kab-kutai-kertanegara_2_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-kutai-kertanegara_2_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/351119/Perda%20Kukar%2002-2024%20ttg%20Perlindungan%20Produk%20Lokal.pdf
+sha256: 8aca148fe4aa59c2a169c86ade86bc9bf8aee1321a0707b38ce9855eb97586c3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3070
+  known: 0.99
+  low_pages: []
+  doubtful_pages: [13]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

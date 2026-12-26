@@ -1,0 +1,26 @@
+id: perda-kab-kutai-barat_5_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-kutai-barat_5_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/178550/Perda%20Kubar%205-2019%20ttg%20Perubahan%20Atas%20Perda%20No.%206%20Tahun%202013%20ttg%20PDAM.pdf
+sha256: da6455b8ce119afecd2cdb4f5f01ca10b10d3e5cdf4e5ad1922ea05ee9bdbd4e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 865
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
