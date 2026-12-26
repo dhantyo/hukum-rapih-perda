@@ -1,0 +1,26 @@
+id: perda-kota-tanjungbalai_3_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-tanjungbalai_3_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/375424/Perda%203%20Tahun%202022%20Tanjung%20Balai.pdf
+sha256: dd8ca154badd92330b0f111e85bbe00c9168ea10f466f5762b1bd9c324078005
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 727
+ocr:
+  engine: indra
+  version: 1
+  pages: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 102045
+  known: 0.996
+  low_pages: []
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kota-sungai-penuh_8_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-sungai-penuh_8_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/75790/8.%20Inisiasi%20ASI.pdf
+sha256: 72515ecda0e31daf0c913b647a7affc572302b92931f08946ecc96d9435619cd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 38
+quality:
+  words: 5282
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
