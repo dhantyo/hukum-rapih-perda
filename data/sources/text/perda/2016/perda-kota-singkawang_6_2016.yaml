@@ -1,0 +1,26 @@
+id: perda-kota-singkawang_6_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-singkawang_6_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/279620/PERDA-NO-6-TAHUN-2016-ocr.pdf
+sha256: 131d2425c244034cd62228f4151b7c31f5ef048a313ebc947f79dab2dc5cc8c5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1635
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

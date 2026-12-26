@@ -1,0 +1,26 @@
+id: perda-kab-musi-banyuasin_12_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-musi-banyuasin_12_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/199620/Perda%20Musi%20Banyuasin%20No%2012%20Tahun%202021.pdf
+sha256: b2eafcb908c88bc0ae084ad8f773d14002cfde09e62c377b4da6a89c2de11355
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2119
+  known: 0.975
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
