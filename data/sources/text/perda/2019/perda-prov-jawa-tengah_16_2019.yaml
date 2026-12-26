@@ -1,0 +1,30 @@
+id: perda-prov-jawa-tengah_16_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-prov-jawa-tengah_16_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/170827/perda_16_th_2019.pdf
+sha256: b58628ad3315ba56066a0297f22dbc63a19ac15b6ce5d07437ff990dffea3dfa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 175
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 84, 106, 107, 108]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 34797
+  known: 0.936
+  low_pages: [21, 26, 27, 28, 29, 30, 31, 33, 34, 35, 36, 49]
+  doubtful_pages: [108]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 21: under 70% of its words known', 'page 26: under 70% of its words known', 'page 27:
+    under 70% of its words known', 'page 28: under 70% of its words known', 'page 29: under 70% of its
+    words known', 'page 30: under 70% of its words known', 'page 31: under 70% of its words known', 'page
+    33: under 70% of its words known', 'page 34: under 70% of its words known', 'page 35: under 70% of
+    its words known', 'page 36: under 70% of its words known', 'page 49: under 70% of its words known']
