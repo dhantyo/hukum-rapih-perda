@@ -1,0 +1,20 @@
+id: perda-prov-kalimantan-barat_3_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-prov-kalimantan-barat_3_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/364520/2012perda003.pdf
+sha256: 257f157f9b3f4b5c098c84a4db8c629b2354b1de9b855348c9f0460388ef702d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 22
+quality:
+  words: 5001
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
