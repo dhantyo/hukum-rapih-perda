@@ -1,0 +1,20 @@
+id: perda-kab-pangandaran_25_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-pangandaran_25_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/161352/PERDA%20NOMOR%2025%20TAHUN%202016.pdf
+sha256: a62949db03d2c6e97fd00434e7313bae79e5252703a1b921dd5603c39fb4a8a4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+quality:
+  words: 4042
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

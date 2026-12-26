@@ -1,0 +1,27 @@
+id: perda-kab-belu_3_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-belu_3_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/339672/Perda%20Belu_No.%203%20Tahun%202023.pdf
+sha256: 1d1062dac7231583cb678e23e290ec7e7a2356386783312acaf64a869e0a30e7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 42
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 7810
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

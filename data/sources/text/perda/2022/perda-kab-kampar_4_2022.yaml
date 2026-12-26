@@ -1,0 +1,26 @@
+id: perda-kab-kampar_4_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-kampar_4_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/323610/perda-no-4-tahun-2022-1672822139.pdf
+sha256: 59179d45fc3577e49e6816fc2e9896c7399d0fb51c684157265422e80cd7834e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 49
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 39, 40, 49]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 7392
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

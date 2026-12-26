@@ -1,0 +1,26 @@
+id: perda-kab-ciamis_22_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-ciamis_22_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/357761/PERDA%2022%20TAHUN%202001%20IZIN%20USAHA%20JASA%20TRAKTOR.pdf
+sha256: a1bc9ad244c559e95418a4c188b8098589fd8cc625232db59951b7b6404f6bb2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 24
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2991
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

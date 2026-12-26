@@ -1,0 +1,22 @@
+id: perda-kab-tegal_9_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-tegal_9_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/373533/Peraturan%20Daerah%20Kab%20Tegal%20Nomor%209%20Tahun%202008.pdf
+sha256: 3f9c92c7bc4383b6dc8f775f9ca13d67aae3d0eafc9ef0949abf1bb43e246e3c
+bpk_sha256: 571aeec15bb16479bc9ef678a5f3ed7614b3ce528cb60c185812bb4e3bc9a56c
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 27
+quality:
+  words: 5409
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

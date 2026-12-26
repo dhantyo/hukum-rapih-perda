@@ -1,0 +1,29 @@
+id: perda-kab-kulon-progo_2_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-kulon-progo_2_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/166644/SALINAN%20PD-2-2021_Perubahan%20atas%20Peraturan%20Daerah%20Kabupaten%20Kulon%20Progo%20Nomor%209%20Tahun%202015%20Tentang%20Rencana%20Induk%20Pembangunan%20Kepariwisataan%20Daerah%20Tahun%202015-2025.pdf
+sha256: 71754f2c6e8e879e0943b3712ccadc3567b5a6e869d8a461a703be6bf58a4a46
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 92
+ocr:
+  engine: indra
+  version: 1
+  pages: [30, 44, 45, 46, 47, 48, 49, 50, 51]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 14241
+  known: 0.862
+  low_pages: [44, 45, 46, 47, 48, 49, 50, 51]
+  doubtful_pages: [30, 44, 45, 46, 47, 48, 49, 50, 51]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [86% of the words are known, 'page 44: under 70% of its words known', 'page 45: under 70% of
+    its words known', 'page 46: under 70% of its words known', 'page 47: under 70% of its words known',
+  'page 48: under 70% of its words known', 'page 49: under 70% of its words known', 'page 50: under 70%
+    of its words known', 'page 51: under 70% of its words known']

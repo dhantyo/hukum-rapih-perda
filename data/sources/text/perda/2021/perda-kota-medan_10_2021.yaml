@@ -1,0 +1,26 @@
+id: perda-kota-medan_10_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-medan_10_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/395780/Perda%20Medan%20No%2010%20Thn%202021.pdf
+sha256: 39388a105d6709c0e3c5a2d630e23dc48074236de55af8f4e7a932ab05d29722
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4591
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

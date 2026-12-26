@@ -1,0 +1,27 @@
+id: perda-kab-kotawaringin-timur_12_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-kotawaringin-timur_12_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/239127/Perda%20Kotawaringin%20Timur%20Nomor%2012%20Tahun%202016%20ttg%20Perangkat%20Desa.pdf
+sha256: 72faa365179e05f0e5a145ae401cf2ff47537b26d3c0385636d61774ea55cc2a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 28
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5675
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

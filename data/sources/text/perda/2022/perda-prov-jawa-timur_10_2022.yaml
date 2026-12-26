@@ -1,0 +1,20 @@
+id: perda-prov-jawa-timur_10_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-prov-jawa-timur_10_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/306454/2022PDJATIM00010.pdf
+sha256: b33e2afcd8e8ea3e113704cb0a8eba325662b5cace327216a0e1da6a95a71009
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 38
+quality:
+  words: 5343
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

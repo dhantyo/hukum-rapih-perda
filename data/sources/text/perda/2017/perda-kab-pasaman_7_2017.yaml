@@ -1,0 +1,20 @@
+id: perda-kab-pasaman_7_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-pasaman_7_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/66031/PERDA%20NO%207%20TAHUN%202017%20ttg%20Urusan%20Kewenangan%20Daerah.pdf
+sha256: c00456d988582df73409565a122c3debd6b1443e738c60c9687e8268b4f9dbe5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+quality:
+  words: 1313
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [16]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 16: a picture and no text']

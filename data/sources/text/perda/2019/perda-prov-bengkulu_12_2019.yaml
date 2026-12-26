@@ -1,0 +1,26 @@
+id: perda-prov-bengkulu_12_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-prov-bengkulu_12_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/141454/Perda%202019-12%20APBD%20TA%202020.pdf
+sha256: 8c1b9447c9520aa8b0776e42f97853a10406b16ac66e81bb424b68e475fe10cf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1196
+  known: 0.967
+  low_pages: []
+  doubtful_pages: [8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-bangkalan_8_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-bangkalan_8_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/36781/PerDa2015_8.pdf
+sha256: 9e06acfa7e7c309d49e6fa51bd2fd653073c4aa90ce6c3a05f0b7b91d732e287
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 77
+quality:
+  words: 12935
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
