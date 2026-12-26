@@ -1,0 +1,26 @@
+id: perda-kab-ngawi_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-ngawi_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/245203/Perda%201%20th%202018.pdf
+sha256: af6f6004d42a87aa8cf958341201e0b1a92a9ed1cd29009b41e32be90090d693
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 464
+  known: 0.933
+  low_pages: []
+  doubtful_pages: [3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

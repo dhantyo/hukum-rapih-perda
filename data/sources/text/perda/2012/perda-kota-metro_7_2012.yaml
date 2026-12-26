@@ -1,0 +1,26 @@
+id: perda-kota-metro_7_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-metro_7_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/382473/Perda%20No.%2007%20%20Tahun%202012%20ttg%20Perubahan%20Perda%20No.%202%20Th.%202012%20ttg%20Pajak%20Daerah.pdf
+sha256: 6cf21b5e44e407b5528d48beec64b5579ba4a6625b619cedfa90707beb70f69d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2150
+  known: 0.984
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

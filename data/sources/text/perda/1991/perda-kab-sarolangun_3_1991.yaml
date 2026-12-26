@@ -1,0 +1,26 @@
+id: perda-kab-sarolangun_3_1991
+jenis: perda
+tahun: '1991'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1991/perda-kab-sarolangun_3_1991.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/254517/483.%20Perda%20No.3-Th-1991.pdf
+sha256: eed37579195c8ecc87b08f6012bfd38e17d5bb7a6f66383379fd2ceb938cf7f6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2529
+  known: 0.749
+  low_pages: [11]
+  doubtful_pages: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [75% of the words are known, 'page 11: under 70% of its words known']

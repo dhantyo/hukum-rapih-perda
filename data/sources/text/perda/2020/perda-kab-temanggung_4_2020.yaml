@@ -1,0 +1,26 @@
+id: perda-kab-temanggung_4_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-temanggung_4_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/162970/PERDA_NO_4_TAHUN_2020_TENTANG_PERUSAHAAN_UMUM_DAERAH_BHUMI_PHALA_WISATA_KABUPATEN_TEMANGGUNG_salinan.pdf
+sha256: 3017ab348a7a1243f3b6bdc4835f6525cdf1ca9261ff764c254b52087834ba45
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 30
+ocr:
+  engine: indra
+  version: 1
+  pages: [26]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6868
+  known: 0.928
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

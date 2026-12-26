@@ -1,0 +1,26 @@
+id: perda-kab-tulungagung_7_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-tulungagung_7_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/245300/PERDA%20NOMOR%207%20TAHUN%202018_20180716_0001.pdf
+sha256: bf030fea7fd729ed25dafca61142db263ea57f30d9262793b86628efa9b08e2a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2424
+  known: 0.988
+  low_pages: []
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

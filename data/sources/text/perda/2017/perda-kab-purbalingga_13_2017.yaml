@@ -1,0 +1,26 @@
+id: perda-kab-purbalingga_13_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-purbalingga_13_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/312304/NO%2013%20TAHUN%202017%20ocr.pdf
+sha256: 898bb54ce25031a04600a5754fb8a72080460827c094059952efb4388aeb84c5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 510
+  known: 0.957
+  low_pages: []
+  doubtful_pages: [3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

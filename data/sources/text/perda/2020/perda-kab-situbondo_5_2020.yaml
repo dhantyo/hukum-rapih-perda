@@ -1,0 +1,26 @@
+id: perda-kab-situbondo_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-situbondo_5_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/208581/PERDA%20NO.%205%20TH.%202020.pdf
+sha256: 85d98b6b985ddcf892aefa23e1515d79d288a1d1cc73bf8b2744a38d01126eee
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1940
+  known: 0.957
+  low_pages: []
+  doubtful_pages: [5, 9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

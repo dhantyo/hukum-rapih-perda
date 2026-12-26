@@ -1,0 +1,26 @@
+id: perda-kab-tulungagung_10_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-tulungagung_10_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/265000/PERDA%20NOMOR%2010%20TAHHUN%202017%20TENTANG%20PENCABUTAN%20PERDA%20NO%2027%20TH%202010%20TTG%20PENGELOLAAN%20WILAYAH%20PESISIR.pdf
+sha256: e0889eb35a77aaebd10ee209f0596792e328ce20e02e133460e89351f2356d2d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 703
+  known: 0.964
+  low_pages: []
+  doubtful_pages: [3]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
