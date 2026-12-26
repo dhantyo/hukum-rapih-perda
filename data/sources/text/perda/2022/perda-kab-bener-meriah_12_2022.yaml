@@ -1,0 +1,26 @@
+id: perda-kab-bener-meriah_12_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-bener-meriah_12_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/313125/Qanun_Kabupaten_Bener_Meriah_Nomor_12_Tahun_2022_tentang_Perubahan_Anggaran_Pendapatan_dan_Belanja_Kabupaten_Bener_Meriah_Tahun_Anggaran_2023.pdf
+sha256: 47522f639638fe2592a4a1844b962d9c4b4e05c8bcc901a5fa6d1d6fe42651e4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2247
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

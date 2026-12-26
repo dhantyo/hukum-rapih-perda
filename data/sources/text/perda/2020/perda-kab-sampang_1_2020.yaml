@@ -1,0 +1,20 @@
+id: perda-kab-sampang_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-sampang_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/157787/PERDA_NO_1_TAHUN_2020_TENTANG_PERUBAHAN_ATAS_PERAT.pdf
+sha256: 7b1094c829bdf2301b14dd96199a6e24fb2c6b5a5b4341536cd5ee797f79c55c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 1514
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

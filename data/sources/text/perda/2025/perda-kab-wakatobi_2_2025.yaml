@@ -1,0 +1,26 @@
+id: perda-kab-wakatobi_2_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-wakatobi_2_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/410378/PERDA%20NO%202%20TAHUN%202025%20TTG%20RENCANA%20PEMBANGUNAN%20JANGKA%20MENENGAH%20DAERAH%20KABUPATEN%20WAKATOBI%20TAHUN%20ANGGARAN%202025%20-%202029.pdf
+sha256: e646feac9c9ecc1815407346186519dae9442130b4a5a1575a8fee8d1a4b80d5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 914
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

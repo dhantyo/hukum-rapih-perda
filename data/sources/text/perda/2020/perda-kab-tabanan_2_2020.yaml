@@ -1,0 +1,20 @@
+id: perda-kab-tabanan_2_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-tabanan_2_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/146084/PERDA%20%20PERUBAHAN%20APBD%202020-final.pdf
+sha256: 861d93dc96db226417beb2127831fafc08d2739f60afe23078eff09ce4aaecc2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+quality:
+  words: 1806
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

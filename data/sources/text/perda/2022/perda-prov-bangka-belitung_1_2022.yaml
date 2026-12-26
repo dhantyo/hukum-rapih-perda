@@ -1,0 +1,27 @@
+id: perda-prov-bangka-belitung_1_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-prov-bangka-belitung_1_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/284473/Perda%20Prov%20Babel%201-2022.pdf
+sha256: 657036d437e134f475608f246a5510ba576cbdc801999447c2e88d4aef335bab
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 796
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 24, 642, 646, 651, 658, 778, 788, 789, 790, 791,
+    792, 793, 794, 795, 796]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 117606
+  known: 0.992
+  low_pages: []
+  doubtful_pages: [1, 793, 794]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
