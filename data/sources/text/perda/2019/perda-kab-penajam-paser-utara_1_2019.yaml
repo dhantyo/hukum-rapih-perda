@@ -1,0 +1,20 @@
+id: perda-kab-penajam-paser-utara_1_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-penajam-paser-utara_1_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/146598/Peraturan%20Daerah%20No.%201%20Thn%202019.pdf
+sha256: d7cd380c9106b5fa6d8bda27745c259c56083d46801b6cbcd0a77dd9b00e3053
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 285
+quality:
+  words: 51949
+  known: 0.969
+  low_pages: [53]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 53: under 70% of its words known']

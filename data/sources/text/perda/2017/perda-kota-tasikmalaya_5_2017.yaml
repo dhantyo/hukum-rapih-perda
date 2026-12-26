@@ -1,0 +1,20 @@
+id: perda-kota-tasikmalaya_5_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-tasikmalaya_5_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/167740/KETAHANAN%20PANGAN.pdf
+sha256: ee9a3f4d40971841098ac5b9bd0936bbfcf42d8d5117317a650263dd4d21cf2d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 24
+quality:
+  words: 4533
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

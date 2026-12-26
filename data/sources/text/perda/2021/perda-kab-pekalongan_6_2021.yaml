@@ -1,0 +1,26 @@
+id: perda-kab-pekalongan_6_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-pekalongan_6_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/219879/PD2021-6.pdf
+sha256: c06f4dc5fc05de409890ff77035cb217ad7c8458505647a3abed9433b2acd483
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 646
+ocr:
+  engine: indra
+  version: 1
+  pages: [16, 26, 35, 382, 460, 466, 474, 617, 639, 640, 641, 642, 643, 644, 645, 646]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 92051
+  known: 0.992
+  low_pages: []
+  doubtful_pages: [26]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

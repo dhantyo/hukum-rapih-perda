@@ -1,0 +1,20 @@
+id: perda-kab-sigi_2_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-sigi_2_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/114203/Perda_Nomor_2_Tahun_2019_tentang_Badan_Usaha_Milik_Desa.pdf
+sha256: 0eb839c80bf2269656d269d2203015229eb57f2cecce9de3ac5210f258a3f33d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+quality:
+  words: 4027
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
