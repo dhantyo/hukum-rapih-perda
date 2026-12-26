@@ -1,0 +1,20 @@
+id: perda-prov-jawa-timur_1_2018_5
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-jawa-timur_1_2018_5.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/76035/Lampiran%20III-b%20Matriks%20Zona%20%20Pelabuhan.pdf
+sha256: 2ca453ca40ca7f7b3114d8e0dc4a0d1c79548231b3f8cb7da3b78135d0ca7678
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+quality:
+  words: 5963
+  known: 0.911
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

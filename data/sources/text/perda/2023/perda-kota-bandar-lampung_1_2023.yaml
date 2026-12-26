@@ -1,0 +1,27 @@
+id: perda-kota-bandar-lampung_1_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kota-bandar-lampung_1_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/340509/RETRIBUSI%20PERSETUJUAN%20BANGUNAN%20GEDUNG.pdf
+sha256: 63cdd6b09d52b32970525e3b3ceee6c81660fdff827ab8c65d072af040c073dd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 47
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6758
+  known: 0.98
+  low_pages: []
+  doubtful_pages: [33, 47]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

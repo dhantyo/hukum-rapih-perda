@@ -1,0 +1,27 @@
+id: perda-kab-tabanan_3_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-tabanan_3_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/411086/peraturan-daerah-3-2024%20OCR.pdf
+sha256: 70389dde69e0b7796b5154f8eb1f1ca0859e0296b6becf7bb5e6be2d3002dc2b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 801
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 5, 6, 7, 45, 60, 65, 79, 422, 635, 642, 648, 665, 777, 789, 792, 795, 798, 801]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 198477
+  known: 0.987
+  low_pages: [1, 79, 635, 789]
+  doubtful_pages: [1, 45, 60, 79, 635, 789]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1: under 70% of its words known', 'page 79: under 70% of its words known', 'page 635:
+    under 70% of its words known', 'page 789: under 70% of its words known']

@@ -1,0 +1,26 @@
+id: perda-kab-sumba-timur_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-sumba-timur_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/258513/Perda%20Sumba%20Timur%20No.%201%20Tahun%202020.pdf
+sha256: f89ae56d3969f11e0c80b639bfab073125ebe01368d3d61161051d0ee7ccd1f6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2594
+  known: 0.953
+  low_pages: [16]
+  doubtful_pages: [13, 16]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 16: under 70% of its words known']

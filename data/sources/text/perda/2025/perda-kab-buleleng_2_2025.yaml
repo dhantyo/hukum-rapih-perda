@@ -1,0 +1,28 @@
+id: perda-kab-buleleng_2_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-buleleng_2_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/385657/2025pd5108002.pdf
+sha256: f97824e5930d2fab2f316b6146374fd0ac3a295eb8044c194606a79bd724acce
+bpk_sha256: 47bb0904c5899bed7f730456741834f0492425be29c9cb140011c0c665ebabec
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 74
+ocr:
+  engine: indra
+  version: 1
+  pages: [58]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 10752
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

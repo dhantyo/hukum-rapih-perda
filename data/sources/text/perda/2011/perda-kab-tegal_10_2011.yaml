@@ -1,0 +1,22 @@
+id: perda-kab-tegal_10_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-tegal_10_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/373430/Peraturan%20Daerah%20Kab%20Tegal%20Nomor%2010%20Tahun%202011.pdf
+sha256: 57bd95c2b5e4baa0035f199b0c94b3d844de23c26c14d26fe028153386c6b1c4
+bpk_sha256: 21c87e6cf4cc238f8c41faae3f088c7398b9ff533baaa92f715de5e47379759e
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 1776
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

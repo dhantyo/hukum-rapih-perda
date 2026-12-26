@@ -1,0 +1,20 @@
+id: perda-kota-depok_3_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-depok_3_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/51995/PERDA-NOMOR-03-TAHUN-2016-TENTANG-PENAMBAHAN-PENYERTAAN-MODAL-DAERAH-KOTA-DEPOK-KEPADA-PERUSAHAAN-DAERAH-AIR-MINUM-KOTA-DEPOK-TIRTA-ASASTA.pdf
+sha256: 9d23e9387a30bb2c29f803b6e16e80bb9f5aa0171ad355029e71e7e25a9c115b
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+quality:
+  words: 1560
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kota-balikpapan_3_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-balikpapan_3_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/304777/Perda%20Balikpapan%203-2022%20ttg%20Pertanggungjawaban%20Pelaksanaan%20Anggaran%20Pendapatan%20dan%20Belanja%20Daerah%20Tahun%20Anggaran%202021.pdf
+sha256: c8afca981de25cdf1e1e022cced380ddb9f4cc88be222a5cee17b8b543396ead
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1134
+  known: 0.991
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

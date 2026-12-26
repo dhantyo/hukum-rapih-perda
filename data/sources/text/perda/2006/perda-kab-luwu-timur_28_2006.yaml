@@ -1,0 +1,26 @@
+id: perda-kab-luwu-timur_28_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kab-luwu-timur_28_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/395233/PERDA%20NO.28%20TAHUN%202006%20TTG%20PEMBENTUKAN%20OTK%20SEKRETARIAT%20DPRD%20KABUPATEN%20LUTIM_01.pdf
+sha256: dd02d2ec8876df992edd73860e2f72699d89301799705499f62ae74306a5192a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1090
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [6]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 6: a picture and no text']

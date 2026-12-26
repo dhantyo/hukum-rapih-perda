@@ -1,0 +1,26 @@
+id: perda-kota-tarakan_15_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kota-tarakan_15_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/132185/KOTA%20TARAKAN_15_2019%20TTG%20PENCABUTAN%20PERDA%20NO%2010%20TH%202002%20TTG%20IJIN%20GANGGUAN.pdf
+sha256: 3bb3b90d5fdb7aa2a9c7036c5ee7fcb5fc4fcb5503e2e89f37e3bd0f4fc6bf8d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 529
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

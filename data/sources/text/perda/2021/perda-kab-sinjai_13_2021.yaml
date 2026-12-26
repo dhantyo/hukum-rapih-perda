@@ -1,0 +1,26 @@
+id: perda-kab-sinjai_13_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-sinjai_13_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/295670/PERDA%20SINJAI%20NOMOR%2013%20TAHUN%202021.pdf
+sha256: 89fa7286dedb6db21bf46bd8c496ecf13ba2c372c3fff2e2c30d1f3db08a360e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3090
+  known: 0.987
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

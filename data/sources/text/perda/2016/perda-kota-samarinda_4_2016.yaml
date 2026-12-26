@@ -1,0 +1,20 @@
+id: perda-kota-samarinda_4_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-samarinda_4_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/62727/LD.%20Perda%20No.4%20Th.2016%20Ttg%20Pemb%20dan%20Susunan%20Perangkat%20Daerah.Salinan.pdf
+sha256: 5331908a12c59749db8fb29fc1bd781aaf6f799394a2a4e1e003021ee4a65174
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+quality:
+  words: 2326
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
