@@ -1,0 +1,26 @@
+id: perda-kab-pinrang_2_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-pinrang_2_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/399839/PERATURAN%20DAERAH%20PINRANG%20NO%202%20TAHUN%202021.pdf
+sha256: 3ce0a9f71506960f5d261ce9e2ddb9e32843c73f8e25528148a40185c759dbad
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1777
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

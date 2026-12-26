@@ -1,0 +1,29 @@
+id: perda-kab-lahat_9_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-lahat_9_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/135005/Perda%20Lahat%20Nomor%209%20Tahun%202012.pdf
+sha256: 0bfea5ef1c39750e89b42659d9062655bed150c6af48a72575781ccd6f9f6097
+bpk_sha256: 04529adb65f6f5aa18465d4f68148398813e7fa816539659b19201b3aabf7c77
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 34
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6928
+  known: 0.966
+  low_pages: []
+  doubtful_pages: [11, 16, 17, 18, 25, 26, 31]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,29 @@
+id: perda-kab-bolaang-mongondow-timur_1_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-bolaang-mongondow-timur_1_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/394771/Perda%20No.%201%20Tahun%202025.pdf
+sha256: dd2d1214d21d9799f675072ab146f8587e1b902d0a70db3825cb5643282292f9
+bpk_sha256: 1ab55e69c914ed8ff24e584c587d386768c105371839dfded00be5e4507b70c1
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 36
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6803
+  known: 0.989
+  low_pages: []
+  doubtful_pages: [28]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

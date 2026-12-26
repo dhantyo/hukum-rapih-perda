@@ -1,0 +1,28 @@
+id: perda-kab-rokan-hilir_6_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-rokan-hilir_6_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/407713/Perda%20No.%206%20Tahun%202025%20ttng%20Pertanggungjawaban%20Pelaksanaan%20APBD%20TA.%202024.pdf
+sha256: 4182af33cdbdd1a8f2593c3ff14e330412b01e5a7e9c30ca68d9029d68cd56e4
+bpk_sha256: 164339b1e93db91738a9a3e844466504f055381fa464df1e72ceb6400582794a
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1241
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

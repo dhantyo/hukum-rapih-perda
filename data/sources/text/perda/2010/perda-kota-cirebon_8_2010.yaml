@@ -1,0 +1,20 @@
+id: perda-kota-cirebon_8_2010
+jenis: perda
+tahun: '2010'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2010/perda-kota-cirebon_8_2010.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/199277/LD.%20NOMOR%208%20TH.%202010.pdf
+sha256: ca118aab5eef58fd742f0421d86438c88c4144be5972449c2ef204343c82736f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 39
+quality:
+  words: 10192
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

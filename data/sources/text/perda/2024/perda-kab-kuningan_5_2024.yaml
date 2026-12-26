@@ -1,0 +1,20 @@
+id: perda-kab-kuningan_5_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-kuningan_5_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/381679/Perda%20Kab%20Kuningan%20Nomor%205%20Tahun%202024.pdf
+sha256: 3380d5788fefa53e897ca78e9e5c8a18a574b4a839aaca01f653b57dff1e2ce8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 207
+quality:
+  words: 39463
+  known: 0.975
+  low_pages: [33]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 33: under 70% of its words known']

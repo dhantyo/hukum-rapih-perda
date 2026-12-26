@@ -1,0 +1,26 @@
+id: perda-kab-kuningan_4_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-kuningan_4_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/391178/Perda%20Kab.%20Kuningan%20Nomor%204%20Tahun%202020.pdf
+sha256: b076185b05454ca50d988c9259226b215d7feb5a0cc1e2ad5e7ae87801cede2d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2948
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

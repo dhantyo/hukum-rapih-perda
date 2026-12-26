@@ -1,0 +1,26 @@
+id: perda-kab-berau_12_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kab-berau_12_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/352642/Perbup%20Berau%2012-2022%20ttg%20Bantuan%20Sosial%20bagi%20Anak%20Yatim%20Piatu%20Miskin-Terlantar.pdf
+sha256: cd3e9d59c041e7a133312ef89977bdd98c20d68e9cb0b1dbe9698098dfa23909
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1345
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

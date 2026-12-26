@@ -1,0 +1,26 @@
+id: perda-kab-kolaka-utara_5_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-kolaka-utara_5_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/4523/Perda%20Kolaka%20Utara%20No.05%20Tahun%202014.pdf
+sha256: 486a78119e03413db316f65bc30c297361e0a85a0d24b845c3353e4b6ed0c386
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1794
+  known: 0.964
+  low_pages: []
+  doubtful_pages: [1, 6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

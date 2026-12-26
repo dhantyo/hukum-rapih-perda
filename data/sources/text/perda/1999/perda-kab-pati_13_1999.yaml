@@ -1,0 +1,26 @@
+id: perda-kab-pati_13_1999
+jenis: perda
+tahun: '1999'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1999/perda-kab-pati_13_1999.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/278171/PERDA%20NO%2013%20TH%201999%20RETRIBUSI_IJIN_PERUNTUKAN_PENGGUNAAN_TANAH.pdf
+sha256: 65b11d21c10f93e5a17a50d0b4f527c7c5c85459e232bbe6d5a0054b0a651571
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2794
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

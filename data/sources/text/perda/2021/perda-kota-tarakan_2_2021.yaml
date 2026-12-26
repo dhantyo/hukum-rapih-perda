@@ -1,0 +1,26 @@
+id: perda-kota-tarakan_2_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-tarakan_2_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/171209/KOTA%20TARAKAN_2_2021%20PERTANGGUNGJAWABAN%20PELAKSANAAN%20APBD%20TA%202020.pdf
+sha256: 657b4f4188ad431bdd6f1d977493f4b16101407ced57db89b9cea9d49a05faa9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1227
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

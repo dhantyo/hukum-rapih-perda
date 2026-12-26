@@ -1,0 +1,20 @@
+id: perda-kota-surabaya_7_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-surabaya_7_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/75491/perda%207%20Tahun%202017.pdf
+sha256: e2f3aadde4d6af0c94a856ce1ceda61f3d4430e44fd22eee062cab55353186ff
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 2473
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

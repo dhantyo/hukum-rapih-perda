@@ -1,0 +1,20 @@
+id: perda-kab-banjarnegara_1_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-banjarnegara_1_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/67106/LD%201%20Lembaga%20Kemasyarakatan%20Desa.pdf
+sha256: 0f43d6ca9c433b7f4436cb0d2195d210512e4fa31ccfdf58fefcd162bf4b4d4e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 25
+quality:
+  words: 2757
+  known: 0.978
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
