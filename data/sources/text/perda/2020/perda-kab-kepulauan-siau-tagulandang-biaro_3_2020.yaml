@@ -1,0 +1,26 @@
+id: perda-kab-kepulauan-siau-tagulandang-biaro_3_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-kepulauan-siau-tagulandang-biaro_3_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/150593/PERDA%20NO%203%20THN%202020%20TTG%20PERUBAHAN%20ATAS%20PERDA%20%20NO%208%20TAHUN%202011%20TTG%20RETRIBUSI%20PERIZINAN%20TERTENTU.pdf
+sha256: 92ecb682b15eb9e9736b45c1e2210bfba42541742232e83dd0da24dfb5187452
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 884
+  known: 0.969
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-tangerang_01_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-tangerang_01_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/8614/PERDA-1-2014-Tenaga-Kerja-Asing.pdf
+sha256: 354d64acce71de62c370f45f6cbb425333447a2ef47b03383e5cb154d511a214
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 20
+quality:
+  words: 3729
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

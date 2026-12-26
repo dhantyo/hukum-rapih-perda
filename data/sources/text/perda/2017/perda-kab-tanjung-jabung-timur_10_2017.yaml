@@ -1,0 +1,26 @@
+id: perda-kab-tanjung-jabung-timur_10_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-tanjung-jabung-timur_10_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/85211/85perda-no-10-tahun-2017-perubahan-mirasmin.pdf
+sha256: cd8567492452bfbf309a622be47c2a8113e696168e7a94fb96aa7c1ef801c3c6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1890
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

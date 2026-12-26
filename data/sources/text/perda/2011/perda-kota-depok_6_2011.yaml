@@ -1,0 +1,20 @@
+id: perda-kota-depok_6_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-depok_6_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/158262/PERDA%20KOTA%20DEPOK%20NO%2006%20THN%202011%20TTG%20RETRIBUSI%20PEMERIKSAAN%20ALAT%20PEMADAM%20KEBAKARAN.pdf
+sha256: fbb70f491662600f0fa69de15a441a39ec751e9ac641691296b93160653e45e0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 19
+quality:
+  words: 3748
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

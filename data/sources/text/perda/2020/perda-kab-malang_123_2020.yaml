@@ -1,0 +1,20 @@
+id: perda-kab-malang_123_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-malang_123_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/157858/Perbup%20123%20Tahun%202020.pdf
+sha256: f93cbb6daea00029f32db42359334efb070da7d4314583b02002f786a743934e
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+quality:
+  words: 1260
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

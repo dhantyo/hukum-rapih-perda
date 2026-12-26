@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-tengah_1_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-prov-kalimantan-tengah_1_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/243466/Perda%201%20tahun%202009.pdf
+sha256: cd088f53fa5bee54c7b8b5703585c21857472e2a970e0e09b93ed2343ec968ea
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2557
+  known: 0.978
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
