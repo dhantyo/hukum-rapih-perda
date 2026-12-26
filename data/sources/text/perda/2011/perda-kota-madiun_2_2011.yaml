@@ -1,0 +1,20 @@
+id: perda-kota-madiun_2_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kota-madiun_2_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12311/Perda%20No%2002%20Thn%202001%20BPHTB.pdf
+sha256: 5a7f64e6630fa12a80703e21cb1634c1401c36c46414654a9d69fa376bf5a294
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 26
+quality:
+  words: 4680
+  known: 0.999
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
