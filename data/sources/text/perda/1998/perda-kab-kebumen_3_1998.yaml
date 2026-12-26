@@ -1,0 +1,27 @@
+id: perda-kab-kebumen_3_1998
+jenis: perda
+tahun: '1998'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1998/perda-kab-kebumen_3_1998.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/352533/Perda%20Kab%20Kebumen%20Tahun%201998%20No%203_ocr.pdf
+sha256: 02b773a76cfdbbb0c7424edc1d3a00eede232682a1ace02f7d6c164170211e3f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 32
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4029
+  known: 0.97
+  low_pages: []
+  doubtful_pages: [28]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
