@@ -1,0 +1,20 @@
+id: perda-kab-sukabumi_5_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-sukabumi_5_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/163430/Perda%20Nomor%205%20Tahun%202016%20tentang%20Perumda%20ATE.pdf
+sha256: bcc822237c60fa4651f51de7b1b771f652cf855b175de6b194397d7fd97c846d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+quality:
+  words: 4344
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
