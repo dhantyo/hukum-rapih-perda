@@ -1,0 +1,20 @@
+id: perda-kab-purbalingga_13_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-purbalingga_13_2018.docx
+bpk_url: https://peraturan.bpk.go.id/Download/108122/Perda%20Nomor%2013%20Tahun%202018.docx
+sha256: 73bfd8c4dbcc1107b99333e54d03dde83740e22c1423bce53bb57548f07d1c22
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 35
+quality:
+  words: 7522
+  known: 0.988
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [35]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 35: a picture and no text']

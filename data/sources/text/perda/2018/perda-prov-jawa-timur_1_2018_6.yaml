@@ -1,0 +1,20 @@
+id: perda-prov-jawa-timur_1_2018_6
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-jawa-timur_1_2018_6.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/76036/Lampiran%20III-c%20Matriks%20Zona%20%20Perikanan%20Tangkap.pdf
+sha256: 49cec51cbd60daffc1d38031bef2b584ef0eed5100d55b0f20034fce06b6433f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 7095
+  known: 0.948
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kab-batanghari_15_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-batanghari_15_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/264902/1051.%20PERDA%20NOMOR%2015%20TAHUN%202012.pdf
+sha256: 889772e76a9825dd8d2ac9978f288ccd55836e093fd55db733a85352c1001910
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1871
+  known: 0.971
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [12]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 12: a picture and no text']

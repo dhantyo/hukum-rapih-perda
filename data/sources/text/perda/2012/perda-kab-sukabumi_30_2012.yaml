@@ -1,0 +1,20 @@
+id: perda-kab-sukabumi_30_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-sukabumi_30_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/223593/2530.-retribusi-rumah-potong-hewan.pdf
+sha256: a0b5b9b93ccd62c9d63584e0f0e6dc77caaf5e803f140e416ff0753f242e8549
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+quality:
+  words: 3068
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [14]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 14: a picture and no text']

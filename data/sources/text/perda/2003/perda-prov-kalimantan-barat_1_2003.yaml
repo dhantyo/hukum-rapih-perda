@@ -1,0 +1,20 @@
+id: perda-prov-kalimantan-barat_1_2003
+jenis: perda
+tahun: '2003'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2003/perda-prov-kalimantan-barat_1_2003.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/64161/Perda%20no.%201-2003%20ttg%20APBD%20TA%202003.pdf
+sha256: f4d06389c4de6e342e78c43b3a0d55b0f4586374575560ea53cd3eddc647f6db
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+quality:
+  words: 773
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

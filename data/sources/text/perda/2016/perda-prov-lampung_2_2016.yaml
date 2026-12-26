@@ -1,0 +1,26 @@
+id: perda-prov-lampung_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-prov-lampung_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/94800/Perda%202_2016%20Pemberdayaan%20Masy%20Desa.pdf
+sha256: d2c939c78db5025980b19e22d40d65ef68ffe79f19db8c98af5b954dde2714aa
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2354
+  known: 0.99
+  low_pages: []
+  doubtful_pages: [10]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
