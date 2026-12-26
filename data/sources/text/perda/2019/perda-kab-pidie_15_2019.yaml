@@ -1,0 +1,26 @@
+id: perda-kab-pidie_15_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-pidie_15_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/140710/PERBUP%20NOMOR%2015%20TAHUN%202019.pdf
+sha256: 123bac462b39500f7defe76ccc1204edeb57d1c8dd04de6ef79a2f397a2c9333
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1379
+  known: 0.993
+  low_pages: []
+  doubtful_pages: [7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
