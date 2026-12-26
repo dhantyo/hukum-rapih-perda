@@ -1,0 +1,26 @@
+id: perda-kab-nias-utara_3_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-nias-utara_3_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/247877/Perda%20Nomor%203%20Tahun%202013%20Tentang%20Tata%20Cara%20Penyerahan%20Urusan%20Pemerintah%20Daerah%20Kepala%20Desa.pdf
+sha256: 20faf28f532264468e032142dc45b278b06a3c06141cd9057361abdf37efd3cb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 4, 6, 7, 8, 10, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3594
+  known: 0.974
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

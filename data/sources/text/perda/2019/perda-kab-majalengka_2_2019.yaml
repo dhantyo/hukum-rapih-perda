@@ -1,0 +1,26 @@
+id: perda-kab-majalengka_2_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-majalengka_2_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/197368/Perda%20No%202%20Thn%202019%20ttg%20Perubahan%20Atas%20Perda%20Nomor%2013%20Tahun%202005%20tentang%20Penyertaan%20Modal%20Pemkab%20Majalengka%20pd%20Bank%20BJB.pdf
+sha256: 87e0838e70cac6623febfb61c0e869f9ac1cd37ba1e92fa3c122c44f2272ecdc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1171
+  known: 0.968
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
