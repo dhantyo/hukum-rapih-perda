@@ -1,0 +1,26 @@
+id: perda-prov-sulawesi-tenggara_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-sulawesi-tenggara_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/138444/PERDA%201%202020%20PENGEMBANGAN%20DAN%20PERLINDUNGAN%20EKONOMI%20KREATIF.pdf
+sha256: 49ecc26a391a361724eff7cf2878b27015ae52d356eea41321352a76b0cf21dc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3124
+  known: 0.99
+  low_pages: []
+  doubtful_pages: [15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

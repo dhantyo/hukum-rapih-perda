@@ -1,0 +1,26 @@
+id: perda-kab-halmahera-barat_2_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-halmahera-barat_2_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/376142/PERDAN~2.PDF
+sha256: 412f4dfb88208d6fbf71b39279361c48198e5b7310a92f71848629b3f964badc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1360
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
