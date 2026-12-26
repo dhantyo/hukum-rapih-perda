@@ -1,0 +1,20 @@
+id: perda-kab-seram-bagian-timur_1_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kab-seram-bagian-timur_1_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/34241/PERDA%20NO%2001%20THN%202015_%20PBB-P2.pdf
+sha256: 0255cb4d2dd53501862edffdb11441fe4858ffcb67198ee68096dbeda92bca92
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 35
+quality:
+  words: 9878
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
