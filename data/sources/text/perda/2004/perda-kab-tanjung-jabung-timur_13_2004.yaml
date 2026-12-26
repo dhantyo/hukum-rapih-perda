@@ -1,0 +1,26 @@
+id: perda-kab-tanjung-jabung-timur_13_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kab-tanjung-jabung-timur_13_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/244767/86.%20Perda-13-2004.pdf
+sha256: e516eac6c6a4a223bee3ab87645590990ef8b3511304712b9a9adfae2a26f480
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1487
+  known: 0.98
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

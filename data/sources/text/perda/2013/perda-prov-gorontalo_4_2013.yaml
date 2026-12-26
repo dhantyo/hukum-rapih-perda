@@ -1,0 +1,26 @@
+id: perda-prov-gorontalo_4_2013
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-prov-gorontalo_4_2013.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/98125/PERDA%20Gorontalo%20No%204%20th%202013%20ttg%20Penanggulangan%20Kemiskinan.pdf
+sha256: 318aae89b5f0af3240cedf89b00df38c7dbd6fe4e033d97e49016c6a7cfb2ea5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3480
+  known: 0.972
+  low_pages: []
+  doubtful_pages: [17]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

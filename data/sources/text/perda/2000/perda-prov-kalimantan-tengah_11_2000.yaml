@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-tengah_11_2000
+jenis: perda
+tahun: '2000'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2000/perda-prov-kalimantan-tengah_11_2000.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/242905/Perda%20Prov%20Kalimantan%20Tengah%20No%2011%20Th%202000%20ttg%20Anggaran%20Pendapatan%20daan%20Belanja%20Daerah%20Tahun%20Anggaran%202001.PDF
+sha256: b9308ae6b50dafb1e655615da010c8b32f0559491de62d921b0a9156495673a3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 348
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [1]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 1: a picture and no text']

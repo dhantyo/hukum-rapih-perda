@@ -1,0 +1,26 @@
+id: perda-kab-kupang_1_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-kupang_1_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/425778/Perda%20Kab.%20Kupang%20No.%201%20Tahun%202026.pdf
+sha256: 0583befd1ee66dd2902ddf3985a115c4b18e8a1cb1a5b65afad095a4b5234df7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1334
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,22 @@
+id: perda-kab-semarang_18_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-semarang_18_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/7358/Perda_Nomor_18_Tahun_2016.pdf
+sha256: 8b831d1c073e0c3f6f9955192af787b482773a17c68807aaeb4ba2c7f83f97ca
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+quality:
+  words: 906
+  known: 0.816
+  low_pages: [3, 4, 5, 6, 7]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [82% of the words are known, 'page 3: under 70% of its words known', 'page 4: under 70% of its
+    words known', 'page 5: under 70% of its words known', 'page 6: under 70% of its words known', 'page
+    7: under 70% of its words known']

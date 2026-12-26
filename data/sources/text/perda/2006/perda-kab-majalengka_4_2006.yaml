@@ -1,0 +1,20 @@
+id: perda-kab-majalengka_4_2006
+jenis: perda
+tahun: '2006'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2006/perda-kab-majalengka_4_2006.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/338176/Peraturan%20Daerah%20Nomor%204%20Tahun%202006%20tentang%20TP%20MAJALENGKA.pdf
+sha256: 6bb729d688a20c1aa314894f9ee7f0aabe3cb02dcc78ab7547b8262b38ffd91f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 1913
+  known: 0.975
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

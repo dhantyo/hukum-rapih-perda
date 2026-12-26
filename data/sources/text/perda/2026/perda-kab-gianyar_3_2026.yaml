@@ -1,0 +1,26 @@
+id: perda-kab-gianyar_3_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-gianyar_3_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/415441/Perda%203%202026.pdf
+sha256: f0441480b731221319eb7880fc35b97a69f212632a62c546130995172f81ff4d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 56
+ocr:
+  engine: indra
+  version: 1
+  pages: [56]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 8189
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [56]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 56: a picture and no text']

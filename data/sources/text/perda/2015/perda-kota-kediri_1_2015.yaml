@@ -1,0 +1,20 @@
+id: perda-kota-kediri_1_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-kediri_1_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/14357/1_PERDA_2015_ttg_PPNS.pdf
+sha256: b37d72ae8d2ee61895ef98928ee6cac77ca74f8735d0da026ab9e474df273f94
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+quality:
+  words: 2864
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

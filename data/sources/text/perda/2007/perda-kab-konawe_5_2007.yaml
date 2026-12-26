@@ -1,0 +1,27 @@
+id: perda-kab-konawe_5_2007
+jenis: perda
+tahun: '2007'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2007/perda-kab-konawe_5_2007.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/4982/Perda%20Konawe%20No%205%20Tahun%202007.pdf
+sha256: e6623fe9efd1169db6115cde9091209e7be6b192b7924be50f6a374418c259ba
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 36
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6807
+  known: 0.935
+  low_pages: []
+  doubtful_pages: [6, 24, 29, 30, 34, 36]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

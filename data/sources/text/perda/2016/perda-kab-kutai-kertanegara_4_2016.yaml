@@ -1,0 +1,26 @@
+id: perda-kab-kutai-kertanegara_4_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-kutai-kertanegara_4_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/248350/PERDA%20NO%204%20TAHUN%202016%20%20TENTANG%20PERUBAHAN%20KEDUA%20ATAS%20PERDA%20NMR%207%20TAHUN%202009%20TENTANG%20PENAMBAHAN%20PENYERTAAN%20MODAL%20DAERAH%20KEDALAM%20BANK%20KALTIM.pdf
+sha256: 1bba92f612605484c8fbef616d1c6283185535ec0980c7ba99f79aff9ea05d69
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1667
+  known: 0.971
+  low_pages: []
+  doubtful_pages: [7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

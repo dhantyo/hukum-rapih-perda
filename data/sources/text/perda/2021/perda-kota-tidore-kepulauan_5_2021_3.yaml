@@ -1,0 +1,20 @@
+id: perda-kota-tidore-kepulauan_5_2021_3
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-tidore-kepulauan_5_2021_3.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/204542/2%20Gambaran%20Umum_Jilid.pdf
+sha256: 212992c2e2bcf7e0af391998a525d9200037cb424d369d04ee8ab1031781e605
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 84
+quality:
+  words: 16304
+  known: 0.948
+  low_pages: [9, 10]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 9: under 70% of its words known', 'page 10: under 70% of its words known']

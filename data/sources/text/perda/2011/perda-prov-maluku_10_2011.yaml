@@ -1,0 +1,20 @@
+id: perda-prov-maluku_10_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-prov-maluku_10_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/21394/Perda%20No.%2010%20Tahun%202011.pdf
+sha256: 4a388c5bde4c83391e5b4eab701f0361bf67d4c7dc00261657f73d5954abf5c5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 16
+quality:
+  words: 2797
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

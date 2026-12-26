@@ -1,0 +1,22 @@
+id: perda-kota-sungai-penuh_7_2022_1_16
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-sungai-penuh_7_2022_1_16.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/302848/Perda%20dan%20Perwako.rar
+sha256: c413cc1c58234cb14147b322348e2657fca946af0ff191859780a0f25504282f
+bpk_sha256: a00013ab7e274df7d82409c9fb38e7143778de9d728bc91073eea82da7ad95e9
+original: missing
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 2
+quality:
+  words: 293
+  known: 0.816
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [82% of the words are known]

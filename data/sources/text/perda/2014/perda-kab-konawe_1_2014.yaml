@@ -1,0 +1,26 @@
+id: perda-kab-konawe_1_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-konawe_1_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/265144/Perda%20Konawe%20No.%2001%20Tahun%202014.pdf
+sha256: 7c9d336292a684b78f48fbb4e915a7056462cf2ec4376b47946993cea571afeb
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 4, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3457
+  known: 0.88
+  low_pages: []
+  doubtful_pages: [4, 8, 9, 10, 11, 15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [88% of the words are known]

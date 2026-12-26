@@ -1,0 +1,20 @@
+id: perda-kota-madiun_4_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-madiun_4_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/12555/Perda%20No%2004%20Tahun%202012%20tentang%20Usaha%20Pariwisata.pdf
+sha256: 82accae4dbd6065e5378fb5b13142c2a7916ce5b33f8c13f4e218ebeb811558d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 37
+quality:
+  words: 6184
+  known: 0.998
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
