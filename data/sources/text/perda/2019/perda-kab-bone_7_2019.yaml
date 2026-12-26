@@ -1,0 +1,26 @@
+id: perda-kab-bone_7_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-bone_7_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401666/PERDA%20NO.%207%20TAHUN%202019%20TENTANG%20PERUBAHAN%20KEDUA%20ATAS%20PERDA%20KAB.BONE%20NO%203%20TAHUN%202011%20TENTANG%20RETRIBUSI%20JASA%20USAHA.pdf
+sha256: 34d4f917c7b3437ed6ec6b4fcb7aefc5b2885c26fd52aa654ad80d55ebad551a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2276
+  known: 0.936
+  low_pages: []
+  doubtful_pages: [4, 6, 8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

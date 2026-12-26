@@ -1,0 +1,26 @@
+id: perda-kota-pekalongan_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-pekalongan_5_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/247314/2020perda3375005.pdf
+sha256: db482531072ccc1f7b49e21e6db97b4949d4d2bab1564e047bcb60af536aed0a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [6]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1554
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

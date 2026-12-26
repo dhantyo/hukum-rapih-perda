@@ -1,0 +1,20 @@
+id: perda-kab-bangka_1_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-kab-bangka_1_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/13414/Perda_Kab_Bangka_2009_01.pdf
+sha256: 9711ece18c55af7936283b0362c6d34b443d260f3407ab58a62fd1f20ca2a84f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+quality:
+  words: 1103
+  known: 0.981
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

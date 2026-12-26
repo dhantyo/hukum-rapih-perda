@@ -1,0 +1,42 @@
+id: perda-prov-gorontalo_2_2024_2
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-prov-gorontalo_2_2024_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/366071/LAMPIRAN%20PERDA%202%20TAHUN%202024%20RTRW%20PROVINSI%20GORONTALO%20(1).pdf
+sha256: 398c346484fb0276caaefc121b02e1f56d067918b232a6be978d07a401707433
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 220
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71, 72, 73, 74, 75, 76,
+    77, 78, 79, 80, 81, 82, 83, 84, 85, 86, 87, 88, 89, 90, 91, 92, 93, 94, 95, 96, 97, 98, 99, 100, 101,
+    102, 103, 203, 204, 205, 206, 207, 208, 209, 210, 211, 212, 213, 214, 215, 216, 217, 218, 219, 220]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 51635
+  known: 0.901
+  low_pages: [1, 6, 10, 11, 12, 13, 14, 92, 95, 97, 100, 101, 102, 103, 109, 110, 111, 112, 113, 116,
+    117, 118, 119, 120, 121, 133]
+  doubtful_pages: [1, 2, 3, 4, 5, 6, 7, 8, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 86, 87, 88, 89,
+    91, 92, 95, 97, 100, 101, 102, 103, 206, 207, 208, 209, 210, 211, 213, 215, 216, 217, 218, 219, 220]
+  blank_pages: []
+  maps: [93, 94, 96, 98, 99]
+  languages: {}
+verdict: poor
+problems: ['page 1: under 70% of its words known', 'page 6: under 70% of its words known', 'page 10: under
+    70% of its words known', 'page 11: under 70% of its words known', 'page 12: under 70% of its words
+    known', 'page 13: under 70% of its words known', 'page 14: under 70% of its words known', 'page 92:
+    under 70% of its words known', 'page 95: under 70% of its words known', 'page 97: under 70% of its
+    words known', 'page 100: under 70% of its words known', 'page 101: under 70% of its words known',
+  'page 102: under 70% of its words known', 'page 103: under 70% of its words known', 'page 109: under
+    70% of its words known', 'page 110: under 70% of its words known', 'page 111: under 70% of its words
+    known', 'page 112: under 70% of its words known', 'page 113: under 70% of its words known', 'page
+    116: under 70% of its words known', 'page 117: under 70% of its words known', 'page 118: under 70%
+    of its words known', 'page 119: under 70% of its words known', 'page 120: under 70% of its words known',
+  'page 121: under 70% of its words known', 'page 133: under 70% of its words known']

@@ -1,0 +1,39 @@
+id: perda-kab-tabanan_2_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-tabanan_2_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/410274/peraturan-daerah-2-2024.pdf
+sha256: 7512dc1ff95eb45f0249555a491b289227b34c887d3b99411a01b62c33d617fe
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 830
+ocr:
+  engine: indra
+  version: 1
+  pages: [16, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40,
+    41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63, 64, 65,
+    66, 67, 68, 69, 70, 71, 72, 73, 634, 811, 812, 813, 814, 815, 816, 817, 818, 819, 820, 821, 822, 823,
+    824, 826, 827, 828, 829, 830]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 168290
+  known: 0.956
+  low_pages: [639, 677, 710, 711, 712, 713, 714, 715, 717, 718, 719, 720, 751, 797, 803, 804, 807, 809,
+    821, 829, 830]
+  doubtful_pages: [16, 73, 814, 816, 817, 821, 826, 828, 829, 830]
+  blank_pages: [1]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 639: under 70% of its words known', 'page 677: under 70% of its words known', 'page 710:
+    under 70% of its words known', 'page 711: under 70% of its words known', 'page 712: under 70% of its
+    words known', 'page 713: under 70% of its words known', 'page 714: under 70% of its words known',
+  'page 715: under 70% of its words known', 'page 717: under 70% of its words known', 'page 718: under
+    70% of its words known', 'page 719: under 70% of its words known', 'page 720: under 70% of its words
+    known', 'page 751: under 70% of its words known', 'page 797: under 70% of its words known', 'page
+    803: under 70% of its words known', 'page 804: under 70% of its words known', 'page 807: under 70%
+    of its words known', 'page 809: under 70% of its words known', 'page 821: under 70% of its words known',
+  'page 829: under 70% of its words known', 'page 830: under 70% of its words known', 'page 1: a picture
+    and no text']

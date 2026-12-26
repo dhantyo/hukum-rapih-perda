@@ -1,0 +1,20 @@
+id: perda-kab-banyumas_6_2023
+jenis: perda
+tahun: '2023'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2023/perda-kab-banyumas_6_2023.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/322496/Perda%20Bms%206_2023.pdf
+sha256: 2c54c7559697689b0f0cf000975f36357aef00e8a69da491d3d2a43867e2baf7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 2300
+  known: 0.986
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

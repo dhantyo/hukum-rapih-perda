@@ -1,0 +1,20 @@
+id: perda-kota-bogor_4_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-bogor_4_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/165122/20190130033550.pdf
+sha256: 47b2785461cf0d6b323192fdf37f89b6adb36157a7395f672428a05c5fae35f7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 109
+quality:
+  words: 14616
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
