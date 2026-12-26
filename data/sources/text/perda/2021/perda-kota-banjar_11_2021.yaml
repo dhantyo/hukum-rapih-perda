@@ -1,0 +1,20 @@
+id: perda-kota-banjar_11_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kota-banjar_11_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/212253/perda%20nomor%2011%20tahun%202021%20ttg%20anggaran%20pendapatan%20dan%20belanja%20daerah%20tahun%20anggaran%202022.pdf
+sha256: af4525426ada3b24d8c4042fe64d1240b483fe00e7f3af8d190f262896a73144
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+quality:
+  words: 2624
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
