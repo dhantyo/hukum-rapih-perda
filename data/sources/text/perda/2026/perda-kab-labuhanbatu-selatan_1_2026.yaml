@@ -1,0 +1,26 @@
+id: perda-kab-labuhanbatu-selatan_1_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kab-labuhanbatu-selatan_1_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/408771/Perda%20Labuhanbatu%20Selatan%20no%201%20tahun%202026.pdf
+sha256: 910f80604f39d175533ca9af934ae3dba5af8774b15739213b4c97afd07052b6
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2068
+  known: 0.981
+  low_pages: []
+  doubtful_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

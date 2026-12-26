@@ -1,0 +1,20 @@
+id: perda-kota-depok_8_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-depok_8_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/155742/PERDA%20KOTA%20DEPOK%20THN%202012%20NO%2008%20TTG%20RETRIBUSI%20PENGGANTIAN%20BIAYA%20CETAK%20KTP%20DAN%20KK%20.pdf
+sha256: d5cb728aeadbd9098ba31719dea4f990f4b4a77f1c5b95071ecd8eb7dfb35a47
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 28
+quality:
+  words: 4819
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,20 @@
+id: perda-kab-paser_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-paser_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/88350/1%20PENGANGKATAN%20DAN%20PEMBERHENTIAN%20PERANGKAT%20DESA.pdf
+sha256: e3d2279d6b091b85533e959a277532c55acee22a9b32465f7a6943cd7b89ba43
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 18
+quality:
+  words: 4743
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

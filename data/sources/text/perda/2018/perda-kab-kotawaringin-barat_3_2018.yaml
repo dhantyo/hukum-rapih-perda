@@ -1,0 +1,26 @@
+id: perda-kab-kotawaringin-barat_3_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kab-kotawaringin-barat_3_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/91204/Perda%20Kobar%20Nomor%203%20Tahun%202018%20ttg%20Perub%20Atas%20Perda%20Kobar%20No%209%20Th%202011%20Ttg%20Pengelolaan%20Pasar%20Daerah.pdf
+sha256: 05869b6b0483aadcb0f728b04e062a50abf511b2da2bd0a819b183401c3f6ac1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1656
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

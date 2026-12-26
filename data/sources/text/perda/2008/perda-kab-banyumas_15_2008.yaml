@@ -1,0 +1,26 @@
+id: perda-kab-banyumas_15_2008
+jenis: perda
+tahun: '2008'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2008/perda-kab-banyumas_15_2008.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/349925/Peraturan-Nomor-15-Tahun-2008-tentang-peraturan-daerah-kabupaten-banyumas-nomor-15-tahun-2008-tentang-pertanggungjawaban-pelaksanaan-apbd-kabupaten-ban-OCR.pdf
+sha256: 31722d4f62548742990737a1859bb30f445bc7ae781eb79791f464f5d6a20fdd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1517
+  known: 0.968
+  low_pages: []
+  doubtful_pages: [14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

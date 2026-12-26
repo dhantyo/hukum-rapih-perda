@@ -1,0 +1,20 @@
+id: perda-kab-purwakarta_1_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-purwakarta_1_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/133690/PERDA_NO_1_THN_2016_POKOK-POKOK_PENGELOLAAN_KEUANGAN_DAERAH.pdf
+sha256: f04b5cb92121b288f2b9f3cb2d1721a42af47b8ee0e12fa15cc2f7569ff0bc50
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 60
+quality:
+  words: 11571
+  known: 0.999
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,24 @@
+id: perda-kab-bangka-barat_14_2013_2
+jenis: perda
+tahun: '2013'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2013/perda-kab-bangka-barat_14_2013_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/22979/Perda_Kab_Bangka%20Barat_2013_14_Lampiran.pdf
+sha256: b2efb2bf4a5da8c9de77bdc50d4bc68e7b08b6654fba7ff1bab0330fc8dce0f0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 27
+quality:
+  words: 4285
+  known: 0.819
+  low_pages: [14, 15, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [82% of the words are known, 'page 14: under 70% of its words known', 'page 15: under 70% of
+    its words known', 'page 17: under 70% of its words known', 'page 18: under 70% of its words known',
+  'page 19: under 70% of its words known', 'page 20: under 70% of its words known', 'page 21: under 70%
+    of its words known', 'page 22: under 70% of its words known', 'page 23: under 70% of its words known',
+  'page 24: under 70% of its words known', 'page 25: under 70% of its words known']

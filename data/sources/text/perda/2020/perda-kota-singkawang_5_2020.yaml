@@ -1,0 +1,20 @@
+id: perda-kota-singkawang_5_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-singkawang_5_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/307112/2020-perda-05.pdf
+sha256: c4164c1e62d5f72d0aa5206340d3fd8e4cf789655170407e26f8ec97745dcbfc
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 132
+quality:
+  words: 23677
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

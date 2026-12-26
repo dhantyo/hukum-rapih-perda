@@ -1,0 +1,20 @@
+id: perda-prov-jawa-timur_2_2009
+jenis: perda
+tahun: '2009'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2009/perda-prov-jawa-timur_2_2009.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/20474/PERDA.NOMOR_2_.TAHUN_2009_.TENTANG_ORGANISASI_DAN_TATA_KERJA_LEMBAGA_LAIN_PROVINSI_JAWA_TIMUR_.pdf
+sha256: 09d92078f655f134b7b552a43828c517995b1feb8e2ac324d33f885e4139e285
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+quality:
+  words: 2884
+  known: 0.973
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

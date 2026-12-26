@@ -1,0 +1,27 @@
+id: perda-kab-lampung-utara_02_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kab-lampung-utara_02_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/63290/PERATURAN%20DAERAH%20LAMPUNG%20UTARA%20NOMOR%2002%20TAHUN%202012%20PAJAK%20HIBURAN.pdf
+sha256: 5fef9eb9a97710ee1fb9e27a228c528f9b154ed11ffef1d9e28b56120ca05154
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 27
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4845
+  known: 0.991
+  low_pages: []
+  doubtful_pages: [23]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

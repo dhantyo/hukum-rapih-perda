@@ -1,0 +1,26 @@
+id: perda-kota-banjarmasin_3_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kota-banjarmasin_3_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/69404/perda%20no%203%20th%202017%20Ruang%20Terbuka%20Hijau%20Bjm.pdf
+sha256: efd7cf36cef1e99760e7fa7cab96beb4af69af96dcd21685176c4903a05edbb2
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 867
+  known: 0.994
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
