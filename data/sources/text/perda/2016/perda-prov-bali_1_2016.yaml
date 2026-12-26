@@ -1,0 +1,20 @@
+id: perda-prov-bali_1_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-prov-bali_1_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/5292/perda-1-2016_provinsi.pdf
+sha256: 56191b48c5760513f741dee2d7e06fe7b7fa043098a9dd677fa31eae19f0507c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 2044
+  known: 0.997
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

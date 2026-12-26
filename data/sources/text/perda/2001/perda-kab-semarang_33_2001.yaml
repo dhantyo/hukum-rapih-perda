@@ -1,0 +1,26 @@
+id: perda-kab-semarang_33_2001
+jenis: perda
+tahun: '2001'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2001/perda-kab-semarang_33_2001.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/259702/Peraturan_Daerah_33_2001.pdf
+sha256: dd569028531eb6450c461284836697ae4a1b6916299f0250e7b5b0bd76cac1d3
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 760
+  known: 0.934
+  low_pages: [10]
+  doubtful_pages: [5, 7, 11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 10: under 70% of its words known']

@@ -1,0 +1,26 @@
+id: perda-kota-medan_1_2026
+jenis: perda
+tahun: '2026'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2026/perda-kota-medan_1_2026.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/415741/perda-nomor-1-tahun-2026__2026-05-11-081544.pdf
+sha256: e4d04c586b72adcddb5e9027880bf28993025e033db05053d4ad33f0f3976fa7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2081
+  known: 0.992
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

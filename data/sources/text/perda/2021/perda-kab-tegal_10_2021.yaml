@@ -1,0 +1,26 @@
+id: perda-kab-tegal_10_2021
+jenis: perda
+tahun: '2021'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2021/perda-kab-tegal_10_2021.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/252226/21pdkabtegal10.pdf
+sha256: 3017bdf2b1e6909a36998e00eea4f8351bb93ae7c93d6d105b9ac67080824aaf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1514
+  known: 0.983
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
