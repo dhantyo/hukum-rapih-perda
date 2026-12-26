@@ -1,0 +1,27 @@
+id: perda-kab-pacitan_5_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-pacitan_5_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/407389/Perda_Pacitan_No.5_2024_Perubahan%20APBD.pdf
+sha256: 1304479e6a26527ab3babefb6b66020f108c36da2d843b726b5e8c8262021a8f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 633
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 11, 14, 264, 537, 539, 543, 548, 625, 626, 627, 628, 629, 630, 631,
+    632, 633]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 224334
+  known: 0.993
+  low_pages: []
+  doubtful_pages: [8, 14, 264, 537, 627, 633]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
