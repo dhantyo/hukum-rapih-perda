@@ -1,0 +1,20 @@
+id: perda-kota-pasuruan_22_2012
+jenis: perda
+tahun: '2012'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2012/perda-kota-pasuruan_22_2012.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/11930/Perda.22-2012.Bangunan%20Gedung.pdf
+sha256: 8ab43f3df3e8bc25dd13d2d847cd72fb647615d24791877b4a43f9c72ac654c9
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 43
+quality:
+  words: 10763
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

@@ -1,0 +1,26 @@
+id: perda-kota-blitar_6_2015
+jenis: perda
+tahun: '2015'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2015/perda-kota-blitar_6_2015.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/10213/Perda%20PAPBD%20Tahun%202015.pdf
+sha256: 14cf9dae2c35b8cf61f82c669a38f0cc536dada04bc3486268fff0f3753a1084
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 631
+ocr:
+  engine: indra
+  version: 1
+  pages: [15, 21, 26, 425, 625, 626, 627, 628, 629, 630, 631]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 87139
+  known: 0.993
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

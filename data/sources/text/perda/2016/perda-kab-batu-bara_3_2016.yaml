@@ -1,0 +1,20 @@
+id: perda-kab-batu-bara_3_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-batu-bara_3_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/28943/PERDA%20NO%203%20TH%202016%20ttg%20ANDALALIN.pdf
+sha256: edfaff8e76e45285944644fb3a2ce7bc49955cba1633a1bce35add268d30218d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 12
+quality:
+  words: 1997
+  known: 0.95
+  low_pages: [3]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 3: under 70% of its words known']

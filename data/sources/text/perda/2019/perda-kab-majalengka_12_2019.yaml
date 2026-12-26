@@ -1,0 +1,26 @@
+id: perda-kab-majalengka_12_2019
+jenis: perda
+tahun: '2019'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2019/perda-kab-majalengka_12_2019.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/127031/Perda%20No.%2012%20Tahun%202019%20Tentang%20Perubahan%20Atas%20Peraturan%20Daerah%20Nomor%2014%20Tahun%202016%20Tentang%20Pembentukan%20dan%20Susunan%20Perangkat%20Daerah%20Kabupaten%20Majalengka.pdf
+sha256: 9c483f23a356d4b9c454c907f272fd340b17e92a3835e2940a05d0b48abb8da7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1928
+  known: 0.95
+  low_pages: []
+  doubtful_pages: [5, 8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

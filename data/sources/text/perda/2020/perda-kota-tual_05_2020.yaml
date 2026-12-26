@@ -1,0 +1,26 @@
+id: perda-kota-tual_05_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kota-tual_05_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/170411/PERDA%20KOTA%20TUAL%20NOMOR%2005%20TAHUN%202020.pdf
+sha256: 6fbfca8810ace0e26b7d26fd52879849c20279c335de67cfd7781eca4f358122
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 32
+ocr:
+  engine: indra
+  version: 1
+  pages: [26]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 8062
+  known: 0.967
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

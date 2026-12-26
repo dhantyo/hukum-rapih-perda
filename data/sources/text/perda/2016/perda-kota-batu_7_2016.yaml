@@ -1,0 +1,20 @@
+id: perda-kota-batu_7_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-batu_7_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/86993/Perda%20No%207%20Thn%202016%20ttg%20PENYERTAAN%20MODAL%20PD%20PT.%20BWR.pdf
+sha256: 15ab0b3ca0acdc9a2e145f4542bcc37239ac4150dc6fc9c6e7d090d6e68905e7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+quality:
+  words: 1518
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

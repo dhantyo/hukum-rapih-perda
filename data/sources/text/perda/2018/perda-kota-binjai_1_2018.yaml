@@ -1,0 +1,20 @@
+id: perda-kota-binjai_1_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-kota-binjai_1_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/93616/perda%20No%201.pdf
+sha256: 2827c3be139396a15c52c84fdfd8460186c4493ca76fd493d7c36b080313ad8c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 19
+quality:
+  words: 5252
+  known: 0.979
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

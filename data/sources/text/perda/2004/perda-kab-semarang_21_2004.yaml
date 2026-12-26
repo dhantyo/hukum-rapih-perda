@@ -1,0 +1,26 @@
+id: perda-kab-semarang_21_2004
+jenis: perda
+tahun: '2004'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2004/perda-kab-semarang_21_2004.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/260058/Peraturan_Daerah_21_2004.pdf
+sha256: 224647369f1adef182ca16d5366c602a61dd57f6250f830cf83cbb13652d9d8c
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1023
+  known: 0.989
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
