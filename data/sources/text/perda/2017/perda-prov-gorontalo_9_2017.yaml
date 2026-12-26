@@ -1,0 +1,29 @@
+id: perda-prov-gorontalo_9_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-prov-gorontalo_9_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/57592/Perda%20Prov%20Gorontalo%20No%209%20th%202017%20ttg%20Rencara%20Tata%20Ruang%20Kawasan%20Strategis%20Danau%20Limboto.pdf
+sha256: 114a8b40ed49682a5c53bd7321a85394d4f11132affcc70f47233e269277e1c4
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 63
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 13822
+  known: 0.92
+  low_pages: [25, 26, 27, 28]
+  doubtful_pages: [11, 12, 17, 20, 22, 23, 24, 25, 26, 27, 28, 29]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 25: under 70% of its words known', 'page 26: under 70% of its words known', 'page 27:
+    under 70% of its words known', 'page 28: under 70% of its words known']

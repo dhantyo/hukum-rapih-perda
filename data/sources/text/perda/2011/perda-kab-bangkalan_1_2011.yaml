@@ -1,0 +1,26 @@
+id: perda-kab-bangkalan_1_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-bangkalan_1_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/36993/Perda2011_1.pdf
+sha256: 1435b131d901eb2ca0b2678a4e1752c82319c7a00ae1d28922edc22bb9fc6b0f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2516
+  known: 0.961
+  low_pages: []
+  doubtful_pages: [5, 8]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

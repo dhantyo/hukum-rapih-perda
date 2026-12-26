@@ -1,0 +1,27 @@
+id: perda-prov-kalimantan-utara_2_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-prov-kalimantan-utara_2_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/411370/Perda%20Kaltara%2002-2025.pdf
+sha256: 03a651cca7c50b9b6b39450d550933390b23b9a4ddf0a54a0cf511250e907c0f
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3538
+  known: 0.839
+  low_pages: [11, 15]
+  doubtful_pages: [11, 15]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: [84% of the words are known, 'page 11: under 70% of its words known', 'page 15: under 70% of
+    its words known']

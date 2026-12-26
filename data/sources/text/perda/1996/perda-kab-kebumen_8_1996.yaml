@@ -1,0 +1,26 @@
+id: perda-kab-kebumen_8_1996
+jenis: perda
+tahun: '1996'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1996/perda-kab-kebumen_8_1996.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/353115/Perda%20Kab%20Kebumen%20Tahun%201996%20No%208_ocr.pdf
+sha256: a300c9857712eff4793546fa49c1a50e816d5137d5f2d5fe00b82ff0b8ecb03d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 26
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3131
+  known: 0.95
+  low_pages: []
+  doubtful_pages: [13, 14]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

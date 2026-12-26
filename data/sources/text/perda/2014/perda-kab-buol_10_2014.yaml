@@ -1,0 +1,26 @@
+id: perda-kab-buol_10_2014
+jenis: perda
+tahun: '2014'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2014/perda-kab-buol_10_2014.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/61950/PERDA%20NO.10%20THN%202014.pdf
+sha256: ad7c1a3a5b78c71253ab5e64702d13842325c1150d966b0fb4842abbbad0fb5d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3376
+  known: 0.99
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

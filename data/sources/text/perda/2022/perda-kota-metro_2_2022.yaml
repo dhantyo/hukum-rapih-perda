@@ -1,0 +1,26 @@
+id: perda-kota-metro_2_2022
+jenis: perda
+tahun: '2022'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2022/perda-kota-metro_2_2022.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/214216/PerdaNo.2Tahun2022ttgTataCaraPenyusunanProgramPembentukanPerda10052022_opt.pdf
+sha256: 6736d130d3ba75b29cc5284b6acbd186de9f2f71a5f05f6397affe9a1616524d
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 4175
+  known: 0.956
+  low_pages: []
+  doubtful_pages: [6]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

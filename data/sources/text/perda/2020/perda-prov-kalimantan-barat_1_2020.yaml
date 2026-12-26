@@ -1,0 +1,26 @@
+id: perda-prov-kalimantan-barat_1_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-prov-kalimantan-barat_1_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/276570/Perda%20No%201%20Tahun%202020%20ocr.pdf
+sha256: aab786639b0bc23e0121d0ccb0c44b9a055742fb33639fa0c3f7d355f5005378
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 17
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2793
+  known: 0.985
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: [17]
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 17: a picture and no text']

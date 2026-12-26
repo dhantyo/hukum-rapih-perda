@@ -1,0 +1,27 @@
+id: perda-prov-lampung_14_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-prov-lampung_14_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/47802/Perda%20Provinsi%20Nomor%2014%20Tahun%202017.pdf
+sha256: 9595414e9e099433cc0e8942125e1a34ac9be193ac77817318e559cd7c514af0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 41
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 6830
+  known: 0.932
+  low_pages: [37]
+  doubtful_pages: [25, 26, 30, 32, 33, 34, 35, 36, 37, 38, 39]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 37: under 70% of its words known']

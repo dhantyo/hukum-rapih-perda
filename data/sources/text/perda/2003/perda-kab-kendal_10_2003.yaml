@@ -1,0 +1,26 @@
+id: perda-kab-kendal_10_2003
+jenis: perda
+tahun: '2003'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2003/perda-kab-kendal_10_2003.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/288632/PERDA%20NO.%2010%20TAHUN%202003.pdf
+sha256: 124c45613511400fa9a82232c78fc39a7d876c423cf72feaf4959fcfe8c652e7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 11
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1344
+  known: 0.949
+  low_pages: [11]
+  doubtful_pages: [11]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 11: under 70% of its words known']
