@@ -1,0 +1,21 @@
+id: perda-kab-bekasi_7_2005
+jenis: perda
+tahun: '2005'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2005/perda-kab-bekasi_7_2005.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/345059/Perda%20Nomor%2007%20Tahun%202005%20ttg%20PEDOMAN%20PEMBENTUKAN,%20PENGHAPUSAN%20DAN%20PENGGABUNGAN%20KELURAHAN.pdf
+sha256: 236c1a53fdc451c87dce438254d786b7436141a4d3d19e004a00999e939a1ddd
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+quality:
+  words: 1584
+  known: 0.904
+  low_pages: [7, 8, 9]
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: poor
+problems: ['page 7: under 70% of its words known', 'page 8: under 70% of its words known', 'page 9: under
+    70% of its words known']

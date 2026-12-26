@@ -1,0 +1,26 @@
+id: perda-kab-enrekang_09_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-enrekang_09_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/235939/Perda%20Enrekang%20Nomor%209%20Tahun%202017.pdf
+sha256: eee2021a10bf166e5203b9d5a23f4b29f844132b114f57b34a426995e5ef1c50
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1427
+  known: 0.98
+  low_pages: []
+  doubtful_pages: [9]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

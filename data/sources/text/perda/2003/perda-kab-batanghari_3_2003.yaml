@@ -1,0 +1,27 @@
+id: perda-kab-batanghari_3_2003
+jenis: perda
+tahun: '2003'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2003/perda-kab-batanghari_3_2003.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/41159/Perda-Nomor-3-Tahun-2003.pdf
+sha256: 077b395dff4f9391b28b43f459f4ab10e28e846b83e31cd7f007caaa6b57de5a
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 42
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 9547
+  known: 0.958
+  low_pages: []
+  doubtful_pages: [42]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

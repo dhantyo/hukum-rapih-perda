@@ -1,0 +1,20 @@
+id: perda-prov-jambi_2_2018
+jenis: perda
+tahun: '2018'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2018/perda-prov-jambi_2_2018.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/99791/6614PERDANO2Tahun2018.pdf
+sha256: 2305f83c2574f6b54ee57692c09b032634e6c1f236003005aed5240e2f71a3bf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+quality:
+  words: 1432
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
