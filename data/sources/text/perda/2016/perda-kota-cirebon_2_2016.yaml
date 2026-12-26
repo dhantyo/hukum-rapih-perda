@@ -1,0 +1,20 @@
+id: perda-kota-cirebon_2_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kota-cirebon_2_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/25956/PDF%20Perda%20No%202%20Th%202016%20ttg%20Penataan,%20Pemberdayaan%20PKL%20(1).pdf
+sha256: d77fca4d997c9342336afa5f74a7f4811b3cc533875f55d48045cc9810f586a5
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 23
+quality:
+  words: 4773
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
