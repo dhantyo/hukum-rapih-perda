@@ -1,0 +1,20 @@
+id: perda-kab-paser_13_2020
+jenis: perda
+tahun: '2020'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2020/perda-kab-paser_13_2020.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/174614/13%20ANGGARAN%20PENDAPATAN%20DAN%20BELANJA%20DAERAH%20TAHUN%20ANGGARAN%202021.pdf
+sha256: afcd3beff74e041ff098821d4f927afdfde6147a111e83de83b85f3eeae4d6a7
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 10
+quality:
+  words: 2443
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

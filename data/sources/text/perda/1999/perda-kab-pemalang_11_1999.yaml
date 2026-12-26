@@ -1,0 +1,26 @@
+id: perda-kab-pemalang_11_1999
+jenis: perda
+tahun: '1999'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1999/perda-kab-pemalang_11_1999.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/355123/Perda%20Kab.%20Pemalang%20Tahun%201999%20No%2011_ocr.pdf
+sha256: c7c796ab2d19a87c54a4bd4b5fe77be9571f90cebbe70aaffee7b98493a36e46
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 25
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3388
+  known: 0.968
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

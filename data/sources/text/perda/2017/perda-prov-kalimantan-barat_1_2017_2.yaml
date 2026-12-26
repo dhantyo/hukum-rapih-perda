@@ -1,0 +1,20 @@
+id: perda-prov-kalimantan-barat_1_2017_2
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-prov-kalimantan-barat_1_2017_2.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/50561/Perda%20Nomor%201%20Tahun%202017-LAMPIRAN.pdf
+sha256: 514a2323613b753a893add46cd2e3ef5cd20d39c2ed03b61474cd69506b01ecf
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 68
+quality:
+  words: 13880
+  known: 0.966
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

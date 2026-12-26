@@ -1,0 +1,26 @@
+id: perda-prov-jawa-tengah_3_1990
+jenis: perda
+tahun: '1990'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-1990/perda-prov-jawa-tengah_3_1990.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/360460/Perda%20Prov%20Jateng%20Tahun%201990%20No%203_ocr.pdf
+sha256: fa6fbd2b49ed1606c276c51838489af7e9c06efcf76038c0c3edf07cdf9539d8
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 981
+  known: 0.911
+  low_pages: []
+  doubtful_pages: [1, 7]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

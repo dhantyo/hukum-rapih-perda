@@ -1,0 +1,26 @@
+id: perda-kab-bengkayang_8_2017
+jenis: perda
+tahun: '2017'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2017/perda-kab-bengkayang_8_2017.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/280164/perda%208%202017-Perubahan%20Perda%206%202013%20ttg%20Retribusi%20Pengendalian%20Menara%20Telekomunikasi%20ocr.pdf
+sha256: 2fa4879c4154a335e1d433d36e5518f4342427cccb5eb168b5d80692411349d0
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 1354
+  known: 0.976
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
