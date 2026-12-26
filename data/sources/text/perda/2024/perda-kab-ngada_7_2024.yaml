@@ -1,0 +1,26 @@
+id: perda-kab-ngada_7_2024
+jenis: perda
+tahun: '2024'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2024/perda-kab-ngada_7_2024.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/371300/PERDA%20NO%207%20TAHUN%202024.pdf
+sha256: 6bef9bcfc6fcf7a5c003c68037aa64e937af17f883db09aecec822b56d8dc683
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 801
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 157997
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

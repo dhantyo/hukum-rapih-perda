@@ -1,0 +1,26 @@
+id: perda-kab-cilacap_85_2016
+jenis: perda
+tahun: '2016'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2016/perda-kab-cilacap_85_2016.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/401688/2016pb3301085_OCR.pdf
+sha256: 04ad12b62e015ce1a4374b60946e4f61c31fdb68b5dc75077f349b18774819f1
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 5302
+  known: 0.995
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

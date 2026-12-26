@@ -1,0 +1,26 @@
+id: perda-kab-tanjung-jabung-timur_3_2025
+jenis: perda
+tahun: '2025'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2025/perda-kab-tanjung-jabung-timur_3_2025.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/395291/PERDA%20NOMOR%203%20TAHUN%202025%20TENTANG%20PERUBAHAN%20APBD%20TAHUN%202025.pdf
+sha256: 9692e0f5a2786e9f8e4d06061b383cd2527025f91431e257508c6c543841d091
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 2129
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []

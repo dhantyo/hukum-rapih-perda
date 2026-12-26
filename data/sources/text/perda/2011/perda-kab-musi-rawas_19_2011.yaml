@@ -1,0 +1,26 @@
+id: perda-kab-musi-rawas_19_2011
+jenis: perda
+tahun: '2011'
+archive_url: https://archive.org/download/peraturan-indonesia-perda-2011/perda-kab-musi-rawas_19_2011.pdf
+bpk_url: https://peraturan.bpk.go.id/Download/8298/Perda-Kab.-Musi-Rawas-Nomor-19-Tahun-2011-Tentang-Retribusi-Pelayanan-PersampahanKebersihan.pdf
+sha256: 5465bf7e8c97730016fd2726ac20c3973a5fa818cd60dd83abf4641b603856ee
+extract_version: 1
+judge_version: 4
+read_on: '2026-12-26'
+pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
+quality:
+  words: 3013
+  known: 0.989
+  low_pages: []
+  doubtful_pages: []
+  blank_pages: []
+  maps: []
+  languages: {}
+verdict: ok
+problems: []
