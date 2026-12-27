@@ -17,15 +17,29 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 10350
-  known: 0.907
-  low_pages: [63, 64, 65, 68, 72]
-  doubtful_pages: [13, 18, 19, 20, 24, 34, 56, 58, 59, 60, 61, 62, 63, 64, 65, 66, 67, 68, 69, 70, 71,
-    72, 73]
+  words: 10357
+  known: 0.928
+  low_pages: []
+  doubtful_pages: [13, 18, 19, 20, 24, 34, 56, 58, 59, 60, 61, 62, 70]
   blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 63: under 70% of its words known', 'page 64: under 70% of its words known', 'page 65:
-    under 70% of its words known', 'page 68: under 70% of its words known', 'page 72: under 70% of its
-    words known']
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-27'
+  same: []
+  read: [63, 64, 65, 66, 67, 68, 69, 71, 72, 73]
+  unreadable: []
+  edge_rows:
+    63: [37]
+    64: [26]
+    65: [22]
+    66: [33]
+    67: [28]
+    68: [30]
+    69: [35]
+    71: [40]
+    72: [26]
+    73: [25]
+verdict: ok
+problems: []

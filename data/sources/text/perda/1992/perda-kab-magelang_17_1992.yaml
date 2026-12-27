@@ -16,21 +16,24 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 6004
-  known: 0.971
-  low_pages: [4]
-  doubtful_pages: [2, 4, 5]
+  words: 5989
+  known: 0.996
+  low_pages: []
+  doubtful_pages: []
   blank_pages: []
   maps: []
   languages: {}
 checked:
   by: Claude agent, from the picture alone
-  'on': '2026-12-26'
+  'on': '2026-12-27'
   same: []
-  read: [6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30,
-    31, 32, 33, 34, 35, 36, 37, 38, 39]
+  read: [2, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27,
+    28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39]
   unreadable: []
   edge_rows:
+    2: [0, 37]
+    4: [0, 29, 30]
+    5: [0, 35, 36]
     6: [0, 36]
     7: [0, 33, 34]
     8: [0, 31]
@@ -65,5 +68,5 @@ checked:
     37: [0, 35]
     38: [0, 35]
     39: [0, 32]
-verdict: poor
-problems: ['page 4: under 70% of its words known']
+verdict: ok
+problems: []

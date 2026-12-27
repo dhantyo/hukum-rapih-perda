@@ -196,49 +196,47 @@ NO | JENIS PELAYANAN | BESARAN TARIF KELAS VIP, I, II, J.S | J.P | JUMLAH | KELA
 21 | Cairan Pleura/LCS/Cairan Sendi | 60.000 | 6.000 | 66.000 | 55.000 | 5.000 | 60.000 |
 22 | Analisa Sperma | 24.000 | 6.000 | 30.000 | 19.000 | 5.000 | 24.000 |
 
-BESARAN TARlF
-NO JENIS PELAYANAN KELAS VIP, I, II, KELAS III KETERANGAN
-J.S J.P JUMLAH J.S J.P JUMLAH
-1 2 3 4 5 6 7 8 9
-3. PEMERIKSAAN DARAH
-1 - Darah Rutin (Hb. leuko, lED. Difl) 18.000 5.000 23.000 14.000 4.000 18.000
-2 -HB 6000 2.000 8.000 4.500 1.000 5.500
-3 -leukosll 6.000 2.500 8.500 4.500 1.500 6.000
-4 - ErilJoSii 6.000 2.500 8.500 4.500 1.500 6.000
-5 - Diff Counl 6.000 2.500 8.500 4.500 1.500 6.000
-6 -lEO 8.000 2.500 10.500 4.500 1.500 6.000
-7 - Hematokrit 3.500 1.500 5.000 3.000 1.500 4.500
-8 - Trombosit 3.500 1.500 5.000 3.000 1.500 4.500
-9 · Waktu Pendarahan 3.500 1.500 5.000 3.000 1.500 4.500
-10 - Waklu Pombekuan 3.500 1.500 5.000 3.000 1.500 4.500
-11 - Cross Malchlna 6.000 1.500 7.500 6.000 1.000 7.000
-12 - Rumpje leed 1.500 1.500 3.000 1.500 1.500 3.000
-13 - MCVIMCH/MCHC 3.000 2.000 5.000 3.000 1.500 4.500
-14 - ISeI 30.000 10.000 40.000 25.000 10.000 35.000
-4. URINE
-1 - Urine rutin (Urobilin, Bilirubin, 5.000 2.500 7.500 4.500 2.000 6.500
-2 Proteln.Reduksl, Sedlmen)
-3 - Belat .lenls 4.000 2.000 6.000 4.000 1.500 51iOO
-4 - PHlReaksI 4.000 2.000 6.000 4.000 1.500 5.500
-5 - Urobin 4.000 2.000 6.000 4.000 1.500 5.500
-6 · Bilirubin 4.000 2.000 6.000 4.000 1.500 5.500
-7 - Proleln Kualltatil 4.000 2.000 6.000 4.000 1.500 5.500
-8 - Reduksi 4.000 2.000 6.000 4.000 1.500 5.500
-9 - Sedimen 4.000 2.000 6.000 4.000 1.500 5.500
-10 -Aceton 4.000 2.000 6.000 4.000 1.500 5.500
-11 · Protein Bence Jones 4.000 2.000 6.000 4.000 1.500 5.500
-S. FAECES
-1 - Pemerlksaan Faeces Rutin 4.500 2.000 6.500 4.500 1.500 5.500
-2 · Benzidine Test 4.000 1.000 5.000 4.000 500 4.500
-6. MiKROBIOLOGIIPARASITOLOGI
-1 - Malaria 3.500 2.000 5.500 3.500 1.500 5.000
-2 - Filiari 3.500 2.000 5.500 2.500 2.000 4.500
-3 - Jamur I Amuba 3.500 2.000 5.500 2.500 2.000 4.500
-4 - Trichomonas Vaginalis 5.000 3.000 8.000 5.000 2.000 7.000
-5 - G.OIPewamaan Gram 5.000 3.000 8.000 5.000 2.000 7.000
-6 -M . m Tuberculosis (BTA 12.000 4.000 16.000 11.000 4.000 15.000
-7 - Biakan Kullur MO 65.000 5.000 70.000 60.000 5.000 65.000
-6 · Test Reslstensi M'ICO.Tbc 110.000 10.000 120.000 105.000 10.000 115.000
+NO | JENIS PELAYANAN | BESARAN TARIF KELAS VIP, I, II, J.S | J.P | JUMLAH | KELAS III J.S | J.P | JUMLAH | KETERANGAN
+1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 | 9
+ | 3. PEMERIKSAAN DARAH
+1 | - Darah Rutin (Hb, Leuko, LED, Diff) | 18.000 | 5.000 | 23.000 | 14.000 | 4.000 | 18.000 |
+2 | - HB | 6.000 | 2.000 | 8.000 | 4.500 | 1.000 | 5.500 |
+3 | - Leukosit | 6.000 | 2.500 | 8.500 | 4.500 | 1.500 | 6.000 |
+4 | - Eritrosit | 6.000 | 2.500 | 8.500 | 4.500 | 1.500 | 6.000 |
+5 | - Diff Count | 6.000 | 2.500 | 8.500 | 4.500 | 1.500 | 6.000 |
+6 | - LED | 8.000 | 2.500 | 10.500 | 4.500 | 1.500 | 6.000 |
+7 | - Hematokrit | 3.500 | 1.500 | 5.000 | 3.000 | 1.500 | 4.500 |
+8 | - Trombosit | 3.500 | 1.500 | 5.000 | 3.000 | 1.500 | 4.500 |
+9 | - Waktu Pendarahan | 3.500 | 1.500 | 5.000 | 3.000 | 1.500 | 4.500 |
+10 | - Waktu Pembekuan | 3.500 | 1.500 | 5.000 | 3.000 | 1.500 | 4.500 |
+11 | - Cross Matching | 6.000 | 1.500 | 7.500 | 6.000 | 1.000 | 7.000 |
+12 | - Rumple Leed | 1.500 | 1.500 | 3.000 | 1.500 | 1.500 | 3.000 |
+13 | - MCV/MCH/MCHC | 3.000 | 2.000 | 5.000 | 3.000 | 1.500 | 4.500 |
+14 | - Morpologi Sel | 30.000 | 10.000 | 40.000 | 25.000 | 10.000 | 35.000 |
+ | 4. URINE
+1 | - Urine rutin (Urobilin, Bilirubin, | 5.000 | 2.500 | 7.500 | 4.500 | 2.000 | 6.500 |
+2 | Protein,Reduksi, Sedimen)
+3 | - Berat Jenis | 4.000 | 2.000 | 6.000 | 4.000 | 1.500 | 5.500 |
+4 | - PH/Reaksi | 4.000 | 2.000 | 6.000 | 4.000 | 1.500 | 5.500 |
+5 | - Urobin | 4.000 | 2.000 | 6.000 | 4.000 | 1.500 | 5.500 |
+6 | - Bilirubin | 4.000 | 2.000 | 6.000 | 4.000 | 1.500 | 5.500 |
+7 | - Protein Kualitatif | 4.000 | 2.000 | 6.000 | 4.000 | 1.500 | 5.500 |
+8 | - Reduksi | 4.000 | 2.000 | 6.000 | 4.000 | 1.500 | 5.500 |
+9 | - Sedimen | 4.000 | 2.000 | 6.000 | 4.000 | 1.500 | 5.500 |
+10 | - Aceton | 4.000 | 2.000 | 6.000 | 4.000 | 1.500 | 5.500 |
+11 | - Protein Bence Jones | 4.000 | 2.000 | 6.000 | 4.000 | 1.500 | 5.500 |
+ | 5. FAECES
+1 | - Pemeriksaan Faeces Rutin | 4.500 | 2.000 | 6.500 | 4.500 | 1.500 | 5.500 |
+2 | - Benzidine Test | 4.000 | 1.000 | 5.000 | 4.000 | 500 | 4.500 |
+ | 6. MIKROBIOLOGI/PARASITOLOGI
+1 | - Malaria | 3.500 | 2.000 | 5.500 | 3.500 | 1.500 | 5.000 |
+2 | - Filiari | 3.500 | 2.000 | 5.500 | 2.500 | 2.000 | 4.500 |
+3 | - Jamur / Amuba | 3.500 | 2.000 | 5.500 | 2.500 | 2.000 | 4.500 |
+4 | - Trichomonas Vaginalis | 5.000 | 3.000 | 8.000 | 5.000 | 2.000 | 7.000 |
+5 | - G.O/Pewarnaan Gram | 5.000 | 3.000 | 8.000 | 5.000 | 2.000 | 7.000 |
+6 | - Mycobacterium Tuberculosis / BTA | 12.000 | 4.000 | 16.000 | 11.000 | 4.000 | 15.000 |
+7 | - Biakan Kultur MO | 65.000 | 5.000 | 70.000 | 60.000 | 5.000 | 65.000 |
+8 | - Test Resistensi Myco. Tbc | 110.000 | 10.000 | 120.000 | 105.000 | 10.000 | 115.000 |
 
 BESARAN TARIF
 NO JENIS PELAYANAN KELAS VIP, I, II, KELAS '" KElERANGAN
