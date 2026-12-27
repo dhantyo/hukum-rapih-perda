@@ -15,12 +15,20 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 1209
-  known: 0.916
+  words: 1211
+  known: 0.927
   low_pages: []
-  doubtful_pages: [2, 10]
+  doubtful_pages: [2]
   blank_pages: []
   maps: []
   languages: {}
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-27'
+  same: []
+  read: [10]
+  unreadable: []
+  edge_rows:
+    10: [13, 14]
 verdict: ok
 problems: []

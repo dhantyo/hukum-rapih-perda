@@ -22,4 +22,3 @@ for r in sys.argv[1:]:
             if len(a)>=8 and sa<.95: R.append((r,y.stem,n,len(a),round(sa,2),str(t),'amounts'))
             elif len(b)>=25 and sb<.9: R.append((r,y.stem,n,len(b),round(sb,2),str(t),'counts'))
 print('new',len(new),'blank',len(k),'second reader',C.Counter(i[6] for i in R));json.dump(R,open(S/'nums2.json','w'));json.dump(k,open(S/'newblank.json','w'))
-print(*[i[1:5] for i in R if i[6]=='counts'][:12],sep='\n')
