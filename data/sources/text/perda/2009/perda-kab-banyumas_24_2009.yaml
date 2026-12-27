@@ -23,12 +23,22 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 56378
-  known: 0.965
+  words: 56387
+  known: 0.968
   low_pages: []
-  doubtful_pages: [17, 22, 37, 40, 52, 59, 60, 80, 85, 87, 88, 112, 183, 187, 188]
+  doubtful_pages: [17, 22, 37, 40, 52, 59, 60, 85, 87, 88, 112, 187]
   blank_pages: []
   maps: []
   languages: {}
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-27'
+  same: []
+  read: [80, 183, 188]
+  unreadable: []
+  edge_rows:
+    80: [31, 59]
+    183: [6, 11]
+    188: [6, 18]
 verdict: ok
 problems: []

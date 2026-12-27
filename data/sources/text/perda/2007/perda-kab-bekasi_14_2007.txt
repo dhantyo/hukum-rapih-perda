@@ -820,50 +820,28 @@ Incisi abses, Eksterpasi kista / lipoma, Nevus, rixasi eksternalfraktur
 1 Kecil
 tertutup, pasang cateter biopsi
 
-Circumsisi, Operasi kosmeik dimuka, repair tendon, Amputasi satujari,
-2 Kecil Khusus
-Roser Plasty
-B Operatif Narkosis
-Eksterpasi ganglion ,1 pciip recti; Amputasi jari tunggal; Vasectomi
-Herniotomi; flidrocelectomi; Appendictomi; Vesikolitomi; Ekcisi tumor
-1 Sedang jinak jaringan kulit; Ligasi hidrocel vuniculi; Labioplasty; Release
-kontraktur; Hemoroidectomi; Fistulectomi; Cytostomi; Orchidectomi;
-Release torsio testis
-Reposisi pemasangan gips; Repair tendon tunggal; Cimino; Varicocef;
-Skin grafting tidak fuas; Eksterpasi bursitis; Cofostomi; Eksterpasi
-2 Sedang Khusus duktus tiroglosus; Amputasi > 1 jari; Eksterpasi lipomanuchea / fistula
-urethrocutan; Realese trigoer finger thumb; Labioplasty bilateral;
-Release kontraktur luas
-Amputasi Extremitas, repair tendo achiles i multiple, Reposisi
-sendibahu / siku / binggul, Uretrolitotomi, Debridement fraktur terbuka
-Iosteomyelitis, Eksisi ganglion poplitea, Eksterpasi gigroma,
-Herniaincarcerata, Appendectomi Perforasi, Semua
-3 Besar laparatomi,Uterolitotomi, Skin graft luas, Stripping varices tungkai,
-Mastectomi,Palatoplasty, Herniotomi bilateral, Nephrectomi,
-Nephropexsi, Koreksi CTEV; Hemicolectomi; Radikal mastectomi;
-Openprostatectomi; Cholecystectomi; Thyroidectomi; Internal Fixasi
-padafraktur; Rescsi uses; Pyelolithotomi; Herniathroplasty;
-Arthroplasty
+2 | Kecil Khusus | Circumsisi, Operasi kosmeik dimuka, repair tendon, Amputasi satujari, Roser Plasty
+B | Operatif Narkosis |
+1 | Sedang | Eksterpasi ganglion ,1 pciip recti; Amputasi jari tunggal; Vasectomi Herniotomi; flidrocelectomi; Appendictomi; Vesikolitomi; Ekcisi tumor jinak jaringan kulit; Ligasi hidrocel vuniculi; Labioplasty; Release kontraktur; Hemoroidectomi; Fistulectomi; Cytostomi; Orchidectomi; Release torsio testis
+2 | Sedang Khusus | Reposisi pemasangan gips; Repair tendon tunggal; Cimino; Varicocef; Skin grafting tidak fuas; Eksterpasi bursitis; Cofostomi; Eksterpasi duktus tiroglosus; Amputasi > 1 jari; Eksterpasi lipomanuchea / fistula urethrocutan; Realese trigoer finger thumb; Labioplasty bilateral; Release kontraktur luas
+3 | Besar | Amputasi Extremitas, repair tendo achiles i multiple, Reposisi sendibahu / siku / binggul, Uretrolitotomi, Debridement fraktur terbuka Iosteomyelitis, Eksisi ganglion poplitea, Eksterpasi gigroma, Herniaincarcerata, Appendectomi Perforasi, Semua laparatomi,Uterolitotomi, Skin graft luas, Stripping varices tungkai, Mastectomi,Palatoplasty, Herniotomi bilateral, Nephrectomi, Nephropexsi, Koreksi CTEV; Hemicolectomi; Radikal mastectomi; Openprostatectomi; Cholecystectomi; Thyroidectomi; Internal Fixasi padafraktur; Rescsi uses; Pyelolithotomi; Herniathroplasty; Arthroplasty
 ANESTHESI
-NO KELAS NAMA TINDAKAN MEDIK DAN TERAPI
-Medik Non Operatif
-1 Kecil Analisa Gas Darah; EKG Monitor; Infusion Pump; Syringe Pump
-2 Sedang Resusi asi di ICU; lntubasi Trachea; Defibrolator di IOU
-3 Sedang Khusus Anesthesi diluar OK; Pemasane an CVP
-4 Besar Intratechal Labour Analgesia (ILA)
-5 Besar Khusus Tracheostomy
+NO | KELAS | NAMA TINDAKAN MEDIK DAN TERAPI
+ | Medik Non Operatif |
+1 | Kecil | Analisa Gas Darah; EKG Monitor; Infusion Pump; Syringe Pump
+2 | Sedang | Resusi asi di ICU; lntubasi Trachea; Defibrolator di IOU
+3 | Sedang Khusus | Anesthesi diluar OK; Pemasane an CVP
+4 | Besar | Intratechal Labour Analgesia (ILA)
+5 | Besar Khusus | Tracheostomy
 GIGI DAN MULUT TINDAKAN SPESIALIS
-NO KELAS NAMA TINDAKAN MEDIK DAN TERAPI
-A Operatif Non Narkosis
-1 Kecil Alveolectomy/gig
-2 Sedang Eksisi biopsy
-Odontectomy kelas I/gigi; Eksisi mucocele; Debridement; Frenectomy; Ap9x
-reseksi/gigi; Enukleasi kista; Penutupan Oroantral fistulg; Windowing
-3 Sedang khusus Exposure
-4 Besar Odontectomy kelas II/gigi; Fiksasi fraktur/rahang
-Semua tindakan operasi dengan anesthesia lokal tapi dilakukan di OK
-5 OK
-B Operatif Narkosis
+NO | KELAS | NAMA TINDAKAN MEDIK DAN TERAPI
+A | Operatif Non Narkosis |
+1 | Kecil | Alveolectomy/gig
+2 | Sedang | Eksisi biopsy
+3 | Sedang khusus | Odontectomy kelas I/gigi; Eksisi mucocele; Debridement; Frenectomy; Ap9x reseksi/gigi; Enukleasi kista; Penutupan Oroantral fistulg; Windowing Exposure
+4 | Besar | Odontectomy kelas II/gigi; Fiksasi fraktur/rahang
+5 | OK | Semua tindakan operasi dengan anesthesia lokal tapi dilakukan di OK
+B | Operatif Narkosis |
 
 Odontectomy 1-2 elemen gigi; Penutupan Oroantral fistula; Rekonstruksi
 Wan; Debridement; Alveolectomy; Serial ekstraksi; Windowing ex osure

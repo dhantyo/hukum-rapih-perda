@@ -756,130 +756,126 @@ vikositas, motilitas,jumlah, morfologi
 2.9.99.2 Pemeriksaan sediaan hapusan papsmear Rp 70.000
 
 C. MIKROBIOLOGI
-TARIF
-KELOMPOK KODE JENIS PEMERIKSAAN
-PEMERIKSAAN
-1 2
-Bakteri,Mikoplasma, 3.1.1 Acinobacter calcoaceticus Rp 30.000
-Ricketsia 3.1.2 Aeromonas hydrophila Rp 30.000
-3.1.3 Aeromonas sobria Rp 30.000
-3.1.4 Baccilus anthraxis Rp 30.000
-3.1.5 Baccilus cereus Rp 30.000
-3.1.6 Bacteroides fragilis Rp 30.000
-3.1.7 Bordetela petusis Rp 30.000
-3.1.8 Bordetela parapertusis Rp 30.000
-3.1.9 Bordetela bronchiseptica Rp 30.000
-3.1.10 Borrelia recurentis Rp 30.000
-3.1.11 Branhameila catarhalis Rp 30.000
-3.1.12 Brucella abortus Rp 30.000
-3.1.13 Brucella canis rickettsia Rp 30.000
-3.1.14 Brucella melitensis Rp 30.000
-3.1.15 Brucella suis Rp 30.000
-3.1.16 Compylobacter jejuni Rp 30.000
-3.1.17 Chlamydia psittachi Rp 30.000
-3.1.18 Chlamydia tracchomatis Rp 30.000
-3.1.19 Citrobacter spp Rp 30.000
-3.1.20 Clostridium botulinum Rp 30.000
-3.1.21 Clostridium difficile Rp 30.000
-3.1.22 Clostridium haemolyticum Rp 30.000
-3.1.23 Clostridium histolyticum Rp 30.000
-3.1.24 Clostridium novyii Rp 30.000
-3.1.25 Clostridium perfringens Rp 30.000
-3.1.26 Clostridium septicum Rp 30.000
-3.1.27 Clostridium sordeli Rp 30.000
-3.1.28 Clostridium sporogenes Rp 30.000
-3.1.29 Clostridium tetani Rp 30.000
-3.1.30 Clostridium welchii Rp 30.000
-3.1.31 Coliform MPN Rp 40.000
-3.1.32 Corynebacterium diphteriae Rp 30.000
-3.1.33 Corynebacterium pseudo diphterium Rp 30.000
-3.1.34 Corynebacterium jeikeium Rp 30.000
-3.1.35 Edwardsiella arizona Rp 30.000
-3.1.36 Edwardsiella tarda Rp 30.000
-3.1.37 Erysipelothrix rhusioppathiae Rp 30.000
-3.1.38 Enterobacter spp Rp 30.000
-3.1.39 Enterococcus Rp 30.000
-3.1.40 E. coli Rp 30.000
-3.1.41 Fransiella novicida Rp 30.000
-3.1.42 Fusobacterium necrophorum Rp 30.000
-3.1.43 Haemophilus ducreyi Rp 30.000
-3.1.44 Haemophilus influenzae Rp 30.000
-3.1.45 Helicobacter pylori Rp 30.000
-3.1.46 Klebsiella pneumoniae Rp 30.000
-3.1.47 Klebsiella oxytoca Rp 30.000
-3.1.48 Klebsiella ozaenae Rp 30.000
-3.1.49 Klebsiella rhenoscleromatis Rp 30.000
-3.1.50 Legionella preumophila Rp 30.000
-3.1.51 Leptospira spp. Rp 30.000
-3.1.52 Listeria monocytogenes Rp 30.000
-3.1.53 Mycobacterium atypic Rp 30.000
-3.1.54 Mycobacterium leprae mikroskopis Rp 15.000
-3.1.55 Mycobacterium tuberculosa/BTA mikrokopis (SPS) Rp 30.000
+KELOMPOK | KODE | JENIS PEMERIKSAAN | TARIF PEMERIKSAAN
+1 | 2 | 3 | 4
+Bakteri,Mikoplasma, Ricketsia | 3.1.1 | Acinobacter calcoaceticus | Rp 30.000
+ | 3.1.2 | Aeromonas hydrophila | Rp 30.000
+ | 3.1.3 | Aeromonas sobria | Rp 30.000
+ | 3.1.4 | Baccilus anthraxis | Rp 30.000
+ | 3.1.5 | Baccilus cereus | Rp 30.000
+ | 3.1.6 | Bacteroides fragilis | Rp 30.000
+ | 3.1.7 | Bordetela petusis | Rp 30.000
+ | 3.1.8 | Bordetela parapertusis | Rp 30.000
+ | 3.1.9 | Bordetela bronchiseptica | Rp 30.000
+ | 3.1.10 | Borrelia recurentis | Rp 30.000
+ | 3.1.11 | Branhameila catarhalis | Rp 30.000
+ | 3.1.12 | Brucella abortus | Rp 30.000
+ | 3.1.13 | Brucella canis rickettsia | Rp 30.000
+ | 3.1.14 | Brucella melitensis | Rp 30.000
+ | 3.1.15 | Brucella suis | Rp 30.000
+ | 3.1.16 | Compylobacter jejuni | Rp 30.000
+ | 3.1.17 | Chlamydia psittachi | Rp 30.000
+ | 3.1.18 | Chlamydia tracchomatis | Rp 30.000
+ | 3.1.19 | Citrobacter spp | Rp 30.000
+ | 3.1.20 | Clostridium botulinum | Rp 30.000
+ | 3.1.21 | Clostridium difficile | Rp 30.000
+ | 3.1.22 | Clostridium haemolyticum | Rp 30.000
+ | 3.1.23 | Clostridium histolyticum | Rp 30.000
+ | 3.1.24 | Clostridium novyii | Rp 30.000
+ | 3.1.25 | Clostridium perfringens | Rp 30.000
+ | 3.1.26 | Clostridium septicum | Rp 30.000
+ | 3.1.27 | Clostridium sordeli | Rp 30.000
+ | 3.1.28 | Clostridium sporogenes | Rp 30.000
+ | 3.1.29 | Clostridium tetani | Rp 30.000
+ | 3.1.30 | Clostridium welchii | Rp 30.000
+ | 3.1.31 | Coliform MPN | Rp 40.000
+ | 3.1.32 | Corynebacterium diphteriae | Rp 30.000
+ | 3.1.33 | Corynebacterium pseudo diphterium | Rp 30.000
+ | 3.1.34 | Corynebacterium jeikeium | Rp 30.000
+ | 3.1.35 | Edwardsiella arizona | Rp 30.000
+ | 3.1.36 | Edwardsiella tarda | Rp 30.000
+ | 3.1.37 | Erysipelothrix rhusioppathiae | Rp 30.000
+ | 3.1.38 | Enterobacter spp | Rp 30.000
+ | 3.1.39 | Enterococcus | Rp 30.000
+ | 3.1.40 | E. coli | Rp 30.000
+ | 3.1.41 | Fransiella novicida | Rp 30.000
+ | 3.1.42 | Fusobacterium necrophorum | Rp 30.000
+ | 3.1.43 | Haemophilus ducreyi | Rp 30.000
+ | 3.1.44 | Haemophilus influenzae | Rp 30.000
+ | 3.1.45 | Helicobacter pylori | Rp 30.000
+ | 3.1.46 | Klebsiella pneumoniae | Rp 30.000
+ | 3.1.47 | Klebsiella oxytoca | Rp 30.000
+ | 3.1.48 | Klebsiella ozaenae | Rp 30.000
+ | 3.1.49 | Klebsiella rhenoscleromatis | Rp 30.000
+ | 3.1.50 | Legionella pneumophila | Rp 30.000
+ | 3.1.51 | Leptospira spp. | Rp 30.000
+ | 3.1.52 | Listeria monocytogenes | Rp 30.000
+ | 3.1.53 | Mycobacterium atypic | Rp 30.000
+ | 3.1.54 | Mycobacterium leprae mikroskopis | Rp 15.000
+ | 3.1.55 | Mycobacterium tuberculosa/BTA mikrokopis (SPS) | Rp 30.000
 
-TARIF
-KELOMPOK KODE JENIS PEMERIKSAAN
-PEMERIKSAAN
-2 3
-3.1.56 Mycobacterium tuberculosa kultur Rp 70.000
-3.1.56 Mycobacterium avium Rp 30.000
-3.1.57 Mycobacterium bovis Rp 30.000
-3.1.58 Mycobacterium fermentes Rp 30.000
-3.1.59 Mycobacterium homonis Rp 30.000
-3.1.60 Mycobacterium pneumoniae Rp 30.000
-3.1.61 Mycobacterium urealiticus Rp 30.000
-3.1.62 Neisseria gonorrhoea Rp 30.000
-3.1.63 Neisseria meningitidis Rp 30.000
-3.1.64 Nocardia asteroides Rp 30.000
-3.1.65 Nocardia braziliensis Rp 30.000
-3.1.66 Nocardia caviae Rp 30.000
-3.1.67 Nocardia farcinica Rp 30.000
-3.1.68 Proteus spp. Rp 30.000
-3.1.69 Providencia spp. Rp 30.000
-3.1.70 Pseudomonas aeroginosa Rp 30.000
-3.1.71 Pseudomonas cocovenenans Rp 30.000
-3.1.72 PPNG Rp 30.000
-3.1.73 Pneummocytis carinii Rp 30.000
-3.1.74 Penicilium marnefei Rp 30.000
-3.1.75 Rodococcus equi Rp 30.000
-3.1.76 Salmonella spp. Rp 30.000
-3.1.77 Shigella boydii Rp 30.000
-3.1.78 Shigella dysentriae Rp 30.000
-3.1.79 Shigella flexneri Rp 30.000
-3.1.80 Shigella sonnei Rp 30.000
-3.1.81 Staphylococcus aureus Rp 30.000
-3.1.82 Staphylococcus epidermidis Rp 30.000
-3.1.83 Staphylococcus haemolyticus Rp 30.000
-3.1.84 Staphylococcus saprophiticus Rp 30.000
-3.1.85 Staphylococcus alpha haemolyticus Rp 30.000
-3.1.86 Staphylococcus betha haemolyticus Rp 30.000
-3.1.87 Serratia marcescens Rp 30.000
-3.1.88 Streptococcus pneumoniae Rp 30.000
-3.1.89 Treponema pallidum Rp 30.000
-3.1.90 Vibrio cholera Rp 30.000
-3.1.91 Vibrio NAG Rp 30.000
-3.1.92 Vibrio parahaemolyticus Rp 30.000
-3.1.93 Yersinia enterocolitica Rp 30.000
-3.1.94 Yersinia pestis Rp 30.000
-3.1.95 Streptococcus pyogenes Rp 30.000
-3.1.96 Streptococcus pneumoniae Rp 30.000
-3.1.97 Sensitivity test Rp 50.000
-3.1.98 Colitinja MPN Rp 40.000
-3.1.99 TPC/Angka kuman Rp 40.000
-Parasit 3.2.1 Amueba spp Rp 15.000
-3.2.2 Cacing/telur cacing Rp 15.000
-3.2.3 Larva A.duodenale/N, amecicus,s.strecoralis, T.orientalis Rp 15.000
-3.2.4 Mikrofilaria spp. Rp 15.000
-3.2.5 Plasmodium spp. Rp 15.000
-3.2.6 Sarcoptes scabei Rp 15.000
-3.2.7 Schistosoma spp. Rp 15.000
-3.2.8 Trichomonas spp. Rp 12.000
-3.2.9 Farces Lengkap Rp 20.000
-Jamur 3.3.1 Candida Rp 12.500
-3.3.2 Jamur sistemik Rp 40.000
-3.3.3 Jamur subcutan/dibawah kulit Rp 30.000
-3.3.4 Jamur superfisial Rp 12.500
-3.3.5 Sel ragi/Yeast Rp 12.500
-3.3.6 Histoplasma capsulatum Rp 75.000
+KELOMPOK | KODE | JENIS PEMERIKSAAN | TARIF PEMERIKSAAN
+1 | 2 | 3 | 4
+ | 3.1.56 | Mycobacterium tuberculosa kultur | Rp 70.000
+ | 3.1.56 | Mycobacterium avium | Rp 30.000
+ | 3.1.57 | Mycobacterium bovis | Rp 30.000
+ | 3.1.58 | Mycobacterium fermentes | Rp 30.000
+ | 3.1.59 | Mycobacterium homonis | Rp 30.000
+ | 3.1.60 | Mycobacterium pneumoniae | Rp 30.000
+ | 3.1.61 | Mycobacterium urealiticus | Rp 30.000
+ | 3.1.62 | Neisseria gonorrhoea | Rp 30.000
+ | 3.1.63 | Neisseria meningitidis | Rp 30.000
+ | 3.1.64 | Nocardia asteroides | Rp 30.000
+ | 3.1.65 | Nocardia braziliensis | Rp 30.000
+ | 3.1.66 | Nocardia caviae | Rp 30.000
+ | 3.1.67 | Nocardia farcinica | Rp 30.000
+ | 3.1.68 | Proteus spp. | Rp 30.000
+ | 3.1.69 | Providencia spp. | Rp 30.000
+ | 3.1.70 | Pseudomonas aeroginosa | Rp 30.000
+ | 3.1.71 | Pseudomonas cocovenenans | Rp 30.000
+ | 3.1.72 | PPNG | Rp 30.000
+ | 3.1.73 | Pneummocytis carinii | Rp 30.000
+ | 3.1.74 | Penicilium marnefei | Rp 30.000
+ | 3.1.75 | Rodococcus equi | Rp 30.000
+ | 3.1.76 | Salmonella spp. | Rp 30.000
+ | 3.1.77 | Shigella boydii | Rp 30.000
+ | 3.1.78 | Shigella dysentriae | Rp 30.000
+ | 3.1.79 | Shigella flexneri | Rp 30.000
+ | 3.1.80 | Shigella sonnei | Rp 30.000
+ | 3.1.81 | Staphylococcus aureus | Rp 30.000
+ | 3.1.82 | Staphylococcus epidermidis | Rp 30.000
+ | 3.1.83 | Staphylococcus haemolyticus | Rp 30.000
+ | 3.1.84 | Staphylococcus saprophiticus | Rp 30.000
+ | 3.1.85 | Staphylococcus alpha haemolyticus | Rp 30.000
+ | 3.1.86 | Staphylococcus betha haemolyticus | Rp 30.000
+ | 3.1.87 | Serratia marcescens | Rp 30.000
+ | 3.1.88 | Streptococcus pneumoniae | Rp 30.000
+ | 3.1.89 | Treponema pallidum | Rp 30.000
+ | 3.1.90 | Vibrio cholera | Rp 30.000
+ | 3.1.91 | Vibrio NAG | Rp 30.000
+ | 3.1.92 | Vibrio parahaemolyticus | Rp 30.000
+ | 3.1.93 | Yersinia enterocolitica | Rp 30.000
+ | 3.1.94 | Yersinia pestis | Rp 30.000
+ | 3.1.95 | Streptococcus pyogenes | Rp 30.000
+ | 3.1.96 | Streptococcus pneumoniae | Rp 30.000
+ | 3.1.97 | Sensitivity test | Rp 50.000
+ | 3.1.98 | Colitinja MPN | Rp 40.000
+ | 3.1.99 | TPC/Angka kuman | Rp 40.000
+Parasit | 3.2.1 | Amueba spp | Rp 15.000
+ | 3.2.2 | Cacing/telur cacing | Rp 15.000
+ | 3.2.3 | Larva A.duodenale/N,amecicus,s.strecoralis,T.orientalis | Rp 15.000
+ | 3.2.4 | Mikrofilaria spp. | Rp 15.000
+ | 3.2.5 | Plasmodium spp. | Rp 15.000
+ | 3.2.6 | Sarcoptes scabei | Rp 15.000
+ | 3.2.7 | Schistosoma spp. | Rp 15.000
+ | 3.2.8 | Trichomonas spp. | Rp 12.000
+ | 3.2.9 | Farces Lengkap | Rp 20.000
+Jamur | 3.3.1 | Candida | Rp 12.500
+ | 3.3.2 | Jamur sistemik | Rp 40.000
+ | 3.3.3 | Jamur subcutan/dibawah kulit | Rp 30.000
+ | 3.3.4 | Jamur superfisial | Rp 12.500
+ | 3.3.5 | Sel ragi/Yeast | Rp 12.500
+ | 3.3.6 | Histoplasma capsulatum | Rp 75.000
 
 D. IMUNOSEROLOGI
 TARIF
@@ -1313,77 +1309,74 @@ Pengawet dilarang, Formalin Rp 200.000
 6.5.58 Zat Warna Asing, Violet 6 B Rp 200.000
 
 F. TOKSIKOLOGI
-TARIF
-KELOMPOK KODE JENIS PEMERIKSAAN
-PEMERIKSAAN
-2 4
-Obat 5.1.1 Analgesik, Antipiretik, Anti reumatik, Aminofenazon Rp 25.000
-5.1.2 Analgesik, Antipiretik, Anti reumatik, Antalgin Rp 25.000
-5.1.3 Analgesik, Antipiretik, Anti reumatik, Asetasol Rp 25.000
-5.1.4 Analgesik, Antipiretik, Anti reumatik, Asam Mefenamat Rp 25.000
-5.1.5 Analgesik, Antipiretik, Anti reumatik, Colchisin Rp 25.000
-5.1.6 Analgesik, Antipiretik, Anti reumatik, Fenilbutazon Rp 25.000
-5.1.7 Analgesik, Antipiretik, Anti reumatik, Indometasin Rp 25.000
-5.1.8 Analgesik, Antipiretik, Anti reumatik, parasetamol Rp 25.000
-5.1.9 Analgesik, Antipiretik, Anti reumatik, Peroksikam Rp 25.000
-5.1.10 Analgesik, Antipiretik, Anti reumatik, salisilamid Rp 25.000
-5.1.11 Analgesik, Antipiretik, Anti reumatik lain Rp 25.000
-5.1.12 Antidepresi, Amitriptilin Rp 25.000
-5.1.13 Antidepresi, Doksepin Rp 25.000
-5.1.14 Antidepresi, Imipramin Rp 25.000
-5.1.15 Antidepresi, Klomipramin Rp 25.000
-5.1.16 Antidepresi, Nortriphilin Rp 25.000
-5.1.17 Antidepresi lain Rp 25.000
-5.1.18 Antiepilepsi, Antikonvulsi, Fenobarbital Rp 25.000
-5.1.19 Antiepilepsi, Antikonvulsi, fenitoin Rp 25.000
-5.1.20 Antiepilepsi, Antikonvulsi, karbamazepin Rp 25.000
-5.1.21 Antiepilepsi, Antikonvulsi, asam Valproat Rp 25.000
-5.1.22 Antiepilepsi, Antikonvulsi lain Rp 25.000
-5.1.23 Antihisthamin, Difenhidramin Rp 25.000
-5.1.24 Antihisthamin, Klorfeniramin Rp 25.000
-5.1.25 Antihisthamin, Prometazin Rp 25.000
-5.1.26 Antihisthamin, Siproheptadin Rp 25.000
-5.1.27 Antihisthamin lain Rp 25.000
-5.1.28 Antimalaria, Antiparasit, Cinchonidin Rp 25.000
-5.1.29 Antimalaria, Antiparasit, Dietilkarbamazin Rp 25.000
-5.1.30 Antimalaria, Antiparasit, Kinina Rp 25.000
-5.1.31 Antimalaria, Antiparasit, Kloroquin Rp 25.000
-5.1.32 Antimalaria, Antiparasit lainnya Rp 25.000
-5.1.33 Antipsikotik, Flufenazin Rp 25.000
-5.1.34 Antipsikotik, Klorpromazin Rp 25.000
-5.1.35 Antipsikotik, Promazin Rp 25.000
-5.1.36 Antipsikotik, Tioridazin Rp 25.000
-5.1.37 Antipsikotik lain Rp 25.000
-5.1.38 Antiseptik sal, kemih,asam nalidiksat Rp 25.000
-5.1.39 Antiseptik sal, kemih, Nitrofurantoin Rp 25.000
-5.1.40 Antiseptik sal, kemih lain Rp 25.000
-5.1.41 Antituberkulosis, etambutol Rp 25.000
-5.1.42 Antituberkulosis, INH Rp 25.000
-5.1.43 Antituberkulosis, Pirazinnamid Rp 25.000
-5.1.44 Antituberkulosis lain Rp 25.000
-5.1.45 Kardiovaskuler, Asebutotol Rp 25.000
-5.1.46 Kardiovaskuler, Digoksin Rp 25.000
-5.1.47 Kardiovaskuler, Kuinidin Rp 25.000
-5.1.48 Kardiovaskuler, Propranolol Rp 25.000
-5.1.49 Kardiovaskuler, Verapamil Rp 25.000
-5.1.50 Kardiovaskuler lain Rp 25.000
-5.1.51 Antituberkulosis, Rp 25.000
-5.1.52 Rifampisin Rp 25.000
-Bahan Napza 5.2.1 Amphetamin Rp 25.000
-dan Doping 5.2.2 Barbiturate Rp 25.000
-( Rapid Test) 5.2.3 Benzoadiazepin Rp 25.000
-5.2.4 Canabinoid Rp 25.000
-5.2.5 Cacaina Rp 25.000
-5.2.6 Morfin Rp 25.000
-5.2.7 Methadone Rp 25.000
-5.2.8 Methaphetamine Rp 25.000
-5.2.9 Alkohol Rp 25.000
-5.2.10 Kanabinoid, Marijuana Rp 25.000
-5.2.11 Narkotika, Methadone Rp 25.000
-5 2 12 Narkotika, Morphine Ro 25.022
-Stu ansia. Cocaine -
-Ro
-St mu ans a. Metamphetamine (D) -
+KELOMPOK | KODE | JENIS PEMERIKSAAN | TARIF PEMERIKSAAN
+1 | 2 | 3 | 4
+Obat | 5.1.1 | Analgesik, Antipiretik, Anti reumatik, Aminofenazon | Rp 25.000
+ | 5.1.2 | Analgesik, Antipiretik, Anti reumatik, Antalgin | Rp 25.000
+ | 5.1.3 | Analgesik, Antipiretik, Anti reumatik, Asetasol | Rp 25.000
+ | 5.1.4 | Analgesik, Antipiretik, Anti reumatik, Asam Mefenamat | Rp 25.000
+ | 5.1.5 | Analgesik, Antipiretik, Anti reumatik, Colchisin | Rp 25.000
+ | 5.1.6 | Analgesik, Antipiretik, Anti reumatik, Fenilbutazon | Rp 25.000
+ | 5.1.7 | Analgesik, Antipiretik, Anti reumatik, Indometasin | Rp 25.000
+ | 5.1.8 | Analgesik, Antipiretik, Anti reumatik, parasetamol | Rp 25.000
+ | 5.1.9 | Analgesik, Antipiretik, Anti reumatik, Peroksikam | Rp 25.000
+ | 5.1.10 | Analgesik, Antipiretik, Anti reumatik, salisilamid | Rp 25.000
+ | 5.1.11 | Analgesik, Antipiretik, Anti reumatik lain | Rp 25.000
+ | 5.1.12 | Antidepresi, Amitriptilin | Rp 25.000
+ | 5.1.13 | Antidepresi, Doksepin | Rp 25.000
+ | 5.1.14 | Antidepresi, Imipramin | Rp 25.000
+ | 5.1.15 | Antidepresi, Klomipramin | Rp 25.000
+ | 5.1.16 | Antidepresi, Nortriphilin | Rp 25.000
+ | 5.1.17 | Antidepresi lain | Rp 25.000
+ | 5.1.18 | Antiepilepsi, Antikonvulsi, Fenobarbital | Rp 25.000
+ | 5.1.19 | Antiepilepsi, Antikonvulsi, fenitoin | Rp 25.000
+ | 5.1.20 | Antiepilepsi, Antikonvulsi, karbamazepin | Rp 25.000
+ | 5.1.21 | Antiepilepsi, Antikonvulsi, asam Valproat | Rp 25.000
+ | 5.1.22 | Antiepilepsi, Antikonvulsi lain | Rp 25.000
+ | 5.1.23 | Antihisthamin, Difenhidramin | Rp 25.000
+ | 5.1.24 | Antihisthamin, Klorfeniramin | Rp 25.000
+ | 5.1.25 | Antihisthamin, Prometazin | Rp 25.000
+ | 5.1.26 | Antihisthamin, Siproheptadin | Rp 25.000
+ | 5.1.27 | Antihisthamin lain | Rp 25.000
+ | 5.1.28 | Antimalaria, Antiparasit, Cinchonidin | Rp 25.000
+ | 5.1.29 | Antimalaria, Antiparasit, Dietilkarbamazin | Rp 25.000
+ | 5.1.30 | Antimalaria, Antiparasit, Kinina | Rp 25.000
+ | 5.1.31 | Antimalaria, Antiparasit, Kloroquin | Rp 25.000
+ | 5.1.32 | Antimalaria, Antiparasit lainnya | Rp 25.000
+ | 5.1.33 | Antipsikotik, Flufenazin | Rp 25.000
+ | 5.1.34 | Antipsikotik, Klorpromazin | Rp 25.000
+ | 5.1.35 | Antipsikotik, Promazin | Rp 25.000
+ | 5.1.36 | Antipsikotik, Tioridazin | Rp 25.000
+ | 5.1.37 | Antipsikotik lain | Rp 25.000
+ | 5.1.38 | Antiseptik sal, kemih,asam nalidiksat | Rp 25.000
+ | 5.1.39 | Antiseptik sal, kemih, Nitrofurantoin | Rp 25.000
+ | 5.1.40 | Antiseptik sal, kemih lain | Rp 25.000
+ | 5.1.41 | Antituberkulosis, etambutol | Rp 25.000
+ | 5.1.42 | Antituberkulosis, INH | Rp 25.000
+ | 5.1.43 | Antituberkulosis, Pirazinnamid | Rp 25.000
+ | 5.1.44 | Antituberkulosis lain | Rp 25.000
+ | 5.1.45 | Kardiovaskuler, Asebutotol | Rp 25.000
+ | 5.1.46 | Kardiovaskuler, Digoksin | Rp 25.000
+ | 5.1.47 | Kardiovaskuler, Kuinidin | Rp 25.000
+ | 5.1.48 | Kardiovaskuler, Propranolol | Rp 25.000
+ | 5.1.49 | Kardiovaskuler, Verapamil | Rp 25.000
+ | 5.1.50 | Kardiovaskuler lain | Rp 25.000
+ | 5.1.51 | Antituberkulosis, | Rp 25.000
+ | 5.1.52 | Rifampisin | Rp 25.000
+Bahan Napza dan Doping ( Rapid Test) | 5.2.1 | Amphetamin | Rp 25.000
+ | 5.2.2 | Barbiturate | Rp 25.000
+ | 5.2.3 | Benzoadiazepin | Rp 25.000
+ | 5.2.4 | Canabinoid | Rp 25.000
+ | 5.2.5 | Cacaina | Rp 25.000
+ | 5.2.6 | Morfin | Rp 25.000
+ | 5.2.7 | Methadone | Rp 25.000
+ | 5.2.8 | Methaphetamine | Rp 25.000
+ | 5.2.9 | Alkohol | Rp 25.000
+ | 5.2.10 | Kanabinoid, Marijuana | Rp 25.000
+ | 5.2.11 | Narkotika, Methadone | Rp 25.000
+ | ⟦?⟧ | Narkotika, Morphine | Rp ⟦?⟧
+ | ⟦?⟧ | ⟦?⟧ Cocaine | Rp ⟦?⟧
+ | ⟦?⟧ | ⟦?⟧ Metamphetamine ⟦?⟧ | ⟦?⟧ ⟦?⟧
 
 TARIF
 KELOMPOK KODE JENIS PEMERIKSAAN

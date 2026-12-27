@@ -17,12 +17,20 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 9039
-  known: 0.916
+  words: 9036
+  known: 0.919
   low_pages: []
-  doubtful_pages: [7, 10, 11, 14, 21, 23, 24, 25, 27, 31, 37, 45, 47, 49, 50, 51, 53, 55, 57, 58]
+  doubtful_pages: [7, 10, 11, 14, 21, 23, 24, 27, 31, 37, 45, 47, 49, 50, 51, 53, 55, 57, 58]
   blank_pages: []
   maps: []
   languages: {}
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-27'
+  same: []
+  read: [25]
+  unreadable: []
+  edge_rows:
+    25: [0, 26]
 verdict: ok
 problems: []

@@ -19,8 +19,15 @@ quality:
   known: 0.992
   low_pages: []
   doubtful_pages: []
-  blank_pages: [575]
+  blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: ['page 575: a picture and no text']
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-27'
+  same: []
+  read: [575]
+  unreadable: []
+  edge_rows: {}
+verdict: ok
+problems: []

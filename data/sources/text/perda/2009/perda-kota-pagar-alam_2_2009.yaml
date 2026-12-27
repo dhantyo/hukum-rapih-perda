@@ -26,9 +26,17 @@ quality:
   words: 37117
   known: 0.966
   low_pages: []
-  doubtful_pages: [132, 133, 179, 180]
+  doubtful_pages: [132, 133, 179]
   blank_pages: []
   maps: []
   languages: {}
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-27'
+  same: []
+  read: [180]
+  unreadable: []
+  edge_rows:
+    180: [15]
 verdict: ok
 problems: []

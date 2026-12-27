@@ -30,5 +30,12 @@ quality:
   blank_pages: [23, 131]
   maps: []
   languages: {}
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-27'
+  same: []
+  read: []
+  unreadable: [23, 131]
+  edge_rows: {}
 verdict: poor
 problems: ['page 23: a picture and no text', 'page 131: a picture and no text']

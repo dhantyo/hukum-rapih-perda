@@ -20,14 +20,23 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 10203
-  known: 0.919
+  words: 10201
+  known: 0.922
   low_pages: [102, 103, 125, 126]
-  doubtful_pages: [30, 43, 44, 45, 46, 47, 48, 49, 50, 53, 54, 57, 58, 63, 64, 65, 66, 67, 68, 69, 70,
-    71, 72, 73, 76, 78, 90, 91, 100, 102, 103, 106, 110, 124, 125, 126]
+  doubtful_pages: [30, 43, 44, 45, 46, 47, 48, 49, 50, 53, 54, 57, 63, 64, 65, 66, 67, 68, 69, 70, 71,
+    72, 73, 76, 78, 90, 91, 100, 102, 103, 110, 124, 125, 126]
   blank_pages: []
   maps: []
   languages: {}
+checked:
+  by: Claude agent, from the picture alone
+  'on': '2026-12-27'
+  same: []
+  read: [58, 106]
+  unreadable: []
+  edge_rows:
+    58: [30]
+    106: [10]
 verdict: poor
 problems: ['page 102: under 70% of its words known', 'page 103: under 70% of its words known', 'page 125:
     under 70% of its words known', 'page 126: under 70% of its words known']
