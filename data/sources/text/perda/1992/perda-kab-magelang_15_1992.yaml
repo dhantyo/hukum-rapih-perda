@@ -16,19 +16,19 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 6399
-  known: 0.984
+  words: 6412
+  known: 0.989
   low_pages: []
-  doubtful_pages: [31, 33, 35]
+  doubtful_pages: [33, 35]
   blank_pages: []
   maps: []
   languages: {}
 checked:
-  by: Claude agent, from the picture alone
+  by: Claude agent, from the picture alone; amounts confirmed by a second reading
   'on': '2026-12-27'
   same: []
   read: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27,
-    28, 29, 30, 32, 34, 36]
+    28, 29, 30, 31, 32, 34, 36]
   unreadable: []
   edge_rows:
     2: [0, 36]
@@ -60,6 +60,7 @@ checked:
     28: [0, 38]
     29: [0, 39]
     30: [0, 34]
+    31: [0, 32]
     32: [0, 41]
     34: [0, 42]
     36: [0, 29]

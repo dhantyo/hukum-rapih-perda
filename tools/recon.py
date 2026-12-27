@@ -7,7 +7,7 @@ S=Path(__import__('os').environ['PERDA_WORK']);D=Path(__file__).resolve().parent
 A=re.compile(r'(?<![\d.,])\d{1,3}(?:[.,] ?\d{3})+(?:[.,]\d{1,2})?(?!\d)')
 norm=lambda x:re.sub(r'[., ]','',re.sub(r'[.,]\d{1,2}$','',x))
 nums=lambda t:C.Counter(norm(x) for x in A.findall(t))
-STRICT={('perda-prov-kalimantan-tengah_1_2001',n) for n in (35,36,37,38,39,40,41)}   # both readers guessed at shapes: only OCR confirms
+STRICT={('perda-prov-kalimantan-tengah_1_2001',n) for n in (35,36,37,38,39,40,41)}|{('perda-kab-banyumas_2_2006',n) for n in (25,26,27,28)}   # both readers guessed at shapes: only OCR confirms
 tot=C.Counter();pages=[];ex=[]
 for f in sorted((S/'amounts').glob('*.txt')):
     i,n=f.stem.rsplit('__',1);src=S/'heldnum'/f.name
