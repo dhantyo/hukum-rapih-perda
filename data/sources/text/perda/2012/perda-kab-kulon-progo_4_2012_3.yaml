@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/4671/Lampiran%20II%20Perda%20Kab.K
 sha256: 713a8e2c9967dc446cfc61726683dfd9e4b8eff0c1f34c1e1325814fdcb7877c
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 2
+sheets: {2: 15}
 quality:
   words: 151
   known: 0.934
