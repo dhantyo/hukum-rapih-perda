@@ -6,8 +6,10 @@ bpk_url: https://peraturan.bpk.go.id/Download/288561/PERDA%20NO.%202%20TAHUN%202
 sha256: 9181fce7f47b47ddf367e701296f937794c3e9a78afd0b11dc8f20d15cb2c451
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 21
+sheets: {2: 26, 3: 25, 4: 23, 5: 26, 6: 26, 7: 25, 8: 20, 9: 21, 10: 23, 11: 21, 12: 23, 13: 22, 14: 23,
+  15: 23, 16: 22, 17: 25, 18: 23, 20: 22}
 ocr:
   engine: indra
   version: 1

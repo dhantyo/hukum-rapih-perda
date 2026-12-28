@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/288084/PERDA%20NO%206%20THN%202005
 sha256: 7e057c45937efb02ef0a2dde780f3c723182b0c578964105ad9cde23cab1a6b1
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 10
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 10]
   head_cut: []
   edge_rows: {}
 quality:

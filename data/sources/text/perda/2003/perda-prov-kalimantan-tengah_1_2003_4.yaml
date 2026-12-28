@@ -6,13 +6,13 @@ bpk_url: https://peraturan.bpk.go.id/Download/242858/LAMP_3.pdf
 sha256: 1ace3cee6b1498aaf1d9b20d8e41be9aa2bbb036948c6657826bfebd164f13dc
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 39
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
-    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39]
+  pages: [1, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35,
+    36, 37, 38, 39]
   head_cut: []
   edge_rows: {}
 quality:

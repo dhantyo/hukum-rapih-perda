@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/85970/PERBUP%20NO%20057%20TAHUN%20
 sha256: b1b40fb2cd4e6f91aa0f22fdb93f953c6fa9cff68ad776aa0069980c220fae0c
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 25
 ocr:
   engine: indra

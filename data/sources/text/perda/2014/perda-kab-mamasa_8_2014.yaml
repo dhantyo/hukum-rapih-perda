@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/65518/Perda%20Mamasa%20No.%208%20T
 sha256: 766a01adaefab949a7ad47691f581588df3268fc247a34765e21baea16c9cc02
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 6
+sheets: {1: 32, 2: 45, 3: 36, 4: 37, 5: 37, 6: 23}
 quality:
   words: 2088
   known: 0.994

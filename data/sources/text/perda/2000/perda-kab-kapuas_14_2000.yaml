@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/234871/PERDA%20KAB%20KPS%20NO14_%2
 sha256: 738dc399f670c5272d939c2bd12667172dbf7b9e853a395d60ed778b0efdcd74
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 9
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  pages: [1, 2, 6, 7]
   head_cut: []
   edge_rows: {}
 quality:
