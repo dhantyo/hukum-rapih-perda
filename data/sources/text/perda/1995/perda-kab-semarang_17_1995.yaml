@@ -6,14 +6,13 @@ bpk_url: https://peraturan.bpk.go.id/Download/363225/Perda%20Kab.%20Semarang%201
 sha256: 6659c00f2c0edc707f2ec005ffff98362b6be652cd4de3e2fad0b8118c2394d8
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 53
 ocr:
   engine: indra
   version: 1
   pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
-    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
-    52, 53]
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 37, 38, 39, 40, 41, 42, 43, 44]
   head_cut: []
   edge_rows: {}
 quality:

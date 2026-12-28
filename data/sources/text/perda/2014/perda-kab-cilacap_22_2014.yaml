@@ -6,11 +6,17 @@ bpk_url: https://peraturan.bpk.go.id/Download/220064/Perda_Clp_2014_22.pdf
 sha256: 474e93c1217562dbfe600a80c4bfbe2702ef1b045c20b32c458e01e917c66fed
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 8
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8]
+  head_cut: []
+  edge_rows: {}
 quality:
-  words: 7
-  known: 1.0
+  words: 1754
+  known: 0.994
   low_pages: []
   doubtful_pages: []
   blank_pages: []

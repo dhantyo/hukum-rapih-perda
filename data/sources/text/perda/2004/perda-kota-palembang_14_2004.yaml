@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/227752/PERDA-14-2004.pdf
 sha256: d8ae49489b26b0050afe765fe31cf48b50f245cec4b02847147d59839be1a9ef
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 35
 ocr:
   engine: indra
   version: 1
-  pages: [27, 33]
+  pages: [27]
   head_cut: []
   edge_rows: {}
 quality:

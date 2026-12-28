@@ -1529,8 +1529,8 @@ Ponguijian Khusus Contoh/Benih 9.000.-
 BP (Benih Pokok) Contoh/Benih
 BR (Benih Sebar)
 5) Kacang Tanah
-(1) pemeriksaan Lapangar 5.000,-
-На
+5.000,-
+(1) pemeriksaan Lapangar На
 Bs (Benih Penjenis) 5.000,-
 Ha
 8D (Benih Dasar) 4.500,-
@@ -1540,24 +1540,30 @@ Ha
 BR (Benih Sebar)
 (2) pengujian Benih untuk Pengislan
 Data Label 50,
-BS (Benih Penjenis) Kg
-40 -
+Kg
+BS (Benih Penjenis) 40 -
 Kg
 BD (Benih Dasar) 30,-
-BP (Benih Pokok) Kg
+Kg
+BP (Benih Pokok) 15,-
+BR (Benih Sebar) Kg
+(3) Pengujian Benih untuk Pelabelan
+Ulang 40,-
+BS (Benih Penjenis) Kg
+Kg 30,-
+BD (Benih Dasar)
+Kg 20,-
+BP (Benih Pokok)
 Kg 15,-
 BR (Benih Sebar)
-(3) Pengujian Benih untuk Pelabelan
-Ulang
-BS (Benih Penjenis) Kg 40,-
-BD (Benih Dasar) Kg 30,-
-BP (Benih Pokok) Kg 20,-
-BR (Benih Sebar) Kg 15,-
 (4) Pengujian Benih untuk keperluan
 Pengujian Khusus
-BS (Benih Penjenis) Contor/Benih 10.000,-
-BD (Benih Dasar) Contoh/Benih 9.000,-
-BP (Benih Pokok) Contoh/Benih 7.000,-
+Contor/Benih 10.000,-
+BS (Benih Penjenis)
+Contoh/Benih 9.000,-
+BD (Benih Dasar)
+Contoh/Benih 7.000,-
+BP (Benih Pokok)
 BR (Benih Sebar) Contoh/Benih 6.000,-
 6) Kacang Hijau
 (1) Pemeriksaan Lapangan
@@ -1569,50 +1575,34 @@ BR (Benih Sebar) Ha 4.500,-
 Data Label
 BS (Benih Penjenis) Kg 50,-
 BD (Benih Dasar) Kg 40.-
-BP (Benih Pokok) Kg
-30 -
-BR (Benih Sebar) Kg
-15,-
+BP (Benih Pokok) Kg 30 -
+BR (Benih Sebar) Kg 15,-
 (3) Pengujian Benih untuk Pelabelan
 Ulang
-BS (Benih Penjenis) Kg
-40.-
-BD (Benih Dasar) Kg
-30 -
-BP (Benih Pokok) Kg
-20,-
-BR (Benih Sebar) Kg
-15,-
+BS (Benih Penjenis) Kg 40.-
+BD (Benih Dasar) Kg 30 -
+BP (Benih Pokok) Kg 20,-
+BR (Benih Sebar) Kg 15,-
 (4) Pengujian Benih untuk keperluan
 Pengujian Khusus
-BS (Benih Penjenis) Contoh/Benih
-10.000,-
-BD (Benih Dasar) Contoh/Benih
-9.000,-
-BP (Benih Pokok) Contoh/Benih
-7.000 -
-BR (Benih Sebar) Contoh/Benih
-6.000,
+BS (Benih Penjenis) Contoh/Benih 10.000,-
+BD (Benih Dasar) Contoh/Benih 9.000,-
+BP (Benih Pokok) Contoh/Benih 7.000 -
+BR (Benih Sebar) Contoh/Benih 6.000,
 7) Kacang Panjang Tomat / Cabe / Bayam /
 Kentang / Tanaman lainnya
 (1) Pemeriksaan Lapangan
-BS (Benih Penjenis) На
-5.000-
-BD (Benih Dasar) На
-5.000 -
-BP (Benih okok) Ha
-4.500 -
-BR (Benih Sebar) На
-4.500,-
+BS (Benih Penjenis) На 5.000-
+BD (Benih Dasar) На 5.000 -
+BP (Benih okok) Ha 4.500 -
+BR (Benih Sebar) На 4.500,-
 (2) Pengujian Benih untuk Pengisian
 Data Label
-BS (Benih Penjenis) Kg
-50 -
-BD (Benih Dasar) Kg
-40.-
+BS (Benih Penjenis) Kg 50 -
+BD (Benih Dasar) Kg 40.-
 BP (Benih Pokok) Kg
-BR (Benih Sebar) 30-
-Kg
+30-
+BR (Benih Sebar) Kg
 15 -
 
 -9-
@@ -2231,19 +2221,15 @@ Logam Berat
 6 Nikel (Ni) Persampe! 30.000 AAS
 7 Aluminium (AI) Persampel 30,000 AAS
 8 Raksa (Hg) Persampel 85.000 AAS
-Persampel 70.000 AAS
-9 Arsen (As)
-Persampel 60.000 AAS
-10 Setenium (Sc)
+9 Arsen (As) Persampel 70.000 AAS
+10 Setenium (Sc) Persampel 60.000 AAS
 Limbah
 1 BON Persampel 30.000 Volumetri
 2 CON Persampel 30.000 Volumetri
-ANALISIS MINERAL/BATUAN l'reparasi 50.000
-11)
+11) ANALISIS MINERAL/BATUAN l'reparasi 50.000
 Dengan Metode XRF Uji Sampel
 Minimal 5 Unsur 200.000 XRE
-40.000 XRF
-Peruji/Perunsur
+Peruji/Perunsur 40.000 XRF
 
 5. TARIF MUTU BARANG / KOMODITI DINAS PERINDAG
 NO URAIAN SATUAN BIAYA I TARIF
@@ -2352,8 +2338,7 @@ Bermotor :
 empat, roda enam, roda lebih dari enam Perkendaraan
 200.000,-
 2. Kendaraan angkutan barang roda empat, Perkendaraan
-400.000,-
-roda enam, roda lebih dari enam
+roda enam, roda lebih dari enam 400.000,-
 Pelaksanaan Retribusi Parkir Khusus Bandara
 Haluoleo menggunakan Sistem Elektronik.
 GUBERNUR SU}AWESI TENGGARA,

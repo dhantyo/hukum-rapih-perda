@@ -6,10 +6,16 @@ bpk_url: https://peraturan.bpk.go.id/Download/156253/Lampiran%20Perda%20No.%205%
 sha256: e328a30cdd9cf42304b1f35a930f498ce5bc5e86ed83cd137ca235eaf2c23ba9
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
 quality:
-  words: 704
+  words: 705
   known: 0.953
   low_pages: []
   doubtful_pages: []

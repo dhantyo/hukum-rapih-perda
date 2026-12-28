@@ -164,7 +164,8 @@ c. Kontrol 50,000
 2
 
 II. PELAYANAN INSTALASI PENUNJANG MEDIK RAWAT JALAN
-No URAIAN No PEMERIKSAAN DAN TINDAKAN TARIF
+PEMERIKSAAN DAN TINDAKAN TARIF
+No URAIAN No
 1 TNK 75,000
 2 Biometri 100,000
 3 Perimetri[Campimetri) 130,000
@@ -337,7 +338,8 @@ B TINDAKAN MEDIK
 
 2. RUMAH SAKIT UMUM DAERAH MOHAMMAD NATSIR
 I. TARIF RAWAT JALAN & POLI
-U R A I A N No PEMERIKSAAN DAN TINDAKAN TARIF
+No PEMERIKSAAN DAN TINDAKAN TARIF
+U R A I A N
 RAWAT JALAN 1 Karcis Poliklinik /Rawat Jalan:
 8. a.Pemeriksaan oleh Dr.Umum / Drg Gigi 50,000
 I G D b. Pemeriksaan oleh Dr.Spesialis 75,000.
@@ -414,8 +416,7 @@ i. Operasi Minor tanpa anestesi umum 500,000
 j. Pasang Suction 30,000
 k. Fiksasi (Pasien Gaduh Gelisah) 20,000
 U R A I A N No PEMERIKSAAN DAN TINDAKAN TARIF
-SMF BEDAH Cireum Sisi
-200,000
+SMF BEDAH Cireum Sisi 200,000
 (POLI BEDAH) 2 Explorasi 23,500
 UMUM ORTHOPEDI DIGESTIF 3 Incisi :
 -Incisi abses kecil 30,000
@@ -453,19 +454,16 @@ Aspirasi besar > 5 cm 75,000
 23 Pemeriksaan dokter untuk menerbitkan surat disabilitas 50,000
 Pemeriksaan dokter untuk menerbitkan surat keterangan tidak
 24 50,000
-cacat
--
+cacat -
 POLI SPESIALIS 1 Pemeriksaan Dokter Spesialis
 (GRAHA SPESIALIS) 2 Pemeriksaan Dokter Umum/Dokter Gigi
 3 Pemeriksaan Sub Spesialis
-SMF 1 EKG
-70,000
-PENY. DALAM 2 Endoscopy
-1,040,000
+SMF 1 EKG 70,000
+PENY. DALAM 2 Endoscopy 1,040,000
 3 Anuscopy 1,170,000
 4 Fibroscan 500,000
-SMF OBGYN 1 Vaginal swab
-- 24,000
+SMF OBGYN 1 Vaginal swab 24,000
+-
 (POLI OBGYN) 2 Tutul Abothyl 24,000
 3 Vulva Hygiene 10,000
 4 Tamponade 28,000
@@ -853,8 +851,7 @@ b. Odontectomy . 553,000
 ( (khusus menggunakan karpul)
 III KONSERVASI
 1 Tambalan Permanen
-( oleh Dokter Gigi )
---
+( oleh Dokter Gigi ) --
 a. Tipe I :
 - Amalgam -  31,000
 - Glasiyomer 37,000
@@ -866,8 +863,7 @@ c. Tipe III
 d. Tipe IV
 - Glasiyomer . 74,000
 2 Tambalan Permanen
-(oleh Dokter Spesialis Gigi )
--
+(oleh Dokter Spesialis Gigi ) -
 a. Tipe I :
 - Amalgam 47,000
 - Glasiyomer 56,000
@@ -1350,8 +1346,7 @@ MRI KONTRAS
 12 MRI TRACTOGRAFI (DTI) 4,500,000
 No PELAYANAN NO PEMERIKSAAN / TINDAKAN
 B LABORATORIUM A HEMATOLOGI
-KLINIK 1 a. Plebotomi Dewasa
-7,500
+KLINIK 1 a. Plebotomi Dewasa 7,500
 b. Plebotomi Bayi/Anak 13,000
 2 Reticulosit 75,000
 3 Malaria 55,000
@@ -1382,8 +1377,7 @@ b. Plebotomi Bayi/Anak 13,000
 28 Sudan Black B (SBB/Pewarnaan SBB) 105,000
 29 Sitokimia Peroksidase 105,000
 30 |Procalcitonin (PCT) 482,000
-B URINE
--
+B URINE -
 1 Urine Rutine 45,000
 2 Protein Urine 13,000
 3 Reduksi Urine 13,000
@@ -1641,8 +1635,7 @@ MEDIK 1 Dokter Spesialis Rehabilitasi Medik
 --
 B FISIOTERAPI
 -
-a. Sederhana
---
+a. Sederhana --
 1 -Pemeriksaan Fisioterapi 19,500
 2 -Infra Red (1 sd 2 lamp) 19,500
 3 -Prenatal Exercise 19,500
@@ -5590,8 +5583,7 @@ Injeksi intra Articular sendi besar
 6 Elektroencephalography (EEG] 650,000.
 Transcranial Magnetic Stimulation
 350,000
-(TMS)
--
+(TMS) -
 Biofeedback Neurofeedback
 8 150,000
 (pertindakan)
@@ -5636,8 +5628,7 @@ Tambalan Permanen dengan sinar
 kecil
 Tambalan Permanen dengan sinar
 4 100,000
-besar
--
+besar -
 5 Tambalan Sementara Plup Capping 30,000
 6 Perawatan saluran akar + Trepanasi 40,000.
 7 |Pengisian Saluran akar 50,000
@@ -6047,12 +6038,12 @@ Anxiety Inwentory
 Questionnaire
 33 Pauli Test 75,000
 34 Kraeplin Test 75,000
-35  RMIB Test ( Rothwell Miller Interest
-75,000
+RMIB Test ( Rothwell Miller Interest
+35  75,000
 Blank Test )
 36 Rhorshach 200,000
-37 WPPSI (Wechsler Preschool and
-200,000
+WPPSI (Wechsler Preschool and
+37 200,000
 Primary Scale of Intellegency)
 -
 WISC | Wechsler Intelligence Scale for
@@ -6067,20 +6058,20 @@ Scale )
 200,000
 Test )
 43 IST ( Intelligence Struktur Test ) 200,000
-44 Tes MMPI (Minnesota Multiphasic
-150,000
+Tes MMPI (Minnesota Multiphasic
+44 150,000
 Personality Inventory]
-45 Tes Khusus Kesiapan Masuk Sekolah
-350,000
+Tes Khusus Kesiapan Masuk Sekolah
+45 350,000
 Dasar
-46 Tes Khusus Untuk Melanjutkan
-350,000
+Tes Khusus Untuk Melanjutkan
+46 350,000
 Sekolah / Perguruan Tinggi
 Tes Khusus Pemeriksaan Minat dan
 47 350,000
 Bakat
-48 Tes Khusus Pemeriksaan Untuk
-150,000
+Tes Khusus Pemeriksaan Untuk
+48 150,000
 Sekolah Luar Biasa (SLB)
 Tes Khusus Pemeriksaan Psikologi
 49 Untuk Dunia Kerja (Tingkat 300,000
@@ -6092,18 +6083,18 @@ Tes Khusus Pemeriksaan Psikologi
 51 500,000
 Untuk Dunia Kerja (Tingkat Manager)
 Tes Khusus Pemeriksaan Psikologi
-52 dengan assesment centre (Psikotes,
-1,000,000
+dengan assesment centre (Psikotes,
+52 1,000,000
 wawancara, FGD, Interpretasi
 Psikologi)
 53 Tes Psikologi 75,000
 54 Tes IQ 75,000
 55 Exspertise Psikolog Klinis 150,000
-56 Rujukan konsultasi psikologi dari
-225,000
+Rujukan konsultasi psikologi dari
+56 225,000
 dokter luar
-57 Rujukan konsultasi psikologi dari
-225,000
+Rujukan konsultasi psikologi dari
+57 225,000
 dokter dalam
 B. LAYANAN TERAPI BELAJAR (PROGRAM BAHASA INDONESIA) MEMBACA
 1 Penanaman konsep huruf 30,000
@@ -6756,14 +6747,16 @@ ditambah Eritrosit, 110,000
 10 Mikrofilaria 20,000
 70
 
-- 11 Clotting Time (CT) 20,000
+11 Clotting Time (CT) 20,000
+-
 12 Bleeding Time (BT) 20,000
 13 PT (protrombin Time) 60,000
 14 aPTT (activated Partial
 60,000
 Thromboplastin Time)
 15 D-dimer 395,000
-- - 16 Golongan Darah 25,000
+16 Golongan Darah 25,000
+- -
 17 Crossmatch 180,000
 18 Pelayanan Darah (WB, PRC, TC) 400,000
 -
@@ -6870,8 +6863,7 @@ D. IMUNOLOGI/SEROLOGI
 -
 LABORATORIUM MIKROBIOLOGI
 II. KLINIK
-A. PEWARNAAN
--
+A. PEWARNAAN -
 Gram 30,000
 2 Ziehl Nielsen (BTA] 30,000
 B. IDENTIFIKASI
@@ -7669,15 +7661,15 @@ a. kecil .7,500 ... 8,250 9,900. . .. 12,375.
 b. sedang 15,000.  16,500 19,800. 24,750
 -
 c. besar ... 20,000. . 22,000 26,100. 33,000
-2. Buka jahitan
-- -
+2. Buka jahitan -
+-
 < 10 jahitan . 20,000 . 22,000 26,490 33,000.
 - --
 > 10 jahitan .35,000. 38,500 16,200. 57.750
 - -
 3 Perawatan luka dengan infeksi per
-hari
-- -
+hari -
+-
 a. kecil . 15,000  16,500.  19,800 24,750
 - -
 b. sedang 17,500. 19,250 .23,100 28,875
@@ -7685,13 +7677,12 @@ b. sedang 17,500. 19,250 .23,100 28,875
 c. besar 40,000 ... 44,000 52,800 66,000
 -
 redreasing pada ganggren diabetes
-4 per hari
-- - -
+4 per hari - - -
 a. kecil 18,000.  20,000 22.000. 30,000
 b. sedang  36,000 40,000 44,000 60,000
 c. besar  54,000 60,000 .66,000 90,000
--- 5 Pemasangan verban elastis 17,500  19,250 23.190. ... 28,875
--
+5 Pemasangan verban elastis 17,500  19,250 23.190. ... 28,875
+- --
 6 Endoskopi 1,040,000 1,144,000 1,372,800. 1,716,000
 -
 7 Anoskopi 1,170,000 1,287,000 1,544,400 1,930,500
@@ -7720,7 +7711,8 @@ perhari
 12 Spoiling lambung  80,000  88,000 105,600. 132,000
 13 Spoiling kandung kencing 80,000. 88,000. 195,600. 132,000.
 14 Intensif Care ( Tindakan Keperawatan
-Mandiri ] 30,000 33,000 39,600 49,500
+30,000 33,000 39,600 49,500
+Mandiri ]
 15 Total care ... 30,000.  33,000 39,600.  49,500
 16 Partial Care  20,000  22,000 26,499. 33,000
 -
@@ -8054,10 +8046,11 @@ Mini WSD
 - Kecil 20,000
 - Sedang 30,000
 - Besar 50,000
-NO PEMERIKSAAN DAN TINDAKAN JUMLAH
-No U R A I A N
+No NO PEMERIKSAAN DAN TINDAKAN JUMLAH
+U R A I A N
 TARIF
-G SMF OBGYN 1 Vaginal swab 25,000
+G SMF OBGYN
+1 Vaginal swab 25,000
 (POLI OBGYN) 2 Tutul Abothyl 25,000
 3 Vulva Hygiene 10,000
 4. Tamponade 30,000
@@ -8093,10 +8086,11 @@ menerbitkan Surat Keterangan Hamil
 32 Pemeriksaan Dokter untuk 25,000
 menerbitkan Surat Kesehatan
 Reproduksi
-No PEMERIKSAAN DAN TINDAKAN JUMLAH
-No U R A I A N
+No No PEMERIKSAAN DAN TINDAKAN JUMLAH
+U R A I A N
 TARIF
-H SMF ANAK 1 Imunisasi 20,000
+H SMF ANAK
+1 Imunisasi 20,000
 (POL ANAK/BAYI) 2 Mantoux Test 125,000
 3 Konsultasi menyusui 35,000
 4 Pemeriksaan Echo Cardiograf 475,000
@@ -8281,10 +8275,11 @@ naso
 50 Pemeriksaan Dokter untuk 20,000
 menerbitkan Surat Keterangan hasil
 pemeliharaan THT
-NO PEMERIKSAAN DAN TINDAKAN JUMLAH
-No U R A I A N
+No NO PEMERIKSAAN DAN TINDAKAN JUMLAH
+U R A I A N
 TARIF
-L SMF MATA 1 Pemeriksaan Mata Paket I : 70,000
+L SMF MATA
+1 Pemeriksaan Mata Paket I : 70,000
 ( POLI MATA) Visus
 Slit Lamp
 Buta Warna
@@ -8345,7 +8340,8 @@ Lensometer
 No PEMERIKSAAN DAN TINDAKAN JUMLAH
 No U R A I A N
 TARIF
-M SMF SYARAF 1 Brain Mapping 385,000
+M SMF SYARAF 385,000
+1 Brain Mapping
 ( POLI SYARAF ) 2 TCD 385,000
 3 Pemeriksaan EEG 400,000
 4 Skrinning Dimensia 150,000
@@ -8471,7 +8467,8 @@ Komprehensif 300,000
 No PEMERIKSAAN DAN TINDAKAN JUMLAH
 No U R A I A N
 TARIF
-P SMF PSIKIATRI 1 Pemeriksaan MMSE 75,000
+P SMF PSIKIATRI
+1 Pemeriksaan MMSE 75,000
 /JIWA 2. Pemeriksaan BPRS 75,000
 3 Pemeriksaan PANSS 75,000
 4 Pemeriksaan SPPAHI 75,000
@@ -9357,8 +9354,8 @@ H CAIRAN TUBUH
 2 Analisa cairan otak 200,000
 3 Analisa cairan sendi 100,000
 4 Laktat 77,000
-No PEMERIKSAAN / TINDAKAN JUMLAH
-No PELAYANAN
+No No PEMERIKSAAN / TINDAKAN JUMLAH
+PELAYANAN
 TARIF
 PATOLOGI ANATOMI HISTOPATOLOGI
 P A 1 Biopsi jaringan kecil ( 0 - 2 em }
@@ -9530,10 +9527,11 @@ KHUSUS
 9 - Protese Tilting table 730,000
 10 - Protese tengah lutut 730,000
 11 - Thoraco Lumbal Corset 730,000
-No TINDAKAN / PELAYANAN JUMLAH
-No INSTALASI
+No No TINDAKAN / PELAYANAN JUMLAH
+INSTALASI
 TARIF
-E C S S D Pelayanan CSSD dari luar RS
+E C S S D
+Pelayanan CSSD dari luar RS
 Dengan High Temperature
 1 Instrument Set besar 26,000
 2. Instrument Set sedang 20,000
@@ -9545,8 +9543,8 @@ Dengan High Temperature
 Dengan Low Temperature
 1 Instrument Set (per kg) 120,000
 2 Accesories Alkes Non Logam (per kg) 100,000
-No TINDAKAN / PELAYANAN JUMLAH
-No INSTALASI
+No No TINDAKAN / PELAYANAN JUMLAH
+INSTALASI
 TARIF
 A. PEMERIKSAAN KEDOKTERAN
 F PEMULASARAN FORENSIK
