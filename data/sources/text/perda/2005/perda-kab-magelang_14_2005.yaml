@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/214239/2025810757-perda-14-thn-200
 sha256: 2ece7564ad2ed19dee651ff5dd6b1737b301f2645b463732e4129fabc806efdc
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 5
+sheets: {2: 34, 3: 25}
 quality:
   words: 547
   known: 0.98

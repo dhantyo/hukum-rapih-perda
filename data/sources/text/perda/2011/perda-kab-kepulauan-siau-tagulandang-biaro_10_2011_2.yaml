@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/280486/Perda%20No.%2010%20Tahun%20
 sha256: 8279b137f3fa1509803f62d66cb98b0b4cb23194194ab3fb8be3214b5e3dec5b
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 6
+sheets: {1: 22, 3: 37, 4: 31, 5: 38, 6: 39}
 quality:
   words: 2184
   known: 0.854

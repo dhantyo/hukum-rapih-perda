@@ -6,15 +6,21 @@ bpk_url: https://peraturan.bpk.go.id/Download/40103/SALINAN%20PERDA%20NOMOR%202%
 sha256: d77bdf533ffd8eee384452515a40d787a9491b1b37472b22375e08adfa18ba0c
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 18
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
+  head_cut: []
+  edge_rows: {}
 quality:
-  words: 4572
-  known: 0.83
+  words: 3332
+  known: 0.998
   low_pages: []
   doubtful_pages: []
   blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: [83% of the words are known]
+verdict: ok
+problems: []

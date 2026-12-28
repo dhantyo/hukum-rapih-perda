@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/215791/362157563-2_-perda-2-perub-
 sha256: 76d66105a6410ff1103c6780a9602b904851aaca920a0d96c6e2995291e4dee2
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 4
+sheets: {1: 28, 2: 39, 3: 34}
 quality:
   words: 1085
   known: 0.994

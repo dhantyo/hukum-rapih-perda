@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/410855/PERBUP%20PESAWARAN%20NOMOR%
 sha256: 846a0b853187f6c374bdc910787704d9238918cf3943896826291eb6e61839b5
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 9
 ocr:
   engine: indra

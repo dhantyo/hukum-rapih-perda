@@ -61754,16 +61754,17 @@ q
 8 10 2 23 Perpustakaan 0,00 0,00 0,00 0,00
 ,00 ,00 00 00 ,00 ,00
 ab
-9 PERLINDUNGAN SOSIAL ab
+ab
+9 PERLINDUNGAN SOSIAL
 5.244.475.800 8.455.874.840 6 00 5.244.475.800 8.455.874.840
 9 11 1 06 Sosial 0,00 0,00 0,00 0,00 0,00
 ,00 ,00 ,00 ,00
 ab
 10 Pemberdayaan Perempuan 1.128.660.000 1.210.858.650 1.128.660.000 1.210.858.650
-9 11 2 0,00 0,00 0,00 0,00 0,00 0,00
-dan Perlindungan Anak ,00 ,00 ,00 ,00 (
-9 11 3 32 Transmigrasi 20.000.000,00 157.201.300.0 0,00 0,00 157.201.300,0
-0,00 0,00 0,00 0,00 20.000.000,00
+9 11 2 0,00 0,00 0,00 0,00 0,00 0,00 (
+dan Perlindungan Anak ,00 ,00 ,00 ,00
+20.000.000,00 157.201.300.0 157.201.300,0
+9 11 3 32 Transmigrasi 0,00 0,00 0,00 0,00 0,00 0,00 20.000.000,00
 0 0
 2.189.160.809 2.221.784.925 197.824.397. 244.637.232. 7.500.000. 6.526.317. 452.984.942. 454.981.902. 2.847.470.150 2.927.930.378
 TOTAL
@@ -61996,8 +61997,7 @@ https://jdih.pemalangkab.go.id
 Alokasi Anggaran (Rp)
 No Jenis Pelayanan Dasar Sub Kegiatan
 Sebelum Sesudah
-1 2 3 4
-5
+1 2 3 4 5
 2. Perlindungan dan jaminan sosial Pelayanan Dukungan Psikososial 13.931.600,00 10.417.800,00
 pada saat dan setelah tanggap
 darurat bencana bagi korban Penanganan Khusus bagi Kelompok Rentan 9.864.400,00 7.914.800,00
@@ -70885,10 +70885,9 @@ Kendaraan Dinas Operasional atau Lapangan
 8.01.0.00.0.00.01.0000 8 01 01 2.09 0005 Pemeliharaan Mebel 22.979.473,00 22.979.473,00 11.112.973,00
 SIPD-RI : dicetak pada 2025-09-16 15:33:26 Halaman 204
 
-8.01.0.00.0.00.01.0000 8 01 01 2.09 0006 Pemeliharaan Peralatan dan Mesin Lainnya
-44.200.000,00 44.200.000,00 59.160.000,00
-8.01.0.00.0.00.01.0000 38131200 0610 Pemeliharaan/Rehabilitasi Sarana dan Prasarana Gedung Kantor atau Bangunan
-Lainnya 50.000.000,00 50.000.000,00 50.000.000,00
+8.01.0.00.0.00.01.0000 8 01 01 2.09 0006 Pemeliharaan Peralatan dan Mesin Lainnya 44.200.000,00 44.200.000,00 59.160.000,00
+8.01.0.00.0.00.01.0000 38131200 0610 Pemeliharaan/Rehabilitasi Sarana dan Prasarana Gedung Kantor atau Bangunan 50.000.000,00 50.000.000,00 50.000.000,00
+Lainnya
 TOTAL 2.917.111.023.831,00 2.917.111.023.831,00 2.927.930.378.000,00
 BUPATI PEMALANG
 ANOM WIDIYANTORO
@@ -71231,48 +71230,39 @@ Taman Penyertaan Modal
 Daerah pada BUMD
 halaman 1
 
-Bentuk
-Tahun Nama Dasar hukum Jumlah Modal Yang
-Penyertaan Hasil Penyertaan Jumlah Modal
-No Penyertaan Badan/Lembaga/Pihak Penyertaan Modal Telah di Sertakan Penyertaan Modal Jumlah Modal yang Jumlah sisa modal
-Modal Jumlah Modal Disetor Sisa modal yang belum (Investasi) yang
-telah disertakan s/d Modal
-Modal Ketiga (Investasi Daerah) sampai Tahun Tahun Ini akan diterima (investasi) yang
-(Investasi disertakan
-Anggaran Lalu akhir tahun ini (Investasi) disertakan s/d
-Daerah) kembali Tahun
-Daerah Tahun Ini Tahun ini
-1 2 Ini
-3 4 5 6
-7 = 4+5-6 8
-9 10
-Perda No. 10 Tahun 11 12 13=10-12 Q
-Perseroda BKK Jawa 2021 tentang
-5 2016 saham
-Tengah 24.924.438.000 10.250.000.000
-Penyertaan Modal 10.250.000.000 14.674.438.000 (ab
-Daerah pada BUMD 14.674.438.000
-(ab)
+Bentuk Jumlah Modal
+Jumlah Modal Yang Hasil Penyertaan Jumlah sisa modal
+Tahun Nama Dasar hukum Penyertaan Jumlah Modal yang (Investasi) yang
+Telah di Sertakan Penyertaan Modal Sisa modal yang belum Modal (investasi) yang
+No Penyertaan Badan/Lembaga/Pihak Penyertaan Modal Modal Jumlah Modal Disetor telah disertakan s/d akan diterima
+sampai Tahun Tahun Ini disertakan (Investasi) disertakan s/d
+Modal Ketiga (Investasi Daerah) (Investasi akhir tahun ini kembali Tahun
+Anggaran Lalu Daerah Tahun Ini Tahun ini
+Daerah) Ini
+1 2 3 4 5 6 7 = 4+5-6 8 9 10 11 12 13=10-12 Q
 Perda No. 10 Tahun
-Perusahaan Daerah Aneka 2021 tentang (
-6 2016
-Usaha saham 75.000.000.000 30.692.549.128
-Penyertaan Modal 30.692.549.128 44.307.450.872
-Daerah pada BUMD 44.307.450.872
-7 2016 PT. PRPP Jawa Tengah Perda Prov. Jateng 1
-saham 506.000.000 505.200.000
-No.9 Tahun 1993 505.200.000
-800.000
-800.000
-Perseroda LKM BKD Perda No. 10 Tahun
-8 2021 2021 tentang
-Kabupaten Pemalang saham 4.950.000.000
-Penyertaan Modal 4.166.309.578 1.100.000.000 5.266.309.578
-(Perseroda) (316.309.578) 109.167.000 (316.309.57%)
+Perseroda BKK Jawa 2021 tentang (ab
+5 2016 saham 24.924.438.000 10.250.000.000 10.250.000.000 14.674.438.000 14.674.438.000
+Tengah Penyertaan Modal
+(ab)
 Daerah pada BUMD
-480.954.438.000 270.968.757.310 11.100.000.000
-282.068.757.310 198.885.680.690 26.031.761.000
-7.595.000.000 191.290.680.690
+(
+Perda No. 10 Tahun
+Perusahaan Daerah Aneka 2021 tentang
+6 2016 saham 75.000.000.000 30.692.549.128 30.692.549.128 44.307.450.872 44.307.450.872
+Usaha Penyertaan Modal
+Daerah pada BUMD
+1
+Perda Prov. Jateng
+7 2016 PT. PRPP Jawa Tengah saham 506.000.000 505.200.000 505.200.000 800.000 800.000
+No.9 Tahun 1993
+Perda No. 10 Tahun
+Perseroda LKM BKD
+2021 tentang
+8 2021 Kabupaten Pemalang saham 4.950.000.000 4.166.309.578 1.100.000.000 5.266.309.578 (316.309.578) 109.167.000 (316.309.57%)
+Penyertaan Modal
+(Perseroda) Daerah pada BUMD
+480.954.438.000 270.968.757.310 11.100.000.000 282.068.757.310 198.885.680.690 26.031.761.000 7.595.000.000 191.290.680.690
 Ket :
 - Nilai penyertaan modal (investasi) Daerah dengan menggunakan metode cost/biaya
 BUPATI PEMALANG
@@ -71353,8 +71343,7 @@ BUPATI PEMALANG
 ANOM WIŞIYANTORO
 
 8.01.0.00.0.00.01.0000 8 01 01 2.09 0006 Pemeliharaan Peralatan dan Mesin Lainnya 44.200.000,00 44.200.000,00 59.160.000,00
-8.01.0.00.0.00.01.0000 2 8184200 5010 Pemeliharaan/Rehabilitasi Sarana dan Prasarana Gedung Kantor atau Bangunan
-50.000.000,00 50.000.000,00 50.000.000,00
+8.01.0.00.0.00.01.0000 2 8184200 5010 Pemeliharaan/Rehabilitasi Sarana dan Prasarana Gedung Kantor atau Bangunan 50.000.000,00 50.000.000,00 50.000.000,00
 Lainnya
 TOTAL 2.917.111.023.831,00 2.917.111.023.831,00 2.927.930.378.000,00
 BUPATI PEMALANG

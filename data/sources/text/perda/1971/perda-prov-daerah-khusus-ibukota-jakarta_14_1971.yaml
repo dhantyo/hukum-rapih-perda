@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/356717/PERDA%20DKI%20JAKARTA%20NO.
 sha256: 820d1b4c2bf5f266d216a8d0e7e1bb8b3d43da65a4149635dd19ae7f7cc9856a
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 14
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  pages: [1, 2, 3, 4]
   head_cut: []
   edge_rows: {}
 quality:

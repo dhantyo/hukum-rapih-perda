@@ -269,9 +269,8 @@ A
 No POLIKLINIK
 JASA
 JASA
-SARANA
-1 PELAYANAN TARIF
-merikaan Dokter Umum / Gi
+1 SARANA
+merikaan Dokter Umum / Gi PELAYANAN TARIF
 6.000
 9,000
 15,000
@@ -282,61 +281,49 @@ merikaan Dokter Umum / Gi
 B. TARIF PEMERIKSAAN KESENATAN
 No OBYEK PEMERIKSAAN
 JASA SARANA JASA
-PELAYANAN TARIF
-a sola Sa Mana
+a sola Sa Mana PELAYANAN TARIF
 2,000 3,000
 2 FRS/TN/POLR/Karyawany 5,000
-Pensiunan 8,000 12,000
-20,000
+Pensiunan 8,000
+12,000 20,000
 Visum Et Repertum :
 3 a Visum Korban Hidup 12,000
 18,000 30,000
 b. Visum Kejahatan Seksual 20,000
 30,000 50,000
-c. Visum Luar Mayat 24,000 36,000
-60,000
+c. Visum Luar Mayat 24,000
+36,000 60,000
 Keterangan :
 - Visum Et Repertum dibuat hanya atas permintaan pihak yang berwenang
 - Femeriksaan Kesehatan secara menyeluruh (general check up) termasuk pemeriksaan keaehatan
 CPNS disesuaikan dengan tarif per jenis pemeriksaan
 c. TARIF TINDAKAN UMUM MEDIK DAN TERAPI PADA POLIKLINIK
 1 TINDAKAN UMUM
-JASA
-NO JENIS TINDAKAN JASA SARANA TARIF
+NO JENIS TINDAKAN JASA
+JASA SARANA TARIF
 PELAYANAN
 1 Injeksi Intra Muskular / pasien 2,500 15,000 17,500
 2 Rectal Toucher 10,000 20,000 30,000
-Pemasangan Kateter 15,000 25,000 40,000
-3
-4,000 6,000 10,000
-4 Spulling Kateter
-Aff Kateter 10,000 10,000 20,000
-5
-5,000 10,000 15,000
-6 AFF Drain
-Rawat Luka 20,000 30,000 50,000
-7
+3 Pemasangan Kateter 15,000 25,000 40,000
+4 Spulling Kateter 4,000 6,000 10,000
+5 Aff Kateter 10,000 10,000 20,000
+6 AFF Drain 5,000 10,000 15,000
+7 Rawat Luka 20,000 30,000 50,000
 Buka Jahitan
-6,000 9,000 15,000
-a. < 3 Jahitan
-8 12,000 20,000
-b. 3-6 Jahitan 8,000
+a. < 3 Jahitan 6,000 9,000 15,000
+8
+b. 3-6 Jahitan 8,000 12,000 20,000
 c. > 6 Jahitan 10,000 15,000 25,000
 Ganti verban :
-a. Luka kecil («5 cm) 8,000 12,000 20,000
-9
+9 a. Luka kecil («5 cm) 8,000 12,000 20,000
 b. Luka sedang (5-10 cm) 12,000 18,000 30,000
 c. Luka besar (> 10 cm) 16,000 24,000 40,000
-Pemberian obat per rectal 5,000 10,000 15,000
-10
-Imunisasi / Vaksinasi 5,000 12,500 17,500
-11
-Pemasangan Nebulizer / Tindakan 25,000 15,000 40,000
-12
+10 Pemberian obat per rectal 5,000 10,000 15,000
+11 Imunisasi / Vaksinasi 5,000 12,500 17,500
+12 Pemasangan Nebulizer / Tindakan 25,000 15,000 40,000
 11 Induksi Sputum/tindakan 18,000 42,000 60,000
 12 Bilas Lambung Pro BTA/tindakan 20,000 50,000 70,000
-Pungsi Lumbal 80,000 120,000 200,000
-13
+13 Pungsi Lumbal 80,000 120,000 200,000
 Keterangan :
 Tarif tersebut tidak termasuk tarif pemeriksaan penunjang diagnostik, rehabilitasi medik,
 obat-obatan dan bahan habis pakai.
@@ -344,13 +331,11 @@ obat-obatan dan bahan habis pakai.
 JASA
 NO JENIS TINDAKAN JASA SARANA TARIF
 PELAYANAN
-Vagina Toilet 18,000 27,000 45,000
-1
+1 Vagina Toilet 18,000 27,000 45,000
 2 Vaging Toucher 18,000 27,000 45,000
 papi par e rapomer
 3 aBiapsi Portio 106,400 159,600 266,000
-bMPapsmear 60,000 90,000 150,000
-kda
+kda bMPapsmear 60,000 90,000 150,000
 u
 
 
@@ -1319,8 +1304,8 @@ PELAYANAN
 ERANEM/SKULL/KEPALA 50,400 39,600 90,000
 PARAF HIERARRANES CRANI 50,400 39,600 90,000
 CEPHALOGRAFI 50,400 39,600 90,000
-Sekda MANDIBULA
-50,400 39,600 90,000
+Sekda MANDIBULA 50,400 39,600
+90,000
 Ass.
 Bag.
 
