@@ -228,12 +228,11 @@ PEGAWAI NEGERI SIPIL DI LINGKUNGAN PEMERINTAII
 KABUPATEN LABUHANBATU
 BESARAN
 PENDAPATA
-NO JENIS
-N SATUAN KLASIFIKA
+NO JENIS SATUAN KLASIFIKA
+N
 SI
 (Rp)
-l 2 3
-4 5
+l 2 3 4 5
 Tenaga Staf
 Administrasi
 • / Pembantu
@@ -246,8 +245,7 @@ Tenaga
 2 650.000 OB
 Harian Lepas
 Staf Fraksi
-3 650.000
-OB
+3 650.000 OB
 dan Komisi
 4 Penjaga
 650.000 OB
@@ -327,7 +325,8 @@ Pendata OB
 Keluarga
 
 28 Petugas
-Tempat 650.000 OB
+Tempat
+650.000 OB
 Pembuangan
 Akhir (TPA)
 Kernck
@@ -364,8 +363,8 @@ Anggota
 800.000 OB
 Linmas dan
 PBK
-39 Supir Mobil
-800.000 OB
+Supir Mobil
+39 800.000 OB
 Pool
 40 Supir Eselon
 1.200.000 OB
@@ -388,8 +387,8 @@ Peternakan
 46 Ajudan
 5.000.000 OB
 KDH/WKDH
-47 Supir
-4.500.000 OB
+Supir
+47 4.500.000 OB
 KDH/WKDH
 Supir
 48 Pimpinan OB
