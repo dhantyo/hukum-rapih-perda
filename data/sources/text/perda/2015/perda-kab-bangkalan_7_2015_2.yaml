@@ -6,8 +6,11 @@ bpk_url: https://peraturan.bpk.go.id/Download/36784/LAMPIRAN%20I%20A.pdf
 sha256: 29a7c9bd9ff7cbb28cc3a756501b9bb4ac442a36a82e5caca27ef89e69cfbc0d
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 58
+sheets: {19: 9, 21: 16, 22: 34, 24: 17, 26: 14, 27: 8, 28: 16, 29: 21, 30: 8, 31: 13, 32: 17, 34: 15,
+  35: 18, 36: 20, 37: 16, 39: 6, 40: 8, 41: 9, 42: 8, 43: 16, 44: 20, 45: 12, 46: 12, 47: 13, 48: 13,
+  50: 15, 51: 12, 52: 16, 53: 11, 54: 10}
 quality:
   words: 6665
   known: 0.832
