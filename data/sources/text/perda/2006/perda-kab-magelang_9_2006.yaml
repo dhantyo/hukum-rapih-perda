@@ -6,11 +6,17 @@ bpk_url: https://peraturan.bpk.go.id/Download/214453/1642266728-perda-9-tahun-20
 sha256: 5e318d2a1ebe302b3fe9c44d381018b8d0469f5eb90cebbc9a4b227a52be6d70
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
 quality:
-  words: 1160
-  known: 0.988
+  words: 1157
+  known: 0.985
   low_pages: []
   doubtful_pages: []
   blank_pages: []
