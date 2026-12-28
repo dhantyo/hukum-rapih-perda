@@ -3031,8 +3031,7 @@ Pelayanan KB
 16.Pencabutan Susuk / Implant 160.000,-
 17.Pemasangan IUD 160.000,-
 18.Pencabutan IUD 110.000,-
-19.Kontrol IUD
-40.000,-
+19.Kontrol IUD 40.000,-
 20.Tindik Telinga 21.000,-
 21.Pemeriksaan dan pengobatan 21.000,-
 efek samping KB
@@ -3226,7 +3225,8 @@ b. Luar daerah
 Pelayanan Ambulance Jenazah
 100.000,-
 a. <10 Km
-b. >10 Km, penambahan per Km 13.000,-
+13.000,-
+b. >10 Km, penambahan per Km
 Pelayanan ambulans dengan tim kesehatan (P3K) :
 a. < 8 jam kegiatan 1.500.000,-
 b. > 8 jam kegiatan di Tambah biaya akomodasi 1.700.000,-
@@ -4846,10 +4846,9 @@ TARIF PELAYANAN DIAGNOSTIK ELEKTROMEDIS
 TINDAKAN
 1 EKG:
 a. Kelas III 50.000,- /Permeriksaan
-b. Kelas II
-50.000,- /Permeriksaan
-c. Kelas I
-50.000,- /Permeriksaan
+b. Kelas II 50.000,- /Permeriksaan
+c. Kelas I 50.000,-
+/Permeriksaan
 d. Kelas VIP
 50.000,- /Permeriksaan
 e. Rajal
@@ -4894,14 +4893,10 @@ e. Rajal 150.000,- /Permeriksaan
 - 40 -
 REHABILITASI MEDIS
 Jenis Pelayanan
-1 KECIL
-75.000,- /Tindakan
-2 SEDANG
-110.000,- /Tindakan
-3 BESAR
-160.000,- /Tindakan
-4 KHUSUS
-300.000,- /Tindakan
+1 KECIL 75.000,- /Tindakan
+2 SEDANG 110.000,- /Tindakan
+3 BESAR 160.000,- /Tindakan
+4 KHUSUS 300.000,- /Tindakan
 ASUHAN GIZI DAN ASUHAN FARMASI
 Tindakan
 1 Asuhan Gizi/hari :
@@ -4915,42 +4910,31 @@ a. Kelas III 70.000,-
 b. Kelas II 80.000,-
 c. Kelas I 90.000,-
 d. Kelas VIP/HCU/ICU/NICU/PICU 150.000,-
-3 Pengukuran Antropometri 48.000,-
-/Tindakan
-4 Skrining Awal
-15.000,- /Tindakan
-5 Skrining Periodik
-15.000,- /Tindakan
+3 Pengukuran Antropometri 48.000,- /Tindakan
+4 Skrining Awal 15.000,- /Tindakan
+5 Skrining Periodik 15.000,- /Tindakan
 6 Asuhan Farmasi/hari :
 a. Kelas III 40.000,-
 b. Kelas II 45.000,-
 c. Kelas I 50.000,-
 d. Kelas VIP 75.000,-
-7 Pelayanan Obat jadi
-8.000,-
+7 Pelayanan Obat jadi 8.000,-
 8 Racikan Kapsul 15.000,-
-9 Racikan Puyer
-15.000,-
+9 Racikan Puyer 15.000,-
 10 Handling Sitostatika 110.000,-
 11 Repacking 25.000,-
 MCU (Medical Check Up)
 Tindakan
 1 MCU paket Basic 120.000,-
 2 MCU paket Silver 750.000,-
-3 MCU paket Gold
-1.000,000,-
-4 MCU paket Platinum
-1.600,000,-
+3 MCU paket Gold 1.000,000,-
+4 MCU paket Platinum 1.600,000,-
 KAMAR JENAZAH
 Tindakan
-1 Penggunaan Kamar Jenazah
-75.000,-
-2 Penyimpanan Jenazah
-150.000,-
-3 Pemandian Jenazah
-600.000,-
-4 Konservasi Jenazah
-300.000,-
+1 Penggunaan Kamar Jenazah 75.000,-
+2 Penyimpanan Jenazah 150.000,-
+3 Pemandian Jenazah 600.000,-
+4 Konservasi Jenazah 300.000,-
 5 Pemulasaraan Jenazah Lengkap 1.200.000,-
 
 - 41 -
@@ -4973,21 +4957,21 @@ b. Tambahan/Km
 4 Layanan Ambulan antar ibukota
 provinsi (kaltim dan kalsel) :
 a. Dasar
-b. Tambahan/Km 1.300.000,-
+1.300.000,-
+b. Tambahan/Km
 13.000,-
 5 Layanan Antar Jenazah Dalam Kota :
 a. Dasar
-b. Tambahan/Km 100.000,-
+100.000,-
+b. Tambahan/Km
 13.000,-
 6 Layanan antar jenazah antar
 kecamatan :
-a. Dasar
-400.000,-
+a. Dasar 400.000,-
 b. Tambahan/Km 13.000,-
 7 Layanan antar jenazah antar
 kabupaten :
-a. Dasar
-1.000,000,-
+a. Dasar 1.000,000,-
 b. Tambahan/Km 13.000,-
 8 Layanan antar jenazah antar ibukota
 provinsi (kaltim dan kalsel) :
@@ -4998,8 +4982,8 @@ b. Tambahan/Km 1.600.000,-
 dengan kenaikan BBM
 B. STRUKTUR DAN TARIF RETRIBUSI PELAYANAN PERSAMPAHAN/
 KEBERSIHAN
-NO TARIF KETERAN
-STRUKTUR TARIF
+TARIF KETERAN
+NO STRUKTUR TARIF
 (Rp) GAN
 1 RumahTangga
 
@@ -5037,14 +5021,11 @@ e. Dealer Mobil 250.000,- / bulan
 7 Tempat Hiburan 250.000,- / bulan
 8 Lingkungan Usaha/Kegiatan Insidentil,
 Hiburan dan sejenisnya:
-a. Pemerintah
-200.000,- / ret
-b. Swasta
-300.000,- / ret
+a. Pemerintah 200.000,- / ret
+b. Swasta 300.000,- / ret
 c. Perorangan 100.000,- / ret
 9 Pesanan Khusus (Pembuangan Sampah ke
-TPA) : 100.000,-
-/ ret
+TPA) : 100.000,- / ret
 a. Tebangan pohon/dahan dan ranting
 b. Sisa bahan bangunan/bongkaran 150.000,- / ret
 10 Sampah yang dibawa sendiri langsung
@@ -5176,8 +5157,8 @@ Sakit Panglima Sebaya
 a. Limbah Medis Padat 65.000,- /Kg
 b. Limbah Medis Cair 40.000,- /M3
 C. STRUKTUR DAN TARIF RETRIBUSI PARKIR DI TEPI JALAN UMUM
-NO TARIF
-STRUKTUR TARIF KETERANGAN
+TARIF
+NO STRUKTUR TARIF KETERANGAN
 (Rp)
 1 Tingkat Kepadatan Parkir Rendah
 1. Sedan, Jeep, Mini Bus, Pick Up dan 3.000,00 / sekali parkir
@@ -5205,7 +5186,8 @@ yang sejenis
 D. STRUKTUR DAN TARIF RETRIBUSI PELAYANAN PASAR
 NO STRUKTUR TARIF TARIF (Rp) KETERANGAN
 PASAR SENAKEN
-1 Sewa Bulanan Toko Bagian Dalam ( Rp. 25.500 Per meter/bulan
+Sewa Bulanan Toko Bagian Dalam ( Rp. 25.500 Per meter/bulan
+1
 biaya bangunan + biaya kebersihan ) biaya listrik den
 gan menggunak
 an
@@ -5215,7 +5197,8 @@ yesuaikan tagiha
 n dari penyedia l
 istrik/listrik/
 PLN
-2 Sewa Bulanan Toko Bagian Luar Rp. 31.500 Per meter/ Bulan
+Sewa Bulanan Toko Bagian Luar Rp. 31.500 Per meter/ Bulan
+2
 ( biaya bangunan + biaya kebersihan) biaya listrik den
 gan menggunak
 anKWH tersendir
@@ -5236,8 +5219,7 @@ penyedia
 listrik/PLN
 4 Sewa Bulanan Los/Hamparan Rp. 22.500 Per meter/
 Sayur/Ikan/ Daging Bulan
-( biaya bangunan + kebersihan )
-biaya listrik
+( biaya bangunan + kebersihan ) biaya listrik
 dengan
 menggunakan
 KWH tersendiri
@@ -5250,9 +5232,12 @@ listrik/PLN
 Lima PKL
 PASAR BENUO PASIR BELENGKONG
 6 Sewa Bulanan:
-a. Toko 400,00 / m2 x / hari
-b. Kios/rumah makan/warung 400,00 / m2 x / hari
-c. Los/hamparan sayur/ikan/daging 300,00 / m2 x / hari
+400,00 / m2 x / hari
+a. Toko
+400,00 / m2 x / hari
+b. Kios/rumah makan/warung
+300,00 / m2 x / hari
+c. Los/hamparan sayur/ikan/daging
 7 Retribusi Harian :
 Pedagang Kaki Lima (PKL) 5.000,00 / hari
 
@@ -5267,8 +5252,7 @@ USAHA
 NO STRUKTUR TARIF TARIF KETERANGAN
 PUSAT PERBELANJAAN KANDILO
 PLAZA
-1 Sewa Toko pada lantai I
-Rp. 29.000 /M2/bulan
+1 Sewa Toko pada lantai I Rp. 29.000 /M2/bulan
 ( biaya bangunan + biaya kebersihan )
 biaya listrik
 dengan
@@ -5280,8 +5264,7 @@ tagihan dari
 penyedia listrik/
 PLN
 2 Sewa Toko pada lantai II Blok Depan
-( biaya bangunan + kebersihan ) Rp. 24.500
-/M2/bulan
+( biaya bangunan + kebersihan ) Rp. 24.500 /M2/bulan
 biaya listrik
 dengan
 menggunakan
@@ -5291,9 +5274,9 @@ menyesuaikan
 tagihan dari
 penyedia
 listrik/ PLN
-3 Sewa Toko pada lantai II Blok Belakang
-( biaya bangunan + kebersihan ) Rp. 20.000
-/M2/bulan
+Sewa Toko pada lantai II Blok Belakang
+3
+( biaya bangunan + kebersihan ) Rp. 20.000 /M2/bulan
 biaya listrik
 dengan
 menggunakan
@@ -5304,8 +5287,8 @@ tagihan dari
 penyedia
 listrik/ PLN
 4 Sewa Los pada lantai I untuk Otomotif
-( biaya bangunan + kebersihan )
-Rp.155.000 /M2/bulan
+( biaya bangunan + kebersihan ) Rp.155.000
+/M2/bulan
 biaya listrik
 dengan
 
@@ -5338,7 +5321,8 @@ penyedia
 listrik/ PLN
 5 Sewa Los pada lantai I untuk Non
 Otomotif
-( biaya bangunan + kebersihan ) Rp.110.000 /M2/bulan
+Rp.110.000 /M2/bulan
+( biaya bangunan + kebersihan )
 biaya listrik
 dengan
 menggunakan
@@ -5349,8 +5333,7 @@ tagihan dari
 penyedia
 listrik/ PLN
 6 Sewa Los pada lantai II
-( biaya bangunan + kebersihan ) Rp. 71.000
-/M2/bulan
+( biaya bangunan + kebersihan ) Rp. 71.000 /M2/bulan
 biaya listrik
 dengan
 menggunakan
@@ -5470,12 +5453,9 @@ Parkir di Rumah Sakit Kerang
 3. Parkir Inap / malam ( > 18 jam ) 20.000
 Parkir Kendaraan Bermotor di Tahura
 Lati Petangis
-a. Roda 2 2.000,-
-/buah/hari
-b. Roda 4 4.000,-
-/buah/hari
-c. Roda 6 atau lebih (bis/Truk) 10.000,-
-/buah/hari
+a. Roda 2 2.000,- /buah/hari
+b. Roda 4 4.000,- /buah/hari
+c. Roda 6 atau lebih (bis/Truk) 10.000,- /buah/hari
 Halaman Parkir Gedung Bulutangkis
 Komersial/Profit Siang
 1. Olahraga 300.000,- /hari
@@ -5547,8 +5527,8 @@ b. Kambing/domba/sejenisnya 3.000,00 / ekor / hari
 a. Sapi/kerbau/sejenisnya 15.000,00 / ekor
 b. Kambing/domba/sejenisnya 7.500,00 / ekor
 E. STRUKTUR DAN TARIF RETRIBUSI PELAYANAN KEPELABUHAN
-NO STRUKTUR TARIF KETERANGA
-TARIF (Rp)
+KETERANGA
+NO STRUKTUR TARIF TARIF (Rp)
 N
 MASUK DERMAGA
 1 Orang 1.000,00 sekali masuk
@@ -5678,50 +5658,45 @@ Malam
 1. Olahraga 1.150.000,-
 2. - Umum 1.250.000,-
 3. Festival/Konser 1.150.000,-
-4. Sosial
-1.150.000,-
-5. Resepsi/Pesta
-1.500.000,-
+4. Sosial 1.150.000,-
+5. Resepsi/Pesta 1.500.000,-
 Pemerintah/Lembaga Siang
 1. Olahraga 500.000,-
 2. Umum 600.000,-
 3. Festival/Konser 500.000,-
-4. Sosial
-500.000,-
-5. Peringatan /Upacara
-500.000,-
+4. Sosial 500.000,-
+5. Peringatan /Upacara 500.000,-
 6. Pembinaan Prestasi
 A. Pembinaan Prestasi Cabor
-B. Pembinaan 0,00
-Prestasi
-Pendidikan 0,00
+0,00
+B. Pembinaan Prestasi
+0,00
+Pendidikan
 Malam
 1. Olahraga 650.000,-
 2. Umum 700.000,-
 3. Festival/Konser 650.000,-
-4. Sosial
-650.000,-
-5. Peringatan/Upacara
-650.000,-
+4. Sosial 650.000,-
+5. Peringatan/Upacara 650.000,-
 6. Pembinaan Prestasi
 A. Pembinaan Prestasi Cabor
-B. Pembinaan 0,00
-Prestasi
-Pendidikan 0,00
+0,00
+B. Pembinaan Prestasi
+0,00
+Pendidikan
 Siang -
 Malam
 1. Olahraga 1.150.000,-
 2. Umum 1.250.000,-
 3. Festival/Konser 1.150.000,-
-4. Sosial
-1.150.000,-
-5. Peringatan/Upacara
-1.150.000,-
+4. Sosial 1.150.000,-
+5. Peringatan/Upacara 1.150.000,-
 6. Pembinaan Prestasi
 A. Pembinaan Prestasi Cabor
 0,00
 B. Pembinaan Prestasi
-Pendidikan 0,00
+0,00
+Pendidikan
 Keterangan : - Untuk siang hari dimulai pukul 06.00 WITA sampai
 dengan 18.00 WITA
 Untuk malam hari dimulai pukul 19.00 WITA sampai
@@ -5740,36 +5715,29 @@ Malam
 1. Olahraga 650.000,-
 2. Umum 650.000,-
 3. Festival/Konser 3.500.000,-
-4. Sosial
-650.000,-
-5. Upacara
-650.000,-
+4. Sosial 650.000,-
+5. Upacara 650.000,-
 Siang - Malam
 1. Olahraga 1.350.000,-
 2. Umum 1.350.000,-
 3. Festival/Konser 7.000.000,-
-4. Sosial
-1.150.000,-
-5. Upacara
-1.350.000,-
+4. Sosial 1.150.000,-
+5. Upacara 1.350.000,-
 Pemerintah/Lembaga Siang
 1. Olahraga 750.000,-
 2. Umum 750.000,-
 3. Festival/Konser 1.000.000,-
-4. Sosial
-750.000,-
+4. Sosial 750.000,-
 Malam
 1. Olahraga 650.000,-
 2. Umum 650.000,-
 3. Festival/Konser 1.000.000,-
-4. Sosial
-650.000,-
+4. Sosial 650.000,-
 Siang - Malam
 1. Olahraga 1.350.000,-
 2. Umum 1.350.000,-
 3. Festival/Konser 1.750.000,-
-4. Sosial
-1.350.000,-
+4. Sosial 1.350.000,-
 Keterangan : - Untuk siang hari dimulai pukul 06.00 WITA sampai
 dengan 18.00 WITA
 Untuk malam hari dimulai pukul 19.00 WITA sampai
@@ -5780,10 +5748,8 @@ Komersial /Profit
 (siang)
 2. Lapangan dan Tribun Penonton 450.000,- /bulan
 (siang) pemakaian biasa/latihan
-3. Lapangan dan Tribun (untuk 3.000.000,-
-/kegiatan
-keagamaan/social/umum)
-300.000,- /bulan
+3. Lapangan dan Tribun (untuk 3.000.000,- /kegiatan
+keagamaan/social/umum) 300.000,- /bulan
 4. Lapangan Parkir area stadion
 Gedung Bulu tangkis Siang
 1. Olahraga (member) 350.000,-
@@ -5865,7 +5831,8 @@ Pasir
 H. STRUKTUR DAN TARIF RETRIBUSI PENJUALAN HASIL PRODUKSI USAHA
 PEMERINTAH DAERAH
 NO STRUKTUR TARIF TARIF (Rp) KETERANGAN
-PERIKANAN Penambahan
+Penambahan
+PERIKANAN
 Retribusi
 1 Benur Windu dengan ukuran :
 a. Naupli 3,00 / ekor
@@ -6307,8 +6274,7 @@ Siang malam 2.700.000,-
 Tahura Lati Petangis
 a. 1 s.d. 2 hari 100.000,- /hari/kegiatan
 b. 3 s.d. 7 hari 150.000,- /hari/kegiatan
-c. Di atas 7 hari 250.000,-
-/hari/kegiatan
+c. Di atas 7 hari 250.000,- /hari/kegiatan
 10 Sewa Fasilitas di Rumah Sakit
 Kerang
 ATM / thn 2.000.000
@@ -6327,7 +6293,8 @@ CENTER
 3. Ruang Kelas 400.000,- /hari
 4. Ruang Transit 400.000,- /hari
 5. Ruang Podcast 400.000,- /hari
-12 Tempat Usaha Lainnya di
+Tempat Usaha Lainnya di
+12
 Dermaga (Pemakaian ruangan di
 pelabuhan air)
 c. Kantor 100.000 / m2 / bulan
@@ -6356,12 +6323,10 @@ Bangunan
 Jalan Jalan Jalan Jalan
 Nasional Provinsi Kabupaten Lingkunga
 n
-Hunian Sederhana 0,5 0,5 0,5
-0,4
+Hunian Sederhana 0,5 0,5 0,5 0,4
 Tidak 0,5 0,5 0,5 0,4
 sederhana
-Usaha Mikro 0,4 0,4 0,4
-0,3
+Usaha Mikro 0,4 0,4 0,4 0,3
 Kandang Ayam 0,4 0,3 0,2 0,2
 Perseorangan
 Non Mikro 0,5 0,5 0,5 0,5
@@ -6482,10 +6447,9 @@ Hunian Ketinggia 0,5 *) Mengikuti *)
 a. <100m2 dan<2 0,15 n Tabel Mengikuti
 b. >100 m2 dan >2 0,17 Koefisien Tabel
 Jumlah Koefisi
-Keagamaan 0
-Lantai en
-FungsiKhusus 1
-Jumla
+Keagamaan 0 Lantai
+en
+FungsiKhusus 1 Jumla
 SosialBudaya 0,3 FaktorKepemilikan(Fm)
 Ganda/ a. Negara = 0
 Campuran 0.6 b. Perorangan/BadanUsaha = 1
@@ -6510,56 +6474,43 @@ TABEL HARGA SATUAN RETRIBUSI PRASARANA BANGUNAN GEDUNG, INDEKS PRASARANA BANGUNA
 INDEKS PRASARANA PEMBANGUNAN TERBANGUN
 INDEKS PRASARANABANGUNAN GEDUNG (I)
 HARGA SATUAN
-NO JENIS PRASARANA BANGUNAN RB/PEKERJAAN RS/PEKERJAAN
-RETRIBUSI
+RB/PEKERJAAN RS/PEKERJAAN
+NO JENIS PRASARANA BANGUNAN RETRIBUSI
 PEMBANGUNA KONSTRUKSI KONSTRUKSISEBE
 PRASARANA(HSpB6o)
 N SEBESAR65% SAR45%
 BARU DARIBANGUNAN DARIBANGUNAN
 GEDUNG GEDUNG
-1 2 3
-5 6
-1. Konstruksi pembatas/penahan/ Pagar Rp. 10.000,00 /m 1,00 0,65 x50% =0,325
-0,45x50% =0.225
+1 2 3 5 6
+1. Konstruksi pembatas/penahan/ Pagar Rp. 10.000,00 /m 1,00 0,65 x50% =0,325 0,45x50% =0.225
 Pengaman Tanggul/retaininq wall Rp. 10.000,00 /m 1,00 0,65 x50% =0,325 0,45x50% =0,225
 Turapbatas Rp. 10.000,00 /m 1,00 0,65 x50% =0,325 0,45x50% =0,225
-2. Konstruksi penanda masuk lokasi Gapura Rp. 25.000,00 /m2 1,00 0,65 x50% =0,325
-0,45x50% =0,225
+2. Konstruksi penanda masuk lokasi Gapura Rp. 25.000,00 /m2 1,00 0,65 x50% =0,325 0,45x50% =0,225
 Gerbang Rp. 25.000,00 /m2 1,00 0,65 x50% =0,325 0,45x50% =0,225
-3. Konstruksi perkerasan Jalan Rp. 5.000,00 /m2 1,00
-0,65 x50% =0,325 0,45x50% =0.225
+3. Konstruksi perkerasan Jalan Rp. 5.000,00 /m2 1,00 0,65 x50% =0,325 0,45x50% =0.225
 Lapangan upacara Rp. 5.000,00 /m2 1,00 0,65 x50% =0,325 0,45x50% =0,225
-Lapangan Rp. 2.500,00 /m2 1,00 0,65 x50% =0,325
-0,45x50% =0,225
-4. Konstruksi perkerasan aspal,beton Rp. 5.000,00 /m2 1,00 0,65 x50% =0,325
-0,45x50% =0,225
-5. Konstruksi perkerasan grassblock Rp. 3.500,00 /m2 1,00
-0,65 x50% =0,325 0,45x50% =0,225
-6. Konstruksi penghubung Jembatan Rp. 10.000,00 /m2 1,00
-0,65 x50% =0,325 0,45x50% =0,225
+Lapangan Rp. 2.500,00 /m2 1,00 0,65 x50% =0,325 0,45x50% =0,225
+4. Konstruksi perkerasan aspal,beton Rp. 5.000,00 /m2 1,00 0,65 x50% =0,325 0,45x50% =0,225
+5. Konstruksi perkerasan grassblock Rp. 3.500,00 /m2 1,00 0,65 x50% =0,325 0,45x50% =0,225
+6. Konstruksi penghubung Jembatan Rp. 10.000,00 /m2 1,00 0,65 x50% =0,325 0,45x50% =0,225
 Box culvert Rp. 10.000,00 /m2 1,00 0,65 x50% =0,325 0,45x50% =0,225
-7. Konstruksi penghubung[jembatan Rp. 10.000,00 /m2 1,00 0,65 x50% =0,325
-0,45x50% =0,225
-8. Konstruksi penghubung ( jembatan Rp. 10.000,00 /m2 1,00 0,65 x50% =0,325
-0,45x50% =0,225
+7. Konstruksi penghubung[jembatan Rp. 10.000,00 /m2 1,00 0,65 x50% =0,325 0,45x50% =0,225
+8. Konstruksi penghubung ( jembatan Rp. 10.000,00 /m2 1,00 0,65 x50% =0,325 0,45x50% =0,225
 penyebrangan orang/barang)
-9. Konstruksi penghubung jembatan Rp. 10.000,00 /m2 1,00 0,65 x50% =0,325
-0,45x50% =0,225
+9. Konstruksi penghubung jembatan Rp. 10.000,00 /m2 1,00 0,65 x50% =0,325 0,45x50% =0,225
 bawah tanah/
-10. Konstruksi kolam/ Kolam renang Rp. 6.500,00 /m2 1,00
-0,65 x50% =0,325 0,45x50% =0,225
-Reservoir bawah tanah Kolam pengolahanair Rp. 6.500,00 /m2 1,00
-0,65 x50% =0,325 0,45x50% =0,225
+10. Konstruksi kolam/ Kolam renang Rp. 6.500,00 /m2 1,00 0,65 x50% =0,325 0,45x50% =0,225
+Reservoir bawah tanah Kolam pengolahanair Rp. 6.500,00 /m2 1,00 0,65 x50% =0,325 0,45x50% =0,225
 reservoir dibawah tanah
 
 - 74 -
 INDEKS PRASARANABANGUNAN GEDUNG (I)
 HARGA SATUAN
-NO JENIS PRASARANA RB/PEKERJAAN RS/PEKERJAAN
-BANGUNAN RETRIBUSI
+RB/PEKERJAAN RS/PEKERJAAN
+NO JENIS PRASARANA BANGUNAN RETRIBUSI
 PEMBANGUNA KONSTRUKSI KONSTRUKSISEBE
-PRASARANA(HSpB6)
-N SEBESAR65% SAR45%
+PRASARANA(HSpB6) SEBESAR65%
+N SAR45%
 BARU DARIBANGUNAN DARIBANGUNAN
 GEDUNG GEDUNG
 1 2 3 4 5 6
@@ -6578,8 +6529,7 @@ penambahanluas unit,
 dikenakan biaya
 tambahanRp. 5.000,00
 /m2)
-Instalasi Rp. 50.000,00 /Unit 1,00 0,65 x50% =0,325
-0,45x50% =0,225
+Instalasi Rp. 50.000,00 /Unit 1,00 0,65 x50% =0,325 0,45x50% =0,225
 telepon/komunikasi (luasmaksimum10 m2.
 apabila ada
 penambahanluas unit,
@@ -6590,15 +6540,14 @@ tambahanRp. 5.000,00
 - 75 -
 INDEKS PRASARANABANGUNAN GEDUNG (I)
 HARGA SATUAN
-NO JENIS PRASARANA RB/PEKERJAAN RS/PEKERJAAN
-BANGUNAN RETRIBUSI
+RB/PEKERJAAN RS/PEKERJAAN
+NO JENIS PRASARANA BANGUNAN RETRIBUSI
 PEMBANGUNA KONSTRUKSI KONSTRUKSISEBE
 PRASARANA(HSpB6)
 N SEBESAR65% SAR45%
 BARU DARIBANGUNAN DARIBANGUNAN
 GEDUNG GEDUNG
-2 3
-4 5 6
+2 3 4 5 6
 Instalasi pengolahan Rp. 50.000,00 /Unit 1,00 0,65 x50% =0,325 0,45x50% =0,225
 (luasmaksimum10 m2.
 apabila ada
@@ -6625,15 +6574,14 @@ tambahan Rp.
 - 76 -
 INDEKS PRASARANABANGUNAN GEDUNG (I)
 HARGA SATUAN
-NO JENIS PRASARANA BANGUNAN RB/PEKERJAAN RS/PEKERJAAN
-RETRIBUSI
+RB/PEKERJAAN RS/PEKERJAAN
+NO JENIS PRASARANA BANGUNAN RETRIBUSI
 PEMBANGUNA KONSTRUKSI KONSTRUKSISEBE
 PRASARANA(HSp36)
 N SEBESAR65% SAR45%
 BARU DARIBANGUNAN DARIBANGUNAN
 GEDUNG GEDUNG
-1 2 3 5 6
-7
+1 2 3 5 6 7
 18. Konstruksi menara televisi Rp. 500.000,00 /Unit 1,00 0,65 x50% =0,325 0,45x50% =0,225
 (tinggi maksimal100 m,
 apabilaada
@@ -6641,8 +6589,7 @@ penambahan
 ketinggian, dikenakan
 19. Konstruksi antena radio 1,00 0,65 x50% =0,325 0,45x50% =0,225
 1) Standing tower dengan konstruksi
-3-4 kaki: Ketinggian 25-50 m Rp. 5.000.000,00 /unit 1,00
-0,65 x50% =0,325 0,45x50% =0,225
+3-4 kaki: Ketinggian 25-50 m Rp. 5.000.000,00 /unit 1,00 0,65 x50% =0,325 0,45x50% =0,225
 Ketinggian 51-75 m Rp. 7.500.000,00 /unit 1,00 0,65 x50% =0,325 0,45x50% =0.225
 Ketinggian 76-100m Rp. 10.000.000,00 1,00 0,65 x50% =0,325 0.45x50% =0,225
 Ketinggian 101-125m Rp. 12.500.000,00 1,00 0,65 x50% =0,325 0,45x50% =0,225
@@ -6666,15 +6613,14 @@ b) Ketinggian 25-50m Rp. 45.000.000,00 1,00 0,65 x50% =0,325 0,45x50% =0,225
 - 77 -
 INDEKS PRASARANABANGUNAN GEDUNG (I)
 HARGA SATUAN
-NO JENIS PRASARANA RB/PEKERJAAN RS/PEKERJAAN
-BANGUNAN RETRIBUSI
+RB/PEKERJAAN RS/PEKERJAAN
+NO JENIS PRASARANA BANGUNAN RETRIBUSI
 PEMBANGUNA KONSTRUKSI KONSTRUKSISEBE
 PRASARANA(HSpB6)
 N SEBESAR65% SAR45%
 BARU DARIBANGUNAN DARIBANGUNAN
 GEDUNG GEDUNG
-1 2 3 4 5
-6
+1 2 3 4 5 6
 c) Ketinggian diatas50 m Rp. 70.000.000,00 1,00 0,65 x50% =0,325 0,45x50% =0,225
 /unit
 21. Tangki tanam bahan bakar Ukuran 15 KL Rp. 1,250.000,00 /unit 1,00 0,65 x50% = 0.325 0,45 x50% = 0,225
