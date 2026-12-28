@@ -6,8 +6,14 @@ bpk_url: https://peraturan.bpk.go.id/Download/179860/Perda%203%20Tahun%202021%20
 sha256: 655b9bd26181440d3088f27df97f0380ee7f1b4388e853faa6a65921a1571730
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
 quality:
   words: 655
   known: 0.991

@@ -6,13 +6,19 @@ bpk_url: https://peraturan.bpk.go.id/Download/2740/Perda%20Buton%20No.31%20Tahun
 sha256: 437bfbc4aca7d6ce8ac6f6fd7f9e79127122e83c686a65236c988613cd0d2b9c
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
 quality:
   words: 703
-  known: 0.957
+  known: 0.956
   low_pages: []
-  doubtful_pages: []
+  doubtful_pages: [3]
   blank_pages: []
   maps: []
   languages: {}
