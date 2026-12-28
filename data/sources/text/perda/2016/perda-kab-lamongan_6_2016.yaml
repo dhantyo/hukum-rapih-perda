@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/228439/6%20PENETAPAN%20DESA.pdf
 sha256: 081a8651a154252b31a246e400f19a7b30bec69fd5c33bb1f90e5d6dfad96bcb
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 15
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  pages: [1, 2, 3, 5, 6]
   head_cut: []
   edge_rows: {}
 quality:

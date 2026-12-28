@@ -6,8 +6,10 @@ bpk_url: https://peraturan.bpk.go.id/Download/215361/perda43.pdf
 sha256: 72386fa6054557ca8bd7db223e9c21016b34178b82f2d235765bf6df6dba6d6c
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 33
+sheets: {1: 19, 3: 30, 4: 30, 6: 25, 7: 24, 8: 24, 9: 28, 10: 26, 11: 24, 12: 30, 13: 27, 14: 24, 15: 26,
+  17: 27, 18: 26, 20: 29, 21: 25, 22: 28, 23: 27, 25: 23, 26: 24, 27: 27, 29: 18, 30: 22, 31: 29, 32: 28}
 quality:
   words: 6270
   known: 0.981

@@ -2728,7 +2728,8 @@ sehat )
 - Kunjungan ugd ( tanpa tindakan ) 15.000 11.250 3.750
 UNIT GAWAT
 2
-DARURAT ( UGD ) - Debridemen/luka 10.000 7.500 2.500
+DARURAT ( UGD ) 7.500
+- Debridemen/luka 10.000 2.500
 
 - Luka lima jahitan pertama 15.000 11.250 3.750
 - Luka jahitan selanjutnya 3.000 2.250 750
@@ -3014,15 +3015,14 @@ A Penelitian
 5.000
 B Pendidikan dan Pelatihan
 1 Kunjungan / Survei /Studi Banding Per Hari
-559.999.
--
+- 559.999.
 Per
 2 Narasumber Eselon III
-750.000. Narasumber
-- - - -
+- - - 750.000. Narasumber
+-
 Per
-3 Narasumber Eselon IV/Non Eselon/Tenaga Ahli Narasumber
-500.000
+3 Narasumber Eselon IV/Non Eselon/Tenaga Ahli
+500.000 Narasumber
 -
 Per Orang
 4 Job trainning / Magang
@@ -3033,14 +3033,16 @@ Per Surat
 15.999. /Orang
 --
 Per Orang /
-6 a. Biaya Praktek Klinik Mahasiswa / Siswa 60.000
-Minggu
+6 a. Biaya Praktek Klinik Mahasiswa / Siswa
+60.000 Minggu
 --
 Per Orang /
-b. Biaya Pembimbing Klinik (Cl) 60.000 Minggu
+b. Biaya Pembimbing Klinik (Cl)
+60.000 Minggu
 --
 Per Orang /
-c. Biaya Pembekalan Orientasi Mahasiswa/Siswa 100.000 Kali
+c. Biaya Pembekalan Orientasi Mahasiswa/Siswa
+100.000 Kali
 c LAIN-LAIN
 
 1 Sewa Ruangan / Aula Per Hari
@@ -3105,8 +3107,7 @@ c Kelas I 225.000 Per Hari
 d VVIP 550.000 Per Hari
 e VIP 450.000 Per Hari
 f ICU 450.000 Per Hari
-NICU 450.000 Per Hari
-g
+g NICU 450.000 Per Hari
 h Rawat Gabung 75.000 Per Hari
 Ruang Bayi 100.000 Per Hari
 B TARIF OPERASI IBS RINGAN
@@ -3588,7 +3589,8 @@ Campilacated functional neuro steneotaxy kompleks 5.000.000 Per Tindakan
 F TINDAKAN MEDIS NON OPERATIF
 1 Adontectomy dengan local anastesi Per Tindakan
 350.000
-2 AFF GIPS Tulang 300.000 Per Tindakan
+2 AFF GIPS Tulang Per Tindakan
+300.000
 
 3 AFF Infus Per Tindakan Per Tindake
 15.000 00
@@ -3628,43 +3630,44 @@ F TINDAKAN MEDIS NON OPERATIF
 75.000 00
 21 Corpus alinium tanpa penyulit 50.000 Per Tindakan 00 Per Tindaka
 
-22 Cross Eksisi Per Tindakan
-50.000
-23 Per Tindakan
-Cuci Lambung 75.000
-27 Per Tindakan
-Drambuys 100.000
-EKG Per Tindakan
-28 120.000
+Per Tindakan
+22 Cross Eksisi 50.000
+Per Tindakan
+23 Cuci Lambung 75.000
+Per Tindakan
+27 Drambuys 100.000
+Per Tindakan
+28 EKG 120.000
 Per Tindakan
 29 Eksisi Chalazion 150.000
-Eksisi Condiloma Acuminate > 5 cm (kul kel) Per Tindakan
-30 135.000
+Per Tindakan
+30 Eksisi Condiloma Acuminate > 5 cm (kul kel) 135.000
 Per Tindakan
 31 Eksisi granulasi telinga 135.000
-32 Eksisi hordeulum/granuloma Per Tindakan
-150.000
-Eksisi keloid > 5 cm Per Tindakan
-33 150.000
-34 Eksisi Pteregium Per Tindakan
-350.000
-35 Eksisi Veruka Garis > 5 cm > 10 cm (kul kel) Per Tindakan
-135.000
-36 Eksterpasi cyste conjuctiva (mata) Per Tindakan
-350.000
+Per Tindakan
+32 Eksisi hordeulum/granuloma 150.000
+Per Tindakan
+33 Eksisi keloid > 5 cm 150.000
+Per Tindakan
+34 Eksisi Pteregium 350.000
+Per Tindakan
+35 Eksisi Veruka Garis > 5 cm > 10 cm (kul kel) 135.000
+Per Tindakan
+36 Eksterpasi cyste conjuctiva (mata) 350.000
 Per Tindakan
 37 Ekstirpasi Kista Ateroma/lipoma ganglion > 2 cm 150.000
-38 Ekstraksi kuku Per Tindakan
-70.000
+Per Tindakan
+38 Ekstraksi kuku 70.000
 Per Tindakan
 39 Ekstripasi Fibroma 350.000
-40 Electro Cauterisai Keratosis Seborasi > 10 lesi (kul kel) Per Tindakan
-135.000
-Electrobcauterisai syringoma 10 lesi (kul kel) Per Tindakan
-41 135.000
-42 Enucleatie kista D 42 Per Tindakan
-350.000
-43 Extrasi Corpal 100.000 Per Tindakan
+Per Tindakan
+40 Electro Cauterisai Keratosis Seborasi > 10 lesi (kul kel) 135.000
+Per Tindakan
+41 Electrobcauterisai syringoma 10 lesi (kul kel) 135.000
+Per Tindakan
+42 Enucleatie kista D 42 350.000
+Per Tindakan
+43 Extrasi Corpal 100.000
 
 44 Fistuleactomi Per Tindakan
 350.000
@@ -3688,7 +3691,8 @@ Electrobcauterisai syringoma 10 lesi (kul kel) Per Tindakan
 350.000
 55 Injeksi pasien Per Tindakan
 7.500
-57 Insisi Abses 100.000 Per Tindakan
+57 Insisi Abses Per Tindakan
+100.000
 58 Insisi Abses glutea mammae (besar) Per Tindakan
 135.000
 59 Insisi Abses mastoid Per Tindakan
@@ -3697,86 +3701,93 @@ Electrobcauterisai syringoma 10 lesi (kul kel) Per Tindakan
 75.000
 62 Insisi Epulis Per Tindakan
 135.000
-63 Insisi Intra Oral 135.000 Per Tindakan
+63 Insisi Intra Oral Per Tindakan
+135.000
 64 Insisi Kecil 50.000 Per Tindakan
-65 Insisi Mucecele 350.000 Per Tindakan
-
-66 Irigasi Mata Per Tindakan
-50.000
-71 Jahit Luka > 11 cm 150.000 Per Tindakan
-72 Jahit luka 1-5 cm*- Per Tindakan
-75.000
-73 Jahit luka 6 - 10 cm Per Tindakan
-100.000
-75 Jahit luka palpebra Per Tindakan
-135.000
-76 Kuretase tanpa Narkose Per Tindakan
-350.000
-77 lobulasti 2 telinga Per Tindakan
-135.000
-78 lobulasti gips Per Tindakan
-135.000
-79 Manual Aid Per Tindakan
-900.000
-80 Medikasi Luka Kecil Per Tindakan
-20.000
-81 Medikasi Luka sedang Per Tindakan
-50.000
-82 Mengantar Pasien ke ruang Perawatan Per Tindakan
-10.000
-83 Mengukur TTV/Siff Per Tindakan
-10.000
-84 Nebulizer Per Tindakan
-50.000
-85 Nekrotomy Per Tindakan
-400.000
-86 NGT Per Tindakan
-50.000
-87 Nidle Thorakosintesis 150.000 Per Tindakan
-88 Observasi VS 15.000 Per Tindakan
-89 Operculectomy Per Tindakan
+65 Insisi Mucecele Per Tindakan
 350.000
 
-90 Pasang Elastis Bandage Per Tindakan
-100.000
-91 Pasang ETT Per Tindakan
-200.000
-92 Pasang Gips Spalk Per Tindakan
-150.000
-93 Pasang LMA Per Tindakan
-150.000
-94 Pasang moniter side Per Tindakan
-20.000
-95 Pasang Spalk Kayu (kaki) Per Tindakan
-250.000
-96 Pasang Spalk Kayu (tangan) Per Tindakan
-200.000
-97 Pasang WSD Per Tindakan
-200.000
-98 Pemasangan OPA/NPA Per Tindakan
-20.000
-99 Pemasangan Rangsel Verban Per Tindakan
-150.000
-100 Pemberian obat Suposituria / hari Per Tindakan
-20.000
-101 Pemberian Oksigen per liter
-25
-102 pemberian sitostatika Per Tindakan
-135.000
-104 pengangkatan neuro fibroma Per Tindakan
-135.000
-105 pengangkatan nevus Per Tindakan
-135.000
-106 pengangkatan skin tag Per Tindakan
-135.000
-107 pengangkatan tandur kulit Per Tindakan
-135.000
+Per Tindakan
+66 Irigasi Mata 50.000
+Per Tindakan
+71 Jahit Luka > 11 cm 150.000
+Per Tindakan
+72 Jahit luka 1-5 cm*- 75.000
+Per Tindakan
+73 Jahit luka 6 - 10 cm 100.000
+Per Tindakan
+75 Jahit luka palpebra 135.000
+Per Tindakan
+76 Kuretase tanpa Narkose 350.000
+Per Tindakan
+77 lobulasti 2 telinga 135.000
+Per Tindakan
+78 lobulasti gips 135.000
+Per Tindakan
+79 Manual Aid 900.000
+Per Tindakan
+80 Medikasi Luka Kecil 20.000
+Per Tindakan
+81 Medikasi Luka sedang 50.000
+Per Tindakan
+82 Mengantar Pasien ke ruang Perawatan 10.000
+Per Tindakan
+83 Mengukur TTV/Siff 10.000
+Per Tindakan
+84 Nebulizer 50.000
+Per Tindakan
+85 Nekrotomy 400.000
+Per Tindakan
+86 NGT 50.000
+Per Tindakan
+87 Nidle Thorakosintesis 150.000
+15.000 Per Tindakan
+88 Observasi VS
+Per Tindakan
+89 Operculectomy 350.000
+
+Per Tindakan
+90 Pasang Elastis Bandage 100.000
+Per Tindakan
+91 Pasang ETT 200.000
+Per Tindakan
+92 Pasang Gips Spalk 150.000
+Per Tindakan
+93 Pasang LMA 150.000
+Per Tindakan
+94 Pasang moniter side 20.000
+Per Tindakan
+95 Pasang Spalk Kayu (kaki) 250.000
+Per Tindakan
+96 Pasang Spalk Kayu (tangan) 200.000
+Per Tindakan
+97 Pasang WSD 200.000
+Per Tindakan
+98 Pemasangan OPA/NPA 20.000
+Per Tindakan
+99 Pemasangan Rangsel Verban 150.000
+Per Tindakan
+100 Pemberian obat Suposituria / hari 20.000
+per liter
+101 Pemberian Oksigen 25
+Per Tindakan
+102 pemberian sitostatika 135.000
+Per Tindakan
+104 pengangkatan neuro fibroma 135.000
+Per Tindakan
+105 pengangkatan nevus 135.000
+Per Tindakan
+106 pengangkatan skin tag 135.000
+Per Tindakan
+107 pengangkatan tandur kulit 135.000
 108 pengeluaran corpus alienum yg sulit (THT) 135.000 Per Tindakan
-109 |Penutupan oroantral fistula 350.000 Per Tindakan
+350.000 Per Tindakan
+109 |Penutupan oroantral fistula
 
 110 Perawatan Jenazah Per Tindakan
 50.000
-111 Perawatan Luka Bakar > 60 % 150.000 Per Tindakan
+111 Perawatan Luka Bakar > 60 % Per Tindakan
+150.000
 112 Perawatan Luka Dicubitus Ulcus DM Per Tindakan
 75.000
 113 Pre Operasi Per Tindakan
@@ -3867,10 +3878,8 @@ G KSM PENYAKIT DALAM
 22 Pungsi acites 250.000 Per Tindakan
 23 Pungsi sendi 250.000 Per Tindakan
 24 Punksi pleura 250.000 Per Tindakan
-25 20.000 Per Tindakan
-Sitostatika
-26 250.000 Per Tindakan
-Spirometri
+25 Sitostatika 20.000 Per Tindakan
+26 Spirometri 250.000 Per Tindakan
 27 Slem/pneumosection 22.500 Per Tindakan
 H KSM BEDAH
 1 Merawat colostomy 26.250 Per Tindakan
@@ -4060,7 +4069,8 @@ K KSM MATA
 49 USG Mata 125.000 Per Tindakan
 L KSM JIWA
 TES PSIKOLOGI
-a Tes Kecerdasan IQ 200.000 Per pemeriksan
+a Tes Kecerdasan IQ Per pemeriksan
+200.000
 b Tes minat dan bakat Per pemeriksan
 200.000
 c Tes kepribadian Per pemeriksan
@@ -4084,7 +4094,8 @@ c Visum et Repertum Psikiatri 400.000 | Per pemeriksan
 M KSM UROLOGI
 1 Ekstraksi batu uretra anterior / Buginasi Per Tindakan
 300.000
-2 Ekstraksi batu uretra dengan Anestesi Umum di OK 3.000.000 Per Tindakan
+2 Ekstraksi batu uretra dengan Anestesi Umum di OK Per Tindakan
+3.000.000
 3 Incisi Abses Per Tindakan
 102.000
 4 Ijeksi Keloid/ Kenacord/ (IC) Per Tindakan
@@ -4279,15 +4290,19 @@ d. Khusus ( > 20 Jahitan Per Tindakan
 195.500
 34 Schrimer Test Per Tindakan
 105.600
-35 Spoelling 90.000 Per Tindakan
-36 Swab Nasal 30.000 Per Tindakan
+35 Spoelling Per Tindakan
+90.000
+36 Swab Nasal Per Tindakan
+30.000
 37 Swab Nasofaring Per Tindakan
 33.000
 38 Swab Telinga 30.000 Per Tindakan
 39 Tampon Hidung Anterior, pasang/ lepas Per Tindakan
 89.400
-40 Tampon Hidung Pasterior/ Bellog pasang/ lepas 157.200 Per Tindakan
-41 Test Allergi 105.600 Per Tindakan
+40 Tampon Hidung Pasterior/ Bellog pasang/ lepas Per Tindakan
+157.200
+41 Test Allergi Per Tindakan
+105.600
 
 42 Tes Alergi Ingestan Per Tindakan
 325.000
@@ -4303,7 +4318,8 @@ d. Khusus ( > 20 Jahitan Per Tindakan
 180.900
 48 Tes Perasa/ Pengecap Per Tindakan
 180.900
-49 Tes Vertigo Periver 195.500 Per Tindakan
+49 Tes Vertigo Periver Per Tindakan
+195.500
 50 Trakeostomi Emergency/ Perawatan 1.425.600 Per Tindakan
 51 Tympnometri 195.500 Per Tindakan
 Q KSM GIGI
@@ -4373,9 +4389,12 @@ III PELAYANAN PENUNJANG MEDIK
 A FARMASI
 1 Pelayanan Penyedian Obat Non Racikan Perpelayanan
 5.000
-2 Pelayanan Penyedian Obat Racikan 15.000 Perpelayanan
-3 Pelayanan Penyedian Non Racikan Obat Narkotika dan Psikotropika 7.000 Perpelayanan
-4 Pelayanan Penyedian Racikan Obat Narkotika dan Psikotropika 17.000 Perpelayanan
+2 Pelayanan Penyedian Obat Racikan Perpelayanan
+15.000
+3 Pelayanan Penyedian Non Racikan Obat Narkotika dan Psikotropika Perpelayanan
+7.000
+4 Pelayanan Penyedian Racikan Obat Narkotika dan Psikotropika Perpelayanan
+17.000
 6 Konseling Apoteker Kunjungan
 20.000
 7 Pemantauan Terapi Obat Pasien
@@ -4411,8 +4430,8 @@ a Darah lengkap 72.000 |Perpemeriksaan
 Darah lengkap Emerald 97.000 Perpemeriksaan
 b Hapusan darah tepi 66.000 Perpemeriksaan
 c Hemoglobin 16.000 Perpemeriksaan
-Hitung jenis leukosit (differential count) 19.000 Perpemeriksaan
-d
+Hitung jenis leukosit (differential count)
+d 19.000 Perpemeriksaan
 manual
 e Laju Endap D-arah (LED) 16.000 Perpemeriksaan
 f Malaria stik 150.000 Perpemeriksaan
@@ -5834,10 +5853,8 @@ A 2 TAREI, STRUKTUR DAN BESARAN TARIF PRASARANA BANGUNAN GEDUNG DAN INDEKS PRASA
 BANGUNAN GEDUNG
 INDEKS PRASARANA BANGUNAN GEDUNG (I)
 HARGA
-RUSAK RUSAK
-SATUAN
-BERAT/PEKERJAAN SEDANG/PEKERJAAN
-NO JENIS PRASARANA BANGUNAN RETRIBUSI
+SATUAN RUSAK RUSAK
+NO JENIS PRASARANA BANGUNAN RETRIBUSI BERAT/PEKERJAAN SEDANG/PEKERJAAN
 PEMBANGUNAN KONSTRUKSI KONSTRUKSI
 PRASARANA
 BARU SEBESAR 65% DARI SEBESAR 45% DARI
@@ -5846,8 +5863,8 @@ BANGUNAN GEDUNG BANGUNAN GEDUNG
 1 2 3 4 5 6 7
 Pagar Rp../m 1 0,65 x50% = 0,325 0,45 x50% = 0,225
 Konstruksi Tanggul/ retaining
-wall Rp../m 1 0,65 x50% = 0,325 0,45 x50% = 0,225
-1 pembatas/penahan/
+1 wall Rp../m 1 0,65 x50% = 0,325 0,45 x50% = 0,225
+pembatas/penahan/
 pengaman
 Turap batas
 kaveling/persil Rp.../m 1 0,65 x50% = 0,325 0,45 x50% = 0,225
@@ -5859,25 +5876,24 @@ Gerbang Rp.../m 2 1 0,65 x50% = 0,325 0,45 x50% = 0,225
 Jalan Rp.../m 2 1 0,65 x50% = 0,325 0,45 x50% = 0,225
 Konstruksi
 3
-perkerasan 1 0,65 x50% = 0,325 0,45 x50% = 0,225
-Lapangan Upacara Rp./m ?
+perkerasan
+Lapangan Upacara Rp./m ? 1 0,65 x50% = 0,325 0,45 x50% = 0,225
 
 Lapangan Olahraga Rp./m 2 1 0,65 x50% = 0,325 0,45 x50% = 0,225
 Konstruksi
 4 perkerasan aspal, Rp.../m 2 1 0,65 x50% = 0,325 0,45 x50% = 0,225
 beton
 Konstruksi
-5 Rp.../m 2 1 0,65 x50% = 0,325 0,45 x50% = 0,225
-perkerasan grassblock
+5
+perkerasan grassblock Rp.../m 2 1 0,65 x50% = 0,325 0,45 x50% = 0,225
 Rp.../m 2 1 0,65 x50% = 0,325 0,45 x50% = 0,225
 Konstruksi
 6
 penghubung
 Rp.../m 2 1 0,65 x50% = 0,325 0,45 x50% = 0,225
 Konstruksi
-penghubung
-7 Rp./m 2 1 0,65 x50% = 0,325 0,45 x50% = 0,225
-(jembatan antar
+7 penghubung
+(jembatan antar Rp./m 2 1 0,65 x50% = 0,325 0,45 x50% = 0,225
 gedung)
 Konstruksi
 penghubung
@@ -5957,16 +5973,15 @@ dihitung
 kelipatannya)
 
 Konstruksi antena
-1 0,65 x50% = 0,325 0,45 x50% = 0,225
-radio
+radio 1 0,65 x50% = 0,325 0,45 x50% = 0,225
 Ketinggian 25-50 m Rp.. /unit 1 0,65 x50% = 0,325 0,45 x50% = 0,225
 1) Standing tower Ketinggian 51-75 m Rp../unit 1 0,65 x50% = 0,325 0,45 x50% = 0,225
 dengan konstruksi 3-
 4 kaki: Ketinggian 76-100
 Rp…/unit 1 0,65 x50% = 0,325 0,45 x50% = 0,225
 m
-Ketinggian 101-125 0,45 x50% = 0,225
-Rp./unit 1 0,65 x50% = 0,325
+Ketinggian 101-125
+Rp./unit 1 0,65 x50% = 0,325 0,45 x50% = 0,225
 m
 19
 Ketinggian diatas
@@ -5974,10 +5989,9 @@ Rp./unit 1 0,65 x50% = 0,325 0,45 x50% = 0,225
 150 m
 Ketinggian 0-50 m Rp../unit 1 0,65 x50% = 0,325 0,45 x50% = 0,225
 2) Sistem guy wire/
-Ketinggian 51-75 m Rp../unit 1 0,65 x50% = 0,325 0,45 x50% = 0,225
-bentang kawat:
-Ketinggian 76-100 0,45 x50% = 0,225
-Rp. /unit 1 0,65 x50% = 0,325
+bentang kawat: Ketinggian 51-75 m Rp../unit 1 0,65 x50% = 0,325 0,45 x50% = 0,225
+Ketinggian 76-100
+Rp. /unit 1 0,65 x50% = 0,325 0,45 x50% = 0,225
 m
 Ketinggian diatas
 Rp. /unit 1 0,65 x50% = 0,325 0,45 x50% = 0,225
@@ -5990,20 +6004,17 @@ kurang dari Rp.…/unit 1 0,65 x50% = 0,325 0,45 x50% = 0,225
 b) Ketinggian 25-
 50 m Rp./unit 1 0,65 x50% = 0,325 0,45 x50% = 0,225
 20 Konstruksi antena c) Ketinggian
-Rp./unit 1 0,65 x50% = 0,325 0,45 x50% = 0,225
-(tower telekomunikasi) diatas 50 m
+(tower telekomunikasi) diatas 50 m Rp./unit 1 0,65 x50% = 0,325 0,45 x50% = 0,225
 Menara mandiri
 a) Ketinggian
 kurang dari Rp. /unit 1 0,65 x50% = 0,325 0,45 x50% = 0,225
 25m
 b) Ketinggian 25-
-Rp./unit 1 0,65 x50% = 0,325 0,45 x50% = 0,225
-50 m
+50 m Rp./unit 1 0,65 x50% = 0,325 0,45 x50% = 0,225
 c) Ketinggian
 diatas 50 m Rp../unit 1 0,65 x50% = 0,325 0,45 x50% = 0,225
 21 Tangki tanam bahan
-Rp../unit 1 0,65 x50% = 0,325 0,45 x50% = 0,225
-bakar
+bakar Rp../unit 1 0,65 x50% = 0,325 0,45 x50% = 0,225
 Pekerjaan drainase
 22
 1) Saluran
@@ -6184,18 +6195,15 @@ MAX RETRIBUSI
 Hunian Ganda/Campura Ganda/Camp Hunian
 Usaha
 <100 m² dan Fungsi Sosial n uran >100 m² dan
-luas lantai Usaha (UMKM- Keagamaan >2 lantai
-<2 lantai Khusus Budaya <500 m²dan <2 >500 madan >2
+luas lantai Usaha (UMKM- Keagamaan
+<2 lantai Khusus Budaya <500 m²dan <2 >500 madan >2 >2 lantai
 Prtotipe)
 lantai lantai
 0-100 900.000 600.000 450.000 1.450.000 450.000
-1.500.000 1.087.500 675.000
-100-200
+100-200 1.500.000 1.087.500 675.000
 200-300 2.100.000 1.550.000 1.000.000
-3.150.000 2.225.000 1.300.000
-300-400
-4.200.000 2.900.000 1.600.000
-400-500
+300-400 3.150.000 2.225.000 1.300.000
+400-500 4.200.000 2.900.000 1.600.000
 MAX
 KETIGGIAN LUAS VOLUME RETRIBUSI
 0-25 0-10 250 3.000.000 5
