@@ -6,17 +6,21 @@ bpk_url: https://peraturan.bpk.go.id/Download/226453/Peraturan-Daerah-Kota-Palem
 sha256: a2fd4c3f344380149942007487f5a2f5f0584888a52a7635a392464f393caa3a
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 15
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  head_cut: []
+  edge_rows: {}
 quality:
-  words: 4516
-  known: 0.703
-  low_pages: [3, 11, 12, 13, 14, 15]
+  words: 4549
+  known: 0.992
+  low_pages: []
   doubtful_pages: []
   blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: [70% of the words are known, 'page 3: under 70% of its words known', 'page 11: under 70% of
-    its words known', 'page 12: under 70% of its words known', 'page 13: under 70% of its words known',
-  'page 14: under 70% of its words known', 'page 15: under 70% of its words known']
+verdict: ok
+problems: []

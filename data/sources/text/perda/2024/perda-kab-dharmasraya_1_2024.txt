@@ -2988,8 +2988,7 @@ PAJAK DAERAH DAN RETRIBUSI DAERAH
 STRUKTUR DAN BESARAN TARIF RETRIBUSI JASA UMUM
 1. RETRIBUSI PELAYANAN KESEHATAN
 a. Pusat Kesehatan Masyarakat (Puskesmas)
-No. Rincian Pelayanan Tarif (Rp)
-Satuan
+No. Rincian Pelayanan Tarif (Rp) Satuan
 1) Pelayanan Medis
 a) Visite dan Pelayanan Konsultasi
 1. Kelas III
@@ -3039,15 +3038,16 @@ jahitan ditambah
 4
 
 - 58 -
-No. Rincian Pelayanan
-Tarif (Rp) Satuan
+No. Rincian Pelayanan Tarif (Rp) Satuan
 6. Tindakan Pasang Bidai/Spalak Dewasa 50.000
 7. Tindakan Pasang Bidai/Spalak Anak-
-anak 25.000
+25.000
+anak
 8. Perawatan Luka Bakar Ringan 30.000
 9. Extraksi Serumen 50.000
 10. Pemeriksaan Kehamilan dengan Fetal
-Dopller 25.000
+25.000
+Dopller
 11. Tindakan Pemberian ABU dan ATS 200.000
 12. Suntik 10.000
 13. Fisioterapy 25.000
@@ -3095,8 +3095,7 @@ d) Malaria 10.000
 e) Gula Darah 25.000
 
 - 59 -
-No. Rincian Pelayanan
-Tarif (Rp) Satuan
+No. Rincian Pelayanan Tarif (Rp) Satuan
 f HBA1C 180.000
 g) Hitung Lekosit 10.000
 h) Hitung Eritrosit 5.000
@@ -3153,8 +3152,7 @@ a) Pemeriksaan Radiologi Sedang 25.000
 b) Pemeriksaan Radiologi Besar 50.000
 
 - 60 -
-No. Rincian Pelayanan
-Tarif (Rp) Satuan
+No. Rincian Pelayanan Tarif (Rp) Satuan
 b) Pelayanan Gizi
 1. Konsultasi Gizi 5.000
 2. Konsultasi Kesling 5.000
@@ -3190,7 +3188,8 @@ Mulut:
 8. Pengobatan periodental 30.000
 9. Pembersihan karang gigi manual 100.000
 10. Pembersihan karang gigi dengan alat
-khusus 100.000
+100.000
+khusus
 11. Penambalan gigi tetap dengan
 50.000
 amalgam /silikat
@@ -3213,8 +3212,7 @@ c) Pelayanan suntikan KB 25.000
 14 
 
 - 61 -
-Rincian Pelayanan Tarif (Rp) Satuan
-No.
+No. Rincian Pelayanan Tarif (Rp) Satuan
 Pelayanan Penunjang (Lain-lain PAD yang
 4) Sah)
 Ekspertise Kesehatan:
@@ -3935,18 +3933,13 @@ Kontras
 57 MSCT Scan 3D Per-Organ Lainnya 1.850.000
 58 MSCT Scan AngiografiCerebral 3.200.000
 59 MSCT Scan AngiografiCardiac 3.900.000
-3.200.000
-25 MSCT Scan AngiografiExtremitas Atas
-3.200.000
-21 MSCT Scan AngiografiExtremitas Atas
-3.200.000
-23 MSCT Scan AngiografiExtremitas Bawah
-3.200.000
-53 MSCT Scan AngiografiExtremitas Bawah
+25 MSCT Scan AngiografiExtremitas Atas 3.200.000
+21 MSCT Scan AngiografiExtremitas Atas 3.200.000
+23 MSCT Scan AngiografiExtremitas Bawah 3.200.000
+53 MSCT Scan AngiografiExtremitas Bawah 3.200.000
 3.200.000
 54 MSCT Scan Angiografi Aorta Thoraco-
-3.200.000
-55 MSCT Scan Angiografi Aorta Abdomino-
+55 MSCT Scan Angiografi Aorta Abdomino- 3.200.000
 2 MSCT Scan Angiografi Aorta Thoraco- 4.300.000
 Femoral
 67 MSCT Scan CalciumScoring 1.250.000
@@ -4168,8 +4161,7 @@ t
 
 - 78 -
 No Rincian Pelayanan Tarif (Rp)
-Step Ladder 39.000
-186
+186 Step Ladder 39.000
 187 Step Ladder 36.500
 188 SWD 42.000
 189 Tapping Dan Strepping 76.600
@@ -4290,8 +4282,7 @@ a) Visite Asuhan Kefarmasian Rawat Inap Per Episode Perawatan
 No Rincian Pelayanan Tarif (Rp)
 1 Visite Asuhan Kefarmasian Rawat Inap
 2. PELAYANAN KEBERSIHAN
-Tarif (Rp) Satuan
-No Rincian Pelayanan
+No Rincian Pelayanan Tarif (Rp) Satuan
 A. Pelayanan Persampahan
 8.000 Per bulan per
 1 Pelayanan Persampahan Rumah Tangga rumah tangga
@@ -4307,8 +4298,8 @@ b. Type B rumah makan
 c. Type C rumah makan
 4 Pelayanan Persampahan Pasar 250.000 Per angkutan
 5 Pelayanan Persampahan Perkantoran 150.000 Per bulan
-250.000 Per angkutan
-6 Pelayanan Persampahan Hotel atau per bulan
+6 Pelayanan Persampahan Hotel 250.000 Per angkutan
+atau per bulan
 Pelayanan Persampahan yang 250.000 Per angkutan
 7
 Menggunakan Kontainer
@@ -4330,15 +4321,14 @@ Pendidikan :
 a. Sekolah 250.000 per bulan
 b. Pondok Pesantren 250.000 per bulan
 c. Perguruan Tinggi 500.000 per bulan
-Pelayanan Persampahan Fasilitas Pusat
-12 Perbelanjaan :
+12 Pelayanan Persampahan Fasilitas Pusat
+Perbelanjaan :
 a. Retail Modern, Swalayan, Mini Market 150.000 per bulan
 b. Mall 500.000 per bulan
 Pelayanan Persampahan Lembaga 250.000 per bulan
 13
 Permasyarakatan (Lapas)
-Pelayanan Persampahan Industri/Pabrik : per bulan
-14
+14 Pelayanan Persampahan Industri/Pabrik : per bulan
 a. Besar 500.000 per bulan
 b. Sedang 300.000 per bulan
 c. Kecil 200.000 | per bulan
@@ -4619,7 +4609,8 @@ No Rincian Pelayanan Tarif (Rp) Satuan
 b) Umur 6 - 8 Bulan 41.000 Benih/Bibit Unggul
 (Batang)
 44.000 Benih/Bibit Unggul
-c) Umur 9 – 18 Bulan (Batang)
+c) Umur 9 – 18 Bulan
+(Batang)
 d) Umur 19 – 24 Bulan 56.000 Benih/Bibit Unggul
 (Batang)
 3. Benih/Bibit Okulasi Mata Tidur 2.500 Benih/Bibit Unggul
@@ -4924,8 +4915,7 @@ tidak termasuk biaya operasional.
 - 92 -
 9. Sewa Peralatan Pengendalian Dampak Lingkungan - Pengujian Parameter
 Kualitas Lingkungan
-No Rincian Pelayanan Tarif (Rp)
-Satuan
+No Rincian Pelayanan Tarif (Rp) Satuan
 1 Sewa alat uji Udara Ambien
 a) MiniVol AIR Metrics 10.000 per jam
 b) Gas Detektor 10.000 per jam
@@ -4938,8 +4928,7 @@ b) Turbidity 5000 per jam
 c) Conduktivity Meter 5000 per jam
 d) Salinity Meter 5000 per jam
 e) Oven 2.500 per jam
-f Autoclave 2.500
-per jam
+f Autoclave 2.500 per jam
 g) Neraca Analitik 5000 per jam
 h) Inkubator 2.500 per jam
 i) Spektrometer 10.000 per jam
@@ -4948,8 +4937,7 @@ k) Pompa Vakum 10.000 per jam
 1) Penangas Air 2.500 per jam
 10. Pemakaian fasilitas videotron
 Frekuensi/
-No Rincian Pelayanan Tarif (Rp)
-tayang
+No Rincian Pelayanan Tarif (Rp) tayang
 slot/hari
 Durasi Video 5-30 detik
 1. Pemakaian Fasilitas videotron oleh
@@ -4982,14 +4970,14 @@ BUMN/Swasta Nasional, Frekuensi
 Tayang:
 - 1 (satu) Minggu 2.500.000
 - 1 (satu) bulan 7.000.000 60 slot
-- 3 (tiga) bulan 20.000.000 (6 spot/jam)
+20.000.000 (6 spot/jam)
+- 3 (tiga) bulan
 - 6 (enam) bulan 35.000.000
 - 1 (satu) Tahun 65.000.000
 
 - 93 -
 Frekuensi/
-No Rincian Pelayanan Tarif (Rp)
-tayang
+No Rincian Pelayanan Tarif (Rp) tayang
 slot/hari
 2. Pemakaian Fasilitas videotron oleh
 BUMD/Swasta Lokal/Perorangan
@@ -5010,9 +4998,11 @@ Tayang:
 11. Kontruksi Reklame Milik Pemerintah Daerah
 No Rincian Pelayanan Tarif (Rp) Satuan
 1. Pemakaian tiang reklame pusat
-Kabupaten 50.000 M2/bulan
+50.000 M2/bulan
+Kabupaten
 2. Pemakaian tiang reklame pusat
-Kecamatan 40.000 M2/bulan
+40.000 M2/bulan
+Kecamatan
 12. Tempat/Gedung/Ruangan Gedung Puskesmas
 No Rincian Pelayanan Tarif (Rp) Satuan
 1 Tempat Penitipan Anak
@@ -5042,25 +5032,17 @@ No Objek Retribusi Tarif (Rp) Keterangan
 5 Sewa Tanah NJOP 25.000 833 Per Meter Per bulan
 
 - 94 -
-No Objek Retribusi
-Tarif (Rp) Keterangan
-6 Sewa Tanah NJOP 30.000 999
-Per Meter Per bulan
-7 Sewa Tanah NJOP 35.000 1.166
-Per Meter Per bulan
-8 Sewa Tanah NJOP 40.000 1.332
-Per Meter Per bulan
-9 Sewa Tanah NJOP 45.000 1.499
-Per Meter Per bulan
-10 Sewa Tanah NJOP 50.000 1.665
-Per Meter Per bulan
+No Objek Retribusi Tarif (Rp) Keterangan
+6 Sewa Tanah NJOP 30.000 999 Per Meter Per bulan
+7 Sewa Tanah NJOP 35.000 1.166 Per Meter Per bulan
+8 Sewa Tanah NJOP 40.000 1.332 Per Meter Per bulan
+9 Sewa Tanah NJOP 45.000 1.499 Per Meter Per bulan
+10 Sewa Tanah NJOP 50.000 1.665 Per Meter Per bulan
 11 Sewa Tanah NJOP 55.000 1.832 Per Meter Per bulan
 12 Sewa Tanah NJOP 60.000 1.998 Per Meter Per bulan
-13 Sewa Tanah NJOP 65.000 2.165
-Per Meter Per bulan
+13 Sewa Tanah NJOP 65.000 2.165 Per Meter Per bulan
 14 Sewa Tanah NJOP 70.000 2.331 Per Meter Per bulan
-15 Sewa Tanah NJOP 75.000 2.498
-Per Meter Per bulan
+15 Sewa Tanah NJOP 75.000 2.498 Per Meter Per bulan
 16 Sewa Tanah NJOP 80.000 2.664 Per Meter Per bulan
 17 Sewa Tanah NJOP 85.000 2.831 Per Meter Per bulan
 18 Sewa Tanah NJOP 90.000 2.997 Per Meter Per bulan
@@ -5100,8 +5082,7 @@ Per Meter Per bulan
 52 Sewa Tanah NJOP 420.000 13.986 Per Meter Per bulan
 
 - 95 -
-No Objek Retribusi Tarif (Rp)
-Keterangan
+No Objek Retribusi Tarif (Rp) Keterangan
 53 Sewa Tanah NJOP 430.000 14.319 Per Meter Per bulan
 54 Sewa Tanah NJOP 440.000 14.652 Per Meter Per bulan
 55 Sewa Tanah NJOP 450.000 14.985 Per Meter Per bulan
@@ -5338,24 +5319,18 @@ Jika bangunan tersebut memiliki ketinggian atau bertingkat, maka nilai index
 parameter mengikuti tabel koefisien jumlah lantai, dan dihitung dengan
 rumus :
 Tabel 3 Tabel Koefisien Jumlah Lantai
-Jumlah Lantai Koefisien Jumlah 51
-1,828
+Jumlah Lantai Koefisien Jumlah 51 1,828
 Lantai
 Basemen 3 lapis + (n) 1,393 + 0,1 (n) 52 1,833
 Basemen 3 lapis 1,393 53 1,837
 Basemen 2 lapis 1,299 54 1,841
 Basemen 1 lapis 1,197 55 1,845
 1 1 56 1,849
-2 1,090 57
-1,853
-3 1,120 58
-1,856
-4 1,135 59
-1,859
-5 1,162 60
-1,862
-6 1,197 60 +(n)
-1,862+ 0,003 (n)
+2 1,090 57 1,853
+3 1,120 58 1,856
+4 1,135 59 1,859
+5 1,162 60 1,862
+6 1,197 60 +(n) 1,862+ 0,003 (n)
 7 1,236
 8 1,265
 9 1,299
@@ -5465,10 +5440,8 @@ Indeks Lokalitas : 0,5%.
 Indeks
 Fungsi bp x Ip Klasifikasi dan Parameter
 Fungsi
-Rumah 0,7 0,30 x 2,00 = 0,60 Kompleksitas
-Tidak sederhana
-Tinggal 0,20 x 2,00 = 0,40 Permanensi
-Permanen
+Rumah 0,7 0,30 x 2,00 = 0,60 Kompleksitas Tidak sederhana
+Tinggal 0,20 x 2,00 = 0,40 Permanensi Permanen
 0,50 x 1,12 = 0,56 Ketinggian 3 lantai
 2 (bp x Ip) Kepemilikan : Perorangan
 = 1,56
@@ -5494,62 +5467,51 @@ tabel berikut :
 - 103 -
 Tabel 5. Harga Satuan Retribusi Prasarana dan Indeks Prasarana Bangunan Gedung
 INDEKS PRASARANA BANGUNAN GEDUNG (I)
-NO JENIS PRASARANA BANGUNAN HARGA SATUAN RETRIBUSI RUSAK BERAT/PEKERJAAN RUSAK SEDANG/PEKERJAAN
-PRASARANA (HSPBG) PEMBANGUNAN BARU KONSTRUKSI SEBESAR 65% DARI
-KONSTRUKSI SEBESAR 45% DARI
+HARGA SATUAN RETRIBUSI RUSAK BERAT/PEKERJAAN RUSAK SEDANG/PEKERJAAN
+NO JENIS PRASARANA BANGUNAN PEMBANGUNAN BARU KONSTRUKSI SEBESAR 65% DARI KONSTRUKSI SEBESAR 45% DARI
+PRASARANA (HSPBG)
 BANGUNAN GEDUNG BANGUNAN GEDUNG
-2 3 4
-5 6
-1. Konstruksi Pagar Rp 5.000 /m
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-pembatas/penahan/
-Tanggul/ retaining wall Rp 10.000 /m
-pengaman 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-Turap batas kaveling/persil Rp 7.000 /m
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-2. Konstruksi penanda masuk lokasi Gapura Rp 25.000 /m 2
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-Gerbang Rp 25.000/m 2
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-3. Konstruksi perkerasan Jalan Rp 5.000 /m ²
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-Lapangan upacara Rp 5.000 /m 2
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-Lapangan olahraga terbuka Rp 5.000 /m ²
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-4. Konstruksi perkerasan aspal, beton Rp 8.000 /m 2
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-5. Konstruksi perkerasan Rp 5.000 /m ²
-grassblock/ paving block 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-6. Konstruksi penghubung Jembatan Rp 150.000 /m 2
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-Box culvert Rp 30.000 /m ²
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+2 3 4 5 6
+1. Konstruksi Pagar Rp 5.000 /m 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+pembatas/penahan/ Tanggul/ retaining wall Rp 10.000 /m 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+pengaman
+Turap batas kaveling/persil Rp 7.000 /m 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+2. Konstruksi penanda masuk lokasi Gapura Rp 25.000 /m 2 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+Gerbang Rp 25.000/m 2 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+3. Konstruksi perkerasan Jalan Rp 5.000 /m ² 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+Lapangan upacara Rp 5.000 /m 2 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+Lapangan olahraga terbuka Rp 5.000 /m ² 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+4. Konstruksi perkerasan aspal, beton Rp 8.000 /m 2 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+5. Konstruksi perkerasan Rp 5.000 /m ² 0,65 x50% = 0,325 0,45 x50% = 0,225
+1,00
+grassblock/ paving block
+6. Konstruksi penghubung Jembatan Rp 150.000 /m 2 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+Box culvert Rp 30.000 /m ² 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 7. Konstruksi penghubung Rp 20.000 /m 2
-(jembatan antar gedung) 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+(jembatan antar gedung)
 8. Konstruksi penghubung Rp 20.000 /m 2
-(jembatan penyebrangan 1,00
-0,65 x50% = 0,325 0,45 x50% = 0,225
+(jembatan penyebrangan 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 orang/barang)
 9. Konstruksi penghubung Rp 30.000 /m 2
-(jembatan bawah tanah/
-Underpass 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+(jembatan bawah tanah/ 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+Underpass
 10. Konstruksi kolam/ Kolam renang Rp 20.000 /m 2
-reservoir bawah tanah 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-Kolam pengolahan air reservoir di Rp 20.000 /m 2
-bawah tanah 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+reservoir bawah tanah
+Kolam pengolahan air reservoir di Rp 20.000 /m 2 0,65 x50% = 0,325 0,45 x50% = 0,225
+1,00
+bawah tanah
 11. Konstruksi septic tank, sumur Rp 5.000 /m 2
-resapan 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-12. Konstruksi menara Menara reservoir Rp 150.000 /5m2
 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-Cerobong Rp 150.000 /5m²
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+resapan
+12. Konstruksi menara Menara reservoir Rp 150.000 /5m2 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+Cerobong Rp 150.000 /5m² 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 13. Konstruksi menara air Rp 150.000 /5m²
 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 14. Konstruksi monumen Tugu Rp 1.000.000 /Unit
 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-Patung Rp 1.000.000 /Unit
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+Patung Rp 1.000.000 /Unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 Di dalam persil Rp 500.000 /Unit
 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 Di luar persil Rp 500.000 /Unit
@@ -5558,11 +5520,10 @@ Di luar persil Rp 500.000 /Unit
 - 104 -
 INDEKS PRASARANA BANGUNAN GEDUNG (I)
 HARGA SATUAN RETRIBUSI RUSAK BERAT/PEKERJAAN RUSAK SEDANG/PEKERJAAN
-NO JENIS PRASARANA BANGUNAN
-PRASARANA (HSPBG) PEMBANGUNAN BARU KONSTRUKSI SEBESAR 65% DARI KONSTRUKSI SEBESAR 45% DARI
+NO JENIS PRASARANA BANGUNAN PEMBANGUNAN BARU KONSTRUKSI SEBESAR 65% DARI KONSTRUKSI SEBESAR 45% DARI
+PRASARANA (HSPBG)
 BANGUNAN GEDUNG BANGUNAN GEDUNG
-1 2 3 4
-6
+1 2 3 4 6
 15. Konstruksi instalasi/gardu listrik Instalasi listrik Rp 1.000.000 /Unit
 (luas maksimum 10 m². apabila ada
 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
@@ -5582,8 +5543,7 @@ apabila ada
 penambahan luas unit,
 dikenakan biaya tambahan Rp
 50.000 /m2)
-16. Konstruksi reklame/papan nama Billboard papan iklan Rp 1.500.000 /Unit 1,00
-0,65 x50% = 0,325 0,45 x50% = 0,225
+16. Konstruksi reklame/papan nama Billboard papan iklan Rp 1.500.000 /Unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 Papan nama (berdiri sendiriatau Rp 300.000 /Unit
 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 berupa tembok pagar)
@@ -5594,66 +5554,49 @@ berupa tembok pagar)
 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 penambahan ketinggian, dihitung
 kelipatannya]
-19. Konstruksi antena radio
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+19. Konstruksi antena radio 0,45 x50% = 0,225
+1,00 0,65 x50% = 0,325
 1) Standing tower dengan
 konstruksi 3-4 kaki:
-Ketinggian 25-50 m Rp 3.000.000 /unit
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-Ketinggian 51-75 m Rp 4.000.000 /unit
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-Ketinggian 76-100 m Rp 7.500.000 /unit
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-Ketinggian 101-125 m Rp 10.000.000 /unit
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-Ketinggian 126-150 m Rp 15.000.000 /unit
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-Ketinggian diatas 150 m Rp 20.000.000 /unit
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+Ketinggian 25-50 m Rp 3.000.000 /unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+Ketinggian 51-75 m Rp 4.000.000 /unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+Ketinggian 76-100 m Rp 7.500.000 /unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+Ketinggian 101-125 m Rp 10.000.000 /unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+Ketinggian 126-150 m Rp 15.000.000 /unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+Ketinggian diatas 150 m Rp 20.000.000 /unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 2) Sistem guy wire/ bentang
 kawat:
-Ketinggian 0-50 m Rp 1.000.000 /unit
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-Ketinggian 51-75 m Rp 2.000.000 /unit
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-Ketinggian 76-100 m Rp 3.500.000 /unit
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-Ketinggian diatas 100 m Rp 5.000.000 /unit
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+Ketinggian 0-50 m Rp 1.000.000 /unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+Ketinggian 51-75 m Rp 2.000.000 /unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+Ketinggian 76-100 m Rp 3.500.000 /unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+Ketinggian diatas 100 m Rp 5.000.000 /unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 
 - 105 -
 INDEKS PRASARANA BANGUNAN GEDUNG (I)
-HARGA SATUAN RETRIBUSI RUSAK BERAT/PEKERJAAN RUSAK SEDANG/PEKERJAAN
-NO JENIS PRASARANA BANGUNAN
-PRASARANA (HSPBG) PEMBANGUNAN BARU KONSTRUKSI SEBESAR 65% DARI KONSTRUKSI SEBESAR 45% DARI
+RUSAK BERAT/PEKERJAAN RUSAK SEDANG/PEKERJAAN
+HARGA SATUAN RETRIBUSI
+NO JENIS PRASARANA BANGUNAN PEMBANGUNAN BARU KONSTRUKSI SEBESAR 65% DARI KONSTRUKSI SEBESAR 45% DARI
+PRASARANA (HSPBG)
 BANGUNAN GEDUNG BANGUNAN GEDUNG
-2 3 4 5
-6
+3 4 5 6
+2
 20. Konstruksi antena (tower
 telekomunikasi)
 Menara bersama
-a) Ketinggian kurang dari 25 m Rp 10.000.000 /unit
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-b) Ketinggian 25-50 m Rp 15.000.000 /unit
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-c) Ketinggian diatas 50 m Rp 20.000.000 /unit
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+a) Ketinggian kurang dari 25 m Rp 10.000.000 /unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+b) Ketinggian 25-50 m Rp 15.000.000 /unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+c) Ketinggian diatas 50 m Rp 20.000.000 /unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 Menara mandiri
-a) Ketinggian kurang dari 25 m Rp 15.000.000 /unit
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-b) Ketinggian 25-50 m Rp 20.000.000 /unit
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-c) Ketinggian diatas 50 m Rp 25.000.000 /unit
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-21. Tangki tanam bahan bakar Rp 5.000.000 /unit
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+a) Ketinggian kurang dari 25 m Rp 15.000.000 /unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+b) Ketinggian 25-50 m Rp 20.000.000 /unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+c) Ketinggian diatas 50 m Rp 25.000.000 /unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+21. Tangki tanam bahan bakar Rp 5.000.000 /unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 22. Pekerjaan drainase (dalam persil)
-1) Saluran Rp 7.000 /m
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-2) Kolam tampung Rp 20.000 /m²
-1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+1) Saluran Rp 7.000 /m 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+2) Kolam tampung Rp 20.000 /m² 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 23. Konstruksi penyimpanan/ Rp 10.000 /m3
-silo 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+silo
 
 - 106 -
 Contoh Perhitungan Retribusi PBG untuk Bangunan Gedung
