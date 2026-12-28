@@ -6,13 +6,20 @@ bpk_url: https://peraturan.bpk.go.id/Download/100408/Perda%20No.17%20Tahun%20201
 sha256: 5926178b1826915b19758f3b7aa0651c1f11d109a59ca937dc72ed2e235096ea
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 27
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27]
+  head_cut: []
+  edge_rows: {}
 quality:
-  words: 5288
+  words: 5277
   known: 0.923
   low_pages: [14, 15, 16]
-  doubtful_pages: []
+  doubtful_pages: [13, 14, 15, 16, 21]
   blank_pages: []
   maps: []
   languages: {}
