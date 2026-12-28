@@ -6,13 +6,19 @@ bpk_url: https://peraturan.bpk.go.id/Download/33929/PERDA-APBD-2014.pdf
 sha256: 48acafd6316368b112f2a1a928fce8157de01c8ffdfec261869cbe7eecf812fe
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
 quality:
-  words: 7
-  known: 1.0
+  words: 1809
+  known: 0.905
   low_pages: []
-  doubtful_pages: []
+  doubtful_pages: [5, 6, 7, 8]
   blank_pages: []
   maps: []
   languages: {}
