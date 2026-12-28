@@ -1035,17 +1035,12 @@ q. Goiongan Darah Rp 5.000,-
 Urine :
 a. Urine Rutin (Makros + 10 parameter) Rp 1 11.000,-
 b. Urine Lengkap (Rutin + Sedimen) Rp 21.000,-
-Rp 4.000,-
-c. Reduksi Urine
-Rp 12.000,-
-d. Protein Kuantitatif
+c. Reduksi Urine Rp 4.000,-
+d. Protein Kuantitatif Rp 12.000,-
 e. Protein Bence Jones Rp 12.000,-
-Rp 4.000,-
-f. Warna
-Rp 4.000,-
-g. Kejernihan
-Rp 4.000,-
-h. PH
+f. Warna Rp 4.000,-
+g. Kejernihan Rp 4.000,-
+h. PH Rp 4.000,-
 ! Berat Jenis Rp 4.000,-
 Sedimen Rp 4.000,-
 k. Bilirubin Rp 4.000,-
@@ -1054,18 +1049,12 @@ m. Darah Rp 4000,-
 n. Keton Rp 4.000,-
 0. Nitrit Rp 4.000,-
 Faeces:
-Rp 9.000,-
-a. Faeces Rutin (Makros + Mikros)
-Rp 12.000,-
-b. Faeces Lengkap (Rutin + pH + Reduksi)
-Rp 12.000,-
-c. Darah Samar
-Rp 4.000,-
-d. Warna
-Rp 4.000,-
-e. Konsistensi
-Rp 4.000,-
-f. Darah
+a. Faeces Rutin (Makros + Mikros) Rp 9.000,-
+b. Faeces Lengkap (Rutin + pH + Reduksi) Rp 12.000,-
+c. Darah Samar Rp 12.000,-
+d. Warna Rp 4.000,-
+e. Konsistensi Rp 4.000,-
+f. Darah Rp 4.000,-
 39
 
 g. Lendir Rp. 4.000,-
@@ -1078,10 +1067,8 @@ m. Jamur Rp 4.000,-
 Kelompok 2
 Pemeriksaan Jamur (KOH) Rp 3.000,-
 Kelompok 3 (Kimia Darah - Gula Darah)
-Rp 9.000,-
-Gula Darah Puasa
-Rp 9.000,-
-Gula Darah 2 jam PP
+Gula Darah Puasa Rp 9.000,-
+Gula Darah 2 jam PP Rp 9.000,-
 Guia Darah sewaktu Rp 9.000,-
 Kelompok 4
 Pemeriksaan test kehamilan Rp 10.000,-
@@ -1096,14 +1083,10 @@ SGOT Rp 20.000,-
 Alkali Fosfatase Rp 20.000,-
 Gamma GT Rp 20.000,-
 Kolesterol Tiotal Rp 20.000,-
-Rp 20.000,-
-Trigliserida
-Rp 20.000,-
-HDLL DL
-Rp - 20.000,-
-Ureum
-Rp 20.000,-
-Cretinin
+Trigliserida Rp 20.000,-
+HDLL DL Rp 20.000,-
+Ureum Rp - 20.000,-
+Cretinin Rp 20.000,-
 Asam Urat Rp 20.000,-
 40
 
@@ -1139,8 +1122,7 @@ Columna Vertebralis Rp 36.000,-
 Abdomen Satu Posisi Rp 36.000,-.
 41
 
-Pelvis Satu Posisi
-Rp 36.000,-
+Pelvis Satu Posisi Rp 36.000,-
 Jaringan Lunak Rp 36.000,-
 Panoramic Rp 36.000,-
 Gigi Biasa Rp 36.000,-
@@ -1240,8 +1222,8 @@ Struktur dan besarnya tarif retribusi pelayanan kesehatan di Rumah Sakit
 Umum Daerah adalah sebagai berikut:
 a. tarif pelayanan klinik rawat jalan
 No Jenis pelayanan Jasa Jasa
-Tarif
-Saranan Pelayanan
+Saranan Tarif
+Pelayanan
 1 Umum 5.000 5.000 10.000
 2 Spesialis (spes gimul & gzi) 5.000 15.000 20.000
 3 Gizi & mulut non spesialis 5.000 5.000 10.000
@@ -1378,77 +1360,56 @@ C Operatif Narkosis
 
 6. kebidanan dan kandungan kelas Ill
 Jasa Pelayanan
-Tanf
-Jasa Sarana Jasa
-No Kelas Jasa Operator
+Jasa Sarana Jasa Tanf
+No Kelas
+Jasa Operator
 Anaesthesí
 A Perneriksaan
-75.000 100.000
-25.000
-1 Khusus
+1 Khusus 25.000 75.000 100.000
 B Operatif Non Narkosis
-8.000 17.000 25.000
-1 Kecil
-20.000 25.000 45.000
-2 Sedang 70.000
-25.000 45.000
+1 Kecil 8.000 17.000 25.000
+2 Sedang 20.000 25.000 45.000
+25.000 45.000 70.000
 3 Khusus
-C Operatif Narkosis 85.000 410.000
-75.000 250.000
-1 Sedang 350.000 110.000 550.000
-100.000
-2 Sedang khusus 150.000 750.000
-150.000 I 450.000
-3 Besar 225.000 1.100.000
-200.000 675.000
+C Operatif Narkosis
+75.000 250.000 85.000 410.000
+1 Sedang
+100.000 350.000 110.000 550.000
+2 Sedang khusus
+150.000 450.000 150.000 750.000
+3 Besar I
+200.000 675.000 225.000 1.100.000
 4 Besar khusus
-D Persalinan Normal 160.000
-60.000 100.000
-1 Bidang
-60.000 140.000 200.000
-2 Dokter umum
-60.000 210.000 270.000
-3 Dokter spesialis
+D Persalinan Normal
+1 Bidang 60.000 100.000 160.000
+2 Dokter umum 60.000 140.000 200.000
+3 Dokter spesialis 60.000 210.000 270.000
 E Persalinan Patoiugis
-60.000 275 000 335.000
-1 Vacum/ Forcep/ Ir.duksi
-60.000 75.000 135.000
-2 Manual Piacenta
+1 Vacum/ Forcep/ Ir.duksi 60.000 275 000 335.000
+2 Manual Piacenta 60.000 75.000 135.000
 c.2. Kebidanan dən Kandungan Kelas II
 Jasa Pelayanan
-Jasa Tarif
-No Kelas Jəsa Sarana
-Jasa Operator Anaesthesi
+No Kelas Jəsa Sarana Jasa Tarif
+Jasa Operator
+Anaesthesi
 A Pemeriksaan
-25.000 95.000 120.000
-1 Khusus
+1 Khusus 25.000 95.000 120.000
 B Operatif Non Narkosis
-8.000 22.000 30.000
-1 Kecil
-20.000 32.000 52.000
-2 Sedang
-30.000 50.000 80.000
-3 Khusus
+1 Kecil 8.000 22.000 30.000
+2 Sedang 20.000 32.000 52.000
+3 Khusus 30.000 50.000 80.000
 Operatif Narkosis
-150.000 340.000 120.000 610.000
-1 Sedang
-200.000 470.000 135.000 835.000
-2 Sedang khusus
-Besar 250.000 625.000 220.000 1.095.000
-3
-Besar khusus 375.000 950.000 330.000 1.655.000
-4
+1 Sedang 150.000 340.000 120.000 610.000
+2 Sedang khusus 200.000 470.000 135.000 835.000
+3 Besar 250.000 625.000 220.000 1.095.000
+4 Besar khusus 375.000 950.000 330.000 1.655.000
 D Persalinan Normal
-60.000 125.000 185.000
-1 Bidang
-60.000 175.000 235.000
-2 Dokter umum
-60.000 260.000  320.000
-3 Dokter spesialis
+1 Bidang 60.000 125.000 185.000
+2 Dokter umum 60.000 175.000 235.000
+3 Dokter spesialis 60.000 260.000  320.000
 3
 E Persalinar, Patologis
-60.000 345.000 405.000
-1 Vacum/ Forcepl Induksi
+1 Vacum/ Forcepl Induksi 60.000 345.000 405.000
 2 Manual Placenta 60.000 95.000 155.000
 49
 
@@ -1758,24 +1719,27 @@ A Medik Non Operatif
 56
 
 k.1. Jantung dan Pembuluh Darah Kelas IIi
-No Jasa
-Kelas Jasa Sarana Tarif
+Jasa
+No Kelas Jasa Sarana Tarif
 Pelayanan
 EKG 10.000 15.000 25.000
 2 EKG Monitor 20.000 20.000 40.000
 3 Echocardiography
 8. Biasa 50.000 110.000 160.000
 b. Warna 60.000 150.000 210.000
-4 Treadmill test 40.000 90.000 130.000
-5 Punksi Pericard 50.000 110.000 160.000
-6 Pemasangan CVP 26.000 70.000 96.000
-7 Echo Stress Test 80.000 176.000 256.000
+40.000 90.000 130.000
+4 Treadmill test
+Punksi Pericard 50.000 110.000 160.000
+5
+26.000 70.000 96.000
+6 Pemasangan CVP
+Echo Stress Test 80.000 176.000 256.000
+7
 k.2. Jantung dan Pembuluh Darah Kelas ll
-No Jasa
-Kelas Jasa Sarana Tarif
+Jasa
+No Kelas Jasa Sarana Tarif
 Pelayanan
-1 EKG 10.000
-20.000 30.000
+1 EKG 10.000 20.000 30.000
 2 EKG Monitor 20.000 25.000 45.000
 3 Echocardiography
 a. Biasa 60.000 175.000 235.000
@@ -1785,115 +1749,73 @@ b. Warna 80.000 230.000 310.000
 6 Penasangan CVP 30.000 115.000 145.000
 7 Echo Stress Test 100.000 220.000 320.000
 k.3. Jantung dan Pembuluh Darah Kelas I
-No. Kelas Jasa
-Jasa Sarana Tarif
+Jasa
+No. Kelas Jasa Sarana Tarif
 Pelayanan
-1 EKG
-15,000 25.000 40.000
-2 EKG Monitor 25.000 35.000
-60.000
+1 EKG 15,000 25.000 40.000
+2 EKG Monitor 25.000 35.000 60.000
 3 Echocar diography
 a. Biasa 75.000 220.000 350.000
 b. Warna 100.000 290.000 465.000
-4 Treadmill test 65.000 175.000
-285.000
-5 Punksi Pericard 75.000 220.000
-350.000
-6 Pemasangan CVP 40.000
-145.000 220.000
-7 Echo Stress Test
-125.000 345.000 480.000
+4 Treadmill test 65.000 175.000 285.000
+5 Punksi Pericard 75.000 220.000 350.000
+6 Pemasangan CVP 40.000 145.000 220.000
+7 Echo Stress Test 125.000 345.000 480.000
 57
 
 1.1. Tarif Tindakan Non Spesialis
-Jasa Tarif
-No Kelas Jasa Sarana
+No Kelas Jasa
+Jasa Sarana Tarif
 Pelayanan
-10.000 20.000 30.000
-1 Insisi abses
-25.000 45.000 70.000
-2 Skaling tiap rahang
-7.000 18.000 25.000
-3 Tambalan sementara
-15.000 25.000 40.000
-4 Tambalan amaigram | 
-20.000 40.000 60.000
-Tarobalan amalgram il
-20.000 25.000 45.000
-5 Tambalan light curing 1/ GIC
-25.000 50.000 75.000
-Tambalan light curing II 35.000
-10.000 25.000
-6 Ekstraksi gigi tetap 50 000
-22.000 40.000
-Ekstraksi gigi tetap komplikasi 20.000
-6.000 14.000
-7 Ekstraksi gigi susu tanpa
-injeksi 30.000
-10.000 20.000
-8 Ekstraksi gigi susu injeksi
-9 Perawa an endodontik 30.000
-10.000 20.000
-a. Akar tunggal 45.000
-15.000 30.000
-b.Akar ganda
-10 Pengisian saluran akar 40.000
-10.000 30.000
-a. Akar tunggal 35.000 50.000
-15.000
-b. Akar ganda
+1 Insisi abses 10.000 20.000 30.000
+2 Skaling tiap rahang 25.000 45.000 70.000
+3 Tambalan sementara 7.000 18.000 25.000
+4 Tambalan amaigram |  15.000 25.000
+40.000
+Tarobalan amalgram il 20.000 40.000 60.000
+5 Tambalan light curing 1/ GIC 20.000 25.000 45.000
+Tambalan light curing II 25.000 50.000 75.000
+6 Ekstraksi gigi tetap 10.000 25.000 35.000
+Ekstraksi gigi tetap komplikasi 22.000 40.000 50 000
+7 Ekstraksi gigi susu tanpa 6.000 14.000 20.000
+injeksi
+8 Ekstraksi gigi susu injeksi 10.000 20.000 30.000
+9 Perawa an endodontik
+a. Akar tunggal 10.000 20.000 30.000
+b.Akar ganda 15.000 30.000 45.000
+10 Pengisian saluran akar
+a. Akar tunggal 10.000 30.000 40.000
+b. Akar ganda 15.000 35.000 50.000
 1.2. Tarif Gigi Tiruan/ Orthodonty
-Jasa Tarif
-Kelas Jasa Sarana Pelayanan
-No
-10.000 30.000 40.000
-1. a. Gigi tiruan lepas + 1 gigi 15.000
-5.000 10.000
-b. Gigi berikutnya
-2 GT logarn (frame) 75.000
-35.000 40.000
-a. Frame rahang 35.000
-10.000 25.000
-b. Satu gigi 125.000
-50.000 75.000
-3 a. GT cekat akriiik 135.000
-60.000 75.000
-b. GT pakai Backing 160.000
-60.000 100.000
-c. GT cekat porselen
-15.000 20.000 35.000
-4 a. PIN
-15.000 20.000 35.000
-b. Crown akrilik
-15.000 25.000 40.000
-c. Crown porselen
+Jasa
+No Kelas Jasa Sarana Tarif
+Pelayanan
+1. a. Gigi tiruan lepas + 1 gigi 10.000 30.000 40.000
+b. Gigi berikutnya 5.000 10.000 15.000
+2 GT logarn (frame)
+a. Frame rahang 35.000 40.000 75.000
+b. Satu gigi 10.000 25.000 35.000
+3 a. GT cekat akriiik 50.000 75.000 125.000
+b. GT pakai Backing 60.000 75.000 135.000
+c. GT cekat porselen 60.000 100.000 160.000
+4 a. PIN 15.000 20.000 35.000
+b. Crown akrilik 15.000 20.000 35.000
+c. Crown porselen 15.000 25.000 40.000
 5 Gigi tiruan penuh
-150.000 400.000 550.000
-a. 2rahang 300.000
-75.000 225.000
-b. trahang 75.000 90.000
-15.000
-6 a. Mahkola penuh akrilik 115.000
-15.000 100.000
-b. Mahkota penuh porselen 90.000
-15.000 75.000
-CMalikata penuh metal 90.000
-15.000 75.000
-7 Onlay intay
-8 Reparasi 50.000 60.000
-10.000
-a. Rebasing 60.000
-10.000 50.000
-b. Relining 45.000
-10.000 35.000
-c. Relak/ patah
-125.000 275.000 400.000
-9 a. Orthodonty lepasan/ 1.250.000 2.000.000
-7.50.000
-rahang
-b. Orthodonty cekat/ rahang 85.000
-20.000 65.000
-10 Metal crown
+a. 2rahang 150.000 400.000 550.000
+b. trahang 75.000 225.000 300.000
+6 a. Mahkola penuh akrilik 15.000 75.000 90.000
+b. Mahkota penuh porselen 15.000 100.000 115.000
+CMalikata penuh metal 15.000 75.000 90.000
+7 Onlay intay 15.000 75.000 90.000
+8 Reparasi
+a. Rebasing 10.000 50.000 60.000
+b. Relining 10.000 50.000 60.000
+c. Relak/ patah 10.000 35.000 45.000
+9 a. Orthodonty lepasan/ 125.000 275.000 400.000
+rahang 7.50.000 1.250.000 2.000.000
+b. Orthodonty cekat/ rahang
+10 Metal crown 20.000 65.000 85.000
 58
 
 1.3. Tarif Tindakan Spesialis Gigi & Mulut Kelas II
@@ -1977,425 +1899,260 @@ c. Retak/ patah 100.000
 f. Tarif Pemeriksaan Penunjang Diagnos th
 1. Radiologi Kelas III
 Jasa Tarif
-Jasa Sarana
-No Kelas Pelayanan
+No Kelas Jasa Sarana
+Pelayanan
 A KONVENSIONAL
-23.400 12.600 36.000
-1 Thorax AP/PAJlat
-29.600 16.400 46.000
-2 Thorax AP/PA + lateral
-23 400 12.600 36.000
-3 Abdomen 66.000
-42.600 23.400
-4 Abdomen 3 posisi 12.600 36.000
-23.400
-| Pelvis 15.400 44.000
-28.600
-6 Manus/ telapak tangan AP/ lateral 44.000
-28.600 15.400
-7 Pedis/ telapak kaki Ap/ lateral 16.400 47.000
-30.600
-8 Enu ApHlateraltskyline 15.400 44.000
-28.600
-9 Genu Ap+ateral 15.400 44.000
-28.600
-10 Femur 15.400 44.000
-28.600
-11 Cluris 15.400 44.000
-28 600
-12 Ankle
-28.600 15.400 44.000
-13 Cubiti
-28.600 15.400 44.000
-14 Anlebrachi
-28.600 15.400 40.000
-15 Schedel
-30.600 16.400 47.000
-16 Schedel+basis
-30.600 16.400 47.000
-17 Sinus para nasal
-28.600 15.400 44.000
-18 Sinus adenoid
-28.600 15.100 44.000
-19 Mastoid
-28.600 15.400 44.000
-20 Cervical Aptiateral
-28.600 21.000 60.000
-21 Cervical Aptlateraltoblinque Ka-Ki
-30.600 16.409 47.000
-22 TMJ
-28.600 15.400 60.000
-23 Orbita
-28.600 15.400 44.000
-24 Ralnang
-31.200 16.800 48.000
-25 V. Thoracal
-31.200 16.800 48.000
-26 V. Lumbosacial AP/Lal
-31.200 16.800 48.000
-27 Os. Coccygeus
-31.200 16.800 48.000
-28 Os. Sacrum
-29 Clavicula 23.400 12.600 36.000
-28.600 15.400 44:000
-30 Scapula
-28.600 15.400 44.000
-31 Humerus
-28.600 15.400 44.000
-32 Pergelangan tangan/ Wirst joint
-28.600 15.400 44.000
-33 Soft tissue leher
-28.600 15.400 44.000
-34 Colli leher
-28.600 19.600 45.000
-35  Pelvimetri
-36.400 15.400 44.000
-36 Os. Nasal
+1 Thorax AP/PAJlat 23.400 12.600 36.000
+2 Thorax AP/PA + lateral 29.600 16.400 46.000
+3 Abdomen 23 400 12.600 36.000
 42.600 23.400 66.000
-37 Vertebrae 4 posisi
-Bone Survei 117.000 63.000 180.000
-38
-32.800 17.200 50.000
-39 Bone Age
-14.400 7.600 22.000
-40 Gigi
+4 Abdomen 3 posisi
+23.400 12.600 36.000
+| Pelvis
+28.600 15.400 44.000
+6 Manus/ telapak tangan AP/ lateral
+28.600 15.400 44.000
+7 Pedis/ telapak kaki Ap/ lateral
+30.600 16.400 47.000
+8 Enu ApHlateraltskyline
+28.600 15.400 44.000
+9 Genu Ap+ateral
+28.600 15.400 44.000
+10 Femur
+28.600 15.400 44.000
+11 Cluris
+28 600 15.400 44.000
+12 Ankle
+13 Cubiti 28.600 15.400 44.000
+14 Anlebrachi 28.600 15.400 44.000
+15 Schedel 28.600 15.400 40.000
+16 Schedel+basis 30.600 16.400 47.000
+17 Sinus para nasal 30.600 16.400 47.000
+18 Sinus adenoid 28.600 15.400 44.000
+19 Mastoid 28.600 15.100 44.000
+20 Cervical Aptiateral 28.600 15.400 44.000
+21 Cervical Aptlateraltoblinque Ka-Ki 28.600 21.000 60.000
+22 TMJ 30.600 16.409 47.000
+23 Orbita 28.600 15.400 60.000
+24 Ralnang 28.600 15.400 44.000
+25 V. Thoracal 31.200 16.800 48.000
+26 V. Lumbosacial AP/Lal 31.200 16.800 48.000
+27 Os. Coccygeus 31.200 16.800 48.000
+28 Os. Sacrum 31.200 16.800 48.000
+29 Clavicula 23.400 12.600 36.000
+30 Scapula 28.600 15.400 44:000
+31 Humerus 28.600 15.400 44.000
+32 Pergelangan tangan/ Wirst joint 28.600 15.400 44.000
+33 Soft tissue leher 28.600 15.400 44.000
+34 Colli leher 28.600 15.400 44.000
+35  Pelvimetri 28.600 19.600 45.000
+36 Os. Nasal 36.400 15.400 44.000
+37 Vertebrae 4 posisi 42.600 23.400 66.000
+38 Bone Survei 117.000 63.000 180.000
+39 Bone Age 32.800 17.200 50.000
+40 Gigi 14.400 7.600 22.000
 61
 
 B |KHUSUS
-41 Apendicogram 51.200 33.800 85.000
-42.200 27.800 70.000
-42 Cor analisa
-84.000 56.000 140.000
-43 BNOVIP
-120.000 80.000 200.000
-44 HSG
-Cystogram 89.800 60.200 150.000
-45
+41 Apendicogram 51.200 33.800
+85.000
+42 Cor analisa 42.200 27.800 70.000
+43 BNOVIP 84.000 56.000 140.000
+44 HSG 120.000 80.000 200.000
+45 Cystogram 89.800 60.200 150.000
 C USG
-60.000 40.000 100.000
-46 USG mammae
-60.000 40.000 100.000
-47 USG thyrcid 100.000
-60.000 40.000
-48 USG parotis 60.000
-36.000 24.000
-49 | USG abdomen bawah
-43.200 28.000 72.000
-50 USG abdomen atas
-72.000 48.000 120.000
-51 USG whole abdomen
-60.000 40.000 100.000
-52 USG testis
-60.000 40.000 100.000
-53 USG lengan 100.000
-60.000 40.000
-54 USG bahu
-30.000 40.000 100.000
-55 USG soft tissue
-60.000 40.000 100.000
-56 USG ginjal 100.000
-60.000 40.000
-57 USG guide/ operasi 100.000
-60.000 40.000
-58 USG bayi 40.000 100.000
-60.000
-59 USG dopler 40.000 100.000
-60.000
-60 USG kebidanan 100.000
-60.000 40.000
-51 USG ginekologi
+46 USG mammae 60.000 40.000 100.000
+47 USG thyrcid 60.000 40.000 100.000
+48 USG parotis 60.000 40.000 100.000
+49 | USG abdomen bawah 36.000 24.000 60.000
+50 USG abdomen atas 43.200 28.000 72.000
+51 USG whole abdomen 72.000 48.000 120.000
+52 USG testis 60.000 40.000 100.000
+53 USG lengan 60.000 40.000 100.000
+54 USG bahu 60.000 40.000 100.000
+55 USG soft tissue 30.000 40.000 100.000
+56 USG ginjal 60.000 40.000 100.000
+57 USG guide/ operasi 60.000 40.000 100.000
+58 USG bayi 60.000 40.000 100.000
+59 USG dopler 60.000 40.000 100.000
+60 USG kebidanan 60.000 40.000 100.000
+51 USG ginekologi 60.000 40.000 100.000
 2. Radiologi Kelas II
-Jasa Tarif
-Kelas Jasa Sarana
-No Pelayanan
+Jasa
+No Kelas Jasa Sarana Tarif
+Pelayanan
 A KONVENSIONAL
-36.400 19.600 56.000
-1 Thorax AP/PAlat
-46.200 24.800 71.000
-2 Thorax AP/PA + lateral
-36.400 19.600 56.000
-3 Abdomen
-66.300 35.700 102.00
-4 Abdomen 3 posisi
-36.400 19.600 56.000
-5 Pelvis
-44.850 24.150 69.300
-6 Manus/ telapak tangan AP/ laterai
-44.850 24.150 69.000
-7 Pedis/ telapak kaki Ap/ latera!
-44.100 25.900 74.000
-8 Enu ApHateraltskyline
-44.850 24.150 69.000
-9 Genu Apriaierai
-44.850 24.150 69.000
-10 Fe mur
-44.850 24.150 69.000
-11 Cluris
-44.850 24.150 69 000
-12 Ankle
-44.850 24.150 69.000
-13 Cubiti
-44.850 24.150 69.000
-14 Antebrachi 69.000
-44.850 24.150
-15 Schedel 74.000
-48.100 25.900
-16 Schedel+basis 74.000
-48.100 25.900
-17 | Sinus para nasal
+1 Thorax AP/PAlat 36.400 19.600 56.000
+2 Thorax AP/PA + lateral 46.200 24.800 71.000
+3 Abdomen 36.400 19.600 56.000
+4 Abdomen 3 posisi 66.300 35.700 102.00
+5 Pelvis 36.400 19.600 56.000
+6 Manus/ telapak tangan AP/ laterai 44.850 24.150 69.300
+7 Pedis/ telapak kaki Ap/ latera! 44.850 24.150 69.000
+8 Enu ApHateraltskyline 44.100 25.900 74.000
+9 Genu Apriaierai 44.850 24.150 69.000
+10 Fe mur 44.850 24.150 69.000
+11 Cluris 44.850 24.150 69.000
+12 Ankle 44.850 24.150 69 000
+13 Cubiti 44.850 24.150 69.000
+14 Antebrachi 44.850 24.150 69.000
+15 Schedel 44.850 24.150 69.000
+16 Schedel+basis 48.100 25.900 74.000
+17 | Sinus para nasal 48.100 25.900 74.000
 1) 2
 
-| Sinus adenoid 44.850 24.150 69.000
-18
+18 | Sinus adenoid 44.850 24.150 69.000
+19 Mastoid 44.850 24.150 69.000
+20 Cervical Ap+lateral 44.850 24.150 69.000
+21 Cavic al Ap+ateraltoblinque Ka-Ki 61.600 32.900 94.000
+22 TMJ 48.100 25.900 74.000
+23 Orbita 44.850 24.150 69.000
+24 Rahang 14.850 24.150 69.000
+25 V. Thoracal 48.750 26.250 75.000
+26 V. Lumbosacral AP/Lat 48.750 26.250 75.000
+27 Os. Coccygeus 48.750 26.250 75.000
+Os. Sacrum 48.750 26.250 75.000
+28
+36.400 19.600 56000
+29 Clavicula
 44.850 24.150 69.000
-19 Mastoid
+30 Scapula
 44.850 24.150 69.000
-20 Cervical Ap+lateral
-61.600 32.900 94.000
-21 Cavic al Ap+ateraltoblinque Ka-Ki
-48.100 25.900 74.000
-22 TMJ
+31 Humerus
+32 Pergelangan tangan/ Wirst joint 44.850 24.150 69.000
+Soft tissuc leher 44.850 24.150 69.000
+33
 44.850 24.150 69.000
-23 Orbita
-14.850 24.150 69.000
-24 Rahang
-48.750 26.250 75.000
-25 V. Thoracal
-48.750 26.250 75.000
-26 V. Lumbosacral AP/Lat
-48.750 26.250 75.000
-27 Os. Coccygeus
-26.250 75.000
-Os. Sacrum 48.750
-28 56000
-36.400 19.600
-29 Clavicula 69.000
-44.850 24.150
-30 Scapula 69.000
-44.850 24.150
-31 Humerus 69.000
-44.850 24.150
-32 Pergelangan tangan/ Wirst joint
+34 Coli leher
+45.500 24.150 70.000
+35 Pelvimetri
 44.850 24.150 69.000
-33 Soft tissuc leher
-44.850 24.150 69.000
-34 Coli leher 70.000
-45.500 24.150
-35 Pelvimetri 69.000
-44.850 24.150
-36 Os. Nasal 102.000
-66.300 35.700
+36 Os. Nasal
+66.300 35.700 102.000
 37 Vertebrae 4 posisi
-182.650 98.350 281.000
-38 Bone Survei
-50.700 27.300 78.000
-39 Bone Age
-22.000 12.000 34.000
-40 Gigi
+38 Bone Survei 182.650 98.350 281.000
+39 Bone Age 50.700 27.300 78.000
+40 Gigi 22.000 12.000 34.000
 B KHUSUS
-79.200 52.800 132.000
-41 Apendicogram
-54800 43.200 108.000
-42 Cor analisa
-130.800 87.200 218.000
-43 BNOVIP
-187.200 124.800 312.000
-44 HSG
-45 139.800 93.200 233.000
-Cystogram
+41 Apendicogram 79.200 52.800 132.000
+42 Cor analisa 54800 43.200 108.000
+43 BNOVIP 130.800 87.200 218.000
+44 HSG 187.200 124.800 312.000
+45 Cystogram 139.800 93.200 233.000
 C USG
-USG mammae 93.000 62.400 156.000
-46
-93.000 62.400 156.000
-47 USG thyroid
-93.000 62.400 156.000
-48 USG parotis
-55.800 37.200 93.000
-49 USG abdomen bawah
-t 44.800 112.000
-50 USG abdomen atas 67.200
-USG whole abdomen 112.200 74.800 187.000
-51
-USG testis 93.000 62.400 156.000
-52
-93.000 62.400 156.000
-53 USG lengan
-USGbahu 93.000 62.400 156.000
-54
-USG soft tissue 93.000 62.400 156.000
-55
-93.000 62.400 156.000
-56 USG ginjal
-USG guide/ operasi 93.000 62.400 156.000
-57
-USG bayi 93.000 62.400 156.000
-58
-USG dopler 93.000 62.400 156.000
-59
+46 USG mammae 93.000 62.400 156.000
+47 USG thyroid 93.000 62.400 156.000
+48 USG parotis 93.000 62.400 156.000
+49 USG abdomen bawah 55.800 37.200 93.000
+50 USG abdomen atas 67.200 t 44.800 112.000
+51 USG whole abdomen 112.200 74.800 187.000
+52 USG testis 93.000 62.400 156.000
+53 USG lengan 93.000 62.400 156.000
+54 USGbahu 93.000 62.400 156.000
+55 USG soft tissue 93.000 62.400 156.000
+56 USG ginjal 93.000 62.400 156.000
+57 USG guide/ operasi 93.000 62.400 156.000
+58 USG bayi 93.000 62.400 156.000
+59 USG dopler 93.000 62.400 156.000
 60 USG kebidanan 93.000 62.400 155.000
 61 USG ginekologi 93.000 62.400 156.000
 63
 
 3. Radiologi Kelas |
-Jasa Tarif
-Jenis Pelayanan Jəsa Sarana
-No Pelayanan
+No Jasa
+Jenis Pelayanan Jəsa Sarana Tarif
+Pelayanan
 A KONVENSIONAL
-1 Thorax AP/PA/lat 45.000 24.500 70.000
-Thorax AP/PAHateral 57.200 30.800 88.000
-2
-45.000 24.500 70.000
-3 Abdomen
-82.500 44.500 127.000
-4 Abdomen 3 posisi 70.000
-45.000 24.500
-5 Pelvis 86.000
-56.000 30.000
-6 Manus/telapak tangan Ap/lateral 86.000
-56.000 30.000
-7 Fedis/telapak tangan Ap/iateral
-59.800 32.200 92.000
-8 Gebu Ap+l.ateral+Skyline
-56.000 30.000 86.000
-9 Gebu Ap+Lateral 86.000
-56.000 30.000
-10 Femur 86.000
-56.000 30.000
-11 Cluris 86.000
-56.000 30.000
-12 Ankle 30.000 86.000
-56.000
-13 Cubiti 30.000 86.000
-56.000
-14 Antebrachi 66.000
-56.000 30.000
-15 Schedel 92.000
-59.800 32.200
-16 Schedel + basis 92.000
-59.800 32.200
-17 Sinus para nasal 86.000
-56.000 30.000
-18 Sinus adehoid 86.000
-56.000 30.000
-19 Mastoid
-56.000 30.000 86.000
-20 Cenvical AP + latera!
-76.000 41.000 117.000
-21 Cervical AP + laterai + Oblique Ka Ki
-59.800 32.200 92.000
-22 TMJ
-56.000 30.000 86.000
-23 Orbita
-56.000 30.000 86.000
-24 Rahang
-61.000 33.000 94.000
-25 V. Thoracal
-V. lumbosacral AP/lat 61.000 33.000 94.000
-26
-61.000 33.000 94.000
-27 Os. Coccygeus
-61.000 33.000 94.000
-28 Os. Sacrum
-56.000 30.000 86.000
-29 Clavivula
-56.000 30.000 86.000
-30 Scapula 30.000 86.000
-56.000
-31 Humerus 86.000
-56.000 30.000
-32 Pergelangan langan/wirst joint 88.000
-56.000 30.000
-33 Soft tissue laher 86.000
-56.000 30.000
-34 Coll leher 4)
-56.500 30.500 87.000
-35 Pelvimetri 1.
-56.000 30.000 85.000
-36 Os. Nasal 127.000
-82.500 44.500
-37 Verterae 4 posisi 351.000
-228.000 123.000
-38 Bone Survel 97.000
-63,000 34.000
-39 Bone Age 43.000
-28.000 15.000
-40 Gigi
+1 Thorax AP/PA/lat 45.000 24.500
+70.000
+2 Thorax AP/PAHateral 57.200 30.800
+88.000
+3 Abdomen 45.000 24.500 70.000
+4 Abdomen 3 posisi 82.500 44.500 127.000
+5 Pelvis 45.000 24.500 70.000
+6 Manus/telapak tangan Ap/lateral 56.000 30.000 86.000
+7 Fedis/telapak tangan Ap/iateral 56.000 30.000 86.000
+8 Gebu Ap+l.ateral+Skyline 59.800 32.200 92.000
+9 Gebu Ap+Lateral 56.000 30.000 86.000
+10 Femur 56.000 30.000 86.000
+11 Cluris 56.000 30.000 86.000
+12 Ankle 56.000 30.000 86.000
+13 Cubiti 56.000 30.000 86.000
+14 Antebrachi 56.000 30.000 86.000
+15 Schedel 56.000 30.000 66.000
+16 Schedel + basis 59.800 32.200 92.000
+17 Sinus para nasal 59.800 32.200 92.000
+18 Sinus adehoid 56.000 30.000 86.000
+19 Mastoid 56.000 30.000 86.000
+20 Cenvical AP + latera! 56.000 30.000 86.000
+21 Cervical AP + laterai + Oblique Ka Ki 76.000 41.000 117.000
+22 TMJ 59.800 32.200 92.000
+23 Orbita 56.000 30.000 86.000
+24 Rahang 56.000 30.000 86.000
+25 V. Thoracal 61.000 33.000 94.000
+26 V. lumbosacral AP/lat 61.000 33.000 94.000
+27 Os. Coccygeus 61.000 33.000 94.000
+28 Os. Sacrum 61.000 33.000
+94.000
+29 Clavivula 56.000 30.000 86.000
+30 Scapula 56.000 30.000 86.000
+31 Humerus 56.000 30.000 86.000
+32 Pergelangan langan/wirst joint 56.000 30.000 86.000
+33 Soft tissue laher 56.000 30.000 88.000
+34 Coll leher 56.000 30.000 86.000
+35 Pelvimetri 56.500 30.500 87.000 4)
+36 56.000 1.
+Os. Nasal 30.000 85.000
+37 Verterae 4 posisi 82.500 44.500 127.000
+38 Bone Survel 228.000 123.000 351.000
+39 Bone Age 63,000 34.000 97.000
+40 Gigi 28.000 15.000 43.000
 
 B KHUSUS
-$9.000 66.000 165.000
-41 Apendicogram
-81.000 54.000 135.000
-42 Cor Analisa 272.000
-163.200 108.800
-43 BNOIVP
-234000 156.000 330.000
-44 HSG
-174.500 116.400 291.000
-45 Cystogram
+41 Apendicogram $9.000 66.000 165.000
+42 Cor Analisa 81.000 54.000 135.000
+43 BNOIVP 163.200 108.800 272.000
+44 HSG 234000 156.000 330.000
+45 Cystogram 174.500 116.400 291.000
 C USG
-117.003 78.000 195.000
-46 USG mammae 195.000
-117.000 78.000
-47 USG Thyroid 78.000 195.000
-117.000
-48 USG Parotis 116.000
-69,600 46.400
-49 USG Abdomen Bawah 140.000
-84.000 56.000
-50 USG Abdomen Atas
-140.400 93.600 234.000
-51 USG Whole Abdomen 195.000
-117.000 78.000
-52 USG Tesiis 195.000
-117.000 78.000
-53 USG Lengan 195.000
-117.000 78.000
-54 USG Bahu
-117.600 78.000 105 000
-55 USG Sot Tissue
+46 USG mammae 117.003 78.000 195.000
 117.000 78.000 195.000
-56 USG Ginjal
+47 USG Thyroid
 117.000 78.000 195.000
-57 USG Gui de/Operasi
+48 USG Parotis
+49 USG Abdomen Bawah 69,600 46.400 116.000
+50 USG Abdomen Atas 84.000 56.000 140.000
+51 USG Whole Abdomen 140.400 93.600 234.000
+52 USG Tesiis 117.000 78.000 195.000
 117.000 78.000 195.000
-58 USGBayi
-117.000 78.000 195.000
-59 USG Dopler
-117.000 78.000 195.000
-60 USG Kebidanan
-117.000 78.000 195.000
-61 | USG Ginekologi
+53 USG Lengan
+USG Bahu 117.000 78.000 195.000
+54
+55 USG Sot Tissue 117.600 78.000 105 000
+56 USG Ginjal 117.000 78.000 195.000
+57 USG Gui de/Operasi 117.000 78.000 195.000
+58 USGBayi 117.000 78.000 195.000
+59 USG Dopler 117.000 78.000 195.000
+60 USG Kebidanan 117.000 78.000 195.000
+61 | USG Ginekologi 117.000 78.000 195.000
 1 Laboratorium Klinik Kelas IlI
 Jasa
-Jasa Sarana Tarif
-No Jenis Pelayanan Pelayanan
+No Jenis Pelayanan Jasa Sarana Tarif
+Pelayanan
 A HEMATOLOGI
-12.000 4.000 16.000
-1 |Darah Rutin (Hb, L, Hit, Tr, E)
-14.500 5.000 19.500
-2 Darah Lengkep (Rutin + Diff + LED)
-10.000 3.000 13.000
-3 Seri DHF (Hb, Ht, L, Tr)
-4.000 1.500 5.500
-4 Hitung Jenis Lekosit
-2.250 750 3.000
-5 LED
-9.000 3.000 12.000
-6 NER (MCH, MCHC, MCV)
-4850 1.650 6.500
-7 Golongan Darah
-Retikulosit 4.850 1.650 6.500
-8
-4.850 1.650 6.500
-9 Hitung Eosinofi;
-19.500 6.500 26.000
-10 Gamb. Darah Tepi
-7.500 2.500 10.000
-11 Malaria
-7.500 2.500 10.00
-12 Mikrofilaria
-4.850 1.600 6.500
-Hemoglobin
+1 |Darah Rutin (Hb, L, Hit, Tr, E) 12.000 4.000 16.000
+2 Darah Lengkep (Rutin + Diff + LED) 14.500 5.000 19.500
+3 Seri DHF (Hb, Ht, L, Tr) 10.000 3.000 13.000
+4 Hitung Jenis Lekosit 4.000 1.500 5.500
+5 LED 2.250 750 3.000
+6 NER (MCH, MCHC, MCV) 9.000 3.000 12.000
+7 Golongan Darah 4850 1.650 6.500
+8 Retikulosit 4.850 1.650 6.500
+9 Hitung Eosinofi; 4.850 1.650 6.500
+10 Gamb. Darah Tepi 19.500 6.500 26.000
+11 Malaria 7.500 2.500 10.000
+12 Mikrofilaria 7.500 2.500 10.00
+Hemoglobin 4.850 1.600 6.500
 SetLE 7.500 2.500 10.000 
 65
 
@@ -2404,468 +2161,289 @@ Urine Rutin ( Makros + 10 pmtr) 6.750 2.250 9.000
 Urine Lengkep (rutin + sedimen) 12.500 4.000 16.500
 Reduksi urine 2.250 750 3.000
 Protein Kuantitatif 7.500 2.500 10.000
-7.500 2.500 10.000
-Protein Bence jones
-7.500 2.500 10.000
-Tes kehamilan
+Protein Bence jones 7.500 2.500 10.000
+Tes kehamilan 7.500 2.500 10.000
 C HEMOSTASIS
-3.750 1.250 5.000
-Masa Perdarahan
-3.750 1220 5.000
-Masa Pembekuan
-17.000 6.000 23.000
-| Masa Pprolombin (PT)
-17.000 6.000 23.000
-INR
-17.000 6.000 23.000
-APTT
-17.000 6.000 23.000
-Fibrinogen
-160.000 5.000 165.000
-D-dimer
+Masa Perdarahan 3.750 1.250 5.000
+Masa Pembekuan 3.750 1220 5.000
+| Masa Pprolombin (PT) 17.000 6.000 23.000
+INR 17.000 6.000 23.000
+APTT 17.000 6.000 23.000
+Fibrinogen 17.000 6.000 23.000
+D-dimer 160.000 5.000 165.000
 D TINJA
-5.250 1.750 7.000
-Rutin (Makro +mikros)
-7.500 2.500 10.000
-Lengkap (rutin + pH + reduksi)
-7.500 2.500 10.000
-Darah Samar
+Rutin (Makro +mikros) 5.250 1.750 7.000
+Lengkap (rutin + pH + reduksi) 7.500 2.500 10.000
+Darah Samar 7.500 2.500 10.000
 E KIMIA
-7.500 2.500 10.000
-1 SGOT
-7.500 2.500 10.000
-2 SGPT
-3 Bilirubin Total 5.250 1.750 7.000
-4 Bili rubin Direct 5250 1.750 7.000
-Bilirubin Indirecı 5.250 1.750 7.000
-5
-11.250 3.750 15.000
-6 Gamma G
-7.500 2.500 10.000
-7 ALP
-5.250 1.750 27.000
-8 Prolein Total
-5.250 1.750 7.000
-9 Albumin
-5.250 1.750 7.000
-10 Globulin
-6.750 2.250 9.000
-11 Ureum
-6.750 2.250 9.000
-12 Creatinin
-15.000 5.000 20.000
-13 Creatinin clearence
-15.000 5.000 20.000
-14 Ureum clearance
-7.500 2.500 10.000
-15 Asam Urat
-9.000 3.000 12.000
-16 Choleslerol Total
-9.750 3.250 13.000
-17 Trigliserid
+1 SGOT 7.500 2.500 10.000
+2 SGPT 7.500 2.500 10.000
+3 Bilirubin Total 5.250 1.750
+7.000
+4 Bili rubin Direct 5250 1.750
+7.000
+5 Bilirubin Indirecı 5.250 1.750 7.000
+6 Gamma G 11.250 3.750 15.000
+7 ALP 7.500 2.500 10.000
+8 Prolein Total 5.250 1.750 27.000
+9 Albumin 5.250 1.750 7.000
+10 Globulin 5.250 1.750 7.000
+11 Ureum 6.750 2.250 9.000
+12 Creatinin 6.750 2.250 9.000
+13 Creatinin clearence 15.000 5.000 20.000
+14 Ureum clearance 15.000 5.000 20.000
+15 Asam Urat 7.500 2.500 10.000
+16 Choleslerol Total 9.000 3.000 12.000
+17 Trigliserid 9.750 3.250 13.000
 3
 66
 
-18 HDL 9.000 3.000 12000
+18 HDL
 9.000 3.000 12000
-19 LDL
-9.750 3.250 13.000
-20 Glukosa Sewaktu
-9.750 3.250 13.003
-21 Glukosa puasa
-9.750 3.250 13.000
-22 Glukosa 2 jam PP
-Kurva harian (3 x GDS) 29.250 9.750 39.000
-23
-24 TIGO (5 x glukosa) 45.750 15.250 61.000
-25 CK-lotal 24.000 8.000 32.000
-24.000 8.000 32.000
-26 CK-MB
-30.000 10.000 40.000
-27 Na, K, CI
-12.000 4.000 16.000
-28 Kalsium (Ca)
-12.000 4.000 16.0 00
-29 Fosfor (P)
-12.000 4.000 16.000
-30 Magnesium
-52.000 15.000 67.000
-31 Analisa Gas Darah
+19 LDL 9.000
+3.000 12000
+20 Glukosa Sewaktu 9.750 3.250 13.000
+21 Glukosa puasa 9.750 3.250 13.003
+22 Glukosa 2 jam PP 9.750 3.250 13.000
+23 Kurva harian (3 x GDS) 29.250 9.750 39.000
+24 TIGO (5 x glukosa) 45.750
+15.250 61.000
+25 CK-lotal 24.000
+8.000 32.000
+26 CK-MB 24.000 8.000 32.000
+27 Na, K, CI 30.000 10.000 40.000
+28 Kalsium (Ca) 12.000 4.000 16.000
+29 Fosfor (P) 12.000 4.000 16.0 00
+30 Magnesium 12.000 4.000 16.000
+31 Analisa Gas Darah 52.000 15.000 67.000
 F !MUNO SEROLOGI
-18.000 6.000 24.000
-1 HbsAg
-18.000 6.000 24.000
-2 Anti BHs
-24.000 8.000 32.000
-3 Anti HCV
-13.000 4.500 17.500
-4 Widal
-29.250 9.750 3.9000
-5 PAP TB
-7.500 2.500 10.000
-6 VDRL
-12.000 4.000 16.000
-7 RF (Rheumatoid Factor)
-12.000 4.000 16.000
-CRP Kualitatif
-53.250 17.750 71.000
-Anti Dengue IgM, IgG
-30,000 10.000 40.000
-TPHA
-45.000 15.000 60.000
-Anti HIV
-14.000 4.000 18.000
-ASTO
-17.000 5.000 22.000
-CRP Kualitatif
+1 HbsAg 18.000 6.000 24.000
+2 Anti BHs 18.000 6.000 24.000
+3 Anti HCV 24.000 8.000 32.000
+4 Widal 13.000 4.500 17.500
+5 PAP TB 29.250 9.750 3.9000
+6 VDRL 7.500 2.500 10.000
+7 RF (Rheumatoid Factor) 12.000 4.000 16.000
+CRP Kualitatif 12.000 4.000 16.000
+Anti Dengue IgM, IgG 53.250 17.750 71.000
+TPHA 30,000 10.000 40.000
+Anti HIV 45.000 15.000 60.000
+ASTO 14.000 4.000 18.000
+CRP Kualitatif 17.000 5.000 22.000
 G MIKROBIOLOGI
-4.850 1.650 6.500
-Pewamaan gram
+Pewamaan gram 4.850 1.650 6.500
 Pewamaan BTA 4.850 1.650 6.500
 H CARAN TUBUH
-51.000 17.000 68.000
-Analisa cairan otak
-19.000 6.000 25.000
-Analisa sperma
-41.000 14.000 55.000
-Analise ceiran sendi
-51.000 17.000 68.000
-Analisa cairan tubuh lain (pleura dll)
+Analisa cairan otak 51.000 17.000 68.000
+Analisa sperma 19.000 6.000 25.000
+Analise ceiran sendi 41.000 14.000 55.000
+Analisa cairan tubuh lain (pleura dll) 51.000 17.000 68.000
 NARKOBA
-15.000 5.000 20.000
-Marihuana
-15.000 5.000 20.000
-MoRphine
-15.000 5.000 20.000
-Amphetamin
-5.000 20.000
-Coccain 15.000
-15.000 5.000 20.000
-Melamphetamin
-15.000 5.000 20.000
-Benzodiazepin
+Marihuana 15.000 5.000 20.000
+MoRphine 15.000 5.000 20.000
+Amphetamin 15.000 5.000 20.000
+Coccain 15.000 5.000 20.000
+Melamphetamin 15.000 5.000 20.000
+Benzodiazepin 15.000 5.000 20.000
 67
 
 b.2 Laboratorium Kinik Kelas II
 Jasa
-Jasa Sarana Tarif
-No Jenis Pelayanan Pelayanan’
+No Jenis Pelayanan Jasa Sarana Tarif
+Pelayanan’
 A HEMA TOLOGI
-15.000 5.000 20.000
-1 Darah Rutin (Hb, 1., Hit, Tr, E)
+1 Darah Rutin (Hb, 1., Hit, Tr, E) 15.000 5.000 20.000
 2 Darah Lengkap (Rutin + Di LED) 18.000 6.000 24.000
 3 Seri DHF (Hb, Ht, L, Tr) 12.000 4.000 16.000
-5.000 2.000 7.000
-4 Hitung Jenis Lekosit
-2000 1.000 4.000
-5 LED
-11.000 4.000 15.000 4
-6 NER (MCH, MCHC, MCV)
-6.000 2.000 8.000
-7 Goiongan Darah
-6.000 2.000 8.000
-8 Retikulosit
-6.000 2.000 8.000
-9 Hitung Eosinofit
-24.000 8:000 32.000
-10 Gamb. Darah Tepi
-9.000 3.000 12.000
-11 Məlaria
-9.000 3.000 12.000
-12 Mikrofilaria
-6.000 2.000 8.000
-13 Memoglobin
-10.000 3.000 13.000
-14 SelLE
+4 Hitung Jenis Lekosit 5.000 2.000 7.000
+5 LED 2000 1.000 4.000
+6 NER (MCH, MCHC, MCV) 11.000 4.000 15.000 4
+7 Goiongan Darah 6.000 2.000 8.000
+8 Retikulosit 6.000 2.000 8.000
+9 Hitung Eosinofit 6.000 2.000 8.000
+10 Gamb. Darah Tepi 24.000 8:000 32.000
+11 Məlaria 9.000 3.000 12.000
+12 Mikrofilaria 9.000 3.000 12.000
+13 Memoglobin 6.000 2.000 8.000
+14 SelLE 10.000 3.000 13.000
 B URINALISA
-8.500 2.500 11.000
-Vrine Rutin ( Makros + 10 pmtr)
-1 000 5.000 21.000
-U'rine Lengkap (rutin + sedimen)
-3.000 1.000 4.000
-Reduksi urine
-9.000 3.000 12.000
-Frolein Kuantitatif
-9.000 3.000 12.000
-Protein Bence jones
-9.000 3.000 12.000
-Tes kehamilan
+Vrine Rutin ( Makros + 10 pmtr) 8.500 2.500 11.000
+U'rine Lengkap (rutin + sedimen) 1 000 5.000 21.000
+Reduksi urine 3.000 1.000 4.000
+Frolein Kuantitatif 9.000 3.000 12.000
+Protein Bence jones 9.000 3.000 12.000
+Tes kehamilan 9.000 3.000 12.000
 C HEMOSTASIS
-1 Masa Ferdarahan 4.500 1.500 6.000
-4.500 1.500 6.000
-2 Masa Pembekuan
-21.000 7.000 28.000
-3 Masa prolombin (PT)
-21.000 7.000 28.000
-4 INR
-21.000 7.000 28.000
-5 APTT
-21.000 7.000 28.000
-6 Fibrinogen
-175.000 10.000 185,.000
-7 D-dimer
+1 Masa Ferdarahan 4.500
+1.500 6.000
+2 Masa Pembekuan 4.500 1.500 6.000
+3 Masa prolombin (PT) 21.000 7.000 28.000
+4 INR 21.000 7.000 28.000
+5 APTT 21.000 7.000 28.000
+6 Fibrinogen 21.000 7.000 28.000
+7 D-dimer 175.000 10.000 185,.000
 D TINJA
-6.500 2.500 9.000
-1 Rutin (Makro +mikros)
-9.000 3.000 12.000
-2 Lengkap (rutin + pH + reduksi)
-9.000 3.000 12.000
-3 Dara'n Samar
+1 Rutin (Makro +mikros) 6.500 2.500 9.000
+2 Lengkap (rutin + pH + reduksi) 9.000 3.000 12.000
+3 Dara'n Samar 9.000 3.000 12.000
 
 E KIMIA
-3.000 12.000
-SGOT 9.000
-1
-3.000 3.000 12.000
+1 SGOT 9.000 3.000 12.000
 2 SGPT
-6.500 2.500 9.000
+3.000 3.000 12.000
 3 Bilirubin Total
-*6.500 2.500 9.000
-4 Bilirubin Direct
 6.500 2.500 9.000
-5 Bilirubin Indirect
-5.000 19.000
-14.000
-6 Gamma GT
-3.000 12.000
-9.000
-7 ALP
+4 Bilirubin Direct *6.500
 2.500 9.000
-6.500
-8 Protein Total
-6.500 2.500 9.000
-9 Albumin
-6.500 2.500 9.000
-• 10 Globulin
-8.500 2.500 11.000
-11 Ureum
-2.500 11.000
-8.500
-12 Creatinin 25.000
-19.000 6.000
-13 Creatinin clearence 25.000
-19.000 600 00
-14 Ureum clearance
-9.000 3.000 12.000
-15 Asam Urat 15.000
-11.000 4.000
-16 Cholesterol Total
-12.000 4.000 16.000
-17 Trigliserid 15.000
-11.000 4.000
-18 HDL
-11.000 4.000 15.000
-19 LDL
-12.000 4.000 16.000
-20 Glukosa Sewaktu
-12.000 4.000 16.000
-21 Glukosa puasa
-12.000 4.000 16.000
-22 Glukosa 2 jam PP
-37.000 12.000 43.000
-23 Kurva harian (3 x GDS)
-57.000 19.000 76.000
-24 TTGO (5x glukosa)
-30 000 10.000 40.000
-25 CK-total
-30.000 10.000 40.000
-26 CK-MB
-38.000 12.000 50.000
-27 Na, K,CI
-15.000 5.000 20.000
-28 Kalsium (Ca)
-15.000 5.001 20.000
-29 Fosfor (P) 20.000
-15.000 5.000
-30 Magnesium 84.000
-63.000 21.000
-31 Analisa Gas Darah
+5 Bilirubin Indirect 6.500 2.500 9.000
+6 Gamma GT 14.000 5.000 19.000
+7 ALP 9.000 3.000 12.000
+8 Protein Total 6.500 2.500 9.000
+9 Albumin 6.500 2.500 9.000
+• 10 Globulin 6.500 2.500 9.000
+11 Ureum 8.500 2.500 11.000
+12 Creatinin 8.500 2.500 11.000
+13 Creatinin clearence 19.000 6.000 25.000
+14 Ureum clearance 19.000 600 00 25.000
+15 Asam Urat 9.000 3.000 12.000
+16 Cholesterol Total 11.000 4.000 15.000
+17 Trigliserid 12.000 4.000 16.000
+18 HDL 11.000 4.000 15.000
+19 LDL 11.000 4.000 15.000
+20 Glukosa Sewaktu 12.000 4.000 16.000
+21 Glukosa puasa 12.000 4.000 16.000
+22 Glukosa 2 jam PP 12.000 4.000 16.000
+23 Kurva harian (3 x GDS) 37.000 12.000 43.000
+24 TTGO (5x glukosa) 57.000 19.000 76.000
+25 CK-total 30 000 10.000 40.000
+26 CK-MB 30.000 10.000 40.000
+27 Na, K,CI 38.000 12.000 50.000
+28 Kalsium (Ca) 15.000 5.000 20.000
+29 Fosfor (P) 15.000 5.001 20.000
+30 Magnesium 15.000 5.000 20.000
+31 Analisa Gas Darah 63.000 21.000 84.000
 F IMUNO SEROLOGI
-7.500 30.000
-22.500
-1 HbsAg 30.000
-22.500 7.500
-2 Anti BHs 40.000
-30.000 10.000
-3 Anti HCV 22.000
-16.500 5.500
-4 Widal 49.000
-37.000 12.00)
-5 PAP TB 12.000
-9.000 3.000
-6 VDRL
+1 HbsAg 22.500 7.500 30.000
+2 Anti BHs 22.500 7.500 30.000
+3 Anti HCV 30.000 10.000 40.000
+4 Widal 16.500 5.500 22.000
+5 PAP TB 37.000 12.00) 49.000
+6 VDRL 9.000 3.000 12.000
 69
 
-15.000 5.000 20.000
-R Firmammatioid Factor)
-15.000 5.000 20.000
-• CRP Pensinad
-67.000 22.000 89.000
-9 Anti Dengue IgM, IgG
-38.000 12.000 50.000
-10 TPHA
-57.000 18.000 75.000
-11 Anti HV
-17.000 6.000 23.000
-12 ASTO
-13 CRP Kualilatif/ kuantitatif 21.000 7.000 28.000
+R Firmammatioid Factor) 15.000 5.000 20.000
+• CRP Pensinad 15.000 5.000
+20.000
+9 Anti Dengue IgM, IgG 67.000 22.000 89.000
+10 TPHA 38.000 12.000 50.000
+11 Anti HV 57.000 18.000 75.000
+12 ASTO 17.000 6.000 23.000
+13 CRP Kualilatif/ kuantitatif 21.000
+7.000 28.000
 G MIKROBIOL.OGI
-6.000 2.000 I 8.000
-1 Pewarnaan gram
-6.000 2.000 8.000
-2 Pewarnaan BTA
+1 Pewarnaan gram 6.000 2.000 I 8.000
+2 Pewarnaan BTA 6.000 2.000 8.000
 H CAIRAN TUBUH
-65.000 20.000 85.000
-1 Analisa cairan otak
-24.000 8.000 32.000
-2 Analisa sperma
-51.000 17.000 68.000
-3 Analisa cairan sendi
-65.000 20.000 85.000
-4 Analisa cairan tubuh lain (pleura d!f)
+1 Analisa cairan otak 65.000 20.000 85.000
+2 Analisa sperma 24.000 8.000 32.000
+3 Analisa cairan sendi 51.000 17.000 68.000
+4 Analisa cairan tubuh lain (pleura d!f) 65.000 20.000 85.000
 I NARKCBA
-19.000 6.000 25.000
-Marihuana
-19.000 6.000 25.000
-MoRphine 25.000
-19.000 6.000
-Amphetamin
-19.000 6.000 25.000
-Coon an
-19.000 6.000 25.000
-Metamphetamin
-19.000 6.000 25.000
-Benzodiazepin
+Marihuana 19.000 6.000 25.000
+MoRphine 19.000 6.000 25.000
+Amphetamin 19.000 6.000 25.000
+Coon an 19.000 6.000 25.000
+Metamphetamin 19.000 6.000 25.000
+Benzodiazepin 19.000 6.000 25.000
 b.3Laboratorium Klinik Kelas |
-Jasa
-Asa Sarana Tarif
-No Jenís Pelayanan Pelayanan
+No Jasa
+Jenís Pelayanan Asa Sarana Tarif
+Pelayanan
 A HEMATOLOGI
-Darah Rutin (Hb, L, Ht, Te, E) 21.000 4.000 25.000
-1
-26.000 4.000 30.000
-2 Darah Lengkap (Rutin + Diff + LED)
-17.000 3.000 20.000
-3 Seri DHF (Hb, Ht, L, Tr)
-6.000 2.000 8.000
-4 Hitung Jenis Lekosit
-3.000 1.000 4.000
-5 LED
-14 000 5 000 19.000
-6 NER (MCH, MCHC, MCV)
-8.000 2.000 10.000
-7 Goiongan Darah •
-8.000 2.000 10.000
-8 Retikulosit 45
-8.000 2.000 10.000
-9 Hitung Eosinofii
-25.000 15.000 40.000
-10 Gamb. Darah Tepi
-13.000 2.000 15.000 •
-11 Malaria
-13.000 2.000 15.000
-12 Mikrofilaria
-8.500 1.500 10.000
-13 Hemoglobin
-12.000 4.000. 16.000
-14 Sel LE
+1 Darah Rutin (Hb, L, Ht, Te, E) 21.000 4.000
+25.000
+2 Darah Lengkap (Rutin + Diff + LED) 26.000 4.000 30.000
+3 Seri DHF (Hb, Ht, L, Tr) 17.000 3.000 20.000
+4 Hitung Jenis Lekosit 6.000 2.000 8.000
+5 LED 3.000 1.000 4.000
+6 NER (MCH, MCHC, MCV) 14 000 5 000 19.000
+7 Goiongan Darah 8.000 2.000 10.000
+•
+8 Retikulosit 8.000 2.000 10.000
+45
+9 Hitung Eosinofii 8.000 2.000 10.000
+10 Gamb. Darah Tepi 25.000 15.000 40.000
+11 Malaria 13.000 2.000 15.000 •
+12 Mikrofilaria 13.000 2.000 15.000
+13 Hemoglobin 8.500 1.500 10.000
+14 Sel LE 12.000 4.000. 16.000
 70
 
 B URINALISA
-11.000 24.000 14.000
-1 Urine Rutin ( Makros + 10 pmtr)
+1 Urine Rutin ( Makros + 10 pmtr) 11.000 24.000 14.000
 2 Urine Lengkap (rutin + sedimen) 12.500 3.500 16.000
-Reduksi urine 5.000 1.000 6.000
-3
-12.000 3.000 15.000
-4 Protein Kuantitatif
+3 Reduksi urine 5.000 1.000 6.000
+4 Protein Kuantitatif 12.000 3.000 15.000
 12.000 3.000 15.000
 5 Protein Bence jones
 13.000 3.000 16.000
 6 Tes kehamilan
 C HEMOS TASIS
-5.000 2.000 7.000
-1 Masa Perdarahan
-5.000 2.000 7.000
-2 Masa Pembekuan
+Masa Perdarahan 5.000 2.000 7.000
+1
+2 Masa Pembekuan 5.000 2.000 7.000
 26.250 8.750 35.000
 3 Masa Pprotombin (PT)
 26.250 8.750 35.000
 4 INR
-26.250 8.7.0 36,000
-5 APTT
-26.250 8.750 35.000
-6 Fibrinogen
-D-dimer 190.000 15.000 205.000
-7
+5 APTT 26.250 8.7.0 36,000
+6 Fibrinogen 26.250 8.750 35.000
+7 D-dimer 190.000 15.000 205.000
 D TINJA
-9.000 2.000 11.000
-1 Rutin (Makro +mikros)
-12.500 2.500 15.000
-2 Lengkap (rutin + pH + reduksi)
-13.000 2.000 15.000
-3 Darah Samar
+1 Rutin (Makro +mikros) 9.000 2.000 11.000
+2 Lengkap (rutin + pH + reduksi) 12.500 2.500 15.000
+3 Darah Samar 13.000 2.000 15.000
 E KIMIA
-SGOT 12.000 4.000 13.000
-1
-SGPT 12.000 4.000 16.000
-2
-Bitirubin Total 8.250 2.750 11.000
-3
-Bilirubin Direct 8.250 2.750 11.000
-4
-Bilirubin Indirect 8.250 2.750 11.000
-5
-Gamma GT 20.000 3.000 23.000
-6
-11.250 3.750 15.000
-7 ALB
-Protein Total 8.250 2.750 11.000
-8
-Albumin 8.250 2.750 11.000
-9
-Giobuiin 6.250 2.750 11.000
-10
-Ureum 10.500 3.500 14.000
-11
-Creatinin 10.500 3.500 14.000
-12
-Creatinin clearence 24.000 8.000 32.000
-13
+1 SGOT 12.000 4.000 13.000
+2 SGPT 12.000 4.000 16.000
+3 Bitirubin Total 8.250 2.750 11.000
+4 Bilirubin Direct 8.250 2.750 11.000
+5 Bilirubin Indirect 8.250 2.750 11.000
+6 Gamma GT 20.000 3.000 23.000
+7 ALB 11.250 3.750 15.000
+8 Protein Total 8.250 2.750 11.000
+9 Albumin 8.250 2.750 11.000
+10 Giobuiin 6.250 2.750 11.000
+11 Ureum 10.500 3.500 14.000
+12 Creatinin 10.500 3.500 14.000
+13 Creatinin clearence 24.000 8.000 32.000
 14 Ureum clearance 24.000 8.000 32.000
 15 Asam Urat 11.500 3.500 15.000
-13.000 4.500 18.000
-16 Cholesterol Total
+16 Cholesterol Total 13.000 4.500 18.000
 17 Trigfserid 15.500 4.500 20.000
 18 HDL 13.500 4.500 18.000
 71
 
-13.500 4.500 18.000
-19. LDL
-16.000 4.000 20.000
-20 Glukosa Sewaktu
-15.000 5.000 20.000
-21 Glukosa puasa
-15.000 5.000 20.000
-22 Glukosa 2 jam PP
+19. LDL 13.500 4.500 18.000
+20 Glukosa Sewaktu 16.000 4.000 20.000
+21 Glukosa puasa 15.000 5.000 20.000
+22 Glukosa 2 jam PP 15.000 5.000 20.000
 23 Kurva harian (3 x GDS) 48.000 12.000 60.000
 24 TTGO (5 x glukosa) 80.000- 15.000 9 5000
 25 CK-total 38.000 12.000 50.000
-38.000 12.000 50.000
-26 1 CK-MB
+26 1 CK-MB 38.000 12.000 50.000
 47.000 15.000 62.000
 27 Na. K. Cl
 19.000 6.000 25.000
 28 Kalsium (Ca)
-19.000 6.000 25.000
-29 Fosfor (P)
+29 19.000 6.000 25.000
+Fosfor (P)
 19.000 6.000 25.000
 30 Magnesium
-79.000 26.000 105.000
-31 Analisa Gas Darah
+Analisa Gas Darah 79.000 26.000 105.000
+31
 F IMUNO SEROLOGI
-27.750 9.250 37.000
-1 HbsAg
+1 HbsAg 27.750 9.250 37.000
 2 Anti BHs 27.750 9.250 37.000
 3 Anti HCV 48.000 12.000 50.000
 4 Widal 20.250 6.750 27.000
@@ -2877,30 +2455,22 @@ F IMUNO SEROLOGI
 10 TPHA 47.000 15.000 62.000
 11 Anti Hiv 71.000 23.000 94.000
 12 ASTO 21.000 7.000 28.000
-CRP Kualitatif/ kuantitatif 26.000 9.000 35.000
-13
+13 CRP Kualitatif/ kuantitatif 26.000 9.000 35.000
 G MIKROBIOLOGI
-8.000 2.000 10.000
-1 Pewanaan gram
+1 Pewanaan gram 8.000 2.000 10.000
 2 Pewarnaan ETA 8.000 2.000 10.000
 H CAIRAN TUBUH
-Analisa cairan otak 79.000 26.000 105.000
-1
-2 30.000 10.000 40.000
-Analisa sperma
+1 Analisa cairan otak 79.000 26.000 105.000
+2 Analisa sperma 30.000 10.000 40.000
 3 Analisa cairan sendi 64.000 21.000 65.000
 4 Analisa cairen tubuh lain (pleura dñi) 79.000 26.000 105.000
 I NARKOBA
 Marihuana 24.000 8.000 32.000
-24.000 8.000 32.000
-MoRphine
-24.000 8.000 32.000
-Amphetanin
+MoRphine 24.000 8.000 32.000
+Amphetanin 24.000 8.000 32.000
 Coccain 24.000 8.000 32.000
-24.000 8.000 * 32.000
-Metamphetamin
-24.000 8.000 32.000
-Benzodiazepin
+Metamphetamin 24.000 8.000 * 32.000
+Benzodiazepin 24.000 8.000 32.000
 72
 
 9. Tarif Pelayanan Farmasi

@@ -1022,8 +1022,7 @@ e. 1). Organ laser fotoku 250.000 590.000 660.000 1.500.000
 ugulasi
 2).Yag laser 250.000 590.000 660.000 1.500.000
 3).SICS/ECCE Operasi
-Katarak 700.000 700.000
-1.100.000 2.500.000
+Katarak 700.000 700.000 1.100.000 2.500.000
 f. 1).Scleral Fixasi 700.000 700.000 1.100.000 2.500.000
 2). Trabeculectomi 700.000 700.000 1.100.000 2.500.000
 g. 1).Operasi Katarak
@@ -1141,33 +1140,28 @@ PAKAI
 
 3. VISITE DOKTER
 JASA JENIS
-No. JENIS PELAYANAN TARIF
-SARANA PELAYANAN
+TARIF
+No. JENIS PELAYANAN SARANA PELAYANAN
 (Rp)
 (Rp) (Rp)
 a. KLAS III 5.000,00 10.000,00 15.000,00
-b. KLAS II 7.500,00 15.000,00
-15.000,00
-c. KLAS I 10.000,00 25.000,00
-20.000,00
-d. KELAS UTAMA 12.000,00 100.000,00
-25.000,00
+b. KLAS II 7.500,00 15.000,00 15.000,00
+c. KLAS I 10.000,00 25.000,00 20.000,00
+d. KELAS UTAMA 12.000,00 100.000,00 25.000,00
 e. ONE DAY CARE 10.000,00 50.000,00 20.000,00
 f. PSIKIATER INTENSIFCARE 15.000,00 15.000,00 30.000,00
 g. UNIT (PICU) 15.000,00 15.000,00 30.000.00
-h. INTENSIF (UPPI) 12.500,00 12.500,00
-25.000,00
+h. INTENSIF (UPPI) 12.500,00 12.500,00 25.000,00
 i. DETOKSIFIKASI NAPZA 12.500,00 12.500,00 25.000,00
 3. INTERMEDIATE CARE UNIT 12.500,00 12.500,00 25.000,00
-k. RUANG SAKIT NAPZA 12.500,00 12.500,00
-25.000,00
+k. RUANG SAKIT NAPZA 12.500,00 12.500,00 25.000,00
 RUANG RAWAT NAPZA
 Catatan : Visite dilakukan oleh dokter ruangan tidak termasuk jika konsulen
 4. PENUNJANG DIAGNOSTIK
 a. Laboratorium
 JASA JASA
-JENIS PELAYANAN TARIF
-SARANA PELAYANAN
+TARIF
+JENIS PELAYANAN SARANA PELAYANAN
 (Rp)
 (Rp) (Rp)
 1. HEMATOLOGI
@@ -1258,8 +1252,8 @@ CANGGIH: MMPI
 5. PEMERIKSAAN & TINDAKAN MEDIS
 a. PEMERIKSAAN & TINDAKAN GIGI
 JASA JASA
-NO. TARIF
-JENIS PELAYANAN SARANA PELAYANAN
+TARIF
+NO. JENIS PELAYANAN SARANA PELAYANAN
 (Rp)
 (Rp) (Rp)
 1. KONSULTASI/R 8.000,00 7.000,00 15.000,00
@@ -1359,8 +1353,8 @@ No. JENIS PELAYANAN PELAYANAN
 
 f. TINDAKAN ASUHAN KEPERAWATAN
 JASA
-No. JASA SARANA TARIF
-KELAS PERAWATAN PELAYANAN
+JASA SARANA TARIF
+No. KELAS PERAWATAN PELAYANAN
 (Rp) (Rp)
 (Rp)
 1. KLAS III:
@@ -1547,8 +1541,8 @@ sedang I Pemeriksaan
 Mikrobiologi 1 x
 d. Shigella Rp. 50.000
 sedang I Pemeriksaan
-e. E.coli Mikrobiologi 1 x
-Rp. 50.000
+Mikrobiologi 1 x
+e. E.coli Rp. 50.000
 sedang I Pemeriksaan
 Mikrobiologi 1 x
 f. Staphylococcus Rp. 50.000
@@ -1573,30 +1567,31 @@ sedang I Pemeriksaan
 38
 
 f. Pus Kultur Mikrobiologi 1 x
-sedang I Rp. 100.000
-Pemeriksaan
-g. Gaal Kultur Mikrobiologi 1x
-sedang I Rp. 100.000
-Pemeriksaan
-h. LCS Kultur Mikrobiologi 1x
-sedang I Rp. 100.000
-Pemeriksaan
-i. Faeces Kultur Mikrobiologi 1x
-sedang I Rp. 100.000
-Pemeriksaan
-j. Jamur Kultur Mikrobiologi 1x
-sedang I Rp. 100.000
-Pemeriksaan
+Rp. 100.000
+sedang I Pemeriksaan
+Mikrobiologi 1x
+g. Gaal Kultur Rp. 100.000
+sedang I Pemeriksaan
+Mikrobiologi 1x
+h. LCS Kultur Rp. 100.000
+sedang I Pemeriksaan
+Mikrobiologi 1x
+i. Faeces Kultur Rp. 100.000
+sedang I Pemeriksaan
+Mikrobiologi 1x
+j. Jamur Kultur Rp. 100.000
+sedang I Pemeriksaan
 Rectal Swab Kultur
-k. (Salmonella, Shigella, Mikrobiologi 1x
-sedang I Rp. 100.000
-Vibrio) Pemeriksaan
-1. Corynebacterium diphteri Mikrobiologi 1x
-(Kultur) sedang I Rp. 100.000
-Pemeriksaan
-m. Sensitivitas Obat Jamur Mikrobiologi 1x
-sedang I Rp. 250.000
-Pemeriksaan
+Mikrobiologi 1x
+k. (Salmonella, Shigella, Rp. 100.000
+sedang I Pemeriksaan
+Vibrio)
+Corynebacterium diphteri Mikrobiologi 1x
+1. Rp. 100.000
+(Kultur) sedang I Pemeriksaan
+Mikrobiologi 1x
+m. Sensitivitas Obat Jamur Rp. 250.000
+sedang I Pemeriksaan
 Kultur Bakteri Anaerob + Mikrobiologi 1x
 n. Rp. 200.000
 Sensi sedang I Pemeriksaan
@@ -1609,74 +1604,73 @@ a. Trichomonas Rp. 7.500 1x
 Mikrobiologi Pemeriksaan
 b. Sel Ragi sedang I Rp. 7.500 1 x
 Pemeriksaan
-c. Cat Gram Rp. 10.000
-1x
+c. Cat Gram Rp. 10.000 1x
 Pemeriksaan
-c. Mycobacterium leprae Mikrobiologi 1x
-(ZN) sederhana Rp. 10.000
-Pemeriksaan
-d. Sputum BTA (ZN) Mikrobiologi 1x
-sederhana Rp. 10.000
-Pemeriksaan
+Mycobacterium leprae Mikrobiologi 1x
+c. Rp. 10.000
+(ZN) sederhana Pemeriksaan
+Mikrobiologi 1x
+d. Sputum BTA (ZN) Rp. 10.000
+sederhana Pemeriksaan
 Corrynebacterium Mikrobiologi 1 x
 e. Rp. 10.000
 diphtriae (Nelsser) sederhana Pemeriksaan
-f. Malaria (Giemsa) Mikrobiologi 1x
-sederhana Rp. 10.000
-Pemeriksaan
-g. Filaria (Giemsa) Mikrobiologi 1 x
-sederhana Rp. 10.000
-Pemeriksaan
-h. Benzidine Test Mikrobiologi 1 x
-sederhana Rp. 5.000
-Pemeriksaan
+Mikrobiologi 1x
+f. Malaria (Giemsa) Rp. 10.000
+sederhana Pemeriksaan
+Mikrobiologi 1 x
+g. Filaria (Giemsa) Rp. 10.000
+sederhana Pemeriksaan
+Mikrobiologi 1 x
+h. Benzidine Test Rp. 5.000
+sederhana Pemeriksaan
 5. PEMERIKSAAN IMUNIOLOGI
 AGGLUTINITAS/FLUCOLAS/HA DAN HI TEST
-a. Rheumatoid Factor Imunologi & 1 x
-Serologi Rp. 25.000
-Pemeriksaan
-b. C.Reactive Protein Imunologi & 1 x
-Serologi Rp. 25.000
-Pemeriksaan
-c. ASTO Imunologi & 1x
-Rp. 25.000
+Imunologi & 1 x
+a. Rheumatoid Factor Rp. 25.000
 Serologi Pemeriksaan
-d. Test Kehamilan Imunologi & 1 x
-Serologi Rp. 25.000
-Pemeriksaan
-e. Widal Imunologi & 1x
-Serologi Rp. 20.000
-Pemeriksaan
+Imunologi & 1 x
+b. C.Reactive Protein Rp. 25.000
+Serologi Pemeriksaan
+Imunologi & 1x
+c. ASTO Rp. 25.000
+Serologi Pemeriksaan
+Imunologi & 1 x
+d. Test Kehamilan Rp. 25.000
+Serologi Pemeriksaan
+Imunologi & 1x
+e. Widal Rp. 20.000
+Serologi Pemeriksaan
 39
 
-f. VDRL Imunologi & 1x
-Serologi Rp. 47.000
-Pemeriksaan
+Imunologi & 1x
+f. VDRL Rp. 47.000
+Serologi Pemeriksaan
 Imunologi & 1x
 g. ТРНА Rp. 47.000
 Serologi Pemeriksaan
-h. Dengue Blood Imunologi & 1x
-Rp. 60.000
+Imunologi & 1x
+h. Dengue Blood Rp. 60.000
 Serologi Pemeriksaan
-i. DHF-HI Imunologi & 1 x
-Rp. 40.000
+Imunologi & 1 x
+i. DHF-HI Rp. 40.000
 Serologi Pemeriksaan
-j. Chikungunya Imunologi & 1x
-Rp. 250.000
+Imunologi & 1x
+j. Chikungunya Rp. 250.000
 Serologi Pemeriksaan
-k. Ig G Campak Imunologi & 1x
-Serologi Rp. 150.000
-Pemeriksaan
+Imunologi & 1x
+k. Ig G Campak Rp. 150.000
+Serologi Pemeriksaan
 Imunologi & 1x
 1. Total Ig E Rp. 150.000
 Serologi Pemeriksaan
 ELISA
-a. IgM Clamydia Imunologi & 1 x
-Rp. 192.000
+Imunologi & 1 x
+a. IgM Clamydia Rp. 192.000
 Serologi Pemeriksaan
-b. IgG Clamydia Imunologi & 1 x
-Serologi Rp. 275.000
-Pemeriksaan
+Imunologi & 1 x
+b. IgG Clamydia Rp. 275.000
+Serologi Pemeriksaan
 Imunologi & 1 x
 c. IgM Anti DHF Rp. 145.000
 Serologi Pemeriksaan
@@ -1684,13 +1678,13 @@ Imunologi & 1x
 d IgG Anti DHF Rp. 145.000
 Serologi Pemeriksaan
 Imunologi & 1x
-e. HBs Ag Rp. 35.000
+e. HBs Ag Rp. 35.000 Pemeriksaan
+Serologi
+Imunologi & 1x
+f. Anti HBs Ag Rp. 100.000
 Serologi Pemeriksaan
-f. Anti HBs Ag Imunologi & 1x
-Rp. 100.000
-Serologi Pemeriksaan
-g. Anti HBc Total Imunologi & 1 x
-Rp. 148.000
+Imunologi & 1 x
+g. Anti HBc Total Rp. 148.000
 Serologi Pemeriksaan
 Imunologi & 1 x
 h Anti Hibe Rp. 140.000
@@ -1699,22 +1693,22 @@ Imunologi & 1x
 i. Anti HAV Total Rp. 150.000
 Serologi Pemeriksaan
 Imunologi & 1 x
-j. IgM Anti HBc Rp. 170.000
+j. IgM Anti HBc Rp. 170.000 Pemeriksaan
+Serologi
+Imunologi & 1x
+k. IgM Anti HAV Rp. 340.000
 Serologi Pemeriksaan
-k. IgM Anti HAV Imunologi & 1x
-Serologi Rp. 340.000
-Pemeriksaan
-1. Anti HCV Imunologi & 1 x
-Serologi Rp. 170.000
-Pemeriksaan
-m. Igm Anti HCV Imunologi & 1 x
-Rp. 340.000
+Imunologi & 1 x
+1. Anti HCV Rp. 170.000
 Serologi Pemeriksaan
-n. Anti HIV (3 metode) Imunologi & 1x
-Rp. 170.000
+Imunologi & 1 x
+m. Igm Anti HCV Rp. 340.000
 Serologi Pemeriksaan
-o. HIV Ag Imunologi & 1 x
-Rp. 340.000
+Imunologi & 1x
+n. Anti HIV (3 metode) Rp. 170.000
+Serologi Pemeriksaan
+Imunologi & 1 x
+o. HIV Ag Rp. 340.000
 Serologi Pemeriksaan
 Imunologi & 1x
 p. VIDAS HIV Duo UTRA Rp. 100.000
@@ -1723,42 +1717,42 @@ Imunologi & 1 x
 q. IgM foxoplesme Rp. 100.000
 Serologi Pemeriksaan
 Imunologi & 1 x
-r IgG toxoplasma Rp. 100.000
-Serologi Pemeriksaan
+r IgG toxoplasma Rp. 100.000 Pemeriksaan
+Serologi
 Imunologi & 1 x
 8. IgM anti CMV Rp. 140.000
 Serologi Pemeriksaan
 40
 
-t. IgG anti CMV Imunologi & 1x
-Serologi Rp. 100.000
-Pemeriksaan
-u. IgM Anti HSV 1 Imunologi & 1x
-Serologi Rp. 150.000
-Pemeriksaan
-v. IgG Anti HSV 1 Imunologi & 1x
-Serologi Rp. 150.000
-Pemeriksaan
-w. IgM Anti HSV 2 Imunologi & 1x
-Serologi Rp. 126.000
-Pemeriksaan
-X. IgM Anti HSV 2 Imunologi & 1x
-Rp. 126.000
+Imunologi & 1x
+t. IgG anti CMV Rp. 100.000
 Serologi Pemeriksaan
-y. IgG Anti rubella Imunologi & 1x
-Rp. 100.000
+Imunologi & 1x
+u. IgM Anti HSV 1 Rp. 150.000
+Serologi Pemeriksaan
+Imunologi & 1x
+v. IgG Anti HSV 1 Rp. 150.000
+Serologi Pemeriksaan
+Imunologi & 1x
+w. IgM Anti HSV 2 Rp. 126.000
+Serologi Pemeriksaan
+Imunologi & 1x
+X. IgM Anti HSV 2 Rp. 126.000
+Serologi Pemeriksaan
+Imunologi & 1x
+y. IgG Anti rubella Rp. 100.000
 Serologi Pemeriksaan
 Imunologi & 1x
 aa. IgM Anti rubella Rp. 120.000
 Serologi Pemeriksaan
-bb. Antigenemia CMV Imunologi & 1x
-Rp. 180.000
+Imunologi & 1x
+bb. Antigenemia CMV Rp. 180.000
 Serologi Pemeriksaan
 Imunologi & 1 x
 cc. IgM leptopspira Rp. 50.000
 Serologi Pemeriksaan
-dd. ANA tes Imunologi & 1x
-Rp. 32.000
+Imunologi & 1x
+dd. ANA tes Rp. 32.000
 Serologi Pemeriksaan
 Imunologi & 1x
 ee. CEA Rp. 110.000
@@ -1772,11 +1766,11 @@ Serologi Pemeriksaan
 Imunologi & 1x
 ii. Ca 125 Rp. 150.000
 Serologi Pemeriksaan
-AFP Imunologi & 1x
-ii. Rp. 100.000
+Imunologi & 1x
+ii. AFP Rp. 100.000
 Serologi Pemeriksaan
-kk. Imunologi & 1x
-PSA Rp. 200.000
+Imunologi & 1x
+kk. PSA Rp. 200.000
 Serologi Pemeriksaan
 Imunologi & 1x
 11. T-3 Rp. 100.000
@@ -1787,8 +1781,8 @@ Serologi Pemeriksaan
 Imunologi & 1x
 nn. TSH-s Rp. 100.000
 Serologi Pemeriksaan
-00. FT 4 Imunologi & 1x
-Rp. 100.000
+Imunologi & 1x
+00. FT 4 Rp. 100.000
 Serologi Pemeriksaan
 Imunologi & 1x
 pp. FT 3 Rp. 100.000
@@ -1800,46 +1794,46 @@ Imunologi & 1x
 rr. Estradiol Rp. 100.000
 Serologi Pemeriksaan
 Imunologi & 1 x
-ss. Prolaktin Rp. 90.000
-Serologi Pemeriksaan
+ss. Prolaktin Rp. 90.000 Pemeriksaan
+Serologi
 Imunologi & 1x
-tt. LH Rp. 90.000
-Serologi Pemeriksaan
+tt. LH Rp. 90.000 Pemeriksaan
+Serologi
 Imunologi & 1x
 uu. FSH Rp. 90.000
 Serologi Pemeriksaan
 Imunologi & 1 x
-vv. Progesteron Rp. 150.000
-Serologi Pemeriksaan
+vv. Progesteron Rp. 150.000 Pemeriksaan
+Serologi
 Imunologi & 1 x
-ww. HCG Rp. 90.000
-Serologi Pemeriksaan
+ww. HCG Rp. 90.000 Pemeriksaan
+Serologi
 Imunologi & 1 x
-xx. CORTISOL Rp. 115.000
-Serologi Pemeriksaan
+xx. CORTISOL Rp. 115.000 Pemeriksaan
+Serologi
 41
 
-TESTOTERON Imunologi & 1x
-yy. Rp. 160.000
+Imunologi & 1x
+yy. TESTOTERON Rp. 160.000
 Serologi Pemeriksaan
-22. CKMB Imunologi & 1x
-Serologi Rp. 162.000
-Pemeriksaan
-aaa. DIGOXIN Imunologi & 1x
-Rp. 110.000
+Imunologi & 1x
+22. CKMB Rp. 162.000
 Serologi Pemeriksaan
-bbb. Chikungunya (Rafid) Imunologi & 1 x
-Rp. 125.000
+Imunologi & 1x
+aaa. DIGOXIN Rp. 110.000
 Serologi Pemeriksaan
-CCC. CD 4 Imunologi & 1x
-Serologi Rp. 150.000
-Pemeriksaan
+Imunologi & 1 x
+bbb. Chikungunya (Rafid) Rp. 125.000
+Serologi Pemeriksaan
+Imunologi & 1x
+CCC. CD 4 Rp. 150.000
+Serologi Pemeriksaan
 PEMERIKSAAN PCR
-a. PCR MTBC Imunologi 1x
-Canggih Rp. 200.000
-Pemeriksaan
-b. PCR Salmonella Imunologi 1 x
-Rp. 200.000
+Imunologi 1x
+a. PCR MTBC Rp. 200.000
+Canggih Pemeriksaan
+Imunologi 1 x
+b. PCR Salmonella Rp. 200.000
 Canggih Pemeriksaan
 PCR Flu Burung / Flu Imunologi 1 x
 c. Rp. 200.000
@@ -1856,44 +1850,48 @@ g. Anti Hibe Rp. 130.000 1 x Fhoto
 h. Anti HAV Total Rp. 130.000 1 x Fhoto
 i. IgM Clamydia Rp. 130.000 1 x Fhoto
 TINDAKAN DENGAN KONTRAS
-a. BNO-IVP Rp. 700.000 1 x
+1 x
+a. BNO-IVP Rp. 700.000
 Pemeriksaan
-b. COLON INLOOP Rp. 700.000 1 x
+1 x
+b. COLON INLOOP Rp. 700.000
 Pemeriksaan
 OESOPHAGUS MAAG 1x
-c. Rp. 450.000
-DUODENUM Pemeriksaan
+c. Rp. 450.000 Pemeriksaan
+DUODENUM
 d. HISTEROSALPHINGOGRAPHY Rp. 450.000 1x
 Pemeriksaan
-e. RPG Rp. 450.000 1 x
+Rp. 450.000 1 x
+e. RPG
 Pemeriksaan
-f. APG 1 x
-Rp. 450.000 Pemeriksaan
-g. FISTULOGRAPHY Rp. 450.000 1x
-Pemeriksaan
-h. MYELOGRAPHY Rp. 450.000 1x
-Pemeriksaan
-i. URETHROCYSOGRAPHY Rp. 450.000 1 x
-Pemeriksaan
+1 x
+f. APG Rp. 450.000 Pemeriksaan
+Rp. 450.000 1x
+g. FISTULOGRAPHY Pemeriksaan
+Rp. 450.000 1x
+h. MYELOGRAPHY Pemeriksaan
+Rp. 450.000 1 x
+i. URETHROCYSOGRAPHY Pemeriksaan
 42 J
 
 ULTRASONOGRAFI (USG)
-a. Ultrasonografi (USG) 1x
-Rp. 150.000
+1x
+a. Ultrasonografi (USG) Rp. 150.000
 Pemeriksaan
 b. Pembacaan Hasil Rontgen 1x
-Kolektif Rp. 10.000
-Pemeriksaan
+Rp. 10.000
+Kolektif Pemeriksaan
 Pembacaan Hasil Rontgen 1 x
 c. Rp. 20.000
 Personal Pemeriksaan
 PEMANTAPAN MUTU EKSTERNAL (PME) PER PERIODE
 PME Kultur Mikrobiologi
 a. dan Uji kepekaan Rp. 550.000 1x
-(Sensitivevity test) Pemeriksaan
-b. PME Regional Mikrosopis 1x
-Bakteri Asam (BTA) Rp. 250.000
 Pemeriksaan
+(Sensitivevity test)
+PME Regional Mikrosopis 1x
+b. Rp. 250.000
+Bakteri Asam (BTA) Pemeriksaan
 PME Regional Mikrosopia 1x
 c. Rp. 250.000
 Malaria Pemeriksaan
@@ -1906,56 +1904,47 @@ Kimia Klinik Pemeriksaan
 PME Regional Mikrosopia 1x
 f. Rp. 350.000
 Urinalisasi Pemeriksaan
-g. PME Imuniologi Rp. 250.000 1x
+1x
+g. PME Imuniologi Rp. 250.000 Pemeriksaan
+1x
+h. PME Hematologi Rp. 300.000
 Pemeriksaan
-h. PME Hematologi 1x
-Rp. 300.000
+1x
+i. PME Klinik Rp. 300.000
 Pemeriksaan
-i. PME Klinik Rp. 300.000 1x
-Pemeriksaan
-j. PME Urinalisasi 1x
-Rp. 300.000
+1x
+j. PME Urinalisasi Rp. 300.000
 Pemeriksaan
 43
 
 HEMATOLOGI
 a. PEM. HEMATOLOGI
 DARAH LENGKAP:
-No. PARAMETER KATEGORI
-TARIF (Rp) KET
-1 2 3 4
-5
-1. Hb Hematologi
-Rp. 5.000 1 x
+No. PARAMETER KATEGORI TARIF (Rp) KET
+1 2 3 4 5
+1. Hb Hematologi Rp. 5.000 1 x
 Sedang I Pemeriksaan
-2. Lecosit Hematologi
-Rp. 2.500 1 x
+2. Lecosit Hematologi Rp. 2.500 1 x
 Sederhana Pemeriksaan
-3. Diff Hematologi
-Rp. 5.000 1 x
+3. Diff Hematologi Rp. 5.000 1 x
 Sederhana Pemeriksaan
-4. BBS Hematologi
-Rp. 2.500 1 x
+4. BBS Hematologi Rp. 2.500 1 x
 Sederhana Pemeriksaan
-5. Trombosit Hematologi
-Rp. 2.500 1 x
+5. Trombosit Hematologi Rp. 2.500 1 x
 Sederhana Pemeriksaan
-6. Hemalokrit Hematologi
-Rp. 2.500 1 x
+6. Hemalokrit Hematologi Rp. 2.500 1 x
 Sederhana Pemeriksaan
 7. W. Pendarahan / BT Hematologi Rp. 2.500 1 x
 Sederhana Pemeriksaan
 8. W. Pembekuan/ CT Hematologi Rp. 2.500 1 x
 Sederhana Pemeriksaan
-9. LE-Sel Hematologi
-Rp. 17.500 1 x
+9. LE-Sel Hematologi Rp. 17.500 1 x
 Canggih I Pemeriksaan
 10. Morfologi Hematologi Rp. 17.500 1 x
 Canggih I Pemeriksaan
 11. Golongan Darah Hematologi Rp. 7.500 1 x
 Sederhana Pemeriksaan
-12. Eitrosit Hematologi Rp. 2.500
-1 x
+12. Eitrosit Hematologi Rp. 2.500 1 x
 Sederhana Pemeriksaan
 13. Retikulosit Hematologi Rp. 2.500 1x
 Sederhana Pemeriksaan
@@ -1979,22 +1968,17 @@ b. KIMIA KLINIK
 URINE LENGKAP ;
 1. UL (Dgn Strip) + sed .(Gluk, Kimia Klinik Rp. 10.000 1 x
 Prot, bil, urobil, SG, BLD) Sederhana Pemeriksaan
-2. Sedimen Urine Kimia Klinik
-Rp. 3.500 1 x
+2. Sedimen Urine Kimia Klinik Rp. 3.500 1 x
 Sederhana Pemeriksaan
-3. BD urine Kimia Klinik
-Rp. 2.500 1 x
+3. BD urine Kimia Klinik Rp. 2.500 1 x
 Sederhana Pemeriksaan
-4. Darah Samar Kimia Klinik
-Rp. 5.000 1 x
+4. Darah Samar Kimia Klinik Rp. 5.000 1 x
 Sederhana Pemeriksaan
 5. Fisik : Vol, Bau, War, Kimia Klinik Rp. 2.500 1 x
 Ke2ruhan Sederhana Pemeriksaan
-6. Analisa Batu Kimia Klinik Rp. 25.000
-1x
+6. Analisa Batu Kimia Klinik Rp. 25.000 1x
 Sederhana Pemeriksaan
-7. Protein Esbach Kimia Klinik Rp. 7.500
-1 x
+7. Protein Esbach Kimia Klinik Rp. 7.500 1 x
 Sederhana Pemeriksaan
 8. Analisa Sperma Kimia Klinik Rp. 30.000 1x
 Sederhana Pemeriksaan
@@ -2039,57 +2023,41 @@ Sederhana Pemeriksaan
 Sederhana Pemeriksaan
 45
 
-19. Gamma GT Kimia Klinik
-Rp. 25.000 1 x
+19. Gamma GT Kimia Klinik Rp. 25.000 1 x
 Sederhana Pemeriksaan
-20. LDH Kimia Klinik
-Rp. 60.000 1 x
+20. LDH Kimia Klinik Rp. 60.000 1 x
 Sederhana Pemeriksaan
-21. Amylase Kimia Klinik Rp. 65.000
-1 x
+21. Amylase Kimia Klinik Rp. 65.000 1 x
 Sederhana Pemeriksaan
-22. GLUKOSA STIK (CITO) Kimia Klinik Rp. 7.500
-1 x
+22. GLUKOSA STIK (CITO) Kimia Klinik Rp. 7.500 1 x
 Sederhana Pemeriksaan
-23 CKMB Kimia Klinik
-Rp. 150.000 1x
+23 CKMB Kimia Klinik Rp. 150.000 1x
 Sederhana Pemeriksaan
-24. CK Kimia Klinik
-Rp. 70.000 1 x
+24. CK Kimia Klinik Rp. 70.000 1 x
 Sederhana Pemeriksaan
-25. Kalium Kimia Klinik
-Rp. 20.000 1 x
+25. Kalium Kimia Klinik Rp. 20.000 1 x
 Sederhana Pemeriksaan
-26. Natrium Kimia Klinik
-Rp. 20.000 1 x
+26. Natrium Kimia Klinik Rp. 20.000 1 x
 Sederhana Pemeriksaan
-27. Calsium Kimia Klinik Rp. 20.000
-1 x
+27. Calsium Kimia Klinik Rp. 20.000 1 x
 Sederhana Pemeriksaan
-28. Chlorida Kimia Klinik Rp. 20.000
-1 x
+28. Chlorida Kimia Klinik Rp. 20.000 1 x
 Sederhana Pemeriksaan
-29. Magnesium Kimia Klinik Rp. 35.000
-1 x
+29. Magnesium Kimia Klinik Rp. 35.000 1 x
 Sederhana Pemeriksaan
-30. CHOLINETERASE Kimia Klinik Rp. 35.000
-1 x
+30. CHOLINETERASE Kimia Klinik Rp. 35.000 1 x
 Sederhana Pemeriksaan
-31. CRETININ CLEARANCE Kimia Klinik Rp. 25.000
-1 x
+31. CRETININ CLEARANCE Kimia Klinik Rp. 25.000 1 x
 Sederhana Pemeriksaan
-32. HBAIC Kimia Klinik Rp. 100.000
-1 x
+32. HBAIC Kimia Klinik Rp. 100.000 1 x
 Sederhana Pemeriksaan
 7. PARAMETER PEMERIKSAAN KIMIA LINGKUNGAN DENGAN
 MENGGUNAKAN ALAT CANGGIH
-NO. PARAMETER
-TARIF (Rp) KET
+NO. PARAMETER TARIF (Rp) KET
 1 2 3 4
 1. Air Raksa Rp. 50.000 Persempel
 2. Arsen Rp. 50.000 Persempel
-3. Besi Rp. 35.000
-Persempel
+3. Besi Rp. 35.000 Persempel
 4. Kadmium Rp. 35.000 Persempel
 5. Chormium Rp. 35.000 Persempel
 6. Mangan Rp. 35.000 Persempel
@@ -2120,43 +2088,31 @@ k. Meteorologi WD
 m. Meteorologi SR
 n. Meteorologi NH
 2. Pemeriksaan udara secara manual amblent
-a. Debu
-Rp. 125.000 Persampel
-b. Udara CO
-Rp. 40.000 Persampel
-c. Udara Sox
-Rp. 40.000 Persampel
-d. Udara NOx
-Rp. 40.000 Persampel
-e. Kebisingan Rp. 75.000
+a. Debu Rp. 125.000
 Persampel
+b. Udara CO Rp. 40.000
+Persampel
+c. Udara Sox Rp. 40.000
+Persampel
+d. Udara NOx Rp. 40.000
+Persampel
+e. Kebisingan Rp. 75.000 Persampel
 f. Logam berat :
-- Pb
-Rp. 160.000 Persampel
-- Hg Rp. 160.000
+- Pb Rp. 160.000
 Persampel
-- As
-Rp. 160.000 Persampel
-- Cd
-Rp. 160.000 Persampel
-- Zn
-Rp. 150.000 Persampel
-- Sb
-Rp. 150.000 Persampel
-- Pb
-Rp. 160.000 Persampel
-3. OPASITAS
-Rp. 30.000 Persampel
-4. PARTICULAT Rp. 110.000
-Persampel
+- Hg Rp. 160.000 Persampel
+- As Rp. 160.000 Persampel
+- Cd Rp. 160.000 Persampel
+- Zn Rp. 150.000 Persampel
+- Sb Rp. 150.000 Persampel
+- Pb Rp. 160.000 Persampel
+3. OPASITAS Rp. 30.000 Persampel
+4. PARTICULAT Rp. 110.000 Persampel
 8. JENIS PEMERIKSAAN : AIR MINUM
-No. PARAMETER
-TARIF (Rp) KET
-1 2 3
-4
+No. PARAMETER TARIF (Rp) KET
+1 2 3 4
 FISIKA :
-1. Bau Rp. 2.500
-Persampel
+1. Bau Rp. 2.500 Persampel
 2. Jumlah Zat Padat Terlarut (TDS) Rp. 15.000 Persampel
 3. Kekeruhan Rp. 10.000 Persampel
 4. Rasa Rp. 2.500 Persampel
@@ -2183,49 +2139,30 @@ Kimia Anorganik :
 17. Selenium Rp. 50.000 Persampel
 47
 
-18. Seng
-Rp. 35.000 Persampel
-19. Sianida
-Rp. 17.500 Persampel
-20. Sulfat
-Rp. 10.000 Persampel
-21. Sulfida
-Rp. 20.000 Persampel
-22. Tembaga Rp. 35.000
-Persampel
-23. Timbal
-Rp. 35.000 Persampel
-24. Amoniak
-Rp. 17.000 Persampel
+18. Seng Rp. 35.000 Persampel
+19. Sianida Rp. 17.500 Persampel
+20. Sulfat Rp. 10.000 Persampel
+21. Sulfida Rp. 20.000 Persampel
+22. Tembaga Rp. 35.000 Persampel
+23. Timbal Rp. 35.000 Persampel
+24. Amoniak Rp. 17.000 Persampel
 9. JENIS PEMERIKSAAN : AIR BERSIH
 FISIKA :
-No. PARAMETER
-TARIF (Rp) KET
-1 2
-3 4
-1. Bau
-Rp. 2.500 Persampel
+No. PARAMETER TARIF (Rp) KET
+1 2 3 4
+1. Bau Rp. 2.500 Persampel
 2. Jumlah Zat Padat Terlarut (TDS) Rp. 15.000 Persampel
-3. Kekeruhan
-Rp. 10.000 Persampel
-4. Rasa
-Rp. 2.500 Persampel
-5. Suhu
-Rp. 5.000 Persampel
-6. Warna
-Rp. 7.500 Persampel
+3. Kekeruhan Rp. 10.000 Persampel
+4. Rasa Rp. 2.500 Persampel
+5. Suhu Rp. 5.000 Persampel
+6. Warna Rp. 7.500 Persampel
 KIMIA :
 Kimia Anorganik :
-1. Air Raksa Rp. 50.000
-Persampel
-2. Alumunium Rp. 35.000
-Persampel
-3. Arsen Rp. 50.000
-Persampel
-4. Barium Rp. 35.000
-Persampel
-5. Besi Rp. 35.000
-Persampel
+1. Air Raksa Rp. 50.000 Persampel
+2. Alumunium Rp. 35.000 Persampel
+3. Arsen Rp. 50.000 Persampel
+4. Barium Rp. 35.000 Persampel
+5. Besi Rp. 35.000 Persampel
 6. Fluorida Rp. 10.000 Persampel
 7. Kadmium Rp. 35.000 Persampel
 8. Kesadahan (CaCo3) Rp. 10.000 Persampel
@@ -2236,7 +2173,8 @@ Persampel
 13. Nitrat Rp. 10.000 Persampel
 14. Nitrit Rp. 10.000 Persampel
 15. Perak Rp. 35.000 Persampel
-16. pH Rp. 7.500 Persampel
+Rp. 7.500 Persampel
+16. pH
 17. Selenium Rp. 50.000 Persampel
 18. Seng Rp. 35.000 Persampel
 19. Sianida Rp. 17.500 Persampel
@@ -2247,63 +2185,45 @@ Kimia Organik :
 48
 
 10. JENIS PEMERIKSAAN : AIR BUANGAN
-No. PARAMETER
-TARIF (Rp) KET
-1 2
-3 4
+No. PARAMETER TARIF (Rp) KET
+1 2 3 4
 FISIKA :
-1. Suhu
-Rp. 2.500 Persampel
+1. Suhu Rp. 2.500 Persampel
 2. Zat Terapung (yang Tertahan oleh saringan Rp. 20.000 Persampel
 dengan lobang ukuran 3 mm)
-3. Warna
-Rp. 7.500 Persampel
-4. Bau
-Rp. 2.500 Persampel
+3. Warna Rp. 7.500 Persampel
+4. Bau Rp. 2.500 Persampel
 KIMIA :
 Kimia Anorganik :
-1. Alumunium Rp. 35.000
-Persampel
-2. Arsen
-Rp. 50.000 Persampel
-3. Barium
-Rp. 10.000 Persampel
-4. Besi
-Rp. 35.000 Persampel
-5. Chromium Rp. 35.000
-Persampel
-6. Kadmium Rp. 35.000
-Persampel
-7. Nikel Rp. 30.000
-Persampel
-8. Perak
-Rp. 30.000 Persampel
+1. Alumunium Rp. 35.000 Persampel
+2. Arsen Rp. 50.000 Persampel
+3. Barium Rp. 10.000 Persampel
+4. Besi Rp. 35.000 Persampel
+5. Chromium Rp. 35.000 Persampel
+6. Kadmium Rp. 35.000 Persampel
+7. Nikel Rp. 30.000 Persampel
+8. Perak Rp. 30.000 Persampel
 9. Raksa Rp. 50.000 Persampel
 10. Seng Rp. 35.000 Persampel
 11. Tembaga Rp. 35.000 Persampel
 12. Timbal (AAS) Rp. 35.000 Persampel
-13. Amonia Rp. 17.500
-Persampel
-14. Chlor Rp. 10.000
-Persampel
-15. Fluorida Rp. 10.000
-Persampel
+13. Amonia Rp. 17.500 Persampel
+14. Chlor Rp. 10.000 Persampel
+15. Fluorida Rp. 10.000 Persampel
 16. Nitrit Rp. 10.000 Persampel
 17. Phospat Rp. 20.000 Persampel
 18. Sultida Rp. 20.000 Persampel
 19. Kebutuhan biologi akan oksigen Rp. 20.000 Persampel
 (dalam waktu 5 hari pada o C) /BOD
 20. Kebutuhan kimiawi akan oksigen / COD Rp. 30.000 Persampel
-21. Ph Rp. 7.500
-Persampel
+21. Ph Rp. 7.500 Persampel
 22. Uji biru / Deterjen Rp. 30.000 Persampel
 23. Zat yang teroksidasi dengan KMnO4 Rp. 10.000 Persampel
 24. Zat yang tersuspensi Rp. 15.000 Persampel
 Kimia Organik :
 25. Hidro Karbon Rp. 25.000 Persampel
 26. Minyak dan lemak Rp. 25.000 Persampel
-27. Phenol Rp. 25.000
-Persampel
+27. Phenol Rp. 25.000 Persampel
 28. Sianida Rp. 17.500 Persampel
 11. JENIS PEMERIKSAAN : AIR KOLAM RENANG
 No. PARAMETER TARIF (Rp) KET
@@ -2582,8 +2502,8 @@ RETRIBUSI JASA UMUM
 STRUKTUR DAN BESARNYA TARIF RETRIBUSI PENGGANTIAN
 BIAYA CETAK PETA
 TARIF(Rp)
-NO Jenis Peta KETERANG
-Satuan Besarnya
+KETERANG
+NO Jenis Peta Satuan Besarnya
 AN
 Pemakaian Retribusi
 1. Peta Informasi geologi dan
@@ -2712,8 +2632,7 @@ Biaya Perjalanan Dinas
 
 4. BIAYA PENYELENGGARAAN SELEKSI CALON PESERTA DIKLAT
 KEPEMIMPINAN III DAN IV
-No. URAIAN KEGIATAN TARIF (Rp)
-KETERNGAN
+No. URAIAN KEGIATAN TARIF (Rp) KETERNGAN
 - Honor Kegiatan Rp. 950.500 / 1 kali penyelenggaraan
 Honor Tenaga Ahli / Peserta seleksi minimal 100
 Narasumber orang 2 hari seleksi
@@ -2735,9 +2654,10 @@ Biaya Perjalanan Dinas
 B. STRUKTUR DAN BESARNYA TARIF RETRIBUSI PELAYANAN PENDIDIKAN
 PADA UPTD. AKADEMI KEPERAWATAN DINAS KESEHATAN PROVINSI
 KALIMANT UTARA
-JENIS PELAYANAN TARIF (Rp)
-NO SATUAN PEMAKAIAN
-PENDIDIKAN BESARNYA KET.
+TARIF (Rp)
+JENIS PELAYANAN
+NO SATUAN PEMAKAIAN BESARNYA KET.
+PENDIDIKAN
 RETRIBUSI
 Biaya Sumbangan
 1. Pembinaan Pendidikan Per Mahasiswa/semester 1.500.000,00
@@ -2745,20 +2665,19 @@ Biaya Sumbangan
 Biaya Seleksi Penerimaan
 2. Mahasiswa Baru Per Orang 75.000,00
 (Sipenmaru)
-3. Biaya Pengenalan
-Per Mahasiswa 150.000,00
+3. Biaya Pengenalan Per Mahasiswa 150.000,00
 Program Studi (PPS)
-4. Biaya Wisuda dan Angkat
-Per Mahasiswa 350.000,00
+Biaya Wisuda dan Angkat
+4. Per Mahasiswa 350.000,00
 Sumpah
 5. Biaya Asrama Per Mahasiswa/Bulan 100.000,00
-6. Iuran Keanggotaan
-Perpustakaan Per Mahasiswa/Tahun 30.000,00
-7. Biaya Kartu Tanda
-Per Mahasiswa 25.000,00
+Iuran Keanggotaan
+6. Per Mahasiswa/Tahun 30.000,00
+Perpustakaan
+Biaya Kartu Tanda
+7. Per Mahasiswa 25.000,00
 Mahasiswa
-8. Biaya legalisir
-Per Lembar 1.000,00
+8. Biaya legalisir Per Lembar 1.000,00
 ijazah/transkrip nilai
 9. Biaya cetak blanko ijasah Per Mahasiswa/Lembar 10.000,00
 Biaya penggantian Kartu
@@ -2782,7 +2701,8 @@ PADA UPTD. LABORATORIUM DINAS KESEHATAN PROVINSI KALIMANTAN
 UTARA
 NO URAIAN KEGIATAN VOLUME SATUAN TARIF (Rp)| KETERANGAN
 1. Pelatihan / Magang
-a. Mikroskopis Malaria 6 Hari Paket Rp. 4.150.000 Peserta 1 s/d
+a. Mikroskopis Malaria Peserta 1 s/d
+6 Hari Paket Rp. 4.150.000
 4 orang
 b. Peserta 1 s/d
 Mikroskopis TBC 5 Hari Paket Rp. 2.950.000
@@ -2799,8 +2719,10 @@ Lingkungan Peserta 1 s/d
 - Pelatihan 4 orang
 pemeriksaan AIR
 - Pelatihan
-pemeriksaan 6 Hari Paket Rp. 3.570.000 Peserta 1 s/d
-Makanan 4 orang
+Peserta 1 s/d
+pemeriksaan 6 Hari Paket Rp. 3.570.000
+4 orang
+Makanan
 - Pelatihan
 pemeriksaan USAP Peserta 1 s/d
 6 Hari Paket Rp. 3.230.000
@@ -2814,40 +2736,44 @@ NO URAIAN KEGIATAN KETERANGAN
 (Per Orang)
 1. Diklat Keperawatan
 1 angkatan minimal 25 orang
-a. Pelatihan BTCLS dilaksanakan selama 7 hari
-Rp. 3.000.000
+dilaksanakan selama 7 hari
+a. Pelatihan BTCLS Rp. 3.000.000
 kerja dengan jumlah pelajaran
 70 jpl
 1 angkatan minimal 25 orang
-b. Manajemen Bangsal Rp. 2.000.000 dilaksanakan selama 5 hari
+dilaksanakan selama 5 hari
+b. Manajemen Bangsal Rp. 2.000.000
 kerja dengan jumlah pelajaran
 40 jpl
 59
 
-c. Pelatihan Manajemen 1 angkatan minimal 25 orang
-Keperawatan dilaksanakan selama 5 hari
-Rp. 2.000.000
+1 angkatan minimal 25 orang
+c. Pelatihan Manajemen
+dilaksanakan selama 5 hari
+Keperawatan Rp. 2.000.000
 kerja dengan jumlah pelajaran
 40 jpl
 d. Pelatihan Tim Mobile 1 angkatan minimal 25 orang
 Clinic dilaksanakan selama 5 hari
-Rp. 2.500.000 kerja dengan jumlah pelajaran
+kerja dengan jumlah pelajaran
+Rp. 2.500.000
 40 jpl
 1 angkatan minimal 25 orang
-e. Pelatihan MPKP dilaksanakan selama 5 hari
-Rp. 2.500.000
+dilaksanakan selama 5 hari
+e. Pelatihan MPKP Rp. 2.500.000
 kerja dengan jumlah pelajaran
 40 jpl
 1 angkatan minimal 25 orang
-f. Pelathan PPGD dilaksanakan selama 5 hari
-Rp. 2.500.000
+dilaksanakan selama 5 hari
+f. Pelathan PPGD Rp. 2.500.000
 kerja dengan jumlah pelajaran
 40 jpl
 1 angkatan minimal 25 orang
 g. Pelatihan Pengendalian
 dilaksanakan selama 5 hari
 dan Penanganan Infeksi Rp. 2.500.000
-untuk Perawat RS kerja dengan jumlah pelajaran
+kerja dengan jumlah pelajaran
+untuk Perawat RS
 40 jpl
 1 angkatan minimal 25 orang
 h. Pelatihan Perawat Kamar dilaksanakan selama 6 - hari
@@ -2899,7 +2825,8 @@ Dasar Bagi kerja dengan jumlah jpl 40 jam
 
 4. Diklat Tenaga
 Laboratorium
-a. Diklat Teknis Bagi Tenaga 1 angkatan minimal 25 orang
+1 angkatan minimal 25 orang
+a. Diklat Teknis Bagi Tenaga
 Rp. 2.000.000 dilaksanakan selama 5 hari
 Lab RS
 kerja dengan jumlah jpl 40 jam
@@ -2964,16 +2891,20 @@ Ppada Manajemen PGRS
 kerja dengan jumlah jpl 30 jam
 61
 
-d. Diklat Konseling Gizi Bagi 1 angkatan minimal 25 orang
+1 angkatan minimal 25 orang
+d. Diklat Konseling Gizi Bagi
 Rp. 1.500.000 dilaksanakan selama 4 hari
 Tenaga Konselor Gizi RS
 kerja dengan jumlah jpl 30 jam
-e. Diklat TOT Gizi Olahraga 1 angkatan minimal 25 orang
+1 angkatan minimal 25 orang
+e. Diklat TOT Gizi Olahraga
 Rp. 2.500.000 dilaksanakan selama 4 hari
 Bagi Pelatih Olahragawan
 kerja dengan jumlah jpl 30 jam
-f. Diklat K3 Bagi Pengelola Rp. 2.000.000 1 angkatan minimal 25 orang
-Gizi Katering RS dilaksanakan selama 5 hari
+1 angkatan minimal 25 orang
+f. Diklat K3 Bagi Pengelola Rp. 2.000.000
+dilaksanakan selama 5 hari
+Gizi Katering RS
 kerja dengan jumlah jpl 40 jam
 g. Competency Based 1 angkatan minimal 25 orang
 Traning Management Bagi Rp. 2.000.000 dilaksanakan selama 5 hari
@@ -2982,7 +2913,8 @@ h. Pelatihan Penerapan NCP 1 angkatan minimal 25 orang
 Pada Penatatalaksanaan Rp. 2.000.000 dilaksanakan selama 5 hari
 Gizi kerja dengan jumlah jpl 40 jam
 i. Diklat Pengelolaan Makan
-Bagi Ahli Gizi RS 1 angkatan minimal 25 orang
+1 angkatan minimal 25 orang
+Bagi Ahli Gizi RS
 Rp. 1.000.000 dilaksanakan selama 4 hari
 kerja dengan jumlah jpl 30 jam
 j. Diklat Teknis Petugas 1 angkatan minimal 25 orang
@@ -2996,9 +2928,12 @@ a. Manajemen Linen RS 1. angkatan minimal 25 orang
 Rp. 1.000.000 dilaksanakan selama 5 hari
 kerja dengan jumlah jpl 40 jam
 8. Diklat K3
-a. Pelatihan Pengelolaan 1 angkatan minimal 25 orang
-Lingkungan Hidup dan Rp. 2.000.000 dilaksanakan selama 10 hari
-Limbah kerja dengan jumlah jpl 120
+1 angkatan minimal 25 orang
+a. Pelatihan Pengelolaan
+dilaksanakan selama 10 hari
+Lingkungan Hidup dan Rp. 2.000.000
+kerja dengan jumlah jpl 120
+Limbah
 jam
 1 angkatan minimal 25 orang
 b. Pelatihan K3 RS Rp. 1.000.000 dilaksanakan selama 4 hari
@@ -3134,8 +3069,8 @@ TENTANG
 RETRIBUSI JASA UMUM
 STRUKTUR DAN BESARNYA TARIF RETRIBUSI LIMBAH CAIR
 PELAYANAN PENGUJIAN LABORATURIUM LINGKUNGAN
-NO. SATUAN
-URAIAN TARIF (Rp) KETERANGAN
+SATUAN
+NO. URAIAN TARIF (Rp) KETERANGAN
 (PER)
 ANALISA AIR DAN LIMBAH CAIR
 I FISIKA :
@@ -3182,8 +3117,8 @@ Hardness)
 25. Zat Padat Terendapkan Sampel 55.000
 65
 
-NO. SATUAN
-URAIAN TARIF (Rp) KETERANGAN
+SATUAN
+NO. URAIAN TARIF (Rp) KETERANGAN
 (PER)
 III. Khusus :
 1. COD Sampel 120.000
@@ -3247,8 +3182,8 @@ VII. LOGAM :
 VIII. Menggunakan TCLP Sampel 55.0000
 66
 
-NO. URAIAN SATUAN
-TARIF (Rp) KETERANGAN
+SATUAN
+NO. URAIAN TARIF (Rp) KETERANGAN
 (PER)
 ANALISA LIMBAH BAHAN BERBAHAYA BERACUN B3
 1. Besi (Fe) Sampel 120.000
@@ -3380,27 +3315,20 @@ Liat)
 15. TPH (Total Poly – Sampel 650.000
 Hydrocarbon)
 B. PELAKSANAAN SAMPLING PARAMETER KUALITAS LINGKUNGAN
-NO. JENIS KEGIATAN HARGA
-KETERANGAN
+HARGA
+NO. JENIS KEGIATAN KETERANGAN
 (Rp) / Hari / TIM
 1. SAMPLING AIR / AIR LIMBAH
-a. Dalam Kota 600.000
-Waktu kerja adalah 8
-b. Luar Kota dalam Provinsi 1.500.000 jam (delapan) jam
-I
-c. Luar kota Luar Provinsi 1.700.000 hari, belum
-termasuk
+a. Dalam Kota 600.000 Waktu kerja adalah 8
+b. Luar Kota dalam Provinsi 1.500.000 jam (delapan) jam I
+c. Luar kota Luar Provinsi 1.700.000 hari, belum termasuk
 perjalanan.
 Biaya belum termasuk
-2. SAMPLING UDARA AMBIENT transportasi
-dan
+2. SAMPLING UDARA AMBIENT transportasi dan
 akomodasi.
-a. Dalam Kota 1.700.000 Tidak
-termasuk
-b. Luar Kota dalam Provinsi 2.300.000 sampling
-kasus
-c. Luar kota Luar Provinsi 2.500.000 pengaduan
-(sesuai
+a. Dalam Kota 1.700.000 Tidak termasuk
+b. Luar Kota dalam Provinsi 2.300.000 sampling kasus
+c. Luar kota Luar Provinsi 2.500.000 pengaduan (sesuai
 dengan peraturan yang
 berlaku.
 3. SAMPLING EMISI SUMBER BERGERAK
@@ -3415,7 +3343,8 @@ c. Luar Kota Luar Provinsi 2.500.000
 a. Dalam Kota 2.500.000
 b. Luar Kota Dalam Provinsi 3.000.000
 c. Luar Kota Luar Provinsi 3.000.000
-6. SAMPLING AIR / AIR LIMBAH + UDARA AMBIENT + EMISI SUMBER
+SAMPLING AIR / AIR LIMBAH + UDARA AMBIENT + EMISI SUMBER
+6.
 BERGERAK
 a. Dalam Kota 2.500.000
 b. Luar Kota Dalam Provinsi 3.000.000
@@ -3442,7 +3371,8 @@ b. Luar Kota Dalam Provinsi 2.000.000
 c. Luar Kota Luar Provinsi 2.000.000
 69
 
-11. SAMPLING AIR / AIR LIMBAH + EMISI SUMBER BERGERAK + EMISI SUNBER
+SAMPLING AIR / AIR LIMBAH + EMISI SUMBER BERGERAK + EMISI SUNBER
+11.
 TIDAK BERGERAK
 a. Dalam Kota 2.500.000
 b. Luar Kota Dalam Provinsi 3.500.000
@@ -3455,12 +3385,14 @@ c. Luar Kota Luar Provinsi 3.000.000
 a. Dalam Kota 2.500.000
 b. Luar Kota Dalam Provinsi 3.000.000
 c. Luar Kota Luar Provinsi 3.500.000
-14. SAMPLING UDARA AMBIENT + EMISI SUMBER BERGERAK + EMISI SUMBER
+SAMPLING UDARA AMBIENT + EMISI SUMBER BERGERAK + EMISI SUMBER
+14.
 TIDAK BERGERAK
 a. Dalam Kota 3.000.000
 b. Luar Kota Dalam Provinsi 3.500.000
 c. Luar Kota Luar Provinsi 4.000.000
-15. SAMPLING EMISI SUMBER BERGERAK DAN EMISI SUMBER TIDAK
+SAMPLING EMISI SUMBER BERGERAK DAN EMISI SUMBER TIDAK
+15.
 BERGERAK
 a. Dalam Kota 2.000.000
 b. Luar Kota Dalam Provinsi 2.500.000
@@ -3469,7 +3401,8 @@ c. Luar Kota Luar Provinsi 3.000.000
 a. Dalam Kota 600.000
 b. Luar Kota Dalam Provinsi 2.000.000
 c. Luar Kota Luar Provinsi 2.500.000
-17. SAMPLING AIR + AIR LIMBAH + UDARA AMBIENT + EMISI SUMBER
+SAMPLING AIR + AIR LIMBAH + UDARA AMBIENT + EMISI SUMBER
+17.
 BERGERAK + EMISI SUMBER TIDAK BERGERAK
 a. Dalam Kota 4.000.000
 b. Luar Kota Dalam Provinsi 4.500.000
@@ -3477,30 +3410,30 @@ c. Luar Kota Luar Provinsi 5.000.000
 70
 
 C. TARIF PEMAKAIAN PERALATAN UNTUK PENELITIAN DAN KEGIATAN LAINNYA
-NO. PERIODE
-PERALATAN TARIF (Rp)
-PEMAKAIAN KETERANGAN
-1. Gas Chromatografi / HPLC S/d 2
-1.000.000
+PERIODE
+NO. PERALATAN TARIF (Rp) KETERANGAN
+PEMAKAIAN
+S/d 2
+1. Gas Chromatografi / HPLC 1.000.000
 Minggu
 S/d 1
 1.500.000
 Bulan
-2. Spektrofomeer Serapan Atom S/d 2
-1.000.000
+S/d 2
+2. Spektrofomeer Serapan Atom 1.000.000
 Minggu
 S/d 1
 2.000.000
 Bulan
-3. Spektrofometer UV – VIS S/d 2
-500.000
+S/d 2
+3. Spektrofometer UV – VIS 500.000
 Minggu
 S/d 1
 1.000.000
 Bulan
-4. Penggunaan Alat selain S/d 2
-tersebut diatas 500.000
-Minggu
+Penggunaan Alat selain S/d 2
+4. 500.000
+tersebut diatas Minggu
 S/d 1
 1.000.000
 Bulan

@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/2745/Perda%20Buton%20No.37%20Tahun
 sha256: 97b94de67f823baf8b4ba48cd3fb01649188f66c48eada7b4bfec2438b59bbfd
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 5
+sheets: {1: 22, 2: 24, 3: 17, 4: 21}
 quality:
   words: 718
   known: 0.985

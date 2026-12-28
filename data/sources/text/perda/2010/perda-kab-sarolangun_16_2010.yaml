@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/257563/580.%20perda%20no%2016%20ta
 sha256: 3e711b476682db69a82592ec30f8e2023ef02ff9c1879afa4e4743c73d37117d
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 7
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7]
+  pages: [1, 2, 3, 4, 5, 7]
   head_cut: []
   edge_rows: {}
 quality:

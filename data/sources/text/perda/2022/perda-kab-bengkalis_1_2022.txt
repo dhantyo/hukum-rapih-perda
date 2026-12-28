@@ -6640,11 +6640,10 @@ RNI
 1010.0' ST
 720000 mT 780000 mT 800000 mT 840000 mT 880000 mT
 
-880000 mT
-60000 T 00000 m7 840000 mT
-720000 102° 30,0 BT
-101° 30,0 87 102 0,0 ST
-101° 0,0 87
+720000 60000 T
+00000 m7 840000 mT 880000 mT
+101° 0,0 87 101° 30,0 87
+102 0,0 ST 102° 30,0 BT
 PEMERINTAH KABUPATEN BENGKALIS
 PROVINSI RIAU
 MALAYSIA LAMPIRAN II
@@ -6655,123 +6654,113 @@ RENCANA TATA RUANG WILAYAH KABUPATEN BENGKALIS
 TAHUN 2022-2042
 PETA RENCANA STRUKTUR RUANG
 U SKALA 1:300.000
-10 20 40
-0
+0 10 20 40
 5 Km
-Prayeksi : Univorsal Tranaverse Mercator
+Kec amatan Prayeksi : Univorsal Tranaverse Mercator
 Sistem Grid : Grid Geografis dan Grid UTM Zona 47 N
-Kec amatan
-Datum Horizontal : Datum WGS 1984
-Rupat Utara Datum Vertikal : Geoid EGM 2008
+Rupat Utara : Datum WGS 1984
+Datum Horizontal
+Datum Vertikal : Geoid EGM 2008
 DIAGRAM LOKASI
 154 ಕ್ಕರ್ ತ
-ecamatan
-Kota Dumai
+Kota Dumai ecamatan
 upat
 4 2 00 87
 K E T E R A N G A N
 Ibukota Pemerintahan Batas Administrasi Perairan
-- - - Batas Laut Teritorial Garis Pantal
-• Ibukota Kabupaten/Kota
-Ibukota Kecamatan - Batas Kabupaten Badan Air
-o
-- Batas Kecamatan
-Kabupaten RENCANA STRUKTUR RUANG Jaringan infrastruktur Ketenagalistrikan
-Rokan Hilir " Pambangkit Listrik Tenaga Diesel (PLTD)
-Sistem Pusat Permukiman
+• Ibukota Kabupaten/Kota - - - Batas Laut Teritorial Garis Pantal
+o Ibukota Kecamatan - Batas Kabupaten Badan Air
+Kabupaten - Batas Kecamatan
+Rokan Hilir RENCANA STRUKTUR RUANG
+Jaringan infrastruktur Ketenagalistrikan
+Sistem Pusat Permukiman " Pambangkit Listrik Tenaga Diesel (PLTD)
 Pusat Kegiatan Wilayah (PKW) Pembangkit Listrik Tenaga Gas (PLTG)
 Pusat Kegiatan Strategis Nasional (PKSN) Pembangkit Listrik Tenagə Bayu (PLTB)
-1 Pembangakit Listrik Tenaga Surya (PLTS)
-Pusat Kegiatan Lokal (PKL)
-Pəmbangkit Listrik Tenaga Mini Hidro (PLTMH)
-Pusat Pelayanan Kawasan
-Pusat Pelayanan Lingkungan Pembangkit Listrik Lainnya
-A
-an
-• Gardu Listrik
-engkalis Sistem Jaringan Transportasi  =\infty Saluran Udara Tegangan Tinggi (SUTT)
+Pusat Kegiatan Lokal (PKL) 1 Pembangakit Listrik Tenaga Surya (PLTS)
+Pusat Pelayanan Kawasan Pəmbangkit Listrik Tenaga Mini Hidro (PLTMH)
+an A Pusat Pelayanan Lingkungan Pembangkit Listrik Lainnya
+engkalis • Gardu Listrik
+Sistem Jaringan Transportasi
+ =\infty Saluran Udara Tegangan Tinggi (SUTT)
 Siatem Jaringan Jalan
  — Saluran Transmisi Lainnya
 - Terminal Penumpang Tipe B
-Jaringan Pipa/Kabel Bawah Laut Penyaluran
-Kecāmätan Bandar - Terminal Penumpang Tipe C Tenaga Listrik
-Laksamana - Terminal Barang Sistem Jaringan Telekomunikasi
+Kecāmätan Bandar Jaringan Pipa/Kabel Bawah Laut Penyaluran
+- Terminal Penumpang Tipe C Tenaga Listrik
+Laksamana
+- Terminal Barang Sistem Jaringan Telekomunikasi
 5 Jembatan Timbang Jaringan Tetap
 00 Jembatan Infrastruktur Jaringan Tetap
 Jalan Arteri Primer — Jaringan Tetap
-Jaringan Bergerak
-- Jalan Kolektor Primer
-(i) Jaringan Bergerak Seluler
-Jalan Kolektor Sekunder
-Jaringan Bergerak Terestrial
-Jalan Lokal Primer
-Sistem Jaringan Sumber Daya Air
-Jalan Lokal Sekunder
-matan Sistem Jaringan Irigasi
-ukit Batų Jalan Lingkungan Primer
+- Jalan Kolektor Primer Jaringan Bergerak
+Jalan Kolektor Sekunder (i) Jaringan Bergerak Seluler
+Jalan Lokal Primer Jaringan Bergerak Terestrial
+matan Jalan Lokal Sekunder Sistem Jaringan Sumber Daya Air
+ukit Batų Jalan Lingkungan Primer Sistem Jaringan Irigasi
 * Jaringan Irigasi Primer
 Jalan Lingkungan Sekunder
  Jaringan Irigasi Sekunder
 Jalan Tol
  Jaringan Irigasi Tersior
-Sistem Jaringan Kereta Api Sistem Jaringan Pengendalian Banjir
-• Stasiun Penumpang — Jaringan Pengendallan Banjir
-→ Jaringan Jalur Kereta Api Antarkota Sistem Jaringan Prasarana lainnya
+Sistem Jaringan Kereta Api
+Sistem Jaringan Pengendalian Banjir
+• Stasiun Penumpang
+— Jaringan Pengendallan Banjir
+→ Jaringan Jalur Kereta Api Antarkota
+Sistem Jaringan Prasarana lainnya
 Sistem Jaringan Sungai, Danau, dan Penyeberangan Sistem Penyediaan Air Minum (SPAM)
 Pelabuhan Sungai dan Danau Pengumpan • Unit Air Baku
 Pelabuhan Penyeberangan Kelas II • Unit Produksi
-Pelabuhan Penyeberangan Kelas Ill a Unit Pelayanan
-Kecamata o Sumur Dangkal
-= = Lintas Penyeberangan
-Siak K Se
-= = Lintas Penyeberangan Antarprovinsi o Sumur Pompa
-Kabupaten _ Lintas Penyeberangan Antarkabupaten/Kota dalam • Bak Penampungan Air Hujan
-Kabupaten Kecamatan
-Provinsi
-Talang Muandau Kepulauan Meranti — Unit Distribusi
-Rokan Hulu | = == ====$ Lintas Penyeberangan dalam Kabupaten Sistem Pengelolaanair Limbah (SPAL)
+Kecamata Pelabuhan Penyeberangan Kelas Ill a Unit Pelayanan
+Siak K Se = = Lintas Penyeberangan o Sumur Dangkal
+Kabupaten = = Lintas Penyeberangan Antarprovinsi o Sumur Pompa
+Kecamatan Kabupaten
+Rokan Hulu | Talang Muandau _ Lintas Penyeberangan Antarkabupaten/Kota dalam • Bak Penampungan Air Hujan
+Kepulauan Meranti Provinsi
+— Unit Distribusi
+= == ====$ Lintas Penyeberangan dalam Kabupaten
+Sistem Pengelolaanair Limbah (SPAL)
 Sistem Jaringan Transportael Laut Infrastruktur Sistem Pengelolsan Air Limbah
 •
 Domestik
 Pelabuhan Pengumpul
 Sistem Pengelolaan Limbah Bahan Berbahaya dan
-Pelabuhan Pengumpan Regional Beracun (B3)
+Pelabuhan Pengumpan Regional
+Beracun (B3)
 Pelabuhan Pengumpan Lokal Sistem Pengelolaan Limbah Bahan Berbahaya dar
 (5)
-Beracun (B3)
-Pangkalan Pendaratan Ikan
+Pangkalan Pendaratan Ikan Beracun (B3)
 Sistem Jaringan Persampahan
 Bandar Udara Umum dan Bandar Udara Khusus
 Stasiun Peralihan Antara (SPA)
 Bandar Udara Khusus
 Tempat Pengelolsan Sampah Reuse, Reduce,
 (f)
-3 Recycle (TPS3R)
-Sistem Jaringan Energi
+3 Sistem Jaringan Energi Recycle (TPS3R)
 Jaringan Infrastruktur Minyak dan Gas Bumi • Tempat Penampungan Sementara (TPS)
-• Tempat Pemrosesan Akhir (TPA)
-Infrəstruktur Minyak dan Gas Bumi
+Infrəstruktur Minyak dan Gas Bumi • Tempat Pemrosesan Akhir (TPA)
 Jaringan yang Menyalurkan Minyak dan Gas Sistem Jaringan Evakuasi Bencana
-Bumi dari Fasilitas Produksi-Kilang Pengolahan x Tempat Evakuasi Bencana
-Kabupaten an Gas
+Kabupaten Bumi dari Fasilitas Produksi-Kilang Pengolahan
+x Tempat Evakuasi Bencana
+Siak an Gas
 – Jalur Evakuasi Bencana
-Siak Sistem Drainase
+Sistem Drainase
  Jaringan Drainase Primer
  Jaringan Drainase Sekunder
 • Nagura di Provinai Riau dan Provinal Kepulacian Riau,
 h. Pion as Tahun 2018-2038, den
 Kabupaten
-Kampar Mengétahui,
-• LIS
-102' 30,0 8T
-101 " 30.0' 87 102 0,0 BT 880000 mT
-101 00 BT 840000 mT
-720000 mT 780000 mT B00000 mT
+Kampar
+Mengétahui,
+•
+LIS
+101 00 BT 101 " 30.0' 87
+720000 mT 102 0,0 BT 102' 30,0 8T
+780000 mT B00000 mT 840000 mT
+880000 mT
 
-6000 744000
-72800 101* 15,00 BT
-101 5,00 87 101" 10,00 BT
-101° 0,00 BT
+72800 6000 744000
+101° 0,00 BT 101 5,00 87 101" 10,00 BT 101* 15,00 BT
 Kecamatan Pinggir PEMERINTAH KABUPATEN BENGKALIS
 PROVINSI RIAU
 LAMPIRAN II
@@ -6780,10 +6769,10 @@ NOMOR 1 TAHUN 2022
 TENTANG
 RENCANA TATA RUANG WILAYAH KABUPATEN BENGKALIS
 TAHUN 2022-2042
-PETA RENCANA STRUKTUR RUANG
-Kabupaten
+Kabupaten PETA RENCANA STRUKTUR RUANG
 LEMBAR :0816-53
-Rokan Hulu SKALA 1:50.000
+Rokan Hulu
+SKALA 1:50.000
 .5
 Km
 : Universal Transverso Mercator
@@ -6815,12 +6804,14 @@ Sistem Jaringan Transportasi
 - Saluran Transmisl Lainnya
 Sistem Jaringan Jalan
 Jaringan Pipa/Kabel Bawah Laut Penyaluran
-Terminal Penumpang Tipe B Tenaga Listrik
+Terminal Penumpang Tipe B
+Tenaga Listrik
 - Terminal Penumpang Tipe C
 Sistem Jaringan Telekomunikasi
 - Terminal Barang
 Jaringan Tetap
-Jembatan Timbang Infrastruktur Jaringan Tetap
+Jembatan Timbang
+Infrastruktur Jaringan Tetap
 DI Jembatan
 — Jaringan Tetap
 Jalan Arteri Primer Jaringan Bergerak
@@ -6836,28 +6827,25 @@ Sistem Jaringan Kereta Api
 — Jeringan Pengendalian Banjir
 • Staslun Penumpang
 Sistem Jaringan Prasarana lainnya
- Jaringan Jalur Kereta ApiAntarkota Sistem Penyediaan Air Minum (SPAM)
-Kabupaten
+Kabupaten  Jaringan Jalur Kereta ApiAntarkota Sistem Penyediaan Air Minum (SPAM)
 Sistem Jaringan Sungai, Danau, dan Penyeberangan • Unit Air Baku
 Pelabuhan Sungai dan Danau Pengumpan
-17 Unit Produksi
-Kampar Pelabuhan Penyeberangan Kelas Il
+Kampar 17 Unit Produksi
+Pelabuhan Penyeberangan Kelas Il
 • Unit Pelayanan
 Pelabuhan Penyeberangan Kelas IlI
 (5 Sumur Dangkal
 = Lintas Penyeberangan Antarnegara
 Sumur Pompa
  Lintas Penyeberangan Antarprovinsi
-Bak Penampungan Air Hujan
- Lintas Penyeberangan Antarkabupaten/Kota dalam
+ Lintas Penyeberangan Antarkabupaten/Kota dalam Bak Penampungan Air Hujan
 Provinsi —— Unit Distribusi
 = = = ===+ Lintas Penyeberangan dalam Kabupaten Sistem Pengelolaanair Limbah (SPAL)
 Infrastruktur Sistem Pengelolaan Air Limbah
 Sistem Jaringan Transportaai Laut • Domestik
 Pelabuhan Pengumpan Regional Sistem Pengelolaan Limbah Bahan Berbahaya dan
 Pelabuhan Pengumpul Beracun (83)
-Sistem Pengelolaan Limbah Bahan Berbahaya dar
-Pelabuhan Pangumpan Lokal
+Pelabuhan Pangumpan Lokal Sistem Pengelolaan Limbah Bahan Berbahaya dar
 Beracun (83)
 Sa Pangkalan Pendaratan Ikan Sistem Jaringan Persampahan
 Bandar Udara Umum dan Bandar Udara Khusus (e) Stasiun Peralihan Antara (SPA)
@@ -6867,7 +6855,8 @@ Sistem Jaringan Energi Tempat Penampungan Sementara (TPS)
 Jaringan infrastruktur Minyak dan Gas Tempat Pemrosesan Akhir (TPA)
 Infrastruktur Minyak dan Gas Bumi Sistem Jaringan Evakuasi Bencana
 Jaringan yang Menyalurkan Minyak dan Gas Tempat Evakuasi Bencana
-umi d ngolahan  Jalur Evakuasi Bencana
+umi d ngolahan
+ Jalur Evakuasi Bencana
 n Gas Sistem Dralnase
  Jaringan Drainase Primer
  Jaringan Drainase Sekunder
@@ -6876,15 +6865,11 @@ can Regara di Provinal Rinis dan Pi vinal kap can Rinu,
 *
 Mengetahui,
 ALIS
-101* 10.00 BT 1011 15.00 BT
-1011 0.00 BT 101* 5,00 BT
-736000 744000
-728000
+1011 0.00 BT 101* 5,00 BT 101* 10.00 BT 1011 15.00 BT
+728000 736000 744000
 
-768000 776000
-752000 0000
-1011 20,00 BT 1011 25.00 BT 101* 30,00 BT
-101° 15,00 87
+752000 0000 768000 776000
+101° 15,00 87 1011 20,00 BT 1011 25.00 BT 101* 30,00 BT
 PEMERINTAH KABUPATEN BENGKALIS
 PROVINSI RIAU
 LAMPIRAN II
@@ -6912,12 +6897,14 @@ Ibukota Kecamatan - Batas Kabupaten Badan Air
 Batas Kecamatan
 RENCANA STRUKTUR RUANG
 Jaringan Infrastruktur Ketenagalistrikan
-Sistem Pusat Permukiman
-Kabupaten 3 Pembangiit Listrik Tenaga Diesel (PLTD)
+Kabupaten Sistem Pusat Permukiman
+3 Pembangiit Listrik Tenaga Diesel (PLTD)
 Pusat Kegiatan Wilayah (PKW) Pembangkit Listrik Tenaga Gas (PLTG)
-Siak Pusat Kegiatan Strategis Nasional (PKSN) Pembangkit Listrik Tenaga Bayu (PLTB)
+Siak Pembangkit Listrik Tenaga Bayu (PLTB)
+Pusat Kegiatan Strategis Nasional (PKSN)
 Pembangakit Listrlk Tenaga Surya (PLTS)
-Pusat Kegiatan Lokal (PKL) 3 Pembangkit Listrik Tenaga Mini Hidro (PLTMH)
+Pusat Kegiatan Lokal (PKL) Pembangkit Listrik Tenaga Mini Hidro (PLTMH)
+3
 Pusat Pelayanan Kawasan Pembangkit Listrik Lainnya
 A Pusat Pelayanan Lingkungan Gerdu Listrik
  = Saluran Udara Tegangan Tinggi (SUTT)
@@ -6925,7 +6912,8 @@ Sistem Jaringan Transportasi
 - - - - Saluran Transmisl Lainnya
 Sistem Jaringan Jalan
 __ Jaringan Pipa/Kabel Bawah Laut Penyaluran
-- Terminal Penumpang Tipe B Tenaga Listrik
+- Terminal Penumpang Tipe B
+Tenaga Listrik
 - Terminal Penumpang Tipe C
 Sistem Jaringan Telekomunikasi
 - Terminal Barang
@@ -6941,15 +6929,13 @@ Jalan Lokal Primer Sistem Jaringan Sumber Daya Air
 Jalan Lokal Sekunder Sistem Jaringan Irigasi
 Jalan Lingkungan Primer  Jaringan lrigasi Primer
 Jalan Lingkungan Sekunder h Jaringan Irigasi Sekunder
- Jaringan Irigasi Tersier
-Jalen Tol
+Jalen Tol  Jaringan Irigasi Tersier
 Sistem Jaringan Pengendalian Banjir
 Sistem Jaringan Kereta Api
 — Jaringan Pengendalian Banjir
 3 Stasiun Penumpang
-Sistem Jaringan Prasarana lainnya
-8 + Jaringan Jalur Kereta Api Antarkota
-+ Sistem Penyedlaan Alr Minum (SPAM)
+8 Sistem Jaringan Prasarana lainnya
++ + Jaringan Jalur Kereta Api Antarkota Sistem Penyedlaan Alr Minum (SPAM)
 b Sistem Jaringan Sungal, Danau, dan Penyeberangan Unit Air Baku
 Pelabuhan Sungai dan Danau Pengumpan
 Unit Produksi
@@ -6969,8 +6955,8 @@ Sistem Jaringan Transportasl Laut •
 Domestik
 Pelabuhan Pengumpan Regional Sistem Pengelolaan Limbah Bahan Berbahaya dan
 Pelabuhan Pengumpul Beracun (83)
-Sistem Pengelolaan Limbah Bahan Berbahaya dar
-Pelabuhan Pengumpan Lokal ()
+Pelabuhan Pengumpan Lokal Sistem Pengelolaan Limbah Bahan Berbahaya dar
+()
 Beracun (83)
 • Pangkalan Pendaratan Ikan Sistem Jaringan Persampahan
 Bandar Udara Umum dan Bandar Udara Khusus (3) Stasiun Peralihan Antara (SPA)
@@ -6980,91 +6966,87 @@ Sistem Jaringan Energi Tempat Penampungan Sementara (TPS)
 Jaringan Infrastruktur Minyak dan Gas • Tempat Pemrosesan Akhir (TPA)
 (3) Infrastruktur Minyak dan Gas Bumi Sistem Jaringan Evakuasi Bencana
 Jaringan yang Menyalurkan Minyak dan Gas Tempat Evakuasi Bencana
-eng golahan — Jalur Evakuasi Bencana
-Kabupaten Gas
+eng golahan
+Kabupaten — Jalur Evakuasi Bencana
+Gas
 Sistem Drainase
  Jaringan Drainase Primer
- Jaringan Drainase Sekunder
-Kampar
+Kampar  Jaringan Drainase Sekunder
 badasan Negara di Provinali Riau dan Provinal Kapalautan Rinu,
 A Provinai Rius Tahun 2018-2546, den
 *
 ngétahui,
 NGKALIS
-101* 25,00 BT 101* 30,00' BT
-101* 15,00 BT 1011 20,00 871
-750000 768000 778000
-752000
+101* 15,00 BT 1011 20,00 871 101* 25,00 BT 101* 30,00' BT
+752000 750000 768000 778000
 
-800000
-101* 45,00 BT
-784
-101* 40,00 8T
-101* 30,00 BT 1011 35,00 87 PEMERINTAH KABUPATEN BENGKALIS
-PROVINSI RIAU
+784 800000
+101* 30,00 BT
+1011 35,00 87 101* 40,00 8T 101* 45,00 BT
+PEMERINTAH KABUPATEN BENGKALIS
 I
+PROVINSI RIAU
 LAMPIRAN II
 PERATURAN DAERAH KABUPATEN BENGKALIS
 NOMOR 1 TAHUN 2022
 TENTANG
 RENCANA TATA RUANG WILAYAH KABUPATEN BENGKALIS
 TAHUN 2022-2042
-PETA RENCANA STRUKTUR RUANG
-Kecamatan LEMBAR :0816-63
-Talang Muandau SKALA 1:50.000
+Kecamatan PETA RENCANA STRUKTUR RUANG
+Talang Muandau LEMBAR :0816-63
+SKALA 1:50.000
 1,5
 Universal Tranaverse Mercator
 : Grid Geografis dan Grid UTM Zone 47 N
-orizontal :Datum WGS 1984
-Datum
+Datum orizontal :Datum WGS 1984
 Datum  a) :Geoid EGM 2006
 DIAGRAM LOKASI
 an
-2 300 8
-0.007
+0.007 2 300 8
 K E T E R A N G A N
 Ibukota Pemerintahan Batas Administrasi Perairan
-- - Batas Laut Teritorial Garis Pantai
-(6) Ibukota Kabupaten/Kota
-- Batas Kabupaten Badan Air
-Ibukota Kecamatan
+(6) Ibukota Kabupaten/Kota - - Batas Laut Teritorial Garis Pantai
+Ibukota Kecamatan - Batas Kabupaten Badan Air
  Batas Kecamatan
 RENCANA STRUKTUR RUANG
 Jaringan infrastruktur Ketenagallstrikan
-Sistem Pusat Permukiman Pembangkit Listrik Tenaga Diesel (PLTD)
+Sistem Pusat Permukiman
+Pembangkit Listrik Tenaga Diesel (PLTD)
 Pusat Kegiatan Wilayah (PKW) 3 Pembangkit Listrik Tenaga Gas (PLTG)
-Pembangkit Listrik Tenaga Bayu (PLTB)
-Pusat Kegiatan Strategis Nasional (PKSN)
+Pusat Kegiatan Strategis Nasional (PKSN) Pembangkit Listrik Tenaga Bayu (PLTB)
 3 Pembangakit Listrik Tenaga Surya (PLTS)
 Pusat Kegiatan Lokal (PKL) 3 Pembangkit Lisbik Tenaga Mini Hidro (PLTMH)
 Pusat Pelayanan Kawasan 3 Pembangkit Listrik Lainnya
 A Pusat Pelayanan Lingkungan • Gardu Listrik
  \infty Saluran Udara Tegangan Tinggi (SUTT)
 Sistem Jaringan Transportasi
-— Saluran Transmiai Lainnya
-Sistem Jaringan Jalan __ Jaringan Pipa/Kabel Bawah Laut Penyaluran
-Kabupaten
+Kabupaten — Saluran Transmiai Lainnya
+Sistem Jaringan Jalan
+__ Jaringan Pipa/Kabel Bawah Laut Penyaluran
 - Terminal Penumpang Tipe B Tenaga Listrik
-Terminal Penumpang Tipe C Sistem Jaringan Telekomunikasi
-Siak Terminai Barang
+Siak Terminal Penumpang Tipe C
+Sistem Jaringan Telekomunikasi
+Terminai Barang
 Jaringan Tetap
-Fa Jombatan Timbang Infrastruktur Jaringan Tetap
-00 Jembatan — Jaringan Tetap
+Fa Jombatan Timbang
+Infrastruktur Jaringan Tetap
+00 Jembatan
+— Jaringan Tetap
 Jalan Arteri Primer Jaringan Bergerak
 Jalan Kolektor Primer (d) Jaringan Bergerak Seluler
 Jalan Kolektor Sekunder Jaringan Bergerak Terestrial
 Jalan Lokal Primer Sistem Jaringan Sumber Daya Air
 Jalan Lokal Sekunder Sistem Jaringan Irigasi
- Jaringan Irigasi Primer
-Jalan Lingkungan Primer
- Jaringan Irigasi Sekunder
-Jalan Lingkungan Sekunder
- Jaringan Irigasi Tersler
-Jalan Tol
+Jalan Lingkungan Primer  Jaringan Irigasi Primer
+Jalan Lingkungan Sekunder  Jaringan Irigasi Sekunder
+Jalan Tol  Jaringan Irigasi Tersler
 Sistem Jaringan Pengendallan Banjir
-Sistem Jaringan Kereta Api — Jaringan Pengendalian Banjir
-3 • Stasiun Penumpang Sistem Jaringan Prasarana lainnya
-8 → Jaringan Jalur Kereta Api Antarkota Sistem Penyediaan Air Minum (SPAM)
+Sistem Jaringan Kereta Api
+— Jaringan Pengendalian Banjir
+3 • Stasiun Penumpang
+Sistem Jaringan Prasarana lainnya
+8 → Jaringan Jalur Kereta Api Antarkota
+Sistem Penyediaan Air Minum (SPAM)
 Slstem Jaringan Sungal, Danau, dan Penyeberangan • Unit Alr Baku
 Pelabuhan Sungai dan Danau Pengumpan
 84 Unit Produksi
@@ -7078,24 +7060,24 @@ Pelabuhen Penyeberangan Kelas Ill
 Bak Penampungan Air Hujan
 _Lintas Penyeberangan Antarkabupaten/Kota dalem
 Provinsi — Unit Distribusi
-Sistem Pengeiolaanair Limbah (SPAL)
-» = ===== Lintas Penyeberangan dalam Kabupaten
+» = ===== Lintas Penyeberangan dalam Kabupaten Sistem Pengeiolaanair Limbah (SPAL)
 Infrastruktur Sistem Pengelolaan Air Limbah
 Sistem Jaringan Transportasi Laut Domestik
 Pelabuhan Pengumpan Regional Sistem Pengelolaan Limbah Bahan Berbahaya dan
+Pelabuhan Pengumpul Beracun (B3)
+Pelabuhan Pengumpan Lokal Sistem Pengelolaan Limbah Bahan Berbahaya dar
+5
 Beracun (B3)
-Pelabuhan Pengumpul
-Sistem Pengelolaan Limbah Bahan Berbahaya dar
-Pelabuhan Pengumpan Lokal 5 Beracun (B3)
 Pangkalan Pendaratan Ikan Sistem Jaringan Persampahan
 Bandar Udara Umum dan Bandar Udara Khusus () Stasiun Peralihan Antara (SPA)
-Tempat Pengelolsan Sampah Reuse, Reduce.
- Bandar Udara Khusus (8) Recycle (TPS3R)
+ Bandar Udara Khusus Tempat Pengelolsan Sampah Reuse, Reduce.
+(8) Recycle (TPS3R)
 Sistem Jaringan Energi (2) Tempat Penampungan Sementara (TPS)
 Jaringan Infrastruktur Minyak dan Gas () Tempat Pemrosesan Akhir (TPA)
 Infrastruktur Minyak dan Gas Bumi Sistem Jaringan Evakuasi Bencana
 Jaringan yang Menyalurkan Minyak dan Gas X Tempat Evakuasi Bencana
-Bumi dari Fasitentitoksi-Kilang Pengolahan – Jalur Evakuasi Bencana
+Bumi dari Fasitentitoksi-Kilang Pengolahan
+– Jalur Evakuasi Bencana
 dan Gas Sistem Drainase
 - Jaringan Drainase Primer
  Jaringan Drainase Sekunder
@@ -7104,17 +7086,15 @@ Wasyah Provinsi Riou Tahun 2018-2008, den
 *
 Mefgetahui,
 ENGKALIS
-101* 45,00 BT
-101* 40.00' BT
-101* 30,00 BT 1011 35,001 BT 800000
-784000 792000
+101* 30,00 BT 1011 35,001 BT
+101* 40.00' BT 101* 45,00 BT
+784000 792000 800000
 
-832000
-82400 102' 0,00 8T
-808000 818000 101* 55,00 BT
-1011 45,00 BT 1011 50,00 BT et PEMERINTAH KABUPATEN BENGKALIS
-PROVINSI RIAU
-Kecamatan
+808000
+1011 45,00 BT 818000 82400 832000
+1011 50,00 BT 101* 55,00 BT 102' 0,00 8T
+et PEMERINTAH KABUPATEN BENGKALIS
+Kecamatan PROVINSI RIAU
 Siak Kecil
 LAMPIRAN II
 PERATURAN DAERAH KABUPATEN BENGKALIS
@@ -7128,81 +7108,82 @@ SKALA 1:50.000
 Km
 Universal Tranoverso Mercator
 : Grid Geografls dan Grid UTM Zona 47 N
-onta Datum WGS 98
-Datur
-d EGM 200
-Da
+Datur onta Datum WGS 98
+Da d EGM 200
 DIAGRAM LOKASI
 K E T E R A N G A N
-Batas Administrasi Perairan
-Ibukota Pemerintahan
- - Betas Laut Teritorial Garis Pantai
-(e) Ibukota Kabupaten/Kota
-- Batas Kabupaten Badan Air
-o Ibukota Kecamatan
+Ibukota Pemerintahan Batas Administrasi Perairan
+(e) Ibukota Kabupaten/Kota  - Betas Laut Teritorial Garis Pantai
+o Ibukota Kecamatan - Batas Kabupaten Badan Air
 – Batas Kecamatan
 RENCANA STRUKTUR RUANG
 Jaringan Infrastruktur Ketenagalistrikan
-Sistem Pusat Permukiman Pembangkit Listrik Tenaga Diesel (PLTD)
+Sistem Pusat Permukiman
+Pembangkit Listrik Tenaga Diesel (PLTD)
 Pusat Kegiatan Wlayah (PKW) 3 Pembangkit Listrik Tanaga Gas (PLTG)
-Pembangkit Listrik Tenaga Bayu (PLTB)
-Pusat Kegiatan Strategis Nasional (PKSN)
+Pusat Kegiatan Strategis Nasional (PKSN) Pembangkit Listrik Tenaga Bayu (PLTB)
 f Pembangakit Listrik Tenaga Surya (PLTS)
-Pusat Kegiatan Lokal (PKL) 3 Pembangkit Listrik Tenaga Mini Hidro (PLTMH)
+Pusat Kegiatan Lokal (PKL)
+3 Pembangkit Listrik Tenaga Mini Hidro (PLTMH)
 A Pusat Pelayanan Kawasan 3 Pembangkit Listrik Lainnya
+Kabupaten
 Pusat Pelayanan Lingkungan • Gardu Listrik
-Kabupaten Saluran Udara Tegangan Tinggi (SUTT)
-Sistem Jaringan Transportasi  =— Saluran Transmisi Lainnya
-Sistem Jaringan Jalan __ Jaringan Pipa/Kabel Bawah Laut Penyaluran
-Siak
-- Terminal Penumpang Tipe B Tenaga Listrik
-Terminal Penumpang Tipe C Sistem Jaringan Telekomunikasi
-Terminal Barang Jaringan Tetap
-Jembatan Timbang Infrastruktur Jaringan Tetəp
-DI Jembatan — Jaringan Tetap
+Sistem Jaringan Transportasi Saluran Udara Tegangan Tinggi (SUTT)
+Siak  =— Saluran Transmisi Lainnya
+Sistem Jaringan Jalan
+Terminal Penumpang Tipe B __ Jaringan Pipa/Kabel Bawah Laut Penyaluran
+-
+Tenaga Listrik
+Terminal Penumpang Tipe C
+Sistem Jaringan Telekomunikasi
+Terminal Barang
+Jaringan Tetap
+Jembatan Timbang
+Infrastruktur Jaringan Tetəp
+DI Jembatan
+— Jaringan Tetap
 Jalan Arter Primer Jaringan Bergerak
 Jalan Kolektor Primer Jaringan Bergerak Seluler
 Jalan Kolektor Sekunder Jaringan Bergerak Terestrial
 Jalan Lokal Primer Sistem Jaringan Sumber Daya Air
 8 Jalan Lokal Sekunder Sistem Jaringan Irigasi
- Jaringan Irigasi Primer
-Jalan Lingkungan Primet
- Jaringan Irigasi Sekunder
-Jalan Lingkungan Sekunder
- Jaringan Irigasi Tersier
-• Jalan Tol
-Sistem Jaringan Pengendallan Banjir
-Sistem Jaringan Kereta Api  Jaringan Pengendalian Banjir
-E Staslun Penumpang Sistem Jaringan Prasarana lainnya
-8 → Jaringan Jalur Kereta Api Antarkota Sistem Penyediaan Alr Minum (SPAM)
+Jalan Lingkungan Primet  Jaringan Irigasi Primer
+Jalan Lingkungan Sekunder  Jaringan Irigasi Sekunder
+• Jalan Tol  Jaringan Irigasi Tersier
+Sistem Jaringan Kereta Api Sistem Jaringan Pengendallan Banjir
+ Jaringan Pengendalian Banjir
+E Staslun Penumpang
+8 Sistem Jaringan Prasarana lainnya
+→ Jaringan Jalur Kereta Api Antarkota Sistem Penyediaan Alr Minum (SPAM)
 Sistem Jaringan Sungai, Danau, dan Penyeberangan Unlt Alr Baku
-Pelabuhan Sungai dan Danau Pengumpan Unit Produksi
+Pelabuhan Sungai dan Danau Pengumpan
+Unit Produksi
 Pelabuhan Penyeberangan Kelas II
-• Unit Pelayanan
-Pelabuhan Penyeberangan Kelas III
+Pelabuhan Penyeberangan Kelas III • Unit Pelayanan
 o Sumur Dangkal
 = Lintas Penyeberangan Antarnegara
 (6 Sumur Pompa
-. Lintas Penyeberangan Antarprovinsi Bak Penampungan Air Hujan
-__ Lintas Penyeberangen Antarkabupaten/Kota dalım
+. Lintas Penyeberangan Antarprovinsi
+__ Lintas Penyeberangen Antarkabupaten/Kota dalım Bak Penampungan Air Hujan
 Provinsi — Unit Distribusi
-Sistem Pengeiolaanair Limbah (SPAL)
-= = ===== Lintas Penyeberangan dalam Kabupaten Infrastruktur Sistem Pengelolaan Air Limbah
-Sistem Jaringan Transportael Laut • Domestik
+= = ===== Lintas Penyeberangan dalam Kabupaten Sistem Pengeiolaanair Limbah (SPAL)
+Infrastruktur Sistem Pengelolaan Air Limbah
+Sistem Jaringan Transportael Laut •
+Domestik
 Pelabuhan Pengumpan Regional Sistem Pengelolaan Limbah Bahan Berbahaya dan
-Beracun (B3)
-Pelabuhan Pengumpul
-Sistem Pengelolaan Limbah Bahan Berbahaya dar
-Pelabuhan Pengumpan Lokal Beracun (83)
+Pelabuhan Pengumpul Beracun (B3)
+Pelabuhan Pengumpan Lokal Sistem Pengelolaan Limbah Bahan Berbahaya dar
+Beracun (83)
 Pangkalan Pendaratan Ikan Sistem Jaringan Persampahan
 Bandar Udara Umum dan Bandar Udara Khusus Stasiun Peralihan Antara (SPA)
-Tempat Pengelolaan Sampah Reuse, Reduce,
-Bandar Udara Khusus (e) Recycle (TPS3R)
+Bandar Udara Khusus Tempat Pengelolaan Sampah Reuse, Reduce,
+(e) Recycle (TPS3R)
 Sistem Jaringan Energi (8) Tempat Penampungan Sementora (TPS)
 Jarlngan Infrastruktur Minyak dan Gas Tempat Pemrosesan Akhir (TPA)
 Infrastruktur Minyak dan Gas Bumi Sistem Jaringan Evakuasi Bencana
 Jaringan yang Menyalurkan Minyak dan Gas Tempat Evakuasi Bencana
-Pengolahan Jalur Evakuasi Bencana
+Pengolahan
+Jalur Evakuasi Bencana
 n Gas Sistem Drainase
  Jaringan Drainase Primer
  Jaringan Drainase Sekunder
@@ -7210,18 +7191,15 @@ Perbatanan Nagara di Provinal Rias dan Provital Kepulinuan Rinu,
 Sing Waspah Provina Riu Tahun 2018-2008, den
 Mengetahui,
 ALIS
-102 0,00 BT
-161. 55.00 BT 832000
-101" 45,00 BT 101° 50,00 BT 824000
-808000 816000
+101" 45,00 BT
+808000 101° 50,00 BT 161. 55.00 BT 102 0,00 BT
+816000 824000 832000
 
-712000 720000
-69600 100° 55.00 BT 101° 0,00 BT
-100° 45,00 BT 100° 50,00 BT
-PEMERINTAH KABUPATEN BENGKALIS
-Kecamatan Bathin Solapan-
-3 Kabupaten Rokan Hilir  PROVINSI RIAU
-5 3
+69600 712000 720000
+100° 45,00 BT 100° 50,00 BT 100° 55.00 BT 101° 0,00 BT
+3 Kecamatan Bathin Solapan- PEMERINTAH KABUPATEN BENGKALIS
+Kabupaten Rokan Hilir 
+5 3 PROVINSI RIAU
 LAMPIRAN II
 PERATURAN DAERAH KABUPATEN BENGKALIS
 NOMOR 1 TAHUN 2022
@@ -7257,16 +7235,19 @@ Pembangakit Listrik Tenaga Surya (PLTS)
 Pusst Kegiatan Lokal (PKL) Pembangkit Listrik Tenaga Mini Hidro (PLTMH)
 Pusat Pelayanan Kawasan 3 Pembangkit Listrik Lainnya
 Pusat Pelayanan Lingkungan Gerdu Listrik
-Kabupaten → =— Saluran Udara Tegangan Tinggi (SUTT)
+Kabupaten
+→ =— Saluran Udara Tegangan Tinggi (SUTT)
 Sistem Jaringan Transportasi
   Saluran Transmisi Lainnya
 Siatem Jaringan Jalan
-__ Jaringan Pipa/Kabel Bawah Laut Penyaluran
-Rokan Hulu - Terminal Penumpang Tipe B Tenaga Listrik
+Rokan Hulu __ Jaringan Pipa/Kabel Bawah Laut Penyaluran
+- Terminal Penumpang Tipe B Tenaga Listrik
 Terminal Penumpang Tipe C
 Sistem Jaringan Telekomunikasi
-Terminal Barang Jaringan Tetap
-Jembatan Timbang (4) Infrastruktur Jaringan Tetap
+Terminal Barang
+Jaringan Tetap
+Jembatan Timbang
+(4) Infrastruktur Jaringan Tetap
 D0 Jembatan
 Jaringan Tetap
 Jalan Artari Primer Jaringan Bergerak
@@ -7278,10 +7259,10 @@ Jalan Lokal Sekunder Sistem Jaringan Irigasi
 Jalan Lingkungan Primer  Jaringan Irigasi Primer
 Jalan Lingkungan Sekunder  Jaringan Irigasi Sekunder
 Jalan Tol  Jaringan Irigasi Tersier
-Sistam Jaringan Pengendalian Banjir
-Sistem Jaringan Kereta Api
+Sistem Jaringan Kereta Api Sistam Jaringan Pengendalian Banjir
 – Jaringan Pengendalian Banjir
-Stasiun Penumpang Sistem Jaringan Prasarana lainnya
+Stasiun Penumpang
+Sistem Jaringan Prasarana lainnya
 → Jaringan Jalur Kereta Api Antarkota Sistem Penyediaan Air Minum (SPAM)
 Sistem Jaringan Sungal, Danau, dan Penyeberangan • Unit Alr Baku
 Pelabuhan Sungai dan Danau Pengumpan
@@ -7291,29 +7272,32 @@ Kabupaten Unit Pelayanan
 Pelabuhan Penyeberangan Kelas III
 Sumur Dangkai
 = Lintas Penyeberangan Antarnegara
-Sumur Pompa
-Siak → Lintas Penyeberangan Antarprovinsi
-Bak Penampungan Air Hujan
-__ Lintas Penyeberangan Antarkabupaten/Kota dalam
+Siak Sumur Pompa
+→ Lintas Penyeberangan Antarprovinsi
+__ Lintas Penyeberangan Antarkabupaten/Kota dalam Bak Penampungan Air Hujan
 Provinsi — Unit Distribusi
 = ====== Lintas Penyeberangan dalam Kabupaten Sistem Pengelolaanair Limbah (SPAL)
 Infrastruktur Sistem Pengelolaan Air Limbeh
-Sistem Jaringan Transportaai Laut Domestik
+Sistem Jaringan Transportaai Laut
+Domestik
 Pelabuhan Pengumpan Regional Sistem Pengelolaan Limbah Bahan Berbahaya dan
 Pelabuhan Pengumpul Beracun (B3)
-Sistem Pengelolaan Limbah Bahan Berbahaya dar
-Pelabuhan Pengumpan Lokal (9)
+Pelabuhan Pengumpan Lokal Sistem Pengelolaan Limbah Bahan Berbahaya dar
+(9)
 Beracun (83)
 Pangkalan Pendaratan ikan Sistem Jaringan Persampahan
 Bandar Udara Umum dan Bandar Udara Khusus Stasiun Peralihan Antara (SPA)
 Bandar Udara Khusus Tempat Pengelolsan Sampah Reuse, Reduce,
-(4) Recycle (TPS3R)
+(4)
+Recycle (TPS3R)
 Sistem Jaringan Energi Tempat Penampungan Sementara (TPS)
 Jaringan Infrastruktur Minyak dan Gas (6) Tempat Pemrosesan Akhir (TPA)
 Infrastruktur Minyak dan Gas Bumi Sistem Jaringan Evakuasi Bencana
 Jaringan yang Menyalurkan Minyak dan Gas z Tempat Evakuasi Bencana
-Bumi dari Fasilitas Ecoduksi-Kilang Pengolahan - Jalur Evakuasi Bencana
-ing Menyelura mia dan Gas Sistem Drainase
+Bumi dari Fasilitas Ecoduksi-Kilang Pengolahan
+- Jalur Evakuasi Bencana
+ing Menyelura mia dan Gas
+Sistem Drainase
 un duksistempt
  Jaringan Drainase Primer
  Jaringan Drainase Søkunder
@@ -7321,20 +7305,18 @@ tanan Negara di Provinal Riau dan Provinel Kopulatian Hiau,
 Buyah Provinsi Risu Tahun 2018-2008, dan
 Mengetahui,
 NGKALIS
-100' 55,00 BT 101° 0,00 BT
-100* 45,00 BT 100 50,00 87 720000
-704000 712000
-696000
+100* 45,00 BT 100 50,00 87 100' 55,00 BT 101° 0,00 BT
+696000 704000 712000 720000
 
-101" 15,00 BT
-101 0,00 BT 101* 5,00 BT PEMERINTAH KABUPATEN BENGKALIS
-2
-Kecamatan Bathin Solapan PROVINSI RIAU
-LAMPIRAN II
+101 0,00 BT
+101* 5,00 BT 101" 15,00 BT
+Kecamatan Bathin Solapan 2 PEMERINTAH KABUPATEN BENGKALIS
+PROVINSI RIAU
+Kabupaten” LAMPIRAN II
 PERATURAN DAERAH KABUPATEN BENGKALIS
-Kabupaten” NOMOR 1 TAHUN 2022
+Rokan Hulu NOMOR 1 TAHUN 2022
 TENTANG
-Rokan Hulu RENCANA TATA RUANG WILAYAH KABUPATEN BENGKALIS
+RENCANA TATA RUANG WILAYAH KABUPATEN BENGKALIS
 TAHUN 2022-2042
 PETA RENCANA STRUKTUR RUANG
 LEMBAR :0817-21
@@ -7342,29 +7324,25 @@ SKALA 1:50.000
 1,5
 Km
 : Universal Transverse Mercat
-: Grid Geografis dan Grid UTM Zona 47 N
-Sistem Grid
+Sistem Grid : Grid Geografis dan Grid UTM Zona 47 N
 Datum Hortzontal : Datum WG5 1984
 Datım Vertika : Geoid EGM 2008
-DIAGRAM LOKASI
 Kecamatan
+DIAGRAM LOKASI
 - Mandau
 Lokasi Ya Dipetakan
 1011 10, 17 4021 22.07 WT
 K E T E R A N G A N
-Batas Administrasi Perairan
-Ibukota Pemerintahan
- - - - Batas Laut Teritorial Garis Pantal
-(6) Ibukota Kabupaten/Kota
-- Batas Kabupaten  Badan Air
-Ibukota Kecamatan
+Ibukota Pemerintahan Batas Administrasi Perairan
+(6) Ibukota Kabupaten/Kota  - - - Batas Laut Teritorial Garis Pantal
+Ibukota Kecamatan - Batas Kabupaten  Badan Air
 Batas Kecamatan
 RENCANA STRUKTUR RUANG
 Jaringan Infrastruktur Ketenagallstrlkan
-Sistem Pusat Permukiman 3. Pembangkit Listrik Tenaga Diesel (PLTD)
+Sistem Pusat Permukiman
+3. Pembangkit Listrik Tenaga Diesel (PLTD)
 Pusat Kegiatan Wilayah (PKW) 3. Pembangkit Listrik Tenaga Gas (PLTG)
-3 Pembangkit Listrik Tenaga Bayu (PLTB)
-Pusat Kegiatan Strategis Nasional (PKSN)
+Pusat Kegiatan Strategis Nasional (PKSN) 3 Pembangkit Listrik Tenaga Bayu (PLTB)
 8. Pembangakit Listrik Tenaga Surya (PLTS)
 Pusat Kegiatan Lokal (PKL) Pəmbangkit Listrik Tenaga Mini Hidro (PLTMH)
 Pusat Pelayanan Kawasan 3. Pembangkit Listrik Lainnya
@@ -7372,27 +7350,32 @@ Pusat Pelayanan Lingkungan • Gardu Lstrik
  =\infty Saluran Udara Tegangan Tinggi (SUTT)
 Sistem Jaringan Transportasi
 - - Saluran Tranamisi Lainnya
-Sistem Jaringan Jalan __ Jaringan Pipa/Kabel Bawah Laut Penyaluran
-- Terminal Penumpang Tipe B Tenaga Listrik
-- Terminal Penumpang Tipe C Sistem Jaringan Telekomunikasi
-- Terminal Barang Jaringan Tetap
-52 Jembatan Timbang [4] Infrastruktur Jaringan Tetap
-Jembatan Jaringan Totap
+Sistem Jaringan Jalan
+__ Jaringan Pipa/Kabel Bawah Laut Penyaluran
+- Terminal Penumpang Tipe B
+Tenaga Listrik
+- Terminal Penumpang Tipe C
+Sistem Jaringan Telekomunikasi
+- Terminal Barang
+Jaringan Tetap
+52 Jembatan Timbang
+[4] Infrastruktur Jaringan Tetap
+Jembatan
+Jaringan Totap
 Jalan Arteri Primer Jaringan Bergerak
+Kecamatan _
 Jalan Kolektor Primer Jaringan Bergerak Seluler
-Kecamatan _ • Jaringan Bergerak Terestrial
-Jalan Kolektor Sekunder
-Pinggir Jalan Lokal Primer Sistem Jaringan Sumber Daya Air
+Pinggir Jalan Kolektor Sekunder • Jaringan Bergerak Terestrial
+Jalan Lokal Primer Sistem Jaringan Sumber Daya Air
 Jalan Lokal Sekunder Sistem Jaringan Irigasl
- Jaringan lrigasi Primer
-Jalan Lingkungan Primer
- Jaringan lrigasi Sekunder
-Jalan Lingkungan Sekundar
- Jaringan Irigasi Tersier
-– Jalan Tol
-EI Sistem Jaringan Pengendallan Banjir
-Sistem Jaringan Kereta Api — Jaringan Pengendalian Banjir
-E Stasiun Penumpang Sistem Jaringan Prasarana lainnya
+Jalan Lingkungan Primer  Jaringan lrigasi Primer
+Jalan Lingkungan Sekundar  Jaringan lrigasi Sekunder
+– Jalan Tol  Jaringan Irigasi Tersier
+EI
+Sistem Jaringan Kereta Api Sistem Jaringan Pengendallan Banjir
+— Jaringan Pengendalian Banjir
+E Stasiun Penumpang
+Sistem Jaringan Prasarana lainnya
 → Jaringan Jalur Kereta Api Antarkota Sistem Penyediaan Air Minum (SPAM)
 Sistem Jaringan Sungal, Danau, dan Penyeberangan • Unlt Alr Baku
 Pelabuhan Sungai dan Danau Pengumpan
@@ -7407,47 +7390,45 @@ Pelabuhan Penyeberangan Kelas III
 Bak Penampungan Air Hujan
 _ Lintas Penyeberangan Antarkabupaten/Kota dalam
  Unit Distribusi
-Sistem Pengelolaanair Limbah (SPAL)
-= = ====+ Lintas Penyeberangan dalam Kabupaten
+= = ====+ Lintas Penyeberangan dalam Kabupaten Sistem Pengelolaanair Limbah (SPAL)
 Infrastruktur Sistem Pengelolaan Air Limbah
 Sistem Jaringan Transportasi Laut Domestik
 Pelabuhen Pengumpan Reglonal Sistem Pengelolaan Limbah Bahan Berbahaya dan
+Pelabuhan Pengumpul Beracun (B3)
+Pelabuhan Pangumpan Lokal Sistem Pengelolaan Limbah Bahan Berbahaya dar
 Beracun (B3)
-Pelabuhan Pengumpul
-Sistem Pengelolaan Limbah Bahan Berbahaya dar
-Pelabuhan Pangumpan Lokal Beracun (B3)
 Pangkalan Pendaratan Ikan Sistem Jaringan Persampahan
 Bandar Udara Umum dan Bandar Udara Khusus Stasiun Peralihan Antara (SPA)
-Tempat Pengelolaan Sampah Reuse, Reduce.
- Bandar Udara Khusus (6) Recycle (TPS3R)
+ Bandar Udara Khusus (6) Tempat Pengelolaan Sampah Reuse, Reduce.
+Recycle (TPS3R)
 Sistem Jaringan Energi Tempat Penampungan Sementara (TPS)
 Jaringan Infrastruktur Minyak dan Gas Tempat Pemrosesan Akhir (TPA)
 (8) Infrastruktur Minyak dan Gas Bumi Sistem Jaringan Evakuasi Bencana
 Jaringan yang Menyalurkan Minyak dan Gas Tempat Evakunsi Bencana
-Bumi dari Ea ag Pengolahan  Jalur Evakuasi Bencaha
-yalurkan dinyak Gas Sistem Drainase
+Bumi dari Ea ag Pengolahan
+ Jalur Evakuasi Bencaha
+yalurkan dinyak Gas
+Sistem Drainase
  Jaringan Drainase Primer
  Jaringan Drainase Sekunder
+Kabupaten
 batanan Negara di Provinal Riau dan Provinal Kepubauen Riau,
-Kabupaten ayat Provinsi fina Tahun 2018-2038, den
+Siak ayat Provinsi fina Tahun 2018-2038, den
 R
-Siak
 Nengetahui,
 GKALIS
-101* 15,00 BT
-101 10.00 BT
-101° 0,00 BT 101" 5,00 BT 744000
-728000 735000
+101° 0,00 BT
+101" 5,00 BT 101 10.00 BT
+728000 101* 15,00 BT
+735000 744000
 
-778000
-750000 88 00 101" 30,00 BT
-1011 20,00 87 1011 25.00 BT
-101" 15,00 BT
+750000 88 00 778000
+101" 15,00 BT 1011 20,00 87 1011 25.00 BT 101" 30,00 BT
 PEMERINTAH KABUPATEN BENGKALIS
 PROVINSI RIAU
 Kecamatan
-LAMPIRAN II
-Mandau PERATURAN DAERAH KABUPATEN BENGKALIS
+Mandau LAMPIRAN II
+PERATURAN DAERAH KABUPATEN BENGKALIS
 NOMOR 1 TAHUN 2022
 TENTANG
 RENCANA TATA RUANG WILAYAH KABUPATEN BENGKALIS
@@ -7463,8 +7444,7 @@ Datum Ver : Geold EGM 2008
 DIAGRAM LOKASI
 K E T E R A N G A N
 |bukota Pemerintahan Batas Administrasi Peralran
-- - Batas Laut Teritorial Garis Pantai
-(6) Ibukota Kabupaten/Kota
+(6) Ibukota Kabupaten/Kota - - Batas Laut Teritorial Garis Pantai
 Ibukota Kecamatan - Batas Kabupaten Badan Air
 → Batas Kecamatan
 RENCANA STRUKTUR RUANG
@@ -7472,11 +7452,9 @@ Jaringan Infrastruktur Ketenagalistrikan
 Sistem Pusat Permukiman
 3 Pembangkit Listrik Tenage Diesel (PLTD)
 Pusat Kegiatan Wilayah (PKW) Pembangkit Listrik Tenaga Ges (PLTG)
-Pembangkit Listrik Tenaga Bayu (PLTB)
-Pusat Kegiatan Strategis Nasional (PKSN)
-Kecamatan Pembangakit Listrik Tenaga Surya (PLTS)
-Pusat Kegiatan Lokal (PKL) Pembangkit Listrik Tenaga Mini Hidro (PLTMH)
-Pinggir
+Kecamatan Pusat Kegiatan Strategis Nasional (PKSN) Pembangkit Listrik Tenaga Bayu (PLTB)
+Pembangakit Listrik Tenaga Surya (PLTS)
+Pinggir Pusat Kegiatan Lokal (PKL) Pembangkit Listrik Tenaga Mini Hidro (PLTMH)
 Pusat Pelayanan Kawasan Pembangkit Listrik Lainnya
 Pusat Pelayanan Lingkungan • Gardu Llstrik
  = — Saluran Udara Tegangan Tinggi (SUTT)
@@ -7489,24 +7467,27 @@ Terminal Penumpang Tipe C
 Sistem Jaringan Telekomunikasi
 2 Terminal Barang
 Jaringan Tetap
-Jembatan Timbang Infrastrultur Jaringan Tetəp
-D0 Jembaten — Jaringan Tetap
+Jembatan Timbang
+Infrastrultur Jaringan Tetəp
+D0 Jembaten
+— Jaringan Tetap
 Jalan Arteri Primer Jaringan Bergerak
 Jalan Kolektor Primer Jaringan Bergerak Seluler
 Jalan Kolektor Sekunder Jaringan Bergerak Terestrial
 Jalan Lokal Primer Sistem Jaringan Sumber Daya Air
 Jalan Lokal Sekunder Sistem Jaringan irigasi
 Jalan Lingkungan Primer  Jaringan Irigasi Prlmer
- Jaringan lrigasi Sekunder
-Kecamatan Jalan Lingkungan Sekunder
- Jaringan irigasi Tersier
-• Jalan Tol
-Talang Muandau Sistem Jaringan Pengendalian Banjir
+Kecamatan Jalan Lingkungan Sekunder  Jaringan lrigasi Sekunder
+• Jalan Tol  Jaringan irigasi Tersier
+Talang Muandau
+Sistem Jaringan Pengendalian Banjir
 Sistem Jaringan Kereta Api
 — Jaringan Pengendalian Banjir
-3 E Stasiun Penumpang Sistem Jaringan Prasarana lainnya
+3 E Stasiun Penumpang
+Sistem Jaringan Prasarana lainnya
 → Jaringan Jalur Kerata ApiAntarkota Sistem Penyedlaan Air Minum (SPAM)
-2 Sistem Jaringan Sungai, Danau, dan Penyeberangan • Unit Air Baku
+2 Sistem Jaringan Sungai, Danau, dan Penyeberangan
+• Unit Air Baku
 Pelabuhan Sungai dan Danau Pengumpan
 Unit Produksi
 3 Pelabuhan Penyeberangan Kelas Il
@@ -7519,14 +7500,14 @@ Pelabuhan Penyeberangan Kelas IlI
 a Bak Penampungan Air Hujan
 ___ Lintas Penyeberangan Antarkabupsten/Kota dalam
 Provinsi — Unit Distribusi
-Sistem Pengelolaanair Limbah (SPAL)
-= =====+ Lintas Penyeberangan dalam Kabupaten
+= =====+ Lintas Penyeberangan dalam Kabupaten Sistem Pengelolaanair Limbah (SPAL)
 Infrastruktur Sistem Pengelolaan Air Limbah
-Sistem Jaringan Transportael Leut d Domestik
+Sistem Jaringan Transportael Leut d
+Domestik
 Pelabuhan Pengumpan Regional Sistem Pengelolaan Limbah Bahan Berbahaya dan
 Pelabuhan Pengumpul Beracun (B3)
-Sistem Pengelolaan Limbah Bahan Berbahaya dar
-Pelabuhan Pengumpan Lokal Beracun (83)
+Pelabuhan Pengumpan Lokal Sistem Pengelolaan Limbah Bahan Berbahaya dar
+Beracun (83)
 Pangkalan Pendaratan Ikan Sistem Jaringan Persampahan
 Bandar Udara Umum dan Bandar Udara Khusus Stasiun Peralihan Antara (SPA)
 Bandar Udara Khusus Tempat Pengelolaan Sampah Rouse, Reduce,
@@ -7535,32 +7516,29 @@ Sistem Jaringan Energi Tempat Penampungan Sementara (TPS)
 Jaringan Infrastruktur Minyak dan Gas • Tempat Pemrosesan Akhir (TPA)
 Infrastruktur Minyak dan Gas Bumi Sistem Jaringan Evakuasi Bencana
 Jaringan yang Menyalurkan Minyak dan Gas Tempat Evakuasi Bencana
-lahan  Jalur Evakuasi Bencana
+lahan
+ Jalur Evakuasi Bencana
 Sistem Dralnase
- Jaringan Drainase Primer
-Kabupaten
+Kabupaten  Jaringan Drainase Primer
  Jaringan Drainase Sekunder
-Siak n Niagara di Provinci Rieu dan Provinal Kapulkuun Riau,
+Siak
+n Niagara di Provinci Rieu dan Provinal Kapulkuun Riau,
 at Provina Risu Tahun 2010-2008, dan
 *
 engetahui,
 LIS
-101*30,00' 8T
-1011 20,00 BT 101* 25,00 BT 776000
-101" 15,00 BT 768000
-752000 750000
+101" 15,00 BT 1011 20,00 BT 101* 25,00 BT 101*30,00' 8T
+752000 750000 768000 776000
 
-000
-792000 101* 45,00 BT
-101" 40,00 BT
-1011 30,00 BT 101* 35,00 8T PEMERINTAH KABUPATEN BENGKALIS
-Vit
+1011 30,00 BT 792000 000
+101* 35,00 8T 101" 40,00 BT 101* 45,00 BT
+Vit PEMERINTAH KABUPATEN BENGKALIS
 PROVINSI RIAU
 LAMPIRAN II
-PERATURAN DAERAH KABUPATEN BENGKALIS
-Kecamatan NOMOR 1 TAHUN 2022
-TENTANG
-Siak Kecil RENCANA TATA RUANG WILAYAH KABUPATEN BENGKALIS
+Kecamatan PERATURAN DAERAH KABUPATEN BENGKALIS
+NOMOR 1 TAHUN 2022
+Siak Kecil TENTANG
+RENCANA TATA RUANG WILAYAH KABUPATEN BENGKALIS
 TAHUN 2022-2042
 PETA RENCANA STRUKTUR RUANG
 LEMBAR :0817-31
@@ -7568,86 +7546,86 @@ SKALA 1:50.000
 1,5
 Km
 : Universal Transverso Mertator
-: Grid Geografis den Grid UTM Zona 47 N
-Sistein Gr
-:Datm WGS 1984
-Datun Hortzontal
+Sistein Gr : Grid Geografis den Grid UTM Zona 47 N
+Datun Hortzontal :Datm WGS 1984
 Datum Vertikal : Geoid EGM 2008
 DIAGRAM LOKASI
 187
 K E T E R A N G A N
-Batas Administrasl Perairan
-Ibukota Pemerintahan
- - Batas Laut Teritorial Garis Pantai
-Kecamatan (6) Ibukota Kabupaten/Kota
-- Batas Kabupaten Badan Air
-Ibukota Kecamatan
-Talang Muandau - Batas Kecamatan
+Kecamatan Ibukota Pemerintahan Batas Administrasl Perairan
+(6) Ibukota Kabupaten/Kota  - Batas Laut Teritorial Garis Pantai
+Talang Muandau
+Ibukota Kecamatan - Batas Kabupaten Badan Air
+- Batas Kecamatan
 RENCANA STRUKTUR RUANG
 Jaringan Infrastruktur Ketenagalistrikan
-Sistem Pusat Permukiman Pømbangkit Listrik Tenaga Diesel (PLTD)
+Sistem Pusat Permukiman
+Pømbangkit Listrik Tenaga Diesel (PLTD)
 Pusat Kegiatan Wilayah (PKW) 8 Pembangkit Listrik Tenaga Gas (PLTG)
-Pembangkit Listrik Tenaga Bayu (PLTB)
-Pusat Kegiatan Strategis Nasional (PKSN)
+Pusat Kegiatan Strategis Nasional (PKSN) Pembangkit Listrik Tenaga Bayu (PLTB)
 Pembangakit Listrik Tenaga Surya (PLTS)
 Pusat Keglatan Lokal (PKL) 3 Pembangkit Listrik Tenaga Mini Hidro (PLTMH)
 Pusat Pelayanan Kawasan 3 Pəmbengkit Listrik Lainnya
 Pusat Pelayanan Lingkungan • Gardu Listrik
  \times— Saluran Udara Tegangan Tinggi (SUTT)
-Sistem Jaringan Transportasi  — Saluran Transmisi Lainnya
-Sistem Jaringan Jalan __ Jaringan Pipa/Kabel Bawah Laut Penyaluran
-- Terminal Penumpang Tipe B Tenaga Listrik
-Terminal Penumpang Tipe C Sistem Jaringan Telekomunikasi
-• Terminal Barang Jaringan Tetap
-52 Jembatan Timbang Infrastruktur Jaringan Tetap
-J0 Jembatan — Jaringan Tetap
+Sistem Jaringan Transportasi
+ — Saluran Transmisi Lainnya
+Sistem Jaringan Jalan
+Terminal Penumpang Tipe B __ Jaringan Pipa/Kabel Bawah Laut Penyaluran
+- Tenaga Listrik
+Terminal Penumpang Tipe C
+Sistem Jaringan Telekomunikasi
+• Terminal Barang
+Jaringan Tetap
+52 Jembatan Timbang
+Infrastruktur Jaringan Tetap
+J0 Jembatan
+— Jaringan Tetap
 – Jalan Arteri Primer Jaringan Bergerak
 Jalan Kolektor Primer (5) Jaringan Bergerak Seluler
 Jalan Kolektor Sekunder Jaringan Bergerak Terestrial
 Jalan Lokal Primer Sistem Jaringan Sumber Daya Air
 Jalan Lokal Sekunder Sistem Jaringan Irigasl
- Jaringan Irigasi Primer
-Jalan Lingkungan Primer
- Jaringan Irigasi Sekunder
-Jalan Lingkungan Sekunder
- Jaringan Irigasi Tersier
- Jalan Toi
-Sistem Jaringan Pengendallan Banjir
-Kabupaten Sistem Jaringan Kereta Api — Jaringan Pengendalian Banjit
-Stasiun Penumpang Sistem Jaringan Prasarana lainnya
-B + → Jaringan Jalur Kereta Api Antarkota Sistem Penyediaan Air Minum (SPAM)
-Siak
+Jalan Lingkungan Primer  Jaringan Irigasi Primer
+Jalan Lingkungan Sekunder  Jaringan Irigasi Sekunder
+ Jalan Toi  Jaringan Irigasi Tersier
+Kabupaten Sistem Jaringan Pengendallan Banjir
+Sistem Jaringan Kereta Api
+— Jaringan Pengendalian Banjit
+Stasiun Penumpang
+Sistem Jaringan Prasarana lainnya
+Siak B + → Jaringan Jalur Kereta Api Antarkota
+Sistem Penyediaan Air Minum (SPAM)
 Sistem Jaringan Sungai, Danau, dan Penyeberangan • Unit Air Baku
 Pelabuhan Sungai dan Danau Pengumpan
 Unit Produksi
 Pelabuhan Penyeberangan Keləs Il
-Unit Pelayanan
-Pelabuhan Penyeberangan Kelas IlI
+Pelabuhan Penyeberangan Kelas IlI Unit Pelayanan
 Sumur Dangkal
 = Lintas Penyeberangan Antarnegara
 Sumur Pompa
 • Lintas Penyeberangan Antarprovinsi
-Bak Penampungan Air Hujan
-중 _ Lintas Penyeberangan Antarkabupaton/Kots dalam
+중 Bak Penampungan Air Hujan
+_ Lintas Penyeberangan Antarkabupaton/Kots dalam
 Provinsi - Unit Distribusi
-Sistem Pengeiolaanair Limbah (SPAL)
-= ====== Lintas Penyeberangan dalam Kabupaten Infrastruktur Sistem Pengelolaan Air Limbah
-(o Sistem Jaringan Transportasi Laut Domestik
+(o = ====== Lintas Penyeberangan dalam Kabupaten Sistem Pengeiolaanair Limbah (SPAL)
+Infrastruktur Sistem Pengelolaan Air Limbah
+Sistem Jaringan Transportasi Laut Domestik
 Pelabuhan Pengumpan Regional Sistem Pengelolaan Limbah Bahan Berbahaya dan
-Beracun (B3)
-Pelabuhan Pengumpul
-Sistem Pengelolaan Limbah Bahan Berbahaya dar
-Pelabuhan Pengumpan Lokal Beracun (83)
+Pelabuhan Pengumpul Beracun (B3)
+Pelabuhan Pengumpan Lokal Sistem Pengelolaan Limbah Bahan Berbahaya dar
+Beracun (83)
 Pangkalan Pendaratan Ikan Sistem Jaringan Persampahan
 Bandar Udara Umum dan Bandar Udara Khusus 63 Staslun Peralihan Antara (SPA)
-Tempat Pengelolsan Sampah Reuse, Reduce,
-Bandar Udara Khusus (6)
+Bandar Udara Khusus Tempat Pengelolsan Sampah Reuse, Reduce,
+(6)
 Recycle (TPS3R)
 Sistem Jaringan Energi (2) Tempat Penampungan Sementara (TPS)
 Jaringan Infrastruktur Minyak dan Gas Tampat Pemrosesan Akhir (TPA)
 Infrastruktur Minyak dan Gas Bumi Sistem Jaringan Evakuasi Bencana
 Jaringan yang Menyalurkan Minyak dan Gas z Tempat Evakuasi Bencana
-Bumi dari Fasilia Downe na Pengolahan — Jalur Evakuasi Bencana
+Bumi dari Fasilia Downe na Pengolahan
+— Jalur Evakuasi Bencana
 Cas Sistem Drainase
  Jaringan Drainase Primer
  Jaringan Drainase Sekunder
@@ -7656,15 +7634,15 @@ as Provina Rinu Tahun 2018-2038, den
 *
 eng tahui,
 GKALIS
-101° 45.00 BT
-101" 40,00 BT
-101* 30,00 BT 00 87 800000
+101* 30,00 BT
+00 87 101" 40,00 BT 101° 45.00 BT
 784000 792000
+800000
 
-32000
-24000 102 0,00 87
-808000 818000 1Q1" 55,00 BT
-101* 45,00 BT 101* 50,00 8T PEMERINTAH KABUPATEN BENGKALIS
+808000
+101* 45,00 BT 818000 24000 32000
+101* 50,00 8T 1Q1" 55,00 BT 102 0,00 87
+PEMERINTAH KABUPATEN BENGKALIS
 PROVINSI RIAU
 LAMPIRAN II
 PERATURAN DAERAH KABUPATEN BENGKALIS
@@ -7682,65 +7660,68 @@ Dat WG5 1984
 DIAGRAM LOKASI
 Lokasi Yang Dipetakan
 K E T E R A N G A N
-Batas Administrasl Perairan
-Ibukota Pemerintahan
-Kecamatan Garis Pantai
-(6) Ibukota Kabupaten/Kota - - - Batas Laut Teritorial
-Siak Kecil - Batas Kabupaten 683 Badan Air
-Ibukota Kecamatan
+Kecamatan Ibukota Pemerintahan Batas Administrasl Perairan
+(6) Ibukota Kabupaten/Kota - - - Batas Laut Teritorial Garis Pantai
+Siak Kecil
+Ibukota Kecamatan - Batas Kabupaten 683 Badan Air
 Batas Kecamatan
 RENCANA STRUKTUR RUANG
 Jaringan Infrastruktur Ketenagalistrikan
-Sistem Pusat Permukiman Pembangkit Listrik Tenaga Dlesel (PLTD)
+Sistem Pusat Permukiman
+Pembangkit Listrik Tenaga Dlesel (PLTD)
 Pusat Kegiatan Wilayah (PKW) 3 Pembangkit Listrik Tenaga Gas (PLTG)
-3 Pembangkit Listrik Tenaga Bayu (PLTB)
-Pusat Keglatan Strategis Nasional (PKSN)
+Pusat Keglatan Strategis Nasional (PKSN) 3 Pembangkit Listrik Tenaga Bayu (PLTB)
 Pembangakit Listrik Tenaga Surya (PLTS)
 Pusat Kegiatan Lokal (PKL) Pembangkit Listrik Tenaga Mini Hidro (PLTMH)
 A Pusat Pelayanan Kawasan 3 Pembangkit Listrik Lainnya
 Pusat Pelayanen Lingkungan • Gardu Listrik
-- — Saluran Udara Tegangan Tinggi (SUTT)
-Sistem Jaringan Transportasi
-• — Saluran Transmisi Lainnya
-Sistem Jaringan Jalan __ Jaringan Pipa/Kabel Bawah Laut Penyaluran
-- Terminal Penumpang Tipe B Tenaga Listrik
-- Terminal Penumpang Tipe C Sistem Jaringan Telekomunikasi
-Terminal Barang Jaringan Tetap
-Jembatan Timbang Infrastruktur Jaringan Tetap
-0 Jembatan — Jaringan Tetap
+Sistem Jaringan Transportasi - — Saluran Udara Tegangan Tinggi (SUTT)
+Sistem Jaringan Jalan • — Saluran Transmisi Lainnya
+Terminal Penumpang Tipe B __ Jaringan Pipa/Kabel Bawah Laut Penyaluran
+- Tenaga Listrik
+- Terminal Penumpang Tipe C
+Sistem Jaringan Telekomunikasi
+Terminal Barang
+Jaringan Tetap
+Jembatan Timbang
+Infrastruktur Jaringan Tetap
+0 Jembatan
+— Jaringan Tetap
 Jalan Arteri Primer Jaringan Bergerak
 Jalan Kolektor Primer Jaringan Bergerak Seluler
 Jalan Kolektor Sekunder • Jaringan Bergerak Terestrial
 Jalan Lokal Primer Sistem Jaringan Sumber Daya Air
 Jalan Lokal Sekunder Sistem Jaringan Irigasi
- Jaringan irigasi Primer
-Jalan Lingkungan Primer
-Kabupaten h Jaringan Irigasi Sekunder
-Jalan Lingkungan Sekunder
- Jaringan Irigasi Tersier
+Kabupaten
+Jalan Lingkungan Primer  Jaringan irigasi Primer
+Jalan Lingkungan Sekunder h Jaringan Irigasi Sekunder
+Siak  Jaringan Irigasi Tersier
 • Jalan Tol
-Siak Sistem Jaringan Pengendallan Banjir
-Sistem Jaringan Kereta Api - Jaringan Pengendalian Banjir
-E Stasiun Penumpang Sistem Jaringan Prasarana lainnya
+Sistem Jaringan Pengendallan Banjir
+Sistem Jaringan Kereta Api
+- Jaringan Pengendalian Banjir
+E Stasiun Penumpang
+Sistem Jaringan Prasarana lainnya
  Jaringan Jalur Kereta Api Antarkota Sistem Penyediaan Air Minum (SPAM)
-2 Sistem Jaringan Sungai, Danau, dan Penyeberangan Unit Air Baku
-Pelabuhan Sungai dan Danau Pengumpan (2) Unit Produksi
+2 Sistem Jaringan Sungai, Danau, dan Penyeberangan
+Unit Air Baku
+Pelabuhan Sungai dan Danau Pengumpan
+(2) Unit Produksi
 " Pelabuhan Penyeberangan Kelas Il
-• Unit Pelayanan
-Pelabuhan Penyeberangan Kelas III
+Pelabuhan Penyeberangan Kelas III • Unit Pelayanan
 Sumur Dangkal
 = Lintas Penyeberangan Antarnegara
 o Sumur Pompa
-• Lintas Penyeberangan Antarprovinsi Bak Penampungan Air Hujan
- Lintas Penyeberangan Antarkabupaten/Kota dalam
+• Lintas Penyeberangan Antarprovinsi
+ Lintas Penyeberangan Antarkabupaten/Kota dalam Bak Penampungan Air Hujan
 Provinsi  Unit Distrbusi
-Sistem Pengelolaanair Limbah (SPAL)
-= ==== =+ Lintas Penysberangan dalam Kabupaten Infrastruktur Sistem Pengeiolaan Air Limbah
+= ==== =+ Lintas Penysberangan dalam Kabupaten Sistem Pengelolaanair Limbah (SPAL)
+Infrastruktur Sistem Pengeiolaan Air Limbah
 Sistem Jaringan Transportasi Laut Domestik
 Pelabuhan Pengumpan Regional Sistem Pengelolaan Limbah Bahan Berbahaya dan
 Pelabuhan Pengumpui Beracun (83)
-Sistem Pengelolaan Limbah Bahan Berbahaya dan
-Pelabuhan Pengumpan Lokal Beracun (83)
+Pelabuhan Pengumpan Lokal Sistem Pengelolaan Limbah Bahan Berbahaya dan
+Beracun (83)
 Pangkalan Pendaratan Ikan Sistem Jaringan Persampahan
 Bandar Udara Umum dan Bandar Udara Khusus Stasiun Peralihan Antara (SPA)
  Bandar Udara Khusus Tempat Pengelolaan Sampah Reuse, Reduce,
@@ -7749,7 +7730,8 @@ Sistem Jaringan Energi Tempat Penampungan Sementara (TPS)
 Jaringan Infrastruktur Minyak dan Gas Tampat Pemrosesan Akhir (TPA)
 Infrastruktur Minyak dan Gas Bumi Sistem Jaringan Evakuasi Bencana
 Jaringan yang Menyalurkan Minyak dan Gas x Tempat Evakuasi Bencana
-Bumi dar E Kilang Pengolahan – Jalur Evakuasi Bencana
+Bumi dar E Kilang Pengolahan
+– Jalur Evakuasi Bencana
 n Gas Sistem Drainase
  Jaringan Drainase Primer
  Jaringan Drainase Sekunder
@@ -7757,10 +7739,10 @@ Perbatanan Nagara di Provinai Rius dan Pearinsi Kopulauan Pinu,
 Wilayah Portal Rien Tahun 2018-2008, den
 Mejgetahui,
 GKALIS
-0,00 BT
-101. 55.00 BT 832000
-101* 45,00 BT 101° 50,00 BT 824000
-808000 815000
+101* 45,00 BT
+101° 50,00 BT 101. 55.00 BT 0,00 BT
+808000 815000 832000
+824000
 
 102° 15,00 BT
 832000 840000 102 10.00 BT
@@ -7879,10 +7861,10 @@ Mengétahui,
 840000 B48000
 832000
 
-720000
-712000 101' 0,00 BT
-696000 704000 100' 55,00 BT
-100' 45,00 BT 100 50,00 BT PEMERINTAH KABUPATEN BENGKALIS
+696000
+100' 45,00 BT 704000 712000 720000
+100 50,00 BT 100' 55,00 BT 101' 0,00 BT
+PEMERINTAH KABUPATEN BENGKALIS
 PROVINSI RIAU
 LAMPIRAN II
 PERATURAN DAERAH KABUPATEN BENGKALIS
@@ -7901,83 +7883,79 @@ Dat onta : Datum WGS 1854
 Detum Vertikal Geold EGM 2008
 DIAGRAM LOKASI
 Kabupaten
-Lokani Yan g Dipeta kan
+Rokan Hilir Lokani Yan g Dipeta kan
 * 0.2 B7 2 00
-Rokan Hilir
 K E T E R A N G A N
-Batas Administrasi Perairan
-Ibukota Pemerintahan
-- - Batas Laut Teritorial - Garis Pantai
-(6) Ibukota Kabupaten/Kota
+Ibukota Pemerintahan Batas Administrasi Perairan
+(6) Ibukota Kabupaten/Kota - - Batas Laut Teritorial - Garis Pantai
 (f) Ibukota Kecamatan - Batas Kabupaten O Badan Air
 Batas Kecamatan
 RENCANA STRUKTUR RUANG
 Jaringan Infrastruktur Ketenogalistrikan
-Sistem Pusat Permukiman Pembangkit Lletrik Tonaga Diesel (PLTD)
+Sistem Pusat Permukiman
+Pembangkit Lletrik Tonaga Diesel (PLTD)
 Pusat Kegiatan Wilayah (PKW) Pembangkit Listrik Tenaga Gas (PLTG)
-Pembangkit Listrik Tenaga Bayu (PLTB)
-Pusat Kegiatan Strategis Nasional (PKSN)
+Pusat Kegiatan Strategis Nasional (PKSN) Pembangkit Listrik Tenaga Bayu (PLTB)
 Pembangakit Listrik Tenaga Surya (PLTS)
 Pusat Kegiatan Lokal (PKL) Pembangkit Listrik Tenaga Mini Hidro (PLTMH)
 A Pusat Pelayanan Kawasan 3 Pembangkit Listrik Lainnya
 A Pusat Pelayanan Lingkungan • Gerdu Listrik
-Saluran Udara Tegangan Tinggi (SUTT)
-Sistem Jaringan Transportasi
- Saluran Transmisl Lainnya
-Siatem Jaringan Jalan __ Jaringan Pipa/Kabel Bawah Laut Penyaluran
-- Terminal Penumpang Tipe B Tenaga Listrik
-- Terminal Penumpang Tipe C Sistem Jaringan Telekomunikasi
-Terminal Barang Jaringan Tetap
-F2 Jembatan Timbang 10 Infrastruktur Jaringen Tetap
-10 Jembatan — Jaringan Tetap
+Sistem Jaringan Transportasi Saluran Udara Tegangan Tinggi (SUTT)
+Siatem Jaringan Jalan  Saluran Transmisl Lainnya
+Terminal Penumpang Tipe B __ Jaringan Pipa/Kabel Bawah Laut Penyaluran
+-
+Tenaga Listrik
+- Terminal Penumpang Tipe C
+Sistem Jaringan Telekomunikasi
+Terminal Barang
+Jaringan Tetap
+F2 Jembatan Timbang
+10 Infrastruktur Jaringen Tetap
+10 Jembatan
+— Jaringan Tetap
 Jalan Arteri Primer Jaringan Bergerak
 Jalan Kolektor Primer Jaringan Bergerak Seluler
 Jalan Kolektor Sekunder Jaringan Bergerak Terestrial
 Jalan Lokal Primer Sistem Jaringan Sumber Daya Air
 Jalan Lokal Sekunder Sistem Jaringan Irigasi
- Jaringan Irigasl Primer
-Jalan Lingkungan Primer
-* Jaringan Irigasi Sekunder
-Jalan Lingkungan Sekunder
- Jaringan Irigasi Tersier
-• Jalan Tol
-Slstem Jaringan Pengendallan Banjir
-Siatem Jaringan Kereta Api — Jaringan Pengendalian Banjir
-3 • Staslun Penumpang Sistem Jaringan Prasarana lainnya
-Kecamatan + Jaringan Jalur Kereta Api Antarkota Sistem Penyediaan Alr Minum (SPAM)
-Sistem Jaringan Sungai, Danau, dan Penyeberangan • Unit Alr Baku
-Bathin Solapan Pelabuhan Sungai dan Danau Pengumpan
-Unit Produksi
-" Pelabuhan Penyeberangan Kelas II
-• Unit Pelayanan
-Pelabuhan Penyeberangan Kelas III
-Kabupaten (6) Sumur Dangkal
+Jalan Lingkungan Primer  Jaringan Irigasl Primer
+Jalan Lingkungan Sekunder * Jaringan Irigasi Sekunder
+• Jalan Tol  Jaringan Irigasi Tersier
+Siatem Jaringan Kereta Api Slstem Jaringan Pengendallan Banjir
+3 • Staslun Penumpang — Jaringan Pengendalian Banjir
+Kecamatan Sistem Jaringan Prasarana lainnya
++ Jaringan Jalur Kereta Api Antarkota Sistem Penyediaan Alr Minum (SPAM)
+Bathin Solapan Sistem Jaringan Sungai, Danau, dan Penyeberangan • Unit Alr Baku
+Pelabuhan Sungai dan Danau Pengumpan
+" Unit Produksi
+Pelabuhan Penyeberangan Kelas II
+Kabupaten Pelabuhan Penyeberangan Kelas III • Unit Pelayanan
+(6) Sumur Dangkal
 = Lintas Penyeberangan Antarnegara
 (6) Sumur Pompa
-• Lintas Penyeberangan Antarprovinsi
-Bak Penampungan Air Hujan
-Rokan Hulu __ Lintas Penyeberangan Antarkabupaten/Kota dalam
+Rokan Hulu • Lintas Penyeberangan Antarprovinsi
+__ Lintas Penyeberangan Antarkabupaten/Kota dalam Bak Penampungan Air Hujan
 Provinsi — Unit Distribusi
-Sistem Pengeiolaanair LImbah (SPAL)
-====== Lintas Penyeberangan dalam Kabupaten
+====== Lintas Penyeberangan dalam Kabupaten Sistem Pengeiolaanair LImbah (SPAL)
 Infrastruktur Sistem Pengelolaan Air Limbah
 Sistem Jaringan Transportas| Laut Domestik
 Pelabuhan Pengumpan Reglonal Sistem Pengelolaan Limbah Bahan Berbahaya dan
-Beracun (B3)
-Pelabuhan Pengumpul
-Sistem Pengelolaan Limbah Bahan Berbahaya daក
-Pelabuhan Pengumpan Lokal Beracun (83)
+Pelabuhan Pengumpul Beracun (B3)
+Pelabuhan Pengumpan Lokal Sistem Pengelolaan Limbah Bahan Berbahaya daក
+Beracun (83)
 Pangkalan Pendaratan Ikan Sistem Jaringan Persampahan
 Bandar Udara Umum dan Bandar Udara Khusue E Stasiun Peralihan Antara (SPA)
-Tempat Pengelolaan Sampah Reuse, Reduce,
- Bandar Udara Khusus (6)
+ Bandar Udara Khusus Tempat Pengelolaan Sampah Reuse, Reduce,
+(6)
 Recycle (TPS3R)
 Sistem Jaringan Energi Tempat Penampungan Sementara (TPS)
 Jaringan Infrastruktur Minyak dan Gas • Tempat Pemrosesan Akhir (TPA)
 Infrastruktur Minyak dan Gas Bumi Sistem Jaringan Evakuasi Bencana
 Jaringan yang Menyalurkan Minyak dan Gat Tempat Evakuasl Bencana
-Sumi dari Fasilitar si-Kilang Pengolahat — Jalur Evakuasi Bencana
-lenyalur k dan Gas Sistem Drainase
+Sumi dari Fasilitar si-Kilang Pengolahat
+— Jalur Evakuasi Bencana
+lenyalur k dan Gas
+Sistem Drainase
 Te
  Jaringan Drainase Primer
  Jaringan Drainase Sekunder
@@ -7986,16 +7964,13 @@ Whyah Provinai Ribu Tahun 2018-2535, dan
 Meggetahui,
 GKALIS
 Kecamatan Mandau
-101° 0,00 BT
-100' 55,00 87 720000
-100* 45,00 BT 100+ 50,00 87 712000
-695000 704000
+100* 45,00 BT
+695000 100+ 50,00 87 100' 55,00 87 101° 0,00 BT
+704000 712000 720000
 
-744000 101 15,00 BT
-728000 738000
-101 " 10.00 BT PEMERINTAH KABUPATEN BENGKALIS
-101° 0,00 BT 101° 5,00 87
-2
+728000 738000 744000
+101° 0,00 BT 101° 5,00 87 101 " 10.00 BT 101 15,00 BT
+2 PEMERINTAH KABUPATEN BENGKALIS
 PROVINSI RIAU
 LAMPIRAN II
 PERATURAN DAERAH KABUPATEN BENGKALIS
@@ -8008,203 +7983,206 @@ LEMBAR :0817-23
 SKALA 1:50.000
 1,5
 Proyaka : Universal Transverse Mercat
-: Grid Geografis dan Grid UTM Zona 4? N
-Sisteen Grid
+Sisteen Grid : Grid Geografis dan Grid UTM Zona 4? N
 Dutum Horizonta : Datum WGS 186
-Geold EGM 2005
-Datum Vertikai
+Datum Vertikai Geold EGM 2005
 DIAGRAM LOKASI
 Kabupaten
 Rokan Hilir
 ok Yan
 4.0
 K E T E R A N G A N
-Batas Administrasl Peralran
-Ibukota Pemerintahan
-- - Batas Laut Teritorial Garis Pantai
-(c) Ibukota Kabupaten/Kota
-- Batas Kabupaten Badan Air
-Ibukota Kecamatan
+Ibukota Pemerintahan Batas Administrasl Peralran
+(c) Ibukota Kabupaten/Kota - - Batas Laut Teritorial Garis Pantai
+Ibukota Kecamatan - Batas Kabupaten Badan Air
 Batas Kecamatan
 RENCANA STRUKTUR RUANG
 Jaringan Infrastruktur Ketenagalistrikan
-Sistem Pusat Permukiman Pembangkit Listrik Tenaga Diesel (PLTD)
+Sistem Pusat Permukiman
+Pembangkit Listrik Tenaga Diesel (PLTD)
 Pusat Kegiatan Wilayah (PKW) Pembangkit Listrik Tenaga Gas (PLTG)
-Pembangkit Listrik Tenaga Bayu (PLTB)
-Pusat Kegiatan Strategis Nasional (PKSN)
+Pusat Kegiatan Strategis Nasional (PKSN) Pembangkit Listrik Tenaga Bayu (PLTB)
 Pembangakit Listrik Tenaga Surya (PLTS)
 Pusat Kegiatan Lokal (PKL) f Pembangkit Listrik Tenaga Mini Hidro (PLTMH)
 A Pusat Pelayanan Kawasan 3 Pembangkit Listrik Lainnya
 Pusat Pelayanan Lingkungan • Gardu Listrik
 - =— Saluran Udara Tegangan Tinggi (SUTT)
-Sistem Jaringan Transportasi  — Saluran Transmisl Lainnya
-Sistem Jaringan Jalan __ Jaringan Pipa/Kabel Bawah Laut Penyaluran
+Sistem Jaringan Transportasi
+ — Saluran Transmisl Lainnya
+Sistem Jaringan Jalan
+__ Jaringan Pipa/Kabel Bawah Laut Penyaluran
 - Terminal Penumpang Tipe B Tenaga Listrik
-- Terminal Penumpang Tipe C Sistem Jaringan Telekomunikasi
-- Terminal Barang Jaringan Tetap
-Fa Jembatan Timbang Infrastruktur Jaringan Tetap
-Du Jembatan — Jaringan Tetap
+- Terminal Penumpang Tipe C
+Sistem Jaringan Telekomunikasi
+- Terminal Barang
+Jaringan Tetap
+Fa Jembatan Timbang
+Infrastruktur Jaringan Tetap
+Du Jembatan
+— Jaringan Tetap
 Jalan Arteri Primer Jaringan Bergerak
 - Jalan Kolektor Primer Jaringan Bergerak Seluler
 Jalan Kolektor Sekunder Jaringan Bergerak Terestrial
-ecamatan Jalan Lokal Primer Sistem Jaringan Sumber Daya Air
-Jalan Lokal Sekunder Sistem Jaringan Irigasi
-Bathin Solapan  Jaringan Irigasi Primer
-Jalan Lingkungan Primer
- Jaringan Irigasi Sekunder
-Jalan Lingkungan Sekunder
- Jarlngan Irigasi Tersier
-N • Jalan Tol
+ecamatan
+Jalan Lokal Primer Sistem Jaringan Sumber Daya Air
+Bathin Solapan Jalan Lokal Sekunder Sistem Jaringan Irigasi
+Jalan Lingkungan Primer  Jaringan Irigasi Primer
+Jalan Lingkungan Sekunder  Jaringan Irigasi Sekunder
+• Jalan Tol  Jarlngan Irigasi Tersier
+N
 Sistem Jaringan Pengendalian Banjir
-Sistem Jaringan Kereta Api — Jaringan Pengendalian Banjir
-Stasiun Penumpang Sistem Jaringan Prasarana lainnya
-• 8 + Jaringan Jalur Kereta Api Antarkota Sistem Penyediaan Air Minum (SPAM)
+Sistem Jaringan Kereta Api
+— Jaringan Pengendalian Banjir
+Stasiun Penumpang
+Sistem Jaringan Prasarana lainnya
+• 8 + Jaringan Jalur Kereta Api Antarkota
+Sistem Penyediaan Air Minum (SPAM)
 • R
 • 2 Sistem Jaringan Sungai, Danau, dan Penyeberangan Unit Air Beku
-Pelabuhan Sungai dan Danau Pengumpan (2) Unit Produksi
+Pelabuhan Sungai dan Danau Pengumpan
+(2) Unit Produksi
 Pelabuhan Penyeberangan Kelas il
 Unit Pelayanan
-• Pelabuhan Penyeberangan Kelas Il
+•
+Pelabuhan Penyeberangan Kelas Il
 (6 Sumur Dangkal
 » = Lintas Penyaberangan Antarnegara
 •  (6 Sumur Pompa
--  Lintas Penyeberangan Antarprovins| Bak Penampungan Air Hujan
-• En
-___ Lintas Penyeberangan Antarkabupaten/Kota dalam
-• — Unit Distribusi
-Provinsi
-Sistem Pengelolaanair Limbah (SPAL)
-= = ===== Lintas Penyeberangan dalam Kabupaten
-• Infrastruktur Sistem Pengelolaan Air Limbah
-Sistem Jaringan Transportasi Laut • Domestik
+-  Lintas Penyeberangan Antarprovins|
 •
+En Bak Penampungan Air Hujan
+• ___ Lintas Penyeberangan Antarkabupaten/Kota dalam
+Provinsi — Unit Distribusi
+= = ===== Lintas Penyeberangan dalam Kabupaten Sistem Pengelolaanair Limbah (SPAL)
+•
+Infrastruktur Sistem Pengelolaan Air Limbah
+• Sistem Jaringan Transportasi Laut •
+Domestik
 • Pelabuhan Pengumpan Regional Sistem Pengelolaan Limbah Bahan Berbahaya dan
 • Beracun (83)
 Pelabuhan Pengumpui
-Sistem Pengelolaan Limbah Bahan Berbahaya dan
-• Pelabuhan Pengumpan Lokal
+• Pelabuhan Pengumpan Lokal Sistem Pengelolaan Limbah Bahan Berbahaya dan
 Beracun (83)
 Pangkalan Pendaratan Ikan Sistem Jaringan Persampahan
 Bandar Udara Umum dan Bandar Udara Khusus Stasiun Peralihan Antara (SPA)
-Tempat Pengelolaan Sampah Reuse, Reduce,
-Bandar Udara Khusus (6) Recycle (TPS3R)
-Kabupaten Tempat Penampungan Sementara (TPS)
-Sistem Jaringan Energi (
+Kabupaten
+Bandar Udara Khusus Tempat Pengelolaan Sampah Reuse, Reduce,
+(6) Recycle (TPS3R)
+Rokan Hulu Sistem Jaringan Energi ( Tempat Penampungan Sementara (TPS)
 Jaringan Infrastruktur Minyak dan Gas Tempat Pemrosesan Akhir (TPA)
-Rokan Hulu Sistem Jaringan Evakuasi Bencana
-(x) Infrastruktur Minyak dan Gas Bumi
-Jaringan yang Menyalurkan Minyak dan Gas 3 Tempat Evakuasi Bencana
-ecamatan Bumi dari Fasilitantendu i-Kilang Pengolshan
-- Jalur Evakuasi Bencana
-Jaring yalurka dan Gas Sistem Drainase
-dau Fasi
-Bu  Jaringan Drainase Primer
+(x) Infrastruktur Minyak dan Gas Bumi Sistem Jaringan Evakuasi Bencana
+ecamatan Jaringan yang Menyalurkan Minyak dan Gas 3 Tempat Evakuasi Bencana
+Bumi dari Fasilitantendu i-Kilang Pengolshan - Jalur Evakuasi Bencana
+dau Jaring yalurka dan Gas
+Sistem Drainase
+Bu Fasi
+ Jaringan Drainase Primer
  Jaringan Drainase Sekunder
 ac Negura di Provinal Rios dan Provinst Kepuleush Hileu,
 Ways Provisai fiou Tahun 2018-2000, dan
 *
 Meggetahui,
 ENGKALIS
-101* 15,00 8T
-101. 10.00 BT
-101* 5,00' 8T 744000
-101° 0,00 87 736000
-728000
+101° 0,00 87 101* 5,00' 8T 101. 10.00 BT 101* 15,00 8T
+728000 736000 744000
 
-776000
-101* 30,00 87
-752000 101' 25,00 8T
-101* 15,00 BT 01* 20,0 PEMERINTAH KABUPATEN BENGKALIS
+752000
+101* 15,00 BT 776000
+01* 20,0 101' 25,00 8T 101* 30,00 87
+PEMERINTAH KABUPATEN BENGKALIS
 PROVINSI RIAU
+Kabupaten
 LAMPIRAN II
-Kabupaten PERATURAN DAERAH KABUPATEN BENGKALIS
+Rokan Hilir PERATURAN DAERAH KABUPATEN BENGKALIS
 NOMOR 1 TAHUN 2022
-Rokan Hilir TENTANG
-RENCANA TATA RUANG WILAYAH KABUPATEN BENGKALIS
-Kota Dumai TAHUN 2022-2042
+TENTANG
+Kota Dumai RENCANA TATA RUANG WILAYAH KABUPATEN BENGKALIS
+TAHUN 2022-2042
 PETA RENCANA STRUKTUR RUANG
 LEMBAR :0817-24
 SKALA 1:50.000
 ,5
 : Universal Transvarse Mereato
 : Grid Geografis dan Grid UTM Zone 47 N
-conta :Datum WGS 1984
-Datum Horiz
+Datum Horiz conta :Datum WGS 1984
 :Geold EGM 2008
 DIAGRAM LOKASI
 Kecamatan Bandar
 Laksamana
 Lokes 1 Yan
-Kecamatan - K E T E R A N G A N
-Batas Administrasi Perairan
-Bathin Solapan Ibukota Pemerintahan
-- - - Batas Laut Teritorial Garis Pantai
-(c) Ibukota Kabupaten/Kota
-- Batas Kabupaten Badan Air
-Ibukota Kecamatan
+Kecamatan -
+Bathin Solapan K E T E R A N G A N
+Ibukota Pemerintahan Batas Administrasi Perairan
+(c) Ibukota Kabupaten/Kota - - - Batas Laut Teritorial Garis Pantai
+Ibukota Kecamatan - Batas Kabupaten Badan Air
 - Batas Kecamatan
 RENCANA STRUKTUR RUANG
 Jaringan infrastruktur Ketenagalistrikan
-Sistem Pusat Permukiman Pembangkit Listrik Tonaga Diesel (PLTD)
+Sistem Pusat Permukiman
+Pembangkit Listrik Tonaga Diesel (PLTD)
 Pusat Kegiatan Wiayah (PKW) Pembangkit Listrik Tenaga Gas (PLTG)
-3 Pembangkit Listrik Tenaga Bayu (PLTB)
-Pusat Kegiatan Strategis Nasional (PKSN)
+Pusat Kegiatan Strategis Nasional (PKSN) 3 Pembangkit Listrik Tenaga Bayu (PLTB)
 Pembangakit Listrik Tenaga Surya (PLTS)
 Pusat Kegiatan Lokal (PKL) Pambangkit Listrik Tenaga Mini Hidro (PLTMH)
 A Pusat Pelayanan Kawasan Pembangkit Listrik Lainnya
 A Pusat Pelayanan Lingkungan • Gerdu Listrik
-- == Saluran Udara Tegangan Tinggi (SUTT)
-Sistem Jaringan Transportasi • «— Saluran Transmisi Lsinnya
-Sistem Jaringan Jalan __ Jaringan Pipa/Kabel Bawah Laut Penyaluran
-- Terminal Penumpang Tipe B Tenaga Listrik
-- Terminal Penumpang Tipe C Sistem Jaringan Telekomunikasi
-- Terminal Barang Jaringan Tetap
-Jembatan Timbang 10 Infrastruktur Jaringen Tetəp
-30 Jembatan — Jaringan Tetap
+Sistem Jaringan Transportasi - == Saluran Udara Tegangan Tinggi (SUTT)
+Sistem Jaringan Jalan • «— Saluran Transmisi Lsinnya
+Terminal Penumpang Tipe B __ Jaringan Pipa/Kabel Bawah Laut Penyaluran
+-
+Tenaga Listrik
+- Terminal Penumpang Tipe C
+Sistem Jaringan Telekomunikasi
+- Terminal Barang
+Jaringan Tetap
+Jembatan Timbang
+10 Infrastruktur Jaringen Tetəp
+30 Jembatan
+— Jaringan Tetap
 Jalan Arteri Primer Jaringan Bergerak
 Jalan Kolektor Primer Jaringan Bergerak Seluler
 Jalan Kolektor Sekunder Jaringan Bergerak Terestrial
 Jalan Lokal Primer Sistem Jaringan Sumber Daya Air
 Jalan Lokel Sekunder Sistem Jaringan Irigasl
- Jaringan Irigasi Primer
-Jalan Lingkungan Primer
- Jaringan Irigasi Sekunder
-Jalan Lingkungan Sekunder
- Jaringan Irigasi Tersier
-• Jalan Tol
-Sistem Jaringan Pengendallan Banjir
-Sistem Jaringan Kereta Api — Jaringan Pengendalian Banjir
-Staslun Penumpang Sistem Jaringan Prasarana lainnya
-8  Jaringan Jalur Kereta Api Antarkota Sistem Penyediaan Air Minum (SPAM)
+Jalan Lingkungan Primer  Jaringan Irigasi Primer
+Jalan Lingkungan Sekunder  Jaringan Irigasi Sekunder
+• Jalan Tol  Jaringan Irigasi Tersier
+Sistem Jaringan Kereta Api Sistem Jaringan Pengendallan Banjir
+— Jaringan Pengendalian Banjir
+Staslun Penumpang
+8 Sistem Jaringan Prasarana lainnya
+ Jaringan Jalur Kereta Api Antarkota Sistem Penyediaan Air Minum (SPAM)
 Sistem Jaringan Sungai, Danau, dan Penyeberangan • Unit Air Baku
-Pelabuhan Sungai dan Danau Pengumpan Unit Produksi
-Kecamatan Pelabuhan Penyeberangan Kelas II
+Pelabuhan Sungai dan Danau Pengumpan
+Kecamatan Unit Produksi
+Pelabuhan Penyeberangan Kelas II
 Unit Pelayanan
-Pelabuhan Penyeberangan Kelas Ill
-Talang Muandau Sumur Dangkal
+Talang Muandau Pelabuhan Penyeberangan Kelas Ill
+Sumur Dangkal
 = Lintas Penyeberangan Antarnegara
 Sumur Pompa
-• Lintas Penyeberangan Antarprovinsi • Bak Penampungan Air Hujan
-_. Lintas Penyeberangan Antarkabupaten/Kota dalam
+• Lintas Penyeberangan Antarprovinsi
+_. Lintas Penyeberangan Antarkabupaten/Kota dalam • Bak Penampungan Air Hujan
 Provinsi —— Unit Distribusi
-Sistem Pengelolaanair Limbah (SPAL)
-= = ====+ Lintas Penyeberangan dalam Kabupaten Infrastruktur Sistem Pengelolaan Air Limbah
-• Domestik
-Sistem Jaringan Transportasl Laut
-Pelabuhan Pangumpan Regional Sistem Pengelolaan Limbah Bahan Berbahaya dan
-Pelabuhan Pengumpul Beracun (83)
-62
-Kecamatan Sistem Pengelolaan Limbah Bahan Berbahaya dar
-Pelabuhan Pengumpan Lokal Beracun (B3)
-Mandau Pangkalan Pendaratan Ikan Sistem Jaringan Persampahan
+= = ====+ Lintas Penyeberangan dalam Kabupaten Sistem Pengelolaanair Limbah (SPAL)
+Infrastruktur Sistem Pengelolaan Air Limbah
+Sistem Jaringan Transportasl Laut •
+Domestik
+Kecamatan Pelabuhan Pangumpan Regional Sistem Pengelolaan Limbah Bahan Berbahaya dan
+62 Pelabuhan Pengumpul Beracun (83)
+Mandau Sistem Pengelolaan Limbah Bahan Berbahaya dar
+Pelabuhan Pengumpan Lokal
+Beracun (B3)
+Pangkalan Pendaratan Ikan Sistem Jaringan Persampahan
 Bandar Udara Umum dan Bandar Udara Khusus Stasiun Peralihan Antara (SPA)
-Tempat Pengelolaan Sampah Reuse, Reduce,
-Bandar Udara Khusus (e) Recycle (TPS3R)
+Bandar Udara Khusus Tempat Pengelolaan Sampah Reuse, Reduce,
+(e) Recycle (TPS3R)
 Sistem Jaringan Energi Tempat Penampungan Sementara (TPS)
 Jaringan Infrastruktur Minyak dan Gas • Tempat Pemrosesan Akhir (TPA)
 Infrastruktur Minyak dan Gas Bumi Sistem Jaringan Evakuasi Bencana
 Jaringan yang Menyalurkan Minyak dan Gas z Tempat Evakuasi Bencana
-Bumi dari Ea minilang Pengolahan — Jalur Evakuasi Bencana
+Bumi dari Ea minilang Pengolahan
+— Jalur Evakuasi Bencana
 an Gas Sistem Drainase
  Jaringan Drainase Primer
  Jaringan Drainase Sekunder
@@ -8213,18 +8191,17 @@ ing Widyah Provinal Riou Tahun 2018-2006, dan
 Megetahui,
 GKALIS
 Kecamatan
-Pinggir 1011 30,00 87
-* 25.00 BT 778000
-101 15,00 87 1011 20,00 BT 768000
-752000 780000
+Pinggir
+101 15,00 87
+752000 1011 20,00 BT * 25.00 BT 1011 30,00 87
+780000 768000 778000
 
-500000 1011 45,00 BT
-92000
-784000 101" 40,00 BT
-1011 35,00 87 PEMERINTAH KABUPATEN BENGKALIS
-1011 30.00 BT
-Kota PROVINSI RIAU
-Dumai LAMPIRAN II
+784000 92000 500000
+1011 30.00 BT 1011 35,00 87 101" 40,00 BT 1011 45,00 BT
+Kota PEMERINTAH KABUPATEN BENGKALIS
+PROVINSI RIAU
+Dumai
+LAMPIRAN II
 PERATURAN DAERAH KABUPATEN BENGKALIS
 NOMOR 1 TAHUN 2022
 TENTANG
@@ -8237,55 +8214,53 @@ SKALA 1:50.000
 Kn
 Univorsal Transverso Morcat
 Grid Geografis dan Grid UTM Zona 47 N
-onta Datum WGS 1884
-Datu
+Datu onta Datum WGS 1884
 : Gecid EGM 2006
 DIAGRAM LOKASI
-17
-Kecamatan Bandar
+Kecamatan Bandar 17
 Laksamana
 0.0.07 101. 10,0
 K E T E R A N G A N
-Batas Administrasi Perairan
-Ibukota Pemerintahan
-- - – Batas Laut Teritorial Garis Pantai
-(e) Ibukota Kabupaten/Kota
-- Batas Kabupaten 6, Badan Air
-(2) Ibukota Kecamatan
+Ibukota Pemerintahan Batas Administrasi Perairan
+(e) Ibukota Kabupaten/Kota - - – Batas Laut Teritorial Garis Pantai
+(2) Ibukota Kecamatan - Batas Kabupaten 6, Badan Air
 - Batas Kecamatan
 RENCANA STRUKTUR RUANG
 Jaringan Infrastruktur Ketenagalistrikan
-Sistem Pusat Permukiman Pembangkit Listrik Tenaga Diesel (PLTD)
+Sistem Pusat Permukiman
+Pembangkit Listrik Tenaga Diesel (PLTD)
 Pusat Kegiatan Wilayah (PKW) Pembangkit Listrik Tenaga Gas (PLTG)
-3 Pembangkit Listrik Tenaga Bayu (PLTB)
-Pusat Keglatan Strategis Nasional (PKSN)
+Pusat Keglatan Strategis Nasional (PKSN) 3 Pembangkit Listrik Tenaga Bayu (PLTB)
 Pembangakit Listrik Tenaga Surya (PLTS)
 Pusat Keglatan Lokal (PKL) § Pembangkit Listrik Tenagə Mini Hidro (PLTMH)
 A Pusat Pelayanan Kawasan 3 Pembangkit Listrik Lainnya
 A Pusat Pelayanan Lingkungan • Gerdu Listrik
 •  = → Saluran Udara Tegangan Tinggi (SUTT)
-Sistem Jaringan Transportasi — Saluran Transmisi Lainnya
-•
-Sistem Jaringan Jalan Jaringan Pipa/Kabel Bawah Laut Penyaluran
+Sistem Jaringan Transportasi
+• — Saluran Transmisi Lainnya
+Sistem Jaringan Jalan
+Jaringan Pipa/Kabel Bawah Laut Penyaluran
 - Terminal Penumpang Tipe B Tenaga Listrik
-Terminal Penumpang Tipe C Sistem Jaringan Telekomunikasi
-Terminal Barang Jaringan Tetap
-52 Jembatan Timbang 10 Infrastruktur Jaringan Tetap
-10 Jembatan — Jaringan Tetap
+Terminal Penumpang Tipe C
+Sistem Jaringan Telekomunikasi
+Terminal Barang
+Jaringan Tetap
+52 Jembatan Timbang
+10 Infrastruktur Jaringan Tetap
+10 Jembatan
+— Jaringan Tetap
 Jalan Arteri Primer Jaringan Bergerak
 Jalan Kolektor Primer Jaringan Bergerak Seluler
 Jalan Kolektor Sekunder Jaringan Bergerak Terestrial
 Jalan Lokal Primer Sistem Jaringan Sumber Daya Air
 Jalan Lokal Sekunder Sistem Jaringan Irigasi
- Jaringan Irigasi Primer
-Jalan Lingkungan Primer
- Jaringan irigasi Sekunder
-Jalan Lingkungan Sekunder
- Jaringan Irigasi Tersiar
-• Jalan Tol
-Sistem Jaringan Pengendalian Banjir
-Sistem Jarlngan Kereta Api — Jaringan Pengendalian Banjir
-Staslun Penumpang Sistem Jaringan Prasarana lainnya
+Jalan Lingkungan Primer  Jaringan Irigasi Primer
+Jalan Lingkungan Sekunder  Jaringan irigasi Sekunder
+• Jalan Tol  Jaringan Irigasi Tersiar
+Sistem Jarlngan Kereta Api Sistem Jaringan Pengendalian Banjir
+— Jaringan Pengendalian Banjir
+Staslun Penumpang
+Sistem Jaringan Prasarana lainnya
 → Jaringan Jalur Kereta Api Antarkota Sistem Penyediaan Air Minum (SPAM)
 Sistem Jaringan Sungal, Danau, dan Penyeberangan • Unlt Alr Baku
 Pelabuhan Sungai dan Danau Pengumpan
@@ -8293,47 +8268,40 @@ Pelabuhan Sungai dan Danau Pengumpan
 Pelabuhan Penyeberangan Kelas II
 • Unit Pelayanan
 Pelabuhan Penyeberangan Kelas III
-Sumur Dangkal
-Kecamatan = Lintas Penyeberangan Antarnegara
+Kecamatan Sumur Dangkal
+= Lintas Penyeberangan Antarnegara
 6 Sumur Pompa
- Lintas Penyeberangan Antarprovinsi
-Bukit Batu Bak Penampungan Air Hujan
-Kecamatan Lintəs Penyeberangen Antarkabupaten/Kota dalam
-Provinsi — Unit Distribusi
-Sistem Pengelolaanair Limbah (SPAL)
-“Talang Muandau = ====== Lintas Penyeberangan dalam Kabupaten
+Kecamatan Bukit Batu  Lintas Penyeberangan Antarprovinsi
+Lintəs Penyeberangen Antarkabupaten/Kota dalam Bak Penampungan Air Hujan
+“Talang Muandau Provinsi — Unit Distribusi
+= ====== Lintas Penyeberangan dalam Kabupaten Sistem Pengelolaanair Limbah (SPAL)
 Infrastruktur Sistem Pengelolaan Air Limbah
 Sistem Jaringan Transportasl Laut (2)
 Domestik
 Pelabuhan Pengumpan Regional Sistem Pengelolaan Limbah Bahan Berbahaya dan
+Pelabuhan Pengumpul Beracun (83)
+Pelabuhan Pengumpan Lokal Sistem Pengelolan Limbah Bahan Berbahaya dar
 Beracun (83)
-Pelabuhan Pengumpul
-Sistem Pengelolan Limbah Bahan Berbahaya dar
-Pelabuhan Pengumpan Lokal Beracun (83)
 Pangkalan Pendaraten Ikan Sistem Jaringan Persampahan
 Bandar Udara Umum dan Bandar Udara Khusus Stasiun Peralihan Antara (SPA)
-Tempat Pengelolaan Sampah Reuse, Reduce,
-Bandar Udara Khusus (8)
+Bandar Udara Khusus Tempat Pengelolaan Sampah Reuse, Reduce,
+(8)
 Recycle (TPS3R)
 Sistem Jaringan Energi Tempat Penampungan Sementara (TPS)
 Jaringan Infrastruktur Minyak dan Gas Tempat Pemrosesan Akhir (TPA)
 Infrastruktur Minyak dan Gas Bumi Sistem Jaringan Evakuasi Bencana
 Jaringan yang Menyalurkan Minyak dan Gas Tempat Evakuasi Bencana
-Bumi dari Pe n ang Pengolahan — Jalur Evakuasi Bencana
+Bumi dari Pe n ang Pengolahan
+— Jalur Evakuasi Bencana
 Gas Slatem Drainase
- Jaringan Drainase Primer
-Kecamatan
- Jaringan Drainase Sekunder
-Siak Kecil
+Kecamatan  Jaringan Drainase Primer
+Siak Kecil  Jaringan Drainase Sekunder
 un Nagara di Provinal Piau dan Provinal Kepul san Rive,
 at Provinai Nieu Tahun 2018-2030, dan
 ahui,
 LIS
-101* 45,00' BT
-01 " 40.00 BT
-101° 35,00 BT 800000
-101" 30,00 BT 792000
-784000
+101" 30,00 BT 101° 35,00 BT 01 " 40.00 BT 101* 45,00' BT
+784000 792000 800000
 
 808000 816000
 824000
@@ -8910,9 +8878,8 @@ NGKALIS
 752000 760000 768000 776000
 
 78400 000
-200
-101° 30,00 BT 101* 45,00/ BT
-1011 35,00 BT 101° 40.00 BT
+101° 30,00 BT 200
+1011 35,00 BT 101° 40.00 BT 101* 45,00/ BT
 PEMERINTAH KABUPATEN BENGKALIS
 PROVINSI RIAU
 LAMPIRAN II
@@ -8921,14 +8888,12 @@ NOMOR 1 TAHUN 2022
 TENTANG
 RENCANA TATA RUANG WILAYAH KABUPATEN BENGKALIS
 Kecamatan TAHUN 2022-2042
-PETA RENCANA STRUKTUR RUANG
-Rupat
+Rupat PETA RENCANA STRUKTUR RUANG
 LEMBAR :0817-61
 SKALA 1:50.000
 Km
 10 Unive
-Grid Geog af fis dan Grid UTM Zona 47 N
-Sistem Gri
+Sistem Gri Grid Geog af fis dan Grid UTM Zona 47 N
 Datum Horizontali Datum WWGS 1984
 Datum Vertik Goold EGM 2008
 DIAGRAM LOKASI
@@ -8936,8 +8901,7 @@ Lokasi Y
 0,281 1 500 87
 K E T E R A N G A N
 Ibukota Pemerintahan Batas Administrasi Peralran
-- - - - Batss Laut Teritorial Garis Pantai
-(6) Ibukota Kabupaten/Kotə
+(6) Ibukota Kabupaten/Kotə - - - - Batss Laut Teritorial Garis Pantai
 0 Ibukota Kecamatan - Batas Kabupaten Badan Air
 - Batas Kecamatan
 RENCANA STRUKTUR RUANG
@@ -8945,8 +8909,7 @@ Jaringan Infrastruktur Ketenagalistrikan
 Sistem Pusat Permukiman
 Pembangkit Listrik Tenaga Diesel (PLTD)
 Pusat Kegiatan Wilayah (PKW) Pembangkit Listrik Tenaga Gas (PLTG)
-Pembangkit Listrik Tenaga Bayu (PLTS)
-Pusat Kegiatan Strategis Nasional (PKSN)
+Pusat Kegiatan Strategis Nasional (PKSN) Pembangkit Listrik Tenaga Bayu (PLTS)
 Pembangakit Listrik Tenaga Surya (PLTS)
 Pusat Kegiatan Lokal (PKL) Pembangkit Listrik Tenage Mini Hidro (PLTMH)
 A Pusat Pelayanan Kawatan Pəmbangkit Listrik Lainnya
@@ -8956,13 +8919,14 @@ Sistem Jaringan Transportasi
 — Saluran Transmisi Lainnya
 Sistem Jaringan Jalan
 20 Jaringan Pipa/Kabel Bawah Laut Penyaluran
-- Terminal Penumpang Tipe B Tenaga Listrik
+- Terminal Penumpang Tipe B
+Tenaga Listrik
 - Terminal Penumpang Tipe C
 Sistem Jaringan Telekomunikasi
 - Terminal Barang
 Jaringan Tetap
-Jembatan Timbang 10 Infrastruktur Jaringen Tetap
-Kota Dumai
+Kota Dumai Jembatan Timbang
+10 Infrastruktur Jaringen Tetap
 00 Jembatan
 – Jaringan Tetap
 Jalan Arteri Primer Jaringan Bergerak
@@ -8971,10 +8935,8 @@ Jalan Kolektor Sekunder Jaringan Bergerek Terestrial
 Jalan Lokal Primer Sistem Jaringan Sumber Daya Air
 Jalan Lokal Sekunder Sistem Jaringan Irigasi
 Jalan Lingkungan Primer  Jaringan Irigasi Primer
- Jaringan lrigasi Sekunder
-Jalan Lingkungan Sekunder
- Jaringan Irigasi Tersiot
-= Jalan Tol
+Jalan Lingkungan Sekunder  Jaringan lrigasi Sekunder
+= Jalan Tol  Jaringan Irigasi Tersiot
 Sistem Jaringan Pengendallan Banjir
 Sistem Jaringan Kereta Apl
 Jaringan Pengendalien Banjir
@@ -8989,19 +8951,17 @@ Unit Pelayanan
 Pelabuhan Penyeberangan Kelas Ill
 Sumur Dangkal
 • = Lintas Penyeberangan Antarnegara
-6 Sumur Pompa
-Kecamatan Bandar • Lintas Penyeberangan Antarprovinsi
+Kecamatan Bandar 6 Sumur Pompa
+• Lintas Penyeberangan Antarprovinsi
 e Bak Penampungan Air Hujan
-_ Lintas Penyeberangan Antarkabupaten/Kota dalam
-Laksamana Provinsi - — Unit Distribusi
-Sistem Pengelolaanair Limbah (SPAL)
-======= Lintas Penyebarangan dalam Kabupaten
+Laksamana _ Lintas Penyeberangan Antarkabupaten/Kota dalam
+Provinsi - — Unit Distribusi
+======= Lintas Penyebarangan dalam Kabupaten Sistem Pengelolaanair Limbah (SPAL)
 Infrastruktur Sistem Pengelolaan Air Limbah
 Sistem Jaringan Transportasl Laut Domestik
 Pelabuhan Pengumpan Regional Sistem Pengelolaan Limbah Bahan Berbahaya dan
 Pelabuhan Pengumpul Beracun (83)
-Sistem Pengelolaan Limbah Bahan Berbahaya dar
-Pelabuhan Pengumpan Lokal
+Pelabuhan Pengumpan Lokal Sistem Pengelolaan Limbah Bahan Berbahaya dar
 Beracun (B3)
 Pangkalan Pendaratan İkan Sistem Jaringan Persampahan
 Bandar Udara Umum dan Bandar Udara Khusus (8) Stasiun Peralihan Antara (SPA)
@@ -9011,8 +8971,10 @@ Sistem Jaringan Energi Tempat Penampungan Sementara (TPS)
 Jaringan infrastruktur Minyak dan Gas b Tempat Pemrosesan Akhir (TPA)
 Intrastruktur Minyak dan Gas Bumi Sistem Jaringan Evakuasi Bencana
 Jaringan yang Menyalurkan Minyak dan Gas Tempat Evakuasi Bencana
-Bumi dari Fasilitas Rraduksi-Kilang Pengolahan – Jalur Evakuasi Bencana
-Meny alunka yak dan Gas Sistem Drainase
+Bumi dari Fasilitas Rraduksi-Kilang Pengolahan
+– Jalur Evakuasi Bencana
+Meny alunka yak dan Gas
+Sistem Drainase
 Pro
  Jaringan Drainase Primer
  Jaringan Drainase Sekunder
@@ -9021,14 +8983,14 @@ Darbatanus Negara di Provini Riou dan Piorital Kepudemen Riau,
 *
 Mengetahui,
 ENGKALIS
-101* 45,00 BT
-101° 30,00 BT 101" 35,00/ BT 101° 40.00 BT
-784000 792000 800000
+101° 30,00 BT
+101" 35,00/ BT 101° 40.00 BT 101* 45,00 BT
+784000
+792000 800000
 
-832000
-808000 818 824000
-102' 0,00 BT
-1011 45,00 BT 1011 50,00 BT 101. 55.00 BT
+808000
+1011 45,00 BT 818 824000 832000
+1011 50,00 BT 101. 55.00 BT 102' 0,00 BT
 PEMERINTAH KABUPATEN BENGKALIS
 PROVINSI RIAU
 LAMPIRAN II
@@ -9043,14 +9005,12 @@ SKALA 1:50.000
 ver • Mor
 Grid Geogr rafis dan Grid UTM Zona 47 N
 Datum Horizontal Datum WS 1884
-Goold EGM 2008
-Dat
+Dat Goold EGM 2008
 DIAGRAM LOKASI
 2 00
 K E T E R A N G A N
 Ibukota Pemerintahan Batas Administrasi Perairan
-- - - Batas Laut Teritorial Garis Pantai
-(6) Ibukota Kabupaten/Kota
+(6) Ibukota Kabupaten/Kota - - - Batas Laut Teritorial Garis Pantai
 o Ibukota Kecamatan - Batas Kabupaten 3 Badan Air
 – Batas Kecamatan
 RENCANA STRUKTUR RUANG
@@ -9058,8 +9018,7 @@ Jaringan infrastruktur Ketenagalistrikan
 Sistem Pusat Permukiman
 Pembangkit Listrik Tenaga Diesel (PLTD)
 Pusat Kegiatan Wilayah (PKW) f. Pembangkit Listrik Tenaga Gas (PLTG)
-Pembangkit Listrik Tenaga Bayu (PLTB)
-Pusat Kegiatan Strategis Nasional (PKSN)
+Pusat Kegiatan Strategis Nasional (PKSN) Pembangkit Listrik Tenaga Bayu (PLTB)
 Pembangakit Listrik Tenaga Surya (PLTS)
 Pusat Kegiatan Lokal (PKL) pembangkit Listrik Tenaga Mini Hidro (PLTMH)
 Pusat Pelayanan Kawasan Pembangkit Listrik Lainnya
@@ -9069,12 +9028,14 @@ Sistem Jaringan Transportasi
 — Saluran Transmisi Lainnya
 Sistem Jaringan Jalan
 __ Jaringan Pipa/Kabel Bawah Laut Penyaluran
-- Terminal Penumpang Tipe B Tenaga Listrik
+- Terminal Penumpang Tipe B
+Tenaga Listrik
 - Terminal Penumpang Tipe C
 Sistem Jaringan Telekomunikasi
 - Tarminal Barang
 Jaringan Tetap
-52 Jembatan Timbang Infrastruktur Jaringan Tetap
+52 Jembatan Timbang
+Infrastruktur Jaringan Tetap
 Jembatan
 – Jaringan Tetap
 Jalan Arteri Primer Jaringan Bergorak
@@ -9083,19 +9044,17 @@ Jalan Kolektor Sekunder Jaringan Bergerak Terestrial
 Jalan Lokal Primer Sistem Jaringan Sumber Daya Air
 Jalan Lokal Sekunder Sistem Jaringan Irigasl
 Kecamatan Jalen Lingkungan Primer a Jaringan trigasi Primer
-a daring an irigasi Sekunder
-Jalan Lingkungan Sekunder
+Jalan Lingkungan Sekunder a daring an irigasi Sekunder
 Bengkalis
- Jaringan Irigasi Tersier
-- Jalan Tol
+- Jalan Tol  Jaringan Irigasi Tersier
 Sistem Jaringan Pengendalian Banjir
 Sistem Jaringan Kereta Api
 – Jaringan Pengendalian Banji
 Stasiun Penumpang
-Sistem Jaringan Prasarana lainnya
-8 4 → Jaringan Jalur Kereta Api Antarkota
-Sistem Penyediaan Air Minum (SPAM)
-Sistem Jaringan Sungal, Danau, dan Penyeberangan • Unit Air Baku
+8 Sistem Jaringan Prasarana lainnya
+4 → Jaringan Jalur Kereta Api Antarkota Sistem Penyediaan Air Minum (SPAM)
+Sistem Jaringan Sungal, Danau, dan Penyeberangan
+• Unit Air Baku
 Pelabuhan Sungai dan Danau Pengumpan
 Unit Produksi
 Pelabuhan Penyeberangan Kelas Il
@@ -9108,15 +9067,15 @@ o Sumur Pompa
 • Bak Penampungan Air Hujan
 _Lintas Penyeberangen Antarkabupaten/Kota dalam
 Pravinsi -- - Unit Distribusi
-Sistem Pengelolaanair Limbah (SPAL)
-•=====: Lintas Penyeberangan dalam Kabupaten
+•=====: Lintas Penyeberangan dalam Kabupaten Sistem Pengelolaanair Limbah (SPAL)
+Kecamatan Bandar
 Infrastruktur Sistem Pengelolaan Air Limbah
-Kecamatan Bandar Sistem Jaringan Transportasl Laut • Domestik
-Pelabuhan Pengumpan Regional Sistem Pengelolaan Limbah Bahan Berbahaya dan
+Sistem Jaringan Transportasl Laut • Domestik
 Laksamana
+Pelabuhan Pengumpan Regional Sistem Pengelolaan Limbah Bahan Berbahaya dan
 Pelabuhan Pengumpul Beracun (B3)
-Sistam Pengelolaan Limbah Bahan Berbahaya dar
-Pelabuhan Pengumpan Lokal Beracun (83)
+Pelabuhan Pengumpan Lokal Sistam Pengelolaan Limbah Bahan Berbahaya dar
+Beracun (83)
 Pangkalan Pendaratan Ikan Sistem Jaringan Persampahan
 Bandar Udara Umum dan Bandar Udara Khusue Stasiun Peralihan Antara (SPA)
 Bandar Udara Khusus Tempat Pengelolaan Sampah Reuse, Reduce.
@@ -9125,8 +9084,10 @@ Sistem Jaringan Energi Tempat Penampungan Sementara (TPS)
 Jaringan Infrastruktur Minyak dan Gas • Tempat Pemrosesan Akhir (TPA)
 Infrastruktur Minyak dan Gas Bumi Sistem Jaringan Evakuasi Bencana
 Jaringan yang Menyalurkan Minyak dan Gas x Tempat Evakuasi Bencana
-Bumi dari Fasilitas Broduksi Kilang Pengolahan — Jalur Evakuasi Bencana
-lurkan Miniadan Gas Sistem Drainase
+Bumi dari Fasilitas Broduksi Kilang Pengolahan
+— Jalur Evakuasi Bencana
+lurkan Miniadan Gas
+Sistem Drainase
 Bum sellita duksi
  Jaringan Drainase Primer
  Jaringan Drainase Sekunder
@@ -9135,10 +9096,10 @@ ayat Provinsi Rieu Tahun 2018-2008, den
 *
 Mengetahui,
 GKALIS
-102 0,00 87
-101* 45,00' BT 1011 50,00 BT 101. 55.00 BT
-832000
-808000 816000 824000
+101* 45,00' BT
+1011 50,00 BT 101. 55.00 BT
+808000 102 0,00 87
+816000 824000 832000
 
 83200 848000 56000
 340000
@@ -9719,9 +9680,9 @@ Mergetahui,
 101° 45,00 BT 101. 50,00 87 101. 55,00 BT 102 * 0,00 87
 809000 816000 824000 832000
 
-776000
+101 15,00 BT 776000
+101" 20,00 8T 1011 25.00 BT
 101° 30,00 87
-101 15,00 BT 101" 20,00 8T 1011 25.00 BT
 PEMERINTAH KABUPATEN BENGKALIS
 PROVINSI RIAU
 LAMPIRAN II
@@ -9735,19 +9696,16 @@ LEMBAR :0818-22
 SKALA 1:50.000
 Km
 Iniversal Tranoverse Mercato
- Grid Geografis dan Grid UTM Zoni 47 N
-Sistem Grld
+Sistem Grld  Grid Geografis dan Grid UTM Zoni 47 N
 Datum Horizental Datum WO 5 1984
-EGM 2006
-Detum Vertikal
+Detum Vertikal EGM 2006
 DIAGRAM LOKASI
 17
 Lokeni Yang Dipetakan
 101 30,07 뭘 122 60
 K E T E R A N G A N
 Ibukota Pemerintahan Batas Administrasi Perairan
-- - - Batas Laut Teritorial Garis Pantai
-(6) Ibukota Kabupaten/Kota
+(6) Ibukota Kabupaten/Kota - - - Batas Laut Teritorial Garis Pantai
 O Ibukota Kecamatan – Batas Kabupaten Caf Badan Air
 - Eatas Kecamatan
 RENCANA STRUKTUR RUANG
@@ -9755,8 +9713,7 @@ Jaringan infrastruktur Ketenagalistrikan
 Sistem Pusat Permukiman
 Pembangkit Listrik Tenaga Diesel (PLTD)
 Pusat Kegiatan Wilayah (PKW) Pambangkit Listrik Tenaga Gas (PLTG)
-Pembangkit Listrik Tenaga Bayu (PLTB)
-Pusat Kegiatan Strategis Nasional (PKSN)
+Pusat Kegiatan Strategis Nasional (PKSN) Pembangkit Listrik Tenaga Bayu (PLTB)
 8 Pambengakit Listrik Tenaga Surya (PLTS)
 Pusat Kegiatan Lokal (PKL.) Pambangkit Listrik Tenaga Mini Hidro (PLTMH)
 A Pusat Pelayanan Kawatan 3 Pəmbangkit Listrik Lainnya
@@ -9765,14 +9722,15 @@ Saluran Udara Tegangan Tinggi (SUTT)
 Sistem Jaringan Transportasi
   Saluran Transmisi Lainnya
 Sistem Jaringan Jalan
-Jaringan Pipa/Kabel Bawah Laut Penyaluran
-Terminal Penumpang Tipe B -
-- Tenaga Listrik
+- Jaringan Pipa/Kabel Bawah Laut Penyaluran
+- Terminal Penumpang Tipe B
+Tenaga Listrik
 Terminal Penumpang Tipe C
 Sistem Jaringan Telekomunikasi
 - Terminal Barang
 Jaringan Tetap
-Jembatan Timbang Infrastruktur Jaringen Tetəp
+Jembatan Timbang
+Infrastruktur Jaringen Tetəp
 DI Jembatan
 - Jaringan Tetap
 Jalan Arteri Primer Jaringan Bergerak
@@ -9780,18 +9738,18 @@ Jalan Kolektor Primer Jaringan Bergerak Seluler
 Jalan Kolektor Sekunder Jaringan Bergerak Terestrial
 Jalan Lokal Primer Sistem Jaringan Sumber Daya Air
 Jalan Lokal Sekunder Sistem Jaringan Irigasi
-a Jaringan ligasi Primer
-Jalan Lingkungan Primer
-a Jaringan irigasi Sekunder
-Jalan Lingkungan Sekunder
-a Jaringan trigasi Tersler
-• Jalan Toi
+Jalan Lingkungan Primer a Jaringan ligasi Primer
+Jalan Lingkungan Sekunder a Jaringan irigasi Sekunder
+• Jalan Toi a Jaringan trigasi Tersler
 Sistem Jaringan Pengendallan Banjir
 Sistem Jaringan Kereta Api
 — Jaringan Pengəndalian Banjir
-E Staslun Penumpang Sistem Jaringan Prasarana lainnya
-8 → Jaringan Jalur Kereta Api Antarkota Sistem Penyediaan Air Minum (SPAM)
-Sistem Jaringan Sungai, Danau, dan Panyeberangan • Unit Air Baku
+E Staslun Penumpang
+Sistem Jaringan Prasarana lainnya
+8 → Jaringan Jalur Kereta Api Antarkota
+Sistem Penyediaan Air Minum (SPAM)
+Sistem Jaringan Sungai, Danau, dan Panyeberangan
+• Unit Air Baku
 Pelabuhan Sungai dan Danau Pengumpan
 R Unit Produks|
 Pelabuhan Penyeberangan Kelas Il
@@ -9802,17 +9760,14 @@ Sumur Dangkəl
 (6) Sumur Pompa
 Lintas Penyeberangan Antarprovinsi
 Bak Penampungan Air Hujan
-Lintas Penyeberangan Antarkabupsten/Kota dəlam
-- - — Unit Distribusi
-Provinsi
-Sistem Pengelolaanalr Limbah (SPAL)
-====== Lintas Penyeberangan dalam Kabupaten
+- Lintas Penyeberangan Antarkabupsten/Kota dəlam
+Provinsi - — Unit Distribusi
+====== Lintas Penyeberangan dalam Kabupaten Sistem Pengelolaanalr Limbah (SPAL)
 Infrastruktur Sistem Pengelolaan Air Limbah
 Sistem Jaringan Transportasl Laut Domestik
 Pelabuhan Pengumpan Regionel Sistem Pengelolaan Limbah Bahan Berbahaya dan
 Pelabuhan Pengumpul Beracun (B3)
-Sistem Pengelolaan Limbah Bahan Berbahaya dar
-Pelabuhan Pengumpan Lokal (5)
+Pelabuhan Pengumpan Lokal (5) Sistem Pengelolaan Limbah Bahan Berbahaya dar
 Beracun (83)
 Pangkalan Pendaratan Ikan Sistem Jaringan Persampahan
 Bandar Udara Umum dan Bandar Udara Khusua Stasiun Peralihan Antara (SPA)
@@ -9820,28 +9775,29 @@ Bandar Udara Khusus Tompat Pengelolaan Sampah Reuse, Reduce.
 (c) Recycle (TPS3R)
 Sistem Jaringan Energi Tempat Penampungan Sementara (TPS)
 Jaringan infrastruktur Minyak dan Gas • Tempat Pemrosesan Akhir (TPA)
-Infrastruktur Minyak dan Gas Bumi Sistem Jaringan Evakuasi Bencana
+Kota Dumai Infrastruktur Minyak dan Gas Bumi Sistem Jaringan Evakuasi Bencana
 Jaringan yang Menyalutkan Minyak dan Gas z Tempat Evakuasi Bencana
-Kota Dumai
-Bumi dari Faailitas Produksi-Kilang. Pengolahan – Jalur Evakuasi Bencana
-Jaringaarkang Menyalurkan Minyak dan Gas Sistem Dralnase
-Kecamatan Bury n Rasilitas Produksi Tempat
+Bumi dari Faailitas Produksi-Kilang. Pengolahan
+– Jalur Evakuasi Bencana
+Kecamatan Jaringaarkang Menyalurkan Minyak dan Gas
+Sistem Dralnase
+Bury n Rasilitas Produksi Tempat
  Jaringan Drainase Primer
-Rupat Utara  Jaringan Drainase Sekunder
+Rupat Utara
+ Jaringan Drainase Sekunder
 Sutanen Nagara di Provinai Riau den Piovial Kapulauan Riau,
 a har  May at Provinal Rise Tahun 2018-2000, den
 *
 Mengétahui,
 6 ENGKALIS
 Kecamatan Rupat
-101* 30,00 8T
-101" 15,00 BT 101 20,00 BT 101. 25.00 87
-775000
-752000 760000 768000
+101" 15,00 BT
+752000 101 20,00 BT 101* 30,00 8T
+101. 25.00 87
+760000 768000 775000
 
-800000
-2000 1011 45,00 87
-101° 30,00 BT 1011 35,00 BT 1011 40.00 BT
+101° 30,00 BT 2000 800000
+1011 35,00 BT 1011 40.00 BT 1011 45,00 87
 PEMERINTAH KABUPATEN BENGKALIS
 PROVINSI RIAU
 LAMPIRAN II
@@ -9855,22 +9811,20 @@ LEMBAR :0818-31
 SKALA 1:50.000
  Universal Tranaverss Merco:
 Grid Geografs dan Grid UTM Zona 47 N
-Datum WG8 1984
-Datum Hortzontal
+Datum Hortzontal Datum WG8 1984
 Datum Vertika :Geoid EGM 2008
 DIAGRAM LOKASI
 K E T E R A N G A N
 Ibukota Pemerintahan Batas Administrasi Perairan
-- - Batas Laut Teritorial Garis Pantai
-(4) Ibukota Kabupaten/Kota
+(4) Ibukota Kabupaten/Kota - - Batas Laut Teritorial Garis Pantai
 Ibukota Kecamatan - Batas Kabupaten Badan Alr
 – Batas Kecamatan
 RENCANA STRUKTUR RUANG
 Jaringan Infrastruktur Ketenagalistrikan
-Sistem Pusat Permukiman Pombangkit Listrik Tenaga Diesel (PLTD)
+Sistem Pusat Permukiman
+Pombangkit Listrik Tenaga Diesel (PLTD)
 Pusat Kegiatan Wilayah (PKW) 3. Pembengkit Listrik Tenaga Gas (PLTG)
-Pembangkit Listrik Tenaga Bayu (PLTB)
-Pusat Kegiatan Strategis Nasional (PKSN)
+Pusat Kegiatan Strategis Nasional (PKSN) Pembangkit Listrik Tenaga Bayu (PLTB)
 Pembangakit Listrik Tenaga Surya (PLTS)
 Pusat Kegiatan Lokal (PKL) Pəmbangkit Listrik Tenaga Mini Hidro (PLTMH)
 Pusat Pelayanan Kawasan 8. Pembangkit Listrik Lainnya
@@ -9880,28 +9834,29 @@ Sistem Jaringan Transportasi
  Saluran Transmisi Lainnya
 Sistem Jaringan Jalan
 __ Jaringan Pipe/Kabel Bawah Laut Penyalurən
-- Terminal Penumpang Tipe B Tenaga Listrik
+- Terminal Penumpang Tipe B
+Tenaga Listrik
 - Terminal Penumpang Tipe C
 Sistem Jaringan Telekomunikasi
 Terminal Barang
 Jaringan Tetap
-Fa Jembatan Timbang 19. Infrastruktur Jaringan Tetap
-D0 Jembatan — Jaringan Tetap
+Fa Jembatan Timbang
+19. Infrastruktur Jaringan Tetap
+D0 Jembatan
+— Jaringan Tetap
 Jalan Arteri Primer Jaringan Bergerak
 Jalan Kolektor Primer (3) Jaringan Bergerak Seluler
 Jalan Kolektor Sekunder Jaringan Bergerak Terestrial
 Jalan Lokal Primer Sistem Jaringan Sumber Daya Air
 Jalan Lokal Sekunder Sistem Jaringan Irigasi
-a Jaringan ligasi Primer
-Jalan Lingkungan Primer
- Jaringan Irigasi Sekunder
-Jalan Lingkungan Sekunder
- Jaringan Irigasi Tersier
-→ Jalan Tol
+Jalan Lingkungan Primer a Jaringan ligasi Primer
+Jalan Lingkungan Sekunder  Jaringan Irigasi Sekunder
+→ Jalan Tol  Jaringan Irigasi Tersier
 Sistem Jaringan Pengendalian Banlir
 Sistem Jaringan Kereta Api
 — Jaringan Pengendalian Banjir
-3 El Stasiun Penumpang Sistem Jaringan Prasarana lainnya
+3 El Stasiun Penumpang
+Sistem Jaringan Prasarana lainnya
 + Jaringan Jalur Kereta Api Antarkota Sistem Penyediaan Air Minum (SPAM)
 Sistem Jaringan Sungai, Danau, dan Penyeberangan • Unit Alr Baku
 Pelabuhan Sungai dan Danau Pengumpan
@@ -9914,43 +9869,40 @@ o Sumur Dangkal
 (6) Sumur Pompa
  Lintas Penyeberangan Antarprovinsi
 Bak Penampungan Air Hujan
-Lintas Penyeberangan Antarkabupaten/Kota dəlam
-- — Unit Distribusi
-Provinsi
-Sistem Pengelolaanair Limbah (SPAL)
--=====. Lintas Panyeberangan dalam Kabupaten
+- Lintas Penyeberangan Antarkabupaten/Kota dəlam
+Provinsi — Unit Distribusi
+-=====. Lintas Panyeberangan dalam Kabupaten Sistem Pengelolaanair Limbah (SPAL)
 Infrastruktur Sistem Pengelolaan Air Limbah
 Sistem Jaringan Transportasi Lout Domestik
 Pelabuhan Pengumpan Reglonal Sistem Pengelolaan Limbah Bahan Berbahaya dan
 Pelabuhan Pengumpul Beracun (83)
-Sistem Pengelolaan Limbah Bahan Berbahaya dar
+Kecamatan Sistem Pengelolaan Limbah Bahan Berbahaya dar
 Pelabuhan Pengumpan Lokal (5) Beracun (B3)
-Kecamatan
-Pangkalan Pendaratan Ikan Sistem Jaringan Persampahan
-Rupat Útara Bandar Udara Umum dan Bandar Udara Khusus Stasiun Peralihan Antara (SPA)
-Tempat Pengeiolaan Sampah Reuse, Reduce,
- Bandar Udara Khusus (බ)
+Rupat Útara Pangkalan Pendaratan Ikan Sistem Jaringan Persampahan
+Bandar Udara Umum dan Bandar Udara Khusus Stasiun Peralihan Antara (SPA)
+ Bandar Udara Khusus Tempat Pengeiolaan Sampah Reuse, Reduce,
+(බ)
 Recycle (TPS3R)
 Sistem Jaringan Energi (8) Tempat Penampungan Sementars (TPS)
 Jaringan infrastruktur Minyak dan Gas Tempat Pemrosesan Akhir (TPA)
 Infrastruktur Minyak dan Gas Bumi Sistem Jaringan Evakuasi Bencana
 Jaringan yang Menyalutkan. Minyak dan Gas Tempat Evakuasi Bencana
-Bumi dari Fasintas Produksi klano Rengolahan – Jatur Evakuasi Bencana
-Jaringan yang Menyalurkan Minyak dar Gas Sistem Drainase
+Bumi dari Fasintas Produksi klano Rengolahan
+– Jatur Evakuasi Bencana
+Jaringan yang Menyalurkan Minyak dar Gas
+Sistem Drainase
 Bumjidari fiasilitas Produksi-Tempat
- Jaringan Drainaso Primer
-mp
+mp  Jaringan Drainaso Primer
  Jaringan Drainasə Sekunder
-an Nogare di Provisi Rieu dan Provinal Keputauan Riau
-Kecamatan
-Lang Ways Provisi Rie Tahun 2018-2000, dan
-Rupat *
+Kecamatan an Nogare di Provisi Rieu dan Provinal Keputauan Riau
+Rupat Lang Ways Provisi Rie Tahun 2018-2000, dan
+*
 eng tahui,
 ALIS
-101* 45,00' 8T
-101* 30,00 8T 101* 35,00 8T 101° 40.00 BT
-800000
-784000 782000
+101* 30,00 8T
+101* 35,00 8T 101° 40.00 BT
+784000 101* 45,00' 8T
+782000 800000
 
 832000
 30 616000 824000 1021 0,00 BT
@@ -10058,10 +10010,10 @@ LIS
 101" 45,00 BT 101 50,00 BT 101h 55.00' BT B32000
 808000 615000 824000
 
-880000 m
-720000 mT 000 mT 00000 mT 840000 mT
-102 30.087
-101-0,01 BT 101 30,0 87 102° 0,0 BT
+720000 mT
+000 mT 00000 mT 880000 m
+101-0,01 BT 840000 mT
+101 30,0 87 102° 0,0 BT 102 30.087
 PEMERINTAH KABUPATEN BENGKALIS
 PROVINSI RIAU
 MALAYSIA LAMPIRAN III
@@ -10073,14 +10025,11 @@ TAHUN 2022-2042
 PETA RENCANA STRUKTUR RUANG
 SISTEM PUSAT PERMUKIMAN
 U SKALA 1:300.000
-10 20 40
-0
-Km
-Kecamatan
-Rúpat Utara : Universal Transverse Mercator
-Proyeksi
-: Grid Geografis dan Grid UTM Zona 47 N
-Sistem Grid
+0 10 20 40
+Kecamatan Km
+Rúpat Utara
+Proyeksi : Universal Transverse Mercator
+Sistem Grid : Grid Geografis dan Grid UTM Zona 47 N
 Datum Horizontal : Datum WGS 1984
 Datum Vertikal : Geold EGM 2008
 A DIAGRAM LOKASI
@@ -10088,49 +10037,48 @@ Kota Dumai Kecamatan
 Rupat
 K E T E R A N G A N
 Ibukota Pemerintahan
-Kabupaten • Ibukota Kabupaten/Kota
-Rokan Hilir o Ibukota Kecamatan
+Kabupaten
+• Ibukota Kabupaten/Kota
+Rokan Hilir
+o Ibukota Kecamatan
 Batas Administrasi
-A - – Batas Laut Teritorial
-Kecamatan
-Bengkalis  Batas Kabupaten
 A
+Kecamatan - – Batas Laut Teritorial
+A Bengkalis  Batas Kabupaten
 3 - — Batas Kecamatan
-Perairan
-Kecamatan Bandar Kecamatana
-Bantan  Garis Pantai
-Laksamana
+Kecamatan Bandar Perairan
+Kecamatana
+Laksamana Bantan  Garis Pantai
 Badan Air
 RENCANA STRUKTUR RUANG
 Sistem Pusat Permukiman
- Kecamatan Pusat Kegiatan Wilayah (PKW)
-Kecamatan
-Bathin So lapan
+ Kecamatan
+Bathin So lapan Kecamatan Pusat Kegiatan Wilayah (PKW)
 Bukit Batu
 Pusat Kegiatan Strategis Nasional (PKSN)
 Kecamatan
-Pusat Kegiatan Lokal (PKL)
-Mandau
+Mandau Pusat Kegiatan Lokal (PKL)
 Pusat Pelayanan Kawasan
 Pusat Pelayanan Lingkungan
 Kecamatan
 Siak Kecil
-Kabupaten Kabupaten
-Kecamatan
-Rokan Hulu; Talang Muandau Kepulauan Meranti
+Kabupaten
+Kecamatan Kabupaten
+Rokan Hulu;
+Talang Muandau Kepulauan Meranti
 Kecamatan
 Pinggir
 Kabupaten
 Siak
 1 Provinsi Rius dan Provinal Kepalauen Rinu.
 arah Provinsi Riou Tahun 2018-2030, dan
-Kabupaten tahui,
-Kampar GKALIS
+Kabupaten
+Kampar tahui,
+GKALIS
 •
-102° 30,01 BT
-101 00 87 101° 30,0 BT 102 0.01 BT
-540000 mT 680000 m
-720000 mT 780000 mT 800000 mT
+101 00 87 101° 30,0 BT
+720000 mT 102 0.01 BT 102° 30,01 BT
+780000 mT 800000 mT 540000 mT 680000 m
 
 840000 mT 880000 m
 760000 mT 800000 m
@@ -10967,17 +10915,16 @@ Mengetahui,
 101° 0,00 BT 101"5,00 BT 101* 10,00' BT
 728000 mT 736000 mT 744000 mT
 
-778000 mT
-752000 mT 0000 mT 768000 mT
-101. 30,00 BT
-101* 15,00 8T 101 " 20.00 BT 101° 25,001 BT
+752000 mT
+101* 15,00 8T 0000 mT 768000 mT 778000 mT
+101 " 20.00 BT 101° 25,001 BT 101. 30,00 BT
 PEMERINTAH KABUPATEN BENGKALIS
 PROVINSI RIAU
 LAMPIRAN X
 PERATURAN DAERAH KABUPATEN BENGKALIS
 Kecamatan NOMOR 1 TAHUN 2022
-TENTANG
-Talang Muandau RENCANA TATA RUANG WILAYAH KABUPATEN BENGKALIS
+Talang Muandau TENTANG
+RENCANA TATA RUANG WILAYAH KABUPATEN BENGKALIS
 TAHUN 2022-2042
 PETA RENCANA POLA RUANG
 LEMBAR : 0816-54
@@ -10991,15 +10938,14 @@ Datum Vertikal ; Geold EGM 2008
 DIAGRAM LOKASI
 K E T E R A N G A N
 Ibukota Pemerintahan Batas Administrasi Peralran
-- - - Batas Laut Teritorial Garis Pantai
-(4) Ibukota Kabupaten/Kota
+(4) Ibukota Kabupaten/Kota - - - Batas Laut Teritorial Garis Pantai
 o Ibukota Kecamatan - Batas Kabupaten
 – Batas Kecamatan
 RENCANA POLA RUANG
-Kabupaten KAWASAN LINDUNG
+Kabupaten
+KAWASAN LINDUNG
 Badan Air
-BA Badan Air
-Siak
+Siak BA Badan Air
 Kawasan yang Memberikan Perlindungan terhadap Kawasan Bawahannya
 H. Kawasan Hutan Lindung
 16 Kawasan Lindung Gambut
@@ -11045,8 +10991,8 @@ Kawasan Permukiman
 PK Kawasan Permukiman Perkotaan
 PD Kawasan Permukiman Perdesaan
 Kawasan Transportasi
-TR Kawasan Transportasi
-Kabupaten Lokasi Pertahapap dan Keamanian
+Kabupaten TR Kawasan Transportasi
+Lokasi Pertahapap dan Keamanian
 Lokasi Perthanandon Ke an han
 Kampar
 na di Provinal Riau dan Provinal Re
@@ -11055,13 +11001,13 @@ Wlayah P • Ras Tahun 2018-2008, dan
 4
 Mengetahui,
 y ENGKALIS
-101° 30,00 BT
-101* 15,00 BT 101 20,00 ST 101° 25,00 87 776000 mT
-752000 mT 760000 mi 788000 m
+101* 15,00 BT
+101 20,00 ST 101° 30,00 BT
+752000 mT 760000 mi 101° 25,00 87
+788000 m 776000 mT
 
-800000 mT
-84000 mT 782000 mT 101" 45,00' BT
-101* 30,00 8T 101* 35,00 8T 101* 40,00 BT
+84000 mT 782000 mT 800000 mT
+101* 30,00 8T 101* 35,00 8T 101* 40,00 BT 101" 45,00' BT
 PEMERINTAH KABUPATEN BENGKALIS
 PROVINSI RIAU
 LAMPIRAN X
@@ -11070,10 +11016,10 @@ NOMOR 1 TAHUN 2022
 TENTANG
 RENCANA TATA RUANG WILAYAH KABUPATEN BENGKALIS
 TAHUN 2022-2042
-PETA RENCANA POLA RUANG
-Kecamatan
+Kecamatan PETA RENCANA POLA RUANG
 LEMBAR : 0816-63
-Talang Muandau SKALA 1:50.000
+Talang Muandau
+SKALA 1:50.000
 6
 Km
 ratio dian Grid UTM Zon 47 N
@@ -11084,8 +11030,7 @@ Lokasl 1 Ya an
 100- 30. 87
 K E T E R A N G A N
 Ibukota Pemerintahan Batas Administrasi Peralran
--– – – Batas Laut Teritorial  Garis Pantai
-• Ibukota Kabupaten/Kota
+• Ibukota Kabupaten/Kota -– – – Batas Laut Teritorial  Garis Pantai
 o |bukota Kecamatan - Batas Kabupaten
 - Batas Kecamatan
 RENCANA POLA RUANG
@@ -11146,10 +11091,8 @@ Tahun 2018-2038, dan
 *
 Mengetahui,
 BENGKALIS
-101* 45,00 BT
-101* 30,00' BT 101° 35,00 BT 101* 40,00 BT
-792000 mT 800000 mT
-784000 mT
+101* 30,00' BT 101° 35,00 BT 101* 40,00 BT 101* 45,00 BT
+784000 mT 792000 mT 800000 mT
 
 808000mT
 101* 45,00' 8T 616000 mT 824000 mT 832000 mT
@@ -11430,13 +11373,14 @@ B
 101° 0,00 BT 101' 5,001 BT 101* 10,00' BT 101' 15,00' BT
 728000 mT 735000 mT 744000 mT
 
-752000 mT 776000 T
-0000 m 68000 17
-101* 15,00' BT 101 " 20,00 BT 101. 25,001 BT 101' 30,00' 8T
+752000 mT
+101* 15,00' BT 0000 m 68000 17 776000 T
+101 " 20,00 BT 101. 25,001 BT 101' 30,00' 8T
 PEMERINTAH KABUPATEN BENGKALIS
 PROVINSI RIAU
 Kecamatan
-Mandau “ LAMPIRAN X
+Mandau “
+LAMPIRAN X
 PERATURAN DAERAH KABUPATEN BENGKALIS
 NOMOR 1 TAHUN 2022
 TENTANG
@@ -11460,9 +11404,10 @@ o Ibukota Kecamatan — Batas Kabupaten
 RENCANA POLA RUANG
 KAWASAN LINDUNG
 Badan Air
-BA Badan Air
-Kecamatan Kawasan yang Memberikan Perlindungan terhadap Kawasan Bawahannya
-Pinggir HU Kawasan Hutan Lindung
+Kecamatan BA Badan Air
+Kawasan yang Memberikan Perlindungan terhadap Kawasan Bawahannya
+Pinggir
+HU Kawasan Hutan Lindung
 LG Kawasan Lindung Gambut
 Kawasan Perlindungan Setempat
 Kawasan Perlindungan Setempat
@@ -11479,9 +11424,9 @@ HP TAK 2 Kawasan Hutan Produksi Terbatas/Kawasan Perikanan Budi Daya
 НЕЛК Kawasan Hutan Produksi Terbatas/Kawasan Peruntukan Industri
 REUPK Kawasan Hutan Produksi Terbatas/Kswasan Permukiman Perkotaan
 Kawasan Hutan Produksi Terbatas/Kawasan Permukiman Perdesaan
-Kecamatan Kawasan Hutan Produksi Tetap
-HP Kawasan Hutan Produksi Tetap
-Talang Muandau
+Kecamatan
+Kawasan Hutan Produksi Tetap
+Talang Muandau HP Kawasan Hutan Produksi Tetap
 HPP-3 Kawasan Hutan Produksi Tetap/Kawasan Perkebunan
 Нето Kawasan Hutan Produksi Tetap/Kawasan Permukiman Perdesaan
 Kawasan Hutan Produksi yang dapat Dikonversi
@@ -11508,16 +11453,16 @@ PD) Kawasan Permukiman Perdesaan
 Kawasan Transportasi
 Kawasan-Transportesi
 Lokasi Pertahanan dan Keamanañ
-Kabupaten Lokasi Pertahanan dan an
-ra di Provins) Rios dan Provisi Ke an Hutan Provinsi
-Siak Licita 21102021 tentang Puto Perkembanga han Kane
+Kabupaten
+Lokasi Pertahanan dan an
+Siak ra di Provins) Rios dan Provisi Ke
+Licita 21102021 tentang Puto Perkembanga han Kane an Hutan Provinsi
 ah Pan Riau Tahun 2018-2038, dan
 Mengétahui,
 IS
-101* 15,00' 8T 101* 30,00' BT
-101 " 20.00 BT  101° 25,001 BT
-752000 mT 768000 mT 776000 m
-760000 mT
+101* 15,00' 8T
+752000 mT 101 " 20.00 BT  101° 25,001 BT 101* 30,00' BT
+760000 mT 768000 mT 776000 m
 
 000 mT 792000 T 500000 mT
 101* 30,00 87 101° 35.00 BT 101* 40,00' 8T 101' 45,00 BT
@@ -11795,10 +11740,9 @@ BURATIENGKALIS
 840000 mT 102" 10,00 BT 102' 15,00' BT
 848000 mT 856000 mT
 
-696000 mT 720000 mT
-704000 mT 712000 mT
-100° 45,00 BT 101° 0,00 BT
-100* 50,00' BT 100* 55,00 BT
+696000 mT
+100° 45,00 BT 704000 mT 712000 mT 720000 mT
+100* 50,00' BT 100* 55,00 BT 101° 0,00 BT
 PEMERINTAH KABUPATEN BENGKALIS
 PROVINSI RIAU
 LAMPIRAN X
@@ -11818,12 +11762,10 @@ Datum Horitontal Datum V 1984
 Datum Vertika Geo EGM 2006
 IAGRAM LOKASI
 Kabupaten
-la
-Rokan Hilir
+Rokan Hilir la
 K E T E R A N G A N
 Ibukota Pemerintahan Batas Administrasi Perairan
-- - – Batas Laut Teritorial Garis Pantai
-• Ibukota Kabupaten/Kota
+• Ibukota Kabupaten/Kota - - – Batas Laut Teritorial Garis Pantai
 o Ibukota Kecamatan - Batas Kabupaten
 – Batas Kecamatan
 RENCANA POLA RUANG
@@ -11854,13 +11796,12 @@ HPIP-3 Kawasan Hutan Produksi Tetəp/Kawasan Perkebunan
 HP Kawasan Hutan Produksi Tetap/Kawasan Permukiman Perdesaan
 Kecamatan Kawasan Hutan Produksi yang dapat Dikonversi
 HPK: Kawasan Hutan Produksi yang dapat Dikonversi
-Bathin Solapan HPK-P-1 Kawasan Hutan Produksi yang dapa! Dikonversi/Kawasan Tanaman Pangan
+Bathin Solapan
+HPK-P-1 Kawasan Hutan Produksi yang dapa! Dikonversi/Kawasan Tanaman Pangan
 “HPKUP-3) Kawasan Hutan Produksi yang dapal Dikonversi/Kawasan Parkebunan
-HEKKEI Kawasan Hutan Produksi yang dapat Dikonversi/Kawasan Peruntukan Industri
-Kabupaten
+Kabupaten HEKKEI Kawasan Hutan Produksi yang dapat Dikonversi/Kawasan Peruntukan Industri
 HPKEK Kawasan Hutan Produksi yang dapat Dikonversi/Kawasan Permukiman Perkotaan
-HPKPD Kawasan Hutan Produksi yang dapat Dikonversi/Kawasan Permukiman Perdesaan
-Rokan Hulu
+Rokan Hulu HPKPD Kawasan Hutan Produksi yang dapat Dikonversi/Kawasan Permukiman Perdesaan
 Kawasan Pertanian
 P-1 Kawasan Tanaman Pangan
 P-3 Kawasan Perkebunan
@@ -11885,14 +11826,13 @@ in 2018-2038, den
 étahui,
 LIS
 Kecamatan Mandau
-101° 0,00 BT
-100' 45,00 BT 100° 50,00 BT 100° 55,00 BT
-696000 mT 712000 mT 720000 mT
-704000 mT
+100' 45,00 BT
+696000 mT 100° 50,00 BT 100° 55,00 BT 101° 0,00 BT
+704000 mT 712000 mT 720000 mT
 
 728000 mT 736000 mT 744000 mT
-101° 0,00 BT 101* 10,00' BT 101° 15,00 BT
-101. 5.00 BT
+101° 0,00 BT 101. 5.00 BT 101° 15,00 BT
+101* 10,00' BT
 PEMERINTAH KABUPATEN BENGKALIS
 PROVINSI RIAU
 LAMPIRAN X
@@ -11947,7 +11887,8 @@ Kawasan Hutan Produksi Tetap
 HE Kawasan Hutan Produksi Tetap
 Kecamatan HP S Kawasan Hutan Produksi Tetap/Kawasan Perkebunan
 - HP/PD- Kawasan Hutan Produksi Tetap/Kawasan Permukiman Perdesaan
-Bathin Solapan Kawasan Hutan Produksi yang dapat Dikonversi
+Bathin Solapan
+Kawasan Hutan Produksi yang dapat Dikonversi
 HEK Kawasan Hutan Produksi yang dapat Dikonversi
 HPK-P-1 Kawasan Hutan Produksi yang dapal Dikonversi/Kawasan Tanaman Pangan
 HPKP-3 Kawasan Hutan Produksi yang dapat Dikonversi/Kawasan Perkebunan
@@ -11963,11 +11904,11 @@ Kawasan Pertambangan dan Energi
 MG Kawasan Pertambangan Minyak dan Gas Bumi
 Kawasan Peruntukan Industri
 Kawasan Peruntukan Industri
-Kawasan Pariwisata
-Kabupaten
+Kabupaten Kawasan Pariwisata
 W Kawasan Pariwisata
 Kawasan Permukiman
-Rokan Hulu -PK Kawasan Permukiman Perkotaan
+Rokan Hulu
+-PK Kawasan Permukiman Perkotaan
 PD Kawasan Permukiman Perdesaan
 Kawasan Transportasi
 Kecamatan
@@ -11981,8 +11922,8 @@ Mengétahui,
 LIS
 Kecamatan
 Pinggir
-101* 15,00' BT
-101* 0,001 ST 101* 5,00 BT 101* 10,00 BT
+101* 0,001 ST 101* 15,00' BT
+101* 5,00 BT 101* 10,00 BT
 728000 mT 735000 mT 744000 mT
 
 752000 mT 776000 mT
