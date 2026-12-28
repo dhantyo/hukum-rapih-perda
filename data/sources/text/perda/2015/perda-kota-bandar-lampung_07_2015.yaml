@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/378850/Peraturan%20Daerah%20Kota%2
 sha256: 5c91380d4f0cb40257380ea4379ebbf13e892e299b4ae46c64cdf9fa0633a2a6
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 13
+sheets: {1: 23, 2: 31, 3: 32, 4: 34, 5: 30, 6: 24, 7: 23, 8: 26, 9: 32, 10: 26, 11: 19, 12: 31}
 quality:
   words: 3396
   known: 0.994
