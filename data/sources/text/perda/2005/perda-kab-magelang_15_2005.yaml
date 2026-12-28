@@ -6,8 +6,10 @@ bpk_url: https://peraturan.bpk.go.id/Download/214253/1532510867-perda-15-tahun-2
 sha256: b87ee15c652090fea27657781c165186f8dc1def214fa064cc4e9d89e140c360
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 15
+sheets: {2: 32, 3: 23, 4: 33, 5: 32, 6: 24, 7: 24, 8: 26, 9: 29, 10: 27, 11: 25, 12: 21, 13: 33, 14: 12,
+  15: 25}
 quality:
   words: 3206
   known: 0.99

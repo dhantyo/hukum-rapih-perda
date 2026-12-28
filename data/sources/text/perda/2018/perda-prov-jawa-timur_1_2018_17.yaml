@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/76049/Lampiran%20III-n%20Matriks%2
 sha256: 14d659ffd449af36b2e207c231b9cf0ded4d331e3367af07e05aced629273ea8
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 7
+sheets: {1: 62, 3: 9, 4: 68, 7: 8}
 quality:
   words: 3165
   known: 0.969
