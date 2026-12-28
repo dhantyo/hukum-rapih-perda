@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/399721/Perda%20Buton%205-2008%20Pe
 sha256: 0e2fcda119b4581f6e4e2c8c9448de319fc2eb1dd98e6a9765d2d6650e84a77e
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 12
+sheets: {1: 25, 2: 28, 3: 29, 4: 29, 5: 32, 6: 30, 7: 29, 8: 28, 9: 29, 10: 28, 11: 31}
 quality:
   words: 3354
   known: 0.994
