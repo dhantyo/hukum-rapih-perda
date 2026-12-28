@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/59289/PERDA%20NOMOR%203%20TAHUN%20
 sha256: c84b2bb5c83a93c1df62d8881deec3c48292fdd2898a905502c942805cac42e4
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 20
+sheets: {9: 18, 10: 17, 12: 20, 13: 19, 14: 18, 15: 18, 16: 22, 17: 21, 18: 23, 19: 20, 20: 18}
 quality:
   words: 2862
   known: 0.825
