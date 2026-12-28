@@ -16,28 +16,41 @@ ocr:
   head_cut: []
   edge_rows: {}
 quality:
-  words: 15841
-  known: 0.582
-  low_pages: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25,
-    26, 27, 28, 29, 30, 31, 33, 34, 35, 36, 37]
-  doubtful_pages: [2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24,
-    25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37]
+  words: 15686
+  known: 0.699
+  low_pages: [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 26, 27, 28, 29, 30, 31, 33, 34, 35, 36,
+    37]
+  doubtful_pages: [8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 26, 27, 28, 29, 30, 31, 32, 33, 34,
+    35, 36, 37]
   blank_pages: []
   maps: []
   languages: {}
+checked:
+  by: Claude agent, from the enlarged picture alone
+  'on': '2026-12-28'
+  same: []
+  read: [2, 3, 4, 5, 6, 7, 21, 22, 23, 24, 25]
+  unreadable: []
+  edge_rows:
+    2: [0, 1, 8, 9, 10, 16]
+    3: [0, 1, 8, 9, 10, 15]
+    4: [0, 1, 7, 8, 9, 15]
+    5: [0, 1, 8, 9, 10, 16]
+    6: [0, 1, 7, 8, 9, 16]
+    7: [0, 1, 7, 8, 9, 14]
+    21: [0, 1, 6, 7, 8, 15]
+    22: [0, 1, 6, 7, 8, 16]
+    23: [0, 1, 7, 8, 9, 14]
+    24: [0, 1, 8, 9, 10, 18]
+    25: [0, 1, 8, 9, 10, 18]
 verdict: bad
-problems: [58% of the words are known, 'page 2: under 70% of its words known', 'page 3: under 70% of its
-    words known', 'page 4: under 70% of its words known', 'page 5: under 70% of its words known', 'page
-    6: under 70% of its words known', 'page 7: under 70% of its words known', 'page 8: under 70% of its
-    words known', 'page 9: under 70% of its words known', 'page 10: under 70% of its words known', 'page
-    11: under 70% of its words known', 'page 12: under 70% of its words known', 'page 13: under 70% of
-    its words known', 'page 14: under 70% of its words known', 'page 15: under 70% of its words known',
-  'page 16: under 70% of its words known', 'page 17: under 70% of its words known', 'page 18: under 70%
-    of its words known', 'page 19: under 70% of its words known', 'page 20: under 70% of its words known',
-  'page 21: under 70% of its words known', 'page 22: under 70% of its words known', 'page 23: under 70%
-    of its words known', 'page 24: under 70% of its words known', 'page 25: under 70% of its words known',
-  'page 26: under 70% of its words known', 'page 27: under 70% of its words known', 'page 28: under 70%
-    of its words known', 'page 29: under 70% of its words known', 'page 30: under 70% of its words known',
-  'page 31: under 70% of its words known', 'page 33: under 70% of its words known', 'page 34: under 70%
-    of its words known', 'page 35: under 70% of its words known', 'page 36: under 70% of its words known',
-  'page 37: under 70% of its words known']
+problems: [70% of the words are known, 'page 8: under 70% of its words known', 'page 9: under 70% of its
+    words known', 'page 10: under 70% of its words known', 'page 11: under 70% of its words known', 'page
+    12: under 70% of its words known', 'page 13: under 70% of its words known', 'page 14: under 70% of
+    its words known', 'page 15: under 70% of its words known', 'page 16: under 70% of its words known',
+  'page 17: under 70% of its words known', 'page 18: under 70% of its words known', 'page 19: under 70%
+    of its words known', 'page 20: under 70% of its words known', 'page 26: under 70% of its words known',
+  'page 27: under 70% of its words known', 'page 28: under 70% of its words known', 'page 29: under 70%
+    of its words known', 'page 30: under 70% of its words known', 'page 31: under 70% of its words known',
+  'page 33: under 70% of its words known', 'page 34: under 70% of its words known', 'page 35: under 70%
+    of its words known', 'page 36: under 70% of its words known', 'page 37: under 70% of its words known']

@@ -756,53 +756,49 @@ NO ITEM PELAYANAN SARANA PELAYANAN
 13 Trichiasis 8,000 17,000 25,000
 14 Papil edema 8 000 17 000 25 000
 
-19 Tumor Konjetifa 8,000 17,000 25,000
-20 Conyunctivitis 8,000 17,000 25,000
-21 Blefaritis 8,000 17,000 25,000
-22 Episkheritis 8,000 17,000 25,000
-23 Skeritis 8,000 17,000 25,000
-24 Hordiolum 7,000 38,000 45,000
-25 Kalazion 7,000 38,000 45,000
-26 Keratitis 6,000 19,000 25,000
-27 Dakriosistitis 6,000 19,000 25,000
-28 Ulcus Kornea 6,000 19,000 25,000
-29 Erosi kornea 6,000 19,000 25,000
-30 Laserasi kornea 6,000 19,000 25,000
-31 Trauma kimia 6,000 19,000 25,000
-32 Dakriostenosis 6,000 19,000 25,000
-33 Xantelasma 6,000 19,000 25,000
-34 Fraktur Orbita 6,000 19,000 25,000
-35 Herpes Zoster 6,000 19,000 25,000
-36 Selulitis Orbital 6,000 19,000 25,000
-37 Selulitis Preseptal 6,000 19,000 25,000
-38 Visus 6,000 19,000 25,000
-39 Koreksi 6,000 19,000 25,000
-40 Tonometri 2,500 10,000 12,500
-41 Funduscopy 6,000 19,000 25,000
-42 Slit Lamp Examination 6,000 19,000 25,000
-43 Exterpatie Corpus 6,000 19,000 25,000
-44 Test Buta Warna 6,000 19,000 25,000
-45 Kerato Meter 6,000 19,000 25,000
-46 Streak retmos kope 1,000 19,000 20,000
-47 Biometri 6,000 19,000 25,000
-48 Laser Yag,ag laser 6,000 19,000 25,000
-49 Goldumen 10,000 15,000 25,000
-50 Nel Test 6,000 14,000 20,000
+19 | Tumor Konjetifa | 8,000 | 17,000 | 25,000
+20 | Conyunctivitis | 8,000 | 17,000 | 25,000
+21 | Blefaritis | 8,000 | 17,000 | 25,000
+22 | Episkheritis | 8,000 | 17,000 | 25,000
+23 | Skeritis | 8,000 | 17,000 | 25,000
+24 | Hordiolum | 7,000 | 38,000 | 45,000
+25 | Kalazion | 7,000 | 38,000 | 45,000
+26 | Keratitis | 6,000 | 19,000 | 25,000
+27 | Dakriosistitis | 6,000 | 19,000 | 25,000
+28 | Ulcus Kornea | 6,000 | 19,000 | 25,000
+29 | Erosi kornea | 6,000 | 19,000 | 25,000
+30 | Laserasi kornea | 6,000 | 19,000 | 25,000
+31 | Trauma kimia | 6,000 | 19,000 | 25,000
+32 | Dakriostenosis | 6,000 | 19,000 | 25,000
+33 | Xantelasma | 6,000 | 19,000 | 25,000
+34 | Fraktur Orbita | 6,000 | 19,000 | 25,000
+35 | Herpes Zoster | 6,000 | 19,000 | 25,000
+36 | Selulitis Orbital | 6,000 | 19,000 | 25,000
+37 | Selulitis Preseptal | 6,000 | 19,000 | 25,000
+38 | Visus | 6,000 | 19,000 | 25,000
+39 | Koreksi | 6,000 | 19,000 | 25,000
+40 | Tonometri | 2,500 | 10,000 | 12,500
+41 | Funduscopy | 6,000 | 19,000 | 25,000
+42 | Slit Lamp Examination | 6,000 | 19,000 | 25,000
+43 | Exterpatie Corpus | 6,000 | 19,000 | 25,000
+44 | Test Buta Warna | 6,000 | 19,000 | 25,000
+45 | Kerato Meter | 6,000 | 19,000 | 25,000
+46 | Streak retmos kope | 1,000 | 19,000 | 20,000
+47 | Biometri | 6,000 | 19,000 | 25,000
+48 | Laser Yag,ag laser | 6,000 | 19,000 | 25,000
+49 | Goldumen | 10,000 | 15,000 | 25,000
+50 | Nel Test | 6,000 | 14,000 | 20,000
 KLINIK KULIT & KELAMIN
-JASA JASA
-TARIF
-NO ITEM PELAYANAN SARANA PELAYANAN
-(RP)
-(RP) (RP)
-1 Ganti Verband 5,000 7,000 12,000
-2 Curretage 28,000 22,000 50,000
-3 Biopsy 55,000 45,000 100,000
-4 Cauter 34,000 26,000 60,000
-5 Incici 26,000 34,000 60,000
-6 Exici 37,000 25,000 62,000
-7 Cryo Surgery 30,000 20,000 50,000
-8 Laser 200,000 200,000 400,000
-9 Aff Hechting 12,000 8,000 20,000
+NO | ITEM PELAYANAN | JASA SARANA (RP) | JASA PELAYANAN (RP) | TARIF (RP)
+1 | Ganti Verband | 5,000 | 7,000 | 12,000
+2 | Curretage | 28,000 | 22,000 | 50,000
+3 | Biopsy | 55,000 | 45,000 | 100,000
+4 | Cauter | 34,000 | 26,000 | 60,000
+5 | Incici | 26,000 | 34,000 | 60,000
+6 | Exici | 37,000 | 25,000 | 62,000
+7 | Cryo Surgery | 30,000 | 20,000 | 50,000
+8 | Laser | 200,000 | 200,000 | 400,000
+9 | Aff Hechting | 12,000 | 8,000 | 20,000
 
 KLINIK NEUROLOGI
 JASA JASA

@@ -1,0 +1,6 @@
+You transcribe scanned pages of Indonesian regional regulations that were too small, blurred or turned to read before.
+1. Read /tmp/claude-0/s/123932558358/scratchpad/ROUND.md and /home/user/hukum-rapih-perda/docs/reading-pages.md, section "Rules for a transcript". The transcript rules there are binding, rules 10 to 12 above all. Only the files differ:
+2. Your batch file lists one page name per line. Each page has two enlarged pictures, `/tmp/claude-0/s/123932558358/scratchpad/big/<name>_1.jpg` and `<name>_2.jpg`. For `perda-prov-kalimantan-tengah_1_2003_4` they are the two printed pages of a spread, already turned upright: transcribe part 1, then part 2, and check each tick against the year heading above it on that same picture. For all other names they are the two halves of one page and overlap by a tenth: transcribe the page once, without repeating the overlap; a table cut into left and right halves is joined row by row.
+3. Write one file per page with the Write tool: `/tmp/claude-0/s/123932558358/scratchpad/big_out/<name>.txt`. No scripts, no other agents, no git; do not look for earlier transcripts.
+4. A digit you are not sure of makes the number `⟦?⟧`. If a table still cannot be read, `⟦tidak terbaca⟧` below its headings.
+5. Finish with at most five lines: pages written, pages with trouble.
