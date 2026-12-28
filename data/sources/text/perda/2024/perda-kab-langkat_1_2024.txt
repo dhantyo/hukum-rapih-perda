@@ -2751,8 +2751,8 @@ STRUKTUR DAN BESARAN TARIF RETRIBUSI JASA UMUM
 1. Retribusi Pelayanan Kesehatan
 A. ___ Laboratorium Kesehatan Daerah (LABKESDA)
 KOMPONEN TARIF
-NO JENIS PELAYANAN Jasa
-Jasa SATUAN TOTAL (Rp)
+Jasa
+NO JENIS PELAYANAN Jasa SATUAN TOTAL (Rp)
 Pelayanan
 Sarana (Rp)
 (Rp)
@@ -2760,9 +2760,9 @@ Sarana (Rp)
 I PEMERIKSAAN LABORATORIUM MASYARAKAT
 A PEMERIKSAAN AIR
 Pemeriksaan Fisika
-1 dan Kimia Terbatas
-130.000,00 90.000,00 Paket
-Air Minum 220.000,00
+1 dan Kimia Terbatas Paket
+130.000,00 90.000,00 220.000,00
+Air Minum
 Pemeriksaan Fisika Paket
 2 dan Kimia Terbatas
 130.000,00 90.000,00 220.000,00
@@ -2780,26 +2780,32 @@ Mikrobiologi Swap 35.000,00 30.000,00 65.000,00
 PEMERIKSAAN
 B
 MAKANAN
-1 Formalin Per
+Per
+1 Formalin
 15.000,00 10.000,00 Pemeriksaan 25.000,00
-2 Borax Per
+Per
+2 Borax
 15.000,00 10.000,00 Pemeriksaan 25.000,00
-3 Rhodhamine B Per
+Per
+3 Rhodhamine B
 25.000,00 10.000,00 Pemeriksaan 35.000,00
-4 Methanil Yellow Per
+Per
+4 Methanil Yellow
 25.000,00 10.000,00 Pemeriksaan 35.000,00
-5 Pemanis Per
+Per
+5 Pemanis
 25.000,00 10.000,00 Pemeriksaan 35.000,00
 LABORATORIUM
 II
 KLINIK
 A HEMATOLOGI
 Darah Lengkap
-1 Per
-Metode Hematologi
+Per
+1 Metode Hematologi
 35.000,00 20.000,00 Pemeriksaan 55.000,00
 Analyzer
-2 Haemoglobinmeter Per
+Per
+2 Haemoglobinmeter
 14.000,00 6.000,00 Pemeriksaan 20.000,00
 
 Golongan Darah Per
@@ -2973,75 +2979,48 @@ dr. Sub Spesialis 10.000 80.000 90.000
 
 III. PELAYANAN TINDAKAN MEDIS
 1. TINDAKAN SPESIALIS PENYAKIT DALAM
-NO JENIS PELAYANAN JP OPERATOR JP
-BHP JS (Rp) TARIF
+JP OPERATOR JP
+NO JENIS PELAYANAN BHP JS (Rp) TARIF
 (Rp) ANESTESI
 (Rp) (Rp)
 (Rp)
-1 2 3 4 5
-6 7
+1 2 3 4 5 6 7
 FNAB (Biopsi Tiroid) 283,500 202,500 486,000
-2 Aspirasi Tiroid 283,500
-202,500 486,000
-3 Aspirasi + Biopsi Tiroid 283,500
-202,500 486,000
-4 FNAB (Biopsi Tiroid) USG Guided 630,000
-450,000 1,080,000
-5 Aspirasi Tiroid USG Guided 630,000
-450,000 1,080,000
-6. Aspirasi + Biopsi Tiroid USG Guided 882,000 630,000
-1,512,000
+2 Aspirasi Tiroid 283,500 202,500 486,000
+3 Aspirasi + Biopsi Tiroid 283,500 202,500 486,000
+4 FNAB (Biopsi Tiroid) USG Guided 630,000 450,000 1,080,000
+5 Aspirasi Tiroid USG Guided 630,000 450,000 1,080,000
+6. Aspirasi + Biopsi Tiroid USG Guided 882,000 630,000 1,512,000
 Injeksi Etoksi Sklerol USG Gaided 882.000 630,000 1,512,000
 Aspirasi + Injeksi Etoksi sklerol Tiroid USG
-8 945 000
-Guided 675,000 1.620,000
+8 945 000 675,000 1.620,000
+Guided
 Aspirasi + Biopsi + Injeksi Etoksi sklerol Tiroid
-9
-USG Guided 1,008.000 720,000 1,728,000
-10 Tes Dinamik Endokrin 882,000
-630,000 1.512,000
-11 Edukasi Insulin dan Gizi 20,000
-20,000 40.000
-12 Pemeriksaan Kaki (Deteksi Dini) 63,000
-45,000 108,000
-13 Perawatan Kaki Non Ulkus 130,000
-100.009 230,000
-14 Perawatan Kaki Luka Ringan 157,500
-112,500 270,000
-15 Perawatan Kaki Luka Sedang 173,250
-123,750 297,000
-16 Perawatan Kaki Luka Berat 220.500
-157,500 378,000
-17 Esofagogustroduodenoscopy 425,250
-303,750 729,000
-18 Kolonoskopi
-456,750 326,250 163,125 946,125
-19 Rectosigmoidoskopi
-409,500 292,500 702.000
-20 Skieroterapi VE 850,500
-607,500 1.458.000
-21 STE VE Histoacryl
-1,291,500 922,500 2.214.000
-22 Ligasi VE termasuk ligator
-1,071,000 765,000 1.836.000
-23 Businasi Hurtz ( Akhalasia
-346,500 247,500 594,000
-24 Savary Bouge
-1,071,000 765,000 1,836,000
-25 Hem orhoid kontrol (anuskopi)
-346,500 247,500 594,000
-26 STE Hemoroid
-346,500 247,500 594.000
-27 Polipektomi SCBA
-1,071,000 765,000 1.836.000
-28 Polipektomi SCBB
-1,102,500 787,500 1.890.000
-29 Hemostasis SCBA ( endoclip/APC)
-913,500 652,500 1.566.000
-30 Hemostasis SCBB ( endoclip/APC)
-976,500 697,500 1.674.000
-31 ERCP Diagnostik
-1,165,500 832,500 1.998.000
+9 1,008.000 720,000 1,728,000
+USG Guided
+10 Tes Dinamik Endokrin 882,000 630,000 1.512,000
+11 Edukasi Insulin dan Gizi 20,000 20,000 40.000
+12 Pemeriksaan Kaki (Deteksi Dini) 63,000 45,000 108,000
+13 Perawatan Kaki Non Ulkus 130,000 100.009 230,000
+14 Perawatan Kaki Luka Ringan 157,500 112,500 270,000
+15 Perawatan Kaki Luka Sedang 173,250 123,750 297,000
+16 Perawatan Kaki Luka Berat 220.500 157,500 378,000
+17 Esofagogustroduodenoscopy 425,250 303,750 729,000
+18 Kolonoskopi 456,750 326,250 163,125 946,125
+19 Rectosigmoidoskopi 409,500 292,500 702.000
+20 Skieroterapi VE 850,500 607,500 1.458.000
+21 STE VE Histoacryl 1,291,500 922,500 2.214.000
+22 Ligasi VE termasuk ligator 1,071,000 765,000 1.836.000
+23 Businasi Hurtz ( Akhalasia 346,500 247,500 594,000
+24 Savary Bouge 1,071,000 765,000 1,836,000
+25 Hem orhoid kontrol (anuskopi) 346,500 247,500 594,000
+26 STE Hemoroid 346,500 247,500 594.000
+27 Polipektomi SCBA 1,071,000 765,000 1.836.000
+28 Polipektomi SCBB 1,102,500 787,500 1.890.000
+29 Hemostasis SCBA ( endoclip/APC) 913,500
+652,500 1.566.000
+30 Hemostasis SCBB ( endoclip/APC) 976,500 697,500 1.674.000
+31 ERCP Diagnostik 1,165,500 832,500 1.998.000
 69
 
 JP OPERATOR JP
@@ -3113,168 +3092,113 @@ Sederhana
 112,500 270,000
 70
 
-NO JP OPERATOR JP
-JENIS PELAYANAN BHP  JS (Rp) TARIF
+JP OPERATOR JP
+NO JENIS PELAYANAN BHP  JS (Rp) TARIF
 (Rp) ANESTESI
 (Rp) (Rp)
 (Rp)
 1 2 3 4 5 6 7
-71 WSD (PD) 378,000 270,000
-648,000
-72 Terakosl.opi (PD) 724,500 517,500
-1,242,000
-73 CVC 378.000 270,000
-648,000
-74 Inhalasi 567.000 405,000
-972,000
+71 WSD (PD) 378,000 270,000 648,000
+72 Terakosl.opi (PD) 724,500 517,500 1,242,000
+73 CVC 378.000 270,000 648,000
+74 Inhalasi 567.000 405,000 972,000
 75 Pleurodesis 567,000 405,000 972,000
-76 Terapi oksigen 10,000 10,000
-20,000
-77 EBUS 1,008,000 720,000
-1,728,000
-78 TTNA 315.000
-225,000 540,000
-79 TBNA 346,500 247,500
-594,000
-80 Aspirasi pneumothorak 315,000
-225,000 540,000
-81 Intubasi dengan fleksibel bronkoskopi (PD) 315,000 225,000
-540,000
-82 TTNA dan TTB Guided CT 315,000 225,000
-540,000
-83 Fibroscan 693,000 495,000
-1,188,000
-84 Biopsi hepar 756,000 540,000
-1,296.000
-85 Aspirasi abses hepar 787.500 562,500
-1,350,000
-86 Pungsi Ascites Guided USG 346.500 247,500
-594,000
-87 Pungsi Ascites 346,500 247,500
-594.000
-88 PTBD 2,709,000 1.935.000
-4,644,000
-89 MRCP 1,890,000 1.350.000
-3.240,000
-90 Skin Prick tes 157,500
-112,500 270,000
-91 Patch tes 157,500
-112,500 270,000
-92 Provokasi oral tes 173,250 123,750
-297,000
-93 Provokasi obat suntik 315,000 225.000
-540,000
-94 Holter reading 315,000
-225,000 540,000
-95 Dobutamin stress echo
-267,750 191,250 459,000
-96 Calcium Score
-315,000 225,000 540,000
-97 Corangiografi diagnosis
-1,890,000 1.350,000 3.240,000
-98 Arteriografi / venografi
-1,890,000 1.350,000 3,240,000
-99 PTCA lesi sederhana (1-4 stent) 3,528,000
-2.520,000 6.048.000
-100 PTCA lesi kompleks ( > 4 stent) 3,528,000 2.520.000
-6.048,000
-101 EP study diagnostic 2,835,000 2,025.000
-4,860,000
-102 EP study + Ablasi sederhana 3,150,000 2,250,000
-5.400,000
-103 EP study + Ablasi kompleks 4,725,000 3,375,000
-8,100,000
-104 PTMV
-3,465,000 2,475,000 5,940,000
-105 TAVI 4.410,000
-3.150,000 7,560,000
-106 ASD/VSD occlude
-3,465,000 2,475,000 5.940.000
-107 LAA occlude
-3,465,000 2.475.000 5,940,000
-108 Biopsi ginjal
-630,000 450,000 1,080,000
-109 CDL temporary
-346,500 247,500 594,000
-110 CDL Semi Permanen
-567,000 405,000 972.000
-1 1 1 ABPM
-567,000 405,000 972,000
-112 Pungsi Kista Ginjal
-|598,500 427,500 1,026.000
-113 Pungsi Abces Hepar 346,500
-247,500 594,000
-1 14 Biopsi Hepatoma/NCC/Nodul 756,000
-540,000 1.296,000
+76 Terapi oksigen 10,000 10,000 20,000
+77 EBUS 1,008,000 720,000 1,728,000
+78 TTNA 315.000 225,000 540,000
+79 TBNA 346,500 247,500 594,000
+80 Aspirasi pneumothorak 315,000 225,000 540,000
+81 Intubasi dengan fleksibel bronkoskopi (PD) 315,000 225,000 540,000
+82 TTNA dan TTB Guided CT 315,000 225,000 540,000
+83 Fibroscan 693,000 495,000 1,188,000
+84 Biopsi hepar 756,000 540,000 1,296.000
+85 Aspirasi abses hepar 787.500 562,500 1,350,000
+86 Pungsi Ascites Guided USG 346.500 247,500 594,000
+87 Pungsi Ascites 346,500 247,500 594.000
+88 PTBD 2,709,000 1.935.000 4,644,000
+89 MRCP 1,890,000 1.350.000 3.240,000
+90 Skin Prick tes 157,500 112,500 270,000
+91 Patch tes 157,500 112,500 270,000
+92 Provokasi oral tes 173,250 123,750 297,000
+93 Provokasi obat suntik 315,000 225.000 540,000
+94 Holter reading 315,000 225,000 540,000
+95 Dobutamin stress echo 267,750 191,250 459,000
+96 Calcium Score 315,000 225,000 540,000
+97 Corangiografi diagnosis 1,890,000 1.350,000 3.240,000
+98 Arteriografi / venografi 1,890,000 1.350,000 3,240,000
+99 PTCA lesi sederhana (1-4 stent) 3,528,000 2.520,000 6.048.000
+100 PTCA lesi kompleks ( > 4 stent) 3,528,000 2.520.000 6.048,000
+101 EP study diagnostic 2,835,000 2,025.000 4,860,000
+102 EP study + Ablasi sederhana 3,150,000 2,250,000 5.400,000
+103 EP study + Ablasi kompleks 4,725,000 3,375,000 8,100,000
+104 PTMV 3,465,000 2,475,000 5,940,000
+105 TAVI 4.410,000 3.150,000 7,560,000
+106 ASD/VSD occlude 3,465,000 2,475,000 5.940.000
+107 LAA occlude 3,465,000 2.475.000 5,940,000
+108 Biopsi ginjal 630,000 450,000 1,080,000
+109 CDL temporary 346,500 247,500 594,000
+110 CDL Semi Permanen 567,000 405,000 972.000
+1 1 1 ABPM 567,000 405,000 972,000
+112 Pungsi Kista Ginjal |598,500 427,500 1,026.000
+113 Pungsi Abces Hepar 346,500 247,500 594,000
+1 14 Biopsi Hepatoma/NCC/Nodul 756,000 540,000 1.296,000
 
-NO JP OPERATOR JP
-JENIS PELAYANAN BHP JS (Rp) TARIF
+JP OPERATOR JP
+NO JENIS PELAYANAN BHP JS (Rp) TARIF
 (Rp) ANESTESI
 (Rp) (Rp)
 (Rp)
 3 4 5 6 7
-115 HD Sled 160,000 300,000
-460,000
-116 Hemod'alisa 150,000 250,000
-400,000
+115 HD Sled 160,000 300,000 460,000
+116 Hemod'alisa 150,000 250,000 400,000
 117 Esofagogastroduodenenoscopy + anastesi 425.250 303.750 151.875 880,875
 1 18 Rectosigmoidoskopi + anestesi 409,500 292,500 146,250 848.250
 119 Skleroterapi VE + anestesi |850,500 607,500 303,750 1,761,750
 120 STE VE Histoacryl + anestesi 1,291,500 922,500 461,250 2.675.250
 121 Ligasi VE termasuk ligator + anestesi 1,071,000 765,000 382,500 2,218,500
-122 Businasi Hurtz ( Akhalasia) + Anestesi 346,500 247,500 123,750
-717,750
+122 Businasi Hurtz ( Akhalasia) + Anestesi 346,500 247,500 123,750 717,750
 123 Hemorhoid kontrol (anuskopi) + Anestesi 346,500 247,500 123,750 717,750
-124 STE He noroid + anestesi 346,500 247,500 123,750
-717,750
+124 STE He noroid + anestesi 346,500 247,500 123,750 717,750
 125 Polipektomi SCBA + anestesi 1,071,000 765,000 382,500 2,218.500
 126 Polipektomi SCBB + anestesi 1,102,500 787,500 393,750 2.283.750
 127 Hemostasis SCBA ( endoclip/APC )i anestesi 913,500 652,500 326,250 1,892,250
 128 Hemostasis SCBB ( endoclip/APC)+ ancstesi 976,500 697,500 348,750 2,022.750
 129 ERCP Diagnostik + anestesi 1,165,500 832,500 416,250 2,414,250
 130 ERCP + Sphinterotomi + anestesi 2.268,000 1.620,000 810,000 4,698.000
-131 ERCP + Sphinterotomi + ekstraksi batu
-sederhana + anestesi 2,709,000 1,935,000 967,500 5,611,500
-132 ERCP + sphinterotomi+ ekstraksi batu sulit + anestes.
-2.961,000 2,115,000 1,057,500 6,133,500
+ERCP + Sphinterotomi + ekstraksi batu
+131 2,709,000 1,935,000 967,500 5,611,500
+sederhana + anestesi
+ERCP + sphinterotomi+ ekstraksi batu sulit + anestes.
+132 2.961,000 2,115,000 1,057,500 6,133,500
 133 ERCP + sphinterotomi + stent + anestesi 3,150,000 2,250,000 1,125,000 6,525.000
-124 PEG ( SCBA) + anestesi 1,512,000 1,080,000 540,000
-3,132,000
+124 PEG ( SCBA) + anestesi 1,512,000 1,080,000 540,000 3,132,000
 135 Ekstraksi benda asing di SCBA = anestesi 1,134,000 810,000 405,000 2.349,000
 136 Ekstraksi benda asing di SCBB + anestzsi 1,260,000 900,000 450,000 2,610,000
 137 Pemasangan Flocare ( guided endoscopy)+ anestesi
 1,134,000 810,000 450.000 2.349.000
 2. TINDAKAN SPESIALIS JANTUNG DAN PEMBULUH DARAH
-NO JENIS PELAYANAN JP OPERATOR JP
-BHP (Rp) JS (RP) TARIF (RP)
+JP OPERATOR JP
+NO JENIS PELAYANAN BHP (Rp) JS (RP) TARIF (RP)
 (Rp) ANESTESI
 (RP)
-2 4 5 7
-6
-EKG Resting 10,000 30,000 40,000
-80,000
-Treadmill Test 40,000 160,000
-140,000 340,000
-3 Echocardiography 2D Elektif Dewasa 20,000 160,000
-120,000 300,000
+2 4 5 6 7
+EKG Resting 10,000 30,000 40,000 80,000
+Treadmill Test 40,000 160,000 140,000 340,000
+3 Echocardiography 2D Elektif Dewasa 20,000 160,000 120,000 300,000
 Dupplex Sonografi Vaskular : arteri
-4
-extrimitas, a. Renalis, a. Carotis 560,000 400,000 960,000
+4 560,000 400,000 960,000
+extrimitas, a. Renalis, a. Carotis
 Ankle-Brakial Index/ Ankle Pressure / Toe
-Pressure 60,000 40,000 100,000
-6 Echocardiografi TTE Neonatus – anak 20,000
-160,000 140,000 320,000
-7 Central Venous Line
-40,000 120,000 100,000 260,000
-8 Intubas. Emergency
-1.984.500 1.417,500 3,402,000
-9 Intravenous Trombolitik
-20,000 100,000 80.000 200,000
+60,000 40,000 100,000
+Pressure
+6 Echocardiografi TTE Neonatus – anak 20,000 160,000 140,000 320,000
+7 Central Venous Line 40,000 120,000 100,000 260,000
+8 Intubas. Emergency 1.984.500 1.417,500 3,402,000
+9 Intravenous Trombolitik 20,000 100,000 80.000 200,000
 72
 
 JP OPERATOR JP
-NO JENIS PELAYANAN BHP (Rp) JS (RP)
-TARIF (RP)
+NO JENIS PELAYANAN BHP (Rp) JS (RP) TARIF (RP)
 (Rp) ANESTESI
 (RP)
 1 3 4 5 6 7
@@ -3287,8 +3211,7 @@ Artheriografy /Corangiografy
 14 Tindakan PTCA+2 Stent ( Standar) 27.000.000 1.800.000 12.600.000 41.400.000
 15 Tindakan PTCA+ 3 Stent ( Standar) 40.700.000 1.800.000 18.200.000 60.700.000
 16 Tindakan PTCA+ 4 Stent ( Standar) 51.200.000 1.800.000 22.600.000 75.600.000
-17 Tindakan PTCA + 1 Stent ( DES) 28.500.000 1.800.000 12.800.000
-43,100.000
+17 Tindakan PTCA + 1 Stent ( DES) 28.500.000 1.800.000 12.800.000 43,100.000
 18 Tindakan PTCA + 2 Sten: (DES) 51.800.000 1.800.000 23.000.000 76.600.000
 19 Tindakan PTCA + 3 Sten (DES) 68.200.000 1.800.000 30.000.000 100.000.000
 20 Tindakan PTCA + 4 Stent (DES) 86.800.000 1.800.000 37.000.000 125.600.000
@@ -3296,111 +3219,83 @@ Artheriografy /Corangiografy
 22 PTCA 1 Stent Standart + TPM 28.000.000 1.800.000 12.600.000 42,400.000
 23 Tindakan VVIR 30.300.000 1.800.000 13.700.000 45.800.000
 24 Tindakan Angiografi + TPM 8.600.000 1.800.000 4.000.000 14,400.000
-25 Tindakan DDDR 39.400.000 1.800.000 17.500,000
-58.700.000
+25 Tindakan DDDR 39.400.000 1.800.000 17.500,000 58.700.000
 26 Tindakan Penyadapan 6.200.000 1.800.000 3.300.000 11.300.000
 27 TPM 3.300.000 1.800.000 2.150.000 7.250.000
 28 BMV 56.500.000 1.800.000 25.000.000 83.300.000
 29 Peket Primary PCI
 30 Tindakan PTCA 1 Stent BMS + 20% 25,000.000 1.800.000 11.500.000 38.300.000
 31 Tindakan PTCA 1 Stent DES + 20% 34.200.000 1.800.000 15.500.000 51.500.000
-32 Tindakar PTCA tanpa Stent + 20% 16.500.000 1.800.000 8.000.000
-26.300.000
+32 Tindakar PTCA tanpa Stent + 20% 16.500.000 1.800.000 8.000.000 26.300.000
 3. TINDAKAN SPESIALIS ANAK
 JP OPERATOR JP
-NO JENIS PELAYANAN HP JS (RP)
-ANESTESI TARIF (RP)
-(Rp)
+NO JENIS PELAYANAN HP JS (RP) TARIF (RP)
+(Rp) ANESTESI
 (Rp)
 (RF)
 2 3 4 5 6 7
 Continous Renal Replacement Therapy
-I (CRRT)/ Plasmapheresis (Per Hari) 661,500 472,500
-1,134,000
+I (CRRT)/ Plasmapheresis (Per Hari) 661,500 472,500 1,134,000
 Inotropes/ Cardiac Output Study and
-Management (Termasuk Uscom/ Echo 582.750 416,250
-999,000
+Management (Termasuk Uscom/ Echo 582.750 416,250 999,000
 olch Intensivist) (Per hari)
 Intracranial Pressure Monitor (Per Hari)
-3
-441,000 315,000 756,000
+3 441,000 315,000 756,000
 Intra-Aortic Ballon Pump (IABP) (Per Hari)
-4
-1,575,000 1,125,000 2.700.000
+4 1,575,000 1,125,000 2.700.000
 Seuation/ Paralysis/ Analgesia (Per Hari)
 819.000 585,000 1.404,000
 Total Paranteral Nutrition (TPN) (Per
-6 Hari) Ventilator termasuk Recruitment,
-189,000 135,000 324,000
+6 Hari) Ventilator termasuk Recruitment, 189,000 135,000 324,000
 CPAP, HFO)
 73
 
 JP OPERATOR JP
-NO JENIS PELAYANAN BHP JS (RP)
-TARIF (RP)
+NO JENIS PELAYANAN BHP JS (RP) TARIF (RP)
 (Rp) ANESTESI
 (Rp)
 (RP)
 3 4 5 6 7
-7 Brochoscopy (anak) 1,386.000 990,000
-2,376,000
+7 Brochoscopy (anak) 1,386.000 990,000 2,376,000
 Cardiopulmonary Resuccitation
-8 913,500 652,500
-(Termasuk Intubasi) 1,566,000
+8 913,500 652,500 1,566,000
+(Termasuk Intubasi)
 Central Venous Pressure/ Dialysis
-9 1,197,000 855,000
-Catheter Insertion/ Jugular/ PICC 2.052,000
+9 1,197,000 855,000 2.052,000
+Catheter Insertion/ Jugular/ PICC
 Central Venous Pressure/ Dyalisis
-10 Catheter Insertion/ Jugular with USG/ 1,323,000 945,000
-2.268,000
+10 Catheter Insertion/ Jugular with USG/ 1,323,000 945,000 2.268,000
 PICCO
 Chest Tube Insertion/ Pleural Purcture
-1 1 1.323.000 945,000
-2.268,000
+1 1 1.323.000 945,000 2.268,000
 Intubasi atau Ekstubasi Pipa Endotrakeal
-12 630,000 450,000
-1,080,000
-13 Double Lumen Trbe Intubation 1.260,000 900,000
-2,160,000
-14 IABP - Insertion and Removal 3.465.000 2.475,000
-5,940,000
-15 Intra-Arterial Line Insertion 913,500 652,500
-1,566,000
+12 630,000 450,000 1,080,000
+13 Double Lumen Trbe Intubation 1.260,000 900,000 2,160,000
+14 IABP - Insertion and Removal 3.465.000 2.475,000 5,940,000
+15 Intra-Arterial Line Insertion 913,500 652,500 1,566,000
 Intracranial Pressure Monitor Inserrtion
-16 2.205,000 1,575,000
-3,780,000
+16 2.205,000 1,575,000 3,780,000
 Pulmonary Artery Catheter Insertion/
-17 2,772,000 1,980,000
-PICCO Catheter Insertion 4,752,000
-18 Transvenous Pacing Wire Insertion 3,591,000 2,565,000
-6,156,000
-19 Exchange Transfusion 1,071,000 765,000
-1,836,000
-20 Intraosseus Access 157,500 112,500
-270,000
-21 Lumbar Puncture 157,500 112,500
-270,000
-22 Head Ultrasound (Neonatas) 252,000
-180,000 432,000
-23 Mantoux test 157,500 112,500
-270,000
-24 Pemberian Sulfaktan 337,500
-225,000 562,500
+17 2,772,000 1,980,000 4,752,000
+PICCO Catheter Insertion
+18 Transvenous Pacing Wire Insertion 3,591,000 2,565,000 6,156,000
+19 Exchange Transfusion 1,071,000 765,000 1,836,000
+20 Intraosseus Access 157,500 112,500 270,000
+21 Lumbar Puncture 157,500 112,500 270,000
+22 Head Ultrasound (Neonatas) 252,000 180,000 432,000
+23 Mantoux test 157,500 112,500 270,000
+24 Pemberian Sulfaktan 337,500 225,000 562,500
 Resusitasi Bayi Baru Lahir (disamakan
-25 dengan dokter Anestesi Pendampingan
-877,500 585,000 1,462,500
+25 dengan dokter Anestesi Pendampingan 877,500 585,000 1,462,500
 SECTIO)
 Pasien Kritis dengan 3 atau lebih Gagal
-26 Organ (Sofa Score > 15/Pelod Score >20) 640,500 427.000
-- 1,067,500
+26 Organ (Sofa Score > 15/Pelod Score >20) 640,500 427.000 - 1,067,500
 (perhari)
 Pasien Kritis dengan I atau 2 Gagal
-27 Organ (Sofa Score 6 - 15 Pelod score 489,000
-326,000 815,000
+27 Organ (Sofa Score 6 - 15 Pelod score 489,000 326,000 815,000
 15 - 20) (perhari)
 Pasien Kritis dengan Poteusi gagal Organ
-28 (Sofa Score <6/Pelod Score < Pelo1 Score 454,500
-303,000 757,500
+28 (Sofa Score <6/Pelod Score < Pelo1 Score 454,500 303,000 757,500
 < 15) (pe hari)
 74
 
@@ -3416,9 +3311,9 @@ NO JENIS PELAYANAN BHP (Rp) JS (RP) TARIF (RP)
 4 Spirometri 100,000 50.000 150,000
 5 Spirometri + bronkodilator 100.000 75.000 175,000
 5. TINDAKAN SPESIALIS SARAF (NEUROLOG!)
-NO JP OPERATOR JP
-JENIS PELAYANAN BLP (Rp) JS (RP)
-(Rp) ANESTESI TARIF (RP)
+JP OPERATOR JP
+NO JENIS PELAYANAN BLP (Rp) JS (RP) ANESTESI TARIF (RP)
+(Rp)
 (RP)
 3 4 5 6 7
 Lumbal Punksi 456,750 326,250 783,000
@@ -3438,32 +3333,19 @@ Lumbal Punksi 456,750 326,250 783,000
 15 Trigger Point Manual 183,500 130,500 314.000
 16 Trigger Pøint USG 472,500 337,500 810,000
 17 Carpa! Tunnel Syndrome Manua! 183,500 130,500 314,000
-18 Carpal Tunnel Syndrome USG 456,750 326,250
-783,000
-19 De Quervain Syndrome Manual 183,500 130,500
-314,000
-20 De Quervain Syndrome USG 456,750 326,250
-783,000
-21 Guyon Syndrome Manua! 183,500 130,500
-314,000
-22 Guyon Syndrome USG 456,750 326,250
-783,000
-23 Tennis Elbow Manual 183,500 130,500
-314,000
-24 Tennis Elbow USG 456,750 326,250
-783.000
-25 Golfer Elbow Manual 183,500 130,500
-314.000
-26 Golfer Elbow USG 456,750
-326,250 783,000
-27 Tendinitis Bicipitalis Manual 183,500
-130,500 314,000
-28 Tendinitis Bicipitalis USG ‘456,750
-326,250 783,000
-29 Impingement USG 456,750
-326.250 783,000
-30 Supra Scapular USG 456,750
-326,250 783,000
+18 Carpal Tunnel Syndrome USG 456,750 326,250 783,000
+19 De Quervain Syndrome Manual 183,500 130,500 314,000
+20 De Quervain Syndrome USG 456,750 326,250 783,000
+21 Guyon Syndrome Manua! 183,500 130,500 314,000
+22 Guyon Syndrome USG 456,750 326,250 783,000
+23 Tennis Elbow Manual 183,500 130,500 314,000
+24 Tennis Elbow USG 456,750 326,250 783.000
+25 Golfer Elbow Manual 183,500 130,500 314.000
+26 Golfer Elbow USG 456,750 326,250 783,000
+27 Tendinitis Bicipitalis Manual 183,500 130,500 314,000
+28 Tendinitis Bicipitalis USG ‘456,750 326,250 783,000
+29 Impingement USG 456,750 326.250 783,000
+30 Supra Scapular USG 456,750 326,250 783,000
 
 JP OPERATOR JP
 NO JENIS PELAYANAN BHP (Rp) JS (RP) TARIF (RP)
@@ -3738,15 +3620,15 @@ l 3 4 5 6 7
 17 Uji Fungsi Lokomotor 40,000 35,000 75,000
 18 Uji Pola jalan 40,000. 35.000 75,000
 19 Uji De‘condisi 40,000 35.000 75,000
-Uji Kemampuan fungsionel dan perawatan 35.000 75.000
-20 40.000
+Uji Kemampuan fungsionel dan perawatan
+20 40.000 35.000 75.000
 diri
 21 Low level laser therapy 43,000 40.000 83,000
-Latihan koordinasi & ketrampilan 45,000 90,000
-22 45,000
+Latihan koordinasi & ketrampilan
+22 45,000 45,000 90,000
 motorik(Frenkel,bobath,PNF,NDT,ROOD)
-Terapi latihan 31,000. 32,000 63,000
-23
+Terapi latihan
+23 31,000. 32,000 63,000
 lain(skoliosis, oseoporosis, koreksi postur)
 24 Traksi 36,000 27.000 63,000
 25 Cold pack 34,000 22.000 56,000
@@ -3765,8 +3647,8 @@ lain(skoliosis, oseoporosis, koreksi postur)
 38 Terapi Gangguan suara 32,000 34.000 66,000
 39 Terapi Gangguan menelan 36,000 41.000 77.000
 40 Pelay anan Vocastim 25.000 75.000 100,000
-Tatalaksana gangguan proses fungsi pasca 75,000
-41 34,000 41,000
+Tatalaksana gangguan proses fungsi pasca
+41 34,000 41,000 75,000
 Laringectomi
 42 Tatalaksana gangguan proses bicara 34.000 41,000 75,000
 Tata laksana gangguan proses berbahasa
@@ -3784,7 +3666,8 @@ Vestibular
 51 Play Terapi 35.000 31,000 66,000
 52 Work simplication 30,000 30,000 60,000
 53 Energi Konservatif 30,000 30,000 60,000
-54 Alat-alat adaptive 30,000 30,000 60,000
+54 Alat-alat adaptive 30,000 30,000
+60,000
 55 PBM ( Proper Body Mechanic ) 36.000 32,000 68,000
 81
 
@@ -3840,88 +3723,80 @@ Tambalan Amalgam Gigi
 1
 16 Scalling per rahang 67,500 82,500 150,000
 17 Pengelolaan pendarahan ringan 67,500 82.500 150,000
-18 Curretage gingiva per regio 45.000 55.000 100.000
+18 Curretage gingiva per regio 45.000 55.000
+100.000
 Amputasi Vital (Kurjungan Pertama) (Gigi)
-19 40.000 35,000 75.000
-20 Scalling Per Sextan 22.500 27.500 50,000
+19 40.000 35,000
+75.000
+20 Scalling Per Sextan 22.500 27.500
+50,000
 Pencabutan gigi dewasa tanpa Komylikasi
-21 56.250 68.750 125.000
-(Gigi)
+21 56.250 68.750
+(Gigi) 125.000
 82
 
 JP JP
-JENIS PELAYANAN BHP (Rp) JS (RP) TARIF (RP)
-NO OPERATOR ANESTESI
+NO JENIS PELAYANAN BHP (Rp) JS (RP) TARIF (RP)
+OPERATOR ANESTESI
 (Rp) (RP)
-4 5 6 7
-1 2 3
-Pencabutan gigi dewasa dengan separasi 90.000 110.000 200.000
-22
-Pencabutan gigi susu dengan Injeksi (Gigi) 45,000 55,000 100.000
-23
-67.500 82.500 150.000
-24 Pelepasan fixasi interdental per rahang
-Tumpatan Glass conomer ( GIC) 56,250 68,750 125,000
-25
+1 2 3 4 5 6 7
+Pencabutan gigi dewasa dengan separasi
+22 90.000 110.000 200.000
+Pencabutan gigi susu dengan Injeksi (Gigi)
+23 45,000 55,000 100.000
+24 Pelepasan fixasi interdental per rahang 67.500 82.500 150.000
+Tumpatan Glass conomer ( GIC)
+25 56,250 68,750 125,000
 Sedang
-67.500 82.500 150.000
-26 Tumpatan Glass Conomer ( GIC) Besar
-42,000 33,000 75,000
-27 Incisi Abses (Gigi)
-Pencabutan gigi susu Injeksi dengan 56,250 68,750 125,000
-28
+26 Tumpatan Glass Conomer ( GIC) Besar 67.500 82.500 150.000
+27 Incisi Abses (Gigi) 42,000 33,000 75,000
+Pencabutan gigi susu Injeksi dengan
+28 56,250 68,750 125,000
 Komplikasi (Gigi)
-50,000 56,000 106,000
-29 Pengelolaan Dry Socket (Gigi)
-135.000 165,000 300,000
-30 Pelepasan fixasi intermaxiler (Gigi)
-Pelepasan Fixed prothesa/Abutment 90.000 110.000 200.000
-31
+29 Pengelolaan Dry Socket (Gigi) 50,000 56,000 106,000
+30 Pelepasan fixasi intermaxiler (Gigi) 135.000 165,000 300,000
+Pelepasan Fixed prothesa/Abutment
+31 90.000 110.000 200.000
 per sektan
-Pengelolaan dislokasi TMJ manual 77,000 59,000 136,000
-32
+Pengelolaan dislokasi TMJ manual
+32 77,000 59,000 136,000
 (Gigi)
-225,000 275,000 500,000
-33 Extirpartie Mucocele (Gigi)
-157,500 192,500 350,000
-34 Pengelolaan perdarahan berat (Gigi)
-158,000 170,000 328,000
-35 Uperculectomy (Gigi)
-360,000 440,000 800,000
-36 Odontectomy gigi Molar 3 (Gigi)
-Excisi tumor jaringan lunak rongga 252,000 272,000 524,000
-37
+33 Extirpartie Mucocele (Gigi) 225,000 275,000 500,000
+34 Pengelolaan perdarahan berat (Gigi) 157,500 192,500 350,000
+35 Uperculectomy (Gigi) 158,000 170,000 328,000
+36 Odontectomy gigi Molar 3 (Gigi) 360,000 440,000 800,000
+Excisi tumor jaringan lunak rongga
+37 252,000 272,000 524,000
 Mulut
-225,000 275.000 500,000
-38 Apek reseksi/Apicoectomy (Gigi)
+38 Apek reseksi/Apicoectomy (Gigi) 225,000 275.000 500,000
 39 Replantasi satu gigi 252,000 272,000 524,000
 40 Muccocelle diameter > 5 mm 252,000 272,000 524,000
 41 Enukleasi kista jaringan keras (Gigi) 315,000 340,000 655,000
 42 Eksisi Epulis /Papiloma (Gigi) 337,500 412,500 750,000
-Eksisi tumor jaringan lunak diameter 315,000 340,000 655,000
-43
+Eksisi tumor jaringan lunak diameter
+43 315,000 340,000 655,000
 > 5mm/ multiple papiloma (Gigi)
 44 Enukleasi kista (Gigi) 315,000 340,000 655,000
-Marsupialisasi jaringan keras regio 315,000 340,000 655,000
-45
+Marsupialisasi jaringan keras regio
+45 315,000 340,000 655,000
 (Gigi)
-Pengelolaan hiperplasi gingiva regio 315,000 340,000 655,000
-46
+Pengelolaan hiperplasi gingiva regio
+46 315,000 340,000 655,000
 (Gigi)
 47 Extirpasi renula 278,000 408,000 686,000
-Fixasi interdential 1 rahang dengan 337,500 412,500 750,000
-48
+Fixasi interdential 1 rahang dengan
+48 337,500 412,500 750,000
 wire/arch bar
 49 Torus removal (Gigi) 278,000 408,000 686,000
 50 Marsupialisasi Ranula 348,000 510,000 858,000
-Interdental wiring/splinting per 348,000 510,000 858,000
-51
+Interdental wiring/splinting per
+51 348,000 510,000 858,000
 rahang (Gigi)
-Odontectomy gigi Caninus/pemolar 550,000 1.000.000
-52 450,000
+Odontectomy gigi Caninus/pemolar
+52 450,000 550,000 1.000.000
 impacted (Gigi)
-Odontectomy gigi Molar 3 embeded 1.000.000
-53 450,000 $50,000
+Odontectomy gigi Molar 3 embeded
+53 450,000 $50,000 1.000.000
 (Gigi)
 54 Replasantasi gigi per 1 gigi (Gigi) 348.000 510,000 858,000
 Fixasi intermaksiler 2 rahang dengan
@@ -3936,378 +3811,206 @@ wire/arch bar 1.000.000
 
 10. TINDAKAN SPESIALIS PERIODONTI
 JP JP
-JENIS PELAYANAN BHP JS (RP) TARIF (RP)
-NO OPERATOR ANESTESI
-(Rp) (RP)
+NO JENIS PELAYANAN BHP JS (RP) TARIF (RP)
+OPERATOR ANESTESI
 (Rp)
-4 5 6 7
-2 3
-135,000 90,000 225,000
-1 Scalling per Rahang
-514,800 343,200 858,000
-2 Splinting Wire / Regio
-63,600 42,400 106,000
-3 Splinting Composite / Gigi
-120,000, 80,000 200,000
-4 Splinting Wire Intrakoronal / Gigi
-180,000 120,000 300,000
-5 Splinting Reinforced / 2 Gigi
-45,000 30,000 75,000
-6 Splinting Reinforced Tiap Tambah 1 Gigi
-660,000 440,000 1,100,000
-7 Splinting GTSL Frame
-90,000 60,000 150,000
-8 Splinting GTSL Frame Tiap Tambah 1 Gigi
-300,000 200,000 500,000
-9 Bruxism Splint
-30,600 20,400 51,000
-10 Occlusal Adjusment / Gigi
-60,000 40,000 100,000
-11 Terapi iatrogenik (Perbaikan Tambalan)
-45,000 30,000 75,000
-12 Curettage / Regio
-240,000 160,000 400,000
-13 Bedah Periodontal Flap (Tanpa Bone Graft)
-150,000 100,000 250,000
-14 Vestibuloplasty
-240,000 160,000 400,000
-15 Frenektomi / Frenoktomi
-240,000 160,000 400,000
-16 Gingivoplasti / Gingivektomi (Regio)
-180,000 120,000 300,000
-17 Ostectomy Sederhana
-63,600 42,400 106,000
-18 Desensitasi Gigi / gigi
-45,000 30,000 75,000
-19 Kontrol pasca Bedah Perio
+(Rp) (RP)
+2 3 4 5 6 7
+1 Scalling per Rahang 135,000 90,000 225,000
+2 Splinting Wire / Regio 514,800 343,200 858,000
+3 Splinting Composite / Gigi 63,600 42,400 106,000
+4 Splinting Wire Intrakoronal / Gigi 120,000, 80,000 200,000
+5 Splinting Reinforced / 2 Gigi 180,000 120,000 300,000
+6 Splinting Reinforced Tiap Tambah 1 Gigi 45,000 30,000 75,000
+7 Splinting GTSL Frame 660,000 440,000 1,100,000
+8 Splinting GTSL Frame Tiap Tambah 1 Gigi 90,000 60,000 150,000
+9 Bruxism Splint 300,000 200,000 500,000
+10 Occlusal Adjusment / Gigi 30,600 20,400 51,000
+11 Terapi iatrogenik (Perbaikan Tambalan) 60,000 40,000 100,000
+12 Curettage / Regio 45,000 30,000 75,000
+13 Bedah Periodontal Flap (Tanpa Bone Graft) 240,000 160,000 400,000
+14 Vestibuloplasty 150,000 100,000 250,000
+15 Frenektomi / Frenoktomi 240,000 160,000 400,000
+16 Gingivoplasti / Gingivektomi (Regio) 240,000 160,000 400,000
+17 Ostectomy Sederhana 180,000 120,000 300,000
+18 Desensitasi Gigi / gigi 63,600 42,400 106,000
+19 Kontrol pasca Bedah Perio 45,000 30,000 75,000
 84
 
 IV. TINDAKAN MEDIS OPERATIF
 1. TINDAKAN SPESIALIS BEDAH UMUM
-JP OPERATOR JP ANESTESI TARIF (RP)
-TINDAKAN BHP JS (Rp)
-NO (Rp)
+JP OPERATOR
+NO TINDAKAN BHP JS (Rp) JP ANESTESI TARIF (RP)
+(Rp)
 (Rp)  ( (RP)
-4 6 7
-1 2
-984,500 855,000 427,500 2,267,000
-1 Aff Arch Barr
-1,639,500 1,125,000 562,500 3,327,000
-2 Aff Arch Barr dan suspensi maksila
-1,639,500 1,395,000 697,500 3,732,000
-3 Amputasi Above Knee
-1,639,500 1,395,000 697,500 3,732,000
-4 Amputasi Below Knee
-984,500 585,000 292,500 1,862,000
-5 Amputasi Jari (Phalangs - Traumatik)
-984,000 900,000 450,000 2,334,000
-6 Amputation of digiti single
-1,639,500 1,305,000 652,500 3,597,000
-7 Anal fistulectomy
-1,639,500 1,215,000 607,500 3,462,000
-8 Anal fistulotomy
-1,639,500 1,395,000 697,500 3,732,000
-9 Aneurisma A. Brachialis (diluar graft)
-1,639,500 1,575,000 787,500 4.002,000
-10 Ancurisma A. Femoralis (diluar graft)
-1,639,500 1,665,000 832,500 4,137,000
-11 Appendicostomy
-984,500 765,000 382,500 2,132,000
-12 Arterial pungsi. kanulasi. Sectie
-1,639,500 1,215,000 607,500 3,462,000
-13 Arteriovenous shunt (AV Shunt) brakiosefalika
-1,639,500 1,215,000 607,500 3,462,000
-14 Arteriovenous shunt (AV Shunt) radiosefalika
-984,500 945,000 472,500 2,402,000
-15 AV - Shunt (Lokal Anestesi)
-1,639,500 1,395,000 697,500 3,732,000
-16 Axillary dissection
-1,639,500 1,215,000 607,500 3,462,000
-17 Batu Saluran Kemih
-1,639,500 1,395,000 697,500 3,732,000
-18 Bilateral excision of ectopic breast tissue (mamma aberans)
-1,639,500 1,305,000 652,500 3,597,000
-19 Bilateral inguinal hernia repair with graft or prosthesis. not otherwise specified
-1,639,500 1,395,000 697,500 3,732,000
-20 Bilateral multipel excision of lesion of breast with narcose
-2,326,000 1,710,000 855,000 4,891,000
-21 Bilateral Ovariectomy
-2,326,000 2,250,000 1,125,000 5,701,000
-22 Bilateral radical mastectomy
-1,639,500 1,305,000 652,500 3,597,000
-23 Bilateral repair of direct inguinal hernia
-1,639,500 1,305,000 652,500 3,597,000
-24 Bilateral repajr of direct inguinal hernia with graft or prosthetis
-1,639,500 1,305,000 652,500 3,597,000
-25 Bilateral repair of femoral hernia with/without graft of prosthesis
-1,639,500 1,305,000 652,500 3,597,000
-26 Bilateral repair of indirect inguinal hernia
+1 2 4 6 7
+1 Aff Arch Barr 984,500 855,000 427,500 2,267,000
+2 Aff Arch Barr dan suspensi maksila 1,639,500 1,125,000 562,500 3,327,000
+3 Amputasi Above Knee 1,639,500 1,395,000 697,500 3,732,000
+4 Amputasi Below Knee 1,639,500 1,395,000 697,500 3,732,000
+5 Amputasi Jari (Phalangs - Traumatik) 984,500 585,000 292,500 1,862,000
+6 Amputation of digiti single 984,000 900,000 450,000 2,334,000
+7 Anal fistulectomy 1,639,500 1,305,000 652,500 3,597,000
+8 Anal fistulotomy 1,639,500 1,215,000 607,500 3,462,000
+9 Aneurisma A. Brachialis (diluar graft) 1,639,500 1,395,000 697,500 3,732,000
+10 Ancurisma A. Femoralis (diluar graft) 1,639,500 1,575,000 787,500 4.002,000
+11 Appendicostomy 1,639,500 1,665,000 832,500 4,137,000
+12 Arterial pungsi. kanulasi. Sectie 984,500 765,000 382,500 2,132,000
+13 Arteriovenous shunt (AV Shunt) brakiosefalika 1,639,500 1,215,000 607,500 3,462,000
+14 Arteriovenous shunt (AV Shunt) radiosefalika 1,639,500 1,215,000 607,500 3,462,000
+15 AV - Shunt (Lokal Anestesi) 984,500 945,000 472,500 2,402,000
+16 Axillary dissection 1,639,500 1,395,000 697,500 3,732,000
+17 Batu Saluran Kemih 1,639,500 1,215,000 607,500 3,462,000
+18 Bilateral excision of ectopic breast tissue (mamma aberans) 1,639,500 1,395,000 697,500 3,732,000
+19 Bilateral inguinal hernia repair with graft or prosthesis. not otherwise specified 1,639,500 1,305,000 652,500 3,597,000
+20 Bilateral multipel excision of lesion of breast with narcose 1,639,500 1,395,000 697,500 3,732,000
+21 Bilateral Ovariectomy 2,326,000 1,710,000 855,000 4,891,000
+22 Bilateral radical mastectomy 2,326,000 2,250,000 1,125,000 5,701,000
+23 Bilateral repair of direct inguinal hernia 1,639,500 1,305,000 652,500 3,597,000
+24 Bilateral repajr of direct inguinal hernia with graft or prosthetis 1,639,500 1,305,000 652,500 3,597,000
+25 Bilateral repair of femoral hernia with/without graft of prosthesis 1,639,500 1,305,000 652,500 3,597,000
+26 Bilateral repair of indirect inguinal hernia 1,639,500 1,305,000 652,500 3,597,000
 85
 
-JP OPERATOR TARIF (RP)
-BHP JS (Rp) JP ANESTESI
-NO TINDAKAN (Rp)
-(RP)
+NO JP OPERATOR
+TINDAKAN BHP JS (Rp) JP ANESTESI TARIF (RP)
 (Rp)
-4 5 6
-2 3
-1
-1,639,500 1,305,000 652,500 3,597,000
-27 Bilateral repair of indirect inguinal hernia with graft or prosthesis 3,597,000
--1,639,500 1,305,000 652,500
-28 Bilateral repair of inguinal hernia. not otherwise specified 3,597,000
-1,639,500 1,305,000 652,500
-29 Bilateral repair of inguinal hernia. one direct and one indirect
-Bilateral repair of inguinal hernia. one direct and one indirect. with graft or 1,639,500 1,305,000 652,500 3,597,000
-30 Prosthesis 3,867,000
-1,639,500 1,485,000 742,500
-31 Bilateral simple mastectomy 315,000 1,929,000
-984,000 630,000
-32 Biopsi pembuluh darah (perifer) * 2,266,500
-984,000 855,000 427,500
-33 Biopsi terbuka tumor dinding thoraks * 1,862,000
-984,500 585,000 292,500
-34 Biopsi insisional dengan anastesi lokal 1,862,000
-984,500 585,000 292,500
-35 Biopsy of anus 292,500 1,861,500
-984,000 585,000
-36 Biopsy of perianal tissue 787,500 4,002,000
-1,639,500 1,575,000
-37 Caecostomy 832,500 4,137,000
-1,639,500 1,665,000
-38 Cholecystectomy 697,500 3,732,000
-1,639,500 1,395,000
-39 Clipping Costae (diluar plate) 2,402,000
-984,500 945,000 472,500
-40 Closed reduction of temporomandibular dislocation 2,536,500
-984,000 1,035,000 517,500
-41 Closure of anal fistula 3,665,000
-1,640,000 1,350,000 675,000
-42 Closure of appendiceal fistula 3,665,000
-1,640,000 1,350,000 675,000
-43 Closure of cholecystostomy 3,665,000
-1,640,000 1,350,000 675,000
-44 Closure of fistula of large intestine 3,665,000
-1,640,000 1,350,000 675,000
-45 Closure of fistula of small intestine. except duodenum 3,665,000
-1,640,000 1,350,000 675,000
-46 Closure of intestinal stoma 5,094,000
-2,326,500 1,845,000 922,500
-47 Closure of leceration of liver 3,732,000
-1,639,500 1,395,000 697,500
-48 Colostomy. not otherwise specified 2,469,000
-984,000 990,000 495,000
-49 Combustio (Luka Bakar) * 4,959,000
-2,326,500 1,755,000 877,500
-50 Common duct exploration for removal of calculus 4,959,000
-2,326,500 1,755,000 877,500
-51 Compartement excision 5,634,000
-2,326,500 2,205,000 1,102,500
-52 complete glossectomy 2,132,000
-984,500 765,000 382,500
-53 Control of hemorrhage of anus 2,132,000
-984,500 765,000 382,500
-54 Debridement-nekrotomi luka gangren
+(Rp) (RP)
+1 2 3 4 5 6
+27 Bilateral repair of indirect inguinal hernia with graft or prosthesis 1,639,500 1,305,000 652,500 3,597,000
+28 Bilateral repair of inguinal hernia. not otherwise specified -1,639,500 1,305,000 652,500 3,597,000
+29 Bilateral repair of inguinal hernia. one direct and one indirect 1,639,500 1,305,000 652,500 3,597,000
+Bilateral repair of inguinal hernia. one direct and one indirect. with graft or
+30 Prosthesis 1,639,500 1,305,000 652,500 3,597,000
+31 Bilateral simple mastectomy 1,639,500 1,485,000 742,500 3,867,000
+32 Biopsi pembuluh darah (perifer) * 984,000 630,000 315,000 1,929,000
+33 Biopsi terbuka tumor dinding thoraks * 984,000 855,000 427,500 2,266,500
+34 Biopsi insisional dengan anastesi lokal 984,500 585,000 292,500 1,862,000
+35 Biopsy of anus 984,500 585,000 292,500 1,862,000
+36 Biopsy of perianal tissue 984,000 585,000 292,500 1,861,500
+37 Caecostomy 1,639,500 1,575,000 787,500 4,002,000
+38 Cholecystectomy 1,639,500 1,665,000 832,500 4,137,000
+39 Clipping Costae (diluar plate) 1,639,500 1,395,000 697,500 3,732,000
+40 Closed reduction of temporomandibular dislocation 984,500 945,000 472,500 2,402,000
+41 Closure of anal fistula 984,000 1,035,000 517,500 2,536,500
+42 Closure of appendiceal fistula 1,640,000 1,350,000 675,000 3,665,000
+43 Closure of cholecystostomy 1,640,000 1,350,000 675,000 3,665,000
+44 Closure of fistula of large intestine 1,640,000 1,350,000 675,000 3,665,000
+45 Closure of fistula of small intestine. except duodenum 1,640,000 1,350,000 675,000 3,665,000
+46 Closure of intestinal stoma 1,640,000 1,350,000 675,000 3,665,000
+47 Closure of leceration of liver 2,326,500 1,845,000 922,500 5,094,000
+48 Colostomy. not otherwise specified 1,639,500 1,395,000 697,500 3,732,000
+49 Combustio (Luka Bakar) * 984,000 990,000 495,000 2,469,000
+50 Common duct exploration for removal of calculus 2,326,500 1,755,000 877,500 4,959,000
+51 Compartement excision 2,326,500 1,755,000 877,500 4,959,000
+52 complete glossectomy 2,326,500 2,205,000 1,102,500 5,634,000
+53 Control of hemorrhage of anus 984,500 765,000 382,500 2,132,000
+54 Debridement-nekrotomi luka gangren 984,500 765,000 382,500 2,132,000
 86
 
-JP OPERATOR TARIF (RP)
-BHP JS (Rp) JP ANESTESI
-NO TINDAKAN (Rp)
-(RP)
+NO JP OPERATOR
+TINDAKAN BHP JS (Rp) JP ANESTESI TARIF (RP)
 (Rp)
-4 5 6 7
-2 3
-1
-1,639,500 1,665,000 832,500 4,137,000
-55 Deseksi submandibular
-984,500 -1,035,000 517,500 2,537,000
-56 Disartikulasi sendi ekstremitas
-984,000 630,000 315,000 1,929,000
-57 Dislokasi bahu *
-1,640,000 1,350,000 675,000 3,665,000
-58 Drainage of appediceal abscess
-1,639,500 1,575,000 787,500 4,002,000
-59 Drainage of pancreatic cyst by catheter
-1,640,000 1,170,000 585,000 3,395,000
-60 Eksisi Biopsi Tumor pembuluh dai ah
-1,639,500 1,395,000 697,500 3,732,000
-61 Eksisi gld submandibular
-1,640,000 1,440,000 720,000 3,800,000
-62 Eksisi higroma leher * 3,732,000
-1,639,500 1,395,000 697,500
-63 Eksisi kista tiroglosus 4,002,000
-1,639,500 1,575,000 787,500
-64 Eksisi luas tumor ganas bibir dengan rekonstruksi flap lokal
-1,639,500 1,395,000 697,500 3,732,000
-65 Eksisi luas tumor ganas kulit tanpa rekonstruksi
-1,639,500 1,215,000 607,500 3,462,000
-66 Eksisi parsialtmarsupialisasi Ranula
-1,639,500 1.395,000 697,500 3,732,000
-67 Eksisi Pseudoaneurisma
-984,000 1,080,000 540,000 2,604,000
-68 Eksisi Tumor Dinding dada *
-1,639,500 1,575,000 787,500 4,002,000
-69 Eksisi tumor ganas kulit dengan flap local atau graft kulit
-984,000 540,000 270,000 1,794,000
-70 Eksisi tumor jinak dengan anastesi lokal
-984,000 1,080,000 540,000 2,604,000
-71 Eksisi Tumor Pembuluh Darah Perifer **
-984,000 1,080,600 540,000 2,604,000
-72 Eksisi tumor pembuluh darah perifer (hemangioma) **
-984,500 945,000 472,500 2,402,000
-73 Ekskokleasi epulis
-1,639,500 1,575,000 787,500 4,002,000
-74 Eksplorasi vaskular (Trauma/ Non Trauma)
-984,500 855,000 427,500 2,267,000
-75 Ekstirpasi/eksisi tumor jinak jaringan lunak ukuran <2cm **
-984,500 1,395,000 697,500 3,077,000
-76 Ekstirpasi/eksisi tumor jinak jaringan lunak ukuran >2cm **
-984,000 630,000 315,000 1,929,000
-77 Ekstirpasi kista dermoid *
-1,640,000 1,260,000 630,000 3,530,000
-78 Embolektomi (diluar alat)
-984,500 585,000 292,500 1,862,000
-79 Evakuasi Hematom (pasca pungsi)
-984,500 855,000 427,500 2,267,000
-80 Evakuasi hematom di ekstremitas (pasca pungsi HD/traumatik)
-1,639,500 1,125,000 562,500 3,327,000
-81 Excision of eetopic breast tissue
-984,500 1,035,000 517,500 2,537,000
-82 Excision of hemorrhoids
-1,640,000 1,260,000 630,000 3,530,000
-83 excision of lesion of breast with narcose
+(Rp) (RP)
+1 2 3 4 5 7
+6
+55 Deseksi submandibular 1,639,500 1,665,000 832,500 4,137,000
+56 Disartikulasi sendi ekstremitas 984,500 -1,035,000 517,500 2,537,000
+57 Dislokasi bahu * 984,000 630,000 315,000 1,929,000
+58 Drainage of appediceal abscess 1,640,000 1,350,000 675,000 3,665,000
+59 Drainage of pancreatic cyst by catheter 1,639,500 1,575,000 787,500 4,002,000
+60 Eksisi Biopsi Tumor pembuluh dai ah 1,640,000 1,170,000 585,000 3,395,000
+61 Eksisi gld submandibular 1,639,500 1,395,000 697,500 3,732,000
+62 Eksisi higroma leher * 1,640,000 1,440,000 720,000 3,800,000
+63 Eksisi kista tiroglosus 1,639,500 1,395,000 697,500 3,732,000
+64 Eksisi luas tumor ganas bibir dengan rekonstruksi flap lokal 1,639,500 1,575,000 787,500 4,002,000
+65 Eksisi luas tumor ganas kulit tanpa rekonstruksi 1,639,500 1,395,000 697,500 3,732,000
+66 Eksisi parsialtmarsupialisasi Ranula 1,639,500 1,215,000 607,500 3,462,000
+67 Eksisi Pseudoaneurisma 1,639,500 1.395,000 697,500 3,732,000
+68 Eksisi Tumor Dinding dada * 984,000 1,080,000 540,000 2,604,000
+69 Eksisi tumor ganas kulit dengan flap local atau graft kulit 1,639,500 1,575,000 787,500 4,002,000
+70 Eksisi tumor jinak dengan anastesi lokal 984,000 540,000 270,000 1,794,000
+71 Eksisi Tumor Pembuluh Darah Perifer ** 984,000 1,080,000 540,000 2,604,000
+72 Eksisi tumor pembuluh darah perifer (hemangioma) ** 984,000 1,080,600 540,000 2,604,000
+73 Ekskokleasi epulis 984,500 945,000 472,500 2,402,000
+74 Eksplorasi vaskular (Trauma/ Non Trauma) 1,639,500 1,575,000 787,500 4,002,000
+75 Ekstirpasi/eksisi tumor jinak jaringan lunak ukuran <2cm ** 984,500 855,000 427,500 2,267,000
+76 Ekstirpasi/eksisi tumor jinak jaringan lunak ukuran >2cm ** 984,500 1,395,000 697,500 3,077,000
+77 Ekstirpasi kista dermoid * 984,000 630,000 315,000 1,929,000
+78 Embolektomi (diluar alat) 1,640,000 1,260,000 630,000 3,530,000
+79 Evakuasi Hematom (pasca pungsi) 984,500 585,000 292,500 1,862,000
+80 Evakuasi hematom di ekstremitas (pasca pungsi HD/traumatik) 984,500 855,000 427,500 2,267,000
+81 Excision of eetopic breast tissue 1,639,500 1,125,000 562,500 3,327,000
+82 Excision of hemorrhoids 984,500 1,035,000 517,500 2,537,000
+83 excision of lesion of breast with narcose 1,640,000 1,260,000 630,000 3,530,000
 87
 
-JP OPERATOR TARIF (RP)
-JS (Rp) JP ANESTESI
-BHP
-NO TINDAKAN (Rp)
-(RP)
+JP OPERATOR
+NO TINDAKAN BHP JS (Rp) JP ANESTESI TARIF (RP)
 (Rp)
-5 6 7
-3 4
-2
-1
-900,000 450,000 2,334,000
-984,000
-84 Excision of perianal skin tags 697,500 3,732,000
-1,639,500 1,395,000
-85 Excision of thyroglossal duct or trac 832,500 4,137,000
-1,639,500 1,665,000
-86 Exploratory laparotomy 787,500 4,002,000
-1,639,500 1,575,000
-87 Exteriorization of large intestine 787,500 4,002,000
-1,639,500 1,575,000
-88 Exteriorization of small intestine 2,604,000
-984,000 1,080,000 540,000
-89 Fasciotomy * 800.000
-300.000 500.000
-90 Fibro Adenome Mammae (FAM) 652,500 3,597,000
-1,639,500 1,305,000
-91 Fraktur Antebrachi 652,500 3,597,000
-1,639,500 1,305,000
-92 Fraktur Colles & Pergelangan tangan lainnya 4,002,000
-1,639,500 1,575,000 787,500
-93 Fraktur Cruris 630,000 3,530,000
-1,640,000 1,260,000
-94 Fraktur Femur * 540,000 2,604,000
-984,000 1,080,000
-95 Fraktur Humerus * 3,462,000
-1,639,500 1,215,000 607,500
-96 Fraktur klavikula 3,732.000
-1,639,500 1,395,000 697,500
-97 Fraktur Olekranon 3,732,000
-1,639,500 1,395,000 697,500
-98 Fraktur Patela 4,002,000
-1,639,500 1,575,000 787,500
-99 Fraktur Suprakondiler Humerus 3,395,000 .
-1,640,000 1,170,000 585,000
-100 Free skin graft 585,000 3,395,000
-1,640,000 1,170,000
-101 Full-thickness skin graft to hand 2,604,000
-984,000 1,080,000 540,000
-102 Full-thickness skin graft to other sites * 2,267,000
-984,500 855,000 427,500
-103 Gastrostomi * 2,604,000
-984,000 1,080,000 540,000
-104 Hidrokel Testis/Funikuli ** 3,462,000
-1,639,500 1,215,000 607,500
-105 Hipertropi Prostat Beningna (BPH) * 3,530,000
-1,640,000 1,260,000 630,000
-106 Ileostomy. not otherwise specified * 337,500 1,997,000
-984,500 675,000
-107 Incision of perianal abscess 697,500 3,732,000
-1,639,500 1,395,000
-108 Incisional hernia repair 697,500 3,732,000
-1,639,500 1,395,000
-109 Incisional hernia repair with prosthesis 292,500 1,862,000
-984,500 585,000
-110 Insisi abses dengan anastesi local 652,500 3,597,000
-1,639,500 1,305,000
-11 Insisi flegmon dasar mulut
+(Rp) (RP)
+1 2 3 4 5 6 7
+84 Excision of perianal skin tags 984,000 900,000 450,000 2,334,000
+85 Excision of thyroglossal duct or trac 1,639,500 1,395,000 697,500 3,732,000
+86 Exploratory laparotomy 1,639,500 1,665,000 832,500 4,137,000
+87 Exteriorization of large intestine 1,639,500 1,575,000 787,500 4,002,000
+88 Exteriorization of small intestine 1,639,500 1,575,000 787,500 4,002,000
+89 Fasciotomy * 984,000 1,080,000 540,000 2,604,000
+90 Fibro Adenome Mammae (FAM) 300.000 500.000 800.000
+91 Fraktur Antebrachi 1,639,500 1,305,000 652,500 3,597,000
+92 Fraktur Colles & Pergelangan tangan lainnya 1,639,500 1,305,000 652,500 3,597,000
+93 Fraktur Cruris 1,639,500 1,575,000 787,500 4,002,000
+94 Fraktur Femur * 1,640,000 1,260,000 630,000 3,530,000
+95 Fraktur Humerus * 984,000 1,080,000 540,000 2,604,000
+96 Fraktur klavikula 1,639,500 1,215,000 607,500 3,462,000
+97 Fraktur Olekranon 1,639,500 1,395,000 697,500 3,732.000
+98 Fraktur Patela 1,639,500 1,395,000 697,500 3,732,000
+99 Fraktur Suprakondiler Humerus 1,639,500 1,575,000 787,500 4,002,000
+100 Free skin graft 1,640,000 1,170,000 585,000 3,395,000 .
+101 Full-thickness skin graft to hand 1,640,000 1,170,000 585,000 3,395,000
+102 Full-thickness skin graft to other sites * 984,000 1,080,000 540,000 2,604,000
+103 Gastrostomi * 984,500 855,000 427,500 2,267,000
+104 Hidrokel Testis/Funikuli ** 984,000 1,080,000 540,000 2,604,000
+105 Hipertropi Prostat Beningna (BPH) * 1,639,500 1,215,000 607,500 3,462,000
+106 Ileostomy. not otherwise specified * 1,640,000 1,260,000 630,000 3,530,000
+107 Incision of perianal abscess 984,500 675,000 337,500 1,997,000
+108 Incisional hernia repair 1,639,500 1,395,000 697,500 3,732,000
+109 Incisional hernia repair with prosthesis 1,639,500 1,395,000 697,500 3,732,000
+110 Insisi abses dengan anastesi local 984,500 585,000 292,500 1,862,000
+11 Insisi flegmon dasar mulut 1,639,500 1,305,000 652,500 3,597,000
 1
 88
 
-1,575,000 787,500 4,002,000
-1,639,500
-11 Internal drainage of pancreatic cyst
-1 877,500 4,959,000
-2,326,500 1,755,000
-112 Internal Fiksasi fraktur Mandibula segmental 4,137,000
-1,639,500 1,665,000 832,500
-113 Intra-abdominal manipulation of intestine, not otherwise specified 4,137,000
-1,639,500 1.665,000 832,500
-114 Intra-abdominal manipulation of large intestine 4,137,000
-1,639,500 1,665,000 832,500
-115 Intra-abdominal manipulation of small intestine 427,500 2,267,000
-984,500 855,000
-116 Labioshisis * 697,500 4,423,000
-2,330,500 1,395,000
-117 Laparoscopic appendectomy 1,395,000 697,500 3,732,000
-1,639,500
-118 Laparoscopic appendectomy (elective) 697,500 3,732,000
-1,639,500 1,395,000
-119 Laparoscopic cholecystectomy 697,500 3,732,000
-1,639,500 1,395,000
-120 Laparoscopic incidental appendectomy 922,500 5,094,000
-2,326,500 1,845,000
-121 Laparoscopic lysis of peritoneal adhesions 697,500 3,732,000
-1,639,500 1,395,000
-122 Laparoscopy 855,000 4,891,000
-2,326,000 1,710,000
-123 Large-to-large intestinal anastomosis 877,500 4,959,000
-2,326,500 1,755,000
-124 Left hemicolectomy 697,500 3,732,000
-1,639,500 1,395,000
-125 Left lateral anal sphincterotomy 337,500 1,997,000
-984,500 675,000
-126 Ligasi vaskular ekstremitas 517,500 2,537,000
-984,500 1,035,000
-127 Ligation of hemorrhoids 450,000 2,334,000
-984,000 900,000
-128 Local excision of lesion of breast 472,500 2,402,000
-984,500 945,000
-129 Local excision of rectal lesion or tissue 720,000 3,800,000
-1,640,000 1,440,000
-130 Multipel excision of lesion of breast with narcose 630,000 3,530,000
-1,640,000 1,260,000
-131 Mutilasi digiti ekstremitas (Multiple) 922,500 5,094,000
-2,326,500 1,845,000
-132 Multiple Eksisi Jaringan Lunak 607,500 5,462,000
-1,639,500 1,215,000
-133 Open biopsi of breast 697,500 3,732,000
-1,639,500 1,395,000
-134 Open biopsy of liver 427,500 2,267,000
-984,500 855,000
-135 Open biopsy of rectum 562,500 3,327,000
-1,639,500 1,125,000
-136 open biopsy of salivary gland or duct 787,500 4,002,000
-1,639,500 1,575,000
-137 Open reduction of mandibular fractur 517,500 2,537,000
-984,500 1,035,000
-138 Other appendectomy (elective) * 652,500 3,597,000
-1,639,500 1,305,000
-139 Other bilateral femoral herniorraphy
+11 Internal drainage of pancreatic cyst 1,639,500 1,575,000 787,500 4,002,000
+1
+112 Internal Fiksasi fraktur Mandibula segmental 2,326,500 1,755,000 877,500 4,959,000
+113 Intra-abdominal manipulation of intestine, not otherwise specified 1,639,500 1,665,000 832,500 4,137,000
+114 Intra-abdominal manipulation of large intestine 1,639,500 1.665,000 832,500 4,137,000
+115 Intra-abdominal manipulation of small intestine 1,639,500 1,665,000 832,500 4,137,000
+116 Labioshisis * 984,500 855,000 427,500 2,267,000
+117 Laparoscopic appendectomy 2,330,500 1,395,000 697,500 4,423,000
+118 Laparoscopic appendectomy (elective) 1,639,500 1,395,000 697,500 3,732,000
+119 Laparoscopic cholecystectomy 1,639,500 1,395,000 697,500 3,732,000
+120 Laparoscopic incidental appendectomy 1,639,500 1,395,000 697,500 3,732,000
+121 Laparoscopic lysis of peritoneal adhesions 2,326,500 1,845,000 922,500 5,094,000
+122 Laparoscopy 1,639,500 1,395,000 697,500 3,732,000
+123 Large-to-large intestinal anastomosis 2,326,000 1,710,000 855,000 4,891,000
+124 Left hemicolectomy 2,326,500 1,755,000 877,500 4,959,000
+125 Left lateral anal sphincterotomy 1,639,500 1,395,000 697,500 3,732,000
+126 Ligasi vaskular ekstremitas 984,500 675,000 337,500 1,997,000
+127 Ligation of hemorrhoids 984,500 1,035,000 517,500 2,537,000
+128 Local excision of lesion of breast 984,000 900,000 450,000 2,334,000
+129 Local excision of rectal lesion or tissue 984,500 945,000 472,500 2,402,000
+130 Multipel excision of lesion of breast with narcose 1,640,000 1,440,000 720,000 3,800,000
+131 Mutilasi digiti ekstremitas (Multiple) 1,640,000 1,260,000 630,000 3,530,000
+132 Multiple Eksisi Jaringan Lunak 2,326,500 1,845,000 922,500 5,094,000
+133 Open biopsi of breast 1,639,500 1,215,000 607,500 5,462,000
+134 Open biopsy of liver 1,639,500 1,395,000 697,500 3,732,000
+135 Open biopsy of rectum 984,500 855,000 427,500 2,267,000
+136 open biopsy of salivary gland or duct 1,639,500 1,125,000 562,500 3,327,000
+137 Open reduction of mandibular fractur 1,639,500 1,575,000 787,500 4,002,000
+138 Other appendectomy (elective) * 984,500 1,035,000 517,500 2,537,000
+139 Other bilateral femoral herniorraphy 1,639,500 1,305,000 652,500 3,597,000
 89
 
 JP OPERATOR
@@ -4324,8 +4027,7 @@ NO TINDAKAN BHP JS (Rp) JP ANESTESI TARIF (RP)
 146 Other incision of skin and subcutaneous tissue 984,500 855,000 427,500 2,267,000
 147 Other laparoiomy 2,326,500 1,845,000 922,500 5,094,000
 Other local excision or destruction of lesion or tissue of skin and
-984,500 855,000 427,500 2,267,000
-148 subcutaneous tissue
+148 subcutaneous tissue 984,500 855,000 427,500 2,267,000
 149 Other lysis of peritoneal adhesions 1,639,500 1,305,000 652,500 3,597,000
 150 Other operations on anus 984,500 945,000 472,500 2,402,000
 151 Other operations on intestines 1,639,500 1,665,000 832,500 4,137,000
@@ -4421,56 +4123,35 @@ NO TINDAKAN BHP JS (Rp) JP ANESTESI TARIF (RP)
 
 JP OPERATOR
 NO TINDAKAN BHP JS (Rp) JP ANESTESI TARIF (RP)
-(Rp) (RP)
 (Rp)
-2. 3 4 5 o 7
-1
-1,639,500 1,305,000 652,500 3,597,000
-226 Unilateral simple mastectomy
-984,000 540,000 270,000 1,794,000
-227 Vena punctie. kanulasi. sectie *
-1,640,000 1,350,000 675,000 3,665,000
-228 Wide excision of Soft tissue tumor
-500,000 1,260,000 630,000 2,390,000
-229 Herniotomy
-500,000 1,260,000 630,000 2,390,000
-230 Aff Double lumen
-500,000 1,260,000 630,000 2,390,000
-231 Pemasangan WSD (bedah umum)
-500,000 1,260,000 630,000 2,390,000
-232 Aff WSD (bedah umum)
-500,000 1,260,000 630,000 2,390,000
-233 Eksplorasi corpus alineum
-500,000 1,260,000 630,000 2,390,000
-234 Orchidectomy
-500,000 1,260,000 630,000 2,390,000
-235 Orchidopexy
-500,000 1,260,000 630,000 2,390,000
-236 Vancoceleciomy
-500,000 1,260,000 630,000 2,390,000
-237 Ganglion Exicion
-500,000 1,260,000 630,000 2,390,000
-238 Repair abdominal wall disruption with VAC
-500,000 1,260,000 630,000 2,390,000
-239 Repair enterocutan fistuta with: VAC
-500,000 1,260,000 630,000 2,390,000
-240 Debridement luka bakar
-500,000 1,260,000 630,000 2,390,000
-241 Debridement ulkus decubitus
-500,000 1,260,000 630,000 2,390,000
-242 Debridement ulkus DM
-500,000 1,260,000 630,000 2,390,000
-243 Cauterisasi verruca
-500,000 1,260,000 630,000 2,390,000
-244 Eksisi keloid + rekonstruksi
-1,800,000 3,465,000 1,732,500 6,998,000
-255 Postero Sagital Anorectoplaty (PSARP)
-2. TINDAKAN SPESIALIS OBSTETRI & GINEKOLOGI
-JP OPERATOR (Rp) JP ANESTESI TARIF (RP)
-NO TINDAKAN BHP JS (Rp)
 (Rp) (RP)
-6 7
-1 2
+1 2. 3 4 5 7
+o
+226 Unilateral simple mastectomy 1,639,500 1,305,000 652,500 3,597,000
+227 Vena punctie. kanulasi. sectie * 984,000 540,000 270,000 1,794,000
+228 Wide excision of Soft tissue tumor 1,640,000 1,350,000 675,000 3,665,000
+229 Herniotomy 500,000 1,260,000 630,000 2,390,000
+230 Aff Double lumen 500,000 1,260,000 630,000 2,390,000
+231 Pemasangan WSD (bedah umum) 500,000 1,260,000 630,000 2,390,000
+232 Aff WSD (bedah umum) 500,000 1,260,000 630,000 2,390,000
+233 Eksplorasi corpus alineum 500,000 1,260,000 630,000 2,390,000
+234 Orchidectomy 500,000 1,260,000 630,000 2,390,000
+235 Orchidopexy 500,000 1,260,000 630,000 2,390,000
+236 Vancoceleciomy 500,000 1,260,000 630,000 2,390,000
+237 Ganglion Exicion 500,000 1,260,000 630,000 2,390,000
+238 Repair abdominal wall disruption with VAC 500,000 1,260,000 630,000 2,390,000
+239 Repair enterocutan fistuta with: VAC 500,000 1,260,000 630,000 2,390,000
+240 Debridement luka bakar 500,000 1,260,000 630,000 2,390,000
+241 Debridement ulkus decubitus 500,000 1,260,000 630,000 2,390,000
+242 Debridement ulkus DM 500,000 1,260,000 630,000 2,390,000
+243 Cauterisasi verruca 500,000 1,260,000 630,000 2,390,000
+244 Eksisi keloid + rekonstruksi 500,000 1,260,000 630,000 2,390,000
+255 Postero Sagital Anorectoplaty (PSARP) 1,800,000 3,465,000 1,732,500 6,998,000
+2. TINDAKAN SPESIALIS OBSTETRI & GINEKOLOGI
+NO TINDAKAN JP OPERATOR (Rp)
+BHP JS (Rp) JP ANESTESI TARIF (RP)
+(Rp) (RP)
+1 2 6 7
 1 Persalinan dengan embryotomi 1,387,000 450,000 225,000 2,062,000
 2 Kuretase pascapersalinan 1,387,000 450,000 225,000 2,062,000
 3 Kuretase abortus 1,387,250 382,500 191,250 1,961,000
@@ -4843,68 +4524,40 @@ NO TINDAKAN BHP (Rp) JS (Rp) JP ANESTESI TARIF (RP)
 103
 
 JP OPERATOR
-BHP (Rp) JS (Rp) JP ANESTESI TARIF (RP)
-NO TINDAKAN (Rp)
+NO TINDAKAN BHP (Rp) JS (Rp) JP ANESTESI TARIF (RP)
+(Rp)
 (RP)
-3 4 5 6 7
-1 2
-1,800,000 2,790,000 1,395,000 5,985,000
-137 Total Knee Replacement
-1,800,000 2,790,000 1,395,000 5,985,000
-138 Total Shoulder Replacement
-1,400,000 1,800,000 900,000 4,100,000
-139 Ray Amputation Jari
-1,800,000 2,610,000 1,305,000 5,715,000
-140 Open Biopsy : Soft Tissue
-1,400,500 2,205,000 1,102,500 4,708,000
-141 Open Biopsy Bone Tumor
-1,800,000 2,520,000 1,260,000 5,580,000
-142 Tumor jinak tulang ( curettage + bonegraft)
-1,800,000 4,140,000 2,070,000 8,010,000
-143 Marginal margine Excision Soft Tissue Tumor
-1,800,500 3,735,000 1,867,500 7,403,000
-144 Wide excision Soft Tisue Sarcoma/
-1,400,500 2,205,000 1,102,500 4,708,000
-145 Excision Soft Tissue Tumor < 5 cm (kecil)
-1,800,000 3,780,000 1,890,000 7,470,000
-146 Hemiartroplasty : Metastatic Bone Disease
-1,800,000 4,140,000 2,070,000 8,010,000
-147 Hemipelvectomy
-1,800,500 2,925,000 1,462,500 6,188,000
-148 Limb ablation: above/velow knee amputation Soft Tissue Tumor/sarcoma
-1,400,500 2,385,000 1,192,500 4,978,000
-149 Limb ablation : above /below knee amputation Bone Tumor
-1,800,000 4,140,000 2,070,000 8,010,000
-150 Forequarter amputation
-1,800,000 4,140,000 2,070,000 8,010,000
-151 Limb salvage Surgery Tanap I
-1,800,000 4,140,000 2,070,000 8,010,000
-152 Limb salvage Surgery Tahap 2
-Limb salvage Surgery : resection adan rekonstruksi dengan fibular 1,800,000 4,140,000 2,070,000 8,010,000
-153
+1 2 3 4 5 6 7
+137 Total Knee Replacement 1,800,000 2,790,000 1,395,000 5,985,000
+138 Total Shoulder Replacement 1,800,000 2,790,000 1,395,000 5,985,000
+139 Ray Amputation Jari 1,400,000 1,800,000 900,000 4,100,000
+140 Open Biopsy : Soft Tissue 1,800,000 2,610,000 1,305,000 5,715,000
+141 Open Biopsy Bone Tumor 1,400,500 2,205,000 1,102,500 4,708,000
+142 Tumor jinak tulang ( curettage + bonegraft) 1,800,000 2,520,000 1,260,000 5,580,000
+143 Marginal margine Excision Soft Tissue Tumor 1,800,000 4,140,000 2,070,000 8,010,000
+144 Wide excision Soft Tisue Sarcoma/ 1,800,500 3,735,000 1,867,500 7,403,000
+145 Excision Soft Tissue Tumor < 5 cm (kecil) 1,400,500 2,205,000 1,102,500 4,708,000
+146 Hemiartroplasty : Metastatic Bone Disease 1,800,000 3,780,000 1,890,000 7,470,000
+147 Hemipelvectomy 1,800,000 4,140,000 2,070,000 8,010,000
+148 Limb ablation: above/velow knee amputation Soft Tissue Tumor/sarcoma 1,800,500 2,925,000 1,462,500 6,188,000
+149 Limb ablation : above /below knee amputation Bone Tumor 1,400,500 2,385,000 1,192,500 4,978,000
+150 Forequarter amputation 1,800,000 4,140,000 2,070,000 8,010,000
+151 Limb salvage Surgery Tanap I 1,800,000 4,140,000 2,070,000 8,010,000
+152 Limb salvage Surgery Tahap 2 1,800,000 4,140,000 2,070,000 8,010,000
+Limb salvage Surgery : resection adan rekonstruksi dengan fibular
+153 1,800,000 4,140,000 2,070,000 8,010,000
 transfer/hemiartroplasty
-1,800,000 4,140,000 2,070,000 8,010,000
-154 Limb salvage Surgery : Tumor Resection only
-1,800,000 4,140,000 2,070,000 8,010,000
-155 Limb salvage Surgery : Scapular Reconstruction
-1,800,000 4,140,000 2,070,000 8,010,000
-156 Limb salvage Surgery :dan rekonstruksi dengan artrodesis
-1,800,000 3,780,000 1,890,000 7,470,000
-157 ORIF : MBD
-1,800,000 2,790,000 1,395,000 5,985,000
-158 Total Patellectomy & rekonstruksi
-1,400,500 2,385,000 1,192,500 4,978,000
-159 Bony bridge release pada kasus Tarsal Coalition
-1,400,000 2,160,000 1,080,000 4,640,000
-160 Reposisi tertutup dan gips pada fraktur anak kecuali fraktur femur
-1,400,500 2,385,000 1,192,500 4,978,000
-161 Koreksi curly toe
-1,400,500 2,385,000 1,192,500 4,978,000
-162 Koreksi overriding toc polidactily
-1,400,500 2,385,000 1,192,500 4,978,000
-163 Koreksi syrdactyly kaki
-1,400,000 2,160,000 1,080,000 4,640,000
-164 Debridement fraktur terbuka pada anak (Orthopaedi)
+154 Limb salvage Surgery : Tumor Resection only 1,800,000 4,140,000 2,070,000 8,010,000
+155 Limb salvage Surgery : Scapular Reconstruction 1,800,000 4,140,000 2,070,000 8,010,000
+156 Limb salvage Surgery :dan rekonstruksi dengan artrodesis 1,800,000 4,140,000 2,070,000 8,010,000
+157 ORIF : MBD 1,800,000 3,780,000 1,890,000 7,470,000
+158 Total Patellectomy & rekonstruksi 1,800,000 2,790,000 1,395,000 5,985,000
+159 Bony bridge release pada kasus Tarsal Coalition 1,400,500 2,385,000 1,192,500 4,978,000
+160 Reposisi tertutup dan gips pada fraktur anak kecuali fraktur femur 1,400,000 2,160,000 1,080,000 4,640,000
+161 Koreksi curly toe 1,400,500 2,385,000 1,192,500 4,978,000
+162 Koreksi overriding toc polidactily 1,400,500 2,385,000 1,192,500 4,978,000
+163 Koreksi syrdactyly kaki 1,400,500 2,385,000 1,192,500 4,978,000
+164 Debridement fraktur terbuka pada anak (Orthopaedi) 1,400,000 2,160,000 1,080,000 4,640,000
 104
 
 JP OPERATOR
@@ -4920,15 +4573,16 @@ NO TINDAKAN BHP (Rp) JS (Rp) JP ANESTESI TARIF (RP)
 171 Closed Reduction dan pemasangan gips fraktur femur pada anak 1,400,000 2,160,000 1,080,000 4,640,000
 172 Synovectomy arthroscopy pada penderita hemoplili 1,400,500 2,385,000 1,192,500 4,978,000
 173 Fiksasi Cannualted Screw pada SCFE 1,400,500 2,385,000 1,192,500 4,978,000
-„ Soft tissue release pada kelainan Cerebral Palsy. Arthrogryposis. Spina Bifida. 1,400,500 2,385,000 1,192,500 4,978,000
+„ Soft tissue release pada kelainan Cerebral Palsy. Arthrogryposis. Spina Bifida. 1,192,500
+1,400,500 2,385,000 4,978,000
 torticollis
 175 Posteromedial soft tissue release CTEV 1,400,500 2,385,000 1,192,500 4,978,000
-Soft tissue release dan Enhancement pada kasus habitual dislokasi lutut pada 2.385,000 1,192,500 4,978,000
-176 1,400,500
+176 Soft tissue release dan Enhancement pada kasus habitual dislokasi lutut pada
+1,400,500 2.385,000 1,192,500 4,978,000
 anak
 177 Debridement dan soft tissue release pada infeksi sendi 1,400,500 2,385,000 1,192,500 4,978,000
-Reposisi tertutup dan Percutaneous Pinning pada fraktur seputar sendi siku 2,385,000 1,192,500 4,978,000
-178 1,400,500
+178 Reposisi tertutup dan Percutaneous Pinning pada fraktur seputar sendi siku
+1,400,500 2,385,000 1,192,500 4,978,000
 pada anak
 179 Debridement. Nekrotomy, dan Saucerization pada Chronic Osteomyelits 1,400,500 2,385,000 1,192,500 4,978,000
 180 Reposisi terbuka dan fiksasi interna fraktur tulang panjang pada anak 1,800,000 2,970,000 1,485,000 6,255,000
@@ -4940,10 +4594,10 @@ pada anak
 186 Arthrodesis sendi ( panggul . wrist. ankle . triple arthrodesis ) 1,800,500 4,185,000 2,092,500 8,078,000
 187 Acetabuloplasty (Salter Innominate. Pemberton. Dega) pada kasus panggul 1,800,500 5,355,000 2,677,500 9,833,000
 188 Open Reduction dislokasi panggul tanpa Acetabuloplasty 1,800,500 4,995,000 2,497,500 9,293,000
-189 Open Reduction dislokasi panggul dengan Acetabuloplasty dan Femoral Osteomy 3,330,000 1,665,000 6,795,000
-1,800,000
-nn Bony Reconstruction pada ekstremitas atas anak ( Misalnya malunion fraktur 4,545,000 2,272,500 8,618,000
-1,800,500
+189 Open Reduction dislokasi panggul dengan Acetabuloplasty dan Femoral Osteomy
+1,800,000 3,330,000 1,665,000 6,795,000
+nn Bony Reconstruction pada ekstremitas atas anak ( Misalnya malunion fraktur
+1,800,500 4,545,000 2,272,500 8,618,000
 supracondylar. lateral condyle)
 105
 
@@ -4987,197 +4641,113 @@ alat khusus
 218 Open Fraktur shaft tibia grade 1 dan 2 1,400,500 2,205,000 1,102,500 4,708,000
 106
 
-NO TINDAKAN JF OPERATOR
-BHP (Rp) JS (Rp) JP ANESTESI TARIF (RP)
+JF OPERATOR
+NO TINDAKAN BHP (Rp) JS (Rp) JP ANESTESI TARIF (RP)
 (Rp)
 (RP)
-2 3 4 5.
-6 7
-219 Open Fraktur shaft femur grade 1 dan 2
-1,400,500 2,205,000 1,102,500 4,708,000
-220 Open Fraktur shaft radius grade 1 dan 2
-1,400,500 2,205,000 1,102,500 4,708,000
-221 Open Fraktur shaft ulna grade 1 dan 2
-1,400,500 2,205,000 1,102,500 4,708,000
-222 Open Fraktur shaft humerus grade 1 dan 2
-1,400,750 2,497,500 1,248,750 5,147,000
-223 Fraktur Acetabulum & Pelvic -ORIF Acetabulum & Pelvic
-1,800,000 2,610,000 1,305,000 5,715,000
-224 Fracture Acetabulum 1 Collum - ORIF
-1,800,000 2,610,000 1,305,000 5,715,000
-225 Closed Fraktur proksimal tibia involve intraartikular
-1,800,000 2,610,000 1,305,000 5,715,000
-226 Closed Fraktur supracondylar femur
-1,800,000 2,610,000 1,305,000 5,715,000
-227 Closed Fraktur intercondylar femur
-1,800,000 2,610,000 1,305,000 5,715,000
-228 Fraktur collum femur pada anak muda (<60)
-1,400,750 2,497,500 1,248,750 5,147,000
-229 Fraktur subtrochanter femur pada anak muda (<60)
-1,400,750 2,497,500 1,248,750 5,147,000
-230 Fraktur intertrochanter femur pada anak muda (<60)
-1,400,750 2,497,500 1,248,750 5,147,000
-231 Fraktur galeazi
-1,400,750 2,497,500 1,248,750 5,147,000
-232 Fraktur montegia
-1,400,750 2,497,500 1,248,750 5,147,000
-233 Fraktur neck humerus pada anak muda (<60)
-1,400,750 2,497,500 1,248,750 5,147,000
-234 Fraktur neck humerus pada orang tua (>60)
-1,400,500 3,195,000 1,597,500 6,193,000
-235 Instability Joint Infection (TR.05)
-1,800,000 2,790,000 1,395,000 5,985,000
-236 Limb Leg Inequality - Bone Lengthening Transport
-1,800,000 2,790,000 1,395,000 5,985,000
-237 Neglected Case - Bone Reconstruction
-1,800,500 3,195,000 1,597,500 6,593,000
-238 Kompartemen Otot
-1,400,500 2,205,000 1,102,500 4,708,000
-239 Acute Ankle joint dislocation
-1,400,500 2,205,000 1,102,500 4,708,000
-240 Acute Knee joint dislocation
-1,400,500 2,205,000 1,102,500 4,708,000
-241 Acute Hip joint dislocation
-1,400,500 2,205,000 1,102,500 4,708,000
-242 Acute elbow joint dislocation
-1,400,500 2,205,000 1,102,500 4,708,000
-243 Acute glenohumeral joint dislocation *
-1,400,500 2,205,000 1,102,500 4,708,000
+2 3 4 5. 6 7
+219 Open Fraktur shaft femur grade 1 dan 2 1,400,500 2,205,000 1,102,500 4,708,000
+220 Open Fraktur shaft radius grade 1 dan 2 1,400,500 2,205,000 1,102,500 4,708,000
+221 Open Fraktur shaft ulna grade 1 dan 2 1,400,500 2,205,000 1,102,500 4,708,000
+222 Open Fraktur shaft humerus grade 1 dan 2 1,400,750 2,497,500 1,248,750 5,147,000
+223 Fraktur Acetabulum & Pelvic -ORIF Acetabulum & Pelvic 1,800,000 2,610,000 1,305,000 5,715,000
+224 Fracture Acetabulum 1 Collum - ORIF 1,800,000 2,610,000 1,305,000 5,715,000
+225 Closed Fraktur proksimal tibia involve intraartikular 1,800,000 2,610,000 1,305,000 5,715,000
+226 Closed Fraktur supracondylar femur 1,800,000 2,610,000 1,305,000 5,715,000
+227 Closed Fraktur intercondylar femur 1,800,000 2,610,000 1,305,000 5,715,000
+228 Fraktur collum femur pada anak muda (<60) 1,400,750 2,497,500 1,248,750 5,147,000
+229 Fraktur subtrochanter femur pada anak muda (<60) 1,400,750 2,497,500 1,248,750 5,147,000
+230 Fraktur intertrochanter femur pada anak muda (<60) 1,400,750 2,497,500 1,248,750 5,147,000
+231 Fraktur galeazi 1,400,750 2,497,500 1,248,750 5,147,000
+232 Fraktur montegia 1,400,750 2,497,500 1,248,750 5,147,000
+233 Fraktur neck humerus pada anak muda (<60) 1,400,750 2,497,500 1,248,750 5,147,000
+234 Fraktur neck humerus pada orang tua (>60) 1,400,500 3,195,000 1,597,500 6,193,000
+235 Instability Joint Infection (TR.05) 1,800,000 2,790,000 1,395,000 5,985,000
+236 Limb Leg Inequality - Bone Lengthening Transport 1,800,000 2,790,000 1,395,000 5,985,000
+237 Neglected Case - Bone Reconstruction 1,800,500 3,195,000 1,597,500 6,593,000
+238 Kompartemen Otot 1,400,500 2,205,000 1,102,500 4,708,000
+239 Acute Ankle joint dislocation 1,400,500 2,205,000 1,102,500 4,708,000
+240 Acute Knee joint dislocation 1,400,500 2,205,000 1,102,500 4,708,000
+241 Acute Hip joint dislocation 1,400,500 2,205,000 1,102,500 4,708,000
+242 Acute elbow joint dislocation 1,400,500 2,205,000 1,102,500 4,708,000
+243 Acute glenohumeral joint dislocation * 1,400,500 2,205,000 1,102,500 4,708,000
 107
 
 5. TINDAKAN SPESIALIS THT
-NO TINDAKAN JP OPERATOR
-BHP (Rp) JS (Rp) JP ANESTESI TARIF (RP)
+JP OPERATOR
+NO TINDAKAN BHP (Rp) JS (Rp) JP ANESTESI TARIF (RP)
 ( (Rp)
 (RP)
-1 2 3 4 7
-5 6
-1 Fasialis N VIII
-60,750 101,250 162,000
-2 Tes Keseimbangan Sederhana 40,500
-67,500 108,000
-3 Irigasi Liang Telinga 40,500 67,500
-108,000
-4 Ekstraksi Benda Asing Telinga
-40,500 150,000 190,500
-5 Insisi Abses Telinga 162,000
-600,000 762,000
-6 Insisi Abses Telinga (IBS) 882,375
-75,000 37,500 994,875
-7 Biopsi (Biopsi Otologi)
-883,000 90,000 45,000 1,018,000
-8 Ekstraksi jaringan granulasi
-882,625 125,000 62,500 1,070,125
-9 Parasintesis (THT)
-33,750 125,000 158,750
-10 |Parasintesis (fHT) IBS 882,625
-125,000 67,500 1,070,125
-11 Otomikroskopi Diagnostik 33,750
-56,250 90,000
-12 Ear toilet
-33,750 56,250 90,000
-13 Ambil bahan kultur
-33,750 56,250 90,000
-14 Patch Test Diagnostik
-33,750 56,250 90,000
-15 Patch Paper Therapi 33,750 56,250
-90,000
-16 Ekstraksi Benda Asing dg Penyulit (IBS) 882,625
-150,000 75,000 1,107,625
-17 Kaustik Jar Granulasi
-33,750 125,000 158,750
-18 Kaustik Jar Granulasi (IBS)
-882,625 125,000 62,500 1,070,125
-19 Serumen
-47,250 175,000 222,250
-20 Serumen dg Penyulit (IBS)
-832,875 175,000 87,500 1,145,375
-21 Ekstrasi Kolesteatom Eksterna
-67,500 250,000 317,500
-22 Ekstrasi Kolesteatom Eksterna (IBS)
-883,250 250,000 125,000 1,258,250
-23 Pasang Tampon Anterior 54,000
-90,000 144,000
-24 Pasang Tampon Posterior
-54,000 90,000 144,000
-25 Angkat Tampon Anterior 54,000
-90,000 144,000
-26 Angkat Tampon Posterior 54,000
-90,000 144,000
+1 2 3 4 5 6 7
+1 Fasialis N VIII 60,750 101,250 162,000
+2 Tes Keseimbangan Sederhana 40,500 67,500 108,000
+3 Irigasi Liang Telinga 40,500 67,500 108,000
+4 Ekstraksi Benda Asing Telinga 40,500 150,000 190,500
+5 Insisi Abses Telinga 162,000 600,000 762,000
+6 Insisi Abses Telinga (IBS) 882,375 75,000 37,500 994,875
+7 Biopsi (Biopsi Otologi) 883,000 90,000 45,000 1,018,000
+8 Ekstraksi jaringan granulasi 882,625 125,000 62,500 1,070,125
+9 Parasintesis (THT) 33,750 125,000 158,750
+10 |Parasintesis (fHT) IBS 882,625 125,000 67,500 1,070,125
+11 Otomikroskopi Diagnostik 33,750 56,250 90,000
+12 Ear toilet 33,750 56,250 90,000
+13 Ambil bahan kultur 33,750 56,250 90,000
+14 Patch Test Diagnostik 33,750 56,250 90,000
+15 Patch Paper Therapi 33,750 56,250 90,000
+16 Ekstraksi Benda Asing dg Penyulit (IBS) 882,625 150,000 75,000 1,107,625
+17 Kaustik Jar Granulasi 33,750 125,000 158,750
+18 Kaustik Jar Granulasi (IBS) 882,625 125,000 62,500 1,070,125
+19 Serumen 47,250 175,000 222,250
+20 Serumen dg Penyulit (IBS) 832,875 175,000 87,500 1,145,375
+21 Ekstrasi Kolesteatom Eksterna 67,500 250,000 317,500
+22 Ekstrasi Kolesteatom Eksterna (IBS) 883,250 250,000 125,000 1,258,250
+23 Pasang Tampon Anterior 54,000 90,000 144,000
+24 Pasang Tampon Posterior 54,000 90,000 144,000
+25 Angkat Tampon Anterior 54,000 90,000 144,000
+26 Angkat Tampon Posterior 54,000 90,000 144,000
 108
 
-NO TINDAKAN JP OPERATOR:
-BHP (Rp) JS (Rp) JP ANESTESI TARIF (RP)
+JP OPERATOR:
+NO TINDAKAN BHP (Rp) JS (Rp) JP ANESTESI TARIF (RP)
 (Rp)
 (RP)
-1 2
-3 4 6
-27 Kaustik Hidung
-27,000 100,000 127,000
-28 Kaustik Hidung (IBS)
-882,500 100,000 50,000 1,032,500
-29 Ekstraksi Benda Asing Hidung
-40,500 67,500 108,000
-30 Irigasi Sinus
-33,750 125,000 158,750
-31 Irigasi Sinus (IBS)
-881,625 125,000 62,500 1,069,125
-32 Nasoendoskopi
-882,000 90,000 45,000 1,017,000
-33 Nasoendoskopi Dengan Tindakan
-882,000 180,000 90,000 1,152,000
-34 Sinuskopi/ Sinoskopi
-881,125 101,250 50,625 1,033,000
-35 Sinuskopi/ Sinoskopi Dengan Tindakan
-882,250 112,500 56,250 1,051,000
-36 Penatalaksanaan Epistaksis
-54,000 90,000 144,000
-37 Ekstraksi Polip (IBS)
-882,250 250,000 125,000 1,257,250
-38 Insisi Abses/ Hematoma Septum:
-54,000 200,000 254,000
-39 Insisi Abses/ Hematoma Septum (IBS)
-882,000 200,000 100,000 1,182,000
-40 Telelaringoskopi Rigid
-882,250 112,500 56,250 1,051,000
-41 Analisis Suara
-60,750 112,500 173,250
-42 Insisi Abses Peritonsil
-162,000 600,000 762,000
-43 Insisi Abses Peritonsil (IBS)
-882,000 600,000 300,000 1,782,000
-44 Insisi Abses Sub Madibula
-162,000 600,000 762,000
-45 Insisi Abses Sub Madibula (IBS)
-882,000 600,000 300,000 1,782,000
-46 Pasang NGT (THT)
-54,000 200,000 254,000
-47 Kaustik Faring ( IX )
-882,000 200,000 100,000 1,182,000
-48 Ganti perban Laringektomi
-60,750 101,250 162,000
-49 Ganti Cuci Kanui
-60,750 225,000 285,750
-50 Dekanulasi
-135,000 225,000 360,000
-51 Nasolaringoskopi
-882,500 135,000 67,500 1,085,000
-52 Pseudokista THT
-882,000 600,000 300,000 1,782,000
-53 Dokumentasi + Tata Laksana THT
-20,250 33,750 54,000
-54 Reposisi Hidung THT
-882,000 600,000 300,000 1,782,000
-55 Ekstirpasi tumor jinak THT
-882,000 600,000 300,000 1,782,000
+1 2 3 4 6
+27 Kaustik Hidung 27,000 100,000 127,000
+28 Kaustik Hidung (IBS) 882,500 100,000 50,000 1,032,500
+29 Ekstraksi Benda Asing Hidung 40,500 67,500 108,000
+30 Irigasi Sinus 33,750 125,000 158,750
+31 Irigasi Sinus (IBS) 881,625 125,000 62,500 1,069,125
+32 Nasoendoskopi 882,000 90,000 45,000 1,017,000
+33 Nasoendoskopi Dengan Tindakan 882,000 180,000 90,000 1,152,000
+34 Sinuskopi/ Sinoskopi 881,125 101,250 50,625 1,033,000
+35 Sinuskopi/ Sinoskopi Dengan Tindakan 882,250 112,500 56,250 1,051,000
+36 Penatalaksanaan Epistaksis 54,000 90,000 144,000
+37 Ekstraksi Polip (IBS) 882,250 250,000 125,000 1,257,250
+38 Insisi Abses/ Hematoma Septum: 54,000 200,000 254,000
+39 Insisi Abses/ Hematoma Septum (IBS) 882,000 200,000 100,000 1,182,000
+40 Telelaringoskopi Rigid 882,250 112,500 56,250 1,051,000
+41 Analisis Suara 60,750 112,500 173,250
+42 Insisi Abses Peritonsil 162,000 600,000 762,000
+43 Insisi Abses Peritonsil (IBS) 882,000 600,000 300,000 1,782,000
+44 Insisi Abses Sub Madibula 162,000 600,000 762,000
+45 Insisi Abses Sub Madibula (IBS) 882,000 600,000 300,000 1,782,000
+46 Pasang NGT (THT) 54,000 200,000 254,000
+47 Kaustik Faring ( IX ) 882,000 200,000 100,000 1,182,000
+48 Ganti perban Laringektomi 60,750 101,250 162,000
+49 Ganti Cuci Kanui 60,750 225,000 285,750
+50 Dekanulasi 135,000 225,000 360,000
+51 Nasolaringoskopi 882,500 135,000 67,500 1,085,000
+52 Pseudokista THT 882,000 600,000 300,000 1,782,000
+53 Dokumentasi + Tata Laksana THT 20,250 33,750 54,000
+54 Reposisi Hidung THT 882,000 600,000 300,000 1,782,000
+55 Ekstirpasi tumor jinak THT 882,000 600,000 300,000 1,782,000
 109
 
 JP OPERATOR
 NO TINDAKAN BHP (Rp) JS (Rp) JP ANESTESI TARIF (RP)
 (Rp)
 (RP)
-2 3 4 5 6 7
-1
+1 2 3 4 5 6 7
 Su Inj Kenacort THT 54,000 90,000 144,000
 57 Insisi Abses Plastik THT 882,000 270,000 135,000 1,287,000
 58 Revisi Jaringan Parut THT 882,000 600,000 300,000 1,782,000
@@ -5318,41 +4888,31 @@ Repair of laceration, cornea, non perforating 1,000,000 675,000 1,675,000
 28 Refraksi Anomalia 20,000 25,000 45,000
 29 Exterpasi Corpal 20,000 25,000 45,000
 7. TINDAKAN SPESIALIS UROLOGI
-NO JP OPERATOR
-TINDAKAN BHP (Rp) JS (Rp) JP ANESTESI TARIF (RP)
+JP OPERATOR
+NO TINDAKAN BHP (Rp) JS (Rp) JP ANESTESI TARIF (RP)
 (Rp)
 (RP)
 1 2 3 4 5 6 7
 1 Adrenalektomi (abdominotorakal) 3,421,000 4,410,000 2,205,000 10,036,000
 2 Laparoskopi adrenalektomi 2,162,000 2,790,000 1,395,000 6,347,000
-3 Adrenalektomi 2,162,000 2,430,000 1,215,000
-5,807,000
-4 Nephrotomy 1,587,000 1,620,000
-810,000 4,017,000
-5 Nephrostomy 1,587,000 1.620,000
-810,000 4,017,000
+3 Adrenalektomi 2,162,000 2,430,000 1,215,000 5,807,000
+4 Nephrotomy 1,587,000 1,620,000 810,000 4,017,000
+5 Nephrostomy 1,587,000 1.620,000 810,000 4,017,000
 6 Percutaneous nephrostomy without fragmentation 1,587,000 990,000 495,000 3,072,000
-7 Percutaneous nephrostomy with fragmentation 1,587,000 990,000 495,000
-3,072,000
+7 Percutaneous nephrostomy with fragmentation 1,587,000 990,000 495,000 3,072,000
 8 Pyelotomy 1,587,000 1,620,000 810,000 4,017,000
-9 Pyelostomy 1,587,000 1,620,000 810,000
-4,017,000
+9 Pyelostomy 1,587,000 1,620,000 810,000 4,017,000
 10 Nephroscopy 1,587,000 990,000 495,000 3,072,000
 11 Pyeloscopy 1,587,000 990,000 495,000 3,072,000
-12 Closed (percutaneous) (needle) biopsy of kidney 1,587,000 990,000 495,000
-3,072,000
+12 Closed (percutaneous) (needle) biopsy of kidney 1,587,000 990,000 495,000 3,072,000
 13 Open biopsy of kidney 1,587,000 1,620,000 810,000 4,017,000
-14 Other diagnostic procedures on l:idney 1,587,000 1,620,000 810,000
-4,017,000
-15 Marsupialization of kidney lesion 1,587,000 1,620,000 810,000
-4,017,000
+14 Other diagnostic procedures on l:idney 1,587,000 1,620,000 810,000 4,017,000
+15 Marsupialization of kidney lesion 1,587,000 1,620,000 810,000 4,017,000
 16 Open ablation of renal lesion or tissue 1,587,000 1,620,000 810,000 4,017,000
 17 Percutaneous ablation of renal lesion or tissue 1,587,000 1,620,000 810,000 4,017,000
 18 Laparascopic ablation of renal lesion or tissue 2,162,500 2,115,000 1,057,500 5,335,000
-19 Other and unspecified ablation of renal lesion or tissue 2,162,500 2,115,000 1,057,500
-5,335,000
-20 Othe local destruction or excision of renal lesion or tissue 2,162,500 2,115,000 1,057,500
-5,335,000
+19 Other and unspecified ablation of renal lesion or tissue 2,162,500 2,115,000 1,057,500 5,335,000
+20 Othe local destruction or excision of renal lesion or tissue 2,162,500 2,115,000 1,057,500 5,335,000
 114
 
 21 Partial nephrectomy 2,162,500 2,115,000 1,057,500 5,335,000
@@ -5386,110 +4946,65 @@ TINDAKAN BHP (Rp) JS (Rp) JP ANESTESI TARIF (RP)
 49 Closed percutaneous biopsy of ureter 2,162,000 1,710,000 855,000 4,727,000
 115
 
-2,162,000 1,710,000 855,000 4,727,000
-50 Closed endoscipic biopsy of ureter
-2,162,000 1,710,000 855,000 4,727,000
-51 Open biopsy of ureter
-2,162,000 1,710,000 855,000 4,727,000
-52 Endoscopy (cystoscopy) (looposcopy) of ileal conduit
-2,162,000 1,710,000 855,000 4,727,000
-53 Other d'agnostic procedures on ureter
-3,421,000 3,420,000 1,710,000 8,551,000
-54 Ureterectomy, not otherwise specified
-3,421,000 3,420,000 1,710,000 8,551,000
-55 Partial ureterectomy
-Total ureterectomy 3,421,000 3,420,000 1,710,000 8,551,000
-56
-Formation of cutaneous uretero-ileostomy 3,421,000 3,420,000 1,710,000 8,551,000
-57
-3,421,000 3,420,000 1,710,000 8,551,000
-58 Revision of cutaneous uretero-ileostomy
-2,162,000 1,710,000 855,000 4,727,000
-59 Formation of other cutaneous ureterostomy
-2,162,000 1,710,000 855,000 4,727,000
-60 Revision of other cutaneous ureterostomy
-2,162,500 2,115,000 1,057,500 5,335,000
-61 Urinary diversion to intestine
-Revision of ureterointestina' anastomosis 2,162,500 2,115,000 1,057,500 5,335,000
-62
-2,162,500 2,115,000 1,057,500 5,335,000
-63 Nephrocystanastomosis, not otherwise specified
-1,587,000 1,620,000 810,000 4,017,000
-64 Ureteroneocystostomy
-2,162,000 1.710,000 855,000 4,727,000
-65 Transureteroureterostomy
-Lysis of intraluminal adhesions of ureter 2,162,000 1,800,000 900,000 4,862,000
-66
-Suture of laceration of ureter 2,162,000 1,800,000 900,000 4,862,000
-67
-Closure of laceration of ureter 2,162,000 1,800,000 900,000 4,862,000
-68
-2,162,000 1,800,000 900,000 4,862,000
-69 Ureteropexy
-2,162,000 1,800,000 900,000 4,862,000
-70 Removal of ligature from ureter
-2,162,000 1,800,000 900,000 4,862,000
-71 Other repair of ureter
-Dilatation of ureter meatus 1,587,000 990,000 495,000 3,072,000
-72
-Implantation of electronic ureteral stimulator 1,587,000 990,000 495,000 3,072,000
-73
-1,587,000 990,000 495,000 3,072,000
-74 Replacement of electronic ureteral stimulator
-Removal of electronic ureteral stimulator 1,587,000 990,000 495,000 3,072,000
-75
-Ligation of ureter 1,587,000 990,000 495,000 3,072,000
-76
-1,587,000 1,350,000 675,000 3,612,000
-77 Cystotomy and cystostomy
-Lysis of intraluminal adhesions with incison into bladder 1,587,000 1,350,000 675,000 3,612,000
-78
+50 Closed endoscipic biopsy of ureter 2,162,000 1,710,000 855,000 4,727,000
+51 Open biopsy of ureter 2,162,000 1,710,000 855,000 4,727,000
+52 Endoscopy (cystoscopy) (looposcopy) of ileal conduit 2,162,000 1,710,000 855,000 4,727,000
+53 Other d'agnostic procedures on ureter 2,162,000 1,710,000 855,000 4,727,000
+54 Ureterectomy, not otherwise specified 3,421,000 3,420,000 1,710,000 8,551,000
+55 Partial ureterectomy 3,421,000 3,420,000 1,710,000 8,551,000
+56 Total ureterectomy 3,421,000 3,420,000 1,710,000 8,551,000
+57 Formation of cutaneous uretero-ileostomy 3,421,000 3,420,000 1,710,000 8,551,000
+58 Revision of cutaneous uretero-ileostomy 3,421,000 3,420,000 1,710,000 8,551,000
+59 Formation of other cutaneous ureterostomy 2,162,000 1,710,000 855,000 4,727,000
+60 Revision of other cutaneous ureterostomy 2,162,000 1,710,000 855,000 4,727,000
+61 Urinary diversion to intestine 2,162,500 2,115,000 1,057,500 5,335,000
+62 Revision of ureterointestina' anastomosis 2,162,500 2,115,000 1,057,500 5,335,000
+63 Nephrocystanastomosis, not otherwise specified 2,162,500 2,115,000 1,057,500 5,335,000
+64 Ureteroneocystostomy 1,587,000 1,620,000 810,000 4,017,000
+65 Transureteroureterostomy 2,162,000 1.710,000 855,000 4,727,000
+66 Lysis of intraluminal adhesions of ureter 2,162,000 1,800,000 900,000 4,862,000
+67 Suture of laceration of ureter 2,162,000 1,800,000 900,000 4,862,000
+68 Closure of laceration of ureter 2,162,000 1,800,000 900,000 4,862,000
+69 Ureteropexy 2,162,000 1,800,000 900,000 4,862,000
+70 Removal of ligature from ureter 2,162,000 1,800,000 900,000 4,862,000
+71 Other repair of ureter 2,162,000 1,800,000 900,000 4,862,000
+72 Dilatation of ureter meatus 1,587,000 990,000 495,000 3,072,000
+73 Implantation of electronic ureteral stimulator 1,587,000 990,000 495,000 3,072,000
+74 Replacement of electronic ureteral stimulator 1,587,000 990,000 495,000 3,072,000
+75 Removal of electronic ureteral stimulator 1,587,000 990,000 495,000 3,072,000
+76 Ligation of ureter 1,587,000 990,000 495,000 3,072,000
+77 Cystotomy and cystostomy 1,587,000 1,350,000 675,000 3,612,000
+78 Lysis of intraluminal adhesions with incison into bladder 1,587,000 1,350,000 675,000 3,612,000
 116
 
-NO JP OPERATOR
-TINDAKAN BHP (Rp) JS (Rp) JP ANESTESI TARIF (RP)
+JP OPERATOR
+NO TINDAKAN BHP (Rp) JS (Rp) JP ANESTESI TARIF (RP)
 (Rp)
 (RP)
 1 2. 3 4 5 6
-79 Percutaneous cystostomy 1,587,000 990,000 495,009
-3,072,000
-80 Other suprapubic cystostomy 1,587,500 1,305,000 652,500
-3,545,000
+79 Percutaneous cystostomy 1,587,000 990,000 495,009 3,072,000
+80 Other suprapubic cystostomy 1,587,500 1,305,000 652,500 3,545,000
 81 Revision or closure of vesicostomy 1,587,500 1,305,000 652,500 3,545,000
 82 Cystoscopy through artificial stoma 1,587,000 1,260,000 630,000 3,477,000
-83 Other cystoscopy 1,587,000 1,260,000 630,000
-3,477,000
+83 Other cystoscopy 1,587,000 1,260,000 630,000 3,477,000
 84 Closed (transurethral) biopsy of bladder 1,587,000 1,260,000 630,000 3,477,000
 85 Open biopsy of bladder 1,587,000 1,260,000 630,000 3,477,000
-86 Transurethral lysis of intraluminal adhesions 1,587,000 1,260,000 630,000
-3,477,000
-87 Other transurethral excision or destruction of lesion or tissue of bladder 1,587,000 1,260,000 630,000
-3,477,000
-88 Excision of urachus 1,587,000 1,350,000 675,000
-3,612,000
-89 Open excision or destruction of other lesion or tissue of bladder 1,587 000 1,350,000 675,060
-3,612,000
-90 Partial cystectomy 2,162,000 1,800,000 900,000
-4,862,000
-91 Radical cystectomy 2,162,000 2,610,000 1,305,000
-6,077,000
-92 2,162,000 2,610,000 1,305,000 6,077,000
-Sistektomi total/ radikai
-93 Other otal cystectomy 2,162,000 1,305,000
-2,610,000 6,077,000
-94 Suture of laceration of bladder 1,587,000
-1,350,000 675,000 3,612,000
+86 Transurethral lysis of intraluminal adhesions 1,587,000 1,260,000 630,000 3,477,000
+87 Other transurethral excision or destruction of lesion or tissue of bladder 1,587,000 1,260,000 630,000 3,477,000
+88 Excision of urachus 1,587,000 1,350,000 675,000 3,612,000
+89 Open excision or destruction of other lesion or tissue of bladder 1,587 000 1,350,000 675,060 3,612,000
+90 Partial cystectomy 2,162,000 1,800,000 900,000 4,862,000
+91 Radical cystectomy 2,162,000 2,610,000 1,305,000 6,077,000
+92 Sistektomi total/ radikai 2,162,000 2,610,000 1,305,000 6,077,000
+93 Other otal cystectomy 2,162,000 2,610,000 1,305,000 6,077,000
+94 Suture of laceration of bladder 1,587,000 1,350,000 675,000 3,612,000
 95 Closure of cystostomy 1,587,000 1,350,000 675,000 3,612,000
-96 Repair of fistula involving bladder and intestine 3,421,000 3,420,000 1,710,000
-8,551,000
-97 Repair of other fistula of bladder 3,421,000 3,420.000 1,710,000
-8,551,000
+96 Repair of fistula involving bladder and intestine 3,421,000 3,420,000 1,710,000 8,551,000
+97 Repair of other fistula of bladder 3,421,000 3,420.000 1,710,000 8,551,000
 98 Cystourethroplasty and plastic repair of bladder neck 2,162,500 2,205,000 1,102,500 5,470,000
-99 Repair of bladder exstrophy 2,162,500
-2,205,000 1,102,500 5,470,000
+99 Repair of bladder exstrophy 2,162,500 2,205,000 1,102,500 5,470,000
 100 Reconstruction of urinary bladder 3,421,000 3,420,000 1,710,000 8,551,000
-101 Other anastomosis of bladder 3,421,000 3,420,000 1,710,000
-8,551,000
+101 Other anastomosis of bladder 3,421,000 3,420,000 1,710,000 8,551,000
 102 Other repair of bladder 3,421,000 3,420,000 1,710,000 8,551,000
 103 Spincterotomy on bladder 3,421,000 3,420,000 1,710,000 8,551,000
 117
@@ -5563,8 +5078,7 @@ Retroperitoneum
 JP
 NO TINDAKAN BHP JS JP ANESTESI TARIF
 OPERATOR
-1 2 3 4. 5 6
-7
+1 2 3 4. 5 6 7
 154 Open biopsy of prostate 1,587,500 945,000 472,500 3,005,000
 155 Closed (percutaneous) biopsy of seminal vesicles 1,587,5007 945,000 472,500 3,005,000
 156 Open biopsy of seminal vesicles 1,587,500 945,000 472,500 3,005,000
@@ -5592,42 +5106,28 @@ OPERATOR
 178 Transurethral destruction of prostate tissue by microwave thermotherapy 2,162,000 2,970,000 1,485,000 6,617,000
 120
 
-NO TINDAKAN JP OPERATOR:
-BHP (Rp) JS (Rp) JP ANESTESI TARIE (RP)
+JP OPERATOR:
+NO TINDAKAN BHP (Rp) JS (Rp) JP ANESTESI TARIE (RP)
 (Rp)
 (RP)
-1 2
-3. 4. 5 6 7
-179 Other Transurethral destruction of prostate tissue by other thermotherapy
-2,162,000 2,970,000 1,485,000 6,617,000
-180 Incision and drainage of scrotum and tunica vaginalis
-1,587,500 945,000 472,500 3,005,000
-181 Biopsy of scrotum or tunica vaginalis
-1,587,000 1,620,000 810,000 4,017,000
+1 2 3. 4. 5 6 7
+179 Other Transurethral destruction of prostate tissue by other thermotherapy 2,162,000 2,970,000 1,485,000 6,617,000
+180 Incision and drainage of scrotum and tunica vaginalis 1,587,500 945,000 472,500 3,005,000
+181 Biopsy of scrotum or tunica vaginalis 1,587,000 1,620,000 810,000 4,017,000
 182 Other Diagnostic procedures on scrotum and tunica vaginalis 1,587,000 1,620,000 810,000 4,017,000
-183 Excision of hydrocele (of tunca vaginalis) 1,587,000
-1,620,000 810,000 4,017,000
-184 Excision or destruction of lesion or tissue of scrotum 1,587,000 1,620,000
-810,000 4,017,000
+183 Excision of hydrocele (of tunca vaginalis) 1,587,000 1,620,000 810,000 4,017,000
+184 Excision or destruction of lesion or tissue of scrotum 1,587,000 1,620,000 810,000 4,017,000
 185 Suture of laceration of scrotum and tunica vaginalis 1,587,000 1,350,000 675,000 3,612,000
-186 Repair of scrotal fistula 1,587,000 1,350,000 675,000
-3,612,000
-187 Other repair of scrotum and tunica vaginalis 1,587.000 1,350,000
-675,000 3,612,000
-1gg Percutaneous aspiration of tunica vaginalis 1,587,500 1,305,000
-652,500 3,545,000
-1g9 Excision of lesion of iunica vaginalis other than hydrocele 1,587,500 1,305,000
-652,500 3,545,000
-190 Incision of testis 1,587,500 945,000 472,500
-3,005,000
+186 Repair of scrotal fistula 1,587,000 1,350,000 675,000 3,612,000
+187 Other repair of scrotum and tunica vaginalis 1,587.000 1,350,000 675,000 3,612,000
+1gg Percutaneous aspiration of tunica vaginalis 1,587,500 1,305,000 652,500 3,545,000
+1g9 Excision of lesion of iunica vaginalis other than hydrocele 1,587,500 1,305,000 652,500 3,545,000
+190 Incision of testis 1,587,500 945,000 472,500 3,005,000
 191 Closed (percutaneous) (needle) biopsy of testis 1,587,500 945,000 472,500 3,005,000
-192 Open biopsy of testis 1,587,500
-945,000 472,500 3,005,000
+192 Open biopsy of testis 1,587,500 945,000 472,500 3,005,000
 193 Other diagnostic procedures on testes 1,587,500 945,000 472,500 3,005,000
-194 Excision or destruction of testicular lesion 1,587,500
-945,000 472,500 3,005,000
-195 Unilateral orchiectomy 1,587,500 1,305,000 652,500
-3,545,000
+194 Excision or destruction of testicular lesion 1,587,500 945,000 472,500 3,005,000
+195 Unilateral orchiectomy 1,587,500 1,305,000 652,500 3,545,000
 196 Removal of both testes at same operative episode 1,587,500 1,305,000 652,500 3,545,000
 197 Removal of remaining testis 1,587,500 1,305,000 652,500 3,545,000
 198 Orchiopexy 2,162,500 2,025,000 1,012,500 5,200,000
@@ -5638,68 +5138,39 @@ BHP (Rp) JS (Rp) JP ANESTESI TARIE (RP)
 203 Injection of therapeutic substance into testis 2,162,500 1,755,000 877,500 4,795,000
 121
 
-NO TINDAKAN JP OPERATOR
-BHP (Rp) IS (Rp) JP ANESTESI TARIF (RP)
+JP OPERATOR
+NO TINDAKAN BHP (Rp) IS (Rp) JP ANESTESI TARIF (RP)
 (Rp)
 (RP)
-1 2
-3 4. 5 6 7
-204 Operations on spermatic cord, epididymis, and vas deferens
-2,162,500 1,755,000 877,500 4,795,000
-205 biopsy of spermatic cord, epididymis, and vas deferens
-1,587,500 1,305,000 652,500 3,545,000
-206 Other diagnostic procedures on spermatic cord, epididymis, and vas deferens
-1,587,500 1,305,000 652,500 3,545,000
-207 Excision of varicocele and hydrocele of spermatic cord
-1,587,500 1,305,000 652,500 3,545,000
-208 Excision of cyst of epididymis
-1,587,500 1,305,000 652,500 3,545,000
-209 Excision of other lesion or tissue of spermatic cord and epididymis
-1,587,500 1,305,000 652,500 3,545,000
-210 Epididymectomy
-2,162,500 1,845,000 922,500 4,930,000
-211 Suture of laceration of spermatic cord and epididymis
-2,162,500 1,845,000 922,500 4,930,000
-212 Reduction of torsion of testis or spermatic cord
-2,162,500 1,845,000 922,500 4,930,000
-213 Transplantation of spermatic cord
-2,162,500 1,845,000 922,500 4,930,000
-214 Other repair of spermatic cord and epididymis
-2,162,500 1,845,000 922,500 4,930,000
-215 Vasotomy
-2,162,500 1,845,000 922,500 4,930,000
-216 Male sterilization procedure, not otherwise specified
-1,587,000 1,260,000 630,000 3,477,000
-217 Ligation of vas deferences
-1,587,000 1,260,000 630,000 3,477,000
-218 Ligation of spermatic cord
-1,587,000 1,260,000 630,000 3,477,000
-219 Vasectomy
-1,587,000 1,260,000 630,000 3,477,000
-220 Suture of laceration of vas deferens and epididymis
-1,587,000 1,260,000 630,000 3,477,000
-221 Reconstruction of surgically divided vas deferens
-1,587,000 1,260,000 630,000 3,477,000
-222 Epididymovasostomy
-1,587,000 1,260,000 630,000 3,477,000
-223 Removal of ligature from vas deferens
-1,587,000 1,260,000 630,000 3,477,000
-224 Removal of valve from vas deferens
-1,587,000 1,260,000 630,000 3,477,000
-225 Other repair of vas deferens and epididymis
-1,587,000 1,260,000 630,000 3,477,000
-226 Aspiration of spermatocele
-2,162,500 1,845,000 922,500 4,930,000
-227 Epididymotemy
-2,162,500 1,845,000 922,500 4,930,000
-228 Incision of spermatic cord
-2,162,500 1,845,000 922,500 4,930,000
-229 Lysis of adhesions of spermatic cord
-2,162,500 1,845,000 922,500 4,930,000
-230 Insertion of valve in vas deferens
-2,162,500 1,845,000 922,500 4,930,000
-231 Operations on penis
-2,162,500 1,845,000 922,500 4,930,000
+1 2 3 4. 5 6 7
+204 Operations on spermatic cord, epididymis, and vas deferens 2,162,500 1,755,000 877,500 4,795,000
+205 biopsy of spermatic cord, epididymis, and vas deferens 1,587,500 1,305,000 652,500 3,545,000
+206 Other diagnostic procedures on spermatic cord, epididymis, and vas deferens 1,587,500 1,305,000 652,500 3,545,000
+207 Excision of varicocele and hydrocele of spermatic cord 1,587,500 1,305,000 652,500 3,545,000
+208 Excision of cyst of epididymis 1,587,500 1,305,000 652,500 3,545,000
+209 Excision of other lesion or tissue of spermatic cord and epididymis 1,587,500 1,305,000 652,500 3,545,000
+210 Epididymectomy 2,162,500 1,845,000 922,500 4,930,000
+211 Suture of laceration of spermatic cord and epididymis 2,162,500 1,845,000 922,500 4,930,000
+212 Reduction of torsion of testis or spermatic cord 2,162,500 1,845,000 922,500 4,930,000
+213 Transplantation of spermatic cord 2,162,500 1,845,000 922,500 4,930,000
+214 Other repair of spermatic cord and epididymis 2,162,500 1,845,000 922,500 4,930,000
+215 Vasotomy 2,162,500 1,845,000 922,500 4,930,000
+216 Male sterilization procedure, not otherwise specified 1,587,000 1,260,000 630,000 3,477,000
+217 Ligation of vas deferences 1,587,000 1,260,000 630,000 3,477,000
+218 Ligation of spermatic cord 1,587,000 1,260,000 630,000 3,477,000
+219 Vasectomy 1,587,000 1,260,000 630,000 3,477,000
+220 Suture of laceration of vas deferens and epididymis 1,587,000 1,260,000 630,000 3,477,000
+221 Reconstruction of surgically divided vas deferens 1,587,000 1,260,000 630,000 3,477,000
+222 Epididymovasostomy 1,587,000 1,260,000 630,000 3,477,000
+223 Removal of ligature from vas deferens 1,587,000 1,260,000 630,000 3,477,000
+224 Removal of valve from vas deferens 1,587,000 1,260,000 630,000 3,477,000
+225 Other repair of vas deferens and epididymis 1,587,000 1,260,000 630,000 3,477,000
+226 Aspiration of spermatocele 2,162,500 1,845,000 922,500 4,930,000
+227 Epididymotemy 2,162,500 1,845,000 922,500 4,930,000
+228 Incision of spermatic cord 2,162,500 1,845,000 922,500 4,930,000
+229 Lysis of adhesions of spermatic cord 2,162,500 1,845,000 922,500 4,930,000
+230 Insertion of valve in vas deferens 2,162,500 1,845,000 922,500 4,930,000
+231 Operations on penis 2,162,500 1,845,000 922,500 4,930,000
 122
 
 JP OPERATOR
@@ -5738,8 +5209,8 @@ NO TINDAKAN BHP (Rp) JS (Rp) JP ANESTESI TARIF (RP)
 260 Removal of pyelostomy and pehrostomy tube 1,587,500 945,000 472,500 3,005,000
 123
 
-NO JP OPERATOR
-TINDAKAN BHP (Rp) JS (Rp). JP ANESTESI TARIF (RP)
+JP OPERATOR
+NO TINDAKAN BHP (Rp) JS (Rp). JP ANESTESI TARIF (RP)
 (Rp)
 (RP)
 1 2 3 4 5. 6 7
@@ -5750,19 +5221,21 @@ TINDAKAN BHP (Rp) JS (Rp). JP ANESTESI TARIF (RP)
 265 Removal of other device from urinary system 1,587,500 945,000 472,500 3,005,000
 266 Removal of intraluminal foreign body from urethra without incision 1,587,500 945,000 472,500 3,005,000
 267 Removal of foreign body from scrotum or penis without incision 1,587,500 945,000 472,500 3,005,000
-268 Extracorporeal shockwave lithotripsy (ES WL) of the kidney, ureter and/or
-bladder 2,162,000 1,710,000 855,000 4,727,000
-269 Extracorporeal shockwave lithotripsy (ESWL) of the gallbladder and/or bile
-duct 2,162,000 1,710,000 855,000 4,727,000
+Extracorporeal shockwave lithotripsy (ES WL) of the kidney, ureter and/or
+268 2,162,000 1,710,000 855,000 4,727,000
+bladder
+Extracorporeal shockwave lithotripsy (ESWL) of the gallbladder and/or bile
+269 2,162,000 1,710,000 855,000 4,727,000
+duct
 270 Extracorporeal shockwave lithotripsy of other sites 2,162,000 1,710,000 855,000 4,727,000
 271 Prostatic massage 1,587,500 945,000 472,500 3,005,000
 272 Collection of sperm for artificial insemination 2,162,000 1,710,000 855,900 4,727,000
-273 Tindakan pembedahan testis untuk pengambilan spermatozon ( TESA / TESE
-2,162,500 1,665,000 832,500 4,660,000
+Tindakan pembedahan testis untuk pengambilan spermatozon ( TESA / TESE
+273 2,162,500 1,665,000 832,500 4,660,000
 /PESA / MESA )
 8. TINDAKAN SPESIALIS BEDAH MULUT
-NO JP OPERATOR
-TINDAKAN BHP (Rp) JS (Rp) JP ANESTESI TARIF (RP)
+JP OPERATOR
+NO TINDAKAN BHP (Rp) JS (Rp) JP ANESTESI TARIF (RP)
 (Rp)
 (RP)
 1 2 3 4 5 6 7
@@ -5776,336 +5249,189 @@ TINDAKAN BHP (Rp) JS (Rp) JP ANESTESI TARIF (RP)
 8 Odontectomy Incisivus atas 900,000 1,750,000 875,000 3,525,000
 124
 
-NO TINDAKAN JP OPERATOR
-BHP (Rp) JS (Rp) JP ANESTESI TARIF (RP)
+JP OPERATOR
+NO TINDAKAN BHP (Rp) JS (Rp) JP ANESTESI TARIF (RP)
 (Rp)
 (RP)
-1 2 3 4
-5 6 7
+1 2 3 4 5 6 7
 Odontectomy Supernumerary 900,000 1,750,000 875,000 3,525,000
-10 Odontectomy Paramolar 900,000
-1,750,000 875,000 3,525,000
-11 Odontectomy ParaMolar 900,000
-1,750,000 875,000 3,525,000
-12 Ektraksi dengan komplikasi flap other ekstraction of teeth 875,000 1,400,000
-700,000 2,975,000
-13 Infeksi Dontogen
-1,000,000 1,500,000 750,000 3,250,000
-14 Insisi Drainase Abses
-1,000,000 1,500,000 750,000 3,250,000
-15 Penatalaksanaan submandibular abses/flegmon 750,000 1,000,000
-500,000 2,250,000
-16 Osteomyelitis ( Sequestrektomi )
-1,000,000 1,500,000 750,000 3,250,000
-17 Ekstra oral fistula ( Excocholeasi )
-1,000,000 1,500,000 750,000 3,250,000
-18 Oroantal Fistula (closure OAF ) 1,000,000
-1,500,000 750,000 3,250,000
-19 Dcbridement (bedah mulut) 875,000 1,400,000
-700,000 2,975,000
-20 Frenektomi labialis 875,000
-1,400,000 700,000 2,975,000
-21 Frenektoini iingualis 875,000 1,400,000 700,000
-2,975,000
-22 Windowing 1,000.000 1,500,000
-750,000 3,250,000
-23 Alveolektomi 1,000,000 1,500,000
-750,000 3,250,000
-24 Vestibuloplasty 1,000,000 1,500,000 750,000
-3,250,000
-25 Gingivoplasti 1,000,000 1,500,000 750,000
-3,250,000
-26 Spekreseksi dengan retrograt filling 1,000,000 1,750,000 875,000
-3,625,000
-27 Incisi biopsi bedah mulut 1,000,000 1,500,000 750,000
-3,250,000
-28 Exsisi biopsi ( epulis ) bedah mulut 1,000,000 1,500,000 750,000
-3,250,000
-29 Kista Dentogen 1,000,000 1,750,000
-875,000 3,625,000
-30 Kista Residual (enukleasi) 1,000,000 1,750,000
-875,000 3,625,000
-31 Kista Radikular (enukleasi) 1,000,000 1,750,000 875,000
-3,625,000
-32 Kista dentigerus ( enukleasi radical curretase ) 1,000,000 1,750,000 875,000
-3,625,000
-33 Kista nasopalatinal ( enukleasi ) 1,000,000 1,750,000 875,000
-3,625,000
-34 Calsifying Odontogenic Cyst ( enukleasi ) 1,000,000 1,750.000
-875,000 3,625,000
-35 Kista incisivus ( enukleasi ) 1,000,000 1,750,000 875,000
-3,625,000
-36 Mucolcle ( Ekstirpasi / Eksisi ) bedah mulut 1,000,000 1,500,000 750,000
-3,250,000
-37 Ranula ( Marsupialisasi ) bedah mulut 1,000,000 1,750,000 875,000
-3,625,000
+10 Odontectomy Paramolar 900,000 1,750,000 875,000 3,525,000
+11 Odontectomy ParaMolar 900,000 1,750,000 875,000 3,525,000
+12 Ektraksi dengan komplikasi flap other ekstraction of teeth 875,000 1,400,000 700,000 2,975,000
+13 Infeksi Dontogen 1,000,000 1,500,000 750,000 3,250,000
+14 Insisi Drainase Abses 1,000,000 1,500,000 750,000 3,250,000
+15 Penatalaksanaan submandibular abses/flegmon 750,000 1,000,000 500,000 2,250,000
+16 Osteomyelitis ( Sequestrektomi ) 1,000,000 1,500,000 750,000 3,250,000
+17 Ekstra oral fistula ( Excocholeasi ) 1,000,000 1,500,000 750,000 3,250,000
+18 Oroantal Fistula (closure OAF ) 1,000,000 1,500,000 750,000 3,250,000
+19 Dcbridement (bedah mulut) 875,000 1,400,000 700,000 2,975,000
+20 Frenektomi labialis 875,000 1,400,000 700,000 2,975,000
+21 Frenektoini iingualis 875,000 1,400,000 700,000 2,975,000
+22 Windowing 1,000.000 1,500,000 750,000 3,250,000
+23 Alveolektomi 1,000,000 1,500,000 750,000 3,250,000
+24 Vestibuloplasty 1,000,000 1,500,000 750,000 3,250,000
+25 Gingivoplasti 1,000,000 1,500,000 750,000 3,250,000
+26 Spekreseksi dengan retrograt filling 1,000,000 1,750,000 875,000 3,625,000
+27 Incisi biopsi bedah mulut 1,000,000 1,500,000 750,000 3,250,000
+28 Exsisi biopsi ( epulis ) bedah mulut 1,000,000 1,500,000 750,000 3,250,000
+29 Kista Dentogen 1,000,000 1,750,000 875,000 3,625,000
+30 Kista Residual (enukleasi) 1,000,000 1,750,000 875,000 3,625,000
+31 Kista Radikular (enukleasi) 1,000,000 1,750,000 875,000 3,625,000
+32 Kista dentigerus ( enukleasi radical curretase ) 1,000,000 1,750,000 875,000 3,625,000
+33 Kista nasopalatinal ( enukleasi ) 1,000,000 1,750,000 875,000 3,625,000
+34 Calsifying Odontogenic Cyst ( enukleasi ) 1,000,000 1,750.000 875,000 3,625,000
+35 Kista incisivus ( enukleasi ) 1,000,000 1,750,000 875,000 3,625,000
+36 Mucolcle ( Ekstirpasi / Eksisi ) bedah mulut 1,000,000 1,500,000 750,000 3,250,000
+37 Ranula ( Marsupialisasi ) bedah mulut 1,000,000 1,750,000 875,000 3,625,000
 125
 
-NO TINDAKAN JP OPERATOR
-BHP (Rp) IS (Rp) JP ANESTESI TARIF (RP)
+JP OPERATOR
+NO TINDAKAN BHP (Rp) IS (Rp) JP ANESTESI TARIF (RP)
 (Rp)
 (RP)
-2. 3 4 5
-6 7
-38 Sialolithiasis ( Sialoektomy )
-1,000,000 1,750,000 875,000 3,625,000
-39 Plunging ranula ( Sialodenektomy )
-1,000,000 1,750,000 875,000 3,625,000
-40 Tumor jaringan lunak ( Eksisi / Ekstirpasi ) bedah mulut
-1,000,000 1,500,000 750,000 3,250,000
-41 Tumor jinak rahang bedah mulut
-1,000,000 1,500,000 750,000 3,250,000
-42 Ameloblastoma ( Radical curretase )
-1,250,000 1,750,000 875,000 3,875,000
-43 Ameloblastoma ( Enblock curretase )
-1,250,000 1,750,000 875,000 3,875,000
-44 Ameloblastoma ( Segmental curretase )
-1,250,000 1,750,000 875,000 3,875,000
-45 AOT
-1,500,000 2,250,000 1,125,000 4,875,000
-46 Rekonstruksi mandibula / maxilla
-1,500,000 2,250,000 1,125,000 4,875,000
-47 Fibrous dysplasia ( Recountouring )
-1,500,000 2,250,000 1,125,000 4,875,000
-48 Osteotomy mandibula / maxilla
-1,500,000 2,250,000 1,125,000 4,875,000
-49 Kelainan fibro-osseus
-1,500,000 2,500,000 1,250,000 5,250,000
-50 Odontogenic-myxoma
-1,500,000 2,500,000 1,250,000 5,250,000
-51 Luka sobek jaringan lunak (bedah mulut)
-1,000,000 1,500,000 750,000 3,250,000
-52 Bibir ( Rekonstruksi )
-1,500,000 2,250,000 1,125,000 4,875,000
-53 Lidah ( Rekonstruksi )
-1,500,000 2,250,000 1,125,000 4,875,000
-54 Debridement Fraktur Dentoalveolar
-1,000,000 1,509,000 750,000 3,250,000
-55 Reposisi fiksasi fraktur
-1,650,000 1,950,000 975,000 4,575,000
-56 Dentoalveolar fraktur
-1,650,000 1,950,000 975,000 4,575,000
-57 Le Fort I
-1,500,000 2,500,000 1,250,000 5,250,000
-58 Zygomatix komplek
-1,500,000 2,500,000 1,250,000 5,250,000
-59 Fraktur angulus mandibula
-1,650,000 1,950,000 975,000 4,575,000
-60 Fraktur angulus + simpisis
-1.650,000 1,950,000 975,000 4,575,000
-61 Fraktur simpisis
-1,650,000 1,950,000 975,000 4,575,000
-62 Fraktur simpisis + corpus mandibula
-1,650,000 1,950,000 975,000 4,575,000
-63 Multiple fracture maksila dan mandibula
-1,650,000 1,950,000 975,000 4,575,000
-64 Fraktur condylę ( condylectomy ) + corpus
-1,650,000 1,950,000 975,000 4,575,000
-65 Fraktur simpisis + condil
-1,650,000 1,950,000 975,000 4,575,000
-66 Fraktur maksila
-1,650,000 1,950,000 975,000 4,575,000
+2. 3 4 5 6 7
+38 Sialolithiasis ( Sialoektomy ) 1,000,000 1,750,000 875,000 3,625,000
+39 Plunging ranula ( Sialodenektomy ) 1,000,000 1,750,000 875,000 3,625,000
+40 Tumor jaringan lunak ( Eksisi / Ekstirpasi ) bedah mulut 1,000,000 1,500,000 750,000 3,250,000
+41 Tumor jinak rahang bedah mulut 1,000,000 1,500,000 750,000 3,250,000
+42 Ameloblastoma ( Radical curretase ) 1,250,000 1,750,000 875,000 3,875,000
+43 Ameloblastoma ( Enblock curretase ) 1,250,000 1,750,000 875,000 3,875,000
+44 Ameloblastoma ( Segmental curretase ) 1,250,000 1,750,000 875,000 3,875,000
+45 AOT 1,500,000 2,250,000 1,125,000 4,875,000
+46 Rekonstruksi mandibula / maxilla 1,500,000 2,250,000 1,125,000 4,875,000
+47 Fibrous dysplasia ( Recountouring ) 1,500,000 2,250,000 1,125,000 4,875,000
+48 Osteotomy mandibula / maxilla 1,500,000 2,250,000 1,125,000 4,875,000
+49 Kelainan fibro-osseus 1,500,000 2,500,000 1,250,000 5,250,000
+50 Odontogenic-myxoma 1,500,000 2,500,000 1,250,000 5,250,000
+51 Luka sobek jaringan lunak (bedah mulut) 1,000,000 1,500,000 750,000 3,250,000
+52 Bibir ( Rekonstruksi ) 1,500,000 2,250,000 1,125,000 4,875,000
+53 Lidah ( Rekonstruksi ) 1,500,000 2,250,000 1,125,000 4,875,000
+54 Debridement Fraktur Dentoalveolar 1,000,000 1,509,000 750,000 3,250,000
+55 Reposisi fiksasi fraktur 1,650,000 1,950,000 975,000 4,575,000
+56 Dentoalveolar fraktur 1,650,000 1,950,000 975,000 4,575,000
+57 Le Fort I 1,500,000 2,500,000 1,250,000 5,250,000
+58 Zygomatix komplek 1,500,000 2,500,000 1,250,000 5,250,000
+59 Fraktur angulus mandibula 1,650,000 1,950,000 975,000 4,575,000
+60 Fraktur angulus + simpisis 1.650,000 1,950,000 975,000 4,575,000
+61 Fraktur simpisis 1,650,000 1,950,000 975,000 4,575,000
+62 Fraktur simpisis + corpus mandibula 1,650,000 1,950,000 975,000 4,575,000
+63 Multiple fracture maksila dan mandibula 1,650,000 1,950,000 975,000 4,575,000
+64 Fraktur condylę ( condylectomy ) + corpus 1,650,000 1,950,000 975,000 4,575,000
+65 Fraktur simpisis + condil 1,650,000 1,950,000 975,000 4,575,000
+66 Fraktur maksila 1,650,000 1,950,000 975,000 4,575,000
 126
 
-NO TINDAKAN JP OPERATOR
-BHP (Rp) JS (Rp) JP ANESTESI TARIF (RP)
+JP OPERATOR
+NO TINDAKAN BHP (Rp) JS (Rp) JP ANESTESI TARIF (RP)
 (Rp)
 (RP)
 2 3 4 6 7.
-67 Pemove Fiksasi 1,500,000
-2,250,000 1,125,000 4,875,000
-68 Kelainan TMJ ( konservatif treatment ) 1,500,000 2,250,000
-1,125,000 4,875,000
-69 Dislokasi ( reposisi TMJ )
-1,500,000 2,250,000 1,125,000 4,875,000
-70 Arthoplasty
-1,650,000 1,950,000 975,000 4,575,000
-71 Gap arthoplasty 1,650,000 1,950,000 975,000
-4,575,000
-72 Penatalaksanaan trigeminal neuralgia 1,650,000 975,000
-1,950,000 4,575,000
-73 Teknik pengambilan autograft 750,000 500,000
-1,000,000 2,250,000
-74 Aplikasi Allograft 750,000
-1,000,000 500,000 2,250,000
-75 Transplantasi dan Replantasi gigi 750,000
-1,000,000 500,000 2,250,000
-76 Cleft palate ( feeding plate ) 1,000,000
-1,500,000 750,000 3,250,000
-77 Hgnathoschisis 1,650,000
-1,950,000 975,000 4,575,000
-78 Rckonstruksi cldft palate 1,000,000 750,000
-1,500,000 3,250,000
-79 Flap rekonstruksi ( rekonstruksi jaringan dengan flap ) 1,650,000 1,950,000 975,000
-4,575,300
-80 Irigasi + ganti drain + GV (bedah mulut) 750,000 1,000,000 500,000
-2,250,000
+67 Pemove Fiksasi 1,500,000 2,250,000 1,125,000 4,875,000
+68 Kelainan TMJ ( konservatif treatment ) 1,500,000 2,250,000 1,125,000 4,875,000
+69 Dislokasi ( reposisi TMJ ) 1,500,000 2,250,000 1,125,000 4,875,000
+70 Arthoplasty 1,650,000 1,950,000 975,000 4,575,000
+71 Gap arthoplasty 1,650,000 1,950,000 975,000 4,575,000
+72 Penatalaksanaan trigeminal neuralgia 1,650,000 1,950,000 975,000 4,575,000
+73 Teknik pengambilan autograft 750,000 1,000,000 500,000 2,250,000
+74 Aplikasi Allograft 750,000 1,000,000 500,000 2,250,000
+75 Transplantasi dan Replantasi gigi 750,000 1,000,000 500,000 2,250,000
+76 Cleft palate ( feeding plate ) 1,000,000 1,500,000 750,000 3,250,000
+77 Hgnathoschisis 1,650,000 1,950,000 975,000 4,575,000
+78 Rckonstruksi cldft palate 1,000,000 1,500,000 750,000 3,250,000
+79 Flap rekonstruksi ( rekonstruksi jaringan dengan flap ) 1,650,000 1,950,000 975,000 4,575,300
+80 Irigasi + ganti drain + GV (bedah mulut) 750,000 1,000,000 500,000 2,250,000
 9. TINDAKAN SUB SPESIALIS ONKOLOGI
-NO TINDAKAN JP OPERATOR
-BHP (Rp) JS (Rp) JP ANESTESI TARIF (RP)
+JP OPERATOR
+NO TINDAKAN BHP (Rp) JS (Rp) JP ANESTESI TARIF (RP)
 (Rp)
 (RP)
-1 2 3 4
-5 6 7
-1 Biopsi Insisional 1,300,000
-2,600,000 1,300,000 5,200,000
-2 Biopsi Eksisional 1,300,000 2,600,000 1,300,000
-5,200,000
-3 Eksisi tumor payudara jinak < 3 cm 1,300,000 2,600,000 1,300,000
-5,200,000
-4 Eksisi tumor jinak payudara multiple jinak 1,300,000 2,940,000
-1,470,000 5,710,000
-5 Eksisi mammae aberans 1,300,000
-2,940,000 1,470,000 5,710.000
-6 Insisi & Debridemant 1,300,000 1,470,000
-2,940,000 5,710,000
-7 Mastektomi simpleks 1,300,000 2,940,000 1,470,000
-5,710,000
+1 2 3 4 5 6 7
+1 Biopsi Insisional 1,300,000 2,600,000 1,300,000 5,200,000
+2 Biopsi Eksisional 1,300,000 2,600,000 1,300,000 5,200,000
+3 Eksisi tumor payudara jinak < 3 cm 1,300,000 2,600,000 1,300,000 5,200,000
+4 Eksisi tumor jinak payudara multiple jinak 1,300,000 2,940,000 1,470,000 5,710,000
+5 Eksisi mammae aberans 1,300,000 2,940,000 1,470,000 5,710.000
+6 Insisi & Debridemant 1,300,000 2,940,000 1,470,000 5,710,000
+7 Mastektomi simpleks 1,300,000 2,940,000 1,470,000 5,710,000
 127
 
-NO TINDAKAN JP OPERATOR
-BHP (Rp) JS (Rp) JP ANESTESI TARIF (RP)
+JP OPERATOR
+NO TINDAKAN BHP (Rp) JS (Rp) JP ANESTESI TARIF (RP)
 (Rp)
 (RP)
 2 3 4 5 6 7
-8 Mastektomi radikal klasik
-1,505,000 4,800,000 2,400,000 8,705,000
-9 Mastektomi radikal modifikasi
-1,600,000 4,800,000 2,400,000 8,800,000
-10 Mastektomi Subcutanous
-1,300,000 2,940,000 1,470,000 5,710,000
-11 Subtotal lobectomi (tyroid)
-1,300,000 4,200,000 2,100,000 7,600,000
-12 Subtotal thyroidectomy
-1,600,000 4,800,000 2,400,000 8,800,000
-13 Lobectomy tyroid
-1,300,000 4,200,000 2,100,000 7,600,000
-14 Ishmolobectomy tyroid
-1,600,000 4,200,000 2,100,000 7,900,000
-15 Total thyroidectomy
-2,000,000 4.800,000 2,400,000 9,200,000
-16 Diseksi KGB selective
-1,600,000 4,200,000 2,100,000 7.900,000
-17 Diseksi KGB modified leher
-1,600,000 9,800,000 4,900,000 16,300,000
-18 Disekdi KGB Klazik leher
-2,000,000 6,400,000 3,200,000 11,600,000
-19 Parotidektomi superficial
-1,600,000 9,800,000 4,900,000 16,300,000
-20 Parotidektomi total
-1,600,000 9,800,000 4,900,000 16,300,000
-21 Eksisi tumor sub mandibula
-1,600,000 4,200,000 2,100,000 7,900,000
-22 Eksisi tumor rongga mulut
-1,600,000 4,200,000 2,100,000 7,900,000
-23 Reseksi kista branchial
-1,600,000 4,200,000 2,100,000 7,900,000
-24 Reseksi kista ductusthyroglosus
-1,300,000 4,200,000 2,100,000 7,600,000
-25 Reseksi tumor jinak leher
-1,300,000 4,200,000 2,100,000 7,600,000
-26 Eksisi soft tissue tumor
-1,300,000 4,200,000 2,100,000 7,600,000
-27 Eksisi tumor kulit
-1,300,000 4,200,000 2,100,000 7,600,000
-28 Wide lokal eksisi (WLE)
-1,300,000 4,800,000 2,400,000 8,500,000
-29 Wide eksisi tumor kulit + Diseksi KGB supervicial
-1,600,000 4,800,000 2,400,000 8,800,000
-30 WLE + Diseksi KGB deep
-1,600,000 6,400,000 3,200,000 11,200,000
-31 WLE + SNLP + Diseksi deep
-2,000,000 9,800,000 4,900,000 16,700,000
+8 Mastektomi radikal klasik 1,505,000 4,800,000 2,400,000 8,705,000
+9 Mastektomi radikal modifikasi 1,600,000 4,800,000 2,400,000 8,800,000
+10 Mastektomi Subcutanous 1,300,000 2,940,000 1,470,000 5,710,000
+11 Subtotal lobectomi (tyroid) 1,300,000 4,200,000 2,100,000 7,600,000
+12 Subtotal thyroidectomy 1,600,000 4,800,000 2,400,000 8,800,000
+13 Lobectomy tyroid 1,300,000 4,200,000 2,100,000 7,600,000
+14 Ishmolobectomy tyroid 1,600,000 4,200,000 2,100,000 7,900,000
+15 Total thyroidectomy 2,000,000 4.800,000 2,400,000 9,200,000
+16 Diseksi KGB selective 1,600,000 4,200,000 2,100,000 7.900,000
+17 Diseksi KGB modified leher 1,600,000 9,800,000 4,900,000 16,300,000
+18 Disekdi KGB Klazik leher 2,000,000 6,400,000 3,200,000 11,600,000
+19 Parotidektomi superficial 1,600,000 9,800,000 4,900,000 16,300,000
+20 Parotidektomi total 1,600,000 9,800,000 4,900,000 16,300,000
+21 Eksisi tumor sub mandibula 1,600,000 4,200,000 2,100,000 7,900,000
+22 Eksisi tumor rongga mulut 1,600,000 4,200,000 2,100,000 7,900,000
+23 Reseksi kista branchial 1,600,000 4,200,000 2,100,000 7,900,000
+24 Reseksi kista ductusthyroglosus 1,300,000 4,200,000 2,100,000 7,600,000
+25 Reseksi tumor jinak leher 1,300,000 4,200,000 2,100,000 7,600,000
+26 Eksisi soft tissue tumor 1,300,000 4,200,000 2,100,000 7,600,000
+27 Eksisi tumor kulit 1,300,000 4,200,000 2,100,000 7,600,000
+28 Wide lokal eksisi (WLE) 1,300,000 4,800,000 2,400,000 8,500,000
+29 Wide eksisi tumor kulit + Diseksi KGB supervicial 1,600,000 4,800,000 2,400,000 8,800,000
+30 WLE + Diseksi KGB deep 1,600,000 6,400,000 3,200,000 11,200,000
+31 WLE + SNLP + Diseksi deep 2,000,000 9,800,000 4,900,000 16,700,000
 128
 
 V. TINDAIAN MEDIS NON OPERATIF
-NO JENIS PELAYANAN JP OPERATOR JP
-BHP (Rp) JS (RP) TARIF (RP)
+JP OPERATOR JP
+NO JENIS PELAYANAN BHP (Rp) JS (RP) TARIF (RP)
 (Rp) ANESTESI
 (RP)
-1 2 3 4
-5 6 7
-1 Aff Tampon Vagina 10,000 5,000
-34,000 49,000
-2 Aff DC 10,000
-5,000 20,000 35,000
-3. Aff Hecting 15,000 10,000 40,000
-65,000
-4 Aff Implant 25,000
-10,000 45,000 80,000
-5 Aff IUD 10,000
-10,000 40,000 60,000
-6 Aff Pesarium 10,000
-10,000 68,000 88,000
-7 Bed Side Monitor 20,000
-10,000 40,000 70,000
-8 Bidai Elastis verban
-210,000 3,000 50,000 263,000
-9 Bilas Lambung
-25,000 10,000 30,000 65,000
-10 Blass pungsi 40,000 50,000
-100,000 190,000
-11 Buginasi anus 10,000 30,000
-150,000 190,000
-12 Buka Gips 10,000 25,000
-110,000 145,000
-13 DC Shock 35,000
-60,000 50,000 145,000
-14 Dilatasi Preputium 30,000
-10,000 30,000 70,000
-15 Eksisi 35,000 25,000
-120,000 180,000
-16 Eksterpasi 35.000 25,000
-120,000 180,000
-17 Ekstraksi kuku 26,000
-14,000 60,000 100,000
-18 Hecting > 30 140,000 10,000
-50,000 200,000
-19 Hecting 16-30 95,000
-10,000 45,000 150,000
-20 Hecting 11-15 70,000 10,000
-40,000 120,000
-21 Hecting 6-10 55,000
-10,000 35,000 100,000
-22 Hecting 1-5 40,000
-10,000 30,000 80,000
-23 Heparinisasi 100.000
-10,000 45,000 155,000
-24 Huknah Flet Enema 50.000
-10,000 50,000 110,000
-25 Imunisasi
-10,000 3,000 50,000 63,000
-26 Infus Pump 10,000
-5,000 30,000 45,000
-27 Infus Umbilikalis 50,000
-5,000 30,000 85,000
-28 Injeksi
-2,000 3,000 5,000
-29 Injeksi Keloid 10,000
-5,000 30,000 45,000
-30 Irigasi Kandung Kemih 125,000
-5,000 30,000 160,000
-31 Manual plasenta 20,000
-10,000 100,000 130,000
-32 Medikasi ringan 5,000
-10,000 25,000 40,000
-33 Menindik bayi 5,000
-5,000 25,000 35,000
-34 Menindik bayi II 10,000
-5,000 25,000 40,000
-35 Monitor TTV
-20,000 10,000 25,000 55,000
-36 Nekrotomy/Debridement (OK Kecil)
-35,000 25,000 120,000 180,000
-37 Obat Rectal
-10,000 5,000 25,000 40,000
-38 Observasi > 2 jam
-5,000 10,000 25,000 40,000
-39 Persalinan Pervaginam dengan pacu
-50,000 400,000 450,000 900,000
-40 Papsmear
-10,000 10,000 100,000
-120,000
+1 2 3 4 5 6 7
+1 Aff Tampon Vagina 10,000 5,000 34,000 49,000
+2 Aff DC 10,000 5,000 20,000 35,000
+3. Aff Hecting 15,000 10,000 40,000 65,000
+4 Aff Implant 25,000 10,000 45,000 80,000
+5 Aff IUD 10,000 10,000 40,000 60,000
+6 Aff Pesarium 10,000 10,000 68,000 88,000
+7 Bed Side Monitor 20,000 10,000 40,000 70,000
+8 Bidai Elastis verban 210,000 3,000 50,000 263,000
+9 Bilas Lambung 25,000 10,000 30,000 65,000
+10 Blass pungsi 40,000 50,000 100,000 190,000
+11 Buginasi anus 10,000 30,000 150,000 190,000
+12 Buka Gips 10,000 25,000 110,000 145,000
+13 DC Shock 35,000 60,000 50,000 145,000
+14 Dilatasi Preputium 30,000 10,000 30,000 70,000
+15 Eksisi 35,000 25,000 120,000 180,000
+16 Eksterpasi 35.000 25,000 120,000 180,000
+17 Ekstraksi kuku 26,000 14,000 60,000 100,000
+18 Hecting > 30 140,000 10,000 50,000 200,000
+19 Hecting 16-30 95,000 10,000 45,000 150,000
+20 Hecting 11-15 70,000 10,000 40,000 120,000
+21 Hecting 6-10 55,000 10,000 35,000 100,000
+22 Hecting 1-5 40,000 10,000 30,000 80,000
+23 Heparinisasi 100.000 10,000 45,000 155,000
+24 Huknah Flet Enema 50.000 10,000 50,000 110,000
+25 Imunisasi 10,000 3,000 50,000 63,000
+26 Infus Pump 10,000 5,000 30,000 45,000
+27 Infus Umbilikalis 50,000 5,000 30,000 85,000
+28 Injeksi 2,000 3,000 5,000
+29 Injeksi Keloid 10,000 5,000 30,000 45,000
+30 Irigasi Kandung Kemih 125,000 5,000 30,000 160,000
+31 Manual plasenta 20,000 10,000 100,000 130,000
+32 Medikasi ringan 5,000 10,000 25,000 40,000
+33 Menindik bayi 5,000 5,000 25,000 35,000
+34 Menindik bayi II 10,000 5,000 25,000 40,000
+35 Monitor TTV 20,000 10,000 25,000 55,000
+36 Nekrotomy/Debridement (OK Kecil) 35,000 25,000 120,000 180,000
+37 Obat Rectal 10,000 5,000 25,000 40,000
+38 Observasi > 2 jam 5,000 10,000 25,000 40,000
+39 Persalinan Pervaginam dengan pacu 50,000 400,000 450,000 900,000
+40 Papsmear 10,000 10,000 100,000 120,000
 129
 
 JP JP
@@ -6127,8 +5453,9 @@ OPERATOR ANESTESI
 53 Pasang spalk ektr 210,000 10,000 55,000 275,000
 54 Pasang Transfusi 10,000 10,000 30,000 50,000
 55 Pemasangan CPAP 50,000 700,000 400,000 1,150,000
-56 Pemasangan Ventilator / Setting
-Ventilator 50,000 700,000 400,000 1.150,000
+Pemasangan Ventilator / Setting
+56 50,000 700,000 400,000 1.150,000
+Ventilator
 57 Pemberian Obat Lewat Syring Pump 40,000 10,000 30,000 80,000
 58 Pemberian Sonde 50,000 10,000 75,000 135,000
 59 Pengeluaran hasil konsepsi 40,000 10,000 50,000 100,000
@@ -6141,24 +5468,15 @@ Ventilator 50,000 700,000 400,000 1.150,000
 66 Perawatan double lumen 85.000 10.000 43,000 138,000
 67 Perawatan Jenazah di Ruangan 10,000 10,000 50,000 70,000
 68 Perawatan kateter 15,000 5,000 25,000 45,000
-69 Perawatan Luka Besar 150,000 10,000 70,000
-230,000
-70 Perawatan Luka Kecil 75,000 10,000
-30,000 115,000
-71 Perawatan Luka Sedang 100,000 10,000 50,000
-160,000
-72 Perawatan Talipusat 10,000 5,000
-25,000 40,000
-73 Perawatan Ventilator 10,000 20,000
-35,000 65,000
-74 Sceren kepala 10,000 10,000
-25,000 45,000
-75 Suction 5,000 10,000
-10,000 25,000
-76 Swab vagina /vulve vagina 15,000 20,000 40,000
-75,000
-77 Persalinan dengan penyulit 50,000 400,000
-450,000 900,000
+69 Perawatan Luka Besar 150,000 10,000 70,000 230,000
+70 Perawatan Luka Kecil 75,000 10,000 30,000 115,000
+71 Perawatan Luka Sedang 100,000 10,000 50,000 160,000
+72 Perawatan Talipusat 10,000 5,000 25,000 40,000
+73 Perawatan Ventilator 10,000 20,000 35,000 65,000
+74 Sceren kepala 10,000 10,000 25,000 45,000
+75 Suction 5,000 10,000 10,000 25,000
+76 Swab vagina /vulve vagina 15,000 20,000 40,000 75,000
+77 Persalinan dengan penyulit 50,000 400,000 450,000 900,000
 130
 
 JP OPERATOR JP
@@ -6218,117 +5536,79 @@ Clothing Time (CT)/Bledding Time
 31 Golongan Daralr+ Rhesus 15,000 2,900 1,100 19,000
 32 HBAIC 145,000 23,000 12,000 133,000
 33 HBSAG 15,000 12,000 6,000 33,000
-34 HBSAG Elisa 50,000 23,000 12,000
-85,000
+34 HBSAG Elisa 50,000 23,000 12,000 85,000
 35 HCG/PP Test 40,000 6,000 3,000 49,000
-35 HDL 35,000 17,000 6,000
-58,000
+35 HDL 35,000 17,000 6,000 58,000
 36 Hema CBC 45,000 15,800 4,200 65,000
 37 Hema Diff 45,000 15,800 4,200 65,000
-33 HIV 150,000 23,000 12,000
-185,000
+33 HIV 150,000 23,000 12,000 185,000
 39 ICTB 45,000 23,000 12,000 80,000
-40 LDL 44,000 17,000 6,000
-67,000
-41 Laju Endap Darah (LED) 15,000 15,800 4,200
-35,000
-42 Malaria 50,000 2,900
-1,100 54,000
+40 LDL 44,000 17,000 6,000 67,000
+41 Laju Endap Darah (LED) 15,000 15,800 4,200 35,000
+42 Malaria 50,000 2,900 1,100 54,000
 43 Narkoba
 • Amhetamine 15,000 15,000 30,000 60.000
 • Methampitamine 15,000 15,000 30,000 60.000
 • Opiate 15,000 15,000 30,000 60.000
 • THC 15,000 15,000 30,000 60.000
-44 Prostat Specific .Antigen (PSA) 195,000 23,000 *2,000
-230,000
+44 Prostat Specific .Antigen (PSA) 195,000 23,000 *2,000 230,000
 45 PTT 75,000 23,000 12,000 110,000
-46 Reticulosit 40,000 23,000 12,000
-75,000
+46 Reticulosit 40,000 23,000 12,000 75,000
 47 Rhematoid Faktor (RF) 25,000 12,000 6,000 43,000
 48 Salmoneila IgM 55,000 23,000 12,000 90,000
-49 Salmonella Tubek 175,000 23,000 12,000
-210,000
+49 Salmonella Tubek 175,000 23,000 12,000 210,000
 50 Secret Go 10,000 6,000 6,000 22,000
 51 SGOT 7,000 23,000 12,000 42,000
 52 SGPT 7,000 23,000 12,000 42,000
 53 Sperma Analisa 115,000 90.000 60,000 265,000
-54 T3 60,000 23,000 12,000
-95,000
+54 T3 60,000 23,000 12,000 95,000
 55 T4 60,000 23,000 12,000 95,000
-56 Total Protein 6.000 23,000 12,000
-41,000
+56 Total Protein 6.000 23,000 12,000 41,000
 57. Trigliserida 9,000 17,000 6,000 32,000
-58 Troponin 215,000 30,000 16,000
-261,000
+58 Troponin 215,000 30,000 16,000 261,000
 Tiroid Stimulating Hormon
-59 60,000 23,000 12,000
-Sensitive (TSHs) 95,000
-60 Ureum 7,000 13,000
-6,000 36,000
-61 Uric Acid 11,000 17,000
-6,000 34,000
-62 Urin Lengkap 10,000 6,000
-3,000 19,000
-63 Urin Rebus 10,000 6,000
-3,000 19,000
-64 Widal 19,000
-6,000 3,000 28,000
-65 HBSAG Program 23.000
-12.000 35.000
-66 HIV Program 23.000
-12.000 35.000
-67 Syphilis Program 23.000
-12.000 35.000
-68 HVC (Virus Hepatitis C) 30.000 23.000
-12.000 65.000
-69 Rapid Sars Cov-2 Antibody 80.000 20.000
-20.000 120.000
-70 Rapid Sars Cov-2 Antibody (paket
-75.000 15.000 20.000 110.000
+59 60,000 23,000 12,000 95,000
+Sensitive (TSHs)
+60 Ureum 7,000 13,000 6,000 36,000
+61 Uric Acid 11,000 17,000 6,000 34,000
+62 Urin Lengkap 10,000 6,000 3,000 19,000
+63 Urin Rebus 10,000 6,000 3,000 19,000
+64 Widal 19,000 6,000 3,000 28,000
+65 HBSAG Program 23.000 12.000 35.000
+66 HIV Program 23.000 12.000 35.000
+67 Syphilis Program 23.000 12.000 35.000
+68 HVC (Virus Hepatitis C) 30.000 23.000 12.000 65.000
+69 Rapid Sars Cov-2 Antibody 80.000 20.000 20.000 120.000
+Rapid Sars Cov-2 Antibody (paket
+70 75.000 15.000 20.000 110.000
 kolektif>500 sampel)
-71 Rapid Sars Cov-2 Antigen 160.000
-24.500 40.500 225.000
+71 Rapid Sars Cov-2 Antigen 160.000 24.500 40.500 225.000
 132
 
 2.LABORATORIUM MIKROBIOLOGI
-NO JENIS PELAYANAN BHP JS
-JP (Rp) TARIF (RP)
+NO JENIS PELAYANAN BHP JS JP (Rp) TARIF (RP)
 (Rp) (Rp)
-1 2 3 4
-5 6
+1 2 3 4 5 6
 A. BAKTERIOLOGI I
-a. Pengecatan Gram 24.000 6.000
-30.000
-b. Pengecatan ETA 24.000 6.000
-30.000
+a. Pengecatan Gram 24.000 6.000 30.000
+b. Pengecatan ETA 24.000 6.000 30.000
 c. Pengecatan Jamur 33.600 8.400 42.000
-d. Usap Servik Post Terapi 161.000 40.400
-202.000
-e. Massage Prostat 144.800 36.200
-181.000
-f. Cat Sekret Vagina 77.200 19.300
-96.500
-g. Cat Sekret Uretra 77.200 19.200
-96.500
-h. Usap Tenggorok (AI) 140.000 35.000
-175.000
-i. Pengecatan Tinta India 44.800
-11.200 56.000
+d. Usap Servik Post Terapi 161.000 40.400 202.000
+e. Massage Prostat 144.800 36.200 181.000
+f. Cat Sekret Vagina 77.200 19.300 96.500
+g. Cat Sekret Uretra 77.200 19.200 96.500
+h. Usap Tenggorok (AI) 140.000 35.000 175.000
+i. Pengecatan Tinta India 44.800 11.200 56.000
 Reitz Serum Telinga/Hidung
 J. 80.000 20.000 100.000
 Lesi
-k. Kerokan Kulit 33.600 8.400
-42.000
-1. Pemeriksaan Inklusi Bodi 33.000 8.400
-42.000
+k. Kerokan Kulit 33.600 8.400 42.000
+1. Pemeriksaan Inklusi Bodi 33.000 8.400 42.000
 B. BAKTERIOLOGI II
 a. Kultur,Senst,Hk,Urin 307.000 76.800 384.000
-b. Kultur Dan Serist Darah 388.800 97.200
-486.000
-c. Kultur Dan Senst Sputum 388.800 97.200
-486.000
-d. Kultur Dan Senst Fases 388.800 97.200
-486.000
+b. Kultur Dan Serist Darah 388.800 97.200 486.000
+c. Kultur Dan Senst Sputum 388.800 97.200 486.000
+d. Kultur Dan Senst Fases 388.800 97.200 486.000
 e. Kultur Dan Senst Pus 388.800 97.200 486.000
 Kultur Dan Senst Lain-
 f. 388.800 97.200 486.000
@@ -6338,39 +5618,31 @@ Kultur udara ruang (per titik)
 h. 160.000 40.000 200.000
 RS
 Kultur udara ruang (per
-1. 200.000 50.000
-titik ) non RS 250.000
+1. 200.000 50.000 250.000
+titik ) non RS
 J. Uji Desinfektan RS 160.000 40 000 200.000
 Uji Desinfektan Non Rumah
-k. 200.000 50.000
-sakit 250.000
-1. Swab dubur RS 160.000
-40.000 200.000
+k. 200.000 50.000 250.000
+sakit
+1. Swab dubur RS 160.000 40.000 200.000
 m. Swab dubur non RS 200.000 50.000 250.000
 Catatan :
 * Tarif tersebut belum termasuk biaya pengiriman sampel dan pengiriman hasil pemeriksaan
 3.LABORATORIUM PATOLOGI ANAT OMI
-NO JENIS PELAYANAN BHP (Rp) JS
-JP (Rp) TARIF (RP)
+NO JENIS PELAYANAN BHP (Rp) JS JP (Rp) TARIF (RP)
 (Rp)
-1 2
-3 4 5 6
+1 2 3 4 5 6
 A. HISTOPATOLOGI
-1 Jaringan kecil
-70,000 30,000 110,000 210,000
+1 Jaringan kecil 70,000 30,000 110,000 210,000
 Jaringan sedang 180,000 70,000 150,000 400,000
-3 Jaringan besar/Radikalitas 290,000
-110,000 180,000 580,000
+3 Jaringan besar/Radikalitas 290,000 110,000 180,000 580,000
 Biopsi Khusus
-4 Esofagus 1 Lokasi
-70,000 30,000 110,000 210,000
+4 Esofagus 1 Lokasi 70,000 30,000 110,000 210,000
 Esofagus lebih dari 1
-5 90,000
-Lokasi 40,000 120,000 250,000
-6 Gaster 1 Lokasi 70,000
-39,000 110,000 210,000
-7 Gaster lebih dari 1 Lokasi
-90,000 40,000 120,000 250,000
+5 90,000 40,000 120,000 250,000
+Lokasi
+6 Gaster 1 Lokasi 70,000 39,000 110,000 210,000
+7 Gaster lebih dari 1 Lokasi 90,000 40,000 120,000 250,000
 133
 
 8 Duodenum 1 Lokasi 70,000 30,000 110,000 210,000
@@ -6433,13 +5705,12 @@ FNA /AJH ( Aspirasi Jarum
 termasuk tarif USG)
 43 FNA deep 480,000 240,000 480,000 1.200,000
 C. HISTOKIMIA
-44 Pemeriksaan histokimia 80.000 20,000
-100,000 200,000
+44 Pemeriksaan histokimia 80.000 20,000 100,000 200,000
 D. IMUNOHISTOKIMIA
 Imunohisto Kimia ( per antibody)
 ER/PR/Ki67CD20/CD3/LC
-45 200.000 100.000 225.000
-A/CD15/CD30 525.000
+45 200.000 100.000 225.000 525.000
+A/CD15/CD30
 134
 
 46 Imunohisto kimia Her 2 350.000 100.000 225.000 675.000
@@ -6500,20 +5771,16 @@ Biopsi Hati lebih dari 1
 68 Lokasi (Hanya Pem.buatan 90.000 40.000 20.000 150.000
 Sediaan)
 Biopsi Prostat 1 Lokasi
-69 (Hanya Pembuatan 70.000 30.000
-15.000 115.000
+69 (Hanya Pembuatan 70.000 30.000 15.000 115.000
 Sediaan)
 Biopsi Prostat lebih dari 1
-70 Lokasi (Hanya Pembuatan 90.000 40.000
-20.000 150.000
+70 Lokasi (Hanya Pembuatan 90.000 40.000 20.000 150.000
 Sediaan)
 Biopsi Sumsum Tulang 1Lokasi
-71 (Hanya Pembuatan 70.000 30.000
-15.000 115.000
+71 (Hanya Pembuatan 70.000 30.000 15.000 115.000
 Sediaan)
 Biopsi Sumsum Tulang
-72 lebih dari 1Lokasi (Hanya 90.000 40.000 20.000
-150.000
+72 lebih dari 1Lokasi (Hanya 90.000 40.000 20.000 150.000
 Pembuatan Sediaan)
 135
 
@@ -6739,21 +6006,18 @@ MSCT VASKULER KONTRAS :
 MAMMOGRAFI DIAGNOSTIK/SCREENING
 126 45.000 100.000 150.000 295.000
 INDIVIDU
-127 MAMMOGRAFI CORPORATE/GRUP
-42.000 100.000 125.000 267.000
+MAMMOGRAFI CORPORATE/GRUP
+127 42.000 100.000 125.000 267.000
 (MINIMAL 10ps)
 128 ULTRASONOGRAFI MATA 100.000 100.000 200.000
 6.PELAYANAN GIZI
 NO JENIS PELAYANAN BHP (Rp) JS JP (Rp) TARIF (RP)
 (Rp
 )
-1 3 4
-5 6
-1 Konsultasi Gizi 35,000
-35,000
+1 3 4 5 6
+1 Konsultasi Gizi 35,000 35,000
 7. PELAYANAN TINDAKAN DAN ASUHAN KEPERAWATAN
-NO JENIS PE’AYANAN BHP (Rp)
-JS (Rp) JP (Rp) TARIF (RP)
+NO JENIS PE’AYANAN BHP (Rp) JS (Rp) JP (Rp) TARIF (RP)
 1 2 3. 4 6
 1 Ketergantungan Rendah 20,000 13,000 33,000
 2 Ketergantungan Sedang 27,750 16,250 44,000
@@ -7005,39 +6269,30 @@ NO JENIS PELAYANAN BHP (Rp) JS (Rp) JP (Rp) TARIF (RP)
 227 Methyl ergo tab 0.125 mg 1,593.00
 228 Meylon inj 7,550.00
 229 MGSO 4 20% 4,973.00
-5,661.00
-230 MGSO 4 40%
+230 MGSO 4 40% 5,661.00
 231 Midriatil TM 30,051.00
-26,640.00
-232 Mupirocin Cream
+232 Mupirocin Cream 26,640.00
 233 Myomergin inj 2,150.00
 234 Natrium diklofenac tab 50 mg 198.00
 235 Neo K inj 5,328.00
-157.00
-236 Nifedipin tab 10 mg
+236 Nifedipin tab 10 mg 157.00
 237 Nistatin vaginal 100.000 UI 550.00
-15,225.00
-238 Norefineprin inj 4 mg
+238 Norefineprin inj 4 mg 15,225.00
 239 Norflam tab 7,500.00
 240 Notrixum inj 2.5 ml 37,125.00
-3,708.00
-241 Novalgin inj
+241 Novalgin inj 3,708.00
 242 OBH syr 100 ml 4,731.00
-3,132.00
-243 Oksitoksin inj
+243 Oksitoksin inj 3,132.00
 244 Olopatadine OGB Eye Drop 43,714.00
 245 Omeprazole tab 409.00
 246 Oralit sachet 833.00
 247 Pehacain inj 3,850.00
 248 Phenitoin inj 3,832.00
-333.00
-249 Phenitoin tab 100 mg
-187.00
-250 Phenobarbital tab 30 mg
+249 Phenitoin tab 100 mg 333.00
+250 Phenobarbital tab 30 mg 187.00
 251 Pirantel pamoat tab 125 mg 288.00
 252 Preabor tab 5 mg 2,742.00
-160.00
-253 Prednison tab 5 mg
+253 Prednison tab 5 mg 160.00
 254 Primolut N tab 2,165.00
 255 Profenid supp 100 mg 17,316.00
 256 Prohiper tab 10 mg 7,576.00
@@ -7082,11 +6337,10 @@ NO JENIS PELAYANAN BHP (Rp) JS (Rp) JP (Rp) TARIF (RP)
 291 Zinc tab 674.00
 9.PEMERIKSAAN KESEHATAN JIWA
 NO JENIS PELAYANAN BHP (Rp) JS (Rp) JP (Rp) TARIF (RP)
-2 3. 4. 5 6
-1
+1 2 3. 4. 5 6
 1. MMPI dan Profesional 120,000 190,000 310,000
-MMPI 145,000 225,000
-2 80,000
+2 MMPI 145,000 225,000
+80,000
 3 MMPI (Pendidikan) 100,000 140,000
 40,000
 1O. PEMULASARAAN JENAZAH
@@ -7133,89 +6387,64 @@ Serangan
 Penggunaan Ambulance per hari 350,000 150,000 500,000
 147
 
-560,000 240,000 800,000
-16
+16 560,000 240,000 800,000
 Penggunaan Ambulance dengan tim terpadu
 per hari
 o
 12. PENGGUNAAN ALAT MEDIS
-BHP JS JP TARIF
-NO JNIS PELAYANAN
-3 4 5 6
-1 2
-10,000 10,000
-1 Infant warmer per jam
-10,000 10,000
-2 Blue light per jam
-25,000 25,000
-3 Incubator per hari
-150,000 150,000
-4 Bed side monitor per hari
-150,000 150,000
-5 Syringe pump per hari
-150,000 150,000
-6 Infusion pump per hari
-300,000 300,000
-7 Ventilator per hari
-150,000 150,000
-8 CPAP per hari
-75,000 75,000
-9 CTG per hari
+NO JNIS PELAYANAN BHP JS JP TARIF
+1 2 3 4 5 6
+1 Infant warmer per jam 10,000 10,000
+2 Blue light per jam 10,000 10,000
+3 Incubator per hari 25,000 25,000
+4 Bed side monitor per hari 150,000 150,000
+5 Syringe pump per hari 150,000 150,000
+6 Infusion pump per hari 150,000 150,000
+7 Ventilator per hari 300,000 300,000
+8 CPAP per hari 150,000 150,000
+9 CTG per hari 75,000 75,000
 13. KONSULTASI REMAJA DAN KELUARGA PELAYANAN PSIKOLOGI
-BHP (Rp) JS (Rp) JP (Rp) TARIF (RP)
-NO JENIS PELAYANAN
-3 4 6
-1
-15,000 36,000 51,000
-1 Pemeriksaan awal
-15,000 45,000 60,000
-2 Konsultasi Psikologi
-25,000 75,000 100,000
-3 Tes/ Pemeriksaaan Lanjuten
-25,000 75,000 100,000
-4 Terapi / Psikoterapi
-25,000 75,000 100,000
-5 Psichotest
+NO JENIS PELAYANAN BHP (Rp) JS (Rp) JP (Rp) TARIF (RP)
+1 3 4 6
+1 Pemeriksaan awal 15,000 36,000 51,000
+2 Konsultasi Psikologi 15,000 45,000 60,000
+3 Tes/ Pemeriksaaan Lanjuten 25,000 75,000 100,000
+4 Terapi / Psikoterapi 25,000 75,000 100,000
+5 Psichotest 25,000 75,000 100,000
 14. Retribusi Pemeriksaan Kesehatan
-BHP (Rp) JS (Rp) JP (Rp) TARIF (RP)
-NO JENIS PELAYANAN
-3 4 6
-1 2
+NO JENIS PELAYANAN BHP (Rp) JS (Rp) JP (Rp) TARIF (RP)
+1 2 3 4 6
 I Pemeriksaan
-30,000 30,000
-1 Biaya Pemeriksaan Kesehatan untuk keperluan
+1 Biaya Pemeriksaan Kesehatan untuk keperluan 30,000 30,000
 pendidikan/pekerjaan
-10,000
-2 Biaye Pemeriksaan Kesehatan untuk keperluan Orang - 10,000 20,000
+2 Biaye Pemeriksaan Kesehatan untuk keperluan Orang - 10,000
+10,000 20,000
 sakit/Hamil/Bersalin/Nifas
-10,000 20,000
 3 Biaya Pemeriksaan Kesehatan untuk keperluan 10,000
+10,000 20,000
 Melanjutkan sekolah
-10,000 20,000
 4 Biaya Pemeriksaan Kesehatan untuk keperluan 10,000
-Melamar pekerjaan
 10,000 20,000
+Melamar pekerjaan
 Biaya Pemeriksaan Kesehatan untuk keperluan 10,000
-5
+5 10,000 20,000
 Mengikuti Kursus
-Biaya Pemeriksaan Kesehatan untuk kep erluan Ke 10.000 15.000 25.000
-6
+Biaya Pemeriksaan Kesehatan untuk kep erluan Ke
+6 10.000 15.000 25.000
 Luar Negeri
-10.000 15.000 25.000
-Biaya Pemeriksaan Kesehatan untuk keperluan
+Biaya Pemeriksaan Kesehatan untuk keperluan 10.000 15.000 25.000
 7
 Keperluan Asuransi
-10,000 10,000 20,000
-Biaya Pemeriksaan Kesehatan untuk keperluan
+Biaya Pemeriksaan Kesehatan untuk keperluan 10,000 10,000 20,000
 8
 Keterangan Cuti
-9 10,000 10,000 20,000
-Biaya Pemeriksaan Kesehatan untuk keperluan
+9
+Biaya Pemeriksaan Kesehatan untuk keperluan 10,000 10,000 20,000
 Keterangan Meninggal
 148
 
-10 20,000 20,000 40,000
-Biaya Pemeriksaan Kesehatan untuk keperluan
+10
+Biaya Pemeriksaan Kesehatan untuk keperluan 20,000 20,000 40,000
 Keterangan Narkoba
 Biaya Pemeriksaan Kesehatan untuk keperluan 20,000 20,000 40,000
 11
@@ -7239,8 +6468,8 @@ Pasien dirawat 8 s/d 30 hari 10,000 20,000 30,000
 3
 O2 / Liter 2,500 7,500 10,000
 IV
-V 2,000 3,000 5,000
-Biaya Legalisir Surat Keterangan / Lembar
+V
+Biaya Legalisir Surat Keterangan / Lembar 2,000 3,000 5,000
 IV
 Tarif Medical Check Up
 • Medical Chek Up Dasar 140,000 210,000 350,000
@@ -7249,8 +6478,7 @@ Tarif Medical Check Up
 15. PELAYANAN MEDIKO LEGAL
 NO JENIS PELAYANAN BHP (Rp) JS (Rp) JP (Rp) TARIF (RP)
 1 2 3 4 5 6
-1 480.000 460.000 940.000
-Pembongkaran Jenazah
+1 Pembongkaran Jenazah 480.000 460.000 940.000
 2 Permintaan Visum et Repertum 20.000 40.000 60.000
 16. PELAYANAN CSSD
 NO JENIS PELAYANAN BHP (Rp) JS (Rp) JP (Rp) TARIF (RP)
@@ -7264,31 +6492,24 @@ Autoclave (Steam)
 - Instrument khusus s/d 5 kg 25.000 25.000 50.000
 149
 
-5.000 1.000 10.000
-- Diatas 5 kg tambahan per kg
+- Diatas 5 kg tambahan per kg 5.000 1.000 10.000
 Autoclave (Formaline)
-9.000 9.000 18.000
-- Linen s/d 5 kg
-3.500 3.500 7.000
-- Diatas 5 kg tambahan per kg
-9.000 9.000 18.000
-- Instrumen umum s/d 5 kg
-3.500 3.500 7.000
-- Diatas 5 kg tambahan per kg
-25.000 25.000 50.000
-- Instrumen khusus s/d 5 kg
-6.000 6.000 12.000
-- Diatas 5 kg tambahan per kg
+- Linen s/d 5 kg 9.000 9.000 18.000
+- Diatas 5 kg tambahan per kg 3.500 3.500 7.000
+- Instrumen umum s/d 5 kg 9.000 9.000 18.000
+- Diatas 5 kg tambahan per kg 3.500 3.500 7.000
+- Instrumen khusus s/d 5 kg 25.000 25.000 50.000
+- Diatas 5 kg tambahan per kg 6.000 6.000 12.000
 17.Unit Transfusi Darah
-BHP (Rp) JS (Rp) JP (Rp) TARIF (RP)
-NO JENIS PELAYANAN
-3 4 5 6
-1 2
-60,000 60.000 180.000 360.000
-1 Penyediaan Darah
-2 Puding Bagi Pendonor 20,000
-3 HBS Ag 102,000 31,600 47.400 181.000
-4 Kantong Darah 60,000 16,000 24,000 100,000
+NO JENIS PELAYANAN BHP (Rp) JS (Rp) JP (Rp) TARIF (RP)
+1 2 3 4 5 6
+1 Penyediaan Darah 60,000 60.000 180.000 360.000
+2 Puding Bagi Pendonor
+20,000
+3 HBS Ag 102,000
+31,600 47.400 181.000
+4 Kantong Darah 60,000
+16,000 24,000 100,000
 catatan:
 1. Biaya dikenakan untuk : titipan alat, bahan milik pribadi institusi luar RSUD yang
 disterilkan, yang digunakan diluar RSUD.
@@ -7303,8 +6524,7 @@ panas, karet
 b. Autoclave (Formaline) : untuk kaca, plastik tidak tahan panas tinggi
 2. Retribusi Pelayanan Kebersihan
 1. Pelayanan Persampahan
-Klasifikasi Tarif Perbulan/Perhari
-No.
+No. Klasifikasi Tarif Perbulan/Perhari
 Retribusi
 3 4
 1. PERDAGANGAN
@@ -7372,8 +6592,7 @@ Wartel/Warnet, Tukang
 Jahit
 - dan sejenisnya
 2. PEDAGANG KAKI LIMA/PASAR
-Rp. 9.600,- Perhari
-Gol. I
+Gol. I Rp. 9.600,- Perhari
 - Pedagang Durian
 - dan sejenisnya
 Gol. II Rp. 4.800,- Perhari
@@ -7421,8 +6640,7 @@ batu/papan atau
 sejenisnya
 153
 
-Rp. 8.400.- Perbulan
-Gol. V
+Gol. V Rp. 8.400.- Perbulan
 Dinding papan
 4. PERKANTORAN
 Kantor Pemerintah dan
@@ -7435,10 +6653,10 @@ Kantor Pemerintah
 Hiburan-hiburan
 seperti :
 Motor Cross
-Per hari
-- Pagelaran Musik Rp.360.000.-
-Per hari
-Pasar Rp.360.000.-
+Rp.360.000.- Per hari
+- Pagelaran Musik
+Rp.360.000.- Per hari
+Pasar
 Rp. 36.000,- Per hari
 Malam dan
 sejenisnya
@@ -7509,33 +6727,29 @@ b. Loods
 - Satu Meja Ukuran 1 M2 s/d 4 M2 Rp. 2.000/hari
 155
 
-c. Pelataran Rp. 2.000/hari
-1. Ukuran 1 M2 s/d 3 M2
-d. Pasar Pekan Rp. 2.000/satu kali/
-1. Kios Terbuka/Loods pedagang
-Ukuran 2 M2 s/d 4 M2 Rp. 1.000/satu kali/
-2. Kios Terbuka/Loods pedagang
-Ukuran 1 M2 s/d 2 M2
-e. Tempat Pedagang Tidak Tetap/Pedagang Kaki Lima Rp. 2.000/satu kali/
-1. Tempat Ukuran 1 M2 s/d 3 M2 pedagang
+c. Pelataran
+1. Ukuran 1 M2 s/d 3 M2 Rp. 2.000/hari
+d. Pasar Pekan
+1. Kios Terbuka/Loods Rp. 2.000/satu kali/
+Ukuran 2 M2 s/d 4 M2 pedagang
+2. Kios Terbuka/Loods Rp. 1.000/satu kali/
+Ukuran 1 M2 s/d 2 M2 pedagang
+e. Tempat Pedagang Tidak Tetap/Pedagang Kaki Lima
+1. Tempat Ukuran 1 M2 s/d 3 M2 Rp. 2.000/satu kali/
+pedagang
 2. Tempat Ukuran 1 M2 s/d 3 M2 Rp. 3.000/satu kali/
 pedagang
 f. Pangkalan Getah Karet
 Khusus penggunaan tempat penjualan dan atau pangkalan
-dihitung berdasarkan tempat sekali
-getah/karet retribusi
+getah/karet retribusi dihitung berdasarkan tempat sekali
 pakai/pedagang sebesar Rp. 20.000/Hari
-5. Pengendalian Lalu Lintas TARIF/FREKUENSI
-JENIS KENDARAAN FREKUENSI
-NO (Rp)
-1 Kali melintas 15.000.-
-1 JBB 8 ton s.d 10 ton 25.000.-
-JBB 10 ton s.d 12 ton 1 Kali melintas
-2 30.000.-
-JBB 12 ton s.d 15 ton 1 Kali melintas
-3 50.000.-
-JBB 15 ton keatas 1 Kali melintas
-4
+5. Pengendalian Lalu Lintas
+NO JENIS KENDARAAN FREKUENSI TARIF/FREKUENSI
+(Rp)
+1 JBB 8 ton s.d 10 ton 1 Kali melintas 15.000.-
+2 JBB 10 ton s.d 12 ton 1 Kali melintas 25.000.-
+3 JBB 12 ton s.d 15 ton 1 Kali melintas 30.000.-
+4 JBB 15 ton keatas 1 Kali melintas 50.000.-
 Plt. BUPATI LANGKAT
 ttd
 SYAH AFANDIN
@@ -7557,14 +6771,13 @@ PAJAK DAERAH DAN RETRIBUSI DAERAH
 STRUKTUR DAN BESARAN TARIF RETRIBUSI JASA USAHA
 1. Retribusi Jasa Usaha Ates Penyediaan Tempat Kegiatan Usaha
 NO JENIS PELAYANAN FREKUENSI Tarif (Rp)
-Kios /Bangunan/Tempat 1 bulan 250.000
-1
+Kios /Bangunan/Tempat
+1 1 bulan 250.000
 Berjualan/Usaha Lainnya
 2. Retribusi Jasa Usaha Atas Penyediaan Tempat Pelelangan
 No JENIS PELAYANAN FREKUENSI Tarif (Rp)
 Tempat Pelelangan Hasil
-Perikanan dan Pertanian dan 1 Hari 20.000
-1
+1 Perikanan dan Pertanian dan 1 Hari 20.000
 Perkebunan yang dijual
 3. Retribusi Jasa Usaha Atas Penyediaan Tempat Khusus Parkir di Luar
 Badan Jalan
@@ -7572,18 +6785,18 @@ a. Kawasan Wisata
 TOTAL
 NO JENIS PELAYANAN FREKUENSI
 (Rp)
-Kendaraan Bermotor Roda 2 1 Kali 3.000
-1
+Kendaraan Bermotor Roda 2
+1 1 Kali 3.000
 (Dua) dan Roda 3 (Tiga)
-Kendaraan Bermotor Roda 4 4.000
-2 1 Kali
+Kendaraan Bermotor Roda 4
+2 1 Kali 4.000
 (Empat)
-Kendaraan Bermotor Roda 6 1 Kali 5.000
-3
+Kendaraan Bermotor Roda 6
+3 1 Kali 5.000
 (Enam) ke atas
 Kendaraan Khusus Bermotor
-Angkutan Barang (Mobil Tanki, 1 Kali 6.000
-4
+4 Angkutan Barang (Mobil Tanki,
+1 Kali 6.000
 Mengangkut Alat Berat,
 Kendaraan Gandeng)
 b. Kawasan Rumah Sakit Umum Daerah
@@ -7591,8 +6804,8 @@ NO JENIS PELAYANAN FREKUENSI TOTAL (Rp)
 Kendaraan Bermotor Roda 2
 1 (Dua) dan Roda 3 (Tiga), 4 Jan 1 Kali 1.000
 Pertama
-Kendaraan Bermotor Roda 2 500
-2 Per Jam
+Kendaraan Bermotor Roda 2
+2 Per Jam 500
 (Dua) dan Roda 3 (Tiga), 4 Jam
 157
 
@@ -7608,11 +6821,11 @@ c. Kawasan Pasar, Terminal dan Sarana Umum Lainnya
 TOTAL
 NO JENIS PELAYANAN FREKUENSI
 (Rp)
-Kendaraan Bermotor Roda 2 2.000
-1 1 Kali
+Kendaraan Bermotor Roda 2
+1 1 Kali 2.000
 (Dua) dan Roda 3 (Tiga)
-Kendaraan Bermotor Roda 4
-2 1 Kali 3.000
+2 Kendaraan Bermotor Roda 4
+1 Kali 3.000
 (Empat)
 Kendaraan Bermotor Roda 6
 3 1 Kali 4.000
@@ -7661,20 +6874,20 @@ Kabupaten Langkat
 TOTAL
 NO JENIS PELAYANAN FREKUENSI
 (Rp)
-Kapal Bermotor yang 1 Kali Bersandar 4.000
-1
+Kapal Bermotor yang
+1 1 Kali Bersandar 4.000
 berukuran 1 s/d 2 GT
-Kapal Bermotor yang 1 Kali Bersandar 10.000
-2
+Kapal Bermotor yang
+2 1 Kali Bersandar 10.000
 berukuran 3 s/d 5 GT
-Kapal Bermotor yang 1 Kali Bersandar 15.000
-3
+3 Kapal Bermotor yang
+1 Kali Bersandar 15.000
 berukuran 6 s/d 7 GT
-Kapal Bermotor yang 1 Kali Bersandar 20.000
-4
+4 Kapal Bermotor yang
+1 Kali Bersandar 20.000
 berukuran 8 s/d 34 GT
-Kapal Bermotor yang 1 Kali Bersandar 30.000
-5
+Kapal Bermotor yang
+5 1 Kali Bersandar 30.000
 berukuran 35 GT
 Kapal bermotor yang
 6 mempunyai mesin penggerak 1 Kali Bersandar 15.000
@@ -7682,11 +6895,11 @@ Kapal bermotor yang
 7. Retribusi Jasa Usaha Atas Pelayanan Tempat Rekreasi, Pariwisata dan
 Olah Raga
 NO JENIS PELAYANAN FREKUENSI Tarif (Rp)
-Wisatawan Lokal/Domestik 5.000
-1 1 Kali/Orang
+Wisatawan Lokal/Domestik
+1 1 Kali/Orang 5.000
 Dewasa/Anak-Anak
-Wisatawan Asing/Manca 1 Kali/Orang 25.000
-2
+Wisatawan Asing/Manca
+2 1 Kali/Orang 25.000
 Negara Dewasa/Anak-Anak
 8. Retribusi Jasa Usaha Atas Pelayanan Penyebrangan Orang/Barang
 dengan menggunakan Kendaraan Air
@@ -7702,14 +6915,14 @@ Diatas 50 Kg 1 Kali 2.000.-
 9. Retribusi Jasa Usaha Atas Penjualan Usaha Pemerintah Daerah
 1. Penjualan Produksi Pertanian
 NO JENIS PRODUK FREKUENSI Tarif (Rp)
-Benih dalam bentuk Gabah 2.000.-
-1 Per Kg
+Benih dalam bentuk Gabah
+1 Per Kg 2.000.-
 Padi Sawah FS (Label Putih)
-Benih Padi bentuk Gat ah 1.500.-
-2 Per Kg
+Benih Padi bentuk Gat ah
+2 Per Kg 1.500.-
 Sawah SS (Label Ungu)
-Benih Padi bentuk Gabah 1.000.-
-3 Per Kg
+Benih Padi bentuk Gabah
+3 Per Kg 1.000.-
 Sawah ES (Label Biru)
 2. Penjualan Produksi Perikanan
 NO JENIS PRODUK FREKUENS! Tarif (Rp)
@@ -7885,123 +7098,94 @@ I Alat Pemeriksaan Fisik Air/Limbah Cair Per sampel
 163
 
 Per Sampel 30,000
-5. Alat Warna
-Per Sampel 30,000
+5. Alat Warna Per Sampel 30,000
 6. Alat kecerahan
-II Alat Pemeriksaan Kimia Air/Limbah Cair
+Alat Pemeriksaan Kimia Air/Limbah Cair
+II Per Sampel 65,000
+1. Alat Ammonia Bebas Per Sampel 65,000
+2. Alat Amonia total Per Sampel 65,000
+3. Alat Sulfida Per Sampel 65,000
+4. Alat Nitrit Per Sampel 65,000
+5. Alat Nitrat Per Sampel 26,000
+6. Alat pH Per Sampel 65,000
+7. Alat TSS Per Sampel 65,000
+8. Alat TDS/TS Per Sampel 65,000
+9. Alat Karbondioksida/bicarbonate Ion
 Per Sampel 65,000
-1. Alat Ammonia Bebas
-Per Sampel 65,000
-2. Alat Amonia total
-Per Sampel 65,000
-3. Alat Sulfida
-Per Sampel 65,000
-4. Alat Nitrit
-Per Sampel 65,000
-5. Alat Nitrat
-Per Sampel 26,000
-6. Alat pH
-Per Sampel 65,000
-7. Alat TSS
-Per Sampel 65,000
-8. Alat TDS/TS
-9. Alat Karbondioksida/bicarbonate Ion Per Sampel 65,000
-Per Sampel 65,000
-10. Alat Flourida
-Per Sampel 65,000
-11. Alat Klorida
-Per Sampel 65,000
-12. Alat Klor bebas
-Per Sampel 65,000
-13. Alat Alkaliniti
-Per Sampel 65,000
-14. Alat Posfat
-Per Sampel 65,000
-15. Alat Silika
-Per Sampel 65,000
-16. Alat Sulfat
-Per Sampel 195,000
-17. Alat Total Nitrogen
-Per Sampel 65,000
-18. Alat Sulfit
-Per Sampel 65,000
-19. Alat Zat Organik
-Per Sampel 65,000
-20. Alat Kesadahan Total
-Per Sampel 65,000
+10. Alat Flourida Per Sampel 65,000
+11. Alat Klorida Per Sampel 65,000
+12. Alat Klor bebas Per Sampel 65,000
+13. Alat Alkaliniti Per Sampel 65,000
+14. Alat Posfat Per Sampel 65,000
+15. Alat Silika Per Sampel 65,000
+16. Alat Sulfat Per Sampel 195,000
+17. Alat Total Nitrogen Per Sampel 65,000
+18. Alat Sulfit Per Sampel 65,000
+19. Alat Zat Organik Per Sampel 65,000
+20. Alat Kesadahan Total Per Sampel 65,000
 21. Alat Kesadahan Calsium (Ca
-Hardness)
-22. Alat Kesadahan Magnesium (Mg Per Sampel 65,000
-hardness)
-Per Sampel 65,000
-23. Alat Lumpur Kasar
-Per Sampel 65,000
-24. Alat Chlorine
-Per Sampel 65,000
+Hardness) Per Sampel 65,000
+22. Alat Kesadahan Magnesium (Mg
+hardness) Per Sampel 65,000
+23. Alat Lumpur Kasar Per Sampel 65,000
+24. Alat Chlorine Per Sampel 65,000
 25. Alat Zat padat Terendapkan
-III Alat Khusus:
-Per Sampel 130,000
-1. Alat COD
-Per Sampel 130,000
-2. Alat BOD
-Per Sampel 35,000
-3. Alat DO
-4. Alat Organik (KMnO4) Per Sampel 65,000
-5. Alat Detergent (ekstract carbon Per Sampel 100,000
-Chloroform)
-6. Alat Minyak dan lernak Per Sampel 195,000
+III Alat Khusus: Per Sampel
+130,000
+1. Alat COD Per Sampel 130,000
+2. Alat BOD Per Sampel 35,000
+3. Alat DO Per Sampel 65,000
+4. Alat Organik (KMnO4) Per Sampel 100,000
+5. Alat Detergent (ekstract carbon
+Chloroform) Per Sampel 195,000
+6. Alat Minyak dan lernak
 164
 
-Per Sampel 195,000
-7. Alat Minyak nabati
+7. Alat Minyak nabati Per Sampel 195,000
 8. Alat Minyak Mineral Per Sampel 195,000
-Per Sampel 100,000
-9. Alat Phenol
-10. Alat Cyanida Per Sampel 65,000
-11. Alat Silikat (SI O2) Per Sampel 65,000
-12. Alat Senyawa aktif biru metilen Per Sampel 65,000
+9. Alat Phenol Per Sampel
+100,000
+10. Alat Cyanida Per Sampel
+65,000
+11. Alat Silikat (SI O2) Per Sampel
+65,000
+12. Alat Senyawa aktif biru metilen Per Sampel
+65,000
 (Surfaktan)
 13. Alat TOC (Total Organik Carbon) Per Sampel 260,000
-IV Alat PemeriksaanMikrobiologi dan Biologi
+IV
+Alat PemeriksaanMikrobiologi dan Biologi
 1. Alat Escherchia Coli Per Sampel 325,000
-Per Sampel 325,000
-2. Alat Fecal Coliforn
-3. Alat MPN Fecal Coliforn Per Sampel 325,000
+2. Alat Fecal Coliforn Per Sampel
+325,000
+3. Alat MPN Fecal Coliforn Per Sampel
+325,000
 4. Alat MPN Coliforn Per Sampel 325,000
-Per Sampel
-5. Alat Benthos
+5. Alat Benthos Per Sampel
 150,000
-Per Sampel
-6. Alat Plankton
+6. Alat Plankton Per Sampel
 195,000
-V Alat Pemeriksaan Logam :
-Per Sampel 130,000
-1. Alat Besi (Fe)
-Per Sampe! 130,000
-2. Alat Cadmium (Cd)
-Per Sampel 130,000
-3. Alat Timah Hitam (Pb)
-Per Sampel 130,000
-4. Alat Tembaga (Cu)
-Per Sampel 130,000
-5. Alat Seng (ZN)
-Per Sampel 130,000
-6. Alat Chorium Total (Cr)
+V
+Alat Pemeriksaan Logam :
+1. Alat Besi (Fe) Per Sampel 130,000
+2. Alat Cadmium (Cd) Per Sampe! 130,000
+3. Alat Timah Hitam (Pb) Per Sampel 130,000
+4. Alat Tembaga (Cu) Per Sampel 130,000
+5. Alat Seng (ZN) Per Sampel 130,000
+6. Alat Chorium Total (Cr) Per Sampel
+130,000
 7. Alat Chorium (Cr+6) dan Cr+3) Per Sampel 130,000
-Per Sampel 130,000
-8. Alat Aluminium (Al)
-Per Sampel 130,000
-9. Alat Kalium (K)
+8. Alat Aluminium (Al) Per Sampel 130,000
+9. Alat Kalium (K) Per Sampel 130,000
 10. Alat Kalsium (Ca) Per Sampel 130,000
-Per Sampel 130,000
-11. Alat Magnesium (Mg)
-Per Sampel 130,000
-12. Alat Mangan (Mn)
+11. Alat Magnesium (Mg) Per Sampel 130,000
+12. Alat Mangan (Mn) Per Sampel 130,000
 13. Alat Natrium (Na) Per Sampel 130,000
 14. Alat Nikel (NI) Per Sampel 195,000
 15. Alat Selenium (Se) Per Sampel 325,000
 16. Alat Air Raksa (Hg) Per Sampel 325,000
-17. Alat Arsen (As) Per Sampel 325,000
+17. Alat Arsen (As) Per Sampel
+325,000
 18. Alat Barium (Ba) Per Sampel 130,000
 165
 
@@ -8056,15 +7240,13 @@ Sampel
 Per Titik/ Per 170,000
 21. Alat Total Partikel (debu) Sampel
 B. Alat Pengujian khusus Pengukuran
-Per Titik, Per Sampling Emisi
-Per Titik/ Per 75,000
+Per Titik, Per Sampling Emisi Per Titik/ Per 75,000
 1. Alat Kadar air Sampel
 Per Titik/ Per 104,000
 2. Alat Laju Alir Gas Sampel
 Per Titik/ Per 565,000
 3. Alat Pengukuran Tekanan Dinamis Sampel
-Stack
-Per Titik/ Per 520,000
+Stack Per Titik/ Per 520,000
 4. Alat Pengukuran Tekanan Statis Sampel
 Per Titik/ Per 565,000
 5. Alat Temperatur Stack Sampel
@@ -8075,8 +7257,7 @@ Per Titik/ Per 565,000
 Per Titik/ Per 815,000
 8. Alat Kecepatan Alir Stack Sampel
 Per Titik/ Per 195,000
-C. Alat Pemeriksaan Udara Ambient
-Sampel
+C. Alat Pemeriksaan Udara Ambient Sampel
 Per Titik/ Per 104,000
 1. Alat Amonia (NH3) Sampel
 Per Titik/ Per 91,000
@@ -8094,27 +7275,21 @@ Per Titik/ Per 130,000
 Per Titik/ Per 130,000
 8. Alat Timah Hitam (Pb) Sampel
 Per Titik/ Per 195,000
-9. Alat Total Partikel Tersuspensi (TSP) -
-Sampel
-Debu
-Per Titik/ Per 91,000
+9. Alat Total Partikel Tersuspensi (TSP) - Sampel
+Debu Per Titik/ Per 91,000
 10. Alat Kecepatan Angin Sampel
 Per Titik/ Per 52,000
-11. Alat Temperatur dan Kelembapan
-Sampel
+11. Alat Temperatur dan Kelembapan Sampel
 Per Titik/ Per 169,000
-12. Alat Pengujian Oksigen (O2)
-Sampel
-13. Alat Safety Pengukuran Kebauan Per Titik/ Per 195,000
-Sampel
+12. Alat Pengujian Oksigen (O2) Sampel
+Per Titik/ Per 195,000
+13. Alat Safety Pengukuran Kebauan Sampel
 167
 
-VII Per Titik/ Per
-A. Alat Pengujian Kebisingan
+VII A. Alat Pengujian Kebisingan Per Titik/ Per
 Sampel
 1. Alat Kebisingan Lingkungan (Sound Per Titik/ Per 91,000
-Sampel
-Level Meter)
+Level Meter) Sampel
 9. Pemakaian Alat Laboratorium Massa
 NO JENIS LAYANAN/ALAT FREKUENSI TARIF (Rp)
 1 Batu Bidur 20 Kg Per Unit/hari 10.000.-
@@ -8389,8 +7564,7 @@ Lokasi : Kabupaten ...
 Kepemilikan : Pribadi
 SHST BG Sederhana : Rp 4.970.00O,-
 Indeks Lokalitas : O,3%.
-indeks 0,3 x 0,60 Kompleksitas Tidak
-Restoran
+Restoran indeks 0,3 x 0,60 Kompleksitas Tidak
 2,00 Sederhana
 fungsi 0,20 = 0,40 Permanensi Permanen
 X
@@ -8420,58 +7594,51 @@ HSpbg = Harga satuan retribusi prasarana Bangunan Gedung
 
 Indeks Prasarana Bangunan Gedung (I)
 Pemb. Rusak Rusak
-HARGA Sedang/Pekerjaan
-Baru Berat/Pekerjaan
-JENIS SATUAN Konstruksi Konstruksi
-NO BANGUNAN · SATUAN
-PRASARANA RETRIBUSI Sebesar 65% Sebesar 45%
-(Rp) Dari Bangunan Dari Bangunan
+HARGA
+Baru Berat/Pekerjaan Sedang/Pekerjaan
+JENIS SATUAN
+NO BANGUNAN · SATUAN Konstruksi Konstruksi
+PRASARANA RETRIBUSI
+Sebesar 65% Sebesar 45%
+(Rp)
+Dari Bangunan Dari Bangunan
 Gedung Gedung
-(3) (4) (5) (6) (7) (8)
-(1) (2)
-5.000 m 1,00 0,65x50% = 0,45x50% = 0,225
-Pagar
+(1) (2) (3) (4) (5) (6) (7) (8)
+Pagar 5.000 m 1,00 0,65x50% = 0,45x50% = 0,225
 0,325
-Konstruksi 1,00 0,65x50% = 0,45x50% = 0,225
-Taggul/ retaining 3.500 m
-1 pembatas/pengaman/ wall 0,325
-Penahan 1,00 0,65x50% = 0,45x50% = 0,225
-Turap batas 3.500 m
+Konstruksi
+Taggul/ retaining 3.500 m 1,00 0,65x50% = 0,45x50% = 0,225
+1 pembatas/pengaman/
+wall 0,325
+Penahan
+Turap batas 3.500 m 1,00 0,65x50% = 0,45x50% = 0,225
 kavling/persil 0,325
-5.000 m 2 1,00 0,65x50% = 0,45x50% = 0,225
-2 Konstruksi penanda Gapura
+2 Konstruksi penanda Gapura 5.000 m 2 1,00 0,65x50% = 0,45x50% = 0,225
 məsuk lokasi 0,325
 Gerbang 5.000 m 2 1,00 0,65x50% = 0,45x50% = 0,225
 0,325
-3.500 m 2 1,00 0,65x50% = 0,45x50% = 0,225
-Jalan
+Jalan 3.500 m 2 1,00 0,65x50% = 0,45x50% = 0,225
 0,325
-3.500 m 2 1,00 0,65x50% = 0,45x50% = 0,225*
-Konstruksi Lapangan upacara
-3 0,325
-Perkerasan
+Konstruksi Lapangan upacara 3.500 m 2 1,00 0,65x50% = 0,45x50% = 0,225*
+3
+Perkerasan 0,325
 Lapangan olahraga 3.500 m 2 1,00 0,65x50% = 0,45x50% = 0,225
 terbuka 0,325
-5.000 m  1,00 0,65x50% = 0,45x50% = 0,225
-4 Konstruksi
+4 Konstruksi 5.000 m  1,00 0,65x50% = 0,45x50% = 0,225
 perkerasan aspal, 0,325
 beton
-3.500 m 2 1,00 0,65x50% = 0,45x50% = 0,225
-5 Konstruksi
+5 Konstruksi 3.500 m 2 1,00 0,65x50% = 0,45x50% = 0,225
 perkerasan grassblock 0,325
-5.000 m  1,00 0,65x50% = 0,45x50% = 0,225
-Jembatas
+Jembatas 5.000 m  1,00 0,65x50% = 0,45x50% = 0,225
 Konstruksi 0,325
-6 Box culvert 5.000 m 2 1,00 0,65x50% = 0,45x50% = 0,225
-penghubung
+6
+penghubung Box culvert 5.000 m 2 1,00 0,65x50% = 0,45x50% = 0,225
 0,325
-5.000 m 2 1,00 0,65x50% = 0,45x50% = 0,225
-7 Konstruksi
+7 Konstruksi 5.000 m 2 1,00 0,65x50% = 0,45x50% = 0,225
 penghubug pembatas 0,325
 
 antar gedung
-Konstruksi 5.000 m2 1,00 0,65x50% = 0,45x50% = 0,225
-8
+8 Konstruksi 5.000 m2 1,00 0,65x50% = 0,45x50% = 0,225
 penghubung 0,325
 (jembatan
 penyebarangan
@@ -8485,18 +7652,17 @@ Konstruksi 0,325
 10 kolam / reservoir Kolam pengolahan 5.000 m 2 1,00 0,65x50% = 0,45x50% = 0,225
 bawah tanah air reservoir 0,325
 dibawah tanah
-Konstruksi septitank 3.500 m2 1,00 0,65x50% = 0,45x50% = 0,225
-11
+11 Konstruksi septitank 3.500 m2 1,00 0,65x50% = 0,45x50% = 0,225
 sumur resepan 0,325
 Menara resorvoir 30.000 Per 5 m2 1,00 0,65x50% = 0,45x50% = 0,225
 0,325
-12 Konstruksi menara 30.000 Per 5 m2 1,00 0,65x50% = 0,45x50% = 0,225
-Cerobong
+12 Konstruksi menara
+Cerobong 30.000 Per 5 m2 1,00 0,65x50% = 0,45x50% = 0,225
 0,325
 13 Könstruksi menara 30.000 Per 5 m 2 1,00 0,65x50% = 0,45x50% = 0,225
 air 0,325
-1,00 0,65x50% = 0,45x50% = 0,225
-Tugu 300.000
+Tugu 1,00 0,65x50% = 0,45x50% = 0,225
+300.000
 0,325
 Patung 300.000 1,00 0,65x50% = 0,45x50% = 0,225
 0,325
@@ -8505,8 +7671,7 @@ Di dalam persil 500.000 1,00 0,65x50% = 0,45x50% = 0,225
 0,325
 Di luar persil 500.000 1,00 0,65x50% = 0,45x50% = 0,225
 0,325
-Instalasi listrik 5.000 Unit (luas 1,00 0,65x50% = 0,45x50% = 0,225
-15 Konstruksi
+15 Konstruksi Instalasi listrik 5.000 Unit (luas 1,00 0,65x50% = 0,45x50% = 0,225
 instalasi/gardu listrik maksimum 10 0,325
 m2 dikenakan
 biaya tambahan
@@ -8540,10 +7705,10 @@ Ketinggian 25-50 m 7.500.000 Unit 1,00 0,65x50% = 0,45x50% = 0,225
 0,325
 Ketinggian 51-75 m 15.000.000 Unit 1,00 0,65x50% = 0,45x50% = 0,225
 0,325
-19 1j standing tower 1,00 0,65x50% = 0,45x50% = 0,225
-Ketinggian 76-100 22.500.000 Unit
-dengan konstruksi 3- 0,325
-m
+19 1j standing tower
+Ketinggian 76-100 22.500.000 Unit 1,00 0,65x50% = 0,45x50% = 0,225
+dengan konstruksi 3-
+m 0,325
 4 kaki
 Ketinggian 101-125 30.300.000 Unit 1,00 0,65x50% = 0,45x50% = 0,225
 m 0,325
