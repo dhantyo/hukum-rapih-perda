@@ -2284,13 +2284,10 @@ Inaisie 15000
 11 Priayanan Rawat Cawat Dartiret
 (Besaran Tarif Penciksaan Rent Dorurae 2 X Rawat
 Jalan Poliklinik)
-Pemerikomen Doktor Sposialis 40000 Per Tesourikasan
-17
+17 Pemerikomen Doktor Sposialis 40000 Per Tesourikasan
 18. Denriksaan Dokter Umum 30000 Der Pomeriksann
-30000 Per Tindakan
-19 Tindaken Tnlcter Spesialis
-20000 Her Tindakan
-20. Tindakan Dokrer imum
+19 Tindaken Tnlcter Spesialis 30000 Per Tindakan
+20. Tindakan Dokrer imum 20000 Her Tindakan
 IV | Helayanan Rowert Inap Sedicatars.
 (One Day Care, Tanpa Makan)
 21. Pemeriksaan Dokter Spesinlis 30000 Rawat Sieng Hari
@@ -2466,8 +2463,7 @@ NO JENIS PHLAYANAN KESEHATAN RETRIBUSI KETERANGAN
 TARIF
 NO JENIS PELAYANAN KESEHATAN RETRIBUSI KETERANGAN
 (RP)
-1 2
-3
+1 2 3
 VIII Pelayanan Penunjang Medik
 1. Radiologi
 (60 Potu Thurale | Posisi 30000
@@ -2635,8 +2631,7 @@ IX Pelgyanan Rchabilitasi Medik/Fisioterapi
 TARIF
 NO JENIS PELAYANAN KESEILATAN RETRIBUSI KETERANGAN
 (Rp)
-1 2 J
-4
+1 2 J 4
 x Pelayanan Penunjang Non Modik
 Pelovanen Alubulan:
 302 Pemakalan Dalam Rota/am 75000
@@ -2734,7 +2729,8 @@ b.3 Ultsasund therapy 15.000
 Keterangan :Tarif rawat jalan disamskan dengun tarif kelas I
 B. TARIF PELAYANAN ASUHAN KEPERAWATAN
 hode
-(Pelayemen Kaua. Pelayanan Tarif Get
+Kaua. Pelayanan Tarif Get
+(Pelayemen
 3. 4.
 2.01 PKLAYANAN ASUHAN KKPKRAWATAK KELAS T/II
 Ingeksi (M
@@ -2766,7 +2762,8 @@ PELAYANAN ASITHAN KHPERAWATAN KELAS TII
 13. Merangkas rumbus. 6.000
 1.
 C. TARIF PELAYANAN PENUNJANG MEDIK
-Kne Tatif Tart Kelas
+Tatif Tart Kelas
+Kne
 Nasua Pelayanan Kelas III Ket
 Pelayaneu
 III
@@ -2911,8 +2908,7 @@ a. Prikodiagrestik eedertans
 8.4 AM 20.000 15,000
 20.000 15.000
 9.6. Wasdaorthis quest 20.000 15,000
-2.7. Logika verhal 20.000 15.000
-4
+2.7. Logika verhal 4 20.000 15.000
 L. Palkodisgnostik sedeng
 5.1 Test paitte 28.000 15.000
 b. 2. Warteg tear 25.000 15.000
@@ -3132,14 +3128,12 @@ b) ikäraksi granulusi 36,000 13,000 24.000 75,000
 11) Aspirasti oracinaton 36,000 15,000 24,00 75 000
 
 IAKA IASA PELAYANAN
-NO URAIAN
-TARIF
+NO URAIAN TARIF
 SARANA HERSAMA MEDIS
 -
 L. POLIRLINIK JANTUNG 15,000 15,000 20,000 50,000
 M. POLKIINIK ORTHOMEDI 15,000 15,000 20,000 50,000
-2. PELAYANAN IGD 24,000 5,000 16,000
-45,000
+2. PELAYANAN IGD 24,000 5,000 16,000 45,000
 3. RAWAT NGENAP
 - KBLAS SUITE ROOM (AL-IKHLAS) 0.000 50,00 150,000 1,100,000
 - KELAS LTAMA • A (SUPER VIP) 600,000 30,009 120,000 750,000
@@ -3147,8 +3141,7 @@ M. POLKIINIK ORTHOMEDI 15,000 15,000 20,000 50,000
 -KELASI-A 300,000 20,000 90,000 410,000
 - KELAST-B 250,000 15,000 90.000 355,000
 - KELAS I 150,000 10,000 70,000 230.000
-- KILAS III 100,000 7.54%) $0,000
-137.500
+- KILAS III 100,000 7.54%) $0,000 137.500
 -RANIANG BABY 100,000) 7,500
 - RANJANG ANAK 11,0000 7,500
 4. RAWATKHUSLS
@@ -3169,8 +3162,7 @@ BERSAMA MEDIS
 6. К.АУП 200,000 20,000 560,000 780, DIX
 2. TARIE KURTT
 JASA PELAYANAN
-NO L R A T A N JASA SARANA TARIF
-MENS
+NO L R A T A N JASA SARANA MENS TARIF
 BURSAMA MEDIS
 ANASTHESI
 1. SUITE ROOM 600,000. 138,000 1.224,1881 408,000 2,370,000
@@ -3222,9 +3214,8 @@ d. Operasi Khusus 975,001 205,000 2,415,000 $05,000 4,400,000
 D. TARIF PELAYANAN OPERASI THT
 JASA PELAYANAN
 JASA
-NO L R A T A N TARIF
-SARANA MEDIS
-BERSAMA MEDIS
+NO L R A T A N MEDIS TARIF
+SARANA BERSAMA MEDIS
 ANASTHESI
 1. SUITE ROOM
 a. Opcrasi Kecil 1.692,000 372,000 2.760.000 1,380,000 6.,204,000
@@ -3300,8 +3291,7 @@ untuk semua kelas dan jonis operasi
 T. TARIF PELAYANAN BEDAH UROLOGI
 IASA PHLAYANAN
 JASA
-NO U R A I A N
-MEDIS TARIF
+NO U R A I A N MEDIS TARIF
 SARANA BERSAMA MEDIS
 ANASTHESI
 1. SUTTE ROOM
@@ -3514,8 +3504,7 @@ V Protein Kuantitatif .. 17,100 2,000 1,900 21,000
 
 J. TARIF PATOLOXH ANATOMI
 IASA JASA PELAYANAN
-NO U RA I AN
-TARIF
+NO U RA I AN TARIF
 SARANA DBERSAMA MEDIS
 1 Pemeriksaan Histopatologi :
 8, Jaringan Besar 160,000 240,000 400,000
@@ -3533,8 +3522,8 @@ a. Biopsi Aspirasi 92,000 138,000 230,000
 b. Biopsi Aspirasi Cito 120,000 180,00 300,000
 c. Biopsi Aspirasi (rgan Dalam 200,000 300,000 SOOLODO
 E. TARIF RADIOLOGI
-NO JASA JASA PELAYANAN
-U R A I AN TARIF
+JASA JASA PELAYANAN
+NO U R A I AN TARIF
 SARANA (BERSAMA MEDIS.
 A Radiologi Tanpa Kontras
 1 Scheadol (AP / Lateral) 103,600 2,000 44.400 150,000
@@ -3556,8 +3545,8 @@ A Radiologi Tanpa Kontras
 17 Cervical 124,600 2,000 53,400 180,000
 18 Toracal 124,600 2,000 53,400 180,000
 
-NO IASA JASA PELAYANAN
-U R A I A N TARIF
+IASA JASA PELAYANAN
+NO U R A I A N TARIF
 SARANA BERSAMA MEDIS
 19 Numbat 124,600 2,000 53,400 180,000
 20) Thoraco Lunbel 124,600 2,000 53,400 180,000
@@ -3655,15 +3644,13 @@ F VACUM COMPRESSION THERAPI 45,900 2.000 5,100 $3,000
 
 M. TARIF HEMODIALISA
 IAA JASA PELAYANAN
-NO U R A T A N
-TARIF
+NO U R A T A N TARIF
 SARANA BERSAMA MEDIS
 -
-A TARIF IAEMODALISE ... 480,000 120,000
-600,000
+A TARIF IAEMODALISE ... 480,000 120,000 600,000
 N. E N D O S C O P Y
-NO JASA JASA PHLAYANAN
-O R A T A N TARIF
+JASA JASA PHLAYANAN
+NO O R A T A N TARIF
 SARANA BERSAMA MEDIS
 1 Castrosoupy 275,000 275,000 $50,000
 2 Endoscopy 275,000 275,000 550,000
@@ -3702,11 +3689,9 @@ g. Ambif darah ko PMI jalan DuriawPirngudi .. 60,000
 
 P. TARIF PELAYANAN KESEHATAN LAINNYA
 LASA JASA PELAYANAN
-NO U R A I A N
-TARIF
+NO U R A I A N TARIF
 SARANA BERSAMA MEDIS
-1 Intubusi di ICU . 10,000
-400,00)
+1 Intubusi di ICU . 10,000 400,00)
 2. Kumbah Lambung . 10,000 400.000
 3 Gianti Verban:
 a. Suite Al-khlas . 10,000 90,000
@@ -3766,12 +3751,10 @@ DINAS PRINDUSTRIAN DAN PERDAGANGAN PROVINSI SUMATERA UTARA
 A. TARIF RETRIBUSI
 TERA TERA ULANG
 PENGUILANN/ PENGUJAN/
-60. TRAEAN SANJAN PENGESAHAN/
-PENNUSTIRAN PHNOESAHAN/ PENIUSTRAN
+60. TRAEAN SANJAN PENGESAHAN/ PENNUSTIRAN PHNOESAHAN/ PENIUSTRAN
 PEMEATALAN IEMBATALAN
 Taril (g) Tarit Ap Turif [Rp| Tant Ap
-1 4
-5 6
+1 4 5 6
 A Hiaya Tera dun Teen Uling
 1 URURAN PANJANG
 8. Sampai dengen 9 of  Fitch 4.000 2.000
@@ -3921,17 +3904,13 @@ Untuka setion media ui
 11 Sampai dengan 25 m3 /h Bush 80.000 40.000 80,000 80.000
 2) Lobin dai 25 m3/b Bunh
 - didung srhegel berikel. :
-8. 25 00 / h pretana. ROX 10.000 80.000
-80,000
-b. sclebsibmys dan 25 m3 /h Ruah 4.000
-4.000
+8. 25 00 / h pretana. ROX 10.000 80.000 80,000
+b. sclebsibmys dan 25 m3 /h Ruah 4.000 4.000
 sempel deugan 100
 100/h, sotiep 63/11
-c. salchibanya dari 500 Bamh 2,000 2.000
-2.000
+c. salchibanya dari 500 Bamh 2,000 2.000 2.000
 13 /h setiap 3/n
-d. sciebihnya dar Sll 1034, Bush 1.000 1.006
-1.000
+d. sciebihnya dar Sll 1034, Bush 1.000 1.006 1.000
 setiap 3/h
 Engian-began dari ma a
 dihitung salu and h
@@ -4738,8 +4717,7 @@ No Urulan Parameter Mctoda Turis (p)
 Uji/dasa
 A FISIK
 I Filth SN1 01-2372.7-2006 23.000
-SNL 01-2346-2006 20.000
-2. Organoleptile
+2. Organoleptile SNL 01-2346-2006 20.000
 3 Bobot Tuntas SNI 01-2372.2-2006 20.000
 4 Suhu Pusat SN 01-2372.1-2006 20.000
 5 Fisik kuleng SNT 01-2372,4-2006 25.000
@@ -4748,41 +4726,25 @@ B MIKROBIOLOGI
 Aerob)
 2 TPC Anacrob (ALT SNI 01/2332.3-2006 40.000
 Anacrob)
-INF 01-2332.1-2006, Membrane Filter 25.000
-3. Coliform
-FDA-BAM 6(h E1.1984 25.000
-4. Fascul coliform
-SN 01-2332.1-2006, 150) 11860-2/ Membrun Filter 60,000
-5. Escherichia cnli
-SNT 01-2332,2-2006/ 190 6579 60.000
-6. Salmonalla sp
-SNI 01-2332.4-2006 60,000
-7. Vibrio cholerac
-SNI 01-2332,5-2006 80.000
-8. Vibrio
+3. Coliform INF 01-2332.1-2006, Membrane Filter 25.000
+4. Fascul coliform FDA-BAM 6(h E1.1984 25.000
+5. Escherichia cnli SN 01-2332.1-2006, 150) 11860-2/ Membrun Filter 60,000
+6. Salmonalla sp SNT 01-2332,2-2006/ 190 6579 60.000
+7. Vibrio cholerac SNI 01-2332.4-2006 60,000
+8. Vibrio SNI 01-2332,5-2006 80.000
 para haemolyticus
-SNI 01 2338-1991 60,000
-9 Staphylococous
+9 Staphylococous SNI 01 2338-1991 60,000
 aurens
-N 01-2336-1991 80.000
-10 Shigiella sp.
-SNI 01-2342-1901/ Rapid Tost 80.000
-11 Listeria sp.
-SN1 01-2330-1991 80,000
-12 Cbstridium sp
-SNI 01-2332.6-2009 20.000
-13. Parasit cucing,
+10 Shigiella sp. N 01-2336-1991 80.000
+11 Listeria sp. SNI 01-2342-1901/ Rapid Tost 80.000
+12 Cbstridium sp SN1 01-2330-1991 80,000
+13. Parasit cucing, SNI 01-2332.6-2009 20.000
 c KIMIA
-SNI 01-2354.4-2006 80.000
-1 Prolein
-SN 07-2364-3-2006 80.000
-2 Lemak
-SNI 01-2354,1-2006 40.000
-3 Ahu
-SNI 01 2354.2-2006 30.000
-4 Air
-SNI 01-2359-1991 30.000
-5 Garam
+1 Prolein SNI 01-2354.4-2006 80.000
+2 Lemak SN 07-2364-3-2006 80.000
+3 Ahu SNI 01-2354,1-2006 40.000
+4 Air SNI 01 2354.2-2006 30.000
+5 Garam SNI 01-2359-1991 30.000
 
 6 Thi Methyl Ammine (SNI 01-4499-1998 60,000
 TMA
@@ -4935,8 +4897,7 @@ No Nama Ruang Siang Malam Siang-Malam
 1 G. Juang Berastagi Rp. 50.000, Rp. 100.000,- Rp, 125.000,-
 2 Karungguan Bolon atas Rp. 500.000,- Rp. 750.000,-
 Parapat (Convention
-bawah Rp. 50.000,- Rp. 100.000,- Rp. 125.000,-
-Hallj
+Hallj bawah Rp. 50.000,- Rp. 100.000,- Rp. 125.000,-
 Atas- Rp. 400.000,- Rp. 600.000,- Rp. 875.000.-
 bawah
 3 Balai Penataran Rp. 50.000,- Rp. Rp. 100.000,-
@@ -4976,21 +4937,17 @@ Minyak Daun Cengkeh Contoh Rp. 55.000,-
 12. Minyak Cenduna Continh Rp. 55.000,-
 13 Tado Putih Contak Rp. 40.000,-
 14 Lada Hitam Contoh Rp. 40.000,-
-Pala Contake Rp. 20.000,-
-25
+25 Pala Contake Rp. 20.000,-
 16 Pali Contoh Rp. 20.000,-
 17. Caasia Indoncsia Centoh Rр. 75.00X),
 18 Kopi Contoh Rp. 40.00X,-
 14 Partili Contah Кр. 40.000,
 20 Biji Kakao Contol Rp. 40.000,-
-Biji Pinnng Bukan Obat Contoh Rp. 25.000,-
-21
+21 Biji Pinnng Bukan Obat Contoh Rp. 25.000,-
 23. Air Minum Dalam Kemasan (AMDK) Conich Rp. 75.000,-
-Garato Beryridiums Contoh Rp. 75.000,-
-23
+23 Garato Beryridiums Contoh Rp. 75.000,-
 24 Pupak Curitin Ep, 75.000,-
-Tepurig Terigu Coninh Rր. 75.000,-
-25 1
+25 1 Tepurig Terigu Coninh Rր. 75.000,-
 26 Fengujian Karer dan Barang dadi Karet
 o. Pengujian Organoleptik Visual per karakteristik uji. Contoh Rp. 30.000,
 b. Pengujian Kimin per karakleriatik uji. Rp. 75.000,-
@@ -5013,13 +4970,11 @@ b. Pengujian Mikrohiologi per karakteristik uji. Rp. 65.000.-
 2. Pongujian Kimia per karakteristik uji. Rp. 10.000.-
 b. Pengujiun Kisika – Melomik per karakteristik ujs. 1р. 30.000,-
 32 Pengujian Mainan Anak
-Pengujian Kimla per karakteristik ujü. Rp. 75.000,-
-a
+a Pengujian Kimla per karakteristik ujü. Rp. 75.000,-
 b. Pengujian Risika - Mekanik por karakteristik Uji Ro, 50.000,-
 33 Pengujian Minyak dlan Lemak
 a. Pengujian trganoleptik Visual per karakteristik uji. Rep. 25.000,-
-Rp. 75.000,-
-b. Pengujian Kimin per karakteristik uji.
+b. Pengujian Kimin per karakteristik uji. Rp. 75.000,-
 Pengujian Pisika – Mekanik per karakteristik uji. Rp. 23.000,
 34 Produk Bush-Bush, Suyuran - sayaran Cluban dan Produk
 Bejenis
@@ -5029,8 +4984,7 @@ b. Pengujiun Kimia per karakteristik uji. Rp. 65.000,-
 35  Biji-Bijian, Sercal dan Karang Katangan
 a. Pengujian Organoleptik - Visual per kunkteristik uji. Rp. 25.000,-
 b. Pengujian Kimia Per Karakteriadik Uji. Rp. 66.000,
-Rp. 25.000,-
-c. Pengujian Pisika – Melanik per karakteristik uji.
+c. Pengujian Pisika – Melanik per karakteristik uji. Rp. 25.000,-
 1
 
 36 Tepung- tepungan dan Produk Sejenis
@@ -5087,15 +5041,11 @@ uji
 a. Pengujian Residu per denia Pestisida. Rp. 75.000,-
 h. Pengujian Formulusi per Bahan Aktif Кp. 75.000,-
 6. Pengujian Vitamin per karakteristik uji. Rp. 75.000,-
-Rp, 75.000,-
-7. Garam berradium
+7. Garam berradium Rp, 75.000,-
 B. Pupuk Rp. 73.000,-
-Rp, 75,000,-
-9. Topung Tengu
-Rp. 75.000,-
-10, Bun
-Rp, 75.000,-
-11. Lampu Suutaliant
+9. Topung Tengu Rp, 75,000,-
+10, Bun Rp. 75.000,-
+11. Lampu Suutaliant Rp, 75.000,-
 
 K. DINAS KOMUNIKASI DAN INFORMATIKA PROVINSI SUMATERA UTARA
 1. Retribusi Pemanfaatan Gcdung Milik Pemerintah Provinsi untuk keperluan
@@ -5155,15 +5105,13 @@ Np. 250.000,- Rp. 130.000,- Untuk Umum
 Rp. 250.000,- Rp. 150.000,- Unuk Umum
 12 Mess Pangururan Rp. 150.000,- Rp. 100.000,- Unluk Pegawei
 Rp. 250.000,- Ep. 150.000,- Untuk Umum
-1 Mesa Parsoburan Rp. 100.000,- Untuk Pegawai
-13
+13 1 Mesa Parsoburan Rp. 100.000,- Untuk Pegawai
 Rp. 150,000,- Untuk Umum
 14 Moss Aek Rengul Pangururan Rp. 100.000,- Untuk Pegawui
 Rp. 150.000. Untale Umum
 15 Mens Burus Rp. 150,000,- Кр. 100.000,- Untuk Peguwai
 Rp. 250.000, Rp. 130,000,- Untuk Umura
-Mess Gumng Tue Rp. 150.000, Rp. 100.000,- Untuk Pegawai
-16
+16 Mess Gumng Tue Rp. 150.000, Rp. 100.000,- Untuk Pegawai
 Np. 250.000,- Rp. 150.000,- Untak Umum
 
 17 |Mesa Sipirok Rp. 150.000.- Кр. 100.000,- Untuk Peguwui
@@ -5474,8 +5422,8 @@ LAMPIRAN XII PERATURAN DAERAH PROVINSI SUMATERA UTARA
 NOMOR 6 TAINUN 2013
 TANGGAL 13 SEPTEMBER 2013
 RETRIBUSI IZIN USAHA PERIKANAN
-BESARNYA RETRIBUSI
-NO JENIS USAHA DAN ALAT TANGKAP
+NO BESARNYA RETRIBUSI
+JENIS USAHA DAN ALAT TANGKAP
 (Rp/GT)
 I 3
 A. SURAT IZIN USAHA PERIKANAN (SIUP)

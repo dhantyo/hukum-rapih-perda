@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/300072/PERBUP%20NOMOR%2024%20TAHUN
 sha256: 219f577449f082b0ae7fe664b58650abc109c08e1876e0f9d0cc583f150c4071
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 157
 ocr:
   engine: indra
