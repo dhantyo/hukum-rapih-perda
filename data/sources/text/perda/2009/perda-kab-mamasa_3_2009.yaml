@@ -6,8 +6,10 @@ bpk_url: https://peraturan.bpk.go.id/Download/65788/Perda%20Mamasa%20Tahun%20200
 sha256: c28cc6fd03220ac0498fb419216e8c34abf4325a286d014d1026864375cdb61d
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 23
+sheets: {1: 32, 2: 40, 3: 40, 4: 39, 5: 32, 6: 42, 7: 37, 8: 35, 9: 37, 10: 36, 11: 37, 12: 37, 13: 40,
+  14: 34, 15: 35, 16: 38, 17: 37, 18: 39, 19: 38, 20: 36, 21: 42, 22: 31}
 quality:
   words: 7622
   known: 0.993

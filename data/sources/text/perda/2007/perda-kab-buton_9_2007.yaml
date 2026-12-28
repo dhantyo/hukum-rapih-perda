@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/399714/Perda%20Buton%209-2007%20OT
 sha256: 8466aafa351ccdd130d4b8ebe4cf9106823b91c2d09e52c7f497cc7dce8388a5
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 5
+sheets: {1: 25, 2: 32, 3: 31, 4: 30, 5: 29}
 quality:
   words: 1260
   known: 0.997

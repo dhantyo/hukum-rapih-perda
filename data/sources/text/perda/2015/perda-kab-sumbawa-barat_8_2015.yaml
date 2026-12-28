@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/15621/Perda-No.-8-Tahun-2015.pdf
 sha256: 75b6b980edd07eaa67241de2c06ee13822abb995610a86200b53aa9a5ca295d2
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 5
+sheets: {1: 31, 2: 14, 3: 47, 4: 66}
 quality:
   words: 871
   known: 0.982

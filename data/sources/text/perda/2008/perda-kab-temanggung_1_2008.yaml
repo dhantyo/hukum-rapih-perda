@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/334402/PERDA_kab__No_1_Tahun_2008_
 sha256: 90c3af1f0763e69d5c7415e9c9a11bd6b2b9e7808e28593a9e824d78bcdf7954
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 10
+sheets: {1: 35, 2: 41, 3: 53, 4: 42, 5: 38, 6: 36, 7: 58, 8: 36, 9: 41, 10: 15}
 quality:
   words: 2532
   known: 0.987

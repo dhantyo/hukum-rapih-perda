@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/269390/384.%20Perda-no-02-tahun-20
 sha256: c87ccd9196b62f8a5116e5cef7079b33bc4f5ba2ad0566e300bf84d34455f566
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 7
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7]
+  pages: [1, 2, 3, 4, 5, 6]
   head_cut: []
   edge_rows: {}
 quality:
