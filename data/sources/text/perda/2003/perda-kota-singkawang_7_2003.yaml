@@ -6,11 +6,17 @@ bpk_url: https://peraturan.bpk.go.id/Download/70508/Perda%20no.%207-2003%20ttg%2
 sha256: 1ecbeaccb29da1e2457140c3ecceef9bf848fcb1f9d615fb06843eb31ffdef49
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
 quality:
-  words: 3546
-  known: 0.996
+  words: 3527
+  known: 0.991
   low_pages: []
   doubtful_pages: []
   blank_pages: []

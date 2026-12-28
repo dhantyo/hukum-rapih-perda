@@ -6,8 +6,10 @@ bpk_url: https://peraturan.bpk.go.id/Download/350396/Peraturan-Nomor-18-Tahun-20
 sha256: b5ea4ee1edb42cd39eeae3bf4bc0cdb1dabf8e03de45abdb23295272a1ac3b7b
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 22
+sheets: {2: 36, 3: 32, 4: 32, 5: 29, 6: 26, 7: 27, 8: 23, 9: 28, 11: 31, 12: 27, 13: 33, 14: 27, 15: 28,
+  16: 28, 17: 32, 18: 31, 19: 27, 20: 32, 21: 28}
 ocr:
   engine: indra
   version: 1

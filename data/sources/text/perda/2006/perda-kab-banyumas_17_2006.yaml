@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/245541/perda%20no%2017%20tahun%202
 sha256: b5ee500d27592853f52df1233d5c7c3ebf9a971739063de65faef0ef4135efb2
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 10
+sheets: {1: 7, 2: 38, 3: 37, 4: 30, 5: 26, 6: 30, 7: 26, 8: 28, 9: 37}
 ocr:
   engine: indra
   version: 1
