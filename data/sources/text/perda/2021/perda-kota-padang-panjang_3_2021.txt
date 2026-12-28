@@ -1246,24 +1246,24 @@ Organisasi : 5.02.0.00.0.00.02 BADAN PENGELOLA KEUANGAN DAERAH
 Sebelum Sesudah Dasar
 Kode Rekening Uraian Bertambah/(Berkurang) Hukum
 Perubahan Perubahan
-Belanja Barang dan 581.166.400 0
-5 02 5.02.0.00.0.00.02.00 01 2.08 04 5 1 02 581.166.400
+Belanja Barang dan
+5 02 5.02.0.00.0.00.02.00 01 2.08 04 5 1 02 581.166.400 581.166.400 0
 Jasa
 Pemeliharaan Barang
-Milik Daerah Penunjang 399.213.000 11.845.000
-5 02 5.02.0.00.0.00.02.00 01 2.09 00 387.368.000
+Milik Daerah Penunjang
+5 02 5.02.0.00.0.00.02.00 01 2.09 00 387.368.000 399.213.000 11.845.000
 Urusan Pemerintahan
 Daerah
 Penyediaan Jasa
 Pemeliharaan, Biaya
-Pemeliharaan dan Pajak 272.798.000 (150.000)
-5 02 5.02.0.00.0.00.02.00 01 2.09 01 272.948.000
+Pemeliharaan dan Pajak
+5 02 5.02.0.00.0.00.02.00 01 2.09 01 272.948.000 272.798.000 (150.000)
 Kendaraan Perorangan
 Dinas atau Kendaraan
 Dinas Jabatan
 5 02 5.02.0.00.0.00.02.00 01 209 01 5 1 BELANJA OPERASI 272.948.000 272.798.000 (150.000)
-Belanja Barang dan 272.798.000
-5 02 5.02.0.00.0.00.02.00 01 2.09 01 5 1 02 272.948.000 (150.000)
+Belanja Barang dan
+5 02 5.02.0.00.0.00.02.00 01 2.09 01 5 1 02 272.948.000 272.798.000 (150.000)
 Jasa
 Pemeliharaan Peralatan
 5 02 5.02.0.00.0.00.02.00 01 2.09 06 55.000.000 66.995.000 11.995.000
@@ -1290,8 +1290,8 @@ Jumlah Penerimaan Pembiayaan 27.000.000.000 50.810.925.556 23.810.925.556
 PENGELUARAN
 5 02 5.02.0.00.0.00.02.00 00 0.00 00 6 2 0 0 0
 PEMBIAYAAN
-Penyertaan Modal 0
-5 02 5.02.0.00.0.00.02.00 00 0.00 00 6 2 02 0 0
+5 02 5.02.0.00.0.00.02.00 00 0.00 00 6 2 02 Penyertaan Modal
+0 0 0
 Daerah
 Jumlah Penerimaan Pengeluaran 0 0 0
 Walikota Pedang Panjang
@@ -1501,8 +1501,8 @@ Pelaksanaan Koordinasi di
 Bidang Kewaspadaan Dini,
 Kerjasama Intelijen,
 Pemantauan Orang Asing,
-8 01 8.01.1.05.0.00.01.0000 06 2.01 04 Tenaga Kerja Asing dan
-365.960.000 310.163.200 (55.796.800)
+Tenaga Kerja Asing dan
+8 01 8.01.1.05.0.00.01.0000 06 2.01 04 365.960.000 310.163.200 (55.796.800)
 Lembaga Asing, Kewaspadaan
 Perbatasan Antar Negara,
 Fasilitasi Kelembagaan Bidang
@@ -1557,40 +1557,26 @@ DIY AMRAN, BBA
 p anjang sind komendagri.go.id/daerah/main ? n2 7 d FISCAXTS ml. Po 7 ilJSEQTik6/SF Gkig EEPYho Thn? ZBIQ Vip PUlih / PBBaxho DZ 11054 Fax 7949200m 1 GSEkbYouPH7NDK Qay G Rbig C QNOL. 55/55
 
 Pengendalian
-Penduduk dan 1.832.954.950 196.340.000 0 0 2.029.294.950 32.930.342
-1.809.024.608 187.340.000 0 0 1.996.364.608
-07 02 2 14
+Penduduk dan
+07 02 2 14 1.809.024.608 187.340.000 0 0 1.996.364.608 1.832.954.950 196.340.000 0 0 2.029.294.950 32.930.342
 Keluarga
 Berencana
 08 PARIWISATA
-1.935.833.158 2.390.185.850 0 0 4.326.019.008 1.220.905.670
-829.163.338 2.275.950.000 0 0 3.105.113.338
-08 01 3 26 Pariwisata
+08 01 3 26 Pariwisata 829.163.338 2.275.950.000 0 0 3.105.113.338 1.935.833.158 2.390.185.850 0 0 4.326.019.008 1.220.905.670
 10 PENDIDIKAN
-11.508.325.677 0 0 32.724.904.723 2.293.755.302
-20.329.466.641 10.101.682.780 0 0 30.431.149.421 21.216.579.046
-10 01 1 01 Pendidikan
-Kepemudaan 8.088.096.000 21.716.077.662 0 0 29.804.173.662 617.548.250
-7.804.638.300 21.381.987.112 0 0 29.186.625.412
-10 02 2 19
+10 01 1 01 Pendidikan 20.329.466.641 10.101.682.780 0 0 30.431.149.421 21.216.579.046 11.508.325.677 0 0 32.724.904.723 2.293.755.302
+Kepemudaan
+10 02 2 19 7.804.638.300 21.381.987.112 0 0 29.186.625.412 8.088.096.000 21.716.077.662 0 0 29.804.173.662 617.548.250
 dan Olahraga
-161.255.000 0 0 0 161.255.000 80.000.000
-81.255.000 0 0 0 81.255.000
-10 03 2 22 Kebudayaan
-1.393.739.050 856.620.050 8.000.000 0 0 864.620.050 (529.119.000)
-1.393.739.050 0 0 0
-10 04 2 23 Perpustakaan
+10 03 2 22 Kebudayaan 81.255.000 0 0 0 81.255.000 161.255.000 0 0 0 161.255.000 80.000.000
+10 04 2 23 Perpustakaan 1.393.739.050 0 0 0 1.393.739.050 856.620.050 8.000.000 0 0 864.620.050 (529.119.000)
 PERLINDUNGAN
 11
 SOSIAL
-2.652.342.190 2.423.000.350 67.003.050 0 0 2.490.003.400 (162.338.790)
-2.618.545.690 33.796.500 0 0
-11 01 1 06 Sosial
+11 01 1 06 Sosial 2.618.545.690 33.796.500 0 0 2.652.342.190 2.423.000.350 67.003.050 0 0 2.490.003.400 (162.338.790)
 Pemberdayaan
 Perempuan
-380.000.000 402.780.900 0 0 0 402.780.900 22.780.900
-380.000.000 0 0 0
-11 02 2 08 dan
+11 02 2 08 dan 380.000.000 0 0 0 380.000.000 402.780.900 0 0 0 402.780.900 22.780.900
 Perlindungan
 Anak
 TOTAL 536.153.481.048 69.333.221.628 2.000.000.000 0 607.486.702.676 545.249.924.177 72.443.248.218 4.500.000.000 0 622.193.172.395 14.706.469.719
@@ -1674,8 +1660,7 @@ TOTAL 609.302.360.536 615.312.201.598 622.193.172.095
 Walikote Padang Paglang
 Fadly Amran, B
 
-Sistem Informasi Pemerintahan Daerah - Lampiran 8 APBD
-11/1/21, 2:32 PM
+11/1/21, 2:32 PM Sistem Informasi Pemerintahan Daerah - Lampiran 8 APBD
 Lampiran VIII : Peraturan Daerah Kota Padang
 Panjang
 Nomor : 3 Tahun 2021
@@ -1685,23 +1670,24 @@ SINKRONISASI PROGRAM, KEGIATAN DAN SUB KEGIATAN PADA PERUBAHAN RKPD DAN PERUBAHA
 DENGAN PERATURAN DAERAH TENTANG PERUBAHAN APBD
 TAHUN ANGGARAN 2021
 Perubahan Perubahan Perubahan
-Kode Uraian APBD (Rp)
-RKPD (Rp) PPAS (Rp)
+Kode Uraian
+RKPD (Rp) PPAS (Rp) APBD (Rp)
 Pelaksanaan Kebijakan di Bidang
 Ketahanan Ekonomi, Sosial, Budaya
-dan Fasilitasi Pencegahan 53.400.000 53.400.000 53.400.000
-8.01.1.05.0.00.01.0000 8 01 05 2.01 03 Penyalagunaan Narkotika, Fasilitasi
+dan Fasilitasi Pencegahan
+8.01.1.05.0.00.01.0000 8 01 05 2.01 03 53.400.000 53.400.000 53.400.000
+Penyalagunaan Narkotika, Fasilitasi
 Kerukunan Umat Beragama dan
 Penghayat Kepercayaan di Daerah
 PROGRAM PENINGKATAN
 KEWASPADAAN NASIONAL DAN
-PENINGKATAN KUALITAS DAN 310.242.500 310.242.500 310.163.200
-8.01.1.05.0.00.01.0000 8 01 06
+8.01.1.05.0.00.01.0000 8 01 06 PENINGKATAN KUALITAS DAN 310.242.500 310.242.500 310.163.200
 FASILITASI PENANGANAN KONFLIK
 SOSIAL
 Perumusan Kebijakan Teknis dan
-Pelaksanaan Pemantapan 310.242.500 310.242.500 310.163.200
-8.01.1.05.0.00.01.0000 8 01 06 2.01 Kewaspadaan Nasional dan
+8.01.1.05.0.00.01.0000 8 01 06 2.01 Pelaksanaan Pemantapan 310.242.500
+310.242.500 310.163.200
+Kewaspadaan Nasional dan
 Penanganan Konflik Sosial
 Pelaksanaan Koordinasi di Bidang
 Kewaspadaan Dini, Kerjasama
@@ -1776,8 +1762,7 @@ Jumlah Penerimaan 47.042.557.619,77 47.042.557.619,77 100,00 68.909.681.423,60
 B PENGELUARAN PEMBIAYAAN A.4.b.
 Penyertaan Modal/Investasi Pemerintah Daerah A.4.b.
 Jumlah Pengeluaran
-A.4.c. 47.042.557.619,77 47.042.557.619,77 100,00 68.909.681.423,60
-PEMBIAYAAN NETTO
+PEMBIAYAAN NETTO A.4.c. 47.042.557.619,77 47.042.557.619,77 100,00 68.909.681.423,60
 SISA LEBIH PEMBIAYAAN ANGGARAN (SILPA) A.4.d 50.810.925.555,99 47.042.557.619,77
 2
 Catatan alas Laporan Keuangan merupakan bagian yang tidak terpisahkan dari Laporan Keuangan
