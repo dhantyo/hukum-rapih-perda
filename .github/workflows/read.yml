@@ -2,7 +2,7 @@ name: Read Perda
 
 # Reads the PDFs named in runs/<list>.txt from archive.org into data/sources/text/perda, with
 # hukum-rapih's text store (its decisions 0033 and 0085). Files already stored are skipped, so a
-# run can be repeated. The list is dealt out to the jobs line by line; each commits its own files. A
+# run can be repeated; with `again` they are read anew (a change in how pages are read). The list is dealt out to the jobs line by line; each commits its own files. A
 # run out of time with files left starts the next one. Started by hand only: 45,000 files take about
 # 85 hours of jobs, free only while this repository is public.
 on:
@@ -20,6 +20,10 @@ on:
         description: "Start the next run when this one ends with files left"
         type: boolean
         default: true
+      again:
+        description: "Read the listed files again though they are stored (one run, no chain)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -64,6 +68,7 @@ jobs:
         env:
           LIST: ${{ inputs.list }}
           PART: ${{ matrix.part }}
+          AGAIN: ${{ inputs.again }}
         run: |
           set -o pipefail
           cd perda
@@ -71,9 +76,10 @@ jobs:
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           [ -f "$LIST" ] || { echo "::error::no list $LIST"; exit 1; }
           end=$(( $(date +%s) + MINUTES * 60 ))
-          find data -name '*.yaml' -printf '%f\n' 2>/dev/null | sed 's/\.yaml$//' > "$RUNNER_TEMP/stored.txt" || true
+          : > "$RUNNER_TEMP/stored.txt"
+          [ "$AGAIN" = true ] || find data -name '*.yaml' -printf '%f\n' 2>/dev/null | sed 's/\.yaml$//' > "$RUNNER_TEMP/stored.txt" || true
           awk -v n="$JOBS" -v p="$PART" 'NF && (FNR - 1) % n == p' "$LIST" \
-            | awk 'NR == FNR { stored[$1]; next } !($1 in stored)' "$RUNNER_TEMP/stored.txt" - > "$RUNNER_TEMP/ids.txt"
+            | awk 'FILENAME != "-" { stored[$1]; next } !($1 in stored)' "$RUNNER_TEMP/stored.txt" - > "$RUNNER_TEMP/ids.txt"
           echo "$(wc -l < "$RUNNER_TEMP/ids.txt") file(s) to read" | tee -a "$GITHUB_STEP_SUMMARY"
           [ -s "$RUNNER_TEMP/ids.txt" ] || exit 0
           split -a 4 -l "$BATCH" "$RUNNER_TEMP/ids.txt" "$RUNNER_TEMP/batch."
@@ -99,7 +105,7 @@ jobs:
 
   next:
     needs: read
-    if: ${{ !cancelled() && inputs.chain }}
+    if: ${{ !cancelled() && inputs.chain && !inputs.again }}
     runs-on: ubuntu-24.04
     steps:
       - uses: actions/checkout@v5
