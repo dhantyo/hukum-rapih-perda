@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/11486/Perda.06.lamp.a.pdf
 sha256: 9f15eb2d2131c968c341bc817cb995e2c4e7f1374b1acb910390960709b5b7bf
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 2
+sheets: {1: 39, 2: 32}
 quality:
   words: 145
   known: 0.752
