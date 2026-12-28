@@ -866,8 +866,7 @@ yang digambarkan pada tabel di bawah ini.
 Tabel 2.1
 Skala Pemenuhan Komponen Komite Integritas
 NAMA KLOP KETERANGAN ATAU
-NO KOMPONEN
-BUKTI PENCAPAIAN
+NO KOMPONEN BUKTI PENCAPAIAN
 PROVINSI RIAU
 KOMITE Tidak ADA EFEKTIF BER-
 INTEGRITAS Ada (0) (1) (2) DAMPAK
@@ -888,8 +887,7 @@ assurance plus
 
 - 9 -
 NAMA KLOP KETERANGAN ATAU
-NO KOMPONEN
-BUKTI PENCAPAIAN
+NO KOMPONEN BUKTI PENCAPAIAN
 PROVINSI RIAU
 KOMITE Tidak ADA EFEKTIF BER-
 INTEGRITAS Ada (0) (1) (2) DAMPAK
@@ -920,16 +918,15 @@ bawah ini.
 Tabel 2.2
 Skala Pemenuhan Komponen Sistem Integritas
 SKALA KEMATANGAN PROGRAM/SISTEM
-NO SISTEM INTEGRITAS
-ADA EFEKTIF BERDAMPAK
+NO SISTEM INTEGRITAS ADA EFEKTIF BERDAMPAK
 (NILAI 1) (NILAI 2) (NILAI 3)
 1 Seleksi dan keteladanan
 pimpinan
 
 - 10 -
 SKALA KEMATANGAN PROGRAM/SISTEM
-NO SISTEM INTEGRITAS
-ADA EFEKTIF BERDAMPAK
+NO SISTEM INTEGRITAS EFEKTIF BERDAMPAK
+ADA
 (NILAI 1) (NILAI 2) (NILAI 3)
 2 Kode etik dan pedoman
 perilaku
@@ -1007,11 +1004,9 @@ Tabel 2.3
 Skala Pemenuhan Integritas Organisasi
 SKALA SKALA TERTINGGI SKALA
 NILAI PROVINSI
-NO INTEGRITAS
-INTEGRITAS INTEGRITAS
+NO INTEGRITAS INTEGRITAS INTEGRITAS
 RIAU
-ORGANISASI ORGANISASI
-ORGANISASI
+ORGANISASI ORGANISASI ORGANISASI
 1 Level of alignment
 49
 2 Level of assurance
@@ -1119,25 +1114,16 @@ akreditasi (evidence based), yang terdiri dari:
 Tabel 3.1
 Tingkatan Sertifikasi Organisasi Pada Proses Akreditasi
 Perunggu Perak Emas
-Level Angka level Angka Level
-Angka
-Kinerja Bobot
-KPI Kinerja Ket.
-KPI Kinerja KPI Kinerja
-S1 30 1 30 2
-60 3 90
-S2 25 1 25 2
-50 3 75
-S3 5 1 5 2
-10 3 15
-S4 10 1 10
-2 20 3 30
-S5 5 1 5 2 10
-3 15
-S6 20 1 20 2 40
-3 60
-S7 5 1 5 2
-10 3 15
+Level Angka level Angka Level Angka
+Kinerja Bobot Ket.
+KPI Kinerja KPI Kinerja KPI Kinerja
+S1 30 1 30 2 60 3 90
+S2 25 1 25 2 50 3 75
+S3 5 1 5 2 10 3 15
+S4 10 1 10 2 20 3 30
+S5 5 1 5 2 10 3 15
+S6 20 1 20 2 40 3 60
+S7 5 1 5 2 10 3 15
 Angka Kinerja 100 200 300
 
 - 16 -

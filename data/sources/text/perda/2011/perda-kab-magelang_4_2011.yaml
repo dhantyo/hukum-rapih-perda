@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/216320/610995760-4_-perda-no-4-th-
 sha256: b8747677c5ab343264e7f96d386692ef6eea1e86194405f34aee6b7cdd2d90cf
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 6
+sheets: {1: 26, 2: 41, 3: 32, 4: 34, 5: 36}
 quality:
   words: 1562
   known: 0.987

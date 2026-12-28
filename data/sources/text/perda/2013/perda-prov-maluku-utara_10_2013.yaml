@@ -6,13 +6,23 @@ bpk_url: https://peraturan.bpk.go.id/Download/44017/PROV%20MALUT%20Perda%20No.10
 sha256: 4a53f4efc92ebc67880a0f4a3d40f205ca9b71759e6393b6f3ffeb03c54d39b8
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 63
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
+    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 48, 49, 50, 51,
+    52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62, 63]
+  head_cut: []
+  edge_rows: {}
 quality:
-  words: 6318
-  known: 0.792
+  words: 6434
+  known: 0.793
   low_pages: [16, 17, 18, 19, 21, 22, 34, 35, 36, 37, 38, 42, 43, 46, 47, 54, 55, 56, 58]
-  doubtful_pages: []
+  doubtful_pages: [15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 34, 35, 36,
+    37, 38, 39, 40, 41, 42, 43, 44, 45, 46, 47, 49, 50, 51, 52, 53, 54, 55, 56, 57, 58, 59, 60, 61, 62,
+    63]
   blank_pages: []
   maps: []
   languages: {}

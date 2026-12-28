@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/151621/Perbup%20no%209%20Tahun%202
 sha256: cb72d841387c9c994760088773774c1ad5cf6c05cfc2aa86b198ab65afc5cf9d
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 98
 ocr:
   engine: indra

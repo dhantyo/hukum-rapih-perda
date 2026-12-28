@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/1859/Perda%20Buton%20No.14%20Tahun
 sha256: b7ce4368ce638b273e72c86fe9a09e1755ee830f5d344bf1087c1aae502bc23a
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 4
+sheets: {1: 20, 2: 23, 3: 18, 4: 21}
 quality:
   words: 704
   known: 0.983

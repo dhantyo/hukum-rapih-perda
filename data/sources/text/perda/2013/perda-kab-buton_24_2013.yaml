@@ -6,8 +6,10 @@ bpk_url: https://peraturan.bpk.go.id/Download/399704/Perda%20Buton%2024-2013.pdf
 sha256: 463b7fa7031511903d8e9cf8657d2304522848c0318ebb695bf33069b5f5108e
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 26
+sheets: {1: 24, 2: 28, 3: 28, 4: 19, 5: 29, 6: 29, 7: 30, 8: 24, 9: 29, 10: 30, 11: 30, 12: 28, 13: 28,
+  14: 26, 15: 26, 16: 28, 17: 30, 18: 21, 19: 29, 20: 28, 21: 26, 22: 21, 23: 19, 24: 28, 25: 26}
 quality:
   words: 4673
   known: 0.992

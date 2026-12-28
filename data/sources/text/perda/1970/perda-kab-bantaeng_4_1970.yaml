@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/401234/PERDA%20NOMOR%2004%20TAHUN%
 sha256: 3e27827725bac1ae57ad3a951919897cc8d36c67d72360fa541abcf416613bb9
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 6
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6]
+  pages: [2]
   head_cut: []
   edge_rows: {}
 quality:

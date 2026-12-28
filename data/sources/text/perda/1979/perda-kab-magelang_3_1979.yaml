@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/415714/Perda%203%20Th%201979%20OCR
 sha256: 92077ce74bc2e88333347595f6e49857fa11ca38b2da4a42a06a4e5db2adb3a7
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 13
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  pages: [1, 2, 4, 5, 6, 9, 11, 12, 13]
   head_cut: []
   edge_rows: {}
 quality:

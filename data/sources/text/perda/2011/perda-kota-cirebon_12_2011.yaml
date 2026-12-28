@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/193482/PERDA122011.pdf
 sha256: 792e4f1c8390ce802dd03e3beacba7643f376c192200c22dd6e86bf9f8b52ffe
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 8
+sheets: {1: 25, 2: 29, 3: 25, 4: 36, 5: 31, 6: 6, 7: 31, 8: 28}
 quality:
   words: 1836
   known: 0.992

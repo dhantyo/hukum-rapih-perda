@@ -1719,7 +1719,8 @@ Luas
 Kapasitas Kapasitas
 Nama Desa/ ye
 No. Puncak Minimal Manfaat
-Sumber Kecamatan diari
+Kecamatan diari
+Sumber
 (Lt/dtk) (Lt/dt)
 (Ha)
 1 Biting Biting, Sambong 14 3.5 Irigasi 14
@@ -1765,8 +1766,8 @@ Todanan
 Bedingin,
 19 Bedingin 57 14.25 Irigasi 20
 Todanan
-20 Gembleb Kedung Wungu,
-56 14 Irigasi 52
+Kedung Wungu,
+20 Gembleb 56 14 Irigasi 52
 Todanan
 Watu Lunyu,
 21 Watu Lunyu 73 13.25 Irigasi 25
@@ -2011,15 +2012,15 @@ imbuhan/ resapan air kawasan Pegunungan Kendeng.
 32
 
 Tabel 2. 8. Luas Penggunaan Lahan di Kabupaten Blora (dalam satuan hektar)
-Jenis Penggunaan Luas (Ha)
+Luas (Ha)
+Jenis Penggunaan
 No
 Lahan
 2020 2021 2022 2023
 1 Lahan sawah 45.885,16 45.885,16 45.948,19 45.948,19
 2 Bangunan/ Pekarangan 17.156,16 17.156,16 17.049,32 17.049,32
 3 Tegalan 26.144,58 26.153,13 26.188,37 26.188,37
-4 Waduk 56,96 89,36 89,36
-89,36
+4 Waduk 56,96 89,36 89,36 89,36
 5 Hutan 90.416,52 90.416,52 90.416,12 90.416,12
 6 Perkebunan Rakyat 4,00 4,00
 7 Pertambangan 21,61 21,61 21,61 21,61
@@ -2134,15 +2135,13 @@ perkotaan.
 Tabel 2. 12. Luas Lahan Kritis di Kabupaten Blora
 Tahun 2020 s/d 2022
 2020 2021 2022
-Kondisi Lahan Luar Luar
-Luar
+Kondisi Lahan Luar Luar Luar
 Kawasan Kawasan Kawasan
 Kawasan Kawasan Kawasan
 Hutan Hutan Hutan
 Hutan Hutan Hutan
 Sangat Kritis 42,19 458,33 0,72 482,71 44,.8 438,23
-Kritis 2.695,47 5.081,17 47,36 5.351,49 44,83
-5.306,66
+Kritis 2.695,47 5.081,17 47,36 5.351,49 44,83 5.306,66
 Agak Kritis 796,52 8.084,82 75,75 8.514,94 4.783,32 3.732,09
 Potensial Kritis 2.972,77 20.037,61 112,31 21.103,63 6.918,00 14.186,05
 Tidak Kritis 60.122,19 152.040,53 1.568,46 160.129,26 92.992,59 67.138,10
@@ -2703,19 +2702,13 @@ mereduksi emisi GRK di Kabupaten Blora.
 Tabel 2. 20. Emisi GRK Kabupaten Blora dari berbagai Sektor Tahun 2013 s/d 2022 (dalam Gg Ton CO2)
 Emisi GRK (Gg ton CO2)
 Sektor
-2013 2014 2015 2016 2017 2018 2019 2020 2021
-2022
+2013 2014 2015 2016 2017 2018 2019 2020 2021 2022
 Energi 206,67 257,76 353,92 341,96 349,83 379,98 437,8 416,88 435,59 450,82
-IPPU 10,83 12,06 17,92 18,77 19,57 18,41 19,3 19,93
-25,56 26,17
-Pertanian 570,77 581,72 982,01 1.045,58 1.015,34 1.040,18 1.009,26 1.066,06 1.008,98
-1.040,74
-Kehutanan 0 -1.870,73 -1.537,22 -1.569,56 -1.703,19 -1.713,44 -1.706,64 -1.607,68 -1.493,95
--1.524,15
-Limbah 52,36 52,65 391,55 337,48 374,28 439,81 409,71 268,85
-360,52 342,53
-Total 840,64 -966,54 208,18 174,23 55,83 164,93 169,44 164,05 336.70
-336,1
+IPPU 10,83 12,06 17,92 18,77 19,57 18,41 19,3 19,93 25,56 26,17
+Pertanian 570,77 581,72 982,01 1.045,58 1.015,34 1.040,18 1.009,26 1.066,06 1.008,98 1.040,74
+Kehutanan 0 -1.870,73 -1.537,22 -1.569,56 -1.703,19 -1.713,44 -1.706,64 -1.607,68 -1.493,95 -1.524,15
+Limbah 52,36 52,65 391,55 337,48 374,28 439,81 409,71 268,85 360,52 342,53
+Total 840,64 -966,54 208,18 174,23 55,83 164,93 169,44 164,05 336.70 336,1
 Sumber: Signsmart.menlhk.go.id
 53
 
@@ -3850,8 +3843,7 @@ Cepu
 rejo
 Blora 
 Banjarejo 
-0% 20% 40% 60% 80%
-100%
+0% 20% 40% 60% 80% 100%
 • Sangat Rendah = Rendah Sedang * Tinggi = Sangat Tinggi
 Gambar 2. 31. Grafik Persentase Distribusi Kelas dan Luasan Daya Dukung Daya
 Tampung Lingkungan Hidup Berbasis Jasa Lingkungan Budaya Fungsi Tempat
@@ -4065,7 +4057,8 @@ atau hasil yang tidak relevan pada tingkat lebih detail seperti Kecamatan
 perlu menjadi perhatian khusus.
 94
 
-o w - o o o D (w N
+o o D (w N
+o w - o
 (C)
 -
 C.
@@ -4073,72 +4066,66 @@ O
 ഗ
 (1)
 (5)
-co 3 D Y. D
-66 73 on o a)
+D Y. 73 D a)
+co 3 66 on o
 D 00
 00 N • on ၁
-On ၁ ယ ๑ 00 o N ی
-c. 60
+N ی
+On ၁ ယ ๑ 00 o c. 60
 N
-n EE
-K X 23 న o
-๒ ๑ 13 ഗ
-w Eg C
-د
-(o ہ o 00 ၀
-00 X 25
-on 5 ដ្ឋ
-ဟ ( ๐ ر مد پہ ๒
-X 2 00 N 00
-o N 2
-o N
+EE
+n
+X 23 న o 13
+K ๑ ഗ
+๒
+Eg C
+w د
+ہ o 00 ၀
+(o 00 X 25
+5 ដ្ឋ
+on ဟ ( ๐ ر مد پہ ๒
+2 00 2 N 00
+o N X o N
 09
 P
-๑
-৩ 8 16 6. 6 00 8 • § 3
-၁ 00 •
-q ស o ہہ o N
-R o ب 2
-73 مس
-w o 73 ၀ g
-00
-00 (a) w ~ • J 00 0
-๑ D N • 23
-o • o N o o د K
-๑
-๒ א N ယ
-8 N o N 98 ๑
-• 6 2 6 ๑
-حد N
-- ๒
+๑ 8 16 6. 6 8 • § 3
+৩ 00 ၁ 00 •
+q ស o ہہ o N ب 2
+R o
+73 مس 73 g
+w o ၀ 00
+(a) w ~ • J 00 0
+00 ๑ D N • 23
+o • o N o o د K ๑
+๒ א N ယ N 98 ๑
+8 N o
+• 6 2 6 ๑ N
+- حد ๒
 پہ • 00
 3 X o
-๘ o o on
-o مط 6 Eg
-၁ in ၁ یہ o
-00 co o 00 o
+๘ o o on o مط 6 Eg
+o o
+၁ in ၁ یہ 00 co 00 o
 o 6 ស
-00 O 00 8 g
-on w o -
-75 Un Q - N
-In
+00 O 8 g
+00 on w o -
+Un Q - N
+75 In
 -
 2. N
 O
-3 日
-2 N
+3 日 N
+2
 - 3 (W
 g 2 g g g g g g
 D
-p
-p
+p p
 - c
-o 73 00 56 3
-o ၀ o స
-00 o ယ
-R 00 0 o
-6 ၁ 92 D
-N co 7 in
+o 73 00 56 3 o ၀ o స
+00 o ယ 00 0 o
+R ၁
+6 92 7 D in
+N co
 On
 
 Berdasarkan penilaian daya dukung akumulatif tingkat Kecamatan,
@@ -4257,43 +4244,27 @@ Tahun 2021-2041.
 99
 
 Tabel 2. 25. Distribusi Status Daya Dukung Air Kabupaten Blora Tahun 2041 Menurut Kecamatan
-No Kecamatan Jumlah Penduduk Kebutuhan (m3/tahun) Ketersediaan (m3/tahun) Surplus/ Defisit Ambang Batas
-Status
+Surplus/ Defisit Ambang Batas
+No Kecamatan Jumlah Penduduk Kebutuhan (m3/tahun) Ketersediaan (m3/tahun) Status
 (m3/tahun) Penduduk (Jiwa)
-1 Kecamatan Banjarejo 62.661 41.174.001 42.171.488,15 997.486,93 
-Belum Terlampaui
+1 Kecamatan Banjarejo 62.661 41.174.001 42.171.488,15 997.486,93  Belum Terlampaui
 69.760
 2 Kecamatan Blora 94.175 35.069.400 11.972.971,94 -23.096.427,77 Terlampaui 69.698
-3 Kecamatan Bogorejo 24.834 27.829.350 22.344.250,24 -5.485.099,90 Terlampaui
-18.310
-4 Kecamatan Cepu 76.530 22.890.146 15.367.458,08 -7.522.687,45
-Terlampaui 68.891
-5 Kecamatan Japah 35.392 43.765.875 47.335.171,37 3.569.296,30
-Belum Terlampaui 40.739
-6 Kecamatan Jati 49.507 27.832.388 137.596.900,77 109.764.512,81
-Belum Terlampaui 190.825
-7 Kecamatan Jepon 63.040 37.232.038 48.716.058,03 11.484.020,52
-Belum Terlampaui 79.836
-8 Kecamatan Jiken 38.415 18.421.162 97.768.010,99 79.346.849,29
-Belum Terlampaui 138.039
-9 Kecamatan Kedungtuban 57.578 45.334.100 49.159.020,75 3.824.920,88
-Belum Terlampaui 63.799
-10 Kecamatan Kradenan 41.163 22.443.049 62.359.104,32 39.916.055,46
-Belum Terlampaui 92.168
-11 Kecamatan Kunduran 66.443 68.732.183 32.418.002,53 -36.314.180,70
-Terlampaui 23.886
-12 Kecamatan Ngawen 60.948 48.501.018 23.835.921,50 -24.665.096,93 Terlampaui
-48.236
-13 Kecamatan Randublatung 77.687 34.767.449 141.964.122,92 107.196.673,93 Belum Terlampaui
-212.127
-14 Kecamatan Sambong 27.970 18.207.175 60.509.758,46 42.302.583,64
-Belum Terlampaui 84.464
-15 Kecamatan Todanan 63.696 80.397.497 40.129.925,74 -40.267.570,78 Terlampaui
-21.052
-16 Kecamatan Tunjungan 48.185 39.804.295 19.663.021,43 -20.141.273,68
-Terlampaui 25.256
-Total 888.224 612.401.125 853.311.187,2 240.910.062,54
-Belum Terlampaui 1.247.086
+3 Kecamatan Bogorejo 24.834 27.829.350 22.344.250,24 -5.485.099,90 Terlampaui 18.310
+4 Kecamatan Cepu 76.530 22.890.146 15.367.458,08 -7.522.687,45 Terlampaui 68.891
+5 Kecamatan Japah 35.392 43.765.875 47.335.171,37 3.569.296,30 Belum Terlampaui 40.739
+6 Kecamatan Jati 49.507 27.832.388 137.596.900,77 109.764.512,81 Belum Terlampaui 190.825
+7 Kecamatan Jepon 63.040 37.232.038 48.716.058,03 11.484.020,52 Belum Terlampaui 79.836
+8 Kecamatan Jiken 38.415 18.421.162 97.768.010,99 79.346.849,29 Belum Terlampaui 138.039
+9 Kecamatan Kedungtuban 57.578 45.334.100 49.159.020,75 3.824.920,88 Belum Terlampaui 63.799
+10 Kecamatan Kradenan 41.163 22.443.049 62.359.104,32 39.916.055,46 Belum Terlampaui 92.168
+11 Kecamatan Kunduran 66.443 68.732.183 32.418.002,53 -36.314.180,70 Terlampaui 23.886
+12 Kecamatan Ngawen 60.948 48.501.018 23.835.921,50 -24.665.096,93 Terlampaui 48.236
+13 Kecamatan Randublatung 77.687 34.767.449 141.964.122,92 107.196.673,93 Belum Terlampaui 212.127
+14 Kecamatan Sambong 27.970 18.207.175 60.509.758,46 42.302.583,64 Belum Terlampaui 84.464
+15 Kecamatan Todanan 63.696 80.397.497 40.129.925,74 -40.267.570,78 Terlampaui 21.052
+16 Kecamatan Tunjungan 48.185 39.804.295 19.663.021,43 -20.141.273,68 Terlampaui 25.256
+Total 888.224 612.401.125 853.311.187,2 240.910.062,54 Belum Terlampaui 1.247.086
 Sumber: DDDTLH Kabupaten Blora Tahun 2023
 100
 
@@ -4369,44 +4340,26 @@ menunjukkan nilai yang agak rendah sebesar 421.085,84 ton/tahun.
 102
 
 Tabel 2. 26. Distribusi Status Daya Dukung Pangan Kabupaten Blora Tahun 2023 Menurut Kecamatan
-Jumlah Kebutuhan Pangan Ketersediaan Pangan
-No Kecamatan Daya Dukung Ambang Batas
-Penduduk (ton/tahun) Status
-(ton/tahun) (ton/tahun) Penduduk (Jiwa)
-1 Kecamatan Banjarejo 62.661 48.061,80 34.342,90
--13.718,90 Terlampaui 44.601
-2 Kecamatan Blora 94.175 72.233,44 46.893,80
--25.339,64  Terlampaui 60.901
-3 Kecamatan Bogorejo 24.834 19.048,00 36.686,61
-17.638,61 Belum Terlampaui 47.645
-4 Kecamatan Cepu 76.530 53.699,50 32.606,65
--26.092,85 Terlampaui 42.346
-5 Kecamatan Japah 35.392 27.146,12 52.733,74
-25.587,62 Belum Terlampaui 68.485
-6 Kecamatan Jati 49.507 37.972,51 86.799,67
-48.827,16 Belum Terlampaui 112.727
-7 Kecamatan Jepon 63.040 48.352,50
-62.300,77 13.948,27 Belum Terlampaui 80.910
-8 Kecamatan Jiken 38.415 29.464,80
-44.008,84 14.544,04 Belum Terlampaui 57.154
-9 Kecamatan Kedungtuban 57.578 44.163,07 110.906,22
-66.743,15 Belum Terlampaui 144.034
-10 Kecamatan Kradenan 41.163 31.572,55 56.032,11 24.459,56
-Belum Terlampaui 72.769
-11 Kecamatan Kunduran 66.443 50.962,64 95.907,53
-44.944,89 Belum Terlampaui 124.555
-12 Kecamatan Ngawen 60.948 46.747,90 110.394,22 63.646,32
-Belum Terlampaui 143.369
-13 Kecamatan Randublatung 77.687 59.586,93 111.305,60
-51.718,67 Belum Terlampaui 144.553
-14 Kecamatan Sambong 27.970 21.453,35 30.777,02 9.323,67
-Belum Terlampaui 39.970
-15 Kecamatan Todanan 63.696 48.855,66 129.917,34
-81.061,68 Belum Terlampaui 168.724
-16 Kecamatan Tunjungan 48.185 36.958,52 60.752,12
-23.793,60 Belum Terlampaui 78.899
-Total 888.224 681.279,30 1.102.365,14
-421.085,84 Belum Terlampaui 1.431.643
+Jumlah Kebutuhan Pangan Ketersediaan Pangan Daya Dukung Ambang Batas
+No Kecamatan Status
+Penduduk (ton/tahun) (ton/tahun) (ton/tahun) Penduduk (Jiwa)
+1 Kecamatan Banjarejo 62.661 48.061,80 34.342,90 -13.718,90 Terlampaui 44.601
+2 Kecamatan Blora 94.175 72.233,44 46.893,80 -25.339,64  Terlampaui 60.901
+3 Kecamatan Bogorejo 24.834 19.048,00 36.686,61 17.638,61 Belum Terlampaui 47.645
+4 Kecamatan Cepu 76.530 53.699,50 32.606,65 -26.092,85 Terlampaui 42.346
+5 Kecamatan Japah 35.392 27.146,12 52.733,74 25.587,62 Belum Terlampaui 68.485
+6 Kecamatan Jati 49.507 37.972,51 86.799,67 48.827,16 Belum Terlampaui 112.727
+7 Kecamatan Jepon 63.040 48.352,50 62.300,77 13.948,27 Belum Terlampaui 80.910
+8 Kecamatan Jiken 38.415 29.464,80 44.008,84 14.544,04 Belum Terlampaui 57.154
+9 Kecamatan Kedungtuban 57.578 44.163,07 110.906,22 66.743,15 Belum Terlampaui 144.034
+10 Kecamatan Kradenan 41.163 31.572,55 56.032,11 24.459,56 Belum Terlampaui 72.769
+11 Kecamatan Kunduran 66.443 50.962,64 95.907,53 44.944,89 Belum Terlampaui 124.555
+12 Kecamatan Ngawen 60.948 46.747,90 110.394,22 63.646,32 Belum Terlampaui 143.369
+13 Kecamatan Randublatung 77.687 59.586,93 111.305,60 51.718,67 Belum Terlampaui 144.553
+14 Kecamatan Sambong 27.970 21.453,35 30.777,02 9.323,67 Belum Terlampaui 39.970
+15 Kecamatan Todanan 63.696 48.855,66 129.917,34 81.061,68 Belum Terlampaui 168.724
+16 Kecamatan Tunjungan 48.185 36.958,52 60.752,12 23.793,60 Belum Terlampaui 78.899
+Total 888.224 681.279,30 1.102.365,14 421.085,84 Belum Terlampaui 1.431.643
 Sumber: DDDTLH Kabupaten Blora Tahun 2023
 103
 
@@ -4578,45 +4531,27 @@ infrastruktur maupun kebijakan pangan dan subsidi.
 
 Tabel 2. 27. Distribusi Status Daya Dukung Pangan Kabupaten Blora Tahun 2041 Menurut Kecamatan
 Kebutuhan Ketersediaan
-Jumlah Daya Dukung
-No Kecamatan Pangan Ambang Batas
-Penduduk Pangan Status
-(ton/tahun) (ton/tahun) Penduduk (Jiwa)
-(ten/tahun)
-1 Kecamatan Banjarejo 68.513 52.550,70
-34.342,90 - 18.207,80 Terlampaui 44.601
-2 Kecamatan Blora 98.568 75.603,18
-46.893,80 - 28.709,38 Terlampaui 60.901
-3 Kecamatan Bogorejo 25.166 19.303,00
-36.686,61 17.383,61 Belum Terlampaui 47.645
-4 Kecamatan Cepu 78.295 60.053,08
-32.606,65 - 27.446,43 Terlampaui 42.346
-5 Kecamatan Japah 36.277 27.824,91
-52.733,74 24.908,83 Belum Terlampaui 68.485
-6 Kecamatan Jati 53.619 41.126,56
-86.799,67 45.673,11 Belum Terlampaui 112.727
-7 Kecamatan Jepon 65.481 50.225,05
-62.300,77 12.075,72 Belum Terlampaui 80.910
-8 Kecamatan Jiken 38.855 29.802,59
-44.008,84 14.206,25 Belum Terlampaui 37.154
-9 Kecamatan Kedungtuban 59.018 45.267,36
-110.906,22 65.638,86 Belum Terlampaui 144.034
-10 Kecamatan Kradenan 42.273 32.423,56
-56.032,11 23.608,55 Belum Terlampaui 72.769
-11 Kecamatan Kunduran 69.279 53.137,80 95.907,53
-42.769,73 Belum Terlampaui 124.555
-12 Kecamatan Ngawen 79.067 60.645,32
-110.394,22 49.748,90 Belum Terlampaui 143.369
-13 Kecamatan Randublatung 78.131 59.927,51
-111.305,60 51.378,09 Belum Terlampaui 144.553
-14 Kecamatan Sambong 31.586 24.227,02 30.777,02
-6.550,00 Belum Terlampaui 39.970
-15 Kecamatan Todanan 71.387 54.754,43 129.917,34
-75.162,91 Belum Terlampaui 168.724
-16 Kecamatan Tunjungan 50.433 38.682,66 60.752,12
-22.069,46 Belum Terlampaui 78.899
-Kabupaten Blcra 945.948 725.554,72 1.102.365,14 376.810,42
-Belum Terlampaui 1.431.643
+Jumlah Daya Dukung Ambang Batas
+No Kecamatan Pangan Pangan Status
+Penduduk (ton/tahun) Penduduk (Jiwa)
+(ton/tahun) (ten/tahun)
+1 Kecamatan Banjarejo 68.513 52.550,70 34.342,90 - 18.207,80 Terlampaui 44.601
+2 Kecamatan Blora 98.568 75.603,18 46.893,80 - 28.709,38 Terlampaui 60.901
+3 Kecamatan Bogorejo 25.166 19.303,00 36.686,61 17.383,61 Belum Terlampaui 47.645
+4 Kecamatan Cepu 78.295 60.053,08 32.606,65 - 27.446,43 Terlampaui 42.346
+5 Kecamatan Japah 36.277 27.824,91 52.733,74 24.908,83 Belum Terlampaui 68.485
+6 Kecamatan Jati 53.619 41.126,56 86.799,67 45.673,11 Belum Terlampaui 112.727
+7 Kecamatan Jepon 65.481 50.225,05 62.300,77 12.075,72 Belum Terlampaui 80.910
+8 Kecamatan Jiken 38.855 29.802,59 44.008,84 14.206,25 Belum Terlampaui 37.154
+9 Kecamatan Kedungtuban 59.018 45.267,36 110.906,22 65.638,86 Belum Terlampaui 144.034
+10 Kecamatan Kradenan 42.273 32.423,56 56.032,11 23.608,55 Belum Terlampaui 72.769
+11 Kecamatan Kunduran 69.279 53.137,80 95.907,53 42.769,73 Belum Terlampaui 124.555
+12 Kecamatan Ngawen 79.067 60.645,32 110.394,22 49.748,90 Belum Terlampaui 143.369
+13 Kecamatan Randublatung 78.131 59.927,51 111.305,60 51.378,09 Belum Terlampaui 144.553
+14 Kecamatan Sambong 31.586 24.227,02 30.777,02 6.550,00 Belum Terlampaui 39.970
+15 Kecamatan Todanan 71.387 54.754,43 129.917,34 75.162,91 Belum Terlampaui 168.724
+16 Kecamatan Tunjungan 50.433 38.682,66 60.752,12 22.069,46 Belum Terlampaui 78.899
+Kabupaten Blcra 945.948 725.554,72 1.102.365,14 376.810,42 Belum Terlampaui 1.431.643
 Sumber: DDDTLH Kabupaten Blora Tahun 2023
 109
 
@@ -4796,32 +4731,24 @@ dampaknya disajikan lebih jelas pada Tabel 3.1.
 
 Tabel 3.1. Isu Strategis Ekoregion Pulau Jawa
 Pendorong Tekanan Dampak Kondisi Lingkungan
-Pertumbuhan - Pemekaran perkotaan - Turunnya
-Rusaknya kemampuan daya
+Pertumbuhan - Pemekaran perkotaan - Turunnya Rusaknya kemampuan daya
 penduduk di menyebabkan alih fungsi kemampuan produksi tampung air di dataran fluvial
-Perkotaan lahan pertanian
-pangan - Subsiden di pesisir utara Jawa
+Perkotaan lahan pertanian pangan - Subsiden di pesisir utara Jawa
 Kebutuhan Air baku dan - Turunnya daya
 SDA meningkat dukung penyediaan
 air
-Kebijakan - Alih fungsi lahan - Turunnya
-Indeks pencemaran di atas
-Pemerintan budidaya pertanian kemampuan produksi
-ambang batas di wilayah
-untuk sekitar perkotaan menjadi
-pangan perkotaan.
-Industrialisasi kawasan industri - Turunnya daya
-Banyak kasus penyakit akibat
+Kebijakan - Alih fungsi lahan - Turunnya Indeks pencemaran di atas
+Pemerintan budidaya pertanian kemampuan produksi ambang batas di wilayah
+untuk sekitar perkotaan menjadi pangan perkotaan.
+Industrialisasi kawasan industri - Turunnya daya Banyak kasus penyakit akibat
 Kebutuhan air, SDA dan dukung penyediaan pencemaran.
 energi air -  Kualitas air baku menurun
 - Urbanisasi untuk bekerja Subsiden akibat eksploitasi air
 di sektor Industri tanah
 sekunder dan tersier
 Pembangunan Kebutuhan semen, pasir - Turunnya - Kejadian banjir di wilayah
-infrastruktur dan batu kemampuan jasa.
-perkotaan dan pesisir utara
-- Pembukaan kawasan lingkungan dalam
-jawa.
+infrastruktur dan batu kemampuan jasa. perkotaan dan pesisir utara
+- Pembukaan kawasan lingkungan dalam jawa.
 hutan yang merupakan menahan air hujan - Kelangkaan air bersih di wilayah
 catchment area menjadi - Merosotnya perkotaan
 area pertambangan ketersediaan SDA
@@ -4829,8 +4756,7 @@ area pertambangan ketersediaan SDA
 X
 
 Tekanan - Alih fungsi hutan menjadi - Turunnya
-ekonomi lahan budidaya pertanian kemampuan
-jasa
+ekonomi lahan budidaya pertanian kemampuan jasa
 masyarakat lingkungan dalam
 pedesaan dan menahan air hujan
 permintaan
@@ -5775,20 +5701,14 @@ atas adanya dugaar pencemaran
 - Pendapatan - Masyarakat yang tidak Rendahnya kualitas - Menimbulkan pencemaran air - Mengedukasi Masyarakat dalam
 masyarakat yang menerapkan pola permukiman yang sungai, pencemaran tanah dan membangun kesadaran pola hidup
 masih cenderung hidup bersih ditandai dengan pencemaran udara bersih
-rendch tidak - Pembangunan kawasan kumuh yang - Menurunkan estetika kawasan
-- Meningkatkan dan mengoptimalkan
-sebanding dengan permukiman yang tidak memiliki sanitasi perkotaan infrastruktur pelayanan dasar
-seperti
-tingginya harga tidak memperhatikan lingkungan layak. - Meningkatkan kerawanan sosial dan sanitasi, air minum, drainase,
-dan
+rendch tidak - Pembangunan kawasan kumuh yang - Menurunkan estetika kawasan - Meningkatkan dan mengoptimalkan
+sebanding dengan permukiman yang tidak memiliki sanitasi perkotaan infrastruktur pelayanan dasar seperti
+tingginya harga tidak memperhatikan lingkungan layak. - Meningkatkan kerawanan sosial dan sanitasi, air minum, drainase, dan
 lahan/tanah penataan ruang wabah penyakit pengelolaan persampahan
 sehingga muncul - Menurunnya kualitas - Mengancam faktor keselamatan, - Program KOTAKU
-permukiman liar di sosial dan ekonomi keamanan dan kesehatan
-- Penyelenggaraan pembagian bantuan
-bantaran sungai masyarakat masyarakat
-sosial kepada masyarakat yang menetap
-Peningkatan jumlah - Mengganggu fungsi lingkungan
-pada kawasan permukiman kumuh
+permukiman liar di sosial dan ekonomi keamanan dan kesehatan - Penyelenggaraan pembagian bantuan
+bantaran sungai masyarakat masyarakat sosial kepada masyarakat yang menetap
+Peningkatan jumlah - Mengganggu fungsi lingkungan pada kawasan permukiman kumuh
 penduduk di hidup dalam menopang kehidupan
 kawasan perkotaan -Meningkatkan kerentanan terhadap
 Infrastruktur bencana banjir dan kebakaran
@@ -6698,16 +6618,13 @@ Perlindungan Kualitas dan/atau Fungsi Lingkungan Hidup
 164
 
 Tabel 4. 2. Matriks Arahan Rencana Pemeliharaan dan Perlindungan Kualitas dan/atau Fungsi Lingkungan Hidup
-RENCANA MUATAN ISU STRATEGIS KEBIJAKAN
-STRATEGI INDIKASI PROGRAM
-Rencana Pemeliharaan - Penurunan Kualitas dan Mempertahankan Membatasi alih fungsi lahan
-dan Perlindungan Fenetapan kawasan pertanian
-Kuantitas Air kualitas fungsi pertanian ke non pertanian pangan berkelanjutan
+RENCANA MUATAN ISU STRATEGIS KEBIJAKAN STRATEGI INDIKASI PROGRAM
+Rencana Pemeliharaan - Penurunan Kualitas dan Mempertahankan Membatasi alih fungsi lahan Fenetapan kawasan pertanian
+dan Perlindungan Kuantitas Air kualitas fungsi pertanian ke non pertanian pangan berkelanjutan
 Kualitas dan/atau lingkungan hidup dalam
 Fungsi Lingkungan - Pengelolaan Sampah dan Limbah rangka memelihara dan Budidaya pertanian yang sesuai
 Hidup Domestik melindungi kaidah konservasi air dan laban
-- Kualitas Permukiman dan keberlanjutan fungsi
-Rehabilitasi jaringan irigasi
+- Kualitas Permukiman dan keberlanjutan fungsi Rehabilitasi jaringan irigasi
 Sanitasi Lingkungan lingkungan hidup
 Pengendalian tata ruang secara Penyelenggaraan penataan ruang
 komprehensif yang sesuai dengan daya dukung dan
@@ -6731,8 +6648,7 @@ daya tampung lingkungan hidup Pengendalian pencemaran dan/atau
 kerusakan lingkungan hidup
 165
 
-RENCANA MUATAN ISU STRATEGIS KEBIJAKAN STRATEGI
-INDIKASI PROGRAM
+RENCANA MUATAN ISU STRATEGIS KEBIJAKAN STRATEGI INDIKASI PROGRAM
 Pembinaan dan pengawasan terhadap
 perizinan bidang lingkungan hidup
 Mengendalikan pencemaran Pengendalian pencemaran dan/atau
@@ -6747,8 +6663,7 @@ fungsi lindung
 Pengelolaan kawasan lindung
 Penataan dan peningkatan Program KOTAKU
 kuaiitas kawasan permukiman
-kumuh
-Pengelolaan sanitasi lingkungan
+kumuh Pengelolaan sanitasi lingkungan
 Pengelolaan sampah
 Mengembangkan teknologi Pengeiolaan sampah melalui
 pengelolaan sampah yang ramah pengembangan TPS 3R, TPST, PDU
@@ -6833,8 +6748,7 @@ Rencana Muatan RPPLH Isu Strategis Kebijakan Strategi Indikasi Program
 Rencana Pengendalian, Degradasi Mewujudkan tata kelola Menjaga kondisi lingkungan hidup Pengendalian pencemaran
 Pemantauan, serta Lingkungan pemerintahan dalam rangka sesuai daya dukung dan daya dan/atau kerusakan lingkungan
 Pendayagunaan dan pengendalian dan pemantauan tampung lingkungan hidup
-Kelestarian Sumberdaya dan pendayagunaan lingkungan
-Pemulihan lahan kritis dengan
+Kelestarian Sumberdaya dan pendayagunaan lingkungan Pemulihan lahan kritis dengan
 Alam hidup
 teknik penghijauan dan konservasi
 tanah
@@ -6860,8 +6774,7 @@ rehabilitasi lahan kritis dan/atau kerusakan lingkungan
 hidup
 Rehabilitasi lahan kritis
 Peningkaian partisipasi masyarakat Pengelolaan sampah
-dalam pengelolaan sampah
-Peningkatan pendidikan, pelatihan
+dalam pengelolaan sampah Peningkatan pendidikan, pelatihan
 dan penyuluhan lingkungan hidup
 untuk masyarakat
 169
@@ -6870,15 +6783,13 @@ Rencana Muatan RPPLH Isu Strategis Kebijakan Strategi Indikasi Program
 Pengembangan dan pemanfaatan Pengelolaan keanekaragaman
 keanekaragaman hayati hayati
 Pengembangan teknologi pengelolaan Pengelolaan sampah
-sampah yang ramah lingkungan
-Pengembangan daur ulang
+sampah yang ramah lingkungan Pengembangan daur ulang
 sampah
 Pemanfaatan sanpah sebagai sumber Pengembangan transisi energi
 energi terbarukan berbasis sampah melalui waste to
 energy dan sistem RDF
 Pemulihan kawasan yang memiliki Rehabilitasi hutan dan lahan
-fungsi pengatur air
-Pengelolaan sumber daya air
+fungsi pengatur air Pengelolaan sumber daya air
 Pembangunan infrastruktur
 sumber daya air
 Pengendalian pemanfaatan air tanah Pengawasan dan pengendalian air
