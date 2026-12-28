@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/2763/Perda%20Buton%20No.09%20Tahun
 sha256: cafec60044d2318b967789048ab7adef8b1c7ab5267dc39dc64725ec047763e0
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 12
+sheets: {1: 28, 2: 33, 3: 29, 4: 30, 5: 27, 6: 20, 7: 22, 8: 24, 9: 28, 10: 21, 11: 23}
 ocr:
   engine: indra
   version: 1
