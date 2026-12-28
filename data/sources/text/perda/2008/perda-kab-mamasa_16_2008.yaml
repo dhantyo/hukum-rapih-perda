@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/156353/Perda%20No.%2016%20Tahun%20
 sha256: 54e35838107d8449b69dae1a701e47f51de5916c6afed430f20c79bda1bb0c79
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 5
+sheets: {1: 34, 2: 36, 3: 35}
 quality:
   words: 1122
   known: 0.992

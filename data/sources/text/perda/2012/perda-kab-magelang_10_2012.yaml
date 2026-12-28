@@ -6,8 +6,10 @@ bpk_url: https://peraturan.bpk.go.id/Download/215764/1245661887-10_-perda-10-pbb
 sha256: 6bbf0af246a2898151ad0c4e8826314eac0c8c0da119c8b183ce0fa540034b30
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 18
+sheets: {1: 28, 2: 33, 3: 38, 4: 33, 5: 38, 6: 34, 7: 30, 8: 32, 9: 35, 10: 34, 11: 32, 12: 39, 13: 26,
+  14: 36, 15: 30, 16: 31, 17: 29}
 quality:
   words: 5620
   known: 0.998
