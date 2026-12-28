@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/407823/Perda%20Tanjung%20Balai%20N
 sha256: 160a4f773f2a7351f1c0c703a25c4a013fd1f315b08b3306e39eb0955e1286d9
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 675
 ocr:
   engine: indra
