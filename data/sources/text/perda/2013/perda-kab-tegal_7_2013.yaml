@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/373321/Peraturan%20Daerah%20Kab%20
 sha256: ffdf11183fdcf53906eefc9e03007383a42ebf5ca2f83a0e397bf60e32498ae1
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 9
+sheets: {1: 21, 2: 39, 3: 38, 4: 39, 5: 31, 6: 36, 7: 36, 8: 35}
 quality:
   words: 1955
   known: 0.996

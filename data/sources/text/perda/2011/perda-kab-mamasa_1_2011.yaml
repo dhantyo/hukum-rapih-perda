@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/65636/Perda%20Kab%20Mamasa%20No.%2
 sha256: dd000bf8b114d49a8c989e0b23a3ae09a994127d142dbfeb89c9361f9e8c2ae9
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 4
+sheets: {1: 40, 2: 51, 3: 40}
 quality:
   words: 1584
   known: 0.99

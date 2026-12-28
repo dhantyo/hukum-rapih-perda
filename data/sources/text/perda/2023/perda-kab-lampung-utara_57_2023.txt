@@ -1173,16 +1173,14 @@ Nomor 2 ...
 SURAT PERJALANAN DINAS (SPD)
 1 Pejabat berwenang memberikan perintah
 2 Nama Pegawai yang diperintah
-3 a. Pangkat dan Golongan
-a.
+3 a. Pangkat dan Golongan a.
 b. Jabatan/Instansi b.
 c. Tingkat Biaya Perjalanan Dinas 1 c.
 4 Maksud Perjalanan Dinas
 5 Alat angkut yang dipergunakan
 6 a. Tempat Berangkat a.
 b. Tempat Tujuan b.
-7 a. Lamanya Perjalanan
-a.
+7 a. Lamanya Perjalanan a.
 b. Tanggal Berangkat b.
 c. Tanggal harus kembali c.
 8 Pengikut : Nama Pangkat/Gol 1 Jabatan
@@ -1209,8 +1207,7 @@ Pada Tanggal
 Kepala
 (... )
 NIP
-II. Tiba di 2 ... Berangkat dari
-a 
+II. Tiba di 2 ... Berangkat dari a 
 Pada Tanggal : ... Ke
 Pada Tanggal :
 (.. .) (.. .)
@@ -1225,16 +1222,16 @@ Pada Tanggal 2 ... Ke
 Pada Tanggal : 0 0 0 0 0 0 0 0 0
 (... ) (... )
 NIP NIP
-V. Tiba di 1 ... Berangkat dari
-:
+V. Tiba di 1 ... Berangkat dari :
 Pada Tanggal : . Ke
 Pada Tanggal :
 [.. .] (.. .)
 NIP NIP
 VI. Tiba di 2 .. Telah diperiksa, dengan keterangan bahwa
-Pada Tanggal 2 .. perjalanan tersebut diatas benar
-Kepala dilakukan atas perintahnya dan semata-
-mata untuk kepentingan jabatan dalam
+perjalanan tersebut diatas benar
+Pada Tanggal 2 ..
+dilakukan atas perintahnya dan semata-
+Kepala mata untuk kepentingan jabatan dalam
 waktu yang sesingkat-singkatnya
 Pejabat yang Berwenang,
 (... )
@@ -1287,12 +1284,11 @@ Alamat Jelas, Kode Pos : .
 Telp. (0724) . .. Fax. (0724) .
 Laman : . .. Pos-el :.
 LEMBAR DISPOSISI
-Surat dari Diterima Tgl
-:
+Surat dari Diterima Tgl :
 No. Agenda
 No. Surat Sifat
-Tgl. Surat C Sangat
-D Segera
+C Sangat
+Tgl. Surat D Segera
 segera
 Rahasia
 Hal
@@ -1453,8 +1449,9 @@ Yth. .
 di
 SURAT PENGANTAR
 NOMOR : .
-No. Naskah Dinas/Barang yang
-Dikirimkan Banyaknya Keterangaan
+Naskah Dinas/Barang yang
+No. Banyaknya Keterangaan
+Dikirimkan
 Diterima tanggal .
 Penerima Pengirim
 Nama Jabatan, Nama Jabatan,
@@ -1753,8 +1750,7 @@ dan ketentuan-ketentuannya menyatakan bahwa:
 Nama : ..
 Tempat/Tanggal lahir 1 ..
 NIP/NRP : 000000000/0000
-Pas foto Pangkat/Gol. Ruang
-../ .
+Pas foto Pangkat/Gol. Ruang ../ .
 4 x 6 Jabatan : .
 Instansi : .
 Kualifikasi : .
@@ -2290,8 +2286,7 @@ nama
 Bupati
 
 ATAS NAMA
-JABATAN DALAM JABATAN
-SEKRETARIS
+JABATAN DALAM JABATAN SEKRETARIS
 DAERAH
 KEPALA a. surat dinas; a. surat dinas
 BAGIAN b. surat keterangan; b. surat

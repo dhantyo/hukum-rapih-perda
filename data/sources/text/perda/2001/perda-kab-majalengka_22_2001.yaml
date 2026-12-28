@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/342378/Peraturan%20Daerah%20Nomor%
 sha256: a328334ce77f4ccbed07797e2ce99d3cbe77e8e9d6ca4f74cfb2406382cdc1c2
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 12
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
   head_cut: []
   edge_rows: {}
 quality:

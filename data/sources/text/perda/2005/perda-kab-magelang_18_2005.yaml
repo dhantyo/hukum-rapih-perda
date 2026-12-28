@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/214288/1020777140-perda-18-tahun-2
 sha256: c0cee091f05e75f1616d857a6b8f1a156921f28341f1ba039d338ccb947882eb
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 9
+sheets: {2: 31, 3: 34, 4: 27, 5: 28, 6: 31, 7: 29, 8: 36}
 quality:
   words: 1699
   known: 0.991
