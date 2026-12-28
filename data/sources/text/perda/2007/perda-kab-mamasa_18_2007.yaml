@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/156289/Perda%20No.%2018%20Tahun%20
 sha256: 83ae46ef1e1f6a2ca50fefd990a0149ee7957e77c7827b23404cc92c9e7817b8
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 7
+sheets: {1: 27, 2: 36, 3: 34, 4: 50, 5: 36, 6: 42, 7: 22}
 quality:
   words: 1835
   known: 0.991

@@ -736,10 +736,8 @@ TENTANG
 RETRIBUSI PEMAKAIAN KEKAYAAN
 DAERAH
 DAFTAR TARIF pEMAKAIAN TANAH DAN SARANA OLAHRAGA
-SATUAN TARIF
-NO OBJEK RETRIBUSI
-3 4
-1 2
+NO OBJEK RETRIBUSI SATUAN TARIF
+1 2 3 4
 1 Pemakaian Tanah :
 b. Pasang reklame
 1. Lokasi Simpang Garuda Per-hari/m2 Rp800,00
@@ -866,8 +864,7 @@ NO ALAMAT RUMAH TARIF PERBULAN
 4. Jl. Sultan Hasanuddin Rp390.000,00
 5. Jl. Sultan Hasanuddin Rp390.000,00
 6. Jl. Diponegoro (Eks. Perindag) Rp170.000,00
-7 Jl. Diponegoro (Eks. Perindag)
-Rp40.000,00
+7 Jl. Diponegoro (Eks. Perindag) Rp40.000,00
 8 Jl. Bay Pass Komplek Dinkes Cot Ba'u Rp295.000,00
 9 Jl. Bay Pass Komplek Dinkes Cot Ba'u Rp295.000,00
 10 Jl. Bay Pass Komplek Dinkes Cot Ba'u Rp295.000,00
@@ -901,8 +898,7 @@ Rp40.000,00
 38 Komplek BTN Bay Pas Cot Ba'u Rp195.000,00
 39 Jr. Taqwa Gp. Ie Meulee (Eks. Deppen) Rp105.000,00
 40 Jl. R. Suprato Merbabu (Eks. BKKBN) Rp105.000,00
-41 Jl. Yos Sudarso Bakaran Batu
-Rp40.000,00
+41 Jl. Yos Sudarso Bakaran Batu Rp40.000,00
 42. Jl. Yos Sudarso ..
 
 NO ALAMAT RUMAH TARIF PERBULAN
@@ -1009,7 +1005,8 @@ NO ALAMAT RUMAH TARIF PERBULAN
 137 Komplek SDN 25 Iboih Rp35.000,00
 138. Komplek 
 
-NO ALAMAT RUMAH TARIF PERBULAN
+ALAMAT RUMAH TARIF PERBULAN
+NO
 1 2 3
 138 Komplek SDN 25 Iboih Rp35.000,00
 139 Komplek SDN 25 Iboih Rp35.000,00
@@ -1062,103 +1059,55 @@ NO ALAMAT RUMAH TARIF PERBULAN
 186. Paya .g
 
 NO ALAMAT RUMAH TARIF PERBULAN
-1 2
-3
-186 Paya Seunara
-Rp20.000,00
-187 Paya Seunara
-Rp20.000,00
-188 Paya Seunara
-Rp20.000,00
-189 Paya Seunara
-Rp20.000,00
-190 Paya Seunara
-Rp20.000,00
-191 Paya Seunara
-Rp20.000,00
-192 Paya Seunara
-Rp20.000,00
+1 2 3
+186 Paya Seunara Rp20.000,00
+187 Paya Seunara Rp20.000,00
+188 Paya Seunara Rp20.000,00
+189 Paya Seunara Rp20.000,00
+190 Paya Seunara Rp20.000,00
+191 Paya Seunara Rp20.000,00
+192 Paya Seunara Rp20.000,00
 193 Komplek Puskesmas Rawat Inap Rp30.000,00
-194 Komplek Puskesmas Rawat Inap
-Rp30.000,00
-195 Komplek Puskesmas Rawat Inap
-Rp30.000,00
-196 Komplek Pustu Kreung Raya
-Rp20.000,00
-197 Komplek Pustu Kreung Raya
-Rp20.000,00
-T 198 Komplek Pustu Kreung Raya
-Rp20.000,00
-199 JL. O. Surapati (Eks. Rumah PU)
-Rp55.000,00
-200 Jl. Terminal Balohan/Komp. Puskesmas
-Rp35.000,00
-201 Jl. Terminal Balohan/Komp. Puskesmas
-Rp35.000,00
-202 Jl. Terminal Balohan/Komp. Puskesmas
-Rp35.000,00
-203 Jl. Terminal Balohan/Komp. Puskesmas
-Rp35.000,00
-204 Jl. Terminal Balohan/Komp. Puskesmas
-Rp35.000,00
-205 Jl. Terminal Balohan/Komp. Puskesmas
-Rp35.000,00
-206 Jl. Terminal Balohan/Komp. Puskesmas
-Rp50.000,00
-207 Jl. Terminal Balohan/Komp. Puskesmas
-Rp50.000,00
-208 Jl. Terminal Balohan/Komp. Puskesmas
-Rp50.000,00
-209 Jl. Terminal Balohan/Komp. Puskesmas
-Rp35.000,00
-210 Jl. Terminal Balohan/Komp. Puskesmas
-Rp35.000,00
-211 Jl. Terminal Balohan/Komp. Puskesmas
-Rp35.000,00
-212 Jl. Terminal Balohan/Komp. Puskesmas
-Rp35.000,00
-213 Jl. Terminal Balohan/Komp. Puskesmas
-Rp35.000,00
-214 Jl. Terminal Balohan
-Rp30.000,00
-215 Jl. Terminal Balohan
-Rp20.000,00
-216 Jl. Terminal Balohan
-Rp20.000,00
-217 Jl. Terminal Balohan
-Rp20.000,00
-218 Jl.Blang Tunong/Kompl.Puskesmas lama
-Rp30.000,00
-219 Jl.Blang Tunong/Kompl.Puskesmas lama
-Rp35.000,00
-220 Jl.Blang Tunong/Kompl.Puskesmas lama
-Rp30.000,00
-221 Jl.Blang Tunong/Kompl.Puskesmas lama
-Rp30.000,00
-222 Jl.Blang Tunong/Kompl.Puskesmas lama
-Rp30.000,00
-223 Jl.Blang Tunong/Kompl.Puskesmas lama
-Rp20.000,00
-224 Jl.Blang Tunong/Kompl.Puskesmas lama
-Rp20.000,00
-225 Jl.Blang Tunong/Kompl.Puskesmas lama
-Rp20.000,00
-226 Jl.Blang Tunong/Kompl.Puskesmas lama
-Rp20.000,00
-227 Jl.Blang Tunong/Kompl.Puskesmas lama
-Rp20.000,00
-228 Jl.Blang Tunong/Kompl.Puskesmas lama
-Rp20.000,00
-229 Jl.Blang Tunong/Kompl.Puskesmas lama
-Rp20.000,00
-230 Jl.Blang Tunong/Kompl.Puskesmas lama
-Rp20.000,00
-231 Jl.Blang Tunong/Kompl.Puskesmas lama
-Rp20.000,00
-232 Jl.Blang Tunong/Kompl.Puskesmas lama
-Rp20.000,00
-233 Jl.Blang Tunong/Kompl.Puskesmas lama
-Rp20.000,00
+194 Komplek Puskesmas Rawat Inap Rp30.000,00
+195 Komplek Puskesmas Rawat Inap Rp30.000,00
+196 Komplek Pustu Kreung Raya Rp20.000,00
+197 Komplek Pustu Kreung Raya Rp20.000,00
+T 198 Komplek Pustu Kreung Raya Rp20.000,00
+199 JL. O. Surapati (Eks. Rumah PU) Rp55.000,00
+200 Jl. Terminal Balohan/Komp. Puskesmas Rp35.000,00
+201 Jl. Terminal Balohan/Komp. Puskesmas Rp35.000,00
+202 Jl. Terminal Balohan/Komp. Puskesmas Rp35.000,00
+203 Jl. Terminal Balohan/Komp. Puskesmas Rp35.000,00
+204 Jl. Terminal Balohan/Komp. Puskesmas Rp35.000,00
+205 Jl. Terminal Balohan/Komp. Puskesmas Rp35.000,00
+206 Jl. Terminal Balohan/Komp. Puskesmas Rp50.000,00
+207 Jl. Terminal Balohan/Komp. Puskesmas Rp50.000,00
+208 Jl. Terminal Balohan/Komp. Puskesmas Rp50.000,00
+209 Jl. Terminal Balohan/Komp. Puskesmas Rp35.000,00
+210 Jl. Terminal Balohan/Komp. Puskesmas Rp35.000,00
+211 Jl. Terminal Balohan/Komp. Puskesmas Rp35.000,00
+212 Jl. Terminal Balohan/Komp. Puskesmas Rp35.000,00
+213 Jl. Terminal Balohan/Komp. Puskesmas Rp35.000,00
+214 Jl. Terminal Balohan Rp30.000,00
+215 Jl. Terminal Balohan Rp20.000,00
+216 Jl. Terminal Balohan Rp20.000,00
+217 Jl. Terminal Balohan Rp20.000,00
+218 Jl.Blang Tunong/Kompl.Puskesmas lama Rp30.000,00
+219 Jl.Blang Tunong/Kompl.Puskesmas lama Rp35.000,00
+220 Jl.Blang Tunong/Kompl.Puskesmas lama Rp30.000,00
+221 Jl.Blang Tunong/Kompl.Puskesmas lama Rp30.000,00
+222 Jl.Blang Tunong/Kompl.Puskesmas lama Rp30.000,00
+223 Jl.Blang Tunong/Kompl.Puskesmas lama Rp20.000,00
+224 Jl.Blang Tunong/Kompl.Puskesmas lama Rp20.000,00
+225 Jl.Blang Tunong/Kompl.Puskesmas lama Rp20.000,00
+226 Jl.Blang Tunong/Kompl.Puskesmas lama Rp20.000,00
+227 Jl.Blang Tunong/Kompl.Puskesmas lama Rp20.000,00
+228 Jl.Blang Tunong/Kompl.Puskesmas lama Rp20.000,00
+229 Jl.Blang Tunong/Kompl.Puskesmas lama Rp20.000,00
+230 Jl.Blang Tunong/Kompl.Puskesmas lama Rp20.000,00
+231 Jl.Blang Tunong/Kompl.Puskesmas lama Rp20.000,00
+232 Jl.Blang Tunong/Kompl.Puskesmas lama Rp20.000,00
+233 Jl.Blang Tunong/Kompl.Puskesmas lama Rp20.000,00
 234. Komp. ..
 
 NO ALAMAT RUMAH TARIF PERBULAN
@@ -1166,11 +1115,9 @@ NO ALAMAT RUMAH TARIF PERBULAN
 234 Komp.Dinas kesehatan Rp105.000,00
 235 Komp.Dinas kesehatan Rp105.000,00
 236 Komp.Dinas kesehatan Rp105.000,00
-237 Komp.Dinas kesehatan
-Rp105.000,00
+237 Komp.Dinas kesehatan Rp105.000,00
 238 Komp.Dinas kesehatan Rp105.000,00
-239 Komp.T.Gajah (Depan SPBU)
-Rp195.000,00
+239 Komp.T.Gajah (Depan SPBU) Rp195.000,00
 240 Komp.T.Gajah (Depan SPBU) Rp195.000,00
 241 Komp.T.Gajah (Depan SPBU) Rp195.000,00
 242 Komp.T.Gajah (Depan SPBU) Rp195.000,00
@@ -1178,8 +1125,7 @@ Rp195.000,00
 244 Komp.Puskesmas Cot Bau Rp105.000,00
 245 Komp.Puskesmas Cot Bau Rp105.000,00
 246 Komp.Puskesmas Cot Bau Rp105.000,00
-247 Komp.Puskesmas Cot Bau
-Rp105.000,00
+247 Komp.Puskesmas Cot Bau Rp105.000,00
 248 Komp.Puskesmas Cot Bau Rp105.000,00
 249 Komp.Puskesdes Cot Abeuk Rp70.000,00
 250 Komp.Puskesmas Iboih Rp50.000,00
@@ -1193,12 +1139,10 @@ Rp105.000,00
 258 Komp.Puskesmas Pria Laot Rp70.000,00
 259 Komp.Puskesmas Pria Laot Rp70.000,00
 260 Komp.Pustu Batee Shok Rp35.000,00
-261 Jaboi
-Rp40.000,00
+261 Jaboi Rp40.000,00
 262 Jaboi Rp30.000,00
 263 Jaboi Rp30.000,00
-264 Jaboi
-Rp30.000,00
+264 Jaboi Rp30.000,00
 265 Jaboi Rp30.000,00
 266 Beurawang Rp35.000,00
 267 Paya Keunekai Rp40.000,00
@@ -1215,8 +1159,7 @@ Rp30.000,00
 278 Komp.Pustu Krueng Raya Rp35.000,00
 279 Komplek Terminal Balohan No. 142 Rp30.000,00
 280 Komplek Terminal Balohan No. 143 Rp30.000,00
-281 Komplek Terminal Balohan No. 144
-Rp30.000,00
+281 Komplek Terminal Balohan No. 144 Rp30.000,00
 282. Komplek .
 
 NO ALAMAT RUMAH TARIF PERBULAN
@@ -1245,8 +1188,7 @@ NO PARAMETER SATUAN BAKU MUTU TARIF METODE ANALISA
 1 2 3 4 5 6
 Tidak berbau Rp5.000 Organoleptik
 2 Rasa Tidak Berasa Rp5.000 Organoleptik
-3 Warna TCU 15
-Rp7.000 Spektrophotometri
+3 Warna TCU 15 Rp7.000 Spektrophotometri
 4 Kekeruhan /turbidity NTU 5 Rp7.000 Turbidimetri
 5 Suhu Suhu udara ±3 C Rp5.000 Termometri
 6 Zat padat terlarut (TDS) mg/1 1500 Rp15.000 Gravimetri

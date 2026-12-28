@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/49468/PERDA%20NOMOR%2021%20TAHUN%2
 sha256: 04800b89f0d301c38da20dbb17ab56a068136ac8c0d36967a4edec5d4b853710
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 19
+sheets: {2: 31, 3: 31, 4: 34, 8: 41, 9: 34, 12: 38, 13: 39, 14: 30, 17: 37}
 ocr:
   engine: indra
   version: 1

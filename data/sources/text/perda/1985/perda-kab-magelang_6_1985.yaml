@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/415775/Perda%206%20Th%201985.pdf
 sha256: 4776c61e0db5fd19d9ddb1e209998eb27767fbcf3473543a80363640563608dd
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 7
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7]
+  pages: [1, 3, 4, 5]
   head_cut: []
   edge_rows: {}
 quality:
