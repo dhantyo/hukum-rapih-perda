@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/214349/275339806-perda-12-tahun-20
 sha256: a62f34727c83ec7a216af8746a5b4b26a39f61b93f6831ff9bcecdc27279528a
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 14
+sheets: {2: 33, 3: 30, 4: 30, 5: 26, 6: 33, 7: 32, 8: 25, 9: 20, 10: 22, 11: 28, 12: 31, 13: 12}
 quality:
   words: 2465
   known: 0.988

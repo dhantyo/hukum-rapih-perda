@@ -4282,33 +4282,31 @@ LAUT JA WA
 I SERUYAN
 HAIDIR
 
-000900 050000 730000117
-500009 10
-PEMERINTAH KABUPATEN SERUYAN
-Prov. Kalimantan Barat
+500009 10 000900 050000 730000117
+Prov. Kalimantan Barat PEMERINTAH KABUPATEN SERUYAN
 RENCANA TATA RUANG WILAYAH
 KABUPATEN SERUYAN TAHUN 2019 - 2039
 PETA RENCANA POLA RUANG
 U
 Kab. Katingan
 1:1.000.000
-30 40 50 30 70 80 80 100
-0 5 10 20
+0 5 10 20 30 40 50 30 70 80 80 100
 Km
 Proyeksi : Universe Transverse Mercator
 Sistem Grid ; Grid Geografi dan Grid Universal Transverse
 Mercator
 Datum : WGS84 - Zona 49S
 DIAGRAM LOKASI
-Lokasi Yang Dipetakan
-Kab. Lamandau
+Kab. Lamandau Lokasi Yang Dipetakan
 Kab. Kotawaringin Timur K E T E R A N G A N
-Ibukota Pemerintahan Perairan
+Ibukota Pemerintahan
+Perairan
 Ibukota Kecamatan
 Garis Pantai
 Ibuketa Kabupaten
 Batas Administrasi Sungsi
-• Balas Kabupaten Danau/Situ
+• Balas Kabupaten
+Danau/Situ
 Batas Kecamatan
 Sistem Jaringan Jalan
 Jaringan Jalan Nasional
@@ -4321,11 +4319,11 @@ Jalan Kolektor Primer Empat
 Jalan Lokai Primer
 Jaringen Jalan Desa
 Jalan Khusus
-POLA RUANG Kawasan Perikanan
-Kab. Kotawaringin Barat Kawasan Perikanan Budidaya
-KAWASAN PERUNTUKAN LINDUNG
+Kab. Kotawaringin Barat POLA RUANG Kawasan Perikanan
+KAWASAN PERUNTUKAN LINDUNG Kawasan Perikanan Budidaya
 Kawasan yang Memberikan Perlindungan Kawasan Pertambangan dan Energi
-Terhadap Kawasan Dibawahnya Kawasan Pertambangan Mineral
+Terhadap Kawasan Dibawahnya
+Kawasan Pertambangan Mineral
 Kewasen Hulan Lindung
 Kawasan Pertambangen Mineral Logam
 Kawasan Perlindungan Setempat
@@ -4340,7 +4338,8 @@ Kewasan Konservasi
 Kawasan Pelestarian Alam (KPA) Kawasan Pariwisata
 Taman Nasional Kawasan Pariwisata
 KAWASAN PERUNTUKAN BUDIDAYA Kawasan Permukiman
-Kawasan Hutan Produksi Kawasan Permukiman Perdesaan
+Kawasan Hutan Produksi
+Kawasan Permukiman Perdesaan
 Kawasen Hutan Produksi Terbatas
 Kawasan Permukiman Perkotaan
 Kawasan Mulan Produksi Tetap
@@ -4375,33 +4374,27 @@ LAMPIRAN II.
 PERATURAN DAERAH KABUPATEN SERUYAN
 NOMOR : 5 TAHUN 2019
 RENCANA TATA RUANG WILAYAH KABUPATEN SERUYAN
-TAHUN 2019 - 2039
-LA U T JA WA
+LA U T JA WA TAHUN 2019 - 2039
 TI SERUYAN
 AIDIR
 
-000000 660000 100000m
-15000 
+15000  000000 660000 100000m
 •
-PEMERINTAH KABUPATEN SERUYAN
-Prov. Kalimantan Barat
+Prov. Kalimantan Barat PEMERINTAH KABUPATEN SERUYAN
 RENCANA TATA RUANG WILAYAH
-KABUPATEN SERUYAN TAHUN 2019 - 2039
-w
+w KABUPATEN SERUYAN TAHUN 2019 - 2039
 PETA RENCANA KAWASAN STRATEGIS
 U
 Kab. Katingan
 1.1.000.000
-10 70 80 90 100
-g 10 20
+g 10 20 10 70 80 90 100
 ECECE Km
 Proyeksi : Universe Transverse Mercator
 Sistem Grid : Grid Geografi dan Grid Universal Transverse
 Mercator
 Datum : WGS84 - Zona 49S
 DIAGRAM LOKASI
-Lokasi Yang Dipetakan
-Kab. Lamandau
+Kab. Lamandau Lokasi Yang Dipetakan
 Kab. Kotawaringin Timur K E T E R A N G A N
 Ibukota Pemerintahan Perairan
 o Ibukota Keoamatan Garis Pantal
@@ -4423,7 +4416,8 @@ Jaringan Jalan Nasional
 Jalan Arteri Primer
 Jaringan Jalan Provinsi
 Jalan Kolektor Primer (Jkp-1)
-Kab. Kotawaringin Barat Jaringan Jalan Kabupaten
+Kab. Kotawaringin Barat
+Jaringan Jalan Kabupaten
 Jatan Kolektor Primer Empat
 ( p-4)
 Jalan Lokal Primer
@@ -4461,8 +4455,7 @@ LAMPIRAN III.
 PERATURAN DAERAH KABUPATEN SERUYAN
 NOMOR : 5 TAHUN 2019
 RENCANA TATA RUANG WILAYAH KABUPATEN SERUYAN
-VARAN 2019 - 2039
-LA U T JA WA
+LA U T JA WA VARAN 2019 - 2039
 SERUYAN
 HAIDIR
 

@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/231362/Thn%202001%20No%2020%20-%20
 sha256: e59474efc4b4cffc6f08d38312fcf6a4bd910cea9ec99b4cb3e556c47418ba95
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 19
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 16, 17, 18, 19]
   head_cut: []
   edge_rows: {}
 quality:

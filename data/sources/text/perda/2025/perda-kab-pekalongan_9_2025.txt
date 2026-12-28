@@ -791,17 +791,12 @@ Jumlah Belanja 2.512.522.272.400,00
 Total Surplus/(Defisit) -102.570.000.000,00
 
 -2-
-KODE URAIAN
-JUMLAH (Rp)
-1 2
-3
+KODE URAIAN JUMLAH (Rp)
+1 2 3
 6 PEMBIAYAAN DAERAH
-6.1 PENERIMAAN PEMBIAYAAN
-102.570.000.000,00
-6.1.01 Sisa Lebih Perhitungan Anggaran Tahun Sebelumnya
-22.570.000.000,00
-6.1.08 Penerimaan Pembiayaan Utang Daerah
-80.000.000.000,00
+6.1 PENERIMAAN PEMBIAYAAN 102.570.000.000,00
+6.1.01 Sisa Lebih Perhitungan Anggaran Tahun Sebelumnya 22.570.000.000,00
+6.1.08 Penerimaan Pembiayaan Utang Daerah 80.000.000.000,00
 Jumlah Penerimaan Pembiayaan 102.570.000.000,00
 Jumlah Pengeluaran Pembiayaan 0,00
 Pembiayaan Netto 102.570.000.000,00
@@ -16000,26 +15995,21 @@ Sub Kegiatan : 8.01.01.2.09.0006 Pemeliharaan Peralatan dan Mesin Lainnya
 
 -349-
 Indikator Keluaran : Jumlah Peralatan dan Mesin Lainnya yang Dipelihara
-URAIAN JUMLAH DASAR HUKUM
-KODE REKENING
+KODE REKENING URAIAN JUMLAH DASAR HUKUM
 5 BELANJA DAERAH
 5.1 BELANJA OPERASI
 5.1.02 Belanja Barang dan Jasa 5.600.000,00
 Sub Kegiatan : 8.01.01.2.09.0009 Pemeliharaan/Rehabilitasi Gedung Kantor dan Bangunan Lainnya
 Indikator Keluaran : Jumlah Gedung Kantor dan Bangunan Lainnya yang Dipelihara/Direhabilitasi
-URAIAN JUMLAH DASAR HUKUM
-KODE REKENING
+KODE REKENING URAIAN JUMLAH DASAR HUKUM
 5 BELANJA DAERAH
 5.1 BELANJA OPERASI
 5.1.02 Belanja Barang dan Jasa 20.000.000,00
 PEMBIAYAAN DAERAH
-URAIAN JUMLAH DASAR HUKUM
-KODE REKENING
+KODE REKENING URAIAN JUMLAH DASAR HUKUM
 6 PEMBIAYAAN DAERAH
-PENERIMAAN PEMBIAYAAN 102.570.000.000,00
-6.1
-Sisa Lebih Perhitungan Anggaran Tahun Sebelumnya 22.570.000.000,00
-6.1.01
+6.1 PENERIMAAN PEMBIAYAAN 102.570.000.000,00
+6.1.01 Sisa Lebih Perhitungan Anggaran Tahun Sebelumnya 22.570.000.000,00
 6.1.08 Penerimaan Pembiayaan Utang Daerah 80.000.000.000,00
 BUPATI PEKALONGAN,
 TTD
@@ -34159,29 +34149,22 @@ DESA
 8 01 KESATUAN BANGSA DAN POLITIK
 
 -8-
-KODE URAIAN RANCANGAN
-RPJMD/RPD (Rp)
+RANCANGAN
+KODE URAIAN RPJMD/RPD (Rp)
 APBD (Rp)
-1 2
-3 4
-8 01 01 PROGRAM PENUNJANG URUSAN PEMERINTAHAN DAERAH
-3.232.000.000,00 3.076.715.000,00
+1 2 3 4
+8 01 01 PROGRAM PENUNJANG URUSAN PEMERINTAHAN DAERAH 3.232.000.000,00 3.076.715.000,00
 KABUPATEN/KOTA
-8 01 02 PROGRAM PENGUATAN IDEOLOGI PANCASILA DAN KARAKTER
-417.000.000,00 562.054.500,00
+8 01 02 PROGRAM PENGUATAN IDEOLOGI PANCASILA DAN KARAKTER 417.000.000,00 562.054.500,00
 KEBANGSAAN
-8 01 03 PROGRAM PENINGKATAN PERAN PARTAI POLITIK DAN
-1.690.000.000,00 2.409.485.000,00
+8 01 03 PROGRAM PENINGKATAN PERAN PARTAI POLITIK DAN 1.690.000.000,00 2.409.485.000,00
 LEMBAGA PENDIDIKAN MELALUI PENDIDIKAN POLITIK DAN
 PENGEMBANGAN ETIKA SERTA BUDAYA POLITIK
-8 01 04 PROGRAM PEMBERDAYAAN DAN PENGAWASAN ORGANISASI
-140.000.000,00 337.405.000,00
+8 01 04 PROGRAM PEMBERDAYAAN DAN PENGAWASAN ORGANISASI 140.000.000,00 337.405.000,00
 KEMASYARAKATAN
-8 01 05 PROGRAM PEMBINAAN DAN PENGEMBANGAN KETAHANAN
-86.000.000,00 82.953.000,00
+8 01 05 PROGRAM PEMBINAAN DAN PENGEMBANGAN KETAHANAN 86.000.000,00 82.953.000,00
 EKONOMI, SOSIAL, DAN BUDAYA
-8 01 06 PROGRAM PENINGKATAN KEWASPADAAN NASIONAL DAN
-204.000.000,00 188.170.000,00
+8 01 06 PROGRAM PENINGKATAN KEWASPADAAN NASIONAL DAN 204.000.000,00 188.170.000,00
 PENINGKATAN KUALITAS DAN FASILITASI PENANGANAN
 KONFLIK SOSIAL
 BUPATI PEKALONGAN,
@@ -38629,40 +38612,27 @@ Listrik/Penerangan Bangunan Kantor
 7.01.0.00.0.00.18.0000 X XX 01 2.06 0009 Penyelenggaraan Rapat Koordinasi dan Konsultasi SKPD 33.900.000,00 0,00 0,00
 
 -140-
-Kode Uraian RKPD PPAS Rancangan APBD
+RKPD PPAS Rancangan APBD
+Kode Uraian
 (Rp) (Rp) (Rp)
-7.01.0.00.0.00.18.0000 X XX 01 2.06 0010 Penatausahaan Arsip Dinamis pada SKPD
-2.375.000,00 0,00 0,00
-7.01.0.00.0.00.18.0000 X XX 01 2.07 Pengadaan Barang Milik Daerah Penunjang Urusan Pemerintah Daerah
-72.572.000,00 0,00 0,00
-7.01.0.00.0.00.18.0000 X XX 01 2.07 0005 Pengadaan Mebel
-37.822.000,00 0,00 0,00
-7.01.0.00.0.00.18.0000 X XX 01 2.07 0006 Pengadaan Peralatan dan Mesin Lainnya
-34.750.000,00 0,00 0,00
-7.01.0.00.0.00.18.0000 X XX 01 2.08 Penyediaan Jasa Penunjang Urusan Pemerintahan Daerah
-78.660.000,00 0,00 0,00
-7.01.0.00.0.00.18.0000 X XX 01 2.08 0002 Penyediaan Jasa Komunikasi, Sumber Daya Air dan Listrik
-27.260.000,00 0,00 0,00
-2.18.0.00.0.00.01.0000 Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu
-4.311.607.000,00 4.656.607.000,00 4.651.607.000,00
-2.18.0.00.0.00.01.0000 X XX 01 2.08 0004 Penyediaan Jasa Pelayanan Umum Kantor
-279.400.000,00 0,00 0,00
-7.01.0.00.0.00.18.0000 Kecamatan Siwalan
-3.752.199.350,00 3.752.199.350,00 3.358.594.350,00
-7.01.0.00.0.00.18.0000 X XX 01 2.08 0004 Penyediaan Jasa Pelayanan Umum Kantor
-51.400.000,00 0,00 0,00
-2.18.0.00.0.00.01.0000 Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu
-4.311.607.000,00 4.656.607.000,00 4.651.607.000,00
-2.18.0.00.0.00.01.0000 X XX 01 2.09 Pemeliharaan Barang Milik Daerah Penunjang Urusan Pemerintahan Daerah
-44.500.000,00 0,00 0,00
-2.18.0.00.0.00.01.0000 X XX 01 2.09 0001 Penyediaan Jasa Pemeliharaan, Biaya Pemeliharaan, dan Pajak Kendaraan
-Perorangan Dinas atau Kendaraan Dinas Jabatan 44.500.000,00 0,00 0,00
-7.01.0.00.0.00.18.0000 Kecamatan Siwalan
-3.752.199.350,00 3.752.199.350,00 3.358.594.350,00
-7.01.0.00.0.00.18.0000 X XX 01 2.09 0006 Pemeliharaan Peralatan dan Mesin Lainnya
-13.050.000,00 0,00 0,00
-7.01.0.00.0.00.18.0000 X XX 01 2 00 8019 Pemolinaraan kenabilitasi Sarana dan Prasarana Gedung Kantor atau
-535.516.850,00 0,00 0,00
+7.01.0.00.0.00.18.0000 X XX 01 2.06 0010 Penatausahaan Arsip Dinamis pada SKPD 2.375.000,00 0,00 0,00
+7.01.0.00.0.00.18.0000 X XX 01 2.07 Pengadaan Barang Milik Daerah Penunjang Urusan Pemerintah Daerah 72.572.000,00 0,00 0,00
+7.01.0.00.0.00.18.0000 X XX 01 2.07 0005 Pengadaan Mebel 37.822.000,00 0,00 0,00
+7.01.0.00.0.00.18.0000 X XX 01 2.07 0006 Pengadaan Peralatan dan Mesin Lainnya 34.750.000,00 0,00 0,00
+7.01.0.00.0.00.18.0000 X XX 01 2.08 Penyediaan Jasa Penunjang Urusan Pemerintahan Daerah 78.660.000,00 0,00 0,00
+7.01.0.00.0.00.18.0000 X XX 01 2.08 0002 Penyediaan Jasa Komunikasi, Sumber Daya Air dan Listrik 27.260.000,00 0,00 0,00
+2.18.0.00.0.00.01.0000 Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu 4.311.607.000,00 4.656.607.000,00 4.651.607.000,00
+2.18.0.00.0.00.01.0000 X XX 01 2.08 0004 Penyediaan Jasa Pelayanan Umum Kantor 279.400.000,00 0,00 0,00
+7.01.0.00.0.00.18.0000 Kecamatan Siwalan 3.752.199.350,00 3.752.199.350,00 3.358.594.350,00
+7.01.0.00.0.00.18.0000 X XX 01 2.08 0004 Penyediaan Jasa Pelayanan Umum Kantor 51.400.000,00 0,00 0,00
+2.18.0.00.0.00.01.0000 Dinas Penanaman Modal dan Pelayanan Terpadu Satu Pintu 4.311.607.000,00 4.656.607.000,00 4.651.607.000,00
+2.18.0.00.0.00.01.0000 X XX 01 2.09 Pemeliharaan Barang Milik Daerah Penunjang Urusan Pemerintahan Daerah 44.500.000,00 0,00 0,00
+01 Penyediaan Jasa Pemeliharaan, Biaya Pemeliharaan, dan Pajak Kendaraan
+2.18.0.00.0.00.01.0000 X XX 2.09 0001 44.500.000,00 0,00 0,00
+Perorangan Dinas atau Kendaraan Dinas Jabatan
+7.01.0.00.0.00.18.0000 Kecamatan Siwalan 3.752.199.350,00 3.752.199.350,00 3.358.594.350,00
+7.01.0.00.0.00.18.0000 X XX 01 2.09 0006 Pemeliharaan Peralatan dan Mesin Lainnya 13.050.000,00 0,00 0,00
+7.01.0.00.0.00.18.0000 X XX 01 2 00 8019 Pemolinaraan kenabilitasi Sarana dan Prasarana Gedung Kantor atau 535.516.850,00 0,00 0,00
 TOTAL 2.501.734.948.163,00 2.505.036.198.163,00 2.512.522.272.400,00
 BUPATI PEKALONGAN,
 TTD
@@ -43431,59 +43401,63 @@ penyeludupan. Pembangunan
 Daerah
 
 -110-
-Prioritas
-Prioritas Pembangunan SKPD Alokasi Anggaran Belanja Dalam Rancangan APBD
-No Pembangunan
-Nasional Program
-Provinsi Pelaksana Jumlah
-Operasi Modal Tidak Terduga Transfer
-Memperkuat reformasi Penguatan
+Prioritas Alokasi Anggaran Belanja Dalam Rancangan APBD
+Prioritas Pembangunan SKPD
+No Pembangunan Program Jumlah
+Nasional Pelaksana
+Provinsi Operasi Modal Tidak Terduga Transfer
+Penguatan
+Memperkuat reformasi
 Landasan Tata
 politik, hukum dan
 Kelola
 birokrasi, serta PROGRAM
 Pemerintahan
 memperkuat PENYELENGGARAAN Kecamatan
-410 Berintegritas
-pencegahan dan PEMERINTAHAN DAN 56.500.000,00 0,00 0,00
-dan Kolaboratif Wonopringgo 0,00 56.500.000,00
+410 Berintegritas 56.500.000,00 0,00 0,00 0,00 56.500.000,00
+pencegahan dan PEMERINTAHAN DAN Wonopringgo
+dan Kolaboratif
 pemberantasan korupsi, PELAYANAN PUBLIK
 serta Stabilitas
 narkoba, judi, dan
-penyeludupan. Pembangunan
+Pembangunan
+penyeludupan.
 Daerah
-Memperkuat reformasi Penguatan
+Penguatan
+Memperkuat reformasi
 Landasan Tata
 politik, hukum dan
 Kelola PROGRAM
 birokrasi, serta
 Pemerintahan PENYELENGGARAAN
 memperkuat Kecamatan
-411 Berintegritas URUSAN
-pencegahan dan 25.317.000,00 4.683.000,00 0,00
-dan Kolaboratif PEMERINTAHAN Wonopringgo 0,00 30.000.000,00
+411 Berintegritas URUSAN 25.317.000,00 4.683.000,00 0,00 0,00 30.000.000,00
+pencegahan dan Wonopringgo
+dan Kolaboratif PEMERINTAHAN
 pemberantasan korupsi,
 serta Stabilitas UMUM
 narkoba, judi, dan
-penyeludupan. Pembangunan
+Pembangunan
+penyeludupan.
 Daerah
-Memperkuat reformasi Penguatan
+Penguatan
+Memperkuat reformasi
 Landasan Tata
 politik, hukum dan
 Kelola
 birokrasi, serta PROGRAM
 Pemerintahan
 memperkuat PEMBERDAYAAN
-412 Berintegritas
-pencegahan dan MASYARAKAT DESA Kelurahan Bligo 164.848.000,00 160.467.000,00
-dan Kolaboratif 0,00 0,00 325.315.000,00
+412 Berintegritas Kelurahan Bligo 164.848.000,00 160.467.000,00 0,00 0,00 325.315.000,00
+pencegahan dan MASYARAKAT DESA
+dan Kolaboratif
 pemberantasan korupsi, DAN KELURAHAN
 serta Stabilitas
 narkoba, judi, dan
-penyeludupan. Pembangunan
+Pembangunan
+penyeludupan.
 Daerah
-TOTAL 1.069.388.899.775,00 307.775.677.146,00 5.000.000.000,00 354.220.964.692,00
-1.736.385.541.613,00
+TOTAL 1.069.388.899.775,00 307.775.677.146,00 5.000.000.000,00 354.220.964.692,00 1.736.385.541.613,00
 BUPATI PEKALONGAN,
 TTD
 FADIA ARAFIQ
@@ -43504,49 +43478,33 @@ PEMERINTAH KABUPATEN PEKALONGAN
 TAHUN ANGGARAN 2026
 NON ESELON
 ESELON
-GOLONGAN TENAGA FUNGSIONAL
+GOLONGAN TENAGA FUNGSIONAL JUMLAH
+STAF
+I II III IV V PENDIDIKAN KESEHATAN LAINNYA
+GOLONGAN IV/E 4 4
+GOLONGAN IV/D 2 2
+GOLONGAN IV/C 16 34 19 3 72
+GOLONGAN IV/B 6 45 401 56 7 515
+GOLONGAN IV/A 74 26 113 92 29 6 340
 JUMLAH
-I II III IV STAF
-V PENDIDIKAN KESEHATAN LAINNYA
-GOLONGAN IV/E
-4 4
-GOLONGAN IV/D 2
-2
-GOLONGAN IV/C 16 34 19
-3 72
-GOLONGAN IV/B 6 45 401 56
-7 515
-GOLONGAN IV/A 74 26 113
-92 29 6 340
-JUMLAH
-22 119 26 550 171 39
-6 933
+22 119 26 550 171 39 6 933
 GOLONGAN IV
-GOLONGAN III/D 24 147 915 388
-101 89 1.664
-GOLONGAN III/C 60 297 284
-28 134 803
-GOLONGAN III/B 21 728 139
-85 234 1.207
-GOLONGAN III/A 292 207
-46 453 998
+GOLONGAN III/D 24 147 915 388 101 89 1.664
+GOLONGAN III/C 60 297 284 28 134 803
+GOLONGAN III/B 21 728 139 85 234 1.207
+GOLONGAN III/A 292 207 46 453 998
 JUMLAH
 24 228 2.232 1.018 260 910 4.672
 GOLONGAN III
-GOLONGAN II/D 74 34 365
-473
+GOLONGAN II/D 74 34 365 473
 GOLONGAN II/C - • 6 72 18 162 258
-GOLONGAN II/B 3
-1 68 72
-GOLONGAN II/A
-40 40
+GOLONGAN II/B 3 1 68 72
+GOLONGAN II/A 40 40
 JUMLAH
 9 146 53 635 843
 GOLONGAN II
-GOLONGAN I/D 14
-14
-GOLONGAN I/C
-2 2
+GOLONGAN I/D 14 14
+GOLONGAN I/C 2 2
 GOLONGAN I/B
 GOLONGAN I/A
 JUMLAH
@@ -43577,18 +43535,13 @@ NO. URAIAN RINCIAN PIUTANG PENAMBAHAN PENGURANGAN
 S.D. TAHUN LALU AKHIR TAHUN INI
 TAHUN INI TAHUN INI
 2 4 5 6 7 = 4+5-6
-1 Piutang Pajak Daerah 17.194.308.959,33 17.000.000.000,00 3.534.281.593,00
-30.660.027.366,33
+1 Piutang Pajak Daerah 17.194.308.959,33 17.000.000.000,00 3.534.281.593,00 30.660.027.366,33
 2. Piutang Retribusi 131.055.968,96 0,00 0,00 131.055.968,96
-3 Piutang Hasil Pengelolaan Keka- 0,0 0,00
-0,00 0,00
+3 Piutang Hasil Pengelolaan Keka- 0,0 0,00 0,00 0,00
 yaan Daerah Yang Dipisahkan
-4 P Piutang Lain-lain PAD Yang Sah 57.744.361.536,94 0,00
-0,00 57.744.361.536,94
-5 Piutang Transfer 0,00 0,00 0,00
-0,00
-6 Piutang Lainnya 0,00 0,00 0,00
-0,00
+4 P Piutang Lain-lain PAD Yang Sah 57.744.361.536,94 0,00 0,00 57.744.361.536,94
+5 Piutang Transfer 0,00 0,00 0,00 0,00
+6 Piutang Lainnya 0,00 0,00 0,00 0,00
 JUMLAH 75.069.726.465,23 17.000.000.000,00 3.534.281.593,00 88.535.444.872,23
 BUPATI PEKALONGAN,
 TTD
@@ -43618,8 +43571,7 @@ Modal Ketiga (investasi) (investasi) (investasi) daerah sampai tahun lalu daerah
 dengan tahun ini kembali thn ini dengan tahun ini
 daerah daerah
 1 2 3 4 5 6 7 8 9=7+8 10=6-9 11 12 13=9-12
-1 34.000.000.000 0 34.000.000.000 36.750.000.000 7.874.032.784 0 34.000.000.000
-s.d. 2026 PT BANK JATENG Saham 70.750.000.000
+1 s.d. 2026 PT BANK JATENG Saham 70.750.000.000 34.000.000.000 0 34.000.000.000 36.750.000.000 7.874.032.784 0 34.000.000.000
 - -- -
 Perumda Air Minum
 2 s.d. 2026 Saham 72.471.675.296 38.260.191.799 0 38.260.191.799 34.211.483.497 2.493.852.823 38.260.191.799
@@ -43633,17 +43585,14 @@ Peraturan
 PT. BPR BKK JATENG
 4 s.d. 2026 Daerah Saham 11.873.095.920 3.920.000.000 0 3.920.000.000 7.953.095.920 217.357.427 0 3.920.000.000
 (Perseroda)
-Nomor 4 -
-- -
+- - Nomor 4 -
 PT JAMKRIDA JAWA
 Tahun 2021
-0 0 2.000.000.000 0 0 0
-5 s.d. 2026 TENGAH Saham 2.000.000.000 0
+5 s.d. 2026 TENGAH Saham 2.000.000.000 0 0 0 2.000.000.000 0 0 0
 (Perseroda)
 -- -
 Perumda "Kajen
-0 0 0 25.000.000.000 0 0 0
-6 s.d. 2026 Saham 25.000.000.000
+6 s.d. 2026 Saham 25.000.000.000 0 0 0 25.000.000.000 0 0 0
 Berkah Investama"
 -- - - - -- -
 PT. PRPP JAWA
@@ -43678,10 +43627,8 @@ TAHUN INI TAHUN INI INI
 Tagihan Tuntutan Ganti Kerugian
 2 135.000.000,00 0,00 0,00 135.000.000,00
 Daerah
-Kemitraan dengan Pihak Ketiga 0,00 0,00 0,00 0,00
-3
-Aset Lain-lain 31.801.126.882,90 22.868.887.877,19 8.276.003.210,93 27.651.729.487,83
-4
+3 Kemitraan dengan Pihak Ketiga 0,00 0,00 0,00 0,00
+4 Aset Lain-lain 31.801.126.882,90 22.868.887.877,19 8.276.003.210,93 27.651.729.487,83
 JUMLAH 34.754.905.216,87 23.204.160.377,19 8.276.003.210,93 29.432.268.521,80
 BUPATI PEKALONGAN,
 TTD

@@ -47631,8 +47631,7 @@ Dengan Angka Perbandingan Untuk Tahun yang Berakhir Pada 31 Desember 2024
 (Disajikan dalam Rupiah penuh, kecuali dinyatakan lain)
 2025 2024
 Arus Kas dari Aktivitas Operasi:
-19.809.364.036 15.339.416.583
-Penerimaan Pendapatan Bunga
+Penerimaan Pendapatan Bunga 19.809.364.036 15.339.416.583
 Penerimaan Pendapatan dari Provisi 702.084.582 1.130.418.483
 Pembayaran Beban Bunga (4.079.467.062) (3.795.892.412)
 Pendapatan Operasional Lainnya 7.484.968.642 3.001.511.354
@@ -47663,7 +47662,8 @@ Arus Kas dari Aktivitas Investasi :
 Penerimaan dari penjualan Aset Tetap
 Pembelian Aset Tetap (260.983,950) (560.608.925)
 Pembelian Aset Tidak Berwujud
-Arus Kas Bersih dari Aktivitas Investasi (260.983.950) (560.608.925)
+Arus Kas Bersih dari Aktivitas Investasi (260.983.950)
+(560.608.925)
 Arus Kas dari Aktivitas Pendanaan:
 Penerimaan dari Cadangan Umum 94.520.030 117.479.923
 Penerimaan dari Cadangan Tujuan 94.520.030 117.479.923
@@ -47673,21 +47673,23 @@ Arus Kas Bersih dari Aktivitas Pendanaan (330.820.105)
 KENAIKAN (PENURUNAN) ARUS KAS DAN SETARA KAS (95.341.643)
 (1.539.993.040)
 PERUBAHAN DALAM KOMPONEN KAS DAN SETARA KAS
-Kas dan setara kas pada awal Tahun 94.225.700.357 95.765.693.397
-Kas dan setara kas pada akhir Tahun 94.130.358.714 94.225.700.357
+Kas dan setara kas pada awal Tahun 94.225.700.357
+95.765.693.397
+Kas dan setara kas pada akhir Tahun 94.130.358.714
+94.225.700.357
 KENAIKAN (PENURUNAN) ARUS KAS (95.341.643)
 (1.539.993.040)
 Kas dan Setara Kas pada Akhir Tahun terdiri dari:
-Kas 1.972.173.100
-1.701.190.300
-Giro 16.367.093.716
-10.820.561.190
+Kas
+1.972.173.100 1.701.190.300
+Giro
+16.367.093.716 10.820.561.190
 Tabungan 22.761.091.898
 28.173.948.867
 Deposilo jangka waktu jaluh lempo liga bulan atau kurang sejak tanggal perolehan
 53.030.000.000 53.530.000.000
-Jumlah Kas dan Setara Kas 94.130.358.714
-94.225.700.357
+Jumlah Kas dan Setara Kas
+94.130.358.714 94.225.700.357
 Catatan alas laporan keuangan terlampir merupakan bagian yang tidak terpisahkan
 dari laporan keuangan secara keseluruhan
 
@@ -48751,8 +48753,7 @@ Jumlah Pendapatan Operasional 54.200.932.917,00 39.399.844.854,00
 Beban Penyisihan Kerugian 4.4
 Beban PPKA Penempatan Pada Bank Lain 172.776.290,00 227 871.788,00
 Beban PPKA Kredit Yang Diberikan 10.835.841.391,00 7.854.561.673,00
-• Beban Penyusutan
-903.216.992,00 633 465.826,00
+• Beban Penyusutan 903.216.992,00 633 465.826,00
 Beban Pemasaran 4.5 441.304.106,00 401.660.245,00
 • Beban Administrasi dan umum
 4.6 31.438.252.928,00 24.172.388.695,00
@@ -48845,19 +48846,15 @@ LAPORAN PERUBAHAN EKUITAS
 UNTUK TAHUN YANG BERAKHIR PADA TANGGAL
 31 DESEMBER 2025
 Saldo Laba yang telah Ditentukan Penggunaannya
-Uraian
-Modal Disetor Jumlah
-Cadangan Umum Cadangan Tujuan Belum Ditentukan
+Uraian Jumlah
+Modal Disetor Cadangan Umum Cadangan Tujuan Belum Ditentukan
 Saldo per 31 Desember 2023 33.830.000.000,00 14.742.828.007,00 11.512.901.465,00 6.609.415.187,00 66.695.144.659,00
 Dividen (3.635.178.353,00) (3.635.178.353,00)
 Pembentukan Cadangan 660.941.519,00 660.941.519,00 (1.321.883.038,00)
 Penggunaan Cadangan
-CSR (198.282.455,00)
-(198.282.455,00)
-Tantiem (264.376.607,00)
-(264.376.607,00)
-Jasa Produksi (528.753.215,00)
-(528.753.215,00)
+CSR (198.282.455,00) (198.282.455,00)
+Tantiem (264.376.607,00) (264.376.607,00)
+Jasa Produksi (528.753.215,00) (528.753.215,00)
 • Dana Kesejahteraan (660.941.519,00) (660.941.519,00)
 Laba / Rugi Tahun Berjalan 4.671.370.451,00 4.671.370.451,00
 Saldo per 31 Desember 2024 33.830.000.000,00 15.403.769.526,00 12.173.842.984,00 4.671.370.451,00 66.078.982.961,00
@@ -48923,8 +48920,7 @@ Fungsi Kepatuhan
 PT BANK PEREKONOMIAM RAKYAT BEK DEMAK Pero a 
 SAHABAT
 MENUJU RAMTSA
-email: bprbkkdemak@yahoo.co.id | | website: www.bprbkkdemak.co.id
-SURSES A
+email: bprbkkdemak@yahoo.co.id | | website: www.bprbkkdemak.co.id SURSES A
 1
 
 LAPORAN KEUANGAN
@@ -50379,38 +50375,23 @@ LAPORAN PERUBAHAN EKUITAS
 UNTUK TAHUN YANG BERAKHIR 31 DESEMBER 2025
 Dengan Angka Pembanding Tahun 2024
 (Disajikan dalam Rupiah penuh, kecuali dinyatakan lain)
-Saldo Laba yang Telah Saldo Laba
-Modal Saham
-yang Belum Jumlah
-Ditempatkan dan Dana Ditentukan Penggunaannya
-Uraian Cadangan Ditentukan Ekuitas Bersih
-Disetor Penuh Setoran Modal Cadangan
+Modal Saham Saldo Laba yang Telah Saldo Laba
+Ditempatkan dan Dana Ditentukan Penggunaannya yang Belum Jumlah
+Uraian
+Disetor Penuh Setoran Modal Cadangan Cadangan Ditentukan Ekuitas Bersih
 Umum Tujuan Penggunaannya
-7.315.860.298 1.694.262.104 44.372.415.521
-25.660.000.000 9.702.293.119
-Saldo 31 Desember 2023
-2.000.000.000
-Penambahan Dana Setoran Modal 2.000.000.000
-(931.844,157) (931.844,157)
-Pembagian Dividen
-169.426.210 169.426.210 (338.852,420)
-Pembentukan Cadangan
-(50.827.863) (50.827.863)
-Pembagian Jasa Produksi
-(67.770.484) (67.770.484)
-Pembentuk Dana Kesejahteraan
-(135.540.968) (135.540.968)
-Pembentukan Dana CSR
-(169.426.210) (169.426.210)
-Pembagian Tantiem
-(14.344.844.446) (14.344.844.446)
-Laba Tahun Berjalan
-9.871,719,329 7.485.286.508 (14.344.844.446) 30.672.161.392
-Saldo tanggal 31 Desember 2024 25.660.000.000 2,000.000.000
-7.460.548.417 7.460.548.417
-Laba Transisi SAK ETAP ke SAK EP
-9.871.719.329 7.485.286.508 (6.884.296.029) 38.132.709.809
-Saldo 1 Januari 2025 25.660.000.000 2.000.000.000
+Saldo 31 Desember 2023 25.660.000.000 9.702.293.119 7.315.860.298 1.694.262.104 44.372.415.521
+Penambahan Dana Setoran Modal 2.000.000.000 2.000.000.000
+Pembagian Dividen (931.844,157) (931.844,157)
+Pembentukan Cadangan 169.426.210 169.426.210 (338.852,420)
+Pembagian Jasa Produksi (50.827.863) (50.827.863)
+Pembentuk Dana Kesejahteraan (67.770.484) (67.770.484)
+Pembentukan Dana CSR (135.540.968) (135.540.968)
+Pembagian Tantiem (169.426.210) (169.426.210)
+Laba Tahun Berjalan (14.344.844.446) (14.344.844.446)
+Saldo tanggal 31 Desember 2024 25.660.000.000 2,000.000.000 9.871,719,329 7.485.286.508 (14.344.844.446) 30.672.161.392
+Laba Transisi SAK ETAP ke SAK EP 7.460.548.417 7.460.548.417
+Saldo 1 Januari 2025 25.660.000.000 2.000.000.000 9.871.719.329 7.485.286.508 (6.884.296.029) 38.132.709.809
 Dana Setoran Modal
 Pembagian Deviden
 Pembentukan Cadangan
@@ -50419,12 +50400,9 @@ Pembagian Jasa Produksi
 Pembentuk
 Pembentukan Dana CSR
 Pembagian Tantiem
-(7.460,548.417) (7.460.548.417)
-Laba Transisi SAK ETAP ke SAK EP
-(1.305,735.850) (1.305,735,850)
-Laba (Rugi) Tahun Berjalan
-9,871.719.329 7.485.286,508 (15.650.580.296) 29,366.425.542
-Saldo tanggal 31 Desember 2025 25.660.000,000 2.000.000.000
+Laba Transisi SAK ETAP ke SAK EP (7.460,548.417) (7.460.548.417)
+Laba (Rugi) Tahun Berjalan (1.305,735.850) (1.305,735,850)
+Saldo tanggal 31 Desember 2025 25.660.000,000 2.000.000.000 9,871.719.329 7.485.286,508 (15.650.580.296) 29,366.425.542
 Catatan atas Laporan Keuangan merupakan yang tidak terpisahkan
 dari laporan keuangan secara keseluruhan
 
@@ -51100,8 +51078,7 @@ Jumlah Liabilitas Jangka Pendek 897.136.673.585 840.729.029.511 840.578.568.016
 4
 
 EKUITAS 2u
-Modal Disetor 23 40.480.000.000 40.480.000.000
-40.480.000.000
+Modal Disetor 23 40.480.000.000 40.480.000.000 40.480.000.000
 Cadangan - Umum 24 26.555.868.354 24.577.886.340 24.577.886.340
 Cadangan - Tujuan 24 22.363.324.666 20.385.342.652 20.385.342.652
 Laba Rugi Tahun Lalu 25 19.779.820.137
@@ -51121,8 +51098,7 @@ LAPORAN LABA RUGI KOMPREHENSIF
 Untuk Tahun Yang Berakhir 31 Desember 2025
 Dengan Angka Perbandingan 31 Desember 2024
 (Dinyatakan dalam rupiah, kecuali dinyatakan lain)
-KETERANGAN CATATAN 31 Desember 2025 01 Januari 2025
-31 Desember 2024
+KETERANGAN CATATAN 31 Desember 2025 01 Januari 2025 31 Desember 2024
 Pendapatan Operasional 2w
 - Pendapatan Bunga Kontraktual 26 87.099.020.580 83.378.580.973
 - Pendapatan Provisi dan Administrasi 27 6.238,770.234 5.924.181.646
@@ -51131,8 +51107,7 @@ Jumlah Pendapatan Operasional 106.724.648.103 686.565.297 100.628.686.486
 Beban Usaha 2w
 - Beban Bunga 29 23.486.142.862 21.774.217.417
 - Beban PPKA 30 13.818.131.311 4.304,156.751 15.303.793,762
-- Beban Pemasaran 31 1.198.795.703
-1.163.715.963
+- Beban Pemasaran 31 1.198.795.703 1.163.715.963
 - Beban Administrasi dan Umum 32 37.776.798.418 35.056.015.541
 - Beban Operasional Lainnya 33 1.506.730.114 1.854.534.476
 Jumlah Beban Usaha 77.786.598.408 4.304.156.751 75.152.277.159
@@ -51189,55 +51164,32 @@ Per 31 Desember 2024 40.480.000.000 20.385.342.652 24.577.886.340 - 19.779.820.1
 7
 
 MODAL CADANGAN CADANGAN LABA RUGI
-KETERANGAN HIBAH
-JUMLAH
+KETERANGAN HIBAH JUMLAH
 DISETOR TUJUAN UMUM TAHUN BERJALAN
 TAHUN 2025
 Saldo Awal Ekuitas
-Per 31 Desember 2024 40.480.000.000 20.385.342.652 24.577.886.340 19.779.820.137
-105.223.049.129
-Penambahan 1 Januari 2025 (3.617.591,454)
-(3.617.591.454)
-Saldo 1 Januari 2025 40.480.000.000 20.385,342.652 24.577.886.340
-16.162.228.683 101.605.457.675
+Per 31 Desember 2024 40.480.000.000 20.385.342.652 24.577.886.340 19.779.820.137 105.223.049.129
+Penambahan 1 Januari 2025 (3.617.591,454) (3.617.591.454)
+Saldo 1 Januari 2025 40.480.000.000 20.385,342.652 24.577.886.340 16.162.228.683 101.605.457.675
 Saldo Awal Ekuitas
-Saldo 1 Januari 2025 40.480.000.000 20.385.342.652 24.577.886.340
-16.162.228.683 101.605.457.675
-Penambahan 1.977.982.014 1.977.982.014
-20.980.248.093 24.936.212.121
-Jumlah 40.480.000.000 22.363.324.666 26.555.868.354
-37.142.476.776 126.541.669.796
+Saldo 1 Januari 2025 40.480.000.000 20.385.342.652 24.577.886.340 16.162.228.683 101.605.457.675
+Penambahan 1.977.982.014 1.977.982.014 20.980.248.093 24.936.212.121
+Jumlah 40.480.000.000 22.363.324.666 26.555.868.354 37.142.476.776 126.541.669.796
 Pengurangan Tahun 2025
-Deviden
-(10.878.901.075) (10.878.901.075)
-Cadangan Umum (1.977.982.014)
-(1.977.982.014)
-Cadangan Tujuan (1.977.982.014)
-(1.977.982.014)
-CSR
-• (593.394.604)
-(593.394.604)
-Tantiem
-• (791.192.805)
-(791.192.805)
-Jasa Produksi
-• (1.582.385.611)
-(1.582.385.611)
-Dana Kesejahteraan
-• (1.977.982.014)
-(1.977.982.014)
-Koreksi EIR SAK EP 1 Januari 2025 3.617.591.454
-3.617.591.454
-Jumlah •
-• (16.162.228.683)
-(16.162.228.683)
+Deviden (10.878.901.075) (10.878.901.075)
+Cadangan Umum (1.977.982.014) (1.977.982.014)
+Cadangan Tujuan (1.977.982.014) (1.977.982.014)
+CSR • (593.394.604) (593.394.604)
+Tantiem • (791.192.805) (791.192.805)
+Jasa Produksi • (1.582.385.611) (1.582.385.611)
+Dana Kesejahteraan • (1.977.982.014) (1.977.982.014)
+Koreksi EIR SAK EP 1 Januari 2025 3.617.591.454 3.617.591.454
+Jumlah • • (16.162.228.683) (16.162.228.683)
 Saldo Akhir Ekuitas
-Per 31 Desember 2025 40.480.000.000 22.363.324.666 26.555,868.354
-20.980.248.093 110.379.441.113
+Per 31 Desember 2025 40.480.000.000 22.363.324.666 26.555,868.354 20.980.248.093 110.379.441.113
 Karangmalang, Februari 2026
 Direksi PT BPR BKK Karangmalang (Perseroda)
-, MM,
-Suparno, Sķ., MM.
+, MM, Suparno, Sķ., MM.
 Direktur Uwaga Direktur Képatuhan
 8
 
@@ -51492,13 +51444,10 @@ Dengan Angka Perbandingan Untuk Tahun 2024
 (Disajikan dalam Rupiah penuh, kecuali dinyatakan lain)
 Catatan 2025 2024
 PENDAPATAN DAN BEBAN OPERASIONAL
-2р, 17, 18 63.472.664.810 59.174.399.443
-Pendapatan Bunga
+Pendapatan Bunga 2р, 17, 18 63.472.664.810 59.174.399.443
 Beban Bunga 19 (15.032.535.263) (15.474.518.187)
-48.440.129.547 43.699.881.256
-Pendapatan Bunga - Bersih
-20 10.681.197.879 6.581.067.158
-Pendapatan Operasional Lainnya
+Pendapatan Bunga - Bersih 48.440.129.547 43.699.881.256
+Pendapatan Operasional Lainnya 20 10.681.197.879 6.581.067.158
 Jumlah Pendapatan Operasional 59.121.327.426 50.280.948.414
 Beban Operasional:
 Beban Kerugian Restrukturisasi 21 (8.585.291)
@@ -51507,11 +51456,9 @@ Beban Pemasaran 23 (956.413.022) (1.234.037.889)
 Beban Administrasi dan Umum 24 (32.061.061.855) (30.684.917.301)
 Beban Operasional Lainnya 25 (1.008.420.265) (894.340.947)
 Jumlah Beban Operasional (45.487.145.217) (40.453.405.830)
-13.634.182.209 9.827.542.584
-LABA OPERASIONAL
+LABA OPERASIONAL 13.634.182.209 9.827.542.584
 PENDAPATAN (BEBAN) NON OPERASIONAL 26
-471.840.804 584.841.311
-Pendapatan Non-Operasional
+Pendapatan Non-Operasional 471.840.804 584.841.311
 Beban Non-Operasional (368.359.678) (337.794.102)
 LABA (RUGI) NON OPERASIONAL 103.481.126 247.047.209
 LABA SEBELUM PAJAK PENGHASILAN 13.737.663.335 10.074.589.793
@@ -51792,16 +51739,13 @@ Dengan Angka Perbandingan Untuk tanggal 1 Januari 2025 dan 31 Desember 2024
 (Disajikan dalam Rupiah penuh, kecuali dinyatakan lain)
 Catatan 31 Desember 2025 1 Januari 2025 31 Desember 2024
 ASET
-3, 2a 8.323.507.700 8.727.177.900 8.727.177.900
-Kas
+Kas 3, 2a 8.323.507.700 8.727.177.900 8.727.177.900
 Penempatan pada Bank Lain: 4, 2d
-2f 80.142.379.290 57.035.679.960 57.035.679.960
-Pihak Terkait
+Pihak Terkait 2f 80.142.379.290 57.035.679.960 57.035.679.960
 Pihak Tidak Terkait 160.950.515.668 139.831.405.529 139.831.405.529
 241.092.894.958 196.867.085.489 196.867.085.489
 Dikurangi Cadangan Kerugian Penurunan Nilai (1.103.535.334) (887.817.079) (887.817.079)
-239.989.359.624 195.979.268.410 195.979.268.410
-Jumlah
+Jumlah 239.989.359.624 195.979.268.410 195.979.268.410
 Kredit yang Diberikan: 5. 2e
 Pihak Terkait 5f 1.615.648.590 2.179.269.864 2.179.269.864
 Pihak Tidak Terkait 5f 215.994.775.791 222.986.316.014 209.065.533.449
@@ -51929,27 +51873,26 @@ UNTUK TAHUN YANG BERAKHIR 31 DESEMBER 2025
 Dengan Angka Perbandingan Untuk Tahun yang Berakhir Pada 31 Desember 2024
 (Disajikan dalam Rupiah penuh, kecuali dinyatakan lain)
 Modal Saham Saldo Laba yang Telah Saldo Laba
-Ditentukan Penggunaannya yang Belum Jumlah
-Uraian Ditempatkan dan
+Uraian Ditempatkan dan Ditentukan Penggunaannya yang Belum Jumlah
 Disetor Penuh Cadangan Cadangan Ditentukan Ekuitas Bersih
 Umum Tujuan Tujuannya
-22.330.000.000 9.631.865.103 7.711.325.288 8.068.059.689 47.741.250.080
-Saldo 31 Desember 2023
+Saldo 31 Desember 2023 22.330.000.000 9.631.865.103 7.711.325.288 8.068.059.689 47.741.250.080
 disajikan kembali
 Pembagian Dividen (4.437.432.829) (4.437.432.829)
 Pembentukan Cadangan 806.805.969 806.805.969 (1.613.611.938)
-Pembagian Jasa produksi dan (242.041.790) (242.041.790)
+Pembagian Jasa produksi dan
+(242.041.790) (242.041.790)
 kesejahteraan
 Pembagian CSR (322.722.388) (322.722.388)
 Pembagian Tantiem (1.452.250.744) (1.452.250.744)
-7.030.414.531 7.030.414.531
-Laba tahun berjalan
+Laba tahun berjalan 7.030.414.531 7.030.414.531
 Saldo 31 Desember 2024 22.330.000.000 10.438.671.072 8.518.131.257 7.030.414.531 48.317.216.860
 Pembagian Dividen (4.437.432.829) (4.437.432.829)
 Pembentukan Cadangan 703.041.453 703.041.453 (1.406.082.906)
 Pembagian CSR (242.041.790) (242.041.790)
 Pembagian Tantiem (322.722.388) (322.722.388)
-Pembagian Jasa produksi dan (1.452.250.744) (1.452.250.744)
+Pembagian Jasa produksi dan
+(1.452.250.744) (1.452.250.744)
 kesejahteraan
 Laba Tahun Lalu 830.116.126 830.116.126
 Laba Tahun berjalan 4.168.258.286 4.168.258.286
@@ -52866,8 +52809,7 @@ Dengan Angka Perbandingan Untuk Tanggal 1 Januari 2025 dan 31 Desember 2024
 Catatan 31 Desember 2025 1 Januari 2025 31 Desember 2024
 LIABILITAS DAN EKUITAS
 LIABILITAS
-21, 8 60.588.570 83.366.200 83.366.200
-Liabilitas Segera
+Liabilitas Segera 21, 8 60.588.570 83.366.200 83.366.200
 Simpanan:
 Tabungan 9
 Pihak Terkait 2m, 2f 501.086.117 372.110.026 372.110.026
@@ -53622,31 +53564,21 @@ Dengan Angka Perbandingan 31 Desember 2024
 Catatan 31 Desember 2025 31 Desember 2024
 LIABILITAS DAN EKUITAS
 LIABILITAS
-228.556.722 232.408.163
-Liabilitas Segera 2, 10
+Liabilitas Segera 2, 10 228.556.722 232.408.163
 Simpanan:
 Tabungan 2k, 10
-830.199.234 706.277.658
-Pihak Terkait
-157.246.022.145 158.531.558.410
-Pihak Tidak Terkait
-158.076.221.379 159.237.836.068
-Jumlah
+Pihak Terkait 830.199.234 706.277.658
+Pihak Tidak Terkait 157.246.022.145 158.531.558.410
+Jumlah 158.076.221.379 159.237.836.068
 Deposito 2k, 10
-93.000.000 260.000.000
-Pihak Terkait
-93.618.895.000 88.576.745.000
-Pihak Tidak Terkait
-93.711.895.000 88.836.745.000
-Jumlah
+Pihak Terkait 93.000.000 260.000.000
+Pihak Tidak Terkait 93.618.895.000 88.576.745.000
+Jumlah 93.711.895.000 88.836.745.000
 Simpanan dari Bank Lain
-11 3.117.007.154 173.850.017
-Liabilitas Imbalan Paskakerja
-2р, 12 1.377.962.433 748.951.942
-Liabilitas Lainnya
+Liabilitas Imbalan Paskakerja 11 3.117.007.154 173.850.017
+Liabilitas Lainnya 2р, 12 1.377.962.433 748.951.942
 Liabilitas Pajak Tangguhan
-256.511.642.688 249.229.791.190
-JUMLAH LIABILITAS
+JUMLAH LIABILITAS 256.511.642.688 249.229.791.190
 EKUITAS
 3
 Modal Dasar per 31 Desember 2025 dan 2024 sebesar
@@ -53655,22 +53587,16 @@ Rp10.000.000,00. Modal yang ditempatkan dan diselor masing-masing
 sebesar Rp14.110.000.000,00 atau 1.411 lembar saham untuk tahun
 2025 dan Rp14.109.000.000,00 atau 1.410 lembar saham untuk tahun
 9 2024.
-13 14.110.000.000 14.109.000.000
-Modal Disetor
+Modal Disetor 13 14.110.000.000 14.109.000.000
 7 Cadangan:
-13,15 4.569.271.035 4.149.810.829
-Cadangan Umum
-13,15 2.367.728.413 1.948.268.207
-Cadangan Tujuan
-6.936.999.449 6.098.079.036
-Jumlah
+Cadangan Umum 13,15 4.569.271.035 4.149.810.829
+Cadangan Tujuan 13,15 2.367.728.413 1.948.268.207
+Jumlah 6.936.999.449 6.098.079.036
 Laba (Rugi) Tahun Lalu
-6.745.072.046 4.194.602.064
-Laba (Rugi) Periode Berjalan
-27.792.071.495 24.401.681.100
-JUMLAH EKUITAS
-• 273.631.472.290
-JUMLAH LIABILITAS DAN EKUITAS 284.303.714.183
+Laba (Rugi) Periode Berjalan 6.745.072.046 4.194.602.064
+JUMLAH EKUITAS 27.792.071.495 24.401.681.100
+•
+JUMLAH LIABILITAS DAN EKUITAS 284.303.714.183 273.631.472.290
 Semarang, 10 Pebruari 2026
 Direksi,
 PT. BPR BKK KUDUS, (Perseroda)
@@ -55346,8 +55272,8 @@ Kas dan Setara Kas pada Akhir Tahun terdiri dari:
 Kas 3.417.484.500 3.175.115.800
 Giro 43.010.910.869 23.614.569.556
 Tabungan 10.898.052.242 16.550.583.885
-Deposito jangka waktu jatuh tempo tiga bulan atau kurang 156.101.000.000
-157.100.000.000
+Deposito jangka waktu jatuh tempo tiga bulan atau kurang
+156.101.000.000 157.100.000.000
 sejak tanggal perolehan
 Jumlah Kas dan Setara Kas 213.427.447.611 200.440.269.241
 Catatan atas Laporan Keuangan merupakan bagian yang tidak terpisahkan
@@ -55563,47 +55489,30 @@ Dengan Angka Perbandingan Untuk Tanggal 1 Januari 2025 dan 31 Desember 2024
 Catatan 31 Desember 2025 1 Januari 2025 31 Desember 2024
 LIABILITAS DAN EKUITAS
 LIABILITAS
-Liabilitas Segera 21, 10 3.938.431.709 3.352.989.500
-2.440.859.173
+Liabilitas Segera 21, 10 3.938.431.709 3.352.989.500 2.440.859.173
 Simpanan :
 Tabungan 2m, 11
-Pihak Terkait 2f 667.914.418
-469.202.731 469.202.731
-Pihak Tidak Terkait 222.640.391.354
-208,912.643.860 208.912.643.860
-Jumlah
-223.308.305.772 209.381.846.591 209.381.846.591
+Pihak Terkait 2f 667.914.418 469.202.731 469.202.731
+Pihak Tidak Terkait 222.640.391.354 208,912.643.860 208.912.643.860
+Jumlah 223.308.305.772 209.381.846.591 209.381.846.591
 Deposito 2m, 12
-Pihak Terkait 2f 600.000.000
-600.000.000 600.000.000
-Pihak Tidak Terkait
-160.605.050.000 172.874.650.000 172.874.650.000
-Jumlah
-161.205.050.000 173.474.650.000 173.474.650.000
-Liabilitas Lainnya 2r, 13 1.778.753.398
-719.031.094 1.631.161.422
+Pihak Terkait 2f 600.000.000 600.000.000 600.000.000
+Pihak Tidak Terkait 160.605.050.000 172.874.650.000 172.874.650.000
+Jumlah 161.205.050.000 173.474.650.000 173.474.650.000
+Liabilitas Lainnya 2r, 13 1.778.753.398 719.031.094 1.631.161.422
 Pajak Tangguhan
-JUMLAH LIABILITAS 390.230.540.879
-386.928.517.185 386.928.517.185
+JUMLAH LIABILITAS 390.230.540.879 386.928.517.185 386.928.517.185
 EKUITAS
 Modal Dasar sebesar Rp120.000.000.000,00 dar 14
-Modal Disetor
-33.330.000.000 33.330.000.000 33.330.000.000
+Modal Disetor 33.330.000.000 33.330.000.000 33.330.000.000
 Cadangan:
-Cadangan Umum 16 18.454.978.727
-17.075.925.258 17.075.925.258
-Cadangan Tujuan 17 15.538.653.783
-14.159.600.314 14.159.600.314
-Jumlah
-33.993.632.510 31.235.525.572 31.235.525.572
-Laba (Rugi) Tahun Lalu
-13.790.534.688
-Laba (Rugi) Tahun Berjalan 17.718.977.122
-1.085.774.344 13.790.534.688
-JUMLAH EKUITAS
-85.042.609.632 79.441.834.604 78.356.060.260
-JUMLAH LIABILITAS DAN EKUITAS
-475.273.150.511 466.370.351.789 465.284.577.445
+Cadangan Umum 16 18.454.978.727 17.075.925.258 17.075.925.258
+Cadangan Tujuan 17 15.538.653.783 14.159.600.314 14.159.600.314
+Jumlah 33.993.632.510 31.235.525.572 31.235.525.572
+Laba (Rugi) Tahun Lalu 13.790.534.688
+Laba (Rugi) Tahun Berjalan 17.718.977.122 1.085.774.344 13.790.534.688
+JUMLAH EKUITAS 85.042.609.632 79.441.834.604 78.356.060.260
+JUMLAH LIABILITAS DAN EKUITAS 475.273.150.511 466.370.351.789 465.284.577.445
 Purbalingga, 12 Februari 2026
 Direksi
 Sutoyo,S.E
@@ -59030,8 +58939,7 @@ LIABILITAS JANGKA PENDEK
 Kewajiban Segera Dibayar 20, 15 1.821.383.471 1.197.844.641 1.197.844.641
 Utang Bunga 2p; 16 197.442.046 226.167,115 226.167.115
 Ulang Pajak 2g; 17 413.280.446 867.706.139 867.706,139
-2m; 18 206.202.679,484 176.832.906,281 176.832.906.281
-Simpanan
+Simpanan 2m; 18 206.202.679,484 176.832.906,281 176.832.906.281
 Simpanan dari Bank Tain 2n, 19 18.586.543.762 15.766.566.650 15.766.566.650
 Pinjaman Diterima 2r: 20 9.719.779.954 9,719,779.954
 Kewajiban Imbalan Kerja 25, 21 648.663.223 631.693.291. 631.693.291
@@ -59067,38 +58975,28 @@ Pendapatan Operasional 2w
 - Pendapatan Operasional Lainnya 28 5.120.011.706 2.372.750.548 3.832.459.989
 Jumlah Pendapatan Operasional 41.722.297.545 2.372.750.548 35.133.474.043
 Beban Usaha 2w
-29 7.719.358.467 7.618.740.251
-- Beban Bunga
+- Beban Bunga 29 7.719.358.467 7.618.740.251
 - Beban PPKA/CKPN 30 10.646.649.360 1.662,181.035 8.192.862.288
 - Beban Restrukturisasi Kredit 31 83.063
 - Beban Pemasaran 32 2.500.620.942 1.401.191.851
 - Beban Administrasi dan Umum 33 15.512.265.808 13.073.003.909
 - Beban Operasional Lainnya 34 563.819.138 324.443.504
-36.942.796.778 1.662.181.035 30.610.241.803
-Jumlah Beban Usaha
-4.779.500.768 710.569.513 4.523.232.240
-Laba Rugi Operasional
+Jumlah Beban Usaha 36.942.796.778 1.662.181.035 30.610.241.803
+Laba Rugi Operasional 4.779.500.768 710.569.513 4.523.232.240
 Pendapatan dan Beban Non Operasional
-25 537.804.252 309.015.586
-Pendapatan Non Operasional
-36 (201.950.070) (181.379.607)
-Beban Non Operasional
-335.854.182 127.635.979
-Jumlah Pendapatan (Beban) Non Operasional
-5.115.354.950 710.569.513 4.650.868.219
-Laba Rugi Sebelum Pajak
-2y; 37 (1.805.107.346) (1.088.310.040)
-Taksiran Pajak Penghasilan
-(1.238.313.946) (1.088.310.040)
-- Pajak Kini
+Pendapatan Non Operasional 25 537.804.252 309.015.586
+Beban Non Operasional 36 (201.950.070) (181.379.607)
+Jumlah Pendapatan (Beban) Non Operasional 335.854.182 127.635.979
+Laba Rugi Sebelum Pajak 5.115.354.950 710.569.513 4.650.868.219
+Taksiran Pajak Penghasilan 2y; 37 (1.805.107.346) (1.088.310.040)
+- Pajak Kini (1.238.313.946) (1.088.310.040)
 - Pajak Tangguhan (566.793.400)
 LABA RUGI TAHUN BERJALAN 3.310.247.604 710.569.513 3.562.558.179
 PENGASILAN KOMPREHENSIF LAIN
 Keuntungan (Kerugian) akturia progam
 pensiun manfaat pasti
 Total Penghasilan Komprehensif Lain
-3.310.247.604 710.569,513 3.562.558.179
-Total Penghasilan Komprehensif Tahun Berjalan
+Total Penghasilan Komprehensif Tahun Berjalan 3.310.247.604 710.569,513 3.562.558.179
 Wonosobo, 18 Februari 2026
 Direksi PT BPR BKK Wonosobo (Perseroda)
 C
@@ -59137,51 +59035,32 @@ Per 31 Desember 2024 21.850.000.000 2.671.726.250 2.911.211.110 - 3.562.558.179 
 7
 
 MODAL CADANGAN CADANGAN LABA RUGI
-HIBAH JUMLAH
-KETERANGAN
+KETERANGAN HIBAH JUMLAH
 DISETOR TUJUAN UMUM TAHUN BERJALAN
 TAHUN 2025
-2.671,726.250 2.911.211.110 3,562.558.179 30,995,495.539
-Per 31 Desember 2024 21.850.000,000
-710.569.513
-Penambalian 1 'Januari 2025
-21.850.000.000 2.671.726.250 2.911.211.110 4.273,127.692 31,706.065.052
-Saldo 1 Januari 2025
+Per 31 Desember 2024 21.850.000,000 2.671,726.250 2.911.211.110 3,562.558.179 30,995,495.539
+Penambalian 1 'Januari 2025 710.569.513
+Saldo 1 Januari 2025 21.850.000.000 2.671.726.250 2.911.211.110 4.273,127.692 31,706.065.052
 Saldo Awal Ekuitas
-21.850.000.000 2.671,726.250 2.911.211.110 4,273.127.692 31.706,065.052
-Saldo 1 Januari 2025
-356.255.818 356.255.818 3,310.247.604 4.022.759.240
-Pcnambahan
-21,850.000.000 3,027,982.068 3.267,466.928 7.583.375.296 35.728.824.292
-Jumlah
+Saldo 1 Januari 2025 21.850.000.000 2.671,726.250 2.911.211.110 4,273.127.692 31.706,065.052
+Pcnambahan 356.255.818 356.255.818 3,310.247.604 4.022.759.240
+Jumlah 21,850.000.000 3,027,982.068 3.267,466.928 7.583.375.296 35.728.824.292
 Pengurangan Tahun 2025
-(1.939.406.998) (1.959.406,998)
-Deviden
-(356.255.818) (356,255.818)
-Cadangan Umum
-(356.255.818) (356,255.818)
-Cadangan Tujuan
-(106.876.746) (106.876.746)
-CSR
-(142.502.327) (142.502.327)
-Tantiem
-(285.004.654) (285.004.654)
-Jasa Produksi
-(356.255.818) (356.255.818)
-Dana Kesejahteraan
-(7)0.569.513) (710.569.513)
-Korcksi EIR SAK EP 1 Januari 2025
-(4,273.127.692) (4.273.127.692)
-Jumlah
+Deviden (1.939.406.998) (1.959.406,998)
+Cadangan Umum (356.255.818) (356,255.818)
+Cadangan Tujuan (356.255.818) (356,255.818)
+CSR (106.876.746) (106.876.746)
+Tantiem (142.502.327) (142.502.327)
+Jasa Produksi (285.004.654) (285.004.654)
+Dana Kesejahteraan (356.255.818) (356.255.818)
+Korcksi EIR SAK EP 1 Januari 2025 (7)0.569.513) (710.569.513)
+Jumlah (4,273.127.692) (4.273.127.692)
 Saldo Akhir Ekuitas
-3.027,982.068 3.267.466.928 3.310.247.603,64 31,455.696.600
-Per 31 Descmher 2025 21.850.000.000
+Per 31 Descmher 2025 21.850.000.000 3.027,982.068 3.267.466.928 3.310.247.603,64 31,455.696.600
 Wonosobo, 18 Februari 2026
 Direksi PT BPR BKK Wonosobo (Perscroda)
-Eambang Nugroho, SE
-Darsono, SE., MM
-Direktur Umum & Kepatuhan
-Direktur Utama
+Darsono, SE., MM Eambang Nugroho, SE
+Direktur Utama Direktur Umum & Kepatuhan
 8
 
 PT BPR BKK WONOSOBO (PERSERODA)
@@ -59237,47 +59116,33 @@ Agunan yang diambil alih - - -
 
 Aset lain-lain 213.724.141
 Penyesuaian lainnya atas aset operasional (2.134.611.905)
-•
-Kenaikan/Peningkatan atas liabilitas operasional
+Kenaikan/Peningkatan atas liabilitas operasional •
 Liabilitas segera 623,538.831
 Tabungan 27.464.473.200
-1.904.800.000 •
-Deposito
+Deposito 1.904.800.000 •
 Simpanan dari bank lain 2.819.977.112
-(9.842.654.352) -
-Pinjaman yang diterima
-836.969.932 - •
-Liabilitas imbalan kerja
-1.366.589.347 -
-Liabilitas lain-lain
+Pinjaman yang diterima (9.842.654.352) -
+Liabilitas imbalan kerja 836.969.932 - •
+Liabilitas lain-lain 1.366.589.347 -
 Penyesuaian lainnya atas liabilitas operasional
-8.442.998.411 2.480.065.564
-Arus Kas Bersih yang berasal dari aktivitas Operasion
+Arus Kas Bersih yang berasal dari aktivitas Operasion 8.442.998.411 2.480.065.564
 ARUS KAS DARI AKTIVITAS INVESTASI
-(348.047.500)
-Penurunan/Kenaikan Aset Tetap
+Penurunan/Kenaikan Aset Tetap (348.047.500)
 Pembelian/penjualan aset tetap dan inventaris 1.222.361.905
 Arus Kas Bersih dari aktivitas investasi 1.222.361.905 (348.047.500)
 ARUS KAS DARI AKTIVITAS PENDANAAN
 Modal
 Laba Ditahan
-257.584.058
-Cadangan - Umum
-257.584.058
-Cadangan - Tujuan
-(2.575.840.580)
-Laba Rugi tahun Lalu
+Cadangan - Umum 257.584.058
+Cadangan - Tujuan 257.584.058
+Laba Rugi tahun Lalu (2.575.840.580)
 Penerimaan/pembayaran pinjaman yang diterima sebagai n
 Pembayaran dividen (2.101.909.325)
 Penyesuaian lainnya (1.796.816.745)
-(3.898.726.070) (2.060.672.464)
-Arus Kas Bersih dari aktivitas pendanaan
-5.766.634.245 71.345.600
-Kenaikan/Penurunan Bersih Kas
-41.173.961.369 789.956.100 718.610.500
-Kas dan Setara Kas Awal Periode
-46.940.595.614 789.956.100 789.956.100
-Kas dan Setara Kas Akhir Periode
+Arus Kas Bersih dari aktivitas pendanaan (3.898.726.070) (2.060.672.464)
+Kenaikan/Penurunan Bersih Kas 5.766.634.245 71.345.600
+Kas dan Setara Kas Awal Periode 41.173.961.369 789.956.100 718.610.500
+Kas dan Setara Kas Akhir Periode 46.940.595.614 789.956.100 789.956.100
 Komponen Kas Awal Periode
 1. Kas dan Kas dalam Valuta Asing 789,956.100
 2. Penempatan Giro 19.028.387.124
@@ -60709,8 +60574,7 @@ Demikian pernyataan ini dibuat dengan sebenarnya.
 Atas nama dan mewakili Direksi
 Januari 2026
 Dwi Budi Sulistiyena, S Handoko Teguh Wibowo, ST., MT
-Direktur Utama
-Gd. Dekranasda Pramuka Jateng Lt. 3
+Direktur Utama Gd. Dekranasda Pramuka Jateng Lt. 3
 Jl. Pahlawan No. 8 Semarang 50241
 T, +62 24 76443306
 E. corset@jpen colid
@@ -60805,8 +60669,7 @@ Pemegang Saham
 Kepentingan Non Pengendali
 Tota! Laba yang Dapat Diatribusikan
 Total Penghasilan Komprehensif Lain Tahun
-Berjalan
-54,818,438,920 58,875,579,619
+Berjalan 54,818,438,920 58,875,579,619
 Laba per Saham Dasar 4.31 998,742 1,072,659
 Likat eatatan atas laporan keuangan sebagai bagian yang tidak terpisahkan dari laporan keuangan secara keseluruhan
 Semarang, 26 Februari 2026
@@ -60868,14 +60731,13 @@ Untuk tahon yang berakhir pada tanggal 31 Desember 2025
 (Disajikan dalam Rupiah)
 Saldo Laba yang Telah Ditentukan
 Penggungannya
-Modal Saham Modai Saham Selisih Transaksi Saldo Laba (Rugi)
-U R A L A N
-Ditempatkan · Disetor Cadangen Unum Cadangan Tujuan Periode Berjalan Yang Jumlah Ekuitas
-Ditempatkan / Disetor Perubahan Ekuitas
+Saldo Laba (Rugi)
+Modal Saham Modai Saham Selisih Transaksi
+U R A L A N Cadangen Unum Cadangan Tujuan Periode Berjalan Yang Jumlah Ekuitas
+Ditempatkan · Disetor Ditempatkan / Disetor Perubahan Ekuitas
 belum ditentukan
 Salifo pada tanggal 1 Januari 2024 54,887.500,000 481,118,400 9.324,149.481 45,824,596,608 39,740.152,029 200,257.516.518
-Koreksi Laba Ditahan
-502,606,653 502,606,653
+Koreksi Laba Ditahan 502,606,653 502,606,653
 Ditentukan Untuk Cadangan Umum
 Ditentukan Untuk Cadangan Tujuan
 Pembagian Dividen
@@ -60884,8 +60746,7 @@ Pembagian Dana Kesejahteraau
 Pengalihah Cadangan Kepemilikan
 Laba (Rugi) Tahun Berjalan 58.875,579,619 58,875,579,619
 Saldo pada Tanggal 3| Desember 2024 54.887,500,000 481,718,400 9,324,149.481 45,824,596.608 89,740,152,029 59.378,186,272 259,635,702,790
-Korcksi Laba Ditahan
-2,047,587.013 2.047,587,013
+Korcksi Laba Ditahan 2,047,587.013 2.047,587,013
 Ditentukan Untuk Cadangan Umum • 5,052,496,069 (11,775,115,924) (6.722,619,855)
 Ditentukan Untuk Cadangan Tujuan (16,087,910,400) (5,887,557.962) (21,975.468,362)
 Petnbagian Dividen (37,274.129.457) (37,274.129,457)
@@ -61045,8 +60906,7 @@ Cadangan 41,081,456.043 31,098,422,695
 Saldo Laba
 Laba (Rugi) Tahun Berjatan 3,732,352,490 1,724,165,588
 Koreksi Satën Laba 68,753.235 68,753,234
-Jumlab Ekuitas 99,770,061,768
-87,778,841,517
+Jumlab Ekuitas 99,770,061,768 87,778,841,517
 Jumlah Liabilitos dan Ekuitas 110,458,971,166 92,519,581,041
 Lihai catatan alas laporan kenangan sebagai bagian yang tidak terpisahkan dari laporan keuangan secaru keselnruhan
 Semarang, 26 Pebruari 2026
@@ -61072,8 +60932,7 @@ Total Beban Operasional 6.377,888,292 5,194,658,763
 Laba (Rugi) Usaha 1.703,667,675 412,812,567
 Pondapatan (Beban) Lain-lain
 Pendapatan Lain 2,558,285,465 1,586,944,249
-Beban Lain (529,600,650)
-(275,591,228)
+Beban Lain (529,600,650) (275,591,228)
 Total Pendapatan (Beban) Lain-lain 2,028,684,815 1,311,353,021
 Labu sebelum Manfaat (Beban) Pajuk 3,732,352,490 1,724,165,588
 Maufaat (Beban) Pajak
@@ -61087,8 +60946,7 @@ Pemegang Saham
 Kepentingan Non Pengendali
 Total Laba yang Dapat Diatribusikan
 Total Penghasilan Komprehensif Lain Tahun
-Berjalan
-3,732,352,490 1,724,165,588
+Berjalan 3,732,352,490 1,724,165,588
 Laba per Saham Dasar 68,000 31,413
 Lihat catalan atds laporan keuangan sebagai bagian yang tidak terpisahkan dari laporan keuangan secara keseturuhan
 Semarang, 26 Februari 2026
@@ -61120,13 +60978,12 @@ Kenaikan (penurunan) Utang Beban (22,915,450) 70,643,030
 Kenaikan (penurunan) Utang Pajak 3,349,870 (12,623,121)
 Kenaikan (penurunan) Utang Lain-lain (769,342,049) 114,938,160
 Kenaikan (penurunan) Pendapatan Diterima Dimuka 547,298,346
-Arus Kas bersih yang diperoleh (digunakan) dari Aktivitas Operasi
-(13,629,191,693) (22,923,299,756)
+Arus Kas bersih yang diperoleh (digunakan) dari Aktivitas Operasi (13,629,191,693)
+(22,923,299,756)
 Arus Kas dari Aktivitas Investasi
 Asct Tetap (439,748,357) 5,125,000
 Iuvestasi Jangka Panjang 1,253,018,925 982,315,149
-Asct Lain-lain 132,506,572
-228,102,212
+Asct Lain-lain 132,506,572 228,102,212
 Arus Kas bersib yang diperoleh (digunakan) dari Aktivitas investasi 945,777,140 1,215,542,361
 Arus Kas dari Aktivitas Pendanaun
 Kenaikan (penurunan) Cadangan 9,983,033,348 7,291,240,439
@@ -62334,8 +62191,7 @@ ISO 14001 ISO 9001 ISO 37001
 
 Amir Abadi Jusuf, Aryanto, Mawar & Rekan
 Registered Public Accountants
-RSM Indonesia
-Nomor/Number : 00524/2.1030/AU.1/03/1169-5/1/III/2026
+Nomor/Number : 00524/2.1030/AU.1/03/1169-5/1/III/2026 RSM Indonesia
 Plaza ASIA,Level 10
 JLJend Sudirman Kav. 59
 Jakarta 12190 Indonėsia

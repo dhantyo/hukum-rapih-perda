@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/15124/Peraturan%20Daerah%20Nomor%2
 sha256: ee1921a0123d0e05c6f73953d58d68dbe4d8baf4a7bd048f779512275c534533
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 10
+sheets: {1: 30, 2: 36, 3: 34, 4: 28, 5: 33, 6: 35, 7: 27, 8: 26, 9: 28}
 quality:
   words: 2497
   known: 0.991
