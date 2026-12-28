@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/5267/NO%2003%202013%20PERUB%20STAT
 sha256: d60039ecd1897e51119f0f228ee708e95c68a5d6c90f74518da0d3135a126def
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 5
+sheets: {1: 26, 2: 32, 3: 23, 4: 28, 5: 24}
 quality:
   words: 909
   known: 0.991
