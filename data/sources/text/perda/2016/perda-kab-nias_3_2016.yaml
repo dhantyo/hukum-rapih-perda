@@ -6,8 +6,10 @@ bpk_url: https://peraturan.bpk.go.id/Download/395183/perda%20nias%20no%203%20tah
 sha256: d1a0760b6590399963c1f582a4707a82f9ab67ad656e94087ff9d560dfeed96f
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 19
+sheets: {1: 30, 2: 29, 3: 23, 4: 27, 5: 36, 6: 35, 7: 36, 8: 33, 9: 32, 10: 31, 11: 33, 12: 31, 13: 16,
+  14: 37, 15: 29, 16: 33, 17: 36, 18: 35}
 quality:
   words: 4477
   known: 0.99
