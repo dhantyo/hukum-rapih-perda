@@ -464,32 +464,28 @@ H2S
 zat organik
 
 II AIR LIMBAH
-Spektrofotometri 32.000 40.000
-1 COD
-Spektrofotometri 32.000 40.000
-2 BOD5
-Spektrofotometri 20.000 25.000
-3 TSS
-Titrimetri 20.000 25.000
-4 Cianida
-Visual 32.000 40.000
-5 Minyak I
+Spektrofotometri
+1 COD 32.000 40.000
+Spektrofotometri
+2 BOD5 32.000 40.000
+Spektrofotometri
+3 TSS 20.000 25.000
+4 Cianida Titrimetri 20.000 25.000
+5 Minyak I Visual 32.000 40.000
 Lemak
 6 Phenol Titrimetri 20.000 25.000
-pH meter 8.000 10.000
-7 pH
-Titrimetri 20.000 25.000
-8 Detergen
-Spektrofotometri 20.000 25.000
-9 Phospat
+7 pH pH meter 8.000 10.000
+8 Detergen Titrimetri 20.000 25.000
+Spektrofotometri
+9 Phospat 20.000 25.000
 III Bakteriologis
 Air
 1 E coli Tabung Ganda 20.000 25.000
-Tabung Ganda 20.000 25.000
-2 Total Bakteri
+2 Bakteri Tabung Ganda
+Total 20.000 25.000
 Coliform
-Tabung Ganda 20.000 25.000
-3 Total Coli
+Tabung Ganda
+3 Total Coli 20.000 25.000
 Tarif Iklan Lembaga Penyiaran Publik Lokal Sawahlunto FM
 a. Promosi
 No Kategori Durasi Jumlah Harga (Rp)
@@ -510,8 +506,7 @@ baca (ucapan) /tayang
 
 b. Siaran langsung
 No Kategori Durasi Jam (Rp)
-2 3 4
-1
+1 2 3 4
 1 Perusahaan BUMN 0-60 menit 1.500.000,-
 2 Instansi Pemerintah 0-60 menit 1.000.000,-
 WALIKOTA SAWAHLUNTO,
@@ -583,8 +578,7 @@ TAHUN 2011 TENTANG
 RETRIBUSI JASA USAHA
 TEMPAT PENGINAPAN/PESANGRAHAN/VILLA
 NO OBJEK RETRIBUSI TARIF (Rp) SATUAN
-2 3 4
-1
+1 2 3 4
 1 Sewa Mess Arga II
 Kamar AC Rp 150.000,- Kamar/hari
 Kamar Double Bed Rp 100.000, Kamar/hari
@@ -594,10 +588,8 @@ Ekstra Bed Rp 50.000. Kamar/hari
 Villa/Mess Pemda di
 Kota Padang
 Kamar AC Rp. 150.000,- Kamar/hari
-Kamar/hari
-Kamar Double Bed Rp. 100.000,-
-Rp. 75.000,- Kamar/hari
-Kamar Single Bed
+Kamar Double Bed Rp. 100.000,- Kamar/hari
+Kamar Single Bed Rp. 75.000,- Kamar/hari
 Ekstra Bed Rp. 35.000,- Unit / hari
 WALIKOTA SAWAHLUNTO,
 ttd

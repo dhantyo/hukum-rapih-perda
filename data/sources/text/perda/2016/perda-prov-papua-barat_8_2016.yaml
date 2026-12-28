@@ -6,15 +6,21 @@ bpk_url: https://peraturan.bpk.go.id/Download/111254/apbd%20ta%202017.pdf
 sha256: 54c34204c5979b512ee28ccb75533b7513ecdc413f1fdd30c06a74ce8724c5f0
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
 quality:
-  words: 57
-  known: 0.667
+  words: 2220
+  known: 0.984
   low_pages: []
-  doubtful_pages: []
+  doubtful_pages: [1, 19]
   blank_pages: []
   maps: []
   languages: {}
-verdict: bad
-problems: [67% of the words are known]
+verdict: ok
+problems: []

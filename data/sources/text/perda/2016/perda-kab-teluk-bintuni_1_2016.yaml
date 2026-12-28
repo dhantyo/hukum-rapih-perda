@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/263463/Peraturan%20Daerah%20Teluk%
 sha256: eacb35cf45eff6561a79e64c60f3d3dfa6ac822636c47053208b3e3d1ff4c13d
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 12
 ocr:
   engine: indra

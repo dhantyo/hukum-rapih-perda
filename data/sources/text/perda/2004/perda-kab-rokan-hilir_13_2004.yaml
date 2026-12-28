@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/375972/13%20tahun%202004.pdf
 sha256: 97a32394bc06161f5803c07a9626ec62f5415ebc6416e55fe08b2fa8530a9441
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 10
+sheets: {1: 30, 2: 34, 3: 32, 4: 24, 5: 30, 6: 27, 7: 34, 8: 30, 9: 16, 10: 34}
 quality:
   words: 3553
   known: 0.984

@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/380164/Perda%20Nomor%2010%20Tahun%
 sha256: 4742412fbcc4b67e1541bd4775a8b9c71a5731d9ec0eb54fd9516cc86d7739cc
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 12
 ocr:
   engine: indra

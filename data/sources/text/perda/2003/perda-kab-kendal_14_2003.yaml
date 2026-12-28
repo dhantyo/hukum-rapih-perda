@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/288720/PERDA%20NO.%2014%20TAHUN%20
 sha256: 78c06838d25b66f4665a412409e8083de473403dc5d0655c36caa757887ec1b3
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 19
+sheets: {2: 22, 3: 22, 5: 22, 9: 20, 10: 21, 13: 20, 14: 20, 17: 20, 18: 17}
 ocr:
   engine: indra
   version: 1

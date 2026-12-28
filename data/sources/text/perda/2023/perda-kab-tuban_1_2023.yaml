@@ -6,13 +6,19 @@ bpk_url: https://peraturan.bpk.go.id/Download/321440/Abstrak%20Perda%20Kab.%20Sa
 sha256: 84716dfb081e60d078285c099c52beed4e40d4deca709bb6e1a7e2dd1c493815
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 4
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4]
+  head_cut: []
+  edge_rows: {}
 quality:
   words: 445
-  known: 0.939
+  known: 0.937
   low_pages: []
-  doubtful_pages: []
+  doubtful_pages: [3]
   blank_pages: []
   maps: []
   languages: {}
