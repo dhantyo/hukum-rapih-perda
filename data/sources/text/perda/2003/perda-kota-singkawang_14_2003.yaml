@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/70539/Perda%20no.%2014-2003%20ttg%
 sha256: f0a70639c570350cfde0fc4abf4f27c4535575a78ef01b3b93bd44c0a29bfd56
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 8
+sheets: {1: 27, 2: 36, 3: 33, 4: 31, 5: 34, 6: 35, 7: 28, 8: 31}
 quality:
   words: 2855
   known: 0.991

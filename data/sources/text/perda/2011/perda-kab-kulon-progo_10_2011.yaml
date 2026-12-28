@@ -6,8 +6,10 @@ bpk_url: https://peraturan.bpk.go.id/Download/6001/Perda%20Kulonprogo%20No.%2010
 sha256: 912b4ba1cd7bff9f969a39a8f1cbed24a454df747f8984348a1346e856e13022
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 20
+sheets: {1: 24, 2: 29, 3: 38, 4: 27, 5: 25, 6: 27, 7: 32, 8: 29, 9: 29, 10: 28, 11: 36, 12: 39, 13: 33,
+  14: 42, 15: 39, 16: 42, 17: 41, 18: 43, 19: 37, 20: 40}
 quality:
   words: 5816
   known: 0.986

@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/214294/999991490-perda-2-tahun-200
 sha256: 39adb2c49047619fe92dbd37c078e4fd578128521697b61d55c12bcd9859435f
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 4
+sheets: {2: 35, 3: 36, 4: 28}
 quality:
   words: 785
   known: 0.989

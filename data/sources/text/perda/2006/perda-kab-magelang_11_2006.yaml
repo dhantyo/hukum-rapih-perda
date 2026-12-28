@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/214458/672301946-perda-11-tahun-20
 sha256: 12a37ec1ebb4b1bbb5ae6f92349c68c9e4cc53a1fdb54c92abece11bfa144141
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 12
+sheets: {2: 31, 3: 29, 4: 27, 5: 20, 6: 19, 7: 30, 8: 23, 9: 24, 10: 19, 11: 15}
 quality:
   words: 2046
   known: 0.993

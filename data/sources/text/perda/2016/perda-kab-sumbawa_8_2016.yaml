@@ -6,13 +6,19 @@ bpk_url: https://peraturan.bpk.go.id/Download/53559/08.%20Perda%20No.%208%20Th.%
 sha256: de04d3dc510b3206b83426b722463d8119b060d7ba1b98ee5383e93af7d44e0d
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 19
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  head_cut: []
+  edge_rows: {}
 quality:
-  words: 2141
-  known: 0.76
+  words: 2140
+  known: 0.759
   low_pages: [7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
-  doubtful_pages: []
+  doubtful_pages: [6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
   blank_pages: []
   maps: []
   languages: {}

@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/401639/2020pb3301160_OCR.pdf
 sha256: 08167049d973130d5620c9b5a22c411cc146fc925894066cd6765844139dcb0b
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 7
 ocr:
   engine: indra

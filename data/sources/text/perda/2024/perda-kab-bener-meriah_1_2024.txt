@@ -3682,8 +3682,8 @@ urinbag
 11. Resusitasi 12,000 12,000 36,000 60,000
 12. Pemasangan 3,200 3,200 9,600 16,000
 oksigen
-Oksigenasi (per liter 1,000
-13. 200 200 600
+Oksigenasi (per liter
+13. 200 200 600 1,000
 per menit)
 14. Pasang NGT 9,000 9,000 27,000 45,000
 15. Scrostein 7,000 7,000 21,000 35,000
@@ -3793,18 +3793,18 @@ Lepas IUD
 Pemasangan dan
 13. Lepas Inplan/ 40,000 40,000 120,000 200,000
 Norplant
-Pap Smear (Lab dan 150,000
-14. 30,000 30,000 90,000
+Pap Smear (Lab dan
+14. 30,000 30,000 90,000 150,000
 Tranport)
 15. IVA 20,000 20,000 60,000 100,000
 16. Suntik KB 6,000 6,000 18,000 30,000
-Perawatan Bayi 60,000 100,000
-17. 20,000 20,000
+Perawatan Bayi
+17. 20,000 20,000 60,000 100,000
 Normal (1-5 hari)
 18. Tindik 6,000 6,000 18,000 30,000
 19. Doppler 2,000 2,000 6,000 10,000
-Pra Rujukan 70,000 210,000 350,000
-20. 70,000
+Pra Rujukan
+20. 70,000 70,000 210,000 350,000
 Perdarahan PP
 21. Antenatal Care 10,000 10,000 30,000 50,000
 22. Post natal Care 10,000 10,000 30,000 50,000
@@ -4879,11 +4879,11 @@ terbuka
 5. Konstruksi perkerasan grassblock l 0,65 x 50% 0,45 x 50% 1,500 m2
 6. Konstruksi penghubung Jembatan 1 0,65 x 50% 0,45 x 50% 5,000 m2
 Box Culvert 1 0,65 x 50% 0,45 x 50% 5,000
-Konstruksi penghubung (jembatan 10,000 m2
-7. 1 0,65 x 50% 0,45 x 50%
+Konstruksi penghubung (jembatan
+7. 1 0,65 x 50% 0,45 x 50% 10,000 m2
 antar gedung)
-Konstruksi penghubung (jembatan 10,000 m2
-8. 1 0,65 x 50% 0,45 x 50%
+Konstruksi penghubung (jembatan
+8. 1 0,65 x 50% 0,45 x 50% 10,000 m2
 penyebrangan orang/barang)
 Konstruksi penghubung (jembatan
 9. 0,65 x 50% 0,45 x 50% 10,000 m2
@@ -4895,8 +4895,8 @@ pengolahan
 1 0,65 x 50% 0,45 x 50% 4,000 m2
 air reservoir di
 bawah tanah
-Konstruksi septictank, sumur 0,45 x 50% 1,500 m2
-11. 1 0,65 x 50%
+Konstruksi septictank, sumur
+11. 1 0,65 x 50% 0,45 x 50% 1,500 m2
 resapan
 Menara
 12. Konstruksi menara 1 0,65 x 50% 0,45 x 50% 15,000 Per 5 m2
