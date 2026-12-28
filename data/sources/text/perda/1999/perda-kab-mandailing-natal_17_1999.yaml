@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/251228/perda%20mandailing%20natal%
 sha256: 3257ed876aedb9a606a85d163aebcf2eead17de7210a1411b55febef3ab01a69
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 19
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19]
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18]
   head_cut: []
   edge_rows: {}
 quality:

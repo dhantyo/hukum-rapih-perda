@@ -609,8 +609,7 @@ diisi oleh Wajıb Pajak
 SURAT PEMBERITAHUAN OBJEK PAJAK Beni tanda silang pada kolom yang sesuai
 UPTD : .
 JENIS TRANSAKSI 1. Perekaman Data 2. Pemutakhiran Data 3. Penghapusan Data
-PR KAB KEC KEL/DES BLOK NO. URUT
-KODE
+PR KAB KEC KEL/DES BLOK NO. URUT KODE
 NOP
 NOP BERSAMA
 I NDE R
@@ -629,9 +628,9 @@ NO SPPT LAMA
 23. NOMOR KTP 24. NOMOR TELEPON SUBYEK PAJAK
 -
 25. Luas tanah
-(M2) 26. Zona Nilai Tanah
-27. JENIS Tanah 1. Tanah + 2. Kavling 3. Tanah
-4. Fasilitas
+26. Zona Nilai Tanah
+(M2)
+27. JENIS Tanah 1. Tanah + 2. Kavling 3. Tanah 4. Fasilitas
 Bangunan Siap Bangun Kosong Umum
 Catatan : *) yang penghusilannya semata-mata berasal dari gaji atau uang pensiunan
 dilanjukan di halaman berikuinya..
@@ -730,59 +729,54 @@ AMILAN PAGAR 1. Baja/Besi 2. Bata/Bataco
 SALURAN
 ARTESIS (M)
 
-- - 1 32 Luas mezzanine
+- 1 32 Luas mezzanine
+-
 LA SANTANA M 12. Kelas 2
 I ANTIK / PASAR RUKO VID-1 3. Kelas 3 4. Kclas 4
 KLAS BANGIN AN 1. Kelas i 2. Kelas 2
-a SAKIT / KLINK OPR = 5) 3. Kelas 3 4. Kelas 4
-1AS BANGUNAN 1. Kelas i
-2. Kelas 2 3. Kelas 3
-IJAS KMR DENGAN 4. Kelas 4
+3. Kelas 3 4. Kelas 4
+a SAKIT / KLINK OPR = 5)
+1AS BANGUNAN 1. Kelas i 2. Kelas 2
+3. Kelas 3 4. Kelas 4
+IJAS KMR DENGAN
 AC SENTRAL (M2) 37. LUAS RUANG LAIN DENCAN 
 AC SENTRAL (M2)
 AI RAGA / REKREASI (PB-6)
 3 KELAS BANGUNAN 1. Kelas 1 ]2. Kelas 2
 FEL WISMA (PB 7)
-3. JENIS HOTEL 1. Non-Resort
-2. Resori
- JUMLAH BINTANG  1. Bintang 5 2. Gintang 4
-3. Sintang 3 4. Binang 1-2 S. Non sintang
-1 JUMLAII KAMAR
-42. Luas kme
- 43. LUAS RUANGLAIN
-DENGAN I
-DENGAN
-AC SENTRAL (M2)
-AC SENTRAL (M2)
+3. JENIS HOTEL 1. Non-Resort 2. Resori
+ JUMLAH BINTANG  1. Bintang 5 2. Gintang 4 3. Sintang 3 4. Binang 1-2 S. Non sintang
+1 JUMLAII KAMAR 42. Luas kme
+ 43. LUAS RUANGLAIN I
+DENGAN DENGAN
+AC SENTRAL (M2) AC SENTRAL (M2)
 BANGUNAN PARKIR (JPB=12)
-4. TYPE BANGUNAN  1. Tipe 4  2. Tipe 3
-]3. Tipe 2 [] 4. Tipe 1
+4. TYPE BANGUNAN  1. Tipe 4  2. Tipe 3 ]3. Tipe 2 [] 4. Tipe 1
 NARTEMEN (JPB=13)
-45. KELAS BANGUNAN 1. Kelas 1  2. Kelas 2
-3. Kelas 3 L 4. Kelas 4
-4. İML APARTEMEN
-47. LUAS APT 48. LUAS RUANG LAIN
-I
-DENGAN
-DENGAN
+45. KELAS BANGUNAN 1. Kelas 1  2. Kelas 2 3. Kelas 3 L 4. Kelas 4
+4. İML APARTEMEN 47. LUAS APT 48. LUAS RUANG LAIN I
+DENGAN DENGAN
 AC SENTRAL (M2) AC SENTRAL (M2)
 TANGKI MINYAK (JPB=15)
 . KAPASITAS TANGKI (M3) 50. LETAK TANGKI [] 1. Di Atas Tanah 2. Di Bawab Tanah
 ADUNG SEKOLAII (OPB-16)
 31. KELAS BANGUNAN 1. Kelas 1 ] 2. Kelas 2
-S EXEAIAS INDIN
--
-2. NLAI SISTEM 53. NILAI INDIVIDUAL
+S EXEAIAS INDIN -
+53. NILAI INDIVIDUAL
+2. NLAI SISTEM
 SIDENTITAS REN D
 -
-PETUGAS PENDATA MENGETAHUI PEJABAT YANG BERWENANG
+MENGETAHUI PEJABAT YANG BERWENANG
+PETUGAS PENDATA
 * TGL KUNIUNGAN
 KEMBALI
-* IL PENDATAAN 59. TGL PENELITIAN
-I TTL
-* TANDA TANCGAN 60. TANDA TANGAN
+59. TGL PENELITIAN
+* IL PENDATAAN I TTL
+60. TANDA TANGAN
+* TANDA TANCGAN
 61. NAMA JELAS
-* IITT 111 62. NIP  I
+62. NIP  I
+* IITT 111
 PENIA BATHUAHMALAKA 
 DERMAN NOULU
 
@@ -865,61 +859,63 @@ z
 NOMOR 12 TAHUN 2014
 TANGGAL 28 ME1 2014
 Tempat Pombayaran :
-a n dan
+a n
+dan
 Lelak Objek Pajak : Kecamatan
 : Desa / ket.
 Nomor SPPT (NOR)
 sejumlah : Ro.
 Tanggal datuh tempo;
-jumlah yang t denda dika pembe
-hakukan a bulan ke seten
-II XIV
-III xv
-IV XVI
-V vi
-VI XVIII
-VII xx
-VIII
-X 1
+jumlah yang t
+hakukan a bulan ke seten denda dika pembe
+II
+III XIV
+IV xv
+V XVI
+VI vi
+VII XVIII
+VIII xx
 X
-XI XXI
-XI XXIV
-Tangoal Pemabayaran : L.T: Tanda Terima
-Jumlah yand dibayar LB Cap Bank/Pos
-Ro.
-- N m n i
-KEMANDAN DAN ASED DAERAH Kabupaten Malakan DINAS PENDA PATAN PENGE COLAAN on
+1
+X
+XI
+XXI
+XI
+XXIV
+Tangoal Pemabayaran :
+L.T: Tanda Terima
+Jumlah yand dibayar LB
+Ro. Cap Bank/Pos
+DINAS PENDA PATAN PENGE COLAAN - N m n i
+KEMANDAN DAN ASED DAERAH Kabupaten Malakan on
 SURATTANDA TERIMA SETORAN (STTSI
 Tempat Pembayaran :
-menerima pembayaran PBB Th. | dari:
-Telah
+Telah menerima pembayaran PBB Th. | dari:
 Nama Wajib Pajak
-Objek Pajak : Kecamatan
-Letak
+Letak Objek Pajak : Kecamatan
 : Desa / Kel.
 Nomor SPPT (NOP) :
-Sejumiah : Rp. Tanda Terima
-dan
-Tanggal Pemabayaran : Cap Bank/Pos
-lumlah yang dibayar : Rp. 
+Sejumiah : Rp.
+Tanggal Pemabayaran : Tanda Terima
+lumlah yang dibayar : Rp.  dan
+Cap Bank/Pos
 Lembar untuk DPPKAD
-Tanda Terima
+Tanggal Pemabayaran : Tanda Terima
 dan
-Tanggal Pemabayaran : Cap Bank/Pos
-Jumlah yang dibayar : RP-
+Jumlah yang dibayar : RP- Cap Bank/Pos
 Lembar uniuk Areip Keuangan
 A DATAN PENELOLAAN 
 3 3
 REUANGAN DA
 Tempat Pembayaran : I don:
 telar monerima pembayaran PBB 11. 
-Numa Warib Pojak • Kecamatan
-Lelak Objek Pajak : Desa / Kel
-Nomor SPPT (NOP) Tanda Terima
-Sejumlah : Rp. dan
-Cap Bank/Pos
-Tangua Pemabayaran :
-Jumiah yang dibayar : RP.[__
+Numa Warib Pojak
+Lelak Objek Pajak • Kecamatan
+: Desa / Kel
+Nomor SPPT (NOP)
+Sejumlah : Rp. Tanda Terima
+Tangua Pemabayaran : dan
+Jumiah yang dibayar : RP.[__ Cap Bank/Pos
 Lembar untuk Bank
 
 KETERANGAN
@@ -1221,41 +1217,43 @@ s/d 1,207,000.00 1,147,000.00
 73,000.00
 080
 
-Kelas engelompokan Nilai Jual Bumi
-(Rp/m2) Nilai Jual Obyek Pajak
-081 > 55,000.00 s/d (Rp/m2)
-73,000.00
-082 > 41,000.00 64,000.00
-s/d 55,000.00
-083 > 31,000.00 48,000.00
-s/d 41,000.00
-084 > 23,000.00 36,000.00
-s/d 31,000.00
-085 > 27,000.00
-17,000.00 s/d 23,000.00
-086 > 20,000.00
-12,000.00 s/d 17,000.00
-14,000.00
-087 > 8,400.00
-s/d 12,000.00 10,000.00
-088 > 5,900.00
-s/d 8,400.00 7,000.00
-089 > 4,100.00
-s/d 5,900.00 5,000.00
-090 > 2,900.00 s/d
-4,100.00 3,500.00
-091 > 2,000.00 s/d
-2,900.00 2,500.00
-092 > 1,400.00 s/d 2,000.00
-1,500.00
-093 > 1,050.00 s/d 1,400.00 1,000.00
-094 > 760.00 s/d 1,050.00 910.00
-095 > 550.00 s/d 760.00 660.00
-096 > 410.00 s/d 550.00 480.00
-097 > 310.00 s/d 410.00 350.00
-098 > 240.00 s/d 310.00 270.00
-099 > 170.00 s/d 240.00 200.00
-100 s 170.00 140.00
+engelompokan Nilai Jual Bumi Nilai Jual Obyek Pajak
+Kelas
+(Rp/m2) (Rp/m2)
+081 > 55,000.00 s/d
+73,000.00 64,000.00
+082 > 41,000.00 s/d
+55,000.00 48,000.00
+083 > 31,000.00 s/d
+41,000.00 36,000.00
+084 > 23,000.00 s/d
+31,000.00 27,000.00
+085 > 17,000.00 s/d 20,000.00
+23,000.00
+086 > 12,000.00 s/d 14,000.00
+17,000.00
+087 > 8,400.00 s/d 12,000.00 10,000.00
+088 > 5,900.00 s/d 8,400.00 7,000.00
+089 > 4,100.00 s/d 5,900.00 5,000.00
+090 > 2,900.00 s/d 4,100.00 3,500.00
+091 > 2,000.00 s/d 2,900.00 2,500.00
+092 > 1,400.00 s/d 2,000.00 1,500.00
+1,400.00 1,000.00
+093 > 1,050.00 s/d
+1,050.00 910.00
+094 > 760.00 s/d
+760.00 660.00
+095 > 550.00 s/d
+550.00 480.00
+096 > 410.00 s/d
+410.00 350.00
+097 > 310.00 s/d
+310.00 270.00
+098 > 240.00 s/d
+240.00 200.00
+099 > 170.00 s/d
+140.00
+100 s 170.00
 & PENJABAT BUPATI MALAK
 HERMAN NAI ULU
 

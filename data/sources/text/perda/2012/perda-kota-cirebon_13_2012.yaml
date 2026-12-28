@@ -6,8 +6,10 @@ bpk_url: https://peraturan.bpk.go.id/Download/200255/LD.%20PERDA%20NO.%2013%20TH
 sha256: 11ed88a8d1ca98d1576b7aa436e68431da03401ff9331575fff22819ea6f6984
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 15
+sheets: {1: 23, 2: 34, 3: 36, 4: 34, 5: 33, 6: 33, 7: 34, 8: 34, 9: 34, 10: 25, 11: 28, 12: 25, 13: 27,
+  14: 27}
 quality:
   words: 3239
   known: 0.998

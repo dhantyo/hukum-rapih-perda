@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/214492/566008981-perda-9-thn-2007-
 sha256: 7872cb523b5e4b15abb1591275ced4a83e21f1fee594883d31bc6e9b4cacba8c
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 8
+sheets: {2: 27, 3: 30, 4: 27, 5: 22, 6: 23, 7: 20, 8: 22}
 quality:
   words: 1458
   known: 0.984
