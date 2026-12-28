@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/321050/1677149433_316aae69f2b883ad
 sha256: f6d4269f45879878438d3071b951a0e9b79bd6adbde9e75fcaab5d51c64f9142
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 12
+sheets: {1: 12, 2: 21, 3: 22, 4: 22, 5: 22, 6: 21, 7: 18, 8: 21, 9: 19, 10: 19, 11: 19, 12: 16}
 quality:
   words: 1722
   known: 0.987

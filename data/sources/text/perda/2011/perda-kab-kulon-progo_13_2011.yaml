@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/6083/Perda%20Kulonprogo%20No.%2013
 sha256: a3cad38ebe6a91ee6cd60c249ede9f5ab0798a047448207bf29aecad3f5d6174
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 11
+sheets: {1: 25, 2: 30, 3: 40, 4: 26, 5: 35, 6: 26, 7: 29, 8: 39, 9: 26, 10: 34}
 quality:
   words: 2724
   known: 0.982

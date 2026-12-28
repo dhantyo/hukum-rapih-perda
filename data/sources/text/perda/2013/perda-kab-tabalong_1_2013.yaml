@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/5262/NO%2001%202013%20APBD%20TA%20
 sha256: 189e306a64858855748244cfa24bb754091e12819cd565865a25299c9c645db7
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 7
+sheets: {1: 30, 2: 35, 3: 36, 4: 33, 5: 27, 6: 31, 7: 31}
 quality:
   words: 1574
   known: 0.997
