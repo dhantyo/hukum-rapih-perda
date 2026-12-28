@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/289286/PERDA%20NO.%2011%20TAHUN%20
 sha256: b26a212b5a392dbbe5a422fe1dbb84e31006be5e91a352579ab7bab3d31d32d9
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 8
+sheets: {2: 26, 3: 27, 4: 25, 5: 24, 6: 23, 7: 22}
 ocr:
   engine: indra
   version: 1
