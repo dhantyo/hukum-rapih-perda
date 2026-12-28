@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/404234/Perda%20Cilacap%20Tahun%202
 sha256: c86ddc61938a46b5ccfff8f2f45be434eb312b8163b485edc12e254f1cf06a06
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 4
+sheets: {1: 26, 2: 27, 3: 34, 4: 24}
 quality:
   words: 1006
   known: 0.99

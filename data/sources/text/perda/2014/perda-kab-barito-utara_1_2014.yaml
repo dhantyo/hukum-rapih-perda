@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/12156/PERDA%20NO%201%20TAHUN%20201
 sha256: e2b0d8eae4b3cd55b03cf6b7767e46e642e81b81bb0a3188f0014b660648664a
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 4
+sheets: {2: 42, 3: 35, 4: 34}
 quality:
   words: 968
   known: 0.982

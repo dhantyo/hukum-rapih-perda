@@ -1075,25 +1075,18 @@ SATUAN (Rp)
 
 JASA JASA
 VOLUME / TARIF
-SARANA PELAYANAN KET
-No. JENIS PELAYANAN (Rp)
-SATUAN
+No. JENIS PELAYANAN SARANA PELAYANAN KET
+SATUAN (Rp)
 (Rp) (Rp)
 1. 1. 2. 5. TMNO rawatinap
 1. 1. 2. 5. 1. TMNO rawatinap kecil
-/ tindakan 23.000 45.000 68.000
-64 1. 1. 2. 5. 1. 1. TMNO rawatinapkecil kelas III
-/ tindakan 30.000 45.000 75.000
-65 1. 1. 2. 5. 1. 2. TMNO rawatinap kecil kelas II
-/ tindakan 53.000 45.000 98.000
-66 1. 1. 2. 5. 1. 3 . TMNO rawatinapkecilkelasI
-1. 1. 2. 5. 1. 4 . TMNO rawat inap kecil kelas VIP / tindakan 87.000 45.000 132.000
-67
+64 1. 1. 2. 5. 1. 1. TMNO rawatinapkecil kelas III / tindakan 23.000 45.000 68.000
+65 1. 1. 2. 5. 1. 2. TMNO rawatinap kecil kelas II / tindakan 30.000 45.000 75.000
+66 1. 1. 2. 5. 1. 3 . TMNO rawatinapkecilkelasI / tindakan 53.000 45.000 98.000
+67 1. 1. 2. 5. 1. 4 . TMNO rawat inap kecil kelas VIP / tindakan 87.000 45.000 132.000
 1. 1. 2. 5. 2. TMNO rawat inap sedang
-1. 1. 2. 5. 2. 1. TMNO rawat inap sedang kelas III / tindakan 67.000 123.000 190.000
-68
-1. 1. 2. 5. 2. 2. TMNO rawat inap sedang kelasII / tindakan 88.000 123.000 211.000
-69
+68 1. 1. 2. 5. 2. 1. TMNO rawat inap sedang kelas III / tindakan 67.000 123.000 190.000
+69 1. 1. 2. 5. 2. 2. TMNO rawat inap sedang kelasII / tindakan 88.000 123.000 211.000
 70 1. 1. 2. 5. 2. 3. TMNO rawat inap sedang kelasI / tindakan 152.000 123.000 275.000
 71 1. 1. 2. 5. 2. 4. TMNO rawat inap sedang kelas VIP / tindakan 247.000 123.000 370.000
 1. 1. 2. 5. 3. TMNO rawat inap besar
@@ -1110,15 +1103,14 @@ SATUAN
 80 1. 1. 2. 5. 5. 1 . TMNO rawat inap khusus 1 kelasIII / tindakan 123.000 530.000 653.000
 81 1. 1. 2. 5. 5. 2. TMNO rawat inap khusus 1 kelas II / tindakan 195.000 530.000 725.000
 82 1. 1. 2. 5. 5. 3. TMNO rawat inapkhusus 1 kelasI / tindakan 413.000 530.000 943.000
-1. 1. 2. 5. 5. 4. TMNO rawatinapkhusus 1 kelas VIP / tindakan 739.000 530.000 1.269.000
-83
+83 1. 1. 2. 5. 5. 4. TMNO rawatinapkhusus 1 kelas VIP / tindakan 739.000 530.000 1.269.000
 1. 1. 2. 5. 6. TMNO rawat inap khusus 2
 24
 
 JASA JASA
 VOLUME / TARIF
-JENIS PELAYANAN SARANA PELAYANAN KET
-No. SATUAN (Rp)
+No. JENIS PELAYANAN SARANA PELAYANAN KET
+SATUAN (Rp)
 (Rp) (Rp)
 84 1. 1. 2. 5. 6. 1. TMNO rawat inap khusus 2 kelas III /tindakan 168.000 777.000 945.000
 85 1. 1. 2. 5. 6. 2. TMNO rawat inapkhusus 2 kelas II /tindakan 273.000 777.000 1.050.000
@@ -1151,14 +1143,13 @@ No. SATUAN (Rp)
 
 JASA JASA
 VOLUME / TARIF
-JENIS PELAYANAN SARANA PELAYANAN KET
-No. SATUAN (Rp)
+No. JENIS PELAYANAN SARANA PELAYANAN KET
+SATUAN (Rp)
 (Rp) (Rp)
 106 1. 1. 2. 6. 4. 4. TMNO khususruangICU/ICCU / tindakan 594.000 645.000 1.239.000
 107 1. 1. 2. 6. 4. 5. TMNO khususruang PICU/NICU / tindakan 594.000 645.000 1.239.000
 1. 1. 2. 6. 5. TMNO rawat inap perawatan khusus khusus 1
-/ tindakan 657.000 713.000 1.370.000
-108 1. 1. 2. 6. 5. 1. TMNO khusus 1 Ruang lsolasi
+108 1. 1. 2. 6. 5. 1. TMNO khusus 1 Ruang lsolasi / tindakan 657.000 713.000 1.370.000
 109 1. 1. 2. 6. 5. 2. TMNO khusus 1 Ruang Perinatologi / tindakan 657.000 713.000 1.370.000
 110 1. 1. 2. 6. 5. 3. TMNOkhusus 1ruang HCU / tindakan 657.000 713.000 1.370.000
 111 1. 1. 2. 6. 5. 4. TMNO khusus 1 ruangICU/ICCU / tindakan 944.000 1.023.000 1.967.000
@@ -2408,31 +2399,22 @@ Tiroid - Penyakit Dalam
 1 . 1. 1 3 . 3 15 Manual plasenta post partum - Obsgyn / tindakan Rp 161.000 Rp 141.000 Rp 302.000
 58
 
-JENIS PELAYANAN VOLUME / JASA JASA
-No TARIF KET
+No JENIS PELAYANAN VOLUME / JASA JASA
+TARIF KET
 SATUAN SARANA PELAYANAN
-16 Debridement luka operasi - Obsgyn / tindakan Rp 161.000 Rp 141.000 Rp 302.000
-1 . 1 . 1 . 3 . 3
-17 Ektraksi IUD -Obsgyn / tindakan Rp 161.000 Rp 141.000 Rp 302.000
-1 .1 1 3 . 3
+1 . 1 . 1 . 3 . 3 16 Debridement luka operasi - Obsgyn / tindakan Rp 161.000 Rp 141.000 Rp 302.000
+1 .1 1 3 . 3 17 Ektraksi IUD -Obsgyn / tindakan Rp 161.000 Rp 141.000 Rp 302.000
 11 1 3 3 18 delitan ruptur perineum grade 3 - 4 post partum, robekan / tindakan Rp 161.000 Rp 141.000 Rp 302.000
-. 3 . 3 . 19 Cross incisi luka - Bedah Umum / tindakan Rp 161.000 Rp 141.000 Rp 302.000
-1 1. 1
-3 20 Injeksi varises - Bedah Umum / tindakan Rp 161.000 Rp 141.000 Rp 302.000
-1 . 1 1 3
-3 . 3 21 Incisi abses - Bedah Umum / tindakan Rp 161.000 Rp 141.000 Rp 302.000
-1 .1. 1
-3 3 22 Incisi furunkel - Bedah Umum / tindakan Rp 161.000 Rp 141.000 Rp 302.000
-1 .1 1
-.1. 1. 3 . 3 23 Blass punctie - Bedah Umum / tindakan Rp 161.000 Rp 141.000 Rp 302.000
-1
-24 Eksisi clavus - Bedah Umum / tindakan Rp 161.000 Rp 141.000 Rp 302.000
-1 . 1 1 3 . 3
+1 1. 1 . 3 . 3 . 19 Cross incisi luka - Bedah Umum / tindakan Rp 161.000 Rp 141.000 Rp 302.000
+1 . 1 1 3 3 20 Injeksi varises - Bedah Umum / tindakan Rp 161.000 Rp 141.000 Rp 302.000
+1 .1. 1 3 . 3 21 Incisi abses - Bedah Umum / tindakan Rp 161.000 Rp 141.000 Rp 302.000
+1 .1 1 3 3 22 Incisi furunkel - Bedah Umum / tindakan Rp 161.000 Rp 141.000 Rp 302.000
+1 .1. 1. 3 . 3 23 Blass punctie - Bedah Umum / tindakan Rp 161.000 Rp 141.000 Rp 302.000
+1 . 1 1 3 . 3 24 Eksisi clavus - Bedah Umum / tindakan Rp 161.000 Rp 141.000 Rp 302.000
 1.1.1 . 3 . 3 . 25 Eksisi keloid < 5 cm - Bedah Umum / tindakan Rp 161.000 Rp 141.000 Rp 302.000
 1.1.1 3 . 3 . 26 Eksterpasi ganglion < 2 cm - Bedah Umum / tindakan Rp 161.000 Rp 141.000 Rp 302.000
 1 . 1. 1. 3 . 3 . 27 WT combustio >30% - Bedah Umum / tindakan Rp 161.000 Rp 141.000 Rp 302.000
-.1. 1 3 . 3 . 28 Ekstirpasi tumor jinak - Bedah Umum / tindakan Rp 161.000 Rp 141.000 Rp 302.000
-1
+1 .1. 1 3 . 3 . 28 Ekstirpasi tumor jinak - Bedah Umum / tindakan Rp 161.000 Rp 141.000 Rp 302.000
 1 . 1. 1 . 3 . 3 . 29 Pasang WSD - Bedah Umum / tindakan Rp 161.000 Rp 141.000 Rp 302.000
 1 . 1 1 3 3 30 Anoskopi - Bedah Umum / tindakan Rp 161.000 Rp 141.000 Rp 302.000
 1 . 1. 1 3 . 3 31 Biopsi incisi - Bedah Umum / tindakan Rp 161.000 Rp 141.000 Rp 302.000
@@ -2462,8 +2444,7 @@ SATUAN SARANA PELAYANAN
 1 .1.1 5 . 1 . 20 Ekstraksi Serumen dengan Penyulit / tindakan Rp 42.000 Rp 15.000 Rp 57.000
 1 1.1  5 . 1 . 21 Endodontik Posterior/Pulpotomi / tindakan Rp 42.000 Rp 15.000 Rp 57.000
 1 .1 1 5 1 . 22 Epilasi Bulu Mata / tindakan Rp 42.000 Rp 15.000 Rp 57.000
-.1 1 5 1 . 23 Ganti Balutan / tindakan Rp 42.000 Rp 15.000 Rp 57.000
-1
+1 .1 1 5 1 . 23 Ganti Balutan / tindakan Rp 42.000 Rp 15.000 Rp 57.000
 59
 
 No JENIS PELAYANAN VOLUME / JASA JASA
@@ -3468,16 +3449,13 @@ TARIF KET
 SATUAN SARANA PELAYANAN
 1 .1.2 6 1 2 27 Memasang Infus Vena Perifer Pada Anak / tindakan Rp 44.000 Rp 68.000 Rp 112.000
 1 1. 2 6 1 2 28 Perawatan Dan Cuci Luka Kecil / tindakan Rp 44.000 Rp 68.000 Rp 112.000
-1 .1.2 6 . 1 2 29 Perawatan WSD / tindakan Rp 44.000 Rp 68.000 Rp 112.000
--
-.1. 2 6. 1 2 30 Terapi Blue Light / tindakan Rp 44.000 Rp 68.000 Rp 112.000
-1
+1 - .1.2 6 . 1 2 29 Perawatan WSD / tindakan Rp 44.000 Rp 68.000 Rp 112.000
+1 .1. 2 6. 1 2 30 Terapi Blue Light / tindakan Rp 44.000 Rp 68.000 Rp 112.000
 1 .1. 2 6 1 - 2 31 Memasang CPAP / tindakan Rp 44.000 Rp 68.000 Rp 112.000
 1 .1. 2 6 . 2 TMNO Rawat Inap Perawatan Khusus Sedang
 1 .1.2 6 . 2 - 1 TMNO Sedang Ruang Isolasi
 1 .1. 2 6 . 2 1 1 Pasang NGT Anak Dan Bayi / tindakan Rp 180.000 Rp 250.000 Rp 430.000
-6 . 2 1 2 Perawatan Luka Bakar Kategori/Ringan / tindakan Rp 180.000 Rp 250.000 Rp 430.000
-1 1 2
+1 1 2 6 . 2 1 2 Perawatan Luka Bakar Kategori/Ringan / tindakan Rp 180.000 Rp 250.000 Rp 430.000
 1 - .1. 2 6 . 2 1 3 Nekrotomi Kecil<5em / tindakan Rp 180.000 Rp 250.000 Rp 430.000
 1 .1. 2 - 6 . 2 1 4 Perawatan Dan Cuci Luka Sedang / tindakan Rp 180.000 Rp 250.000 Rp 430.000
 1 .1. 2 6 . 2 1 5 Perawatan Tracheostomy / tindakan Rp 180.000 Rp 250.000 Rp 430.000
@@ -3509,8 +3487,7 @@ Perawatan Luka Bakar Kategori II/ Sedang 10%-
 1 .1. 2 6 . 2 2 6 Resusitasi Jantung Paru Dengan ETT / tindakan Rp 180.000 Rp 250.000 Rp 430.000
 1 .1. 2 6 2 2 7 Memasang Infus Vena Perifer Pada Bayi / tindakan Rp 180.000 Rp 250.000 Rp 430.000
 1 .1. 2 6 . 2 • 2 8 Hecting Kecil<3cm / tindakan Rp 180.000 Rp 250.000 Rp 430.000
-.1. 2 6 . 2 2 9 Perawatan Dan Cuci Luka Besar / tindakan Rp 180.000 Rp 250.000 Rp 430.000
-1
+1 .1. 2 6 . 2 2 9 Perawatan Dan Cuci Luka Besar / tindakan Rp 180.000 Rp 250.000 Rp 430.000
 1 .1.2 6 . 2 2 10 Bilas Lambung/Irigrasi Lambung / tindakan Rp 180.000 Rp 250.000 Rp 430.000
 1 .1. 2 6 . 2 2 11 Perawatan Dan Cuci Luka Sedang / tindakan Rp 180.000 Rp 250.000 Rp 430.000
 1 .1. 2 6 . 2 2 12 Nekrotomi Sendang 5cm-10cm / tindakan Rp 180.000 Rp 250.000 Rp 430.000
@@ -3521,20 +3498,16 @@ TARIF KET
 SATUAN SARANA PELAYANAN
 1 .1.2 6 . 2 2 13 Resusitasi Jantung Paru / RJP Tanpa ETT / tindakan Rp 180.000 Rp 250.000 Rp 430.000
 1 .1. 2 6 . 2 2 14 Insis Abses / tindakan Rp 180.000 Rp 250.000 Rp 430.000
-Perawatan Luka Bakar Kategori II/ Sedang 10%- 250.000 430.000
-1 . 1 . 2 6 . 2 2 15 / tindakan Rp 180.000 Rp Rp
+Perawatan Luka Bakar Kategori II/ Sedang 10%-
+1 . 1 . 2 6 . 2 2 15 / tindakan Rp 180.000 Rp 250.000 Rp 430.000
 20%
-6 . 2 2 16 Pemasangan Needle Thorakosintesis Oleh Dokter / tindakan Rp 180.000 Rp 250.000 Rp 430.000
-1. 1. 2
-6 . 2 2 17 Pemasangan Ransel Perban / tindakan Rp 180.000 Rp 250.000 Rp 430.000
-1 .1. 2
+1. 1. 2 6 . 2 2 16 Pemasangan Needle Thorakosintesis Oleh Dokter / tindakan Rp 180.000 Rp 250.000 Rp 430.000
+1 .1. 2 6 . 2 2 17 Pemasangan Ransel Perban / tindakan Rp 180.000 Rp 250.000 Rp 430.000
 1 1. 2 6 2 2 18 Hecting Sedang 3-10cm / tindakan Rp 180.000 Rp 250.000 Rp 430.000
 1. 1. 2 - 6 - . 2 2 19 Ekstraksi Kuku / tindakan Rp 180.000 Rp 250.000 Rp 430.000
 1 .1. 2 6 . 2 2 20 Memasang Infus Trein Umbilikal / tindakan Rp 180.000 Rp 250.000 Rp 430.000
-1. 2 6 2 2 21 Lumbal Fungsi / tindakan Rp 180.000 Rp 250.000 Rp 430.000
-1
-.1.2 6 2 2 22 Nekrotomi Besar>10cm / tindakan Rp 180.000 Rp 250.000 Rp 430.000
-1
+1 1. 2 6 2 2 21 Lumbal Fungsi / tindakan Rp 180.000 Rp 250.000 Rp 430.000
+1 .1.2 6 2 2 22 Nekrotomi Besar>10cm / tindakan Rp 180.000 Rp 250.000 Rp 430.000
 1 .1. 2 6 . 3 TMNO Rawat Inap Perawatan Khusus Besar
 1 .1. 2 6 . 3 1 TMNO Besar Ruang Isolasi
 1 .1. 2 - 6 . 3 1 1 Blast Pungsi / tindakan Rp 211.000 Rp 270.000 Rp 481.000
@@ -3875,132 +3848,132 @@ Umum
 No JENIS PELAYANAN VOLUME / JASA JASA
 TARIF KET
 SATUAN SARANA PELAYANAN
-Prosedur Hernia Tidak Termasuk Inguinal & 4.235.000 Rp 5.881.000
-1 .1.4 1 . 4 2 57 / tindakan Rp 1.646.000 Rp
+Prosedur Hernia Tidak Termasuk Inguinal &
+1 .1.4 1 . 4 2 57 / tindakan Rp 1.646.000 Rp 4.235.000 Rp 5.881.000
 Femoral - Bedah Umum
-Prosedur Kandung Kemih Komplek - Bedah 1.985.000 Rp 5.105.000 Rp 7.090.000
-1 .1.4 1 . 4 2 58 / tindakan Rp
+Prosedur Kandung Kemih Komplek - Bedah
+1 .1.4 1 . 4 2 58 / tindakan Rp 1.985.000 Rp 5.105.000 Rp 7.090.000
 Umum
 1 . 1. 4 1 . 4 2 59 Prosedur Kelenjar Adrenal - Bedah Umum / tindakan Rp 1.985.000 Rp 5.105.000 Rp 7.090.000
 1 .1.4 1 4 2 60 Prosedur Kelenjar Ludah - Bedah Umum / tindakan Rp 1.985.000 Rp 5.105.000 Rp 7.090.000
-Prosedur Komplek Leher Dan Kepala Lain-Lain - Rp 1.975.000 Rp 5.081.000 Rp 7.056.000
-1 .1 .4 1 . 4 2 61 / tindakan
+Prosedur Komplek Leher Dan Kepala Lain-Lain -
+1 .1 .4 1 . 4 2 61 / tindakan Rp 1.975.000 Rp 5.081.000 Rp 7.056.000
 Bedah Umum
 1 . 1. 4  1 . 4 2 62 Prosedur Limpa - Bedah Umum / tindakan Rp 1.985.000 Rp 5.105.000 Rp 7.090.000
 1 .1. 4 1 4 2 63 Prosedur Mastoid Dan Sinus - Bedah Umum / tindakan Rp 1.985.000 Rp 5.105.000 Rp 7.090.000
-Prosedur Non Kompleks Usus Halus & Usus Rp 1.766.000 Rp 4.542.000 Rp 6.308.000
-1 .1.4 1 . 4 2 64 / tindakan
+Prosedur Non Kompleks Usus Halus & Usus
+1 .1.4 1 . 4 2 64 / tindakan Rp 1.766.000 Rp 4.542.000 Rp 6.308.000
 Besar - Bedah Umum
 1 .1.4 1 .4 2 65 Prosedur Pada Payudara - Bedah Umum / tindakan Rp 1.985.000 Rp 5.105.000 Rp 7.090.000
-Prosedur Pankreas Dan Hepatobilliari Lain-Lain - 1.683.000 Rp 4.331.000 Rp 6.014.000
-1 .1.4 1 . 4 2 66 / tindakan Rp
+Prosedur Pankreas Dan Hepatobilliari Lain-Lain -
+1 .1.4 1 . 4 2 66 / tindakan Rp 1.683.000 Rp 4.331.000 Rp 6.014.000
 Bedah Umum
-Prosedur Sistem Pencernaan Lain-Lain - Bedah 5.105.000 Rp 7.090.000
-1 .1.4 1 .4 2 67 / tindakan Rp 1.985.000 Rp
+Prosedur Sistem Pencernaan Lain-Lain - Bedah
+1 .1.4 1 .4 2 67 / tindakan Rp 1.985.000 Rp 5.105.000 Rp 7.090.000
 Umum
 1 .1.4 1 . 4 2 68 Prosedur Tonsil & Adenoid - Bedah Umum / tindakan Rp 1.985.000 Rp 5.105.000 Rp 7.090.000
 1 .1.4 1 . 5 2 TMO NU Khusus 1
-Cholesistektomi Dengan Laparoskopik - Bedah Rp 6.921.000 Rp 9.480.000
-1 .1 .4 1 . 5 2 38 / tindakan Rp 2.559.000
+Cholesistektomi Dengan Laparoskopik - Bedah
+1 .1 .4 1 . 5 2 38 / tindakan Rp 2.559.000 Rp 6.921.000 Rp 9.480.000
 Umum
-Cholesistektomi Tanpa Laparoskopik - Bedah Rp 5.643.000 Rp 7.729.000
-1 1.1.4 1 .5 2 39 / tindakan Rp 2.086.000
+Cholesistektomi Tanpa Laparoskopik - Bedah
+1 1.1.4 1 .5 2 39 / tindakan Rp 2.086.000 Rp 5.643.000 Rp 7.729.000
 Umum
-Operasi Bibir Sumbing & Langit-Langit Mulut - 2.142.000 Rp 5.792.000 Rp 7.934.000
-1 .1 .4 1 . 5 2 40 / tindakan Rp
+Operasi Bibir Sumbing & Langit-Langit Mulut -
+1 .1 .4 1 . 5 2 40 / tindakan Rp 2.142.000 Rp 5.792.000 Rp 7.934.000
 Bedah Umum
 Pemindahan Kulit Pada Luka Bakar - Bedah
 1 .1.4 1 . 5 2 41 / tindakan Rp 2.559.000 Rp 6.921.000 Rp 9.480.000
 Umum
-Pemindahan Kulit Tanpa Luka Bakar - Bedah 6.921.000 Rp 9.480.000
-1 .1.4 1 . 5 2 42 / tindakan Rp 2.559.000 Rp
+Pemindahan Kulit Tanpa Luka Bakar - Bedah
+1 .1.4 1 . 5 2 42 / tindakan Rp 2.559.000 Rp 6.921.000 Rp 9.480.000
 Umum
 1 .1. 4  1 . 5 2 43 Pencangkokan Sumsum Tulang - Bedah Umum / tindakan Rp 2.559.000 Rp 6.921.000 Rp 9.480.000
 1 . 1. 4 1 . 5 2 44 Prosedur Anal - Bedah Umum / tindakan Rp 2.559.000 Rp 6.921.000 Rp 9.480.000
-Prosedur Duodenum, Esofagus & Lambung Non 6.921.000 Rp 9.480.000
-1 1.4  1 5 2 45 / tindakan Rp 2.559.000 Rp
+Prosedur Duodenum, Esofagus & Lambung Non
+1 1.4  1 5 2 45 / tindakan Rp 2.559.000 Rp 6.921.000 Rp 9.480.000
 Kompleks - Bedah Umum
-Prosedur Hernia Inguinal Dan Femoral - Bedah 6.921.000 Rp 9.480.000
-1 .1.4 1 .5 2 46 / tindakan Rp 2.559.000 Rp
+Prosedur Hernia Inguinal Dan Femoral - Bedah
+1 .1.4 1 .5 2 46 / tindakan Rp 2.559.000 Rp 6.921.000 Rp 9.480.000
 Umum
-Prosedur Hernia Tidak Termasuk Inguinal & 6.746.000 Rp 9.240.000
-1 .1.4 1 . 5 2 47 / tindakan Rp 2.494.000 Rp
+Prosedur Hernia Tidak Termasuk Inguinal &
+1 .1.4 1 . 5 2 47 / tindakan Rp 2.494.000 Rp 6.746.000 Rp 9.240.000
 Femoral - Bedah Umum
 1 .1.4 1 . 5 2 48 Prosedur Intestinal Kompleks - Bedah Umum / tindakan Rp 2.559.000 Rp 6.921.000 Rp 9.480.000
-Prosedur Kandung Kemih Komplek - Bedah 6.921.000 Rp 9.480.000
-1.1.4 1 . 5 2 49 / tindakan Rp 2.559.000 Rp
+Prosedur Kandung Kemih Komplek - Bedah
+1.1.4 1 . 5 2 49 / tindakan Rp 2.559.000 Rp 6.921.000 Rp 9.480.000
 Umum
 1 . 1. 4 1 . 5 2 50 Prosedur Kelenjar Adrenal - Bedah Umum / tindakan Rp 2.529.000 Rp 6.840.000 Rp 9.369.000
-Prosedur Komplek Leher Dan Kepala Lain-Lain - 2.559.000 Rp 6.921.000 Rp 9.480.000
-1. 1.4 1 . 5. 2 51 / tindakan Rp
+Prosedur Komplek Leher Dan Kepala Lain-Lain -
+1. 1.4 1 . 5. 2 51 / tindakan Rp 2.559.000 Rp 6.921.000 Rp 9.480.000
 Bedah Umum
 1 .1. 4 1 5 2 52 Prosedur Limpa - Bedah Umum / tindakan Rp 2.559.000 Rp 6.921.000 Rp 9.480.000
 1 .1. 4 1 . 5 2 53 Prosedur Mastoid Dan Sinus - Bedah Umum / tindakan Rp 2.559.000 Rp 6.921.000 Rp 9.480.000
-Prosedur Non Kompleks Usus Halus & Usus 2.559.000 Rp 6.921.000 Rp 9.480.000
-1 .1.4 1 . 5 2 54 / tindakan Rp
+Prosedur Non Kompleks Usus Halus & Usus
+1 .1.4 1 . 5 2 54 / tindakan Rp 2.559.000 Rp 6.921.000 Rp 9.480.000
 Besar - Bedah Umum
-Prosedur Pada Darah Dan Organ Pembentuk 9.480.000
-1.1.4 1 . 5 2 55 / tindakan Rp 2.559.000 Rp 6.921.000 Rp
+Prosedur Pada Darah Dan Organ Pembentuk
+1.1.4 1 . 5 2 55 / tindakan Rp 2.559.000 Rp 6.921.000 Rp 9.480.000
 Darah Lain-Lain - Bedah Umum
-Prosedur Pada Kulit, Jaringan) Bawah Kulit - 5.765.000 Rp 7.896.000
-1.1.4 1 . 5 2 56 / tindakan Rp 2.131.000 Rp
+Prosedur Pada Kulit, Jaringan) Bawah Kulit -
+1.1.4 1 . 5 2 56 / tindakan Rp 2.131.000 Rp 5.765.000 Rp 7.896.000
 Bedah Umum
 1 1. 4 1 5 2 57 Prosedur Pada Payudara - Bedah Umum / tindakan Rp 2.559.000 Rp 6.921.000 Rp - 9.480.000
-Prosedur Pada Tiroid, Paratiroid Dan Saluran 6.921.000 Rp 9.480.000
-1.1.4 1 . 5 2 58 / tindakan Rp 2.559.000 Rp
+Prosedur Pada Tiroid, Paratiroid Dan Saluran
+1.1.4 1 . 5 2 58 / tindakan Rp 2.559.000 Rp 6.921.000 Rp 9.480.000
 Tiroglosal - Bedah Umum
-Prosedur Pankreas Dan Hepatobilliari Lain-Lain - 6.921.000 Rp 9.480.000
-1 1. 4 1 . 5 2 59 / tindakan Rp 2.559.000 Rp
+Prosedur Pankreas Dan Hepatobilliari Lain-Lain -
+1 1. 4 1 . 5 2 59 / tindakan Rp 2.559.000 Rp 6.921.000 Rp 9.480.000
 Bedah Umum
 88
 
 No JENIS PELAYANAN VOLUME / JASA JASA
 TARIF KET
 SATUAN SARANA PELAYANAN
-Prosedur Sistem Pencernaan Lain-Lain - Bedah 7.906.000
-1 . 1 .4 1 5 2 60 / tindakan Rp 2.134.000 Rp 5.772.000 Rp
+Prosedur Sistem Pencernaan Lain-Lain - Bedah
+1 . 1 .4 1 5 2 60 / tindakan Rp 2.134.000 Rp 5.772.000 Rp 7.906.000
 Umum
 1 .1.4 1 . 6 TMO NU Khusus 2
 1 .1.4 1 . 6 2 TMO NU Khusus 2
-Cholesistektomi Tanpa Laparoskopik - Bedah Rp 3.295.000 Rp 9.380.000 Rp 12.675.000
-1 .1.4 1 . 6 2 68 / tindakan
+Cholesistektomi Tanpa Laparoskopik - Bedah
+1 .1.4 1 . 6 2 68 / tindakan Rp 3.295.000 Rp 9.380.000 Rp 12.675.000
 Umum
-Pemindahan Kulit Pada Luka Bakar - Bedah Rp 11.546.000
-1 .1.4 1 . 6 2 69 / tindakan Rp 3.001.000 Rp 8.545.000
+Pemindahan Kulit Pada Luka Bakar - Bedah
+1 .1.4 1 . 6 2 69 / tindakan Rp 3.001.000 Rp 8.545.000 Rp 11.546.000
 Umum
-Pemindahan Kulit Tanpa Luka Bakar - Bedah Rp 3.295.000 Rp 9.380.000 Rp 12.675.000
-1 .1.4 1 . 6 2 70 / tindakan
+Pemindahan Kulit Tanpa Luka Bakar - Bedah
+1 .1.4 1 . 6 2 70 / tindakan Rp 3.295.000 Rp 9.380.000 Rp 12.675.000
 Umum
 1. 1.4 1 . 6 2 71 Pencangkokan Sumsum Tulang - Bedah Umum / tindakan Rp 3.295.000 Rp 9.380.000 Rp 12.675.000
-Prosedur Duodenum, Esofagus & Lambung Non Rp 3.295.000 Rp 9.380.000 Rp 12.675.000
-1 .1.4 1 . 6 2 72 / tindakan
+Prosedur Duodenum, Esofagus & Lambung Non
+1 .1.4 1 . 6 2 72 / tindakan Rp 3.295.000 Rp 9.380.000 Rp 12.675.000
 Kompleks - Bedah Umum
 1 .1.4 1 6 2 73 Prosedur Intestinal Kompleks - Bedah Umum / tindakan Rp 3.295.000 Rp 9.380.000 Rp 12.675.000
-Prosedur Kandung Kemih Komplek - Bedah Rp 3.295.000 Rp 9.380.000 Rp 12.675.000
-1.1.4 1 . 6 2 74 / tindakan
+Prosedur Kandung Kemih Komplek - Bedah
+1.1.4 1 . 6 2 74 / tindakan Rp 3.295.000 Rp 9.380.000 Rp 12.675.000
 Umum
 1 .1.4 1 6 2 75 Prosedur Kelenjar Adrenal - Bedah Umum / tindakan Rp 3.295.000 Rp 9.380.000 Rp 12.675.000
 1 .1. 4 1 6 2 76 Prosedur Kelenjar Ludah - Bedah Umum / tindakan Rp 3.295.000 Rp 9.380.000 Rp 12.675.000
-Prosedur Komplek Leher Dan Kepala Lain-Lain - Rp 3.040.000 Rp 8.656.000 Rp 11.696.000
-1. 1.4 1 . 6 2 77 / tindakan
+Prosedur Komplek Leher Dan Kepala Lain-Lain -
+1. 1.4 1 . 6 2 77 / tindakan Rp 3.040.000 Rp 8.656.000 Rp 11.696.000
 Bedah Umum
 1 1. 4 1 . 6 2 78 Prosedur Limpa - Bedah Umum / tindakan Rp 3.295.000 Rp 9.380.000 Rp 12.675.000
 1 .1.4 1 6 2 79 Prosedur Mastoid Dan Sinus - Bedah Umum / tindakan Rp 3.295.000 Rp 9.380.000 Rp 12.675.000
-Prosedur Non Kompleks Usus Halus & Usus 3.295.000 Rp 9.380.000 Rp 12.675.000
-1 .1.4 1 . 6 2 80 / tindakan Rp
+Prosedur Non Kompleks Usus Halus & Usus
+1 .1.4 1 . 6 2 80 / tindakan Rp 3.295.000 Rp 9.380.000 Rp 12.675.000
 Besar - Bedah Umum
-Prosedur Pada Darah Dan Organ Pembentuk Rp 3.295.000 Rp 9.380.000 Rp 12.675.000
-1. 1.4 1 . 6 2 81 / tindakan
+Prosedur Pada Darah Dan Organ Pembentuk
+1. 1.4 1 . 6 2 81 / tindakan Rp 3.295.000 Rp 9.380.000 Rp 12.675.000
 Darah Lain-Lain - Bedah Umum
-Prosedur Pada Kulit, Jaringan) Bawah Kulit - Rp 3.295.000 Rp 9.380.000 Rp 12.675.000
-1 1 4 1 . 6 2 82 / tindakan
+Prosedur Pada Kulit, Jaringan) Bawah Kulit -
+1 1 4 1 . 6 2 82 / tindakan Rp 3.295.000 Rp 9.380.000 Rp 12.675.000
 Bedah Umum
 1 . 1. 4 1 6 2 83 Prosedur Pada Payudara - Bedah Umum / tindakan Rp 3.295.000 Rp 9.380.000 Rp 12.675.000
-Prosedur Pada Tiroid, Paratiroid Dan Saluran Rp 2.966.000 Rp 8.445.000 Rp 11.411.000
-1 . 1. 4 1 . 6 2 84 / tindakan
+Prosedur Pada Tiroid, Paratiroid Dan Saluran
+1 . 1. 4 1 . 6 2 84 / tindakan Rp 2.966.000 Rp 8.445.000 Rp 11.411.000
 Tiroglosal - Bedah Umum
-Prosedur Pankreas Dan Hepatobilliari Lain-Lain - Rp 3.295.000 Rp 9.380.000 Rp 12.675.000
-1 .. 1. 4  1 . 6 - 2 85 / tindakan
+Prosedur Pankreas Dan Hepatobilliari Lain-Lain -
+1 .. 1. 4  1 . 6 - 2 85 / tindakan Rp 3.295.000 Rp 9.380.000 Rp 12.675.000
 Bedah Umum
 1 . 1. 4 2 TMO NU Cito (Per Tindakan)
 1 .1.4 2 1 TMO NU Cito Kecil
@@ -4009,75 +3982,67 @@ Bedah Umum
 1 .1.4 2 . 2 TMO NU Cito Sedang
 1 .1.4 2 . 2 2 TMO NU Cito Sedang
 1 .1.4 2 . 2 2 20 Prosedur Aborsi - Anak / Tindakan Rp 1.185.000 Rp 2.200.000 Rp 3.385.000
-Prosedur Dilatasi, Kuret, Intrauterin & Servik - 1.090.000 Rp 2.028.000 Rp 3.118.000
-1 .1.4 2 . 2 2 21 / Tindakan Rp
+Prosedur Dilatasi, Kuret, Intrauterin & Servik -
+1 .1.4 2 . 2 2 21 / Tindakan Rp 1.090.000 Rp 2.028.000 Rp 3.118.000
 Anak
 1 1.4  2 . 2 2 22 Prosedur Pada Tuba Falopi - Anak / Tindakan Rp 1.328.000 Rp 2.467.000 Rp 3.795.000
 1 .1.4 2 2 2 23 Prosedur Aborsi - Obgyn / Tindakan Rp 1.185.000 Rp 2.200.000 Rp 3.385.000
-Prosedur Dilatasi, Kuret, Intrauterin & Servik - Rp 1.090.000 Rp 2.028.000 Rp 3.118.000
-1 .1.4 2 . 2 2. 24 / Tindakan
+Prosedur Dilatasi, Kuret, Intrauterin & Servik -
+1 .1.4 2 . 2 2. 24 / Tindakan Rp 1.090.000 Rp 2.028.000 Rp 3.118.000
 Obgyn
 1 .1.4 2 2 2 25 Prosedur Pada Tuba Falopi - Obgyn / Tindakan Rp 1.328.000 Rp 2.467.000 Rp 3.795.000
 1 .1.4 2 2 2 26 Prosedur Appendik - Bedah Umum / Tindakan Rp 1.589.000 Rp 2.954.000 Rp 4.543.000
 1 .1.4 2 3 2 TMO NU Cito Besar
 89
 
-JENIS PELAYANAN VOLUME / JASA JASA
-No TARIF KET
+No JENIS PELAYANAN VOLUME / JASA JASA
+TARIF KET
 SATUAN SARANA PELAYANAN
-Operasi Bibir Sumbing & Langit-Langit Mulut 3.805.000 Rp 5.434.000
-1 1 4 2 3 2 9 / Tindakan Rp 1.629.000 Rp
+Operasi Bibir Sumbing & Langit-Langit Mulut
+1 1 4 2 3 2 9 / Tindakan Rp 1.629.000 Rp 3.805.000 Rp 5.434.000
 Anak
-.1. 4 2 . 3 2 10 Prosedur Aborsi - Anak / Tindakan Rp 1.544.000 Rp 3.607.000 Rp 5.151.000
-1
-Prosedur Dilatasi, Kuret, Intrauterin & Servik - Rp 4.873.000
-1.1.4 2 . 3 2 11 / Tindakan Rp 1.462.000 Rp 3.411.000
+1 .1. 4 2 . 3 2 10 Prosedur Aborsi - Anak / Tindakan Rp 1.544.000 Rp 3.607.000 Rp 5.151.000
+Prosedur Dilatasi, Kuret, Intrauterin & Servik -
+1.1.4 2 . 3 2 11 / Tindakan Rp 1.462.000 Rp 3.411.000 Rp 4.873.000
 Anak
-2 . 3 2 12 Prosedur Mulut - Anak / Tindakan Rp 1.666.000 Rp 3.890.000 Rp 5.556.000
-1 1.4
-Prosedur Pada Skrotum Dan Prostat Non Rp 1.431.000 Rp 3.339.000 Rp 4.770.000
-1 .1 .4 2 3 2 13 / Tindakan
+1 1.4 2 . 3 2 12 Prosedur Mulut - Anak / Tindakan Rp 1.666.000 Rp 3.890.000 Rp 5.556.000
+Prosedur Pada Skrotum Dan Prostat Non
+1 .1 .4 2 3 2 13 / Tindakan Rp 1.431.000 Rp 3.339.000 Rp 4.770.000
 Komplek - Anak
-.1.4 2 3 2 14 Prosedur Pada Vagina, Servik & Vulva - Anak / Tindakan Rp 1.480.000 Rp 3.457.000 Rp 4.937.000
-1
-2 3 2 15 Prosedur Pada Tuba Falopi - Anak / Tindakan Rp 1.680.000 Rp 3.924.000 Rp 5.604.000
-1 .1.4
+1 .1.4 2 3 2 14 Prosedur Pada Vagina, Servik & Vulva - Anak / Tindakan Rp 1.480.000 Rp 3.457.000 Rp 4.937.000
+1 .1.4 2 3 2 15 Prosedur Pada Tuba Falopi - Anak / Tindakan Rp 1.680.000 Rp 3.924.000 Rp 5.604.000
 1 .1.4 2 . 3 2 16 Prosedur Tonsil & Adenoid - Anak / Tindakan Rp 1.517.000 Rp 3.541.000 Rp 5.058.000
-2 2 17 Sirkumsisi - Anak / Tindakan Rp 1.105.000 Rp 2.581.000 Rp 3.686.000
-1 .1.4 . 3
-• 2 . 3 2 18 Prosedur Aborsi - Obgyn / Tindakan Rp 1.544.000 Rp 3.607.000 Rp 5.151.000
-1 .1.4
-Prosedur Dilatasi, Kuret, Intrauterin & Servik - Rp 4.873.000
-1 .1.4 2 3 2 19 / Tindakan Rp 1.462.000 Rp 3.411.000
+1 .1.4 2 . 3 2 17 Sirkumsisi - Anak / Tindakan Rp 1.105.000 Rp 2.581.000 Rp 3.686.000
+1 .1.4 • 2 . 3 2 18 Prosedur Aborsi - Obgyn / Tindakan Rp 1.544.000 Rp 3.607.000 Rp 5.151.000
+Prosedur Dilatasi, Kuret, Intrauterin & Servik -
+1 .1.4 2 3 2 19 / Tindakan Rp 1.462.000 Rp 3.411.000 Rp 4.873.000
 Obgyn
-.1.4 2 3 2 20 Prosedur Pada Vagina, Servik & Vulva - Obgyn / Tindakan Rp 1.480.000 Rp 3.457.000 Rp 4.937.000
-1
+1 .1.4 2 3 2 20 Prosedur Pada Vagina, Servik & Vulva - Obgyn / Tindakan Rp 1.480.000 Rp 3.457.000 Rp 4.937.000
 1 .1.4 2 . 3 2 21 Prosedur Pada Tuba Falopii - Obgyn / Tindakan Rp 1.680.000 Rp 3.924.000 Rp 5.604.000
-Operasi Bibir Sumbing & Langit-Langit Mulut - Rp 1.629.000 Rp 3.805.000 Rp 5.434.000
-1. 1.4 2 . 3 2 23 / Tindakan
+Operasi Bibir Sumbing & Langit-Langit Mulut -
+1. 1.4 2 . 3 2 23 / Tindakan Rp 1.629.000 Rp 3.805.000 Rp 5.434.000
 Bedah Umum
-. 1. 4 2 . 3 2 24 Prosedur Anal - Bedah Umum / Tindakan Rp 1.701.000 Rp 3.969.000 Rp 5.670.000
-1
+1 . 1. 4 2 . 3 2 24 Prosedur Anal - Bedah Umum / Tindakan Rp 1.701.000 Rp 3.969.000 Rp 5.670.000
 1 . 1. 4 2 . 3 2 25 Prosedur Appendik - Bedah Umum / Tindakan Rp 1.574.000 Rp 3.676.000 Rp 5.250.000
-Prosedur Hernia Inguinal Dan Femoral - Bedah 1.701.000 Rp 3.969.000 Rp 5.670.000
-1 .1.4 2 . 3 2 26 / Tindakan Rp
+Prosedur Hernia Inguinal Dan Femoral - Bedah
+1 .1.4 2 . 3 2 26 / Tindakan Rp 1.701.000 Rp 3.969.000 Rp 5.670.000
 Umum
 1. 1.4 2 . 3 2 27 Prosedur Kelenjar Ludah - Bedah Umum / Tindakan Rp 1.701.000 Rp 3.969.000 Rp 5.670.000
-Prosedur Pada Darah Dan Organ Pembentuk 1.638.000 Rp 3.827.000 Rp 5.465.000
-1 .1.4 2 . 3 2 28 / Tindakan Rp
+Prosedur Pada Darah Dan Organ Pembentuk
+1 .1.4 2 . 3 2 28 / Tindakan Rp 1.638.000 Rp 3.827.000 Rp 5.465.000
 Darah Lain-Lain - Bedah Umum
-Prosedur Pada Kulit, Jaringan Bawah Kulit - 3.689.000 Rp 5.269.000
-1 .1.4 2 . 3 2 29 / Tindakan Rp 1.580.000 Rp
+Prosedur Pada Kulit, Jaringan Bawah Kulit -
+1 .1.4 2 . 3 2 29 / Tindakan Rp 1.580.000 Rp 3.689.000 Rp 5.269.000
 Bedah Umum
 1 1. 4 2 3. 2 30 Prosedur Tonsil & Adenoid - Bedah Umum / Tindakan Rp 1.517.000 Rp 3.541.000 Rp 5.058.000
 1 .1 .4 2 . 4 TMO NU Cito Khusus
 1 1. 4 2 . 4. 2 TMO NU Cito Khusus
-Operasi Bibir Sumbing & Langit-Langit Mulut - 2.175.000 5.595.000 Rp 7.770.000
-1.1.4 2 . 4 2 30 / Tindakan Rp Rp
+30 Operasi Bibir Sumbing & Langit-Langit Mulut -
+1.1.4 2 . 4 2 / Tindakan Rp 2.175.000 Rp 5.595.000 Rp 7.770.000
 Anak
 1 .1. 4 2 . 4 • 2 31 Prosedur Aborsi - Anak / Tindakan Rp 1.612.000 Rp 4.150.000 Rp 5.762.000
-Prosedur Dilatasi, Kuret, Intrauterin & Servik - 1.490.000 Rp 3.835.000 Rp 5.325.000
-1 1. 4 2 .4 2 32 / Tindakan Rp
+Prosedur Dilatasi, Kuret, Intrauterin & Servik -
+1 1. 4 2 .4 2 32 / Tindakan Rp 1.490.000 Rp 3.835.000 Rp 5.325.000
 Anak
 1 .1.4 2 4 2 33 Prosedur Kelenjar Ludah - Anak / Tindakan Rp 1.950.000 Rp 5.014.000 Rp 6.964.000
 1. 1.4 2 - 4 2 34 Prosedur Mastoid Dan Sinus - Anak / Tindakan Rp 2.031.000 Rp 5.224.000 Rp 7.255.000
@@ -4085,99 +4050,98 @@ Anak
 1 .1.4 2 .4 2 36 Prosedur Pada Vagina, Servik & Vulva - Anak / Tindakan Rp 2.205.000 Rp 5.670.000 Rp 7.875.000
 1 .1.4 2 . 4 2 37 Prosedur Pada Tuba Falopi - Anak / Tindakan Rp 2.193.000 Rp 5.644.000 Rp 7.837.000
 1 .1.4 2 . 4 2 38 Prosedur Pengangkatan Prostat Komplek - Anak / Tindakan Rp 1.845.000 Rp 4.748.000 Rp 6.593.000
-Prosedur Tenggorokan, Mulut, Hidung Dan Rp 2.242.000 Rp 5.769.000 Rp 8.011.000
-1 .1.4 2 - 4 2 39 / Tindakan
+Prosedur Tenggorokan, Mulut, Hidung Dan
+1 .1.4 2 - 4 2 39 / Tindakan Rp 2.242.000 Rp 5.769.000 Rp 8.011.000
 Telinga Lain-Lain - Anak
 1 .1.4 2 .4 2 40 Prosedur Tonsil & Adenoid - Anak / Tindakan Rp 2.012.000 Rp 5.179.000 Rp 7.191.000
 1 .1.4 2 .4 2 41 Operasi Pembedahan Caesar - Obgyn / Tindakan Rp 1.928.000 Rp 4.958.000 Rp 6.886.000
-Operasi Pengangkatan Rahim Dan Vulva Radikal Rp 2.283.000 Rp 5.871.000 Rp 8.154.000
-1 .1 .4 2 4 2 42 / Tindakan
+Operasi Pengangkatan Rahim Dan Vulva Radikal
+1 .1 .4 2 4 2 42 / Tindakan Rp 2.283.000 Rp 5.871.000 Rp 8.154.000
 & Eviscerasi - Obgyn
 1 .1.4 2 .4 2 43 Prosedur Aborsi - Obgyn / Tindakan Rp 1.612.000 Rp 4.150.000 Rp 5.762.000
-Prosedur Dilatasi, Kuret, Intrauterin & Servik - Rp 1.490.000 Rp 3.835.000 Rp 5.325.000
-1 .1.4 2 4 - 2 44 / Tindakan
+Prosedur Dilatasi, Kuret, Intrauterin & Servik -
+1 .1.4 2 4 - 2 44 / Tindakan Rp 1.490.000 Rp 3.835.000 Rp 5.325.000
 Obgyn
-2 .4 2 45 Prosedur Pada Vagina, Servik & Vulva - Obgyn / Tindakan Rp 2.205.000 Rp 5.670.000 Rp 7.875.000
-1 .1.4
+1 .1.4 2 .4 2 45 Prosedur Pada Vagina, Servik & Vulva - Obgyn / Tindakan Rp 2.205.000 Rp 5.670.000 Rp 7.875.000
 90
 
 NO JENIS PELAYANAN VOLUME / JASA JASA
 TARIF KET
 SATUAN SARANA PELAYANAN
 1 .1.4 2. .4 2 46 Prosedur Pada Tuba Falopi - Obgyn / Tindakan Rp 2.193.000 Rp 5.644.000 Rp 7.837.000
-Cholesistektomi Dengan Laparoskopik - Bedah 8.154.000
-1 .1.4 2 .4 2 48 / Tindakan Rp 2.283.000 Rp 5.871.000 Rp
+Cholesistektomi Dengan Laparoskopik - Bedah
+1 .1.4 2 .4 2 48 / Tindakan Rp 2.283.000 Rp 5.871.000 Rp 8.154.000
 Umum
-Cholesistektomi Tanpa Laparoskopik - Bedah 5.638.000 Rp 7.829.000
-1.1.4 2 .4 2 49 / Tindakan Rp 2.191.000 Rp
+Cholesistektomi Tanpa Laparoskopik - Bedah
+1.1.4 2 .4 2 49 / Tindakan Rp 2.191.000 Rp 5.638.000 Rp 7.829.000
 Umum
-Operasi Bibir Sumbing & Langit-Langit Mulut - 5.595.000 Rp 7.770.000
-1 .1.4 2 .4 2 50 / Tindakan Rp 2.175.000 Rp
+Operasi Bibir Sumbing & Langit-Langit Mulut -
+1 .1.4 2 .4 2 50 / Tindakan Rp 2.175.000 Rp 5.595.000 Rp 7.770.000
 Bedah Umum
 Pemindahan Kulit Pada Luka Bakar- Bedah
 1 .1.4 2 .4 2 51 / Tindakan Rp 2.283.000 Rp 5.871.000 Rp 8.154.000
 Umum
-Pemindahan Kulit Tanpa Luka Bakar- Bedah 5.871.000 Rp 8.154.000
-1 .1.4 2 . 4 2 52 / Tindakan Rp 2.283.000 Rp
+Pemindahan Kulit Tanpa Luka Bakar- Bedah
+1 .1.4 2 . 4 2 52 / Tindakan Rp 2.283.000 Rp 5.871.000 Rp 8.154.000
 Umum
 1 .1.4 2 . 4 2 53 Pencangkokan Sumsum Tulang - Bedah Umum / Tindakan Rp 2.283.000 Rp 5.871.000 Rp 8.154.000
 1 .1.4 2 .4 2 54 Prosedur Anal - Bedah Umum / Tindakan Rp 2.283.000 Rp 5.871.000 Rp 8.154.000
-Prosedur Duodenum, Esofagus & Lambung Non Rp 2.283.000 Rp 5.871.000 Rp 8.154.000
-1 .1.4 2 .4 2 55 / Tindakan
+Prosedur Duodenum, Esofagus & Lambung Non
+1 .1.4 2 .4 2 55 / Tindakan Rp 2.283.000 Rp 5.871.000 Rp 8.154.000
 Kompleks - Bedah Umum
-Prosedur Hernia Inguinal Dan Femoral - Bedah Rp 2.117.000 Rp 5.447.000 Rp 7.564.000
-1 .1.4 2 4 2 56 / Tindakan
+Prosedur Hernia Inguinal Dan Femoral - Bedah
+1 .1.4 2 4 2 56 / Tindakan Rp 2.117.000 Rp 5.447.000 Rp 7.564.000
 Umum
-Prosedur Hernia Tidak Termasuk Inguinal & 1.893.000 Rp 4.871.000 Rp 6.764.000
-1 .1 .4 2 .4 2 - 57 / Tindakan Rp
+Prosedur Hernia Tidak Termasuk Inguinal &
+1 .1 .4 2 .4 2 - 57 / Tindakan Rp 1.893.000 Rp 4.871.000 Rp 6.764.000
 Femoral - Bedah Umum
-Prosedur Kandung Kemih Komplek - Bedah Rp 2.283.000 Rp 5.871.000 Rp 8.154.000
-1.1.4 2 4 2 58 / Tindakan
+Prosedur Kandung Kemih Komplek - Bedah
+1.1.4 2 4 2 58 / Tindakan Rp 2.283.000 Rp 5.871.000 Rp 8.154.000
 Umum
 1 .1. 4 2 . 4 2 59 Prosedur Kelenjar Adrenal - Bedah Umum / Tindakan Rp 2.283.000 Rp 5.871.000 Rp 8.154.000
 1 .1.4 2 . 4 2 60 Prosedur Kelenjar Ludah - Bedah Umum / Tindakan Rp 2.283.000 Rp 5.871.000 Rp 8.154.000
-Prosedur Komplek Leher Dan Kepala Lain-Lain - Rp 2.271.000 Rp 5.844.000 Rp 8.115.000
-1.1.4 2 . 4 - 2 61 / Tindakan
+Prosedur Komplek Leher Dan Kepala Lain-Lain -
+1.1.4 2 . 4 - 2 61 / Tindakan Rp 2.271.000 Rp 5.844.000 Rp 8.115.000
 Bedah Umum
 1 .1.4 2 4 2 62 Prosedur Limpa - Bedah Umum / Tindakan Rp 2.283.000 Rp 5.871.000 Rp 8.154.000
 1 1 . 4 2 . 4. 2 63 Prosedur Mastoid Dan Sinus - Bedah Umum / Tindakan Rp 2.283.000 Rp 5.871.000 Rp 8.154.000
-Prosedur Non Kompleks Usus Halus & Usus 2.031.000 Rp 5.224.000 Rp 7.255.000
-1 .1.4 2 . 4 2 64 / Tindakan Rp
+Prosedur Non Kompleks Usus Halus & Usus
+1 .1.4 2 . 4 2 64 / Tindakan Rp 2.031.000 Rp 5.224.000 Rp 7.255.000
 Besar - Bedah Umum
 1 .1.4 2 4 2 65 Prosedur Pada Payudara - Bedah Umum / Tindakan Rp 2.283.000 Rp 5.871.000 Rp 8.154.000
-Prosedur Pankreas Dan Hepatobilliari Lain-Lain - 4.981.000 Rp 6.917.000
-1 .1 .4 2 4 2 66 / Tindakan Rp 1.936.000 Rp
+Prosedur Pankreas Dan Hepatobilliari Lain-Lain -
+1 .1 .4 2 4 2 66 / Tindakan Rp 1.936.000 Rp 4.981.000 Rp 6.917.000
 Bedah Umum
 Prosedur Sistem Pencernaan Lain-Lain - Bedah
 1 .1.4 2 . 4 2 67 / Tindakan Rp 2.283.000 Rp 5.871.000 Rp 8.154.000
 Umum
 1 .1 .4 2 .4 2 68 Prosedur Tonsil & Adenoid - Bedah Umum / Tindakan Rp 2.283.000 Rp 5.871.000 Rp 8.154.000
 1 .1.4  2 . 5 2 TMO NU Cito Khusus 1
-Prosedur Kandung Kemih Dan Saluran Urin 6.895.000 Rp 9.444.000
-1 .1.4 2 . 5 2 32 / Tindakan Rp 2.549.000 Rp
+Prosedur Kandung Kemih Dan Saluran Urin
+1 .1.4 2 . 5 2 32 / Tindakan Rp 2.549.000 Rp 6.895.000 Rp 9.444.000
 Bawah
 1 .1.4 2 5 2 33 Prosedur Pada Penis / Tindakan Rp 2.626.000 Rp 7.099.000 Rp 9.725.000
-Prosedur Pada Skrotum Dan Prostat Komplek- Rp 2.468.000 Rp 6.676.000 Rp 9.144.000
-1 .1.4 2. . 5 2 34 / Tindakan
+Prosedur Pada Skrotum Dan Prostat Komplek-
+1 .1.4 2. . 5 2 34 / Tindakan Rp 2.468.000 Rp 6.676.000 Rp 9.144.000
 Moderat
 Prosedur Pada Skrotum Dan Prostat Non
 1 .1.4 2 . 5 2 35 / Tindakan Rp 2.460.000 Rp 6.653.000 Rp 9.113.000
 Komplek
 1 .1.4 2 . 5 2 36 Prosedur Pada Uretra Dan Transuretra / Tindakan Rp 2.446.000 Rp 6.615.000 Rp 9.061.000
-Cholesistektomi Dengan Laparoskopik - Bedah 2.942.000 Rp 7.960.000 Rp 10.902.000
-1 .1 .4 2 5 2 38 / Tindakan Rp
+Cholesistektomi Dengan Laparoskopik - Bedah
+1 .1 .4 2 5 2 38 / Tindakan Rp 2.942.000 Rp 7.960.000 Rp 10.902.000
 Umum
-Cholesistektomi Tanpa Laparoskopik - Bedah 2.399.000 Rp 6.490.000 Rp 8.889.000
-1 .1 .4 2 . 5 2 39 / Tindakan Rp
+Cholesistektomi Tanpa Laparoskopik - Bedah
+1 .1 .4 2 . 5 2 39 / Tindakan Rp 2.399.000 Rp 6.490.000 Rp 8.889.000
 Umum
-Operasi Bibir Sumbing & Langit-Langit Mulut - 6.661.000 Rp 9.125.000
-1 .1.4 2 . 5 2 - 40 / Tindakan Rp 2.464.000 Rp
+Operasi Bibir Sumbing & Langit-Langit Mulut -
+1 .1.4 2 . 5 2 - 40 / Tindakan Rp 2.464.000 Rp 6.661.000 Rp 9.125.000
 Bedah Umum
 Pemindahan Kulit Pada Luka Bakar - Bedah
 1 .1 .4 2 5 2 - 41 / Tindakan Rp 2.942.000 Rp 7.960.000 Rp 10.902.000
 Umum
-Pemindahan Kulit Tanpa Luka Bakar - Bedah 2.942.000 Rp 7.960.000 Rp 10.902.000
-1 .1 .4 2 . 5 2 42 / Tindakan Rp
+Pemindahan Kulit Tanpa Luka Bakar - Bedah
+1 .1 .4 2 . 5 2 42 / Tindakan Rp 2.942.000 Rp 7.960.000 Rp 10.902.000
 Umum
 1 .1. 4 2 .5 2 43 Pencangkokan Sumsum Tulang - Bedah Umum / Tindakan Rp 2.942.000 Rp 7.960.000 Rp 10.902.000
 1 .1.4 2 5 2 44 Prosedur Anal - Bedah Umum / Tindakan Rp - 2.942.000 Rp 7.960.000 Rp 10.902.000
@@ -4514,45 +4478,27 @@ TARIF KET
 SATUAN SARANA PELAYANAN
 1 .2 . 1 5 . 15 HBsAb /Anti HBs (Rapid ICT ) / pemeriksaan Rp 53.000 Rp 23.000 Rp 76.000
 1 .2 1 5 . 16 Anti HBs Kuantitatif / pemeriksaan Rp 297.000 Rp 128.000 Rp 425.000
-5 . 17 Anti HBc / pemeriksaan Rp 333.000 Rp 143.000 Rp 476.000
-1 .2 1
-.1 5 . 18 Anti HBc IgM / pemeriksaan Rp 514.000 Rp 221.000 Rp 735.000
-1 .2
-. 19 HBeAg / pemeriksaan Rp 460.000 Rp 198.000 Rp 658.000
-1 . 2 . 1 5
-20 Anti HBe / pemeriksaan Rp 544.000 Rp 234.000 Rp 778.000
-1 .2 . 1 5
-. 21 Anti Dengue lgG/lgM ( Rapid ICT ) / pemeriksaan Rp 98.000 Rp 42.000 Rp 140.000
-1 . 2 . 1 5
-5. . 22 NS1Ag ( Rapid ICT ) / pemeriksaan Rp 175.000 Rp 75.000 Rp 250.000
-1 .2 .1
-/ pemeriksaan Rp 76.000 Rp 33.000 Rp 109.000
-1 .2 .1 5 . 23 Sars-Cov-2 Ag ( Rapid ICT )
-. 24 Sars-Cov-2 Ab ( Rapid ICT ) / pemeriksaan Rp 76.000 Rp 33.000 Rp 109.000
-1 .2 .1 5
-5 / pemeriksaan Rp 333.000 Rp 143.000 Rp 476.000
-1 .2 1 . 25 ANA (IF)
-5 . 26 ANA (Profile) / pemeriksaan Rp 514.000 Rp 221.000 Rp 735.000
-1 .2 .1
-. 27 ANCA (IF) / pemeriksaan Rp 332.000 Rp 143.000 Rp 475.000
-1 .2 .1 5
-5 . 28 Anti dsDNA / pemeriksaan Rp 494.000 Rp 213.000 Rp 707.000
-1 . 2 . 1
-. 29 ACA IgG / pemeriksaan Rp 661.000 Rp 284.000 Rp 945.000
-1 . 2. 1 5
-. 30 ACA IgM / pemeriksaan Rp 661.000 Rp 284.000 Rp 945.000
-1 . 2. 1 5
-.2 .1 5 . 31 Anti B2 Glikoprotein 1 IgG IgM / pemeriksaan Rp 1.123.000 Rp 482.000 Rp 1.605.000
-1
+1 .2 1 5 . 17 Anti HBc / pemeriksaan Rp 333.000 Rp 143.000 Rp 476.000
+1 .2 .1 5 . 18 Anti HBc IgM / pemeriksaan Rp 514.000 Rp 221.000 Rp 735.000
+1 . 2 . 1 5 . 19 HBeAg / pemeriksaan Rp 460.000 Rp 198.000 Rp 658.000
+1 .2 . 1 5 20 Anti HBe / pemeriksaan Rp 544.000 Rp 234.000 Rp 778.000
+1 . 2 . 1 5 . 21 Anti Dengue lgG/lgM ( Rapid ICT ) / pemeriksaan Rp 98.000 Rp 42.000 Rp 140.000
+1 .2 .1 5. . 22 NS1Ag ( Rapid ICT ) / pemeriksaan Rp 175.000 Rp 75.000 Rp 250.000
+1 .2 .1 5 . 23 Sars-Cov-2 Ag ( Rapid ICT ) / pemeriksaan Rp 76.000 Rp 33.000 Rp 109.000
+1 .2 .1 5 . 24 Sars-Cov-2 Ab ( Rapid ICT ) / pemeriksaan Rp 76.000 Rp 33.000 Rp 109.000
+1 .2 1 5 . 25 ANA (IF) / pemeriksaan Rp 333.000 Rp 143.000 Rp 476.000
+1 .2 .1 5 . 26 ANA (Profile) / pemeriksaan Rp 514.000 Rp 221.000 Rp 735.000
+1 .2 .1 5 . 27 ANCA (IF) / pemeriksaan Rp 332.000 Rp 143.000 Rp 475.000
+1 . 2 . 1 5 . 28 Anti dsDNA / pemeriksaan Rp 494.000 Rp 213.000 Rp 707.000
+1 . 2. 1 5 . 29 ACA IgG / pemeriksaan Rp 661.000 Rp 284.000 Rp 945.000
+1 . 2. 1 5 . 30 ACA IgM / pemeriksaan Rp 661.000 Rp 284.000 Rp 945.000
+1 .2 .1 5 . 31 Anti B2 Glikoprotein 1 IgG IgM / pemeriksaan Rp 1.123.000 Rp 482.000 Rp 1.605.000
 1 .2 .1 5 . 32 Anti-Acetylcholine Reseptor (Binding) / pemeriksaan Rp 886.000 Rp 380.000 Rp 1.266.000
 1 .2.1 5 . 33 Anti B2 Glikoprotein 1 / pemeriksaan Rp 834.000 Rp 358.000 Rp 1.192.000
-1 5 . 34 Anti CCP IgG / pemeriksaan Rp 665.000 Rp 286.000 Rp 951.000
-1 .2
+1 .2 1 5 . 34 Anti CCP IgG / pemeriksaan Rp 665.000 Rp 286.000 Rp 951.000
 1. 2 .1 5 . 35 Antibodi Filariasis / pemeriksaan Rp 210.000 Rp 90.000 Rp 300.000
-.2 . 1 5 . 36 Antibodi Leptospira / pemeriksaan Rp 84.000 Rp 36.000 Rp 120.000
-1
-.1 5 . 37 Antibodi Sperma / pemeriksaan Rp 423.000 Rp 182.000 Rp 605.000
-1.2
+1 .2 . 1 5 . 36 Antibodi Leptospira / pemeriksaan Rp 84.000 Rp 36.000 Rp 120.000
+1.2 .1 5 . 37 Antibodi Sperma / pemeriksaan Rp 423.000 Rp 182.000 Rp 605.000
 1. 2 .1 5 38 Antibodi Trombosit / pemeriksaan Rp 346.000 Rp 149.000 Rp 495.000
 1 . 2 . 1 5 39 Antibodi Chikungunya Ig M / pemeriksaan Rp 317.000 Rp 137.000 Rp 454.000
 1 .2 1 5 . 40 Anti Chlamydia trachomatis lgG / pemeriksaan Rp 669.000 Rp 287.000 Rp 956.000
@@ -4565,264 +4511,154 @@ SATUAN SARANA PELAYANAN
 1 .2 . 1 5 . 47 Anti HSV 2 igG / pemeriksaan Rp 322.000 Rp 139.000 Rp 461.000
 1 . 2. 1 5 . 48 Anti HSV 2 IgM / pemeriksaan Rp 322.000 Rp 139.000 Rp 461.000
 1 .2. 1 5 . 49 Anti Rubella IgG / pemeriksaan Rp 305.000 Rp 131.000 Rp 436.000
-.1 5. . 50 Anti Rubella IgM / pemeriksaan Rp 385.000 Rp 165.000 Rp 550.000
-1 .2
+1 .2 .1 5. . 50 Anti Rubella IgM / pemeriksaan Rp 385.000 Rp 165.000 Rp 550.000
 1 .2 .1 5 - . 51 Anti Toxoplasma IgG / pemeriksaan Rp 284.000 Rp 123.000 Rp 407.000
 1 .2 .1 5 . 52 Anti Toxoplasma IgM / pemeriksaan Rp 284.000 Rp 123.000 Rp 407.000
-.2 .1 . 53 Aviditas Anti Toxoplasma IgG / pemeriksaan Rp 433.000 Rp 186.000 Rp 619.000
-1 5
+1 .2 .1 5 . 53 Aviditas Anti Toxoplasma IgG / pemeriksaan Rp 433.000 Rp 186.000 Rp 619.000
 1 .2 1 5 54 Anti TPO / pemeriksaan Rp 724.000 Rp 311.000 Rp 1.035.000
 1 .2.1 5 . 55 Tiroid Autoantibodi / pemeriksaan Rp 891.000 Rp 383.000 Rp 1.274.000
 1 .2 .1 5 . 56 Tyroid Stimulating Immunoglobulin (TSIl) / pemeriksaan Rp 1.933.000 Rp 829.000 Rp 2.762.000
-5  57 TrAb / pemeriksaan Rp 440.000 Rp 189.000 Rp 629.000
-1 .2 .1
-. 58 ASTO / pemeriksaan Rp 322.000 Rp 139.000 Rp 461.000
-1 .2 1 5
+1 .2 .1 5  57 TrAb / pemeriksaan Rp 440.000 Rp 189.000 Rp 629.000
+1 .2 1 5 . 58 ASTO / pemeriksaan Rp 322.000 Rp 139.000 Rp 461.000
 98
 
 No JENIS PELAYANAN VOLUME / JASA JASA
 TARIF KET
 SATUAN SARANA PELAYANAN
-5 . 59 C3 komplemen / pemeriksaan Rp 322.000 Rp 139.000 Rp 461.000
-1 .2 . 1
-.2 . 1 5 60 C4 komplemen / pemeriksaan Rp 305.000 Rp 131.000 Rp 436.000
-1
-.2.1 5 61 CA 125 / pemeriksaan Rp 385.000 Rp 165.000 Rp 550.000
-1
-5. . 62 CA 15-3 / pemeriksaan Rp 284.000 Rp 123.000 Rp 407.000
-1 .2 .1
-/ pemeriksaan Rp 284.000 Rp 123.000 Rp 407.000
-1 .2 .1 5 . 63 CA 19-9
-. 64 Cardiolipin Antibody IgA / pemeriksaan Rp 433.000 Rp 186.000 Rp 619.000
-1 .2 .1 5
-/ pemeriksaan Rp 292.000 Rp 126.000 Rp 418.000
-1 .2 . 1 5 . 65 CEA
-66 CRP Kualitatif / pemeriksaan Rp 182.000 Rp 78.000 Rp 260.000
-1 . 2 . 1 5
-/ pemeriksaan Rp 378.000 Rp 162.000 Rp 540.000
-1 .2 . 1 5 . 67 PSA
-5 . 68 RF / pemeriksaan Rp 121.000 Rp 52.000 Rp 173.000
-1 . 2 . 1
-/ pemeriksaan Rp 435.000 Rp 187.000 Rp 622.000
-1 .2 .1 5 . 69 IgA
-/ pemeriksaan Rp 358.000 Rp 154.000 Rp 512.000
-1 .2 1 5 . 70 IgE Total
-/ pemeriksaan Rp 487.000 Rp 210.000 Rp 697.000
-1 .2 .1 5 .. 71 igo
-5 72 IgM / pemeriksaan Rp 487.000 Rp 210.000 Rp 697.000
-1 2 1
-. 1 5 73 IGRA / pemeriksaan Rp 840.000 Rp 360.000 Rp 1.200.000
-1 .2
+1 .2 . 1 5 . 59 C3 komplemen / pemeriksaan Rp 322.000 Rp 139.000 Rp 461.000
+1 .2 . 1 5 60 C4 komplemen / pemeriksaan Rp 305.000 Rp 131.000 Rp 436.000
+1 .2.1 5 61 CA 125 / pemeriksaan Rp 385.000 Rp 165.000 Rp 550.000
+1 .2 .1 5. . 62 CA 15-3 / pemeriksaan Rp 284.000 Rp 123.000 Rp 407.000
+1 .2 .1 5 . 63 CA 19-9 / pemeriksaan Rp 284.000 Rp 123.000 Rp 407.000
+1 .2 .1 5 . 64 Cardiolipin Antibody IgA / pemeriksaan Rp 433.000 Rp 186.000 Rp 619.000
+1 .2 . 1 5 . 65 CEA / pemeriksaan Rp 292.000 Rp 126.000 Rp 418.000
+1 . 2 . 1 5 66 CRP Kualitatif / pemeriksaan Rp 182.000 Rp 78.000 Rp 260.000
+1 .2 . 1 5 . 67 PSA / pemeriksaan Rp 378.000 Rp 162.000 Rp 540.000
+1 . 2 . 1 5 . 68 RF / pemeriksaan Rp 121.000 Rp 52.000 Rp 173.000
+1 .2 .1 5 . 69 IgA / pemeriksaan Rp 435.000 Rp 187.000 Rp 622.000
+1 .2 1 5 . 70 IgE Total / pemeriksaan Rp 358.000 Rp 154.000 Rp 512.000
+1 .2 .1 5 .. 71 igo / pemeriksaan Rp 487.000 Rp 210.000 Rp 697.000
+1 2 1 5 72 IgM / pemeriksaan Rp 487.000 Rp 210.000 Rp 697.000
+1 .2 . 1 5 73 IGRA / pemeriksaan Rp 840.000 Rp 360.000 Rp 1.200.000
 1 . 2 . 1 6 MIKROBIOLOGI
-. 1 Pewarnaan BTA / pemeriksaan Rp 35.000 Rp 15.000 Rp 50.000
-1 . 2 . 1 6
-6 . 2 Pewarnaa Gram / pemeriksaan Rp 35.000 Rp 15.000 Rp 50.000
-1 . 2 . 1
+1 . 2 . 1 6 . 1 Pewarnaan BTA / pemeriksaan Rp 35.000 Rp 15.000 Rp 50.000
+1 . 2 . 1 6 . 2 Pewarnaa Gram / pemeriksaan Rp 35.000 Rp 15.000 Rp 50.000
 1 . 2 . 1 6 . 3 Pewarnaa KOH/Jamur / pemeriksaan Rp 35.000 Rp 15.000 Rp 50.000
 1 .2 . 1 6 . 4 G.0 / pemeriksaan Rp 35.000 Rp 15.000 Rp 50.000
-6 . 5 Malaria / pemeriksaan Rp 35.000 Rp 15.000 Rp 50.000
-1 .2 . 1
-6 . 6 Mikro Filaria / pemeriksaan Rp 35.000 Rp 15.000 Rp 50.000
-1 .2 1
-.2. 1 6 . 7 Kultur & Resistensi Jamur / pemeriksaan Rp 423.000 Rp 182.000 Rp 605.000
-1
-.2 .1 6 . 8 Kultur Anerob / pemeriksaan Rp 539.000 Rp 231.000 Rp 770.000
-1
-.2 .1 6  9 Kultur BTA / pemeriksaan Rp 577.000 Rp 248.000 Rp 825.000
-1
-.2 .1 6 . 10 Kultur Darah / pemeriksaan Rp 377.000 Rp 162.000 Rp 539.000
-1
-.2 .1 6  11 Kultur Urin / pemeriksaan Rp 458.000 Rp 197.000 Rp 655.000
-1
+1 .2 . 1 6 . 5 Malaria / pemeriksaan Rp 35.000 Rp 15.000 Rp 50.000
+1 .2 1 6 . 6 Mikro Filaria / pemeriksaan Rp 35.000 Rp 15.000 Rp 50.000
+1 .2. 1 6 . 7 Kultur & Resistensi Jamur / pemeriksaan Rp 423.000 Rp 182.000 Rp 605.000
+1 .2 .1 6 . 8 Kultur Anerob / pemeriksaan Rp 539.000 Rp 231.000 Rp 770.000
+1 .2 .1 6  9 Kultur BTA / pemeriksaan Rp 577.000 Rp 248.000 Rp 825.000
+1 .2 .1 6 . 10 Kultur Darah / pemeriksaan Rp 377.000 Rp 162.000 Rp 539.000
+1 .2 .1 6  11 Kultur Urin / pemeriksaan Rp 458.000 Rp 197.000 Rp 655.000
 1 .2 . 1 6 12 Kultur Faeces / pemeriksaan Rp 458.000 Rp 197.000 Rp 655.000
-.2 .1 6  13 Kultur cairan Tubuh / pemeriksaan Rp 439.000 Rp 189.000 Rp 628.000
-1
+1 .2 .1 6  13 Kultur cairan Tubuh / pemeriksaan Rp 439.000 Rp 189.000 Rp 628.000
 1 .2 .1 7 CAIRAN TUBUH
-.2 .1 7 . 1 Analisa Cairan Otak/LCS / pemeriksaan Rp 105.000 Rp 45.000 Rp 150.000
-1
-7 . 2 Analisa Cairan Paru/Pleura / pemeriksaan Rp 105.000 Rp 45.000 Rp 150.000
-1 .2 .1
-1 7 . 3 Analisa Cairan Ascites / pemeriksaan Rp 105.000 Rp 45.000 Rp 150.000
-1 . 2
-7 . 4 Analisa Cairan Sendi / pemeriksaan Rp 105.000 Rp 45.000 Rp 150.000
-1 2. 1
-5 Analisa Sperma / pemeriksaan Rp 175.000 Rp 75.000 Rp 250.000
-1 . 2 . 1 7
-7 . 6 Analisa Batu Empedu / pemeriksaan Rp 210.000 Rp 91.000 Rp 301.000
-1 . 2 1
-7 . 7 Sekret Urethra / pemeriksaan Rp 297.000 Rp 128.000 Rp 425.000
-1 .2 .1
-7 . 8 Apus Vagina / pemeriksaan Rp 270.000 Rp 117.000 Rp 387.000
-1 .2 . 1
+1 .2 .1 7 . 1 Analisa Cairan Otak/LCS / pemeriksaan Rp 105.000 Rp 45.000 Rp 150.000
+1 .2 .1 7 . 2 Analisa Cairan Paru/Pleura / pemeriksaan Rp 105.000 Rp 45.000 Rp 150.000
+1 . 2 1 7 . 3 Analisa Cairan Ascites / pemeriksaan Rp 105.000 Rp 45.000 Rp 150.000
+1 2. 1 7 . 4 Analisa Cairan Sendi / pemeriksaan Rp 105.000 Rp 45.000 Rp 150.000
+1 . 2 . 1 7 5 Analisa Sperma / pemeriksaan Rp 175.000 Rp 75.000 Rp 250.000
+1 . 2 1 7 . 6 Analisa Batu Empedu / pemeriksaan Rp 210.000 Rp 91.000 Rp 301.000
+1 .2 .1 7 . 7 Sekret Urethra / pemeriksaan Rp 297.000 Rp 128.000 Rp 425.000
+1 .2 . 1 7 . 8 Apus Vagina / pemeriksaan Rp 270.000 Rp 117.000 Rp 387.000
 1 . 2 . 1 8 HORMONAL
-/ pemeriksaan Rp 133.000 Rp 57.000 Rp 190.000
-1 .2 . 1 • 8 . 1 T3
-/ pemeriksaan Rp 133.000 Rp 57.000 Rp 190.000
-1 .2 . 1 8 . 2 T4
+1 .2 . 1 • 8 . 1 T3 / pemeriksaan Rp 133.000 Rp 57.000 Rp 190.000
+1 .2 . 1 8 . 2 T4 / pemeriksaan Rp 133.000 Rp 57.000 Rp 190.000
 99
 
-VOLUME / JASA JASA
-No JENIS PELAYANAN TARIF KET
+No JENIS PELAYANAN VOLUME / JASA JASA
+TARIF KET
 SATUAN SARANA PELAYANAN
-/ pemeriksaan Rp 276.000 Rp 119.000 Rp 395.000
-1 .2 .1 8 . 3 TSH
-/ pemeriksaan Rp 333.000 Rp 143.000 Rp 476.000
-1 .2 . 1 8 . 4 FT3
-/ pemeriksaan Rp 401.000 Rp 172.000 Rp 573.000
-1 .2 .1 8 . 5 FT4
-/ pemeriksaan Rp 560.000 Rp 240.000 Rp 800.000
-1 .2. 1 8 . 6 AMH
-/ pemeriksaan Rp 504.000 Rp 217.000 Rp 721.000
-1 .2. . 1 8 .7 Beta-HCG
-/ pemeriksaan Rp 448.000 Rp 192.000 Rp 640.000
-1 .2 .1 8 . 8 Cortisol
-/ pemeriksaan Rp 613.000 Rp 264.000 Rp 877.000
-1 .2 .1 8 . 9 DHEA-S
-/ pemeriksaan Rp 413.000 Rp 178.000 Rp 591.000
-1 .2 1 8 10 Estradiol
-/ pemeriksaan Rp 353.000 Rp 152.000 Rp 505.000
-1 .2 .1 8 . 11 FSH
-/ pemeriksaan Rp 448.000 Rp 193.000 Rp 641.000
-1 .2 . 1 8 . 12 Growth Hormon
+1 .2 .1 8 . 3 TSH / pemeriksaan Rp 276.000 Rp 119.000 Rp 395.000
+1 .2 . 1 8 . 4 FT3 / pemeriksaan Rp 333.000 Rp 143.000 Rp 476.000
+1 .2 .1 8 . 5 FT4 / pemeriksaan Rp 401.000 Rp 172.000 Rp 573.000
+1 .2. 1 8 . 6 AMH / pemeriksaan Rp 560.000 Rp 240.000 Rp 800.000
+1 .2. . 1 8 .7 Beta-HCG / pemeriksaan Rp 504.000 Rp 217.000 Rp 721.000
+1 .2 .1 8 . 8 Cortisol / pemeriksaan Rp 448.000 Rp 192.000 Rp 640.000
+1 .2 .1 8 . 9 DHEA-S / pemeriksaan Rp 613.000 Rp 264.000 Rp 877.000
+1 .2 1 8 10 Estradiol / pemeriksaan Rp 413.000 Rp 178.000 Rp 591.000
+1 .2 .1 8 . 11 FSH / pemeriksaan Rp 353.000 Rp 152.000 Rp 505.000
+1 .2 . 1 8 . 12 Growth Hormon / pemeriksaan Rp 448.000 Rp 193.000 Rp 641.000
 1 2 .1 9 BIOMOLEKULAR
-/ pemeriksaan Rp 407.000 Rp 175.000 Rp 582.000
-1 .2. 1 9 . 1 TCM-Sars-Cov-2
-/ pemeriksaan Rp 329.000 Rp 142.000 Rp 471.000
-1 .2 .1 9 . 2 TCM-MTB/Rif
-9 . 3 DNA HS24 / pemeriksaan Rp 420.000 Rp 180.000 Rp 600.000
-1 .2 .1
-. 1 9 . 4 Analisa DNA Thalassemia / pemeriksaan Rp 2.310.000 Rp 990.000 Rp 3.300.000
-1 .2
-.2. 1 9 . 5 BCR ABL / pemeriksaan Rp 905.000 Rp 388.000 Rp 1.293.000
-1
-.2. 1 9 . 6 HBV DNA / pemeriksaan Rp 1.581.000 Rp 678.000 Rp 2.259.000
-1
-.2 . 1 9 . 7 HCVRNA / pemeriksaan Rp 2.144.000 Rp 919.000 Rp 3.063.000
-1
+1 .2. 1 9 . 1 TCM-Sars-Cov-2 / pemeriksaan Rp 407.000 Rp 175.000 Rp 582.000
+1 .2 .1 9 . 2 TCM-MTB/Rif / pemeriksaan Rp 329.000 Rp 142.000 Rp 471.000
+1 .2 .1 9 . 3 DNA HS24 / pemeriksaan Rp 420.000 Rp 180.000 Rp 600.000
+1 .2 . 1 9 . 4 Analisa DNA Thalassemia / pemeriksaan Rp 2.310.000 Rp 990.000 Rp 3.300.000
+1 .2. 1 9 . 5 BCR ABL / pemeriksaan Rp 905.000 Rp 388.000 Rp 1.293.000
+1 .2. 1 9 . 6 HBV DNA / pemeriksaan Rp 1.581.000 Rp 678.000 Rp 2.259.000
+1 .2 . 1 9 . 7 HCVRNA / pemeriksaan Rp 2.144.000 Rp 919.000 Rp 3.063.000
 1 TARIF PELAYANAN KESEHATAN
 1 . 2 TARIF PELAYANAN PENUNJANG MEDIS
 5 1 . 2 . 3 UTD TRANSFUSI DARAH
-1 Transfusi WB / tindakan Rp 343.000 Rp 147.000 Rp 490.000
-1 .2 . 3
-.2. 3 2 Transfusi PRC / tindakan Rp 343.000 Rp 147.000 Rp 490.000
-1
-.2 . 3 3 Transfusi Trombosit TC / tindakan Rp 343.000 Rp 147.000 Rp 490.000
-1
-.2 .3 4 Transfusi Plasma / FPP / tindakan Rp 343.000 Rp 147.000 Rp 490.000
-1
-3 5 Crossmatch Darah Saja / tindakan Rp 114.000 Rp 50.000 Rp 164.000
-1 .2.
-6 Darah Untuk Pasien Luar / tindakan Rp 343.000 Rp 147.000 Rp 490.000
-1 .2 .3
-7 Transfusi Bayi/Anak / tindakan Rp 343.000 Rp 147.000 Rp 490.000
-1 .2 .3
-Phlebotomy Terapeutik / tindakan Rp 201.000 Rp 87.000 Rp 288.000
-1 .2 .3 8
-9 Test Direct /Indirect Coomb / tindakan Rp 100.000 Rp 44.000 Rp 144.000
-1 .2 .3
+1 .2 . 3 1 Transfusi WB / tindakan Rp 343.000 Rp 147.000 Rp 490.000
+1 .2. 3 2 Transfusi PRC / tindakan Rp 343.000 Rp 147.000 Rp 490.000
+1 .2 . 3 3 Transfusi Trombosit TC / tindakan Rp 343.000 Rp 147.000 Rp 490.000
+1 .2 .3 4 Transfusi Plasma / FPP / tindakan Rp 343.000 Rp 147.000 Rp 490.000
+1 .2. 3 5 Crossmatch Darah Saja / tindakan Rp 114.000 Rp 50.000 Rp 164.000
+1 .2 .3 6 Darah Untuk Pasien Luar / tindakan Rp 343.000 Rp 147.000 Rp 490.000
+1 .2 .3 7 Transfusi Bayi/Anak / tindakan Rp 343.000 Rp 147.000 Rp 490.000
+1 .2 .3 8 Phlebotomy Terapeutik / tindakan Rp 201.000 Rp 87.000 Rp 288.000
+1 .2 .3 9 Test Direct /Indirect Coomb / tindakan Rp 100.000 Rp 44.000 Rp 144.000
 1 TARIF PELAYANAN KESEHATAN
 1 . 2 TARIF PELAYANAN PENUNJANG MEDIS
 6 1 .2 . 4 RADIOLOGI
 1 .2 .4 1 Pemeriksaan Penunjang Diagnostik Radiologi (Konvensional)
-1 . 1 Thorax 1 Posisi / pemeriksaan Rp 129.000 Rp 56.000 Rp 185.000
-1 .2. 4
-1 . 2 Thorax 2 Posisi / pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
-1 .2 .4
-. 3 BNO 1 Posisi / pemeriksaan Rp 129.000 Rp 56.000 Rp 185.000
-1 .2. 4 1
-/ pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
-1 .2 .4 1 . 4 BNO 2 Posisi
-. 5 BNO 3 Posisi / pemeriksaan Rp 262.000 Rp 113.000 Rp 375.000
-1 .2. 4 1
-/ pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
-1 .2 .4 1 . 6 Cranium
-/ pemeriksaan Rp 129.000 Rp 56.000 Rp 185.000
-1 .2. 4 1 . 7 Mandibula
+1 .2. 4 1 . 1 Thorax 1 Posisi / pemeriksaan Rp 129.000 Rp 56.000 Rp 185.000
+1 .2 .4 1 . 2 Thorax 2 Posisi / pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
+1 .2. 4 1 . 3 BNO 1 Posisi / pemeriksaan Rp 129.000 Rp 56.000 Rp 185.000
+1 .2 .4 1 . 4 BNO 2 Posisi / pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
+1 .2. 4 1 . 5 BNO 3 Posisi / pemeriksaan Rp 262.000 Rp 113.000 Rp 375.000
+1 .2 .4 1 . 6 Cranium / pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
+1 .2. 4 1 . 7 Mandibula / pemeriksaan Rp 129.000 Rp 56.000 Rp 185.000
 100
 
-PELAYANAN VOLUME / JASA JASA
-No JENIS TARIF KET
+No JENIS PELAYANAN VOLUME / JASA JASA
+TARIF KET
 SATUAN SARANA PELAYANAN
-/ pemeriksaan Rp 185.000 Rp 80.000 Rp 265.000
-1 .2 . 4 1 . 8 TMJ
-/ pemeriksaan Rp 185.000 Rp 80.000 Rp 265.000
-1 .2 . 4 1 . 9 Mastoid
-/ pemeriksaan Rp 129.000 Rp 56.000 Rp 185.000
-1 .2.4 1 . 10 Sinus Paranasal 1 Posisi
-/ pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
-1 .2 . 4. 1 . 11 Sinus Paranasal 2 Posisi
-/ pemeriksaan Rp 129.000 Rp 56.000 Rp 185.000
-1 .2 . 4 1 12 Pelvis
-/ pemeriksaan Rp 166.000 Rp 72.000 Rp 238.000
-1 .2 . 4 1 13 Pelvis Ap/Lat
-/ pemeriksaan Rp 262.000 Rp 113.000 Rp 375.000
-1 . 2 . 4 1 . 14 Foto Scoliosis
-/ pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
-1 .2 . 4 1 15 Humerus AP/Lat
-/ pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
-1 .2 .4 1 . 16 Elbow Joint AP/Lat
-/ pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
-1 .2 -. 4 1 17 Antebrachii AP/Lat
-/ pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
-1 .2. 4  1 . 18 Wrist Joint AP/Lat
-/ pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
-1 .2 .4 1 . 19 Manus (AP/Lat) / Bone Age
-/ pemeriksaan Rp 129.000 Rp 56.000 Rp 185.000
-1 .2. 4 1 . 20 Shoulder Joint AP/Lat
-/ pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
-1 .2 .4 1 . 21 Genu AP/Lat
-/ pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
-1 .2 . 4 1 . 22 Clavicula AP/Lat
-/ pemeriksaan Rp 129.000 Rp 56.000 Rp 185.000
-1 .2 . 4 1 . 23 Ankle Joint AP/Lat
-/ pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
-1 .2 .4 1 . 24 Pedis AP/Lat
-. 25 Cruris AP/Lat / pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
-1 .2 . 4 1
-/ pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
-1 . 2 . 4 1 . 26 Femur AP/Lat
-1 . 27 Vertebrae Cervical 2 Posisi / pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
-1 . 2 4
-. 28 Vertebrae Lumbo Sacral 2 Posisi / pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
-1 .2.4 1
-. 29 Vertebrae Thoracal 2 Posisi / pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
-1 .2 .4 1
-1 . 30 Vertebrae Thoracolumbal 2 Posisi / pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
-1 1.2 .4
-1 31 Bone Survey / pemeriksaan Rp 1.344.000 Rp 576.000 Rp 1.920.000
-1 .2 . 4
+1 .2 . 4 1 . 8 TMJ / pemeriksaan Rp 185.000 Rp 80.000 Rp 265.000
+1 .2 . 4 1 . 9 Mastoid / pemeriksaan Rp 185.000 Rp 80.000 Rp 265.000
+1 .2.4 1 . 10 Sinus Paranasal 1 Posisi / pemeriksaan Rp 129.000 Rp 56.000 Rp 185.000
+1 .2 . 4. 1 . 11 Sinus Paranasal 2 Posisi / pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
+1 .2 . 4 1 12 Pelvis / pemeriksaan Rp 129.000 Rp 56.000 Rp 185.000
+1 .2 . 4 1 13 Pelvis Ap/Lat / pemeriksaan Rp 166.000 Rp 72.000 Rp 238.000
+1 . 2 . 4 1 . 14 Foto Scoliosis / pemeriksaan Rp 262.000 Rp 113.000 Rp 375.000
+1 .2 . 4 1 15 Humerus AP/Lat / pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
+1 .2 .4 1 . 16 Elbow Joint AP/Lat / pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
+1 .2 -. 4 1 17 Antebrachii AP/Lat / pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
+1 .2. 4  1 . 18 Wrist Joint AP/Lat / pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
+1 .2 .4 1 . 19 Manus (AP/Lat) / Bone Age / pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
+1 .2. 4 1 . 20 Shoulder Joint AP/Lat / pemeriksaan Rp 129.000 Rp 56.000 Rp 185.000
+1 .2 .4 1 . 21 Genu AP/Lat / pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
+1 .2 . 4 1 . 22 Clavicula AP/Lat / pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
+1 .2 . 4 1 . 23 Ankle Joint AP/Lat / pemeriksaan Rp 129.000 Rp 56.000 Rp 185.000
+1 .2 .4 1 . 24 Pedis AP/Lat / pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
+1 .2 . 4 1 . 25 Cruris AP/Lat / pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
+1 . 2 . 4 1 . 26 Femur AP/Lat / pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
+1 . 2 4 1 . 27 Vertebrae Cervical 2 Posisi / pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
+1 .2.4 1 . 28 Vertebrae Lumbo Sacral 2 Posisi / pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
+1 .2 .4 1 . 29 Vertebrae Thoracal 2 Posisi / pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
+1 1.2 .4 1 . 30 Vertebrae Thoracolumbal 2 Posisi / pemeriksaan Rp 227.000 Rp 98.000 Rp 325.000
+1 .2 . 4 1 31 Bone Survey / pemeriksaan Rp 1.344.000 Rp 576.000 Rp 1.920.000
 1 .2. 4 5 Pemeriksaan Penunjang Diagnostik USG
-5 . 1 USG Whole Abdomen / pemeriksaan Rp 220.000 Rp 95.000 Rp 315.000
-1 .2 .4
-. 2 USG Abdomen Upper / pemeriksaan Rp 175.000 Rp 75.000 Rp 250.000
-1 .2. 4 5
-. 3 USG Abdomen Loer / pemeriksaan Rp 182.000 Rp 78.000 Rp 260.000
-1 .2 .4 5
-/ pemeriksaan Rp 210.000 Rp 90.000 Rp 300.000
-1 .2.4  5 . 4 USG Mammae / Thyroi / Testis
-. 5 USG Obstetri / pemeriksaan Rp 245.000 Rp 105.000 Rp 350.000
-1 .2 .4 5
-. 6 USG Pelvis / Gynecaelogi / pemeriksaan Rp 80.000 Rp 35.000 Rp 115.000
-1 .2 . 4 5
-5 . 7 USG Shoulder / pemeriksaan Rp 150.000 Rp 65.000 Rp 215.000
-1 .2.4
-5. . 8 USG Shoulder Bilateral / pemeriksaan Rp 224.000 Rp 96.000 Rp 320.000
-1 .2.4
-5 . 9 USG Kepala Neonatus / pemeriksaan Rp 231.000 Rp 99.000 Rp 330.000
-1 .2. 4
-/ pemeriksaan Rp 126.000 Rp 54.000 Rp 180.000
-1 .2 .4 5 . 10 Marking USG
-/ pemeriksaan Rp 150.000 Rp 65.000 Rp 215.000
-1 .2 .4 5 . 11 USG Ekstremitas
-/ pemeriksaan Rp 301.000 Rp 129.000 Rp 430.000
-1 . 2 . 4 5 . 12 USG Doppler
-. 13 USG Muskuloskeletal lain / pemeriksaan Rp 150.000 Rp 65.000 Rp 215.000
-1 .2 .4 5
+1 .2 .4 5 . 1 USG Whole Abdomen / pemeriksaan Rp 220.000 Rp 95.000 Rp 315.000
+1 .2. 4 5 . 2 USG Abdomen Upper / pemeriksaan Rp 175.000 Rp 75.000 Rp 250.000
+1 .2 .4 5 . 3 USG Abdomen Loer / pemeriksaan Rp 182.000 Rp 78.000 Rp 260.000
+1 .2.4  5 . 4 USG Mammae / Thyroi / Testis / pemeriksaan Rp 210.000 Rp 90.000 Rp 300.000
+1 .2 .4 5 . 5 USG Obstetri / pemeriksaan Rp 245.000 Rp 105.000 Rp 350.000
+1 .2 . 4 5 . 6 USG Pelvis / Gynecaelogi / pemeriksaan Rp 80.000 Rp 35.000 Rp 115.000
+1 .2.4 5 . 7 USG Shoulder / pemeriksaan Rp 150.000 Rp 65.000 Rp 215.000
+1 .2.4 5. . 8 USG Shoulder Bilateral / pemeriksaan Rp 224.000 Rp 96.000 Rp 320.000
+1 .2. 4 5 . 9 USG Kepala Neonatus / pemeriksaan Rp 231.000 Rp 99.000 Rp 330.000
+1 .2 .4 5 . 10 Marking USG / pemeriksaan Rp 126.000 Rp 54.000 Rp 180.000
+1 .2 .4 5 . 11 USG Ekstremitas / pemeriksaan Rp 150.000 Rp 65.000 Rp 215.000
+1 . 2 . 4 5 . 12 USG Doppler / pemeriksaan Rp 301.000 Rp 129.000 Rp 430.000
+1 .2 .4 5 . 13 USG Muskuloskeletal lain / pemeriksaan Rp 150.000 Rp 65.000 Rp 215.000
 1 TARIF PELAYANAN KESEHATAN
 1 . 2 TARIF PELAYANAN PENUNJANG MEDIS
 7 1 .2 . 7 ELEKTROMEDIS
-/ tindakan Rp 60.000 Rp 30.000 Rp 90.000
-1 . 2 . 7 1 Elektro Kardiografi (EKG)
+1 . 2 . 7 1 Elektro Kardiografi (EKG) / tindakan Rp 60.000 Rp 30.000 Rp 90.000
 101
 
 NO JENIS PELAYANAN VOLUME / JASA JASA
@@ -5506,15 +5342,14 @@ kegiatan sejenisnya.
 114
 
 No. SATUAN TARIF Ket
-Uraian Layanan (Rp)
-(Per)
+Uraian Layanan
+(Per) (Rp)
 - Resepsi, Pesta, Hiburan dan Hari 500.000
 sejenisnya.
 2. Penggunaan Gedung
 Olahraga/Gedung Serbaguna
 Kelurahan Milik PemerintahDaerah.
-Hari 200.000
-- Pertemuan Rapat-rapat dan
+- Pertemuan Rapat-rapat dan Hari 200.000
 kegiatan sejenisnya.
 Resepsi, Pesta, Hiburan dan Hari 400.000
 sejenisnya.
@@ -6057,8 +5892,7 @@ Gerbang 180.000,00 /m2 1,00 0,65 x 50% = 0,325 0,45 x 50% = 0,225
 
 INDEKS PRASARANA BANGUNAN GEDUNG (I)
 HARGA SATUAN RETRIBUSI RUSAK BERAT/ RUSAK SEDANG/
-BANGUNAN PRASARANA (HSPBG) PEKERJAAN PEKERJAAN
-NO JENIS PRASARANA
+NO JENIS PRASARANA BANGUNAN PRASARANA (HSPBG) PEKERJAAN PEKERJAAN
 0 PEMBANGUNAN KONSTRUKSI KONSTRUKSI
 BARU SEBESAR 65% SEBESAR 45%
 DARI BANGUNAN DARI BANGUNAN
@@ -6066,54 +5900,43 @@ GEDUNG GEDUNG
 Lapangan Upacara 2.800,00 /m2 1,00 0,65 x 50% = 0,325 0,45 x 50% = 0,225
 /m2 1,00 0,65 x 50% = 0,325 0,45 x 50% = 0,225
 Lapangan Olah Raga Terbuka 6.600,00
-Konstruksi Perkerasan /m2 1,00 0,65 x 50% = 0,325 0,45 x 50% = 0,225
-4
+4 Konstruksi Perkerasan /m2 1,00 0,65 x 50% = 0,325 0,45 x 50% = 0,225
 aspal beton
 6.600,00
-2.800,00 /m2 1,00 0,65 x 50% = 0,325 0,45 x 50% = 0,225
-5 Konstruksi Perkerasan
+5 Konstruksi Perkerasan 2.800,00 /m2 1,00 0,65 x 50% = 0,325 0,45 x 50% = 0,225
 grassblok
-180.000,00 /m2 1,00 0,65 x 50% = 0,325 0,45 x 50% = 0,225
-6 Konstruksi Jembatan
+6 Konstruksi Jembatan 180.000,00 /m2 1,00 0,65 x 50% = 0,325 0,45 x 50% = 0,225
 Penghubung
 Box Culvert 70.000,00 /m2 1,00 0,65 x 50% = 0,325 0,45 x 50% = 0,225
-375.000,00 /m2 1,00 0,65 x 50% = 0,325 0,45 x 50% = 0,225
-7 Konstruksi
+7 Konstruksi 375.000,00 /m2 1,00 0,65 x 50% = 0,325 0,45 x 50% = 0,225
 Penghubung (jembatan
 antar gedung)
 130
 
 INDEKS PRASARANA BANGUNAN GEDUNG (I)
 HARGA SATUAN RETRIBUSI RUSAK BERAT/ RUSAK SEDANG/
-BANGUNAN PRASARANA (HSPBG) PEKERJAAN PEKERJAAN
-NO JENIS PRASARANA
+NO JENIS PRASARANA BANGUNAN PRASARANA (HSPBG) PEKERJAAN PEKERJAAN
 0 PEMBANGUNAN KONSTRUKSI KONSTRUKSI
 BARU SEBESAR 65% SEBESAR 45%
 DARI BANGUNAN DARI BANGUNAN
 GEDUNG GEDUNG
-180.000,00 /m2 1,00 0,65 x 50% = 0,325 0,45 x 50% = 0,225
-8 Konstruksi
+8 Konstruksi 180.000,00 /m2 1,00 0,65 x 50% = 0,325 0,45 x 50% = 0,225
 Penghubung (jembatan
 penyeberangan
 prang/barang)
-375.000,00 /m2 1,00 0,65 x 50% = 0,325 0,45 x 50% = 0,225
-9 Konstruksi
+9 Konstruksi 375.000,00 /m2 1,00 0,65 x 50% = 0,325 0,45 x 50% = 0,225
 Penghubung (jembatan
 bawah tanah/undeass)
-9.400,00 /m2 1,00 0,65 x 50% = 0,325 0,45 x 50% = 0,225
-10 Konstruksi Kolam renang
+10 Konstruksi Kolam renang 9.400,00 /m2 1,00 0,65 x 50% = 0,325 0,45 x 50% = 0,225
 kolam/reservoir bawah
 tanah
 Kolam pengolahan air reservoir 9.400,00 /m2 1,00 0,65 x 50% = 0,325 0,45 x 50% = 0,225
 di baawah tanah
-Konstruksi septic tank, 9.400,00 /m2 1,00 0,65 x 50% = 0,325 0,45 x 50% = 0,225
-11
+11 Konstruksi septic tank, 9.400,00 /m2 1,00 0,65 x 50% = 0,325 0,45 x 50% = 0,225
 sumur resapan
-Konstruksi Menara Menara reservoir 94.000,00 / 5 m2 1,00 0,65 x 50% = 0,325 0,45 x 50% = 0,225
-12
+12 Konstruksi Menara Menara reservoir 94.000,00 / 5 m2 1,00 0,65 x 50% = 0,325 0,45 x 50% = 0,225
 Cerobong 94.000,00 / 5 m2 1,00 0,65 x 50% = 0,325 0,45 x 50% = 0,225
-Konstruksi Menara air 94.000,00 / 5 m2 1,00 0,65 x 50% = 0,325 0,45 x 50% = 0,225
-13
+13 Konstruksi Menara air 94.000,00 / 5 m2 1,00 0,65 x 50% = 0,325 0,45 x 50% = 0,225
 131
 
 INDEKS PRASARANA BANGUNAN GEDUNG (I)

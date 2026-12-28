@@ -8,8 +8,9 @@ bpk_sha256: b8075c474c4eee9b595acb87fb212c8f259d157e179b886bc86de927a5178718
 original: missing
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 4
+sheets: {3: 19, 4: 27}
 quality:
   words: 632
   known: 0.992
