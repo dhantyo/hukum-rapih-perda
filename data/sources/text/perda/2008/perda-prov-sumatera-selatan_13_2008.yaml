@@ -8,12 +8,12 @@ bpk_sha256: 07f90ed41cd8dd5b2118ab0575909c38512c1a48d0384e1be56655f6691a63ae
 original: missing
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 17
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16]
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
   head_cut: []
   edge_rows: {}
 quality:
