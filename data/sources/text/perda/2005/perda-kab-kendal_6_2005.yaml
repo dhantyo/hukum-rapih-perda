@@ -8,6 +8,7 @@ extract_version: 1
 judge_version: 4
 read_on: '2026-12-28'
 pages: 9
+sheets: {2: 25, 3: 25, 4: 25, 5: 23, 6: 24, 7: 24}
 ocr:
   engine: indra
   version: 1
