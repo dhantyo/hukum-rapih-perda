@@ -6,8 +6,10 @@ bpk_url: https://peraturan.bpk.go.id/Download/382636/26%20tahun%202017%20ttg%20S
 sha256: 5c27fe66dd1cb2683367eb1c4cbecf3ad647eec8528df52de7d1f89f94ca7a21
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 25
+sheets: {5: 30, 8: 29, 9: 32, 10: 28, 11: 34, 12: 35, 13: 31, 14: 34, 15: 34, 17: 31, 19: 25, 20: 34,
+  21: 26, 22: 34, 23: 34, 24: 29}
 ocr:
   engine: indra
   version: 1

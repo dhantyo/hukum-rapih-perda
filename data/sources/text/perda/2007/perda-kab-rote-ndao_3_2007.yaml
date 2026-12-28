@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/257965/Perda%20Rote%20Ndao%20No.%2
 sha256: d7a77a702bcfe3fa60f7c71298d5e77032785ef845f651f3ad4d651995fee6b6
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 11
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  pages: [1, 2, 3, 5]
   head_cut: []
   edge_rows: {}
 quality:
