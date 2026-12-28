@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/2775/Perda%20Buton%20No.10%20Tahun
 sha256: b7cba96b267ba60f9d8c5e54857895397d826812b6d68e8494dad740cfbee3e4
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 6
+sheets: {1: 28, 2: 31, 3: 32, 4: 29, 5: 30, 6: 32}
 quality:
   words: 1715
   known: 0.992

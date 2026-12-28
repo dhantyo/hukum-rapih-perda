@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/334917/PERDA_kab__No_18_Tahun_2004
 sha256: 4f02228057012c8c7a33489df842fc46dda0bdfc012cb369f2c087be8b9a4eee
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 23
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 15, 16, 18]
   head_cut: []
   edge_rows: {}
 quality:
