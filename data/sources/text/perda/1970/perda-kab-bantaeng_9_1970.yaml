@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/401252/PERDA%20NOMOR%2009%20TAHUN%
 sha256: dc46f1f4224c429075cfccf25087bc9420a07fe24115ccd1c04fd8c91525f4cd
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 3
 ocr:
   engine: indra

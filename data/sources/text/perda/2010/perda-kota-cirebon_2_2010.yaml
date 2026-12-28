@@ -6,12 +6,13 @@ bpk_url: https://peraturan.bpk.go.id/Download/382468/Perda%20Kota%20Cirebon%20No
 sha256: 63d8930d2c141538c8099c96737abd60b0d58c3a118a2aa41fbcedfc69e21139
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 9
+sheets: {1: 21, 2: 34, 5: 34, 6: 26, 7: 25, 8: 30}
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  pages: [1, 2, 5, 6, 7, 8, 9]
   head_cut: []
   edge_rows: {}
 quality:

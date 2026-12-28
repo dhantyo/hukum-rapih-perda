@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/251582/Perda%20Belu%20No.4%20Tahun
 sha256: b140e282c144b57727117ec3f1c24da964da5ef2a5cce89874ccdb2ce6983418
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 12
+sheets: {2: 33, 3: 26, 4: 29, 5: 28, 7: 23, 8: 26, 9: 18, 11: 34, 12: 28}
 ocr:
   engine: indra
   version: 1
