@@ -6,8 +6,11 @@ bpk_url: https://peraturan.bpk.go.id/Download/128104/Perda%20DIY%20No.1%20Tahun%
 sha256: 82e58f3c6824ab155eb36d0d64bb430ddc231b6db4fc41fd54a30edda5724aaa
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 65
+sheets: {17: 35, 18: 34, 19: 39, 20: 31, 21: 49, 22: 46, 23: 46, 26: 45, 27: 49, 31: 46, 33: 37, 34: 39,
+  35: 50, 46: 50, 47: 53, 48: 38, 49: 35, 50: 42, 51: 48, 52: 32, 53: 24, 54: 31, 55: 45, 56: 47, 57: 45,
+  58: 39, 59: 39, 60: 51, 61: 51, 62: 33, 63: 25, 64: 17, 65: 30}
 quality:
   words: 16941
   known: 0.966

@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/189596/KOTA%20TARAKAN_2_2020%20TTG
 sha256: c0caa10cd5bc8dca380a1fb0b4a018d37a8e9fa364d8dc9db7027568c518dc1e
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 60
 ocr:
   engine: indra
