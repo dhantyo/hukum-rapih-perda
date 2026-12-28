@@ -1774,16 +1774,15 @@ LAHAN Tiga Dua Satu Ditanami
 DIUSAHAKAN
 SAWAH Kali Kali Kali Padi *)
 1 Irigasi Teknis 2.302 2.931 5.233
-Irigasi 7.854
-2 3.137 4.717
+Irigasi
+2 3.137 4.717 7.854
 Setengah
 Teknis
 3 Irigasi Sederhana 721 1.964 63 2.748
-Irigasi Desa/Non 4.009
-4 812 3.157 40
+4 Irigasi Desa/Non
+812 3.157 40 4.009
 PU
-27 567 205 799
-5 Tadah Hujan
+5 Tadah Hujan 27 567 205 799
 6 Pasang Surut
 7 Lebak
 Lainnya
@@ -1993,20 +1992,15 @@ Aneka Formal
 15 Alat Pertanian 20 900 Kodi 2,743 8,950
 16 Sepatu 2 600 Ps 10,000 18,000
 17 Furniture 2 1,100 Stel 100,000 33,000
-20 220 Buah 4,350 36,425
-18 Tas Gantung
+18 Tas Gantung 20 220 Buah 4,350 36,425
 19 Konveksi 44 2,501,002 Stel 25,528,253 37,700
 20 Paping Blok 1 50,000 Buah 25 90,000
-20 17 Ton 200,960 166,664
-21 Kapur
+21 Kapur 20 17 Ton 200,960 166,664
 22 Anyaman Sabut Kelapa 15 336 Ton 26,600 182,000
-204 5,440 Lemba 700 188,000
-23 Anyaman Mendong
+23 Anyaman Mendong 204 5,440 Lemba 700 188,000
 r
-Bata Merah 70 4.200.000 Buah 11,657,500 189,000
-24
-25 30 36,150 Lemba 1,275 268,050
-Sapu ljuk
+24 Bata Merah 70 4.200.000 Buah 11,657,500 189,000
+25 Sapu ljuk 30 36,150 Lemba 1,275 268,050
 r
 26 Tenun/Sulam Tapis 2 500 Stel 65,000 350,000
 27 Pakaian Jadi 283 76 Pot 10.798.897 1,179,265
@@ -2046,7 +2040,8 @@ Air minum
 8 2 17 lusin 599,655 16,350,000
 kemasan
 9 Penggilingan padi 2 2,25 ton 215 12,750,000
-10 Penggergajian 13 12,78 m3 820 11,502,000
+10 Penggergajian
+13 12,78 m3 820 11,502,000
 kayu
 11 Minyak kelapa 55 824 ton 187 1,655,942
 Perabot rt dari
@@ -2060,28 +2055,30 @@ kayu
 18 Pengolahan kopra 225 1,891 ton 190 398,425
 19 Sagu aren 2 500 ton 28 350
 20 Dodol 8 136 ton 34 340
-6 806 ton 77 316
-21 Patil palma
+21 Patil palma 6 806 ton 77 316
 22 Kecap 3 16,478 lusin 44 296,609
-21 100 stel 46 200
-23 Mebel kayu
+23 Mebel kayu 21 100 stel 46 200
 24 Kerupuk ulir 32 69 ton 6 136,663
-Tempurung kelapa 5 13 Kg 46 101,17
-25
-Mebel rotan 7 875 stel 46 92,75
-26
+25 Tempurung kelapa 5 13 Kg 46 101,17
+26 Mebel rotan 7 875 stel 46 92,75
 
 113
 Jenis Usaha/ Jumlah Produksi Investasi Nilai
 No
 Produksi
-INDUSTRI (Unit) Kapasitas Satuan (Rp. 000) Rp.
-27 Arang kayu 3 8,32 Kg 3 83,16
-28 Ukiran 3 2,2 buah 20 77,5
-29 Roti 32 559 ton 392 60,503
-30 Sambel cabe giling 1 8 ton 25 10,025
+INDUSTRI (Unit) Kapasitas Satuan (Rp. 000)
+Rp.
+27 Arang kayu 3 8,32 Kg
+3 83,16
+28 Ukiran 3 2,2 buah 20
+77,5
+29 Roti 32 559 ton 392
+60,503
+30 Sambel cabe giling 1 8 ton 25
+10,025
 31 Gula semut 21 8 ton 21 4
-Jumlah 2,981 123,043 29,997,6 122,999,779
+Jumlah 2,981 123,043 29,997,6
+122,999,779
 91
 Sumber: Tanggamus Dalam Angka Tahun 2018
 2.4.6 POTENSI ENERGI
@@ -2103,7 +2100,8 @@ Tabel 2.16.
 Jenis Industri Di Kabupaten Tanggamus Tahun 2018
 JENIS
 INDUSTRI
-Kecamatan Industri
+Kecamatan
+Industri
 Sektor Kerajinan Kimia
 Jasa Logam pengolahan
 Pangan Umum bahan
@@ -2111,30 +2109,20 @@ lainnya
 bangunan
 Wonosobo 79 15 0 1 0 1
 Semaka 60 5 0 1 O 1
-Bandar Negeri 0 0 0 1
-20 5
+Bandar Negeri
+20 5 0 0 0 1
 Semuong
-53 20 0 8 2
-Kota Agung
-18 12 0 2
-Pematang Sawa
-33 16 0 2 2
-Kota Agung Barat
-18 1 14 3 4
-Kota Agung Timur 42
-83 4 0 0 1 4
-Pulau Panggung
+Kota Agung 53 20 0 8 2
+Pematang Sawa 18 12 0 2
+Kota Agung Barat 33 16 0 2 2
+Kota Agung Timur 42 18 1 14 3 4
+Pulau Panggung 83 4 0 0 1 4
 Ulu Belu 45 15 0 6 0 2
-40 15 0 8 3 4
-Air Naningan
-202 90 1 11 41 5
-Talang Padang
-95 30 0 0 0 5
-Sumberejo
-393 34 2 105 8 5
-Gisting
-119 72 2 105 8 5
-Gunung Alip
+Air Naningan 40 15 0 8 3 4
+Talang Padang 202 90 1 11 41 5
+Sumberejo 95 30 0 0 0 5
+Gisting 393 34 2 105 8 5
+Gunung Alip 119 72 2 105 8 5
 
 114
 JENIS
@@ -2182,22 +2170,15 @@ Subdistrict
 Negara Prowinsi Kabupaten Lainnya Jumlah
 State Province Regency Others Total
 (1) (2) (3) (4) (5)
-1 Wonosobo
-25.51 65.56 91.07
-2 Semaka
-62.81 75.03 137.84
-3 Bandar Negeri Semuong 29.30
-15.97 45.27
-4 Kota Agung 14.19
-28.08 1.57 43.84
-5 Pematang Sawa 2.06 131.35
-133.41
+1 Wonosobo 25.51 65.56 91.07
+2 Semaka 62.81 75.03 137.84
+3 Bandar Negeri Semuong 29.30 15.97 45.27
+4 Kota Agung 14.19 28.08 1.57 43.84
+5 Pematang Sawa 2.06 131.35 133.41
 6 Kota Agung Barat 16.64 13.96 30.60
-7 Kota Agung Timur 26.60 1.74
-32.34 60.68
+7 Kota Agung Timur 26.60 1.74 32.34 60.68
 8 Pulau Panggung 19.28 93.37 112.65
-9 Ulu Belu 100.94 93.75
-194.69
+9 Ulu Belu 100.94 93.75 194.69
 10 Air Naningan 41.61 97.56 139.17
 11 Talang Padang 11.90 5.90 55.87 73.67
 12 Sumbereja 7.81 87.22 95.03
@@ -2284,16 +2265,12 @@ Not Paved
 7  Kota Agung Timur 20.5 0 4.4 0 4.0 0 28.9 0
 8 Pulau Panggung 41.2 0 31.3 0 25.8 0 98.3 0
 9 Ulu Belu 9.3 0 3.7 0 13.4 0 26.4 0
-46.4 0 16.4 0 28.1 0 90.9 0
-10 Air Naningan
+10 Air Naningan 46.4 0 16.4 0 28.1 0 90.9 0
 11 Talang Padang 22.1 0 11.4 0 14.0 0 47.5 0
 12 Sumberejo 76.5 0 22.7 0 59.8 0 159.0 0
-13 52.9 0 8.6 0 20.3 0 81.8 0
-Gisting
-14 7.2 0 4.9 0 6.7 0 18.8 0
-Gunung Alip
-15 56.4 0 73.3 0 55.5 0 185.2 0
-Pugung
+13 Gisting 52.9 0 8.6 0 20.3 0 81.8 0
+14 Gunung Alip 7.2 0 4.9 0 6.7 0 18.8 0
+15 Pugung 56.4 0 73.3 0 55.5 0 185.2 0
 16 Bulok 28.9 0 20.4 0 40.1 0 89.4 0
 17 Cukuh Balak 5.6 0 3.0 0 22.9 0 31.5 0
 18 Kelumbayan 12.5 0 2.6 0 5.8 0 20.9 0
@@ -2350,12 +2327,13 @@ dapat dilihat pada tabel 2.22.
 119
 Tabel 2.21.
 Trayek Kendaraan Umum Kabupaten Tanggamus
-JUMLAH
-NOMOR ASAL – TUJUAN TRAYEK NAMA PO
+NOMOR ASAL – TUJUAN TRAYEK JUMLAH
+NAMA PO
 ARMADA
 ANTAR KOTA DALAM
 PROVINSI
-1 Bandar Terminal Rajabasa – Gd. Tataan – PO. Doa Ibu 4
+1 Bandar Terminal Rajabasa – Gd. Tataan –
+PO. Doa Ibu 4
 Lampung Pringsewu – Tl. Padang – Gisting – - PO. Siliwangi 4
 - Tanggamus Kota
 Agung – Wonosobo PP. PO. Tulang Bawang 6
@@ -2364,20 +2342,23 @@ PO. Perum Damri 1
 PO. Putra Kibang 5
 PO. Sumber Rejeki 8
 PO. Sembilan 1
-2 Tulang Bawang - Mesuji – Simpang Penawar – Unit II - PO. Kota Lampung 2
+2 Tulang Bawang - Mesuji – Simpang Penawar – Unit II -
+PO. Kota Lampung 2
 Tanggamus Term. Menggala – Panaragan Jaya -
 Daya Murni – Gn. Batin – Tb. Besar –
 Term. Bandar Jaya – Wates – Kalirejo
 Term. Pringsewu – Kota Agung PP.
-Bandar Terminal Rajabasa – Gd. Tataan - PO. Buana Jaya 2
-3
-Lampung PO. Kota Lampung
-Pringsewu – Tl. Padang - Gisting - 9
-- Tanggamus PO. Dewi
+3 Bandar Terminal Rajabasa – Gd. Tataan - 2
+PO. Buana Jaya
+Lampung
+PO. Kota Lampung
+- Tanggamus Pringsewu – Tl. Padang - Gisting - 9
+PO. Dewi
 Kota
 PO. Kota Indah
 Agung – Wonosobo – Pangkul PP. 1
-PO. Mutiara Indah 13
+PO. Mutiara Indah
+13
 PO. Pelita Jaya 8
 PO. Ratu Dewata 4
 PO. Dharma 4
@@ -2388,32 +2369,24 @@ PO. Bukita Barisan 2
 PO. Budi Jasa 9
 PO. Swasta Mekar 8
 1
-PO. Wijaya Keruma 1
-4 Bandar Terminal Rajabasa - Gd. Tataan -
+4 Bandar Terminal Rajabasa - Gd. Tataan - PO. Wijaya Keruma 1
 Lampung
-- PO. Rajabasa Utama 12
-- Tanggamus Pringsewu – Tl. Padang - Gisting -
+- Tanggamus Pringsewu – Tl. Padang - Gisting - - PO. Rajabasa Utama 12
 Kota
-- PO. Puspa Sari 2
-Agung PP.
+Agung PP. - PO. Puspa Sari 2
 - PO. Buraq 5
-PO. Puteri Candi 3
-5 Tulang Bawang - Mesuji - Simpang Penawar - Unit II -
-PO. Kota Indah 1
-Tanggamus Term. Menggala – Gn. Batin - Tb.
+5 Tulang Bawang - Mesuji - Simpang Penawar - Unit II - PO. Puteri Candi 3
+Tanggamus Term. Menggala – Gn. Batin - Tb. PO. Kota Indah 1
 Besar
-PO. Lampung Indah 2
-– Term. Bandar Jaya – Wates – Kalirejo -
+– Term. Bandar Jaya – Wates – Kalirejo - PO. Lampung Indah 2
 - Term. Pringsewu - Kota Agung PP.
-Kota Agung - Pringsewu - Kalirejo - PO. Citra Abadi 1
-6 Tulang Bawang -
+6 Tulang Bawang - Kota Agung - Pringsewu - Kalirejo - PO. Citra Abadi 1
 Tanggamus Wates - Bandar Jaya – KotaBumi -
 Ketapang – Negara Ratu - Pakuon
 Ratu PP.
 ANTAR KOTA ANTAR
 PROVINSI
-Perum Damri 2
-7 Lampung - DKI T1. Padang – Pringsewu – Bdr.
+7 Lampung - DKI T1. Padang – Pringsewu – Bdr. Perum Damri 2
 Jakarta Lampung
 – Bakauheni – Merak – Jakarta
 Sumber: Dinas Perhubungan Kabupaten Tanggamus, 2018
@@ -2532,16 +2505,11 @@ Frekuensi Sandar
 No Jenis Kapal/Alat Tangkap Jumlah
 Rata-Rata Per Bulan
 (Kali)
-19 115
-1 Bagan Motor
-16 192
-2 Pengangkut Bagan
-Purse Seine 7 86
-3
-4 10 198
-Payang
-1 556
-5 Ketinting (Pancing)
+1 Bagan Motor 19 115
+2 Pengangkut Bagan 16 192
+3 Purse Seine 7 86
+4 Payang 10 198
+5 Ketinting (Pancing) 1 556
 Jumla 53 1.147
 h
 Sumber: Dinas Kelautan dan Perikanan Kab. Tanggamus Tahun 2018
@@ -2618,8 +2586,8 @@ terdapat di Kabupaten Tanggamus dapat dilihat pada tabel di
 bawah ini.
 Tabel 2.25.
 Sebaran Potensi Pariwisata Kabupaten Tanggamus Tahun 2018
-OBYEK
-NO KECAMATAN NAMA OBYEK WISATA DAYA TARIK
+NO KECAMATAN NAMA OBYEK WISATA OBYEK
+DAYA TARIK
 WISATA
 1 Talang Padang Masjid Tanjung Heran Tempat Ibadat dengan
 Budaya
@@ -2628,8 +2596,8 @@ Arsitektur Demak
 Budaya
 Tiyuh Memon
 3 Pugung Makam Islam Kuno dan
-Budaya
-Makam Gunung Putri Keramat
+Makam Gunung Putri Budaya
+Keramat
 4 Pugung Pekon Tradisional Perkampungan Adat
 Budaya
 Rantau Tijang Pubian Pugung
@@ -2653,12 +2621,14 @@ Timur Terjun
 Timur Pegunungan
 13 Kota Agung Pantai Way Gelang Alam Panorama Alam Pantai
 Barat
-Gisting dan Gunung Alam Panorama Alam
-14 Gisting
-Tanggamus Pegunungan
-Bd Negeri Lembah Sanggi Budaya Perkampungan
-15
-Semuong Tradisional
+Gisting dan Gunung
+14 Gisting Alam Panorama Alam
+Tanggamus
+Pegunungan
+Bd Negeri
+15 Lembah Sanggi Budaya Perkampungan
+Semuong
+Tradisional
 16 Wonosobo Pemandian Air Panas Alam Pemandian Air Hangat
 17 Semaka Air Terjun Curup Way Air Terjun
 Alam
@@ -2735,51 +2705,30 @@ Tanggamus, 2018
 Tabel 2.26.
 Jumlah Penduduk Kabupaten Tanggamus 2013-2018
 Jumlah
-Kecamatan Penduduk
-2014 2015 2016 2017 2018
-2013
-34.778 34.595 34.649 34.680 34.690 34.692
-Wonosobo
-35.147 35.094 35.225 35.334 35.422 35.485
-Semaka
-18.985 19.190 19.399 19.599 19787 19.964
-Bandar Negeri Semuong
-41.037 41.473 41.918 42.339 42739 43.115
-Kota Agung
-16.276 16.457 16.639 16.812 16977 17.133
-Pematang Sawa
-18.542 18.854 19.125 19.387 25047 19.885
-Kota Agung Barat
-22.403 23.231 23.837 24.441 19.641 25.651
-Kota Agung Timur
-33.557 34.144 34.648 35.136 35.608 36.064
-Pulau Panggung
-41.772 43.294 44.407 45.520 46.619 47.691
-Ulu Belu
-28.815 29.587 30.185 30.774 31.357 31.928
-Air Naningan
-44.184 44.175 44.375 44.544 44.687 44.800
-Talang Padang
-32.257 32.454 32.718 32.963 33.188 33.396
-Sumberejo
-37.761 38.344 38.862 39.362 39.844 40.305
-Gisting
-17.801 17.853 17.965 18.066 18.156 18.234
-Gunung Alip
-53.206 53.182 53.412 53.609 53.733 53.912
-Pugung
-20.425 20.695 20.948 21.192 21.425 21.647
-Bulok
-22.168 22.544 22.871 23.188 23.494 23.790
-Cukuh Balak
-10.918 10.830 10.830 10.822 10.822 10.822
-Kelumbayan
-17.504 17.508 17.592 17.665 17.727 17.778
-Limau
-12.750 13.668 14.299 14.950 15.621 16.311
-Kelumbayan Barat
-547.536 553.504 559.605 565.433 586.624 592.603
-Jumla
+Kecamatan
+Penduduk
+2013 2014 2015 2016 2017 2018
+Wonosobo 34.778 34.595 34.649 34.680 34.690 34.692
+Semaka 35.147 35.094 35.225 35.334 35.422 35.485
+Bandar Negeri Semuong 18.985 19.190 19.399 19.599 19787 19.964
+Kota Agung 41.037 41.473 41.918 42.339 42739 43.115
+Pematang Sawa 16.276 16.457 16.639 16.812 16977 17.133
+Kota Agung Barat 18.542 18.854 19.125 19.387 25047 19.885
+Kota Agung Timur 22.403 23.231 23.837 24.441 19.641 25.651
+Pulau Panggung 33.557 34.144 34.648 35.136 35.608 36.064
+Ulu Belu 41.772 43.294 44.407 45.520 46.619 47.691
+Air Naningan 28.815 29.587 30.185 30.774 31.357 31.928
+Talang Padang 44.184 44.175 44.375 44.544 44.687 44.800
+Sumberejo 32.257 32.454 32.718 32.963 33.188 33.396
+Gisting 37.761 38.344 38.862 39.362 39.844 40.305
+Gunung Alip 17.801 17.853 17.965 18.066 18.156 18.234
+Pugung 53.206 53.182 53.412 53.609 53.733 53.912
+Bulok 20.425 20.695 20.948 21.192 21.425 21.647
+Cukuh Balak 22.168 22.544 22.871 23.188 23.494 23.790
+Kelumbayan 10.918 10.830 10.830 10.822 10.822 10.822
+Limau 17.504 17.508 17.592 17.665 17.727 17.778
+Kelumbayan Barat 12.750 13.668 14.299 14.950 15.621 16.311
+Jumla 547.536 553.504 559.605 565.433 586.624 592.603
 h
 Sumber: BPS Tanggamus Dalam Angka, Tahun 2019
 Dari data tersebut, terlihat Kecamatan yang paling padat
@@ -2864,34 +2813,25 @@ Miring Kecamatan Kota Agung Barat. Adapun data lengkap
 sarana dan prasarana sampah dapat dilihat sebagai berikut :
 Tabel 2.28.
 Kondisi Eksisting Sarana Pengumpulan Sampah di Kabupaten Tanggamus Tahun 2018
-Gerobak Motor TPS TPS
-Kontainer
-No Kabupaten Sampah Sampah
+Gerobak Motor
+No Kabupaten Kontainer TPS TPS
+Sampah Sampah
 T
-3 2 1 3
-1 Wonosobo
-1 3 1 1
-2 Semaka
+1 Wonosobo 3 2 1 3
+2 Semaka 1 3 1 1
 3 Bandar Negeri Semuong
-7 4 2 1
-4 Kota Agung 6
+4 Kota Agung 6 7 4 2 1
 5 Pematang Sawa 1 1
-Kota Agung Timur 2 2
-6
+6 Kota Agung Timur 2 2
 7 Kota Agung Barat 2 2
-3 -
-8 Pulau Panggung
+8 Pulau Panggung 3 -
 9 Ulu Belu
-4 3 1 1
-10 Air Naningan
-5 3 2 1
-11 Talang Padang
+10 Air Naningan 4 3 1 1
+11 Talang Padang 5 3 2 1
 12 Sumber Rejo 2 2
-4 3 2 2 2
-13 Gisting
+13 Gisting 4 3 2 2 2
 14 Gunung Alip -
-1
-15 Pugung
+15 Pugung 1
 16 Bulok
 17 Cukuh Balak
 18 Klumbayan
@@ -3240,69 +3180,48 @@ Kabupaten Tanggamus dapat dilihat pada tabel berikut.
 Tabel 2.31.
 Daya Tampung Lahan Di Kabupaten Tanggamus
 DAYA
-KECAMATAN LUAS (Ha) PERMUKIMAN SAWAH HUTAN TAMPUNG 6
-NO
+NO KECAMATAN LUAS (Ha) PERMUKIMAN SAWAH HUTAN TAMPUNG 6
 LAHAN
-Limau 24.061 122 953 22.986 19.
-1
+1 Limau 24.061 122 953 22.986 19.
 9
-2 Pematang 18.529 110 1.298 17.121 14,
-Sawa 8
-17.090 220 2.420 1.505 12.945 11,
-3 Semaka
+2 Pematang 18.529
+110 1.298 17.121 14,
+Sawa
+8
+3 Semaka 17.090 220 2.420 1.505 12.945 11,
 2
-B. 113 9.699 8,4
-4 9.812
+B.
+4 9.812 113 9.699 8,4
 Negeri
 Semuon
 g
-12.108,60 70 1.223 4.054 6.762 5,9
-5 Kelumbayan
-20.963 218 3.183 11.295 6.267 5,4
-6 Wonosobo
-238 1.465 5.990 5,2
-7 Kota Agung 7.693
-Kelumbayan 62 5.306 4,6
-8 5.367,40
+5 Kelumbayan 12.108,60 70 1.223 4.054 6.762 5,9
+6 Wonosobo 20.963 218 3.183 11.295 6.267 5,4
+7 Kota Agung 7.693 238 1.465 5.990 5,2
+Kelumbayan
+8 5.367,40 62 5.306 4,6
 Barat
-5.043 4,4
-9 Bulok 5.168 125
-3.544 15.156 4.204 3,6
-23.240 336
-10 Pugung
-188 1.388 4.101 3,6
-11 Sumberejo 5.677
-Kota 2.917 3.765 3.333 2,9
-10.130 115
-12
+9 Bulok 5.168 125 5.043 4,4
+10 Pugung 23.240 336 3.544 15.156 4.204 3,6
+11 Sumberejo 5.677 188 1.388 4.101 3,6
+Kota 3.765 3.333 2,9
+12 10.130 115 2.917
 Agung
 Barat
-29.562 2.584 2,2
-32.308 162
-13 Air Naningan
-793 2.249 1,9
-3.253 211
-14 Gisting
-2.404 38.211 2.077 1,8
-Pulau 43.721 184
-15
-1.200 15.203 2.003 1,7
-18.635 229
-16 Ulu Belu
-Kota 3.358 2.013 1.846 1,6
-17 7.333 116
+13 Air Naningan 32.308 162 29.562 2.584 2,2
+14 Gisting 3.253 211 793 2.249 1,9
+15 Pulau 43.721 184 2.404 38.211 2.077 1,8
+16 Ulu Belu 18.635 229 1.200 15.203 2.003 1,7
+Kota
+17 7.333 116 3.358 2.013 1.846 1,6
 Agung
 Timur
-116 2.100 352 0,3
-18 Gunung Alip 2.568
-142 1.425 11.546 263 0,2
-19 Cukuh Balak 13.376
-Talang 270 2.000 2.013 230 0,2
-20 4.513
+18 Gunung Alip 2.568 116 2.100 352 0,3
+19 Cukuh Balak 13.376 142 1.425 11.546 263 0,2
+20 Talang 4.513 270 2.000 2.013 230 0,2
 Padan
 g
-3.347 31.671 134.324 116.204 100
-JUMLAH 285.546
+JUMLAH 285.546 3.347 31.671 134.324 116.204 100
 Sumber: RTRW Kabupaten Tanggamus 2011-2031
 Berdasarkan hasil analisis, kebutuhan pengembangan
 wilayah Kabupaten Tanggamus sampai dengan tahun 2031
@@ -3316,13 +3235,12 @@ kebutuhan pengembangan perumahan seluas 5.185 Ha dan
 pengembangan prasarana dan sarana seluas 3.486 Ha.
 Tabel 2.32.
 Alokasi Kebutuhan Lahan 2031
-KEBUTUHAN KETERANGAN
-NO JENIS KEGIATAN
+NO JENIS KEGIATAN KEBUTUHAN
+KETERANGAN
 LAHAN (Ha)
 Daya Tampung 116.204
 II Kebutuhan Pengembangan
-Kawasan Lindung 85.664 Dari luas wilayah 30%
-1
+1 Kawasan Lindung 85.664 Dari luas wilayah 30%
 2 Kawasan Budidaya
 - Perumahan 5.185
 - Prasarana 2.324 Dari luas perumahan
@@ -3368,53 +3286,42 @@ jasa ekosistem penyediaan pangan terlihat pada tabel berikut.
 Tabel 2.33.
 Distribusi Luas dan Peran Jasa Ekosistem Penyediaan Pangan Berdasarkan
 Kecamatan
-5. SANGAT TINGGI Total
-3. SEDANG 4. TINGGI
+3. SEDANG 4. TINGGI 5. SANGAT TINGGI Total
 1. SANGAT RENDAH 2. RENDAH
 KECAMATAN
-6 На % Ha %
-6 Ha 6 Ha
-Ha % Ha
-20.00 0.00 956.277.00 11.38
-273.222.00 28.57 136.611.00 14.29 191.255.40
-Air Naningan 355.188.60 37.14
-7.69 22.592.80 3.85 587.412.80 6.91
-248.520.80 42.31 90.371.20 15.38 45.185.60
-Bandar Negeri Semuong 180.742.40 30.77
-11.442.62 13.33 5.721.31 6.67 85.819.65 1.02
-Bulok 40.00 22.885.24 26.67 11.442.62 13.33
+6 Ha 6 На % Ha %
+Ha % Ha 6 Ha
+28.57 136.611.00 14.29 191.255.40 20.00 0.00 956.277.00 11.38
+Air Naningan 355.188.60 37.14 273.222.00
+Bandar Negeri Semuong 248.520.80 42.31 90.371.20 15.38 45.185.60 7.69 22.592.80 3.85 587.412.80 6.91
+180.742.40 30.77
+Bulok 40.00 22.885.24 26.67 11.442.62 13.33 11.442.62 13.33 5.721.31 6.67 85.819.65 1.02
 34.327.86
-21.84 31.699.60 6.24 507.967.50 6.05
-Cukuh Balak 30.70 98.423.54 19.38 110.948.60 21.84 110.948.60
+Cukuh Balak 30.70 98.423.54 19.38 110.948.60 21.84 110.948.60 21.84 31.699.60 6.24 507.967.50 6.05
 155.947.16
-15.479.80 22.73 3.095.96 4.55 68.111.12 0.81
-Gisting 21.671.72 31.82 9.287.88 13.64 18.575.76 27.27
-28.57 9.465.96 21.43 3.155.32 7.14 44.174.48 0.55
-Gunung Alip 15.776.60 35.71 3.155.32 7.14 12.621.28
-16.67 0.00 0.00 133.696.80 1.55
-Kelumbayan 77.989.80 58.33 33.424.20 25.00 22.282.80
-16.67 0.00 0.00 62.748.00 0.7:
-Kelumbayan Barat 31.374.00 50.00 20.916.00 33.33 10.458.00
-27.631.08 25.00 20.723.31 18.75 34.538.85 31.25 110.524.32 1.3.
-Kota Agung 20.723.31 18.75 6.907.77 6.25
-39.285.20 14.29 70.713.36 25.71 54.999.28 20.00 274.996.40 3.27
-Kota Agung Barat 39.285.20 14.29 70.713.36 25.71
-Kota Agung Timur 30.465.28 21.05 30.465.28 21.05 15.232.64 10.53 15.232.64 10.53 144.710.08 1.72
-53.314.24 36.84
-Limau 26.32 68.788.00 21.05 34.394.00 10.53 0.00 326.743.00 3.85
-137.576.00 42.11 85.985.00
-Pematang Sawa 287.240.40 21.82 359.050.50 27.27 382.987.20 29.09 23.936.70 1.82 1.316.518.50 15.67
-263.303.70 20.00
-Pugung 26.47 179.562.40 23.53 134.671.80 17.65 179.562.40 23.53 67.335.90 8.82 763.140.20 9.08
-202.007.70
-Pulau Panggung 33.33 135.927.60 14.81 237.873.30 25.93 203.891.40 22.22 33.981.90 3.70 917.511.30 10.9
-305.837.10
-Semaka 56.193.60 20.00 84.290.40 30.00 28.096.80 10.00 84.290.40 30.00 28.096.80 10.00 280.968.00 3.3
-Sumberejo 18.222.69 27.27 6.074.23 9.09 24.296.92 36.36 12.148.46 18.18 6.074.23 9.09 66.816.53 0.8
-Talang Padang 8.191.00 25.00 8.191.00 25.00 12.286.50 37.50 4.095.50 12.50 32.764.00 0.3
-Ulu Belu 349.568.10 32.14 310.727.20 28.57 233.045.40 21.43 194.204.50 17.86 0.00 1.087.545.20 12.9
-Wonosobo 197.907.00 31.25 158.325.60 25.00 59.372.10 9.38 178.116.30 28.13 39.581.40 6.25 633.302.40 7.5
-Total 2.525.147.78 30.06 2.066.054.22 24.59 1.664.078.64 19.81 1.772.328.45 21.09 374.138.19 4.45 8.401.747.28 100.0
+Gisting 21.671.72 31.82 9.287.88 13.64 18.575.76 27.27 15.479.80 22.73 3.095.96 4.55 68.111.12 0.81
+Gunung Alip 15.776.60 35.71 3.155.32 7.14 12.621.28 28.57 9.465.96 21.43 3.155.32 7.14 44.174.48 0.55
+Kelumbayan 77.989.80 58.33 33.424.20 25.00 22.282.80 16.67 0.00 0.00 133.696.80 1.55
+Kelumbayan Barat 31.374.00 50.00 20.916.00 33.33 10.458.00 16.67 0.00 0.00 62.748.00 0.7:
+Kota Agung 20.723.31 18.75 6.907.77 6.25 27.631.08 25.00 20.723.31 18.75 34.538.85 31.25 110.524.32 1.3.
+Kota Agung Barat 39.285.20 14.29 70.713.36 25.71 39.285.20 14.29 70.713.36 25.71 54.999.28 20.00 274.996.40 3.27
+Kota Agung Timur 53.314.24 36.84 30.465.28 21.05 30.465.28 21.05 15.232.64 10.53 15.232.64 10.53 144.710.08 1.72
+Limau 137.576.00 42.11 85.985.00 26.32 68.788.00 21.05 34.394.00 10.53 0.00 326.743.00 3.85
+Pematang Sawa 263.303.70 20.00 287.240.40 21.82 359.050.50 27.27 382.987.20 29.09 23.936.70 1.82 1.316.518.50 15.67
+Pugung 202.007.70 26.47 179.562.40 23.53 134.671.80 17.65 179.562.40 23.53 67.335.90 8.82 763.140.20 9.08
+Pulau Panggung 305.837.10 33.33 135.927.60 14.81 237.873.30 25.93 203.891.40 22.22 33.981.90 3.70 917.511.30 10.9
+Semaka 56.193.60 20.00 84.290.40 30.00 28.096.80 10.00
+84.290.40 30.00 28.096.80 10.00 280.968.00 3.3
+Sumberejo 18.222.69 27.27 6.074.23 9.09 24.296.92 36.36 12.148.46 18.18 6.074.23 9.09 66.816.53
+0.8
+Talang Padang 8.191.00 25.00 8.191.00 25.00 12.286.50 37.50 4.095.50 12.50
+32.764.00 0.3
+Ulu Belu 32.14
+349.568.10 310.727.20 28.57 233.045.40 21.43 194.204.50 17.86 0.00 1.087.545.20 12.9
+Wonosobo 197.907.00 31.25 158.325.60 25.00
+59.372.10 9.38 178.116.30 28.13 39.581.40 6.25 633.302.40 7.5
+Total 2.525.147.78 30.06 2.066.054.22 24.59
+1.664.078.64 19.81 1.772.328.45 21.09 374.138.19 4.45 8.401.747.28 100.0
 Sumber: Daya Dukung dan Daya Tampung Lingkungan Kabupaten Tanggamus, 2017
 
 143
@@ -3431,82 +3338,32 @@ dapat dilihat pada tabel berikut.
 Tabel 2.34.
 Distribusi Luas dan Peran Jasa Ekosistem Penyediaan Air Bersih Berdasarkan
 Kecamatan
-4. TINGGI 5. SANGAT TINGGI Total
-1. SANGAT RENDAH 2. RENDAH 3. SEDANG
+1. SANGAT RENDAH 2. RENDAH 3. SEDANG 4. TINGGI 5. SANGAT TINGGI Total
 KECAMATAN
-Ha 6 Ha % На %
-6 Ha % Ha %
-Ha
-218.577.60 22.86 81.966.60 8.57 956.277.00 11.38
-34.29 191.255.40 20.00 136.611.00 14.29
-Air Naningan 327.866.40
-26.92 22.592.80 3.85 587.412.80 6.99
-23.08 135.556.80 23.08 158.149.60
-Bandar Negeri Semuong 135.556.80 23.08 135.556.80
-13.33 5.721.31 6.67 85.819.65 1.02
-40.00 17.163.93 20.00 11.442.62
-Bulok 17.163.93 20.00 34.327.86
-31.699.60 6.24 507.967.50 6.05
-110.948.60 21.84 126.798.40 24.96
-Cukuh Balak 114.273.34 22.50 124.247.56 24.46
-3.095.96 4.55 68.111.12 0.81
-15.479.80 22.73 9.287.88 13.64
-Gisting 24.767.68 36.36 15.479.80 22.73
-21.43 3.155.32 7.14 44.174.48 0.53
-21.43 15.776.60 35.71 9.465.96
-Gunung Alip 6.310.64 14.29 9.465.96
-0.00 133.696.80 1.59
-22.282.80 16.67 11.141.40 8.33
-Kelumbayan 55.707.00 41.67 44.565.60 33.33
-0.00 62.748.00 0.75
-20.916.00 33.33 10.458.00 16.67
-Kelumbayan Barat 10.458.00 16.67 20.916.00 33.33
-20.723.31 18.75 110.524.32 1.32
-0.00 41.446.62 37.50
-48.354.39 43.75 0.00
-Kota Agung
-39.285.20 14.29 274.996.40 3.27
-15.714.08 5.71 102.141.52 37.14
-70.713.36 25.71 47.142.24 17.14
-Kota Agung Barat
-15.232.64 10.53 144.710.08 1.72
-15.232.64 10.53 22.848.96 15.79
-42.11 30.465.28 21.05
-Kota Agung Timur 60.930.56
-0.00 326.743.00 3.89
-21.05 51.591.00 15.79
-31.58 103.182.00 31.58 68.788.00
-Limau 103.182.00
-71.810.10 5.45 1.316.518.50 15.67
-27.27 478.734.00 36.36
-16.36 191.493.60 14.55 359.050.50
-Pematang Sawa 215.430.30
-8.82 763.140.20 9.08
-26.47 179.562.40 23.53 67.335.90
-14.71 202.007.70 26.47 202.007.70
-Pugung 112.226.50
-7.41 917.511.30 10.92
-14.81 237.873.30 25.93 67.963.80
-169.909.50 18.52 135.927.60
-Pulau Panggung 305.837.10 33.33
-14.048.40 5.00 280.968.00 3.34
-56.193.60 20.00 112.387.20 40.00
-Semaka 42.145.20 15.00 56.193.60 20.00
-0.00 66.816.53 0.80
-12.148.46 18.18 18.222.69 27.27
-30.371.15 45.45 6.074.23 9.09
-Sumberejo
-37.50 4.095.50 12.50 32.764.00 0.39
-12.50 8.191.00 25.00 12.286.50
-Talang Padang 4.095.50 12.50 4.095.50
-17.86 0.00 1.087.545.20 12.94
-233.045.40 21.43 116.522.70 10.71 194.204.50
-Ulu Belu 543.772.60 50.00
-31.25 39.581.40 6.25 633.302.40 7.54
-158.325.60 25.00 39.581.40 6.25 197.907.00
-Wonosobo 197.907.00 31.25
-2.204.527.15 26.24 488.307.84 5.81 8.401.747.28 100.00
-Total 2.427.069.45 28.89 1.777.749.63 21.16 1.504.093.21 17.90
+Ha 6 Ha % Ha % Ha 6 Ha % На %
+Air Naningan 327.866.40 34.29 191.255.40 20.00 136.611.00 14.29 218.577.60 22.86 81.966.60 8.57 956.277.00 11.38
+Bandar Negeri Semuong 135.556.80 23.08 135.556.80 23.08 135.556.80 23.08 158.149.60 26.92 22.592.80 3.85 587.412.80 6.99
+Bulok 17.163.93 20.00 34.327.86 40.00 17.163.93 20.00 11.442.62 13.33 5.721.31 6.67 85.819.65 1.02
+Cukuh Balak 114.273.34 22.50 124.247.56 24.46 110.948.60 21.84 126.798.40 24.96 31.699.60 6.24 507.967.50 6.05
+Gisting 24.767.68 36.36 15.479.80 22.73 15.479.80 22.73 9.287.88 13.64 3.095.96 4.55 68.111.12 0.81
+Gunung Alip 6.310.64 14.29 9.465.96 21.43 15.776.60 35.71 9.465.96 21.43 3.155.32 7.14 44.174.48 0.53
+Kelumbayan 55.707.00 41.67 44.565.60 33.33 22.282.80 16.67 11.141.40 8.33 0.00 133.696.80 1.59
+Kelumbayan Barat 10.458.00 16.67 20.916.00 33.33 20.916.00 33.33 10.458.00 16.67 0.00 62.748.00 0.75
+Kota Agung 48.354.39 43.75 0.00 0.00 41.446.62 37.50 20.723.31 18.75 110.524.32 1.32
+Kota Agung Barat 70.713.36 25.71 47.142.24 17.14 15.714.08 5.71 102.141.52 37.14 39.285.20 14.29 274.996.40 3.27
+Kota Agung Timur 60.930.56 42.11 30.465.28 21.05 15.232.64 10.53 22.848.96 15.79 15.232.64 10.53 144.710.08 1.72
+Limau 103.182.00 31.58 103.182.00 31.58 68.788.00 21.05 51.591.00 15.79 0.00 326.743.00 3.89
+Pematang Sawa 215.430.30 16.36 191.493.60 14.55 359.050.50 27.27 478.734.00 36.36 71.810.10 5.45 1.316.518.50 15.67
+Pugung 112.226.50 14.71 202.007.70 26.47 202.007.70 26.47 179.562.40 23.53 67.335.90 8.82 763.140.20 9.08
+Pulau Panggung 305.837.10 33.33 169.909.50 18.52 135.927.60 14.81 237.873.30 25.93 67.963.80 7.41 917.511.30 10.92
+Semaka 42.145.20 15.00 56.193.60 20.00 56.193.60 20.00 112.387.20 40.00 14.048.40 5.00 280.968.00 3.34
+Sumberejo 30.371.15 45.45 6.074.23 9.09 12.148.46 18.18 18.222.69 27.27 0.00 66.816.53 0.80
+Talang Padang 4.095.50 12.50 4.095.50 12.50 8.191.00 25.00 12.286.50 37.50 4.095.50 12.50 32.764.00 0.39
+Ulu Belu 50.00 21.43 17.86 0.00
+543.772.60 233.045.40 116.522.70 10.71 194.204.50 1.087.545.20 12.94
+Wonosobo 197.907.00 31.25 25.00
+158.325.60 39.581.40 6.25 197.907.00 31.25 39.581.40 6.25 633.302.40 7.54
+Total 2.427.069.45 28.89 1.777.749.63 21.16 1.504.093.21 17.90 2.204.527.15 26.24 488.307.84 5.81 8.401.747.28 100.00
 Sumber : Daya Dukung dan Daya Tampung Lingkungan Kabupaten Tanggamus, 2017
 Adapun saat ini kondisi ketersediaan dan kebutuhan air di
 setiap kecamatan sebagian besar masih belum terlampaui.
@@ -3516,74 +3373,46 @@ Kabupaten Tanggamus saat ini masih baik.
 144
 Tabel 2.35.
 Distribusi Status Air di Kabupaten Tanggamus
-KETERSEDIAAN KEBUTUHAN SELISIH STATUS
-KECAMATAN
-137.195.801.42 93.189.340. 44.066.640.89 Belum
-Air Naningan Terlampaui
-53
-58.065.266. 14.723.895.90 Belum
-Bandar Negeri 72.789.162.26
-36 Terlampaui
-Semuong 10.199.609.48 Belum
-94.119.002.46 83.919.392.
-Bulok Terlampaui
-98
-101.439.762. 53.311.715.13 Belum
-Cukuh Balak 154.751.477.18
+KECAMATAN KETERSEDIAAN KEBUTUHAN SELISIH STATUS
+Air Naningan 137.195.801.42 93.189.340. 44.066.640.89 Belum
+53 Terlampaui
+Bandar Negeri 72.789.162.26 58.065.266. 14.723.895.90 Belum
+Semuong 36 Terlampaui
+Bulok 94.119.002.46 83.919.392. 10.199.609.48 Belum
+98 Terlampaui
+Cukuh Balak 154.751.477.18 101.439.762. 53.311.715.13 Belum
 05 Terlampaui
-36.425.350. 21.121.288.21 Belum
-Gisting 57.546.638.95
+Gisting 57.546.638.95 36.425.350. 21.121.288.21 Belum
 74 Terlampaui
-62.644.079. 23.268.438.79 Terlampaui
-Gunung Alip 39.375.640.49
+Gunung Alip 39.375.640.49 62.644.079. 23.268.438.79 Terlampaui
 28
-68.074.066.88 Belum
-147.708.377.24 79.634.310.
-Kelumbayan Terlampaui
-36
-45.797.811. 23.159.402.45 Belum
-Kelumbayan Barat 68.957.214.29 Terlampaui
-83
-38.701.949. 17.390.014.80 Belum
-56.091.963.85 Terlampaui
-Kota Agung 19
-54.137.978. 343.051.79 Terlampaui
-Kota Agung Barat 53.794.926.76
+Kelumbayan 147.708.377.24 79.634.310. 68.074.066.88 Belum
+36 Terlampaui
+Kelumbayan Barat 68.957.214.29 45.797.811. 23.159.402.45 Belum
+83 Terlampaui
+Kota Agung 56.091.963.85 38.701.949. 17.390.014.80 Belum
+19 Terlampaui
+Kota Agung Barat 53.794.926.76 54.137.978. 343.051.79 Terlampaui
 55
-41.007.091.01 Befum
-76.884.693.85 35.877.602.
-Kota Agung Timur Terlampaui
-84
-47.021.669.50 Belum
-124.952.921.98 77.931.252.
-Limau Terlampaui
-48
-148.667.520.73 Belum
-239.408.813.87 90.741.293.
-Pematang Sawa Terlampaui
-13
-196.550.148. 5.145.619.38 Terlampaui
-191.404.529.61
-Pugung 98
-26.327.336.44 Belum
-107.481.094.15 81.153.757.
-Pulau Panggung Terlampaui
-71
-97.804.804. 23.044.139.45 Belum
-Semaka 120.848.943.66 Terlampaui
-21
-33.036.617. 19.925.648.26 Belum
-Sumberejo 52.962.266.22
+Kota Agung Timur 76.884.693.85 35.877.602. 41.007.091.01 Befum
+84 Terlampaui
+Limau 124.952.921.98 77.931.252. 47.021.669.50 Belum
+48 Terlampaui
+Pematang Sawa 239.408.813.87 90.741.293. 148.667.520.73 Belum
+13 Terlampaui
+Pugung 191.404.529.61 196.550.148. 5.145.619.38 Terlampaui
+98
+Pulau Panggung 107.481.094.15 81.153.757. 26.327.336.44 Belum
+71 Terlampaui
+Semaka 120.848.943.66 97.804.804. 23.044.139.45 Belum
+21 Terlampaui
+Sumberejo 52.962.266.22 33.036.617. 19.925.648.26 Belum
 95 Terlampaui
-54.616.617. 9.367.681.07 Terlampaui
-Talang Padang 45.248.936.22
+Talang Padang 45.248.936.22 54.616.617. 9.367.681.07 Terlampaui
 29
-324.367.235.60 Belum
-814.893.563.06 490.526.327.
-Ulu Belu Terlampaui
-46
-78.022.410. 30.096.58 Belum
-Wonosobo 78.052.506.60
+Ulu Belu 814.893.563.06 490.526.327. 324.367.235.60 Belum
+46 Terlampaui
+Wonosobo 78.052.506.60 78.022.410. 30.096.58 Belum
 02 Terlampaui
 Sumber : Daya Dukung dan Daya Tampung Lingkungan Kabupaten Tanggamus, 2017
 Sementara itu di Kabupaten Tanggamus juga memiliki potensi dalam jasa penyediaan
@@ -3602,71 +3431,59 @@ Distribusi Luas dan Peran Jasa Penyediaan Serat (Fiber) Berdasarkan Kecamatan
 1. SANGAT RENDAH 2. RENDAH 3. SEDANG 4. TINGGI 5. SANGAT TINGGI Total
 KECAMATAN
 Ha % Ha 6 На % На % На % На 6
-Air 163.933.20 17.14 136.611.00 14.29 956.277.00 11.38
-109.288.80 11.43 191.225.40 20.00 355.188.60 37.14
+Air
+109.288.80 11.43 191.225.40 20.00 355.188.60 37.14 163.933.20 17.14 136.611.00 14.29 956.277.00 11.38
 Naninga
 n
 Banda
-112.964.00 19.23 180.742.40 30.77 112.964.00 19.23 90.371.20 15.38 587.412.80 6.99
-r 90.371.20 15.38
+r 90.371.20 15.38 112.964.00 19.23 180.742.40 30.77 112.964.00 19.23 90.371.20 15.38 587.412.80 6.99
 Negeri
 Semuong
-26.67 17.163.93 20.00 22.885.24 26.67 5.721.31 6.67 85.819.65 1.02
-Bulok 17.163.93 20.00 22.885.24
-21.84 142.648.20 28.08 82.573.74 16.26 41.673.82 8.20 507.967.50 6.05
-Cukuh Balak 130.123.14 25.62 110.948.60
-21.671.72 31.82 3.095.96 4.55 68.111.12 0.81
-12.383.84 18.18 9.287.88 13.64 21.671.72 31.82
-Gisting
+Bulok 17.163.93 20.00 22.885.24 26.67 17.163.93 20.00 22.885.24 26.67 5.721.31 6.67 85.819.65 1.02
+Cukuh Balak 130.123.14 25.62 110.948.60 21.84 142.648.20 28.08 82.573.74 16.26 41.673.82 8.20 507.967.50 6.05
+Gisting 12.383.84 18.18 9.287.88 13.64 21.671.72 31.82 21.671.72 31.82 3.095.96 4.55 68.111.12 0.81
 
 146
-1. SANGAT RENDAH 2. RENDAH 3. SEDANG 4. TINGGI 5. SANGAT TINGGI Total
-KECAMATAN
-Ha % Ha 6 Ha % Ha 6 Ha 6 На 6
-Gunung Alip 6.310.64 14.29 12.621.28 28.57 12.621.28 28.57 9.465.96 21.43 3.155.32 7.14 44.174.48 0.53
-Kelumbayan 44.565.60 33.33 33.424.20 25.00 33.424.20 25.00 22.282.80 16.67 0.00 133.696.80 1.59
+1. SANGAT RENDAH 2. RENDAH
+KECAMATAN 3. SEDANG 4. TINGGI
+5. SANGAT TINGGI Total
+Ha % Ha
+6 Ha % Ha
+6 Ha 6 На
+Gunung Alip 6.310.64 14.29 6
+12.621.28 28.57 12.621.28 28.57
+9.465.96 21.43 3.155.32 7.14
+Kelumbayan 44.174.48 0.53
+44.565.60 33.33 33.424.20 25.00 33.424.20
+25.00 22.282.80 16.67
+0.00 133.696.80 1.59
 Kelumbayan
-10.458.00 16.67 10.458.00 16.67 20.916.00 33.33 20.916.00 33.33 0.00 62.748.00 0.75
-Barat
-31.25 27.631.08 25.00 6.907.77 6.25 110.524.32 1.32
-Kota Agung 27.142.24 25.00 13.815.54 12.50 34.538.85
-Kota Agung 40.00 78.570.40 28.57 15.714.08 5.71 274.996.40 3.27
-47.142.24 17.14 23.571.12 8.57 109.998.56
-Barat
-Kota Agung 38.081.60 26.32 45.697.92 31.58 7.616.32 5.26 144.710.08 1.72
-30.465.28 21.05 22.848.96 15.79
-Timur
-36.84 51.591.00 15.79 17.197.00 5.26 326.743.00 3.89
-Limau 85.985.00 26.32 51.591.00 15.79 120.379.00
-Pematan 287.240.40 21.82 406.923.90 30.91 1.316.518.50 15.67
-16.36 143.620.20 10.91 263.303.70 20.00
-215.430.30
-g Sawa 763.140.20 9.08
-38.24 202.007.70 26.47 22.445.30 2.94
-112.226.50 14.71 134.671.80 17.65 291.788
-Pugung
-25.93 135.927.60 14.81 917.511.30 10.92
-Pulau 135.927.60 14.81 305.837.10 33.33 237.873.30
-101.945.70 11.11
-Panggung 280.968.00 3.34
-30.00 56.193.60 20.00 56.193.60 20.00
-56.193.60 20.00 28.096.80 10.00 84.290.40
-Semaka 0.80
-24.296.92 36.36 6.074.23 9.09 66.816.53
-18.18 6.074.23 9.09 18.222.69 27.27
-Sumberejo 12.148.46
-25.00 0.00 32.764.00 0.39
-Talang 8.191.00 25.00 12.286.50 37.50 8.191.00
-4.095.50 12.50
-Padang 10.71 1.087.545.20 12.94
-427.249.90 39.29 310.727.20 28.57 116.522.70
-Ulu Belu 116.522.70 10.71 116.522.70 10.71
-18.75 39.581.40 6.25 633.302.40 7.54
-118.744.20 18.75 237.488.40 37.50 118.744.20
-Wonosobo 118.744.20 18.75
-22.68 1.111.732.51 13.23 8.401.747.28 100.00
-1.307.519.75 15.56 2.727.841.93 32.47 1.905.457.3
-Total 1.349.195.71 16.06
+10.458.00 16.67 10.458.00 16.67 20.916.00 33.33 20.916.00 33.33
+Barat 0.00 62.748.00 0.75
+Kota Agung 27.142.24 25.00 13.815.54 12.50 34.538.85 31.25 27.631.08 25.00 6.907.77 6.25 110.524.32
+1.32
+Kota Agung
+Barat 47.142.24 17.14 23.571.12 8.57 109.998.56 40.00 78.570.40 28.57 15.714.08 5.71 274.996.40 3.27
+Kota Agung
+30.465.28 21.05 22.848.96 15.79 38.081.60 26.32 45.697.92 31.58 7.616.32 5.26 144.710.08
+Timur 1.72
+Limau 85.985.00 26.32 51.591.00 15.79 120.379.00 36.84 51.591.00 15.79 17.197.00
+5.26 326.743.00 3.89
+Pematan
+215.430.30 16.36 143.620.20 10.91 263.303.70 20.00 287.240.40 21.82 406.923.90 30.91 1.316.518.50 15.67
+g Sawa
+Pugung 112.226.50 14.71 134.671.80 17.65 291.788 38.24 202.007.70 26.47 22.445.30 2.94 763.140.20 9.08
+Pulau
+101.945.70 11.11 135.927.60 14.81 305.837.10 33.33 237.873.30 25.93 135.927.60 14.81 917.511.30 10.92
+Panggung
+Semaka 56.193.60 20.00 28.096.80 10.00 84.290.40 30.00 56.193.60 20.00 56.193.60 20.00 280.968.00 3.34
+Sumberejo 12.148.46 18.18 6.074.23 9.09 18.222.69 27.27 24.296.92 36.36 6.074.23 9.09 66.816.53 0.80
+Talang
+4.095.50 12.50 8.191.00 25.00 12.286.50 37.50 8.191.00 25.00 0.00 32.764.00 0.39
+Padang
+Ulu Belu 116.522.70 10.71 116.522.70 10.71 427.249.90 39.29 310.727.20 28.57 116.522.70 10.71 1.087.545.20 12.94
+Wonosobo 118.744.20 18.75 118.744.20 18.75 237.488.40 37.50 118.744.20 18.75 39.581.40 6.25 633.302.40 7.54
+Total 1.349.195.71 16.06 1.307.519.75 15.56 2.727.841.93 32.47 1.905.457.3 22.68 1.111.732.51 13.23 8.401.747.28 100.00
 8
 Sumber : Daya Dukung dan Daya Tampung Lingkungan Kabupaten Tanggamus, 2017
 Selanjutnya Kabupaten Tanggamus memiliki potensi yang tinggi dalam hal Jasa
@@ -3681,88 +3498,58 @@ kayu dan fosil berdasarkan kecamatan dapat dilihat pada tabel berikut.
 Tabel 2.37.
 Distribusi Luas dan Peran Jasa Penyediaan Bahan Bakar, Kayu dan Fosil Berdasarkan
 Kecamatan
-5. SANGAT TINGGI Total
-3. SEDANG 4. TINGGI
+3. SEDANG 4. TINGGI 5. SANGAT TINGGI Total
 1. SANGAT RENDAH 2. RENDAH
-Ha % Ha %
 KECAMATAN % Ha %
-6 На % Ha
-Ha 956.277.00 11.38
-136.611.00 14.29 300.544.20 31.43
-81.966.60 8.57 327.866.40 34.29
-Air Naningan 109.288.80 11.43
-135.556.80 23.08 587.412.80 6.99
-158.149.60 26.92 203.335.20 34.62
-Bandar 3.85 67.778.40 11.54
-22.592.80
+Ha 6 На % Ha % Ha % Ha
+109.288.80 11.43 81.966.60 8.57 327.866.40 34.29 136.611.00 14.29 300.544.20 31.43 956.277.00 11.38
+Air Naningan
+Bandar 203.335.20 34.62 135.556.80 23.08 587.412.80 6.99
+22.592.80 3.85 67.778.40 11.54 158.149.60 26.92
 Negeri
-Semuong 5.721.31 6.67 85.819.65 1.02
-34.327.86 40.00 17.163.93 20.00
-17.163.93 20.00 11.442.62 13.33
-Bulok 507.967.50 6.05
-114.273.34 22.50 31.699.60 6.24
-110.948.60 21.84 184.322.02 36.29
-Cukuh Balak 66.723.94 13.14
-9.287.88 13.64 68.111.12 0.81
-18.575.76 27.27 18.575.76 27.27
-15.479.80 22.73 6.191.92 9.09
-Gisting 44.174.48 0.53
-21.43 15.776.60 35.71 9.465.96 21.43
-0.00 9.465.96 21.43 9.465.96
-Gunung Alip 133.696.80 1.59
-25.00 33.424.20 25.00 0.00
-22.282.80 16.67 44.565.60 33.33 33.424.20
+Semuong
+Bulok 17.163.93 20.00 11.442.62 13.33 34.327.86 40.00 17.163.93 20.00 5.721.31 6.67 85.819.65 1.02
+Cukuh Balak 66.723.94 13.14 110.948.60 21.84 184.322.02 36.29 114.273.34 22.50 31.699.60 6.24 507.967.50 6.05
+Gisting 15.479.80 22.73 6.191.92 9.09 18.575.76 27.27 18.575.76 27.27 9.287.88 13.64 68.111.12 0.81
+Gunung Alip 0.00 9.465.96 21.43 9.465.96 21.43 15.776.60 35.71 9.465.96 21.43 44.174.48 0.53
+Kelumbayan 22.282.80 16.67 44.565.60 33.33 33.424.20 25.00 33.424.20 25.00 0.00 133.696.80 1.59
 Kelumbayan
-50.00 0.00 62.748.00 0.75
-Kelumbayan 20.916.00 33.33 10.458.00 16.67 31.374.00
-0.00
+0.00 20.916.00 33.33 10.458.00 16.67 31.374.00 50.00 0.00 62.748.00 0.75
 Barat
-31.25 27.631.08 25.00 110.524.32 1.32
-0.00 13.815.54 12.50 34.538.85
-Kota Agung 34.538.85 31.25
-62.856.32 22.86 62.856.32 22.86 274.996.40 3.27
-Kota Agung 47.142.24 17.14 23.571.12 8.57 78.570.40 28.57
+Kota Agung 34.538.85 31.25 0.00 13.815.54 12.50 34.538.85 31.25 27.631.08 25.00 110.524.32 1.32
+Kota Agung
+47.142.24 17.14 23.571.12 8.57 78.570.40 28.57 62.856.32 22.86 62.856.32 22.86 274.996.40 3.27
 Barat
 •
 
 147
-1. SANGAT RENDAH 2. RENDAH 3. SEDANG 4. TINGGI 5. SANGAT TINGGI Total
-KECAMATAN
-На % Ha % На % На % Ha 6 Ha 6
-Kota 38.081.60 26.32 38.081.60 26.32 15.232.64 10.53 144.710.08 1.72
-38.081.60 26.32 15.232.64 10.53
-Agung
+1. SANGAT RENDAH 2. RENDAH 3. SEDANG 4. TINGGI 5. SANGAT TINGGI
+KECAMATAN Total
+На % Ha % На % На %
+Ha 6 Ha 6
+Kota
+38.081.60 26.32 15.232.64 10.53 38.081.60 26.32 38.081.60 26.32 15.232.64 10.53
+Agung 144.710.08 1.72
 Timur
-15.79 120.379.00 36.84 68.788.00 21.05 0.00 326.743.00 3.89
-Limau 85.985.00 26.32 51.591.00
-Pematan 382.987.20 29.09 526.607.40 40.00 215.430.30 16.36 1.316.518.50 15.67
-71.810.10 5.45 119.683.50 9.09
-g Sawa
-32.35 179.562.40 23.53 112.226.50 14.71 763.140.20 9.08
-89.781.20 11.76 134.671.80 17.65 246.898.30
-Pugung
-Pulau 169.909.50 18.52 305.837.10 33.33 917.511.30 10.92
-169.909.50 18.52 33.981.90 3.70 237.873.30 25.93
+Limau 85.985.00 26.32 51.591.00 15.79 120.379.00 36.84 68.788.00 21.05
+0.00 326.743.00 3.89
+Pematan
+71.810.10 5.45 119.683.50 9.09 382.987.20 29.09 526.607.40 40.00 215.430.30 16.36
+g Sawa 1.316.518.50 15.67
+Pugung 89.781.20 11.76 134.671.80 17.65 246.898.30 32.35 179.562.40 23.53 112.226.50 14.71 763.140.20 9.08
+Pulau
+169.909.50 18.52 33.981.90 3.70 237.873.30 25.93 169.909.50 18.52 305.837.10 33.33 917.511.30 10.92
 Panggun
-g 70.242.00 25.00 280.968.00 3.34
-5.00 112.387.20 40.00 70.242.00 25.00
-Semaka 14.048.40 5.00 14.048.40
-27.27 12.148.46 18.18 66.816.53 0.80
-0.00 18.222.69 27.27 18.222.69
-Sumberejo 18.22.69 27.27
-12.286.50 37.50 32.764.00 0.39
-Talang 12.50 4.095.50 12.50 12.286.50 37.50
-0.00 4.095.50
+g
+Semaka 14.048.40 5.00 14.048.40 5.00 112.387.20 40.00 70.242.00 25.00 70.242.00 25.00 280.968.00 3.34
+Sumberejo 18.22.69 27.27 0.00 18.222.69 27.27 18.222.69 27.27 12.148.46 18.18 66.816.53 0.80
+Talang 32.764.00
+0.00 4.095.50 12.50 4.095.50 12.50 12.286.50 37.50 12.286.50 37.50 0.39
 Padan
-g 10.71 233.045.40 21.43 1.087.545.20 12.94
-38.840.90 3.57 349.568.10 32.14 116.522.70
-Ulu Belu 349.568.10 32.14
-21.88 98.953.50 15.63 633.302.40 7.54
-79.162.80 12.50 217.697.70 34.38 138.534.90
-Wonosobo 98.953.50 15.63
-23.88 1.658.165.55 19.74 8.401.747.28 100.00
-1.271.573.25 15.43 868,155.26 10.33 2.597.166.33 30.91 2.006.686.89
-Total
+g
+Ulu Belu 349.568.10 32.14 38.840.90 3.57 349.568.10 32.14 116.522.70 10.71 233.045.40 21.43 1.087.545.20 12.94
+Wonosobo 98.953.50 15.63 79.162.80 12.50 217.697.70 34.38 138.534.90 21.88 98.953.50 15.63 633.302.40 7.54
+Total 1.271.573.25 15.43 868,155.26 10.33 2.597.166.33 30.91 2.006.686.89 23.88 1.658.165.55 19.74 8.401.747.28 100.00
 Sumber : Daya Dukung dan Daya Tampung Lingkungan Kabupaten Tanggamus, 2017
 Kemudian jasa ekosistem penyediaan yang potensial lainnya di Kabupaten Tanggamus
 adalah jasa ekosistem penyediaan sumber daya genetik. Jasa ekosistem ini
@@ -3777,42 +3564,24 @@ kecamatan dapat dilihat pada tabel berikut.
 Tabel 2.38.
 Distribusi Luas dan Peran Jasa Penyediaan Sumberdaya Genetik Berdasarkan
 Kecamatan
-5. SANGAT TINGGI Total
-3. SEDANG 4. TINGGI
-1. SANGAT RENDAH 2. RENDAH
-KECAMATAN Ha На %
-Ha % Ha %
-Ha 6 На %
-34.29 0.00 956.277.00 11.38
-22.86 300.544.20 31.43 327.866.40
-Air Naningan 109.288.80 11.43 218.577.60
-67.778.40 11.54 587.412.80 6.99
-Bandar Negeri 15.38 203.335.20 34.62 135.556.80 23.08
-90.371.20 15.38 90.371.20
+1. SANGAT RENDAH 2. RENDAH 3. SEDANG 4. TINGGI 5. SANGAT TINGGI Total
+KECAMATAN
+Ha 6 На % Ha % Ha % Ha На %
+Air Naningan 109.288.80 11.43 218.577.60 22.86 300.544.20 31.43 327.866.40 34.29 0.00 956.277.00 11.38
+Bandar Negeri 587.412.80
+90.371.20 15.38 90.371.20 15.38 203.335.20 34.62 135.556.80 23.08 67.778.40 11.54 6.99
 Semuong
-26.67 0.00 85.819.65 1.02
-34.327.86 40.00 17.163.93 20.00 22.885.24
-Bulok 11.442.62 13.33
-120.922.82 23.81 0.00 507.967.50 6.05
-10.02 206.047.40 40.56 130.123.14 25.62
-Cukuh Balak 50.874.14
-12.383.84 18.18 0.00 68.111.12 0.81
-15.479.80 22.73 24.767.68 36.36 15.479.80 22.73
-Gisting
-12.621.28 28.57 0.00 44.174.48 0.53
-14.29 12.621.28 28.57 12.621.28 28.57
-Gunung Alip 6.310.64
-11.141.40 8.33 0.00 133.696.80 1.59
-33.424.20 25.00 66.848.40 50.00 22.282.80 16.67
+Bulok 11.442.62 13.33 34.327.86 40.00 17.163.93 20.00 22.885.24 26.67 0.00 85.819.65 1.02
+Cukuh Balak 50.874.14 10.02 206.047.40 40.56 130.123.14 25.62 120.922.82 23.81 0.00 507.967.50 6.05
+Gisting 15.479.80 22.73 24.767.68 36.36 15.479.80 22.73 12.383.84 18.18 0.00 68.111.12 0.81
+Gunung Alip 6.310.64 14.29 12.621.28 28.57 12.621.28 28.57 12.621.28 28.57 0.00 44.174.48 0.53
+Kelumbayan 33.424.20 25.00 66.848.40 50.00 22.282.80 16.67 11.141.40 8.33 0.00 133.696.80 1.59
 Kelumbayan
-Kelumbayan 10.458.00 16.67 0.00 62.748.00 0.75
-10.458.00 16.67 20.916.00 33.33 20.916.00 33.33
+10.458.00 16.67 20.916.00 33.33 20.916.00 33.33 10.458.00 16.67 0.00 62.748.00 0.75
 Barat
-25.00 27.631.08 25.00 0.00 110.524.32 1.32
-34.538.85 31.25 20.723.31 18.75 27.631.08
-Kota Agung
-Kota 31.43 70.713.36 25.71 0.00 274.996.40 3.27
-54.999.28 20.00 62.856.32 22.86 86.427.44
+Kota Agung 34.538.85 31.25 20.723.31 18.75 27.631.08 25.00 27.631.08 25.00 0.00 110.524.32 1.32
+Kota
+54.999.28 20.00 62.856.32 22.86 86.427.44 31.43 70.713.36 25.71 0.00 274.996.40 3.27
 Agung
 Barat
 
@@ -3820,37 +3589,26 @@ Barat
 1. SANGAT RENDAH 2. RENDAH 3. SEDANG 4. TINGGI 5. SANGAT TINGGI Total
 KECAMATAN
 Ha 6 Ha % Ha % Ha % Ha % На 6
-Kota Agung 31.58 30.465.28 21.05 22.848.96 15.79 0.00 144.710.08 1.72
-45.697.92 31.58 45.697.92
-Timur
-154.773.00 47.37 68.788.00 21.05 51.591.00 15.79 0.00 326.743.00 3.89
-Limau 51.591.00 15.79
-Pematan 382.987.20 29.09 263.303.70 20.00 311.177.10 23.64 1.316.518.50 15.67
-143.620.20 10.91 215.430.30 16.36
+Kota Agung
+45.697.92 31.58 45.697.92 31.58 30.465.28 21.05 22.848.96 15.79 0.00 144.710.08
+Timur 1.72
+Limau 51.591.00 15.79 154.773.00 47.37 68.788.00 21.05 51.591.00 15.79 0.00 326.743.00 3.89
+Pematan
+143.620.20 10.91 215.430.30 16.36 382.987.20 29.09 263.303.70 20.00 311.177.10 23.64 1.316.518.50 15.67
 g Sawa
-202.007.70 26.47 157.117.10 20.59 0.00 763.140.20 9.08
-Pugung 89.781.20 11.76 314.234.20 41.18
-Pulau 25.93 339.819.00 37.04 0.00 917.511.30 10.92
-135.927.60 14.81 203.891.40 22.22 237.873.30
+Pugung 89.781.20 11.76 314.234.20 41.18 202.007.70 26.47 157.117.10 20.59 0.00 763.140.20 9.08
+Pulau
+135.927.60 14.81 203.891.40 22.22 237.873.30 25.93 339.819.00 37.04 0.00 917.511.30 10.92
 Panggung
-56.193.60 20.00 42.145.20 15.00 280.968.00 3.34
-42.145.20 15.00 28.096.80 10.00 112.387.20 40.00
-Semaka
-27.27 12.148.46 18.18 0.00 66.816.53 0.80
-Sumberejo 18.222.69 27.27 18.222.69 27.27 18.222.69
-Talang 12.286.50 37.50 0.00 32.764.00 0.39
-4.095.50 12.50 8.191.00 25.00 8.191.00 25.00
+Semaka 42.145.20 15.00 28.096.80 10.00 112.387.20 40.00 56.193.60 20.00 42.145.20 15.00 280.968.00 3.34
+Sumberejo 18.222.69 27.27 18.222.69 27.27 18.222.69 27.27 12.148.46 18.18 0.00 66.816.53 0.80
+Talang
+4.095.50 12.50 8.191.00 25.00 8.191.00 25.00 12.286.50 37.50 0.00 32.764.00 0.39
 Padan
-g 12.94
-32.14 233.045.40 21.43 0.00 1.087.545.20
-233.045.40 21.43 271.886.30 25.00 349.568.10
-Ulu Belu
-158.325.60 25.00 0.00 633.302.40 7.54
-98.953.50 15.64 158.325.60 25.00 217.697.70 34.38
-Wonosobo
-2.058.859.54 24.51 421.100.70 5.01 8.401.747.28 100.00
-1.280.267.74 15.24 2.176.806.26 25.91 2.464.713.04 29.34
-Total
+g
+Ulu Belu 233.045.40 21.43 271.886.30 25.00 349.568.10 32.14 233.045.40 21.43 0.00 1.087.545.20 12.94
+Wonosobo 98.953.50 15.64 158.325.60 25.00 217.697.70 34.38 158.325.60 25.00 0.00 633.302.40 7.54
+Total 1.280.267.74 15.24 2.176.806.26 25.91 2.464.713.04 29.34 2.058.859.54 24.51 421.100.70 5.01 8.401.747.28 100.00
 Sumber : Daya Dukung dan Daya Tampung Lingkungan Kabupaten Tanggamus, 2017
 Sedangkan untuk mengukur tingkat indeks jasa ekosistem
 berdasarkan penyediaan pangan dan penyediaan air bersih
@@ -3859,58 +3617,40 @@ Tabel 2.39.
 Indeks Jasa Ekosistem Berdasarkan Penyediaan Pangan dan Penyediaan Air
 Bersih Pada Setiap Kecamatan
 Bahan Sumberdaya
-Pangan Air Bersih Serat Genetik
-No Kecamatan Bakar
-0,00845 0.01237 0.01673 0.01738
-Air Naningan 0,00679
-1
-0.018 0.2595 0.2559
-Bandar Negeri Semuong 0,00791 0,01021
-2 0.03364
-0,02104 0.02354 0.02904
-Bulok 0,01990
-3
-0,00956 0.01473 0.0166 0.0203
-Cukuh Balak 0,00667
-4
-0.01692 0.02117 0.02145
-0,01333 0,01278
+Kecamatan Pangan Air Bersih Serat
+No Bakar Genetik
+0,00679 0,00845 0.01237 0.01673 0.01738
+1 Air Naningan
+0,00791 0,01021 0.018 0.2595 0.2559
+2 Bandar Negeri Semuong
+0,02104 0.02354 0.02904 0.03364
+3 Bulok 0,01990
+0,00667 0,00956 0.01473 0.0166 0.0203
+4 Cukuh Balak
+0,01333 0,01278 0.01692 0.02117 0.02145
 5 Gisting
-0,02501 0.02074 0.03576 0.03424
-Gunung Alip 0,02752
-6
-0.0297 0.03872 0.04202
-0,01372 0,02090
+0,02752 0,02501 0.02074 0.03576 0.03424
+6 Gunung Alip
+0,01372 0,02090 0.0297 0.03872 0.04202
 7 Kelumbayan
-0.06555 0.08536 0.08875
-0,03188 0,04572
+0,03188 0,04572 0.06555 0.08536 0.08875
 8 Kelumbayan Barat
-0,01699 0.02852 0.02587 0.03077
-9 Kota Agung 0,02193
-0,00887 0.01198 0.01536 0.01559
-Kota Agung Barat 0,00930
-10
-0,01411 0.02194 0.02563 0.02919
-Kota Agung Timur 0,01197
+0,02193 0,01699 0.02852 0.02587 0.03077
+9 Kota Agung
+0,00930 0,00887 0.01198 0.01536 0.01559
+10 Kota Agung Barat
+Kota Agung Timur 0,01197 0,01411 0.02194 0.02563 0.02919
 11
-0,01379 0.02136 0.02563 0.02919
-12 Limau 0,00878
-0,00687 0.00991 0.01044 0.0136
-13 Pematang Sawa 0,00510
-0,00849 0.00958 0.01258 0.01417
-14 Pugung 0,00741
-0,01050 0,00957 0.01616 0.01764 0.01957
-15 Pulau Panggung
-0,01756 0.02317 0.03253 0.03438
-16 Semaka 0,01695
-0,03494 0,02989 0.03314 0.04588 0.0439
-17 Sumberejo
-0,04968 0,04404 0.0369 0.06221 0.05864
-18 Talang Padang
-Ulu Belu 0,00749 0,00821 0.01638 0.01968 0.02082
-19
-0,00929 0,00955 0.01258 0.0179 0.01758
-20 Wonosobo
+0,00878 0,01379 0.02136 0.02563 0.02919
+12 Limau
+13 Pematang Sawa 0,00510 0,00687 0.00991 0.01044 0.0136
+14 Pugung 0,00741 0,00849 0.00958 0.01258 0.01417
+15 Pulau Panggung 0,01050 0,00957 0.01616 0.01764 0.01957
+16 Semaka 0,01695 0,01756 0.02317 0.03253 0.03438
+17 Sumberejo 0,03494 0,02989 0.03314 0.04588 0.0439
+18 Talang Padang 0,04968 0,04404 0.0369 0.06221 0.05864
+19 Ulu Belu 0,00749 0,00821 0.01638 0.01968 0.02082
+20 Wonosobo 0,00929 0,00955 0.01258 0.0179 0.01758
 Indeks Jasa Ekosistem 0.016053 0.017081 0.022159 0.040712 0.042054
 Sumber : Daya Dukung dan Daya Tampung Lingkungan Kabupaten Tanggamus, 2017
 
@@ -4013,61 +3753,32 @@ Bandar Negeri Semuong 19.23 248.520.80 42.31 158.149.60 26.92 67.778.40
 112.964.00
 
 151
-2. RENDAH 3. SEDANG 4. TINGGI 5. SANGAT TINGGI Total
-1. SANGAT RENDAH
+1. SANGAT RENDAH 2. RENDAH 3. SEDANG 4. TINGGI 5. SANGAT TINGGI Total
 KECAMATAN
-6 6 На % На % Ha 6 Ha %
-На Ha
-Bulok 22.885.24 26.67 5.721.31 6.67 0.00 85.819.65 1.0.
-22.885.24 26.67 34.327.86 40.00
-30.05 63.399.20 12.48 0.00 507.967.50 6.0:
-Cukuh Balak 114.273.34 22.50 177.672.54 34.98 152.622.42
-13.64 27.863.64 40.91 9.287.88 13.64 68.111.12 0.8
-Gisting 9.287.88 13.64 12.383.84 18.18 9.287.88
-15.776.60 35.71 3.155.32 7.14 44.174.48 0.5.
-Gunung Alip 6.310.64 14.29 12.621.28 28.57 6.310.64 14.29
-0.00 0.00 133.696.80 1.55
-Kelumbayan 58.33 55.707.00 41.67 0.00
-77.989.80
-0.00 0.00 0.00 62.748.00 0.7!
-Kelumbayan Barat 20.916.00 33.33 41.832.00 66.67
-62.169.93 56.25 13.815.54 12.50 110.524.32 1.3.
-Kota Agung 0.00 13.815.54 12.50 20.723.31 18.75
-31.43 62.856.32 22.86 15.714.08 5.71 274.996.40 3.2.
-Kota Agung Barat 39.285.20 14.29 70.713.36 25.71 86.427.44
-45.697.92 31.58 15.232.64 10.53 144.710.08 1.7.
-26.32 38.081.60 26.31 7.616.32 5.26
-Kota Agung Timur 38.081.60
-17.197.00 5.26 0.00 326.743.00 3.81
-42.11 120.379.00 36.84 51.591.00 15.79
-Limau 137.576.00
-25.45 215.403.30 16.36 1.316.518.50 15.6.
-20.00 359.050.50 27.27 335.113.80
-Pematang Sawa 143.620.20 10.91 263.303.70
-17.65 22.445.30 2.94 763.140.20 9.04
-269.343.60 35.29 202.007.70 26.47 134.671.80
-Pugung 134.671.80 17.65
-135,927 60 14.81 917,511.30 10.9.
-233.89140 22.22 373.800.90 40.74
-Pulau Panggung, 3.03 233.891.40 22.22
-20.00 14.048.40 5.00 280.968.00 3.3
-35.00 84.290.40 30.00 56.193.60
-Semaka 28.096.80 10.00 98.338.80
-45.45 18.222.69 27.27 66.816.53 0.81
-9.09 12.148.46 18.18 30.371.15
-Sumberejo 0.00 6.074.23
-50.00 4.095.50 12.50 32.764.00 0.31
-25.00 4.095.50 12.50 16.382.00
-Talang Padang 0.00 8.191.00
-155.363.60 14.29 1.087.545.2 12.94
-28.57 233.045.40 21.43 233.045.40 21.43
-Ulu Belu 155.363.60 14.29 310.727.20
-9.38 0.00 633.302.40 7.5.
-43.75 178.116.30 28.13 59.372.10
-Wonosobo 118.744.20 18.75 277.069.80
-21.41 732.027.65 8.71 8.401.747.28 100.00
-15.11 2.508.894.35 29.86 2.092.803.71  24,91 1.798.666.47
-Total 1.269.355.10
+На 6 Ha 6 На % На % Ha 6 Ha %
+Bulok 22.885.24 26.67
+34.327.86 40.00 22.885.24 26.67 5.721.31 6.67 0.00 85.819.65 1.0.
+Cukuh Balak 114.273.34 22.50 177.672.54 34.98 152.622.42 30.05 63.399.20 12.48 0.00 507.967.50 6.0:
+Gisting 9.287.88 13.64 12.383.84 18.18 9.287.88 13.64 27.863.64 40.91 9.287.88 13.64 68.111.12 0.8
+Gunung Alip 6.310.64 14.29 12.621.28 28.57 6.310.64 14.29 15.776.60 35.71 3.155.32 7.14 44.174.48 0.5.
+Kelumbayan 77.989.80 58.33 55.707.00 41.67 0.00 0.00 0.00 133.696.80 1.55
+Kelumbayan Barat 20.916.00 33.33 41.832.00 66.67 0.00 0.00 0.00 62.748.00 0.7!
+Kota Agung 0.00 13.815.54 12.50 20.723.31 18.75 62.169.93 56.25 13.815.54 12.50 110.524.32 1.3.
+Kota Agung Barat 39.285.20 14.29 70.713.36 25.71 86.427.44 31.43 62.856.32 22.86 15.714.08 5.71 274.996.40 3.2.
+Kota Agung Timur 38.081.60 26.32 38.081.60 26.31 7.616.32 5.26 45.697.92 31.58 15.232.64 10.53 144.710.08 1.7.
+Limau 137.576.00 42.11 120.379.00 36.84 51.591.00 15.79 17.197.00 5.26 0.00 326.743.00 3.81
+Pematang Sawa 143.620.20 10.91 263.303.70 20.00 359.050.50 27.27 335.113.80 25.45 215.403.30 16.36 1.316.518.50 15.6.
+Pugung 134.671.80 17.65 269.343.60 35.29 202.007.70 26.47 134.671.80 17.65 22.445.30 2.94 763.140.20 9.04
+Pulau Panggung, 3.03 233.891.40 22.22 233.89140 22.22 373.800.90 40.74 135,927 60 14.81 917,511.30 10.9.
+Semaka 28.096.80 10.00 98.338.80 35.00 84.290.40 30.00 56.193.60 20.00 14.048.40 5.00 280.968.00 3.3
+Sumberejo 0.00 6.074.23 9.09 12.148.46 18.18 30.371.15 45.45 18.222.69 27.27 66.816.53 0.81
+Talang Padang 0.00 8.191.00 25.00 4.095.50 12.50 16.382.00 50.00 4.095.50 12.50 32.764.00 0.31
+Ulu Belu 310.727.20 28.57 233.045.40 21.43 233.045.40 21.43 155.363.60 14.29 1.087.545.2 12.94
+155.363.60 14.29
+Wonosobo 277.069.80 43.75 178.116.30 28.13 59.372.10 9.38 0.00 633.302.40 7.5.
+118.744.20 18.75
+Total 15.11 2.508.894.35 29.86 2.092.803.71  24,91 1.798.666.47 21.41 732.027.65 8.71 8.401.747.28 100.00
+1.269.355.10
 Sumber : Daya Dukung dan Daya Tampung Lingkungan Kabupaten TanggamuS, 201?
 Sedangkan jasa ekosistem pengaturan kualitas udara sangat
 dipengaruhi oleh interaksi antar berbagai polutan yang
@@ -4081,26 +3792,26 @@ berikut:
 Tabel 2.42.
 Distribusi Luas dan Peran Jasa Pengaturan Pemeliharaan Kualitas Udara Berdasarkan
 Kecamatan
-3. SEDANG 4. TINGGI 5. SANGAT TINGGI Total
-1. SANGAT RENDAH 2. RENDAH
+1. SANGAT RENDAH 2. RENDAH 3. SEDANG 4. TINGGI 5. SANGAT TINGGI Total
 KECAMATAN
-Ha Ha % Ha 6 На %
-Ha % Ha %
-Air 245.899.80 12.01 409.833.00 15.15 136.611.00 12.07 956.277.00 11.38
-54.644.40 5.76 109.288.80 6.96
+Ha % Ha % Ha Ha % Ha 6 На %
+Air
+54.644.40 5.76 109.288.80 6.96 245.899.80 12.01 409.833.00 15.15 136.611.00 12.07 956.277.00 11.38
 Naningan
 Bandar
-7.15 112.964.00 7.20 112.964.00 5.52 180.742.40 6.68 112.964.00 9.98 587.412.80 6.99
-Negeri 67.778.40
+Negeri 67.778.40 7.15 112.964.00 7.20 112.964.00 5.52 180.742.40 6.68 112.964.00 9.98 587.412.80 6.99
 Semuon
 g
-Bulok 17.163.93 1.81 22.885.24 8.08 17.163.93 0.84 28.606.55 1.06 0.00 85.819.65 1.02
-114.273.34 12.05 126.798.40 8.08 142.648.20 6.97 120.922.82 4.47 3.324.74 0.29 507.967.50 6.05
-Cukuh Balak
-3.095.96 0.33 12.383.84 0.79 18.575.76 0.91 27.863.64 1.03 6.191.92 0.55 68.111.12 0.81
-Gisting
-Gunung Alip 3.155.32 0.33 6.310.64 0.40 12.621.28 0.62 18.931.92 0.70 3.155.32 0.28 44.174.48 0.53
-Kelumbayan 33.424.20 3.52 33.424.20 2.13 44.565.60 2.18 22.282.80 0.82 0.00 133.696.80 1.59
+Bulok 17.163.93 1.81 22.885.24 8.08 17.163.93 0.84 28.606.55 1.06
+0.00 85.819.65 1.02
+Cukuh Balak 114.273.34 12.05 126.798.40 8.08 142.648.20 6.97 120.922.82 4.47 3.324.74 0.29
+507.967.50 6.05
+Gisting 3.095.96 0.33 12.383.84 0.79 18.575.76 0.91 27.863.64 1.03 6.191.92
+0.55 68.111.12 0.81
+Gunung Alip 3.155.32 0.33 6.310.64 0.40 12.621.28 0.62 18.931.92 0.70 3.155.32
+0.28 44.174.48 0.53
+Kelumbayan 33.424.20 3.52 33.424.20 2.13 44.565.60 2.18 22.282.80 0.82
+0.00 133.696.80 1.59
 
 152
 1. SANGAT RENDAH 2. RENDAH 3. SEDANG 4. TINGGI 5. SANGAT TINGGI
@@ -4186,26 +3897,51 @@ Kelumbayan Barat 10.458,00 16,67
 Kota Agung
 
 153
-1. SANGAT RENDAH 2. RENDAH 3. SEDANG 4. TINGGI 5. SANGAT TINGGI
-Total
-KECAMATAN
-На 6 Ha Ha % Ha % Ha 6 На
-Kota Agung Barat 54.999,28 20,00 47.142,24 17,14 86.427,44 31,43
-62.856,32 22,86 23.571,12 8,57 274.996,40 3,2.
-Kota Agung Timur 38.081,60 26,32 22.848,96 15,79 15.232,64 10,53
-60.930,56 42,11 7.616,32 5,26 144.710,08 1,7.
-Limau
-51.591,00 15,79 34.394,00 10,53 103.182,00 31,58 103.182,00 31,58 34.394,00 10,53 326.743,00 3,81
-Pematang Sawa 167.556,90 12,73 95.746,80 7,27 478.734,00 36,36
-311.177,10 23,64 263.303,70 20,00 1.316.518,50 15,67
-Pugung 67.335,90 8,82 112.226,50 14,71 224.453,00 29,41 291.788,90 38,24 67.335,90 8,82 763.140,20 9,04
-Pulau Panggung 67.963,80 7,41 169.909,50 18,52 135.927,60 14,81 339.819,00 37,04 203.891,40 22,22 917.511,30 10,9.
-Semaka 70.242,00 25,00 42.145,20 15,00 56.193,60 20,00 70.242,00 25,00 42.145,20 15,00 280.968,00 3,3
-Sumberejo 12.148,46 18,18 18.222,69 27,27 12.148,46 18,18 18.222,69 27,27 6.074,23 9,09 66.816,53 0,80
-Talang Padang 0,00 4.095,50 12,50 8.191,00 25,00 12.286,50 37,50 8.191,00 25,00 32.764,.00 0,31
-Ulu Behu 194.204,50 17,86 233.045,40 21,43 233.045,40 21,43 271.886,30 25,00 155.363,60 14,29 1.087.545,20 12,9%
-Wonosobo 138.534,90 21,88 118.744,20 18,75 197.907,00 31,25 138.534,90 21,88 39.581,40 6,25 633.302,40 7,5
-Total  1.181.269,38 14,06 1.236.512,50 14,72 2.119.192,57 25,22 2.586.461,23 30,78 1.278.311,60 15,21 8.401.747.28 100.00
+1. SANGAT RENDAH 2. RENDAH
+KECAMATAN 3. SEDANG 4. TINGGI
+5. SANGAT TINGGI Total
+На 6 Ha
+Ha % Ha %
+Kota Agung Barat Ha 6 На
+54.999,28 20,00 47.142,24 17,14
+86.427,44 31,43 62.856,32 22,86
+Kota Agung Timur 23.571,12 8,57 274.996,40 3,2.
+38.081,60 26,32 22.848,96 15,79
+15.232,64 10,53 60.930,56 42,11
+Limau 7.616,32 5,26 144.710,08
+51.591,00 15,79 1,7.
+34.394,00 10,53 103.182,00 31,58
+103.182,00 31,58 34.394,00 10,53
+Pematang Sawa 326.743,00 3,81
+167.556,90 12,73 95.746,80 7,27
+478.734,00 36,36 311.177,10 23,64
+Pugung 263.303,70 20,00 1.316.518,50
+67.335,90 15,67
+8,82 112.226,50 14,71 224.453,00
+29,41 291.788,90 38,24 67.335,90
+Pulau Panggung 8,82 763.140,20 9,04
+67.963,80 7,41 169.909,50 18,52
+135.927,60 14,81 339.819,00 37,04 203.891,40
+Semaka 22,22 917.511,30 10,9.
+70.242,00 25,00 42.145,20 15,00
+56.193,60 20,00 70.242,00 25,00 42.145,20
+Sumberejo 15,00 280.968,00 3,3
+12.148,46 18,18 18.222,69 27,27 12.148,46
+18,18 18.222,69 27,27 6.074,23 9,09
+Talang Padang 66.816,53 0,80
+0,00 4.095,50 12,50 8.191,00 25,00
+12.286,50 37,50 8.191,00 25,00
+Ulu Behu 32.764,.00 0,31
+194.204,50 17,86 233.045,40 21,43
+233.045,40 21,43 271.886,30 25,00 155.363,60
+14,29 1.087.545,20 12,9%
+Wonosobo
+138.534,90 21,88 118.744,20 18,75 197.907,00
+31,25 138.534,90 21,88 39.581,40 6,25
+633.302,40 7,5
+Total  1.181.269,38 14,06 1.236.512,50 14,72 2.119.192,57
+25,22 2.586.461,23 30,78 1.278.311,60
+15,21 8.401.747.28 100.00
 Sumber : Daya Dukung dan Daya Tampung Lingkungan Kabupaten Tanggamus, 2017
 Untuk jasa ekosistem pengaturan iklim adalah jasa yang
 sangat penting untuk mengendalikan iklim mikro suatu
@@ -4219,56 +3955,27 @@ jasa pengaturan iklim di Kabupaten Tanggamus setiap
 kecamatan dapat dilihat pada tabel berikut:
 Tabel 2.44.
 Distribusi Luas Dan Peran Jasa Pengaturan Iklim di Kabupaten Tanggamus
-5. SANGAT TINGGI Total
-3. SEDANG 4. TINGGI
-1. SANGAT RENDAH 2. RENDAH
+1. SANGAT RENDAH 2. RENDAH 3. SEDANG 4. TINGGI 5. SANGAT TINGGI Total
 KECAMATAN
-% Ha %
-% Ha % На
-6 Ha % Ha
-Ha
-37,14 136.611,00 14,29 956.277,00 11,38
-20,00 191.255,40 20,00 355.188,60
-Air Naningan 81.966,60 8,57 191.255,40
-112.964,00 19,23 587.412,80 6,91
-45.185,60 7,69 225.928,00 38,46
-Bandar Negeri Semuong 67.778,40 11,54 135.556,80 23,08
-0,00 85.819,65 1,0.
-11.442,62 13,33 22.885,24 26,67
-Bulok 22.885,24 26,67 28.606,55 33,33
-3.324,74 0,65 507.967,50 6,0:
-110.948,60 21,84 89.223,22 17,56
-Cukuh Balak 161.822,74 31,86 142.648,20 28,08
-40,91 6.191,92 9,09 68.111,12 0,8
-18,18 15.479,80 22,73 27.863,64
-Gisting 6.191,92 9,09 12.383,84
-0,00 44.174,48 0,5
-12.621,28 28,57 15.776,60 35,71
-Gunung Alip 6.310,64 14,29 9.465,96 21,43
-16,67 0,00 133.696,80 1,5
-22.282,80 16,67 22.282,80
-Kelumbayan 33.424,20 25,00 55.707,00 41,67
-0,00 62.748,00 0,7:
-10.458,00 16,67 20.916,00 33,33
-Kelumbayan Barat 10.458,00 16,67 20.916,00 33,33
-31,25 13.815,54 12,50 110.524,32 1,3.
-25,00 20.723,31 18,75 34.538,85
-Kota Agung 13.815,54 12,50 27.631,08
-25,71 31.428,16 11,43 274.996,40 3,2.
-25,71 54.999,28 20,00 70.713,36
-Kota Agung Barat 47.142,24 17,14 70.713,36
-31,58 15.232,64 10,53 144.710,08 1,71
-26,32 22.848,96 15,79 45.697,92
-Kota Agung Timur 22.848,96 15,79 38.081,60
-15,79 0,00 326743,00 3,81
-103.182,00 31,58 68.788,00 21,05 51.591,00
-Limau 103.182,00 31,58
-34,55 143.620,20 10,91 1.316.518,50 15,6.
-143.620,20 10,91 287.240,40 21,82 454.797,30
-Pematang Sawa 287.240,40 21,82
-23,53 22.445,30 2,94 763.140,20 9,04
-179.562,40 23,53 157.117,10 20,59 179.562,40
-Pugung 224.453,00 29,41
+Ha 6 Ha % Ha % Ha % На % Ha %
+Air Naningan 81.966,60 8,57 191.255,40 20,00 191.255,40 20,00 355.188,60 37,14 136.611,00 14,29 956.277,00 11,38
+Bandar Negeri Semuong 67.778,40 11,54 135.556,80 23,08 45.185,60 7,69 225.928,00 38,46 112.964,00 19,23 587.412,80 6,91
+Bulok 28.606,55 11.442,62 13,33 22.885,24 26,67 0,00 85.819,65
+22.885,24 26,67 33,33 1,0.
+Cukuh Balak 161.822,74 31,86 142.648,20 28,08 110.948,60 21,84 89.223,22 17,56 3.324,74 0,65 507.967,50 6,0:
+Gisting 6.191,92 9,09 12.383,84 18,18 15.479,80 22,73 27.863,64 40,91 6.191,92 9,09 68.111,12 0,8
+Gunung Alip 6.310,64 14,29 9.465,96 21,43 12.621,28 28,57 15.776,60 35,71 0,00 44.174,48 0,5
+Kelumbayan 33.424,20 25,00 55.707,00 41,67 22.282,80 16,67 22.282,80 16,67 0,00 133.696,80 1,5
+Kelumbayan Barat 10.458,00 16,67 20.916,00 33,33 10.458,00 16,67 20.916,00 33,33 0,00 62.748,00 0,7:
+Kota Agung 13.815,54 12,50 27.631,08 25,00 20.723,31 18,75 34.538,85 31,25 13.815,54 12,50 110.524,32 1,3.
+Kota Agung Barat 47.142,24 17,14 70.713,36 25,71 54.999,28 20,00 70.713,36 25,71 31.428,16 11,43 274.996,40 3,2.
+Kota Agung Timur 22.848,96 15,79 38.081,60 26,32 22.848,96 15,79 45.697,92 31,58 15.232,64 10,53 144.710,08 1,71
+Limau
+103.182,00 31,58 103.182,00 31,58 68.788,00 21,05 51.591,00 15,79 0,00 326743,00 3,81
+Pematang Sawa 287.240,40 21,82 143.620,20 10,91 287.240,40 21,82 454.797,30 34,55 143.620,20 10,91
+1.316.518,50 15,6.
+Pugung 224.453,00 29,41 179.562,40 23,53 157.117,10 20,59 179.562,40 23,53 22.445,30 2,94
+763.140,20 9,04
 
 154
 L. SANGAT RENDAH 2. RENDAH 3. SEDANG 4. TINGGI 5. SANGAT TINGGI Total
@@ -4371,89 +4078,79 @@ Lembah
 Lembah
 antar
 antar Perbukitan Perbukitan
-Kerucut Perbukitan Pegunungan Pegunungan
-Dataran Fluvio Dataran Kali Perbukita Patahan Grand Total
-Lipatan Patahan Lipatan
-Fluviomaria Gunungapi dan
-Kecamatan Gunungapi n/
+Dataran Kali Kerucut Perbukitan Pegunungan Pegunungan
+Dataran Fluvio Perbukita Grand Total
+Lipatan Patahan Lipatan Patahan
+Kecamatan Gunungapi Fluviomaria Gunungapi dan
+n/
 Lereng Pegununga
-Pegunung n Lipatan
-Gununga
+Pegunung
+Gununga n Lipatan
 an
 pi (Intermoun
 patahan
 tai nbasin)
 (Terban)
-273.222.00 956.227.00
-245.899.80
-Air 218.557. 136.611. 81.966.60
+Air 245.899.80 273.222.00 956.227.00
+218.557. 136.611. 81.966.60
 Naningan 60 00
-Bandar 90.371.20 135.556.8 587.412.80
-225.928.00
+Bandar 587.412.80
+225.928.00 90.371.20 135.556.8
 Negeri 135.556.8
-Semuong 0 34.327.86 22.885.24 85.819.65
+Semuong 0
+34.327.86 22.885.24 85.819.65
 28.606.55
-Bulok 171.796.96 126.798.4 507,967.50
+Bulok
+171.796.96 126.798.4 507,967.50
 206.047.4 3.324.74
 Cukuh Balak
 0
 18.575.76 68.111.12
 27.563.6 21.671.72
 Gisting
-4 12.621.28 44.174.48
-6.310.64
-25.242.5
-Gunung Alip
-6 111.414.00 133.696.80
-22.282.80
-Kelumbayan 62.748.00
-62.748.00
+4
+6.310.64 12.621.28 44.174.48
+Gunung Alip 25.242.5
+6
+22.282.80 111.414.00 133.696.80
 Kelumbayan
-Barat 110.524.32
-62.169.93 48.354.39
-Kota Agung
-47.142.24 47.142.24 274.996.40
-Kota Agung 31.428.16 31.428.16
-54.999.28 62.856.32
+Kelumbayan 62.748.00 62.748.00
 Barat
-68.546.88 144.710.08
-Kota Agung 45.697.92
-30.465.28
-Timur 326.743.00
-120.379.00 154.773.00
-51.591.09
-Limau
-215.430.30 239.367.00 1.316.518.50
-Pematang 191.493.6 382.987.2 287.240.4
-Sawa 0
-44.890.60 179.562.40 112.226.50 763.140.20
-157.117. 157.117.1 112.226.5
-Pugung
+110.524.32
+Kota Agung 62.169.93 48.354.39
+Kota Agung 31.428.16 47.142.24 47.142.24 274.996.40
+54.999.28 62.856.32 31.428.16
+Barat
+Kota Agung 68.546.88 144.710.08
+30.465.28 45.697.92
+Timur
+Limau 51.591.09 120.379.00 154.773.00 326.743.00
+Pematang 287.240.4 215.430.30 239.367.00 1.316.518.50
+191.493.6 382.987.2
+Sawa
+0
+Pugung 157.117. 157.117.1 112.226.5 44.890.60 179.562.40 112.226.50 763.140.20
 10
 Pulau 169.909.50 101.945.70 917.511.30
 373.800. 271.855.
-Panggung 90 20
-84.290.40 56.193.60 280.968.00
-Semaka 140.484.0
+Panggung
+90 20
+Semaka 140.484.0 84.290.40 56.193.60 280.968.00
 0
-66.816.53
-36.445.3 30.371.15
-Sumberejo
+Sumberejo 36.445.3 30.371.15 66.816.53
 8
-Talang 4.095.50 32.764.00
-28.668.5
-Padang 0
-349.568.10 233.045.40 1.087.545.20
-Ulu Belu 116.522. 388.409.
+Talang
+28.668.5 4.095.50 32.764.00
+Padang
+0
+Ulu Belu 116.522. 388.409. 349.568.10 233.045.40 1.087.545.20
 70 00
-178.116.30 217.697.70 633.302.40
-Wonosobo 237.488.4
+Wonosobo 237.488.4 178.116.30 217.697.70 633.302.40
 1.561.175.2
-984.238. 908.315. 908.315.8 430.895.0 3.324.74 1.797.740.0 826.145.86 8.401.747.28
-Grand Total 147.634.49 767.879.1 4
+Grand Total 147.634.49 767.879.1 984.238. 908.315. 908.315.8 430.895.0 3.324.74 1.797.740.0 826.145.86 8.401.747.28
+4
 2 38 85 5 6 0
-11.60 10.81 5.13 0.04 18.58 9.80 9.83 100
-Persentase 1.76 9.14 11.71
+Persentase 1.76 9.14 11.71 11.60 10.81 5.13 0.04 18.58 9.80 9.83 100
 Sumber: Hasil Analisis Daya Dukung dan Daya Tampung Kabupaten Tanggamus, 2017
 
 156
@@ -4497,49 +4194,42 @@ Data Jenis Lahan Berdasarkan Ekoregion
 Indeks Jasa Ekosistem
 Pengaturan
 Tata Pencegahan Pengolahan
-EKOREGION Penyerbukan
-Aliran dan dan Kualitas Pengendalian
+EKOREGION
+Aliran dan Kualitas Penyerbukan
+dan Pengendalian
 Iklim Pemurnian Alami Indeks
 Air Perlindungan Penguraian Udara Hama dan
 (R1) Air (R4) (Pollination) Komposit
 dan dari Limbah (R6) Penyakit (R8)
-(R7)
-Banjir Bencana (R3) (R5)
+Banjir Bencana (R3) (R7)
+(R5)
 (R2)
 Dataran
 0.00706 0.01110 0.00958 0.00942 0.00974 0.00705 0.01008 0.00995 0.00925
 Fluvio
 Gunungapi
-0.00446 0.00643 0.00593 0.00479 0.00655 0.00497 0.00531 0.00705 0.00569
-Dataran Fluviomarin
-0.01717 0.02134 0.02085 0.02319 0.01668 0.02107 0.02292 0.01762 0.02011
-Kaki Gunungapi
-Kerucut dan Lereng 0.02797 0.02682 0.01507 0.01271 0.02739 0.01891 0.01278 0.02134
-0.02905
+Dataran Fluviomarin 0.00446 0.00643 0.00593 0.00479 0.00655 0.00497 0.00531 0.00705 0.00569
+Kaki Gunungapi 0.01717 0.02134 0.02085 0.02319 0.01668 0.02107 0.02292 0.01762 0.02011
+Kerucut dan Lereng
+0.02905 0.02797 0.02682 0.01507 0.01271 0.02739 0.01891 0.01278 0.02134
 Gunungapi
 Lembah antar
-0.00650 0.00741 0.00736 0.00670 0.00648 0.00669 0.00848 0.00685
-Perbukitan/Pegununga 0.00514
+Perbukitan/Pegununga 0.00514 0.00650 0.00741 0.00736 0.00670 0.00648 0.00669 0.00848 0.00685
 n
 patahan (Terban)
 Lembah antar
-Perbukitan/Pegununga 0.00975 0.00775 0.00969 0.00973 0.01177 0.00923
-0.00715 0.00841 0.00963
+Perbukitan/Pegununga
+0.00715 0.00841 0.00963 0.00975 0.00775 0.00969 0.00973 0.01177 0.00923
 n Lipatan
 (Intermountain
 Basin)
-0.21649 0.47109 0.34392 0.23416 0.32406
-0.45033 0.29158 0.26548 0.31942
+0.45033 0.29158 0.26548 0.31942 0.21649 0.47109 0.34392 0.23416 0.32406
 Pegunungan Lipatan
-0.02210 0.04418 0.03308 0.02278 0.03121
-0.04432 0.02714 0.02308 0.03299
+0.04432 0.02714 0.02308 0.03299 0.02210 0.04418 0.03308 0.02278 0.03121
 Pegunungan Patahan
-0.00823 0.01296 0.00959 0.00966 0.01039
-0.01058 0.01077 0.00882 0.01251
+0.01058 0.01077 0.00882 0.01251 0.00823 0.01296 0.00959 0.00966 0.01039
 Perbukitan Lipatan
-0.02768 0.03875 0.02911 0.02889 0.03191
-0.03369 0.03227 0.02462 0.04026
-Perbukitan Patahan
+Perbukitan Patahan 0.03369 0.03227 0.02462 0.04026 0.02768 0.03875 0.02911 0.02889 0.03191
 Sumber : Hasil Analisis Daya Dukung dan Daya Tampung Kabupaten Tanggamus, 2017
 Sedangkan ditinjau dari analisis kemampuan dan daya
 dukung lingkungan hidup di Kabupaten Tanggamus, hutan
@@ -4555,8 +4245,8 @@ lingkungan hidup Kabupaten Tanggamus dapat dilihat pada
 tabel berikut.
 Tabel 2.48.
 Kemampuan Dan Daya Dukung Lingkungan Hidup
-Jenis Kebutuhan Strategi
-No Kemampuan
+Jenis Kebutuhan
+No Kemampuan Strategi
 Daya
 Dukung
 1 Air Tanah Berdasarkan hasil Tingkat Pengelolaan dan
@@ -4566,7 +4256,8 @@ untuk kebutuhan tahun 2031 tanah
 penduduk di tinggi dan C Optimalisasi
 masih penggunaan dan
 Kabupaten tercukupi oleh pemanfaatan air
-Tanggamus ketersediaan air tanah
+Tanggamus ketersediaan air
+tanah
 yang ada Pemeliharaan
 dan
 pengawasan
@@ -4954,8 +4645,7 @@ Tabel 3.2.
 Kualitas Perairan Teluk Semangka
 Stasiun Baku
 Parameter Satuan
-5 6 7 8 Mutu
-3 4
+3 4 5 6 7 8 Mutu
 Fisik
 1. Suhu C 31.5 30.5 31.0. 30.5 30.5. 29.0 30.0. 30.5 alami
 2. Kekeruhan NTU 22 12 22 32 6 10 10 20 30
@@ -5095,30 +4785,21 @@ Penduduk Sampah (m3)
 10 Air Naningan 31.928 74 4
 11 Kota Agung Barat 25.651 58 3
 12 Cukuh Balak 23.790 56 3
-13 21.647 52 3
-Bulok
-19.964 48 3
-14 Bandar Negeri Semuong
-19.885 47 2
-15 Kota Agung Timur
+13 Bulok 21.647 52 3
+14 Bandar Negeri Semuong 19.964 48 3
+15 Kota Agung Timur 19.885 47 2
 16 Gunung Alip 18.234 45 2
-17.778 44 2
-17 Limau
-17.133 41 2
-18 Pematang Sawa
-16.311 34 2
-19 Kelumbayan Barat
-10.822 27 1
-20 Klumbayan
+17 Limau 17.778 44 2
+18 Pematang Sawa 17.133 41 2
+19 Kelumbayan Barat 16.311 34 2
+20 Klumbayan 10.822 27 1
 199 14
 Perdagangan
-85 6
-Fasilitas Umum
+Fasilitas Umum 85 6
 57 4
 Perkantoran
 Jalan dan Taman dil 14
-1.772 100
-Total
+Total 1.772 100
 Sumber. Dinas Lingkungan Hidup Kab. Tanggamus, 2018
 Jika dilihat dari besaran timbulan sampah yang dihasilkan,
 daerah perdagangan khususnya pasar dan kawasan sekitarnya
@@ -5157,22 +4838,16 @@ Bandar
 3
 Negeri
 Semuong
-6 7 4 2 1
-4 Kota Agung
+4 Kota Agung 6 7 4 2 1
 5 Pematang Sawa 1 1
-2 2 1
-6 Kota Agung Timur
+6 Kota Agung Timur 2 2 1
 7 Kota Agung Barat 2 2
-3 1
-8 Pulau Panggung
+8 Pulau Panggung 3 1
 9 Ulu Belu
-4 3 1 1
-10 Air Naningan
-5 3 2 1
-11 Talang Padang
+10 Air Naningan 4 3 1 1
+11 Talang Padang 5 3 2 1
 12 Sumber Rejo 2 2
-4 3 2 2 2
-13 Gisting
+13 Gisting 4 3 2 2 2
 
 175
 Gerobak Motor
@@ -5531,17 +5206,14 @@ barier alami terhadap bencana longsor dan
 banjir
 
 187
-PERKIRAAN DAMPAK JIKA TIDAK STRATEGI PENCAPAIAN
-Target KETERANGA
-NO DIKELOLA
-Pengelolaan N
+Target PERKIRAAN DAMPAK JIKA TIDAK STRATEGI PENCAPAIAN
+NO KETERANGA
+Pengelolaan DIKELOLA
+N
 Lingkungan
-• Kabupaten Tanggamus menghasilkan • Meningkatnya volume sampah dan • Penerapan 3R
-2 Peningkatan
-sampah per harinya mencapai 1.772 limbah rumah tangga • Penyediaan sarana
-Pengelolaan
-m3/hari. • Sanitasi Lingkungan sangat tidak pengangkutan & pengolahan
-Limbah di
+2 Peningkatan • Kabupaten Tanggamus menghasilkan • Meningkatnya volume sampah dan • Penerapan 3R
+Pengelolaan sampah per harinya mencapai 1.772 limbah rumah tangga • Penyediaan sarana
+Limbah di m3/hari. • Sanitasi Lingkungan sangat tidak pengangkutan & pengolahan
 Kabupaten • Daerah perdagangan khususnya pasar dan memadai sampah
 Tanggamus kawasan sekitarnya memberi kontribusi • Pencemaran limbah dapat melalui • Pengembangan SOKLI di tiap
 produksi sampah yang paling tinggi, yaitu tanah, air, maupun udara. lingkungan permukiman
@@ -5550,14 +5222,10 @@ sekitar 14%. • Munculnya Permukiman Padat • Pembangunan IPAL permukiman
 ada saat ini belum cukup merata di
 setiap daerah yang ada di Kabupaten
 Tanggamus.
-• Potensi bencana longsor dan pergerakan • Kerusakan Lingkungan • Penyusunan mekanisme kesiapan
-3 Meningkatkan
-tanah (wilayah lipatan dan perbukitan). • Banjir, tidak jarang luapan air dan penanggulangan risiko
-Pengelolaan
-• Potensi banjir (wilayah lembah merusak jalan dan jembatan bencana peningkatan kesiapan
-Mitigasi Daerah
-diantara bebukitan dan kawasan sehingga akses terputus masyarakat
-Rawan Bencana
+3 Meningkatkan • Potensi bencana longsor dan pergerakan • Kerusakan Lingkungan • Penyusunan mekanisme kesiapan
+Pengelolaan tanah (wilayah lipatan dan perbukitan). • Banjir, tidak jarang luapan air dan penanggulangan risiko
+Mitigasi Daerah • Potensi banjir (wilayah lembah merusak jalan dan jembatan bencana peningkatan kesiapan
+Rawan Bencana diantara bebukitan dan kawasan sehingga akses terputus masyarakat
 perkotaan) tsunami (kawasan pesisir). • Akses jalan terhambat akibat longsor • Pengenalan dan pengkajian
 • Potensi bencana gunung api dari • Kerugian materil dan Imateril ancaman bencana agar,
 gunung api tanggamus. tersusunnya peta risiko bencana
@@ -5717,25 +5385,28 @@ Tanggamus dapat dilihat pada tabel berikut.
 Tabel 3.9.
 Target Timbunan Sampah RT Dan SSSRT di Kabupaten Tanggamus Tahun 2019-
 2049
-2019 2029 2039 2049
-NO INDIKATOR
+NO INDIKATOR 2019 2029 2039 2049
 A Proyeksi Timbulan Sampah Rumah
-Tangga dan Sampah Sejenis 86.661,7 96967.82 108.499,4 121.402,5
-Sampah Rumah Tangga 9 4
+Tangga dan Sampah Sejenis
+86.661,7 96967.82 108.499,4 121.402,5
+Sampah Rumah Tangga
+9 4
 (Ton/Tahun)
 B Target Pengurangan Sampah
-Target Persentase Pengurangan 20% 30% 30% 30%
-1
+Target Persentase Pengurangan
+1 20% 30% 30% 30%
 Sampah (%)
-Target Volume Pengurangan 17,332.3 29,090.3 32,549.85 36,420.76
-2
-Sampah (Ton/Tahun) 5 5
+Target Volume Pengurangan 17,332.3 29,090.3
+2 32,549.85 36,420.76
+Sampah (Ton/Tahun)
+5 5
 c Target Penanganan Sampah
-Target Persentase Pengurangan 80% 70% 70% 70%
-1
+Target Persentase Pengurangan
+1 80% 70% 70% 70%
 Sampah (%)
-Target Volume Pengurangan 69,329.4 67,877.4 75,949.64 84,981.78
-2 Sampah (Ton/Tahun)
+Target Volume Pengurangan 69,329.4
+2 67,877.4 75,949.64 84,981.78
+Sampah (Ton/Tahun)
 Sumber : Jakstrada dan Hasil Analisis, 2019
 Untuk mencapai target tersebut pemerintah Kabupaten Tanggamus
 telah menyusun langkah-langkah strategis dalam pengelolaan sampah
@@ -5784,53 +5455,34 @@ Indeks Jasa Ekosistem selama periode Tahun 2019 hingga Tahun
 2049. Adapun Target IJE pada periode tahun tersebut dapat dilihat
 pada Tabel 3.10 berikut.
 Tabel 3.10 Target Indeks Jasa Ekosistem Kabupaten Tanggamus Thun 2019-2049
-2029 2039 2049
-No Indeks Jasa 2019
+No Indeks Jasa 2019 2029 2039 2049
 Ekosistem
 A IJE PENYEDIAAN
-0.0503 0.1306 0.3489
-0.0194
-1 Pangan 4
-2 8 8
-0.0536 0.1390 0.3606
-Air Bersih 0.0206
-2 3
-1 4
-7
-0.0695 0.1803 0.4678
-0.0268
-3 Serat 5
-4 8
-1
-0.3314 0.8595
-0.0492 0.1277
-4 Bahan Bakar 7
-7 0
-6
-0.3423 0.8879
-0.0508 0.1319
-5 Sumberdaya Genetik 2
-9 8 3
+1 Pangan 0.0194 0.0503 0.1306 0.3489
+2 8 8 4
+2 Air Bersih 0.0206 0.0536 0.1390 0.3606
+7 1 4 3
+3 Serat 0.0268 0.0695 0.1803 0.4678
+1 4 8 5
+4 Bahan Bakar 0.0492 0.1277 0.3314 0.8595
+6 7 0 7
+5 Sumberdaya Genetik 0.0508 0.1319 0.3423 0.8879
+9 8 3 2
 B IJE PENGATURAN
-Tata Aliran Air dan 0.2285 0.5927
-0.0339 0.0881
-1 Banjir 5 9
-7 1
-Pencegahan 0.5389
-0.0308 0.0801 0.2077
-dan 4
-9 1 8
-2 Perlindungan
+Tata Aliran Air dan
+0.0339 0.0881 0.2285 0.5927
+1 Banjir
+7 1 5 9
+Pencegahan
+dan 0.0308 0.0801 0.2077 0.5389
+2 Perlindungan 9 1 8 4
 dari
 Bencana
-0.1005 0.2608 0.6766
-3 Kualitas Udara 0.0387
+3 Kualitas Udara 0.0387 0.1005 0.2608 0.6766
 8 8 7 3
-0.0371 0.0964 0.2501 0.6488
-4 Pemurnian Air
+4 Pemurnian Air 0.0371 0.0964 0.2501 0.6488
 9 5 7 8
-0.0348 0.0904 0.2345 0.6083
-5 iklim
+5 iklim 0.0348 0.0904 0.2345 0.6083
 7 3 6 9
 Hasil Analisis, 2019
 
@@ -5958,8 +5610,7 @@ penegakan hukum secara n Air
 adil dan konsisten
 
 197
-PERANGKAT
-INDIKATOR
+INDIKATOR PERANGKAT
 RENCANA LOKASI DAERAH
 SUMBER
 No PEMANFAATAN DAN KEGIATAN YANG
@@ -5980,10 +5631,8 @@ pengelolaan SDA
 Sinkronisasi pola ruang
 RTRW
 dengan Zonasi RPPLH
-Perluasan lahan padi Pugung, Dinas
-3 Pengelolaan
-sawah beririgasi teknis Talang Pertanian,
-Lahan Pertanian
+3 Pengelolaan Perluasan lahan padi Pugung, Dinas
+Lahan Pertanian sawah beririgasi teknis Talang Pertanian,
 pada areal- Padang, Tanaman
 areal potensial Kota Agung Pangan dan
 Peningkatan produktivitas Timur, Holtikultura
@@ -6028,51 +5677,41 @@ kecamatan/kawasan yang
 diprogramkan
 
 198
-PERANGKAT
-INDIKATOR
+INDIKATOR PERANGKAT
 RENCANA LOKASI DAERAH
-SUMBER YANG
-No PEMANFAATAN DAN KEGIATAN
-DAYA ALAM BERTANGGUNG
-PENCADANGAN
+SUMBER
+No PEMANFAATAN DAN KEGIATAN YANG
+DAYA ALAM
+PENCADANGAN BERTANGGUNG
 JAWAB
 Pengembangan kawasan
 pertanian melalui
 pendekatan agropolitan
 pada kawasan-
 kawasan potensial
-Pengembangan kawasan Pugung, Dinas
-4 Pengelolaan
-agribisnis peternakan Talang Peternakan
-Kegiatan
-Padang, dan
-Peternakan Pengembangan kawasan
-Kota Agung Perkebunan
-integrasi peternakan -
+4 Pengelolaan Pengembangan kawasan Pugung, Dinas
+Kegiatan agribisnis peternakan Talang Peternakan
+Peternakan Pengembangan kawasan Padang, dan
+integrasi peternakan - Kota Agung Perkebunan
 tanaman pangan dan Timur,
 hortikultura (organic farm) Kotaagung
-Barat,
-Pengembangan
-Wonosobo,
-kawasan integrasi
-Semaka
-peternakan -
+Pengembangan Barat,
+kawasan integrasi Wonosobo,
+peternakan - Semaka
 perkebunan (kakao, lada,
 kopi)
 Pengembangan
 kawasan integrasi
 peternakan -
 perikanan
-Kecamata Dinas Perikanan
-5 Pengelolaan Pengembangan perikanan
-tangkap laut dalam n
-Sumber
-Wonosobo
-Daya Pengembangan sentra
-Kecamata
-Perikanan budidaya perikanan laut
-n Kota
-dan Pesisir (udang, kerapu, dan
+5 Pengelolaan Pengembangan perikanan Kecamata Dinas Perikanan
+Sumber tangkap laut dalam n
+Daya Wonosobo
+Pengembangan sentra
+Perikanan Kecamata
+budidaya perikanan laut
+dan Pesisir n Kota
+(udang, kerapu, dan
 Agung
 rumput laut)
 Pengembangan sentra
@@ -6087,10 +5726,8 @@ Pengembangan
 kegiatan minapolitan,
 terutama di
 Kecamatan Wonosobo
-Inventarisasi daerah yang Kecamatan Dinas
-6 Pengelolaan
-berpotensi untuk usaha Cuku Lingkungan
-Area
+6 Pengelolaan Inventarisasi daerah yang Kecamatan Dinas
+Area berpotensi untuk usaha Cuku Lingkungan
 Pertambangan pertambangan di seluruh Balak Hidup
 wilayah Kabupaten Kecamatan Bappeda
 Tanggamus Cukuh
@@ -6110,12 +5747,11 @@ bisnis untuk setiap wilayah
 pertambangan.
 
 199
-PERANGKAT
-INDIKATOR
-RENCANA LOKASI DAERAH
-SUMBER
-No PEMANFAATAN DAN KEGIATAN YANG
-DAYA ALAM
+INDIKATOR PERANGKAT
+RENCANA LOKASI
+SUMBER DAERAH
+No PEMANFAATAN DAN
+DAYA ALAM KEGIATAN YANG
 PENCADANGAN BERTANGGUNG
 JAWAB
 Rehabilitasi lahan pasca
@@ -6124,13 +5760,12 @@ Pelarangan dan penghentian
 kegiatan penambangan yang
 menimbulkan kerusakan
 lingkungan
-Pengembangan Kecamata Dinas
-7 Pengelolaan
-Kawasan Kawasan Ekowisata n Lingkungan
-di TNBBS Pematang Hidup dan
-Hutan
-Sawa BBTNBBS
-Lindung Penguatan dan
+7 Pengelolaan Pengembangan Kecamata
+Dinas
+Kawasan Kawasan Ekowisata n
+Lingkungan
+Hutan di TNBBS Pematang Hidup dan
+Lindung Penguatan dan Sawa BBTNBBS
 pengembangan objek daerah Kecamata
 tujuan wisata budaya, alam n Semaka
 dan buatan
@@ -6143,30 +5778,21 @@ membangun dan
 memberdayakan
 masyarakat sekitar Taman
 Nasional.
-Seluruh - BPDAS
-8 Pengelolaan DAS • Rehabilitasi hutan dan
-Wilayah - Dinas
-lahan
-yang dialiri Lingkunga
-• Menjaga penghijauan
-oleh DAS n Hidup
-lingkungan khususnya
-Sekampu - Dinas
-di bagian hulu sungai
-ng dan Peternaka
-sebagai barier alami
-DAS n dan
-terhadap
+8 Pengelolaan DAS • Rehabilitasi hutan dan Seluruh - BPDAS
+lahan Wilayah - Dinas
+• Menjaga penghijauan yang dialiri Lingkunga
+lingkungan khususnya oleh DAS n Hidup
+di bagian hulu sungai Sekampu - Dinas
+sebagai barier alami ng dan Peternaka
+terhadap DAS n dan
 bencana longsor dan Semangka Perkebuna
 banjir. n
 • Perbaikan DAS dengan - Dinas
 konservasi dan Pertanian,
-Tanaman
-pengelolaan
+pengelolaan Tanaman
 yang terpadu Pangan
 • Konservasi sumber daya dan
-Holtikultur
-air dan lingkungan di
+air dan lingkungan di Holtikultur
 daerah kritis a
 • Perlu ditinjau kembali
 alokasi kebutuhan air
@@ -6233,10 +5859,9 @@ dalam pengelolaan
 hutan lindung
 
 201
-SKPD YANG
-INDIKATOR
-NO KEGIATAN LOKASI BERTANGGUNG
-KEBIJAKAN
+INDIKATOR SKPD YANG
+NO KEGIATAN
+KEBIJAKAN LOKASI BERTANGGUNG
 JAWAB
 Pengawasan dan
 pengamanan kawasan
@@ -6263,21 +5888,14 @@ melangsungkan daur
 hidrologinya agar kinerja
 jaringan irigasi dapat
 ditingkatkan
-Penetapan kawasan TNBBS Dinas Lingkungan
-2 Penetapan
-lindung dengan kemiringan DAS Way Hidup
-Zona
-diatas 40% Sekampun
-Kawasan
-sebagai kawasan lindung g dan Way BAPPEDA
-Lindung
-Semangka Kabupaten
-Daerah Identifikasi dan klasifikasi
-Tanggamus
-kawasan lindung menjadi
+2 Penetapan Penetapan kawasan TNBBS Dinas Lingkungan
+Zona lindung dengan kemiringan DAS Way Hidup
+Kawasan diatas 40% Sekampun
+Lindung sebagai kawasan lindung g dan Way BAPPEDA
+Daerah Identifikasi dan klasifikasi Semangka Kabupaten
+kawasan lindung menjadi Tanggamus
 lahan sangat kritis, kritis
-BPDAS
-dan tidak kritis
+dan tidak kritis BPDAS
 Mencegah timbulnya erosi,
 bencana banjir, sedimentasi,
 dan menjaga fungsi
@@ -6298,10 +5916,9 @@ DAS penting yang terdapat
 di Provinsi Lampung
 
 202
-SKPD YANG
-INDIKATOR
-NO KEGIATAN LOKASI BERTANGGUNG
-KEBIJAKAN
+INDIKATOR SKPD YANG
+NO KEGIATAN LOKASI
+KEBIJAKAN BERTANGGUNG
 JAWAB
 3 Pelindunga Identifikasi dan TNBBS Dinas Lingkungan
 n Pada pemetaan DAS Way Hidup
@@ -6313,8 +5930,7 @@ kawasan
 lindung lainnya
 Pelaksanaan program BBTNBBS
 pengembangan
-BPDAS
-kawasan lindung
+kawasan lindung BPDAS
 lainnya
 Peningkatan
 keberdayaan
@@ -6340,47 +5956,40 @@ sumber daya alam. Diantaranya dapat dilihat pada tabel berikut ini.
 Tabel 4.3.
 Rencana Pengendalian, Pemantauan Serta Pendayagunaan Dan
 Pelestarian Sumber Daya Alam
-Pengendalian, Indikasi Perangkat
-Pemantauan Serta Program/Kegiatan
-Daerah Yang
-No Pendayagunaan Strategi Pengendalian Dan
-Bertanggung
-Dan Pelestarian Implementasi Pendayagunaan SDA Jawab
-Sda Yang Harus
-Dilakukan *)
-3 5
-1 2
-1. Pengelolaan A Pengendalian dan A.1. Program - Dinas PU
-kawasan Hutan, pengembalian Pemberlakuan Pengairan
-DAS, serta pesisir fungsi- fungsi KDB 0% pada dan
-lindung pada Kawasan Pemukiman
-secara terpadu,
-dalam hal kawasan lindung Lindung
-
-203
 Pengendalian, Indikasi
 Perangkat
 Pemantauan Serta Program/Kegiatan
 Daerah Yang
-No Pendayagunaan Dan Strategi Implementasi Pengendalian Dan
+No Pendayagunaan Strategi Pengendalian Dan
 Bertanggung
-Pelestarian Sda Pendayagunaan SDA
+Dan Pelestarian Implementasi Pendayagunaan SDA
+Jawab
+Sda Yang Harus
+Dilakukan *)
+1 2 3 5
+1. Pengelolaan A Pengendalian dan A.1. Program - Dinas PU
+kawasan Hutan, pengembalian Pemberlakuan Pengairan
+DAS, serta pesisir fungsi- fungsi KDB 0% pada dan
+secara terpadu, lindung pada Kawasan Pemukiman
+dalam hal kawasan lindung Lindung
+
+203
+Pengendalian, Indikasi
+Pemantauan Serta Perangkat
+Program/Kegiatan
+No Pendayagunaan Dan Strategi Implementasi Daerah Yang
+Pengendalian Dan
+Pelestarian Sda Pendayagunaan SDA Bertanggung
 Jawab
 Yang Harus
 Dilakukan *)
-A.2. Reboisisasi -Dinas
-pelestarian,
-kawasan hutan Lingkungan
-pemeliharaan
-Hidup
-dan
-B. Pemberdayaan B.1. Program -Bappeda
-pemanfaatan.
+pelestarian, A.2. Reboisisasi -Dinas
+pemeliharaan kawasan hutan Lingkungan
+dan Hidup
+pemanfaatan. B. Pemberdayaan B.1. Program -Bappeda
 masyarakat di Pengembangan -Dinas
-Masyarakat Pertanian
-sekitar kawasan
-Sadar - Dinas
-hutan
+sekitar kawasan Masyarakat Pertanian
+hutan Sadar - Dinas
 Lingkungan Kelautan
 8.2. Peningkatan Dan
 Peran Masyarakat Perikanan
@@ -6445,15 +6054,13 @@ Kelola
 F.1. Melakukan kegiatan
 
 204
-Pengendalian, Pemantauan Indikasi
-Perangkat
-Serta Pendayagunaan Dan Program /Kegiatan
-Daerah
-No Pelestarian Sda Strategi Implementasi Pengendalian Dan
-Yang
-Pendayagunaan SDA
-Bertanggun
-Yang Harus Dilakukan *)
+Pengendalian, Pemantauan
+Indikasi
+Serta Pendayagunaan Dan Perangkat
+No Pelestarian Sda Program /Kegiatan
+Strategi Implementasi Pengendalian Dan Daerah
+Pendayagunaan SDA Yang
+Yang Harus Dilakukan *) Bertanggun
 g Jawab
 potensi dan peluang identifikasi potensi
 penyediaan dan dan peluang
@@ -6488,23 +6095,19 @@ H.1. Melakukan upaya
 perbaikan DAS
 H. Pengendalian melalui Gerakan
 Kualitas Air di Rehabilitasi Hutan
-dan Lahan
-Kawasan Way
+Kawasan Way dan Lahan
 Sekampung dan
 Way Semaka H2. Pemeliharaan dan
 Pengawasan kualitas
 air
-A.1. Program Kampanye - Dinas
-Penguatan Tencana Aksi A. Penerapan 3R Lingkunga
-2. Pemerintah mengenai
-dalam Peningkatan Bebas Sampah n Hidup
-Pengelolaan Sampah di - Dinas PUPR
-Kabupaten Tanggamus A.2. Pelaksanaan - Dinas
-Perikana
-Regulasi payung
+2. Penguatan Tencana Aksi A. Penerapan 3R A.1. Program Kampanye - Dinas
+dalam Peningkatan Pemerintah mengenai Lingkunga
+Pengelolaan Sampah di Bebas Sampah n Hidup
+Kabupaten Tanggamus - Dinas PUPR
+A.2. Pelaksanaan - Dinas
+Regulasi payung Perikana
 hukum program n dan
-Kelautan
-kantong plastik
+kantong plastik Kelautan
 berbayar, E Bappeda
 A.3. Program
 pemanfaatan sampah
@@ -6519,12 +6122,12 @@ pengangkutan
 
 205
 Pengendalian, Indikasi
-Perangkat
-Pemantauan Serta Program/Kegiatan
-Daerah Yang
-No Pendayagunaan Strategi Implementasi Pengendalian Dan
-Bertanggung
-Dan Pelestarian Pendayagunaan SDA
+Pemantauan Serta Perangkat
+Program/Kegiatan
+No Pendayagunaan Daerah Yang
+Strategi Implementasi Pengendalian Dan
+Dan Pelestarian Bertanggung
+Pendayagunaan SDA
 Jawab
 Sda Yang Harus
 Dilakukan *)
@@ -6568,16 +6171,11 @@ sungai dan pesisir
 D. 1 Pembinaan dan
 Penguatan Peran
 Serta Masyarakat
-A.1. penguatan - BPBD
-3. Meningkatkan A. Penyusunan Unit
-Pelaksana Teknis kapasitas SDM, Kabupaten
-Pengelolaan
-kesiapan dan pembiayaan, Tanggamu
-Mitigasi Daerah
-manajemen s
-Rawan Bencana penanggulangan
-infrastruktur, - Dinas
-risiko bencana
+3. Meningkatkan A. Penyusunan Unit A.1. penguatan - BPBD
+Pengelolaan Pelaksana Teknis kapasitas SDM, Kabupaten
+Mitigasi Daerah kesiapan dan pembiayaan, Tanggamu
+Rawan Bencana penanggulangan manajemen s
+risiko bencana infrastruktur, - Dinas
 peningkatan perubahan sikap, Lingkunga
 kesiapan serta n Hidup
 masyarakat mengembangkan - Bappeda
@@ -6709,19 +6307,17 @@ menghadapi perubahan iklim.
 Tabel 4.4.
 Rencana Adaptasi Dan Mitigasi Perubahan Iklim
 SKPD YANG
-INDIKATOR KEGIATAN LOKASI BERTANGGUNG
-NO JAWAB
+INDIKATOR
+NO KEGIATAN LOKASI BERTANGGUNG
 KEBIJAKAN
-Pengenalan dan pengkajian Seluruh Wilayah BPBD Kabupaten
-1 Penanggulangan Tanggamus
-ancaman bencana agar, Rawan Bencana
-Bencana Daerah Dinas Lingkungan
-tersusunnya peta risiko (Zona 1, 2, dan 3)
+JAWAB
+1 Penanggulangan Pengenalan dan pengkajian Seluruh Wilayah BPBD Kabupaten
+Bencana Daerah ancaman bencana agar, Rawan Bencana Tanggamus
+tersusunnya peta risiko (Zona 1, 2, dan 3) Dinas Lingkungan
 bencana gempabumi yang Hidup
 memenuhi kaidah Bappeda Kabupaten
 pemetaan
-Tanggamus
-dan memiliki legitimasi
+dan memiliki legitimasi Tanggamus
 Identifikasi dan pengenalan
 secara pasti terhadap
 sumber
@@ -7400,10 +6996,8 @@ A RENCANA PEMANFAATAN DAN PENCADANGAN
 melalui Program HKM dan Semaka Lingkungan
 Kemitraan Konservasi Kecamatan Hidup dan
 Pengembangan Hasil Hutan Pematang Sawa Dinas
-Kecamatan Peternakan dan
-Bukan Kayu (seperti komoditi
-Bandar Negeri Perkebunan
-rotan, tanaman obat, dan
+Bukan Kayu (seperti komoditi Kecamatan Peternakan dan
+rotan, tanaman obat, dan Bandar Negeri Perkebunan
 damar mata kucing). Semuong
 Pengembangan tanaman
 hutan atau tanaman obat-
@@ -7437,13 +7031,13 @@ Hortikultura
 228
 Tahun
 Perangkat
-Indikator Lokasi Implementasi Daerah Yang
-Program dan Kebijakan
-No Sumber Daya Kegiatan Bertanggung
-2019-2028 2029-2038 2039-2048
-Alam Jawab
-(5) (6) (7) (8)
-(1) (2) (3) (4)
+Indikator Lokasi Implementasi
+Program dan Kebijakan Daerah Yang
+No Sumber Daya Kegiatan
+Bertanggung
+Alam 2019-2028 2029-2038 2039-2048
+Jawab
+(1) (2) (3) (4) (5) (6) (7) (8)
 Peningkatan produktivitas lahan Kotaagung Barat,
 padi sawah melalui Wonosobo,
 intensifikasi dan Semaka
@@ -7589,20 +7183,17 @@ B RENCANA PEMELIHARAAN DAN PERLINDUNGAN KUALITAS DAN/ ATAU FUNGSI LINGKUNGAN HID
 
 231
 Tahun Implementasi Perangkat Daerah
-Yang Bertanggung
-Indikator Program dan Kebijakan Lokasi
-Jawab
-No Sumber Daya Alam Kegiatan
+Indikator Program dan Kebijakan Lokasi Yang Bertanggung
+No
+Sumber Daya Alam Kegiatan Jawab
 2019-2028 2029-2038 2039-2048
-(5) (6) (7) (8)
-(1) (2) (3) (4)
-Dinas Lingkungan
-1 Rehabilitasi Identifikasi dan pemetaan kerusakan Kawasan TNBBS
-Hidup
-Perlindungan Pada hutan lindung
+(1) (2) (3) (4) (5) (6) (7) (8)
+1 Rehabilitasi Kawasan TNBBS Dinas Lingkungan
+Identifikasi dan pemetaan kerusakan
+Perlindungan Pada Hidup
+hutan lindung
 Kawasan Lindung
-Pemetaan persoalan dan pemanfaatan
-Daerah
+Daerah Pemetaan persoalan dan pemanfaatan
 ruang pada
 kawasan hutan lindung
 Penyusunan program rehabilitasi hutan
@@ -7633,23 +7224,22 @@ aliran sungai untuk melangsungkan
 daur hidrologinya agar kinerja
 jaringan irigasi dapat
 ditingkatkan
-Dinas Lingkungan
-2 Penetapan Zona Penetapan kawasan lindung dengan TNBBS
-Hidup
-Kawasan Lindung kemiringan diatas 40% DAS Way
+2 Penetapan Zona Penetapan kawasan lindung dengan TNBBS Dinas Lingkungan
+Kawasan Lindung kemiringan diatas 40% Hidup
+DAS Way
 Daerah sebagai kawasan lindung
 Sekampung dan
 
 232
 Tahun
-Perangkat
-Indikator Lokasi Implementasi
+Lokasi Perangkat
+Indikator Implementasi
 Program dan Kebijakan Daerah Yang
-No Sumber Daya Kegiatan Bertanggung
-2019-2028 2029-2038 2039-2048
-Alam Jawab
-(2) (3) (4) (5) (6) (7) (8)
-(1)
+No Sumber Daya Kegiatan
+2019-2028 2029-2038 Bertanggung
+Alam 2039-2048
+Jawab
+(1) (2) (3) (4) (5) (6) (7) (8)
 Identifikasi dan klasifikasi Way Semangka BAPPEDA
 kawasan Kabupaten
 lindung menjadi lahan sangat Tanggamus
@@ -7671,15 +7261,11 @@ Semangka yang merupakan
 bagian dari DAS penting yang
 terdapat di Provinsi
 Lampung
-Identifikasi dan TNBBS Dinas
-3 Pelindungan
-pemetaan kawasan DAS Way Lingkungan
-Pada Kawasan-
-lindung lainnya Sekampung Hidup
-Kawasan
+3 Pelindungan Identifikasi dan TNBBS Dinas
+Pada Kawasan- pemetaan kawasan DAS Way Lingkungan
+Kawasan lindung lainnya Sekampung Hidup
 Lindung Penyusunan dan atau dan Way
-Semangka BAPPEDA
-Setempat penguatan program
+Setempat penguatan program Semangka BAPPEDA
 pengembangan kawasan Kabupaten
 lindung lainnya Tanggamus
 Pelaksanaan program
@@ -7696,8 +7282,8 @@ lindung lainnya
 
 233
 Tahun
-Perangkat
-Indikator Lokasi Implementasi
+Lokasi Perangkat
+Indikator Implementasi
 Program dan Kebijakan Daerah Yang
 No Sumber Daya Kegiatan
 Bertanggung
@@ -7710,14 +7296,14 @@ C RENCANA PENGENDALIAN, PEMANTAUAN, SERTA PENDAYAGUNAAN DAN PELESTARIAN SUMBER D
 
 234
 Tahun Implementasi
-Perangkat
-Indikator Lokasi Daerah Yang
-Program dan Kegiatan
-No Sumber Daya Bertanggung
-Kebijakan 2019-2028 2029-2038 2039-2048
-Alam Jawab
-(4) (5) (6) (7) (8)
-(1) (2) (3)
+Lokasi Perangkat
+Indikator
+Program dan Daerah Yang
+No Sumber Daya Kegiatan
+Kebijakan 2019-2028 2029-2038 Bertanggung
+Alam 2039-2048
+Jawab
+(1) (2) (3) (4) (5) (6) (7) (8)
 Peningkatan A.1. Program Pemberlakuan KDB
 Daya Dukung 0% pada Kawasan Lindung
 dan Daya
@@ -7782,22 +7368,16 @@ pertambangan
 
 236
 Tahun
-Perangkat
-Lokasi Implementasi Daerah Yang
-Indikator Program dan Kebijakan
-Kegiatan Bertanggung
-No Sumber Daya
+Indikator Lokasi Implementasi Perangkat
+Program dan Kebijakan Daerah Yang
+No Sumber Daya Kegiatan
+Alam Bertanggung
 2019-2028 2029-2038 2039-2048 Jawab
-Alam
-(4) (5) (6) (7) (8)
-(1) (2) (3)
-A.1. Program Satu rumah TNBBS
-Peningkatan dan
+(1) (2) (3) (4) (5) (6) (7) (8)
+Peningkatan dan A.1. Program Satu rumah TNBBS
 Pemeliharaan Fungsi Satu tanaman keras DAS Way
-dan Buah Buahan Sekampung dan
-Kawasan Lindung,
-Way Semangka
-Dan Suaka Alam.
+Kawasan Lindung, dan Buah Buahan Sekampung dan
+Dan Suaka Alam. Way Semangka
 8.1. Menciptakan Regulasi
 yang ketat dalam
 pengelolaan Kehutanan
@@ -7816,19 +7396,16 @@ Hutan Lindung
 
 237
 Tahun Implementasi
-Lokasi Perangkat
-Indikator Program dan Kebijakan
-Kegiatan Daerah Yang
-No Sumber Daya Alam
+Indikator Program dan Kebijakan Lokasi Perangkat
+No Kegiatan
+Sumber Daya Alam Daerah Yang
 Bertanggung
-2019-2028 2029-2038 2039-2048 Jawab
-(4) (5) (6) (7) (8)
-(1) (2) (3)
-Penguatan Rencana Seluruh Wilayah
-A.1. Program Kampanye
+2019-2028 2029-2038 2039-2048
+Jawab
+(1) (2) (3) (4) (5) (6) (7) (8)
+Penguatan Rencana A.1. Program Kampanye Seluruh Wilayah
 Aksi dalam Pemerintah mengenai Bebas Kabupaten Tanggamus
-Peningkatan Khususnya kawasan
-Sampah
+Peningkatan Sampah Khususnya kawasan
 Pengelolaan Sampah di Permukiman dan
 Kabupaten Tanggamus Perdagangan
 A.2. Pelaksanaan Regulasi payung
@@ -7861,20 +7438,14 @@ Serta Masyarakat
 
 238
 Tahun Implementasi Perangkat Daerah
-Yang Bertanggung
-Lokasi
-Indikator Program dan Kebijakan Jawab
-No Kegiatan
-Sumber Daya Alam
+Indikator Program dan Kebijakan Lokasi Yang Bertanggung
+No Sumber Daya Alam Kegiatan Jawab
 2019-2028 2029-2038 2039-2048
-(5) (6) (7) (8)
-(3) (4)
-(1) (2)
+(1) (2) (3) (4) (5) (6) (7) (8)
 Pengelolaan Lingkungan A.1. Penerapan Program Green Industry Kecamatan Wonosobo,
 di Kawasan Industri bagi seluruh industri yang Kota Agung, Kota
 dan Kawasan Industri beroperasi di Kabupaten Agung Timur, Talang
-Tanggamus Padang Kota Agung
-Maritim
+Maritim Tanggamus Padang Kota Agung
 Barat, dan Kecamatan
 B.1. Program Wajib IPAL bagi kegiatan Semaka
 industri yang beroperasi di
@@ -7909,14 +7480,13 @@ Tanggamus
 239
 Tahun
 Perangkat
-Lokasi Implementasi Daerah Yang
-Indikator
-Program dan Kebijakan Kegiatan
-No Sumber Daya Bertanggung
-Alam 2039-2048 Jawab
-2019-2028 2029-2038
-(5) (6) (7) (8)
-(1) (2) (3) (4)
+Indikator Lokasi Implementasi
+Program dan Kebijakan Daerah Yang
+No Sumber Daya Kegiatan
+Bertanggung
+Alam
+2019-2028 2029-2038 2039-2048 Jawab
+(1) (2) (3) (4) (5) (6) (7) (8)
 Meningkatkan A.1. Penguatan kapasitas Seluruh Wilayah
 Pengelolaan SDM, pembiayaan, Rawan Bencana
 Mitigasi Daerah manajemen infrastruktur, (Zona 1, 2, dan 3)
@@ -7984,17 +7554,15 @@ Bappeda Kabupaten
 
 241
 Tahun
-Perangkat
-Lokasi Implementasi Daerah Yang
-Indikator Program dan Kebijakan
-Kegiatan Bertanggung
-No Sumber Daya
-2019-2028 2029-2038 2039-2048 Jawab
-Alam
-(4) (5) (6) (7) (8)
-(1) (2) (3)
-Tanggamus
-identifikasi dan pengenalan
+Lokasi Implementasi Perangkat
+Indikator
+Program dan Kebijakan Daerah Yang
+No Sumber Daya Kegiatan
+Bertanggung
+Alam 2019-2028 2029-2038 2039-2048
+Jawab
+(1) (2) (3) (4) (5) (6) (7) (8)
+identifikasi dan pengenalan Tanggamus
 secara pasti terhadap sumber
 bahaya atau ancaman
 bencana, dengan cara
@@ -8021,29 +7589,28 @@ Perubahan Iklim
 
 242
 Tahun
-Perangkat
-Lokasi Implementasi Daerah Yang
-Indikator
-Program dan Kebijakan Kegiatan Bertanggung
-No Sumber Daya
-2019-2028 2029-2038 2039-2048 Jawab
-Alam
-(4) (5) (6) (7) (8)
-(1) (2) (3)
-Dinas PU
-Mitigasi Melakukan program Seluruh
-a
+Implementasi Perangkat
+Indikator Lokasi
+Program dan Kebijakan Daerah Yang
+No Sumber Daya Kegiatan
+Bertanggung
+Alam 2019-2028 2029-2038 2039-2048
+Jawab
+(1) (2) (3) (4) (5) (6) (7) (8)
+a Mitigasi Melakukan program Seluruh Dinas PU
+Perubahan Iklim pengurangan risiko bencana Kecamatan Kabupaten
+Wilayah terkait iklim seperti Kabupaten Tanggamus
+Perumahan dan penghutanan kembali Tanggamus
+Permukiman Dinas
+(reboisasi) dan penghijauan
+terutama di kawasan Lingkungan
+hutan/lahan yang kritis, baik Hidup
+di hulu maupun di hilir
+Bappeda
+(kawasan pesisir) Adaptasi
 Kabupaten
-Perubahan Iklim pengurangan risiko bencana Kecamatan
+Perubahan Iklim 115 dengan
 Tanggamus
-Wilayah terkait iklim seperti Kabupaten
-Perumahan dan penghutanan kembali Tanggamus Dinas
-Permukiman (reboisasi) dan penghijauan Lingkungan
-terutama di kawasan Hidup
-hutan/lahan yang kritis, baik
-di hulu maupun di hilir Bappeda
-(kawasan pesisir) Adaptasi Kabupaten
-Perubahan Iklim 115 dengan Tanggamus
 melibatkan peran serta
 masyarakat luas.
 Membangun infrastruktur

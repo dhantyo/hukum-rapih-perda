@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/28895/Perda-Kab.-Kerinci-No.9-Th-2
 sha256: 6d35e64b9f576461c5249d00cc4896a38c588bfa2eccee109c2b8a82b1224a0f
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 25
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25]
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 24, 25]
   head_cut: []
   edge_rows: {}
 quality:

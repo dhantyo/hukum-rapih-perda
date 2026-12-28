@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/3037/Perda%20Konawe%20Utara%20No.%
 sha256: f844d9b06b2e607ec4c6daed37cac03e81a05d1a47117a77b22db77526b1dc43
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 12
+sheets: {3: 27, 4: 21, 5: 28, 6: 31, 7: 26, 8: 26, 9: 25, 10: 26, 11: 22}
 ocr:
   engine: indra
   version: 1

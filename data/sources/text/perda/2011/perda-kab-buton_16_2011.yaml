@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/1868/Perda%20Buton%20No.16%20Tahun
 sha256: c5a8192aafe32d9df94ef6072a7b7c0b8c12c0fdfdaa14eb2971f0d3687694d4
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 4
+sheets: {1: 21, 2: 23, 3: 22, 4: 21}
 quality:
   words: 721
   known: 0.982

@@ -8,8 +8,14 @@ bpk_sha256: fd28fa4ca8572f9f3c5961db3df491a7bec7e32b4d73f8891fd9880716c35486
 original: missing
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 1
+ocr:
+  engine: indra
+  version: 1
+  pages: [1]
+  head_cut: []
+  edge_rows: {}
 quality:
   words: 0
   known: 0.0
