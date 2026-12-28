@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/259351/Perda%20No.%201%20th%202009
 sha256: ff83b761b2bb2edf22bbd4e7c40941e80eaa23ca77ce91bfc10bcdcd48eea93f
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 10
 ocr:
   engine: indra
   version: 1
-  pages: [2, 3, 4, 5, 6, 7, 9, 10]
+  pages: [2, 4, 5, 6, 7, 9]
   head_cut: []
   edge_rows: {}
 quality:

@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/214333/488955037-perda-9-tahun-200
 sha256: 5241669a65221a8d8381d3403a9749f65c6d7cd411a9bb8b34ddaf344310d4ac
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 5
+sheets: {2: 34, 3: 34, 4: 32, 5: 28}
 quality:
   words: 817
   known: 0.989

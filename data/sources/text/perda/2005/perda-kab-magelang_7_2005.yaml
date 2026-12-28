@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/214351/77729834-perda-7-thn-2005-i
 sha256: 7096e1db38bb185622f1a480bc340c0fd5d67d59a8b430bf00f2cc833622b039
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 13
+sheets: {2: 33, 3: 29, 4: 28, 5: 30, 6: 29, 7: 29, 8: 28, 9: 32, 10: 33, 11: 27, 12: 25}
 quality:
   words: 3072
   known: 0.996

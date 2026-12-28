@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/387195/perda-17-th-1977.pdf
 sha256: f5316a2d63d8b30ab4dd853f04843534272b1acc284217f515f2fa803a4ed092
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 12
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12]
+  pages: [1, 2, 3, 4, 6, 7, 8, 9, 10, 11, 12]
   head_cut: []
   edge_rows: {}
 quality:

@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/232072/KAB_BANYUMAS_15_2005.pdf
 sha256: 777337b14de4cd8ad3948eaacc1b0abfcd5b2f0f45b41e7db68537bb2c4aa80c
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 9
+sheets: {2: 35, 3: 32, 4: 32, 5: 25, 6: 23, 7: 28, 8: 30}
 ocr:
   engine: indra
   version: 1

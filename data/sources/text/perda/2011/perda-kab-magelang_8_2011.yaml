@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/216315/1829096443-8_-perda-no_-8-t
 sha256: f5808976b7b98cc0bd5ea3dc6ecf53b1c965160a32cf9cdbd7b624ca3ad497c8
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 6
+sheets: {1: 32, 2: 38, 3: 35, 4: 36, 5: 29}
 quality:
   words: 1455
   known: 0.996

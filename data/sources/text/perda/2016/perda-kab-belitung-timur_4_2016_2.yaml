@@ -6,8 +6,10 @@ bpk_url: https://peraturan.bpk.go.id/Download/455/Perda%20Kab_Beltim%20No.%204%2
 sha256: ff49da8ddc654c75ef8f5500bb72825cf4e28847bf446ccfc7ce7d8549d320ba
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 40
+sheets: {13: 31, 14: 23, 15: 26, 16: 32, 17: 33, 18: 30, 19: 29, 20: 22, 21: 28, 23: 21, 24: 30, 25: 29,
+  26: 21, 27: 28, 28: 29, 29: 31, 30: 22, 31: 18, 32: 23, 34: 27, 35: 24, 36: 16, 37: 27, 38: 31, 39: 14}
 quality:
   words: 5985
   known: 0.975

@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/321403/1677953807_6b498a83a8e985c7
 sha256: 51531ae5562432a36a555ec2544081585834178d4766b8a3310e89d41bc56397
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 4
+sheets: {3: 20, 4: 25}
 ocr:
   engine: indra
   version: 1

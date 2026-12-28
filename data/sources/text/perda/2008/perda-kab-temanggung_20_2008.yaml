@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/334761/PERDA_kab__No_20_Tahun_2008
 sha256: 0cfe2d5c3fa5fbfb136cae3e3550e2b7c9463657352c1d41267502ca71b11d9e
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 6
+sheets: {3: 39, 4: 38, 5: 33, 6: 30}
 quality:
   words: 1343
   known: 0.998
