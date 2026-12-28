@@ -6,8 +6,10 @@ bpk_url: https://peraturan.bpk.go.id/Download/49883/PERDA%20NOMOR%2023%20TAHUN%2
 sha256: 88b56cba0fc16a53013b417ca5d8028f7e38b3155f990be9383019d933d6c38f
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 23
+sheets: {1: 26, 2: 31, 3: 31, 4: 32, 5: 34, 6: 34, 7: 31, 9: 31, 10: 31, 11: 31, 12: 31, 13: 31, 14: 31,
+  15: 31, 16: 31, 17: 32, 18: 31, 19: 31, 21: 31, 22: 31, 23: 31}
 ocr:
   engine: indra
   version: 1
