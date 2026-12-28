@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/231870/KAB_BANYUMAS_3_2005.pdf
 sha256: 30ac08881fbc48f99ac17dc62ae7756a06111140187ddbb264cb58c46af7962a
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 9
+sheets: {2: 29, 3: 25, 4: 24, 5: 27, 6: 27, 8: 21}
 ocr:
   engine: indra
   version: 1
