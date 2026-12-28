@@ -6,13 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/252968/KAB_NIAS_5_2005_compare.pdf
 sha256: 46fe3631748b4d9f50ed60c8dc7e1ad0185c9fa6b778258be146e86f67fbec99
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 45
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
-    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44, 45]
+  pages: [1, 2, 3, 4, 6, 7, 8, 20, 21, 22, 23, 24, 26, 27]
   head_cut: []
   edge_rows: {}
 quality:

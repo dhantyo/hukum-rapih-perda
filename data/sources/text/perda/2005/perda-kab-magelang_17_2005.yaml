@@ -6,8 +6,10 @@ bpk_url: https://peraturan.bpk.go.id/Download/214350/114372296-perda-17-tahun-20
 sha256: 3077d07ee7b2cdaf2338d3cd5bf2d66b12061021ce091f9a713b6f1ac59edb35
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 24
+sheets: {2: 34, 3: 31, 4: 30, 5: 33, 6: 31, 7: 29, 8: 30, 9: 27, 10: 29, 11: 25, 12: 29, 13: 28, 14: 29,
+  15: 22, 16: 23, 17: 29, 18: 32, 19: 12, 20: 36, 21: 31, 22: 31, 23: 31, 24: 38}
 quality:
   words: 5957
   known: 0.991

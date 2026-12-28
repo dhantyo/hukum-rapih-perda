@@ -5807,194 +5807,189 @@ a. Pratama 0,65 x 50% = 0,325
 b. Madya 0,45 x 50% = 0,225
 c. Utama 0,30 x 50% = 0,150
 
-(I) 45%
-GEDUNG RUSAK SEDANG/ PEKERJAAN KONSTRUKSI SEBESAR DARI BANGUNAN GEDUNG 0,225 0,225 0,225 0,225 0,225
-8
-BANGUNAN 65%
-RUSAK BERAT/ PEKERJAAN KONSTRUKSI SEBESAR DARI BANGUNAN GEDUNG 0,325 0,325 0,325 0,325 0,325
-7
-PRASARANA
-PEMBANGUNA BARU 1,00 1,00 1,00 1,00 1,00
-6
-Bangunan INDEKS N
-Gedung 3.000 3.000 3.000 7.500 5.000
-Prasarana SATUAN (HSPBG)
-Bangunan RETRIBUSI PRASARANA (Rp) 5
-Retribusi HARGA
--
-39 Tarif Prasarana
--
-Gedung Besaran
-Indeks
-SATUAN 4 m m m m2 m2
-Bangunan dan dan
-gedung Gedung
-Gedung Terbangun Prasarana Struktur
-bangunan HSPBG retaining
-Bangunan Gedung Tabel batas
-GEDUNG x BANGUNAN 3
-Retribusi prasarana lbg Tanggul/ kaveling/persil Gapura Gerbang
-x
-Pagar wall Turap
-l
-x
-Prasarana Bangunan
-V a. b. c. a. b.
-BANGUNAN Satuan
-=
-Volume retribusi (Nr) masuk
-Indeks Indeks Harga
-JENIS PRASARANA 2
-PRASARANA = = = = Perhitungan Retribusi Konstruksi pembatas/pen pengaman Konstruksi penanda
-HSPBG ahan/ lokasi
-lbg Nilai
-V
-l
-NO 1 1. 2.
-II.
+- 39 -
+II. PRASARANA BANGUNAN GEDUNG
+V = Volume
+l = Indeks Prasarana Bangunan Gedung
+lbg = Indeks Bangunan Gedung Terbangun
+HSPBG = Harga Satuan Retribusi Prasarana Bangunan Gedung
+Perhitungan retribusi prasarana bangunan gedung
+Nilai Retribusi (Nr) = V x l x lbg x HSPBG
+Tabel Struktur dan Besaran Tarif Retribusi Prasarana Bangunan
+Gedung dan Indeks Prasarana Bangunan Gedung
+INDEKS PRASARANA BANGUNAN GEDUNG (I)
+RUSAK RUSAK
+BERAT/ SEDANG/
+HARGA SATUAN
+PEKERJAAN PEKERJAAN
+JENIS RETRIBUSI
+NO BANGUNAN SATUAN PEMBANGUNA KONSTRUKSI KONSTRUKSI
+PRASARANA PRASARANA (HSPBG)
+N BARU SEBESAR 65% SEBESAR 45%
+(Rp)
+DARI DARI
+BANGUNAN BANGUNAN
+GEDUNG GEDUNG
+1 2 3 4 5 6 7 8
+1. Konstruksi a. Pagar m 3.000 1,00 0,325 0,225
+pembatas/pen b. Tanggul/ retaining m 3.000 1,00 0,325 0,225
+ahan/ wall
+pengaman c. Turap batas m 3.000 1,00 0,325 0,225
+kaveling/persil
+2. Konstruksi a. Gapura m2 7.500 1,00 0,325 0,225
+penanda masuk b. Gerbang m2 5.000 1,00 0,325 0,225
+lokasi
 
-0,225 0,225 0,225 0,225 0,225 0,225 0,225 0,225 0,225 0,225 0,225 0,225 0,225
-0,325 0,325 0,325 0,325 0,325 0,325 0,325 0,325 0,325 0,325 0,325 0,325 0,325
-1,00 1,00 1,00 1,00 1,00 1,00 1,00 1,00 1,00 1,00 1,00 1,00 1,00
-5.000 1.000 1.000 5.000 5.000 5.000 5.000 3.000 50.000 15.000 10.000 200.000 100.000
--
-40
--
-m2 m2 m2 m2 m2 m2 m2 m2 m2 m2 m2 m2 m2
-upacara olahraga Upacara Olahraga duiker
-Jalan/Parkir Beton culvert/Gorong-
-Lapangan Lapangan terbuka Lapangan Lapangan Terbuka Rabat Jembatan gorong/plat
-Jalan Box
-a. b. c. a. b. c. d. a. b.
-aspal, antar
-orang/barang) tanah/
-Konstruksi perkerasan Konstruksi perkerasan Kontruksi Perkerasan grassblock Konstruksi penghubung Konstruksi penghubung (jembatan gedung) Konstruksi penghubung (jembatan penyebrangan Konstruksi penghubung (jembatan underpass
-beton bawah
-3. 4. 5. 6. 7. 8. 9.
+- 40 -
+3. Konstruksi a. Jalan m2 5.000 1,00 0,325 0,225
+perkerasan b. Lapangan upacara m2 1.000 1,00 0,325 0,225
+c. Lapangan olahraga m2 1.000 1,00 0,325 0,225
+terbuka
+4. Konstruksi a. Jalan/Parkir m2 5.000 1,00 0,325 0,225
+perkerasan aspal, b. Lapangan Upacara m2 5.000 1,00 0,325 0,225
+beton
+c. Lapangan Olahraga m2 5.000 1,00 0,325 0,225
+Terbuka
+d. Rabat Beton m2 5.000 1,00 0,325 0,225
+5. Kontruksi m2 3.000 1,00 0,325 0,225
+Perkerasan
+grassblock
+6. Konstruksi a. Jembatan m2 50.000 1,00 0,325 0,225
+penghubung
+b. Box culvert/Gorong- m2 15.000 1,00 0,325 0,225
+gorong/plat duiker
+7. Konstruksi m2 10.000 1,00 0,325 0,225
+penghubung
+(jembatan antar
+gedung)
+8. Konstruksi m2 200.000 1,00 0,325 0,225
+penghubung
+(jembatan
+penyebrangan
+orang/barang)
+9. Konstruksi m2 100.000 1,00 0,325 0,225
+penghubung
+(jembatan
+bawah tanah/
+underpass
 
-0,225 0,225 0,225 0,225 0,225 0,225 0,225 0,225 0,225 0,225 0,225 0,225 0,225 0,225
-0,325 0,325 0,325 0,325 0,325 0,325 0,325 0,325 0,325 0,325 0,325 0,325 0,325 0,325
-1,00 1,00 1,00 1,00 1,00 1,00 1,00 1,00 1,00 1,00 1,00 1,00 1,00 1,00
-20.000 3.000 25.000 10.000 100.000 100.000 200.000 200.000 250.000 300.000 500.000
-selebihnya 1.000/m2 selebihnya 1.000/m2 selebihnya 1.000/m2
-100.000 dihitung 100.000 dihitung 100.000 dihitung
--
-41
-unit, unit, unit,
--
-maksimum ada luas maksimum ada luas maksimum ada luas
-biaya biaya biaya
-m2 m2 m2 m2 5m2 5m2 5m2 Unit Unit Unit Unit apabila apabila
-apabila
-(luas penambahan (luas penambahan dikenakan tambahan (luas penambahan dikenakan tambahan
-m2. dikenakan tambahan m2. m2.
-Unit Unit 10 Unit 10
-10
-pengolahan di persil
-renang tanah reservoir persil listrik telepon/komunikas
-Ikan reservoir
-Kolam Kolam Kolam bawah Menara Cerobong Patung dalam luar Instalasi Instalasi Instalasi pengolahan
-air Tugu
-Di Di
-i
-a. b. c. a. b. a. b. c. d. a. b. c.
-bawah resapan
-tank, air
-Konstruksi reservoir Konstruksi Konstruksi Konstruksi Konstruksi monumen Konstruksi instalasi/gardu
-kolam/ tanah septic sumur menara menara listrik
-10. 11. 12. 13. 14. 15.
+- 41 -
+10. Konstruksi a. Kolam renang m2 20.000 1,00 0,325 0,225
+kolam/ b. Kolam Ikan m2 3.000 1,00 0,325 0,225
+reservoir bawah
+c. Kolam pengolahan m2 25.000 1,00 0,325 0,225
+tanah
+air reservoir di
+bawah tanah
+11. Konstruksi m2 10.000 1,00 0,325 0,225
+septic tank,
+sumur resapan
+12. Konstruksi a. Menara reservoir 5m2 100.000 1,00 0,325 0,225
+menara b. Cerobong 5m2 100.000 1,00 0,325 0,225
+13. Konstruksi 5m2 200.000 1,00 0,325 0,225
+menara air
+14. Konstruksi a. Tugu Unit 200.000 1,00 0,325 0,225
+monumen b. Patung Unit 250.000 1,00 0,325 0,225
+c. Di dalam persil Unit 300.000 1,00 0,325 0,225
+d. Di luar persil Unit 500.000 1,00 0,325 0,225
+15. Konstruksi a. Instalasi listrik Unit (luas maksimum 100.000 selebihnya 1,00 0,325 0,225
+instalasi/gardu 10 m2. apabila ada dihitung 1.000/m2
+listrik penambahan luas unit,
+dikenakan biaya
+tambahan
+b. Instalasi Unit (luas maksimum 100.000 selebihnya 1,00 0,325 0,225
+telepon/komunikas 10 m2. apabila ada dihitung 1.000/m2
+i penambahan luas unit,
+dikenakan biaya
+tambahan
+c. Instalasi Unit (luas maksimum 100.000 selebihnya 1,00 0,325 0,225
+pengolahan 10 m2. apabila ada dihitung 1.000/m2
+penambahan luas unit,
+dikenakan biaya
+tambahan
 
-0,225 0,225 0,225 0,225 0,225 0,225 0,225 0,225
-0,325 0,325 0,325 0,325 0,325 0,325 0,325 0,325
-1,00 1,00 1,00 1,00 1,00 1,00 1,00 1,00
-dihitung selebihnya 100.000/ dihitung 100.000 dihitung 1.250.000 2.500.000 5.000.000
-m2
-1.000.000 selebihnya 150.000/ 300.000 dihitung 1.500.000 selebihnya 200.000/m2 1.500.000 selebihnya 150.000/m’
-m2
--
-42
-unit,
--
-biaya
-maksimum ada luas maksimum ada luas maksimum luas maksimal ada dihitung
-biaya ada biaya
-apabila dikenakan dikenakan tambahan apabila Unit Unit Unit
-(luas apabila penambahan (luas penambahan (luas apabila penambahan mesin (tinggi penambahan kelipatannya,
-dikenakan tambahan tambahan m, ketinggian, dikenakan tambahan
-Unit m2. Unit m2. unit, Unit unit, biaya Unit
-m2. Unit 100
-8 8 8
-m m m
-atau
-sendiri) -25 25-50 51-75
-sendiri tembok 0
-reklame/papan nama Videotron/Megatro
-Konstruksi nama Papan (berdiri berupa pagar) (berdiri Ketinggian Ketinggian Ketinggian
-n
-a. b. c. a. b. c.
-antena tower 3-4
-reklame/papan mesin bangunan) televisi konstruksi
-Konstruksi Fondasi Konstruksi menara Konstruksi Standing dengan kaki:
-nama (diluar radio
-1)
-16. 17. 18. 19.
+- 42 -
+16. Konstruksi a. Konstruksi Unit (luas maksimum 1.000.000 1,00 0,325 0,225
+reklame/papan reklame/papan 8 m2. apabila ada selebihnya dihitung
+nama nama penambahan luas unit, 150.000/ m2
+dikenakan biaya
+tambahan
+b. Papan nama Unit (luas maksimum 300.000 selebihnya 1,00 0,325 0,225
+(berdiri sendiri atau 8 m2. apabila ada dihitung 100.000/
+berupa tembok penambahan luas m2
+pagar) unit, dikenakan biaya
+tambahan
+c. Videotron/Megatro Unit (luas maksimum 1.500.000 1,00 0,325 0,225
+n (berdiri sendiri) 8 selebihnya dihitung
+m2. apabila ada 200.000/m2
+penambahan luas
+unit, dikenakan
+biaya tambahan
+17. Fondasi mesin Unit mesin 100.000 1,00 0,325 0,225
+(diluar bangunan)
+18. Konstruksi Unit (tinggi maksimal 1.500.000 1,00 0,325 0,225
+menara televisi 100 m, apabila ada selebihnya dihitung
+penambahan 150.000/m’
+ketinggian, dihitung
+kelipatannya,
+dikenakan biaya
+tambahan
+19. Konstruksi antena
+radio
+1) Standing tower a. Ketinggian 0 -25 m Unit 1.250.000 1,00 0,325 0,225
+dengan
+konstruksi 3-4
+kaki:
+b. Ketinggian 25-50 m Unit 2.500.000 1,00 0,325 0,225
+c. Ketinggian 51-75 m Unit 5.000.000 1,00 0,325 0,225
 
-0,225 0,225 0,225 0,225 0,225 0,225 0,225 0,225 0,225 0,225 0,225 0,225 0,225 0,225 0,225
-0,325 0,325 0,325 0,325 0,325 0,325 0,325 0,325 0,325 0,325 0,325 0,325 0,325 0,325 0,325
-1,00 1,00 1,00 1,00 1,00 1,00 1,00 1,00 1,00 1,00 1,00 1,00 1,00 1,00 1,00
-7.500.000 10.000.000 12.500.000 15.000.000 1.250.000 2.000.000 3.000.000 4.000.000 7.500.000 10.000.000 12.500.000 5.000.000 7.500.000 10.000.000 1.500.000
--
-43
--
-Unit Unit Unit Unit Unit Unit Unit Unit Unit Unit Unit Unit Unit Unit Unit
-m m m
+- 43 -
+d. Ketinggian 76-100 Unit 7.500.000 1,00 0,325 0,225
 m
-76-100 101-125 126-150 diatas 0-50 51-75 76-100 diatas kurang 25-50 diatas kurang 25-50 diatas
-m m
-Ketinggian Ketinggian Ketinggian Ketinggian m Ketinggian Ketinggian Ketinggian Ketinggian m Ketinggian 25 Ketinggian Ketinggian Ketinggian 25 Ketinggian Ketinggian
-m m
-150 100 dari 50 dari 50
-m m m m
-d. e. f. g. a. b. c. d. a. b. c. ba. b. c.
-bentang antena
-guy tanam
-telekomunikasi) bersama bakar
-Sistem wire/ kawat: 20.Konstruksi Menara Menara mandiri
-(tower 21.Tangki bahan
-2) 1) 2)
+e. Ketinggian 101-125 Unit 10.000.000 1,00 0,325 0,225
+m
+f. Ketinggian 126-150 Unit 12.500.000 1,00 0,325 0,225
+m
+g. Ketinggian diatas Unit 15.000.000 1,00 0,325 0,225
+150 m
+2) Sistem guy a. Ketinggian 0-50 m Unit 1.250.000 1,00 0,325 0,225
+wire/ bentang b. Ketinggian 51-75 m Unit 2.000.000 1,00 0,325 0,225
+kawat:
+c. Ketinggian 76-100 Unit 3.000.000 1,00 0,325 0,225
+m
+d. Ketinggian diatas Unit 4.000.000 1,00 0,325 0,225
+100 m
+20.Konstruksi antena
+(tower
+telekomunikasi)
+1) Menara a. Ketinggian kurang Unit 7.500.000 1,00 0,325 0,225
+bersama dari 25 m
+b. Ketinggian 25-50 m Unit 10.000.000 1,00 0,325 0,225
+c. Ketinggian diatas Unit 12.500.000 1,00 0,325 0,225
+50 m
+2) Menara ba. Ketinggian kurang Unit 5.000.000 1,00 0,325 0,225
+mandiri dari 25 m
+b. Ketinggian 25-50 m Unit 7.500.000 1,00 0,325 0,225
+c. Ketinggian diatas Unit 10.000.000 1,00 0,325 0,225
+50 m
+21.Tangki tanam Unit 1.500.000 1,00 0,325 0,225
+bahan bakar
 
-0,225 0,225 0,225 Rencana
-terhadap SEBAYANG
-0,325 0,325 0,325 KARO,
-persentase ttd SRIWATY
-BUPATI
-dengan CORY
-1,00 1,00 1,00
-ditetapkan
-2.500 10.000 15.000
-dapat
-satuan
--
-44 dengan
--
-dihitung
-m m2 m3
-dapat
-tidak
-yang
-tampung
-Saluran Gedung
-Kolam %
-1,75
-a. b. Prasarana
-(dalam sebesar Berat
-Pekerjaan Konstruksi penyimpanan/ Konstruksi Biaya Rusak Rusak
-drainase
-persil) = =
-silo Keterangan: RB RS
-Untuk Anggaran
-22. 23.
-1. 2.
+- 44 -
+22. Pekerjaan a. Saluran m 2.500 1,00 0,325 0,225
+drainase (dalam b. Kolam tampung m2 10.000 1,00 0,325 0,225
+persil)
+Konstruksi m3 15.000 1,00 0,325 0,225
+23. penyimpanan/
+silo
+Untuk Konstruksi Prasarana Gedung yang tidak dapat dihitung dengan satuan dapat ditetapkan dengan persentase terhadap Rencana
+Anggaran Biaya sebesar 1,75 %
+Keterangan:
+1. RB = Rusak Berat
+2. RS = Rusak
+BUPATI KARO,
+ttd
+CORY SRIWATY SEBAYANG
 
 -45-
 LAMPIRAN XI

@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/365098/Perda%20Kab%20Kebumen%20Tah
 sha256: 26d7cc668e7e48478679bf422b631ce6520ae6c34f98d6b8d5d63d02c045a1fd
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 4
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4]
+  pages: [2]
   head_cut: []
   edge_rows: {}
 quality:
