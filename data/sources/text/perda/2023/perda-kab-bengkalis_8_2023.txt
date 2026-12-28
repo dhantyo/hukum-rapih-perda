@@ -3400,12 +3400,15 @@ tindakan)
 21
 No Jenis Pemeriksaan Tarif
 (per hari)
-64 Pendampingan pasien kritis hemodinamik on ventilator Rp95.000
+Pendampingan pasien kritis hemodinamik on ventilator Rp95.000
+64
 (per hari)
-65 Pengambilan darah arteri (agd) non laboratorium (per Rp65.000
+Pengambilan darah arteri (agd) non laboratorium (per Rp65.000
+65
 tindakan)
 66 Melakukan suction via endo tracheal tube (ett) (per hari) Rp95.000
-67 Melakukan nebulizer via endo tracheal tube (ett) (per Rp95.000
+Melakukan nebulizer via endo tracheal tube (ett) (per Rp95.000
+67
 tindakan)
 68 Perawatan tracheostomy (trachi tube) (per hari) Rp80.000
 69 Perawatan endo tracheal tube (ett) (per hari) Rp80.000
@@ -3413,11 +3416,13 @@ tindakan)
 71 Perawatan double lumen (per tindakan) Rp65.000
 72 Pemberian nutrisi parenteral (tpn) (per hari) Rp65.000
 73 Pemberian cairan elektrolit pekat (per tindakan) Rp65.000
-74 Perawatan peripherally inserted central catheter (picc) Rp65.000
+Perawatan peripherally inserted central catheter (picc) Rp65.000
+74
 (per tindakan)
 75 Perawatan akses vena sentral via umbilical Rp65.000
 76 Perawatan metode kangguru (per hari) Rp95.000
-77 Perawatan inkubator (membersihkan dan mengganti) Rp40.000
+Perawatan inkubator (membersihkan dan mengganti) Rp40.000
+77
 (per hari)
 78 Perawatan tali pusat (per hari) Rp65.000
 79 Mengukur new ballard score (nbs) (per tindakan) Rp65.000
@@ -3513,40 +3518,27 @@ Pemeriksaan dan pemantauan 358.000
 7
 AEEG (Amplitude Electro Encephalography)
 8 Pemasangan LMA (Laryngeal Mask Airway) 358.000
-9 Brain Cooling Hypothermia
-358.000
-10 Pemberian terapi surfaktan
-358.000
-11 Pemasangan CPAP/BIPAP
-358.000
-12 Pemasangan NIPPV (Nasal Intermitten Positive 358.000
+9 Brain Cooling Hypothermia 358.000
+10 Pemberian terapi surfaktan 358.000
+11 Pemasangan CPAP/BIPAP 358.000
+Pemasangan NIPPV (Nasal Intermitten Positive 358.000
+12
 Pressure Ventilation)
 Pemasangan HHHFNC (Heated Humidified High 358.000
 13
 Flow Nasal Cannula)
-14 Peritoneal dialisis akut
-358.000
-15 Pemasangan akses sentral kateter vena umbilikal
-358.000
-16 Pemasangan akses sentral kateter arteri umbilikal
-358.000
-17 Less invasive hemodynamic monitoring
-358.000
-18 Invasive hemodynamic monitoring
-358.000
-19 End tidal Carbon dioxide
-358.000
-20 Thoracostomy
-358.000
+14 Peritoneal dialisis akut 358.000
+15 Pemasangan akses sentral kateter vena umbilikal 358.000
+16 Pemasangan akses sentral kateter arteri umbilikal 358.000
+17 Less invasive hemodynamic monitoring 358.000
+18 Invasive hemodynamic monitoring 358.000
+19 End tidal Carbon dioxide 358.000
+20 Thoracostomy 358.000
 21 Lung recruitment pada RDS berat 358.000
-22 OAE (OtoAcoustic Emission)
-358.000
-23 Inisiasi menyusu Dini
-358.000
-24 Perawatan akses vena/arteri sentral
-358.000
-25 Nebulisasi pasien dengan ventilator
-358.000
+22 OAE (OtoAcoustic Emission) 358.000
+23 Inisiasi menyusu Dini 358.000
+24 Perawatan akses vena/arteri sentral 358.000
+25 Nebulisasi pasien dengan ventilator 358.000
 26 Perawatan ETT pada ventilasi mekanik 358.000
 27 Perawatan dan observasi terapi hipotermia 358.000
 28 Perawatan NIDCAP (Newborn Individualized 358.000
@@ -3576,24 +3568,18 @@ No. Jenis Pelayanan Tarif (Rp.)
 15 Bubble CPAP/BiPAP 170.000
 16 Pemeriksaan analisis gas darah (AGD) 170.000
 17 Injeksi intra tekal 400.000
-18 Intubasi atau ekstubasi
-400.000
-19 Konsultasi PICU (pertama kali)
-400.000
+18 Intubasi atau ekstubasi 400.000
+19 Konsultasi PICU (pertama kali) 400.000
 20 Visite PICU perhari (follow up) 400.000
-21 Total Paranteral Nutrition (TPN) (Per Hari)
-400.000
-22 Ventilator termasuk Recruitment, CPAP, HFO)
-400.000
+21 Total Paranteral Nutrition (TPN) (Per Hari) 400.000
+22 Ventilator termasuk Recruitment, CPAP, HFO) 400.000
 23 Drainase postural 400.000
 24 Metode kangguru bayi BBLR 400.000
 25 Transfusi ganti 400.000
 26 Intraosseus access 400.000
-27 Lumbal puncture
-400.000
+27 Lumbal puncture 400.000
 B.Kebidanan Dan Kandungan
-No. Jenis Pelayanan
-Tarif (Rp.)
+No. Jenis Pelayanan Tarif (Rp.)
 1 Dilatasi Serviks Medisinalis 60.000
 2 Irigasi Vagina (Vaginal Toilet) 60.000
 
@@ -3619,28 +3605,22 @@ No. Jenis Pelayanan Tarif (Rp.)
 20 Hecting Laserasi Serviks 400.000
 21 Inseminasi Intrauterin 400.000
 22 Kuldosintesis 400.000
-23 Manual Plasenta
-400.000
+23 Manual Plasenta 400.000
 24 Pasang/Aff Implant dengan Penyulit/Komplikasi 400.000
-25 Ekstraksi IUD dengan Penyulit/Komplikasi
-400.000
-26 Rehecting Luka Episiotomi
-400.000
+25 Ekstraksi IUD dengan Penyulit/Komplikasi 400.000
+26 Rehecting Luka Episiotomi 400.000
 27 Reposisi Uterus Manual 400.000
 28 Swim Up Sperma 400.000
 C.Penyakit Dalam
-No. Jenis Pelayanan
-Tarif (Rp.)
+No. Jenis Pelayanan Tarif (Rp.)
 1 Punksi / Aspirasi Cairan Sendi 400.000
 2 Injeksi Artikuler 400.000
 Endokrin
-3 Pemeriksaan Kaki (Deteksi Dini]
-204.082
+3 Pemeriksaan Kaki (Deteksi Dini] 204.082
 4 Perawatan Kaki Non Ulkus 510.204
 5 Perawatan Kaki Luka Ringan 510.204
 6 Perawatan Kaki Luka Sedang 561.224
-7 Perawatan Kaki Luka Berat
-714.286
+7 Perawatan Kaki Luka Berat 714.286
 Gastroenterologi
 8 Esofagogastroduodenoscopy (EGD) 1.377.551
 9 Colonoscopy 1.479.592
@@ -3716,38 +3696,26 @@ No. Jenis Pelayanan Tarif (Rp.)
 70 EBUS 3.265.306
 71 Spirometri + bronkodilator 510.204
 72 TTNA 1.020.408
-73 TBNA
-1.122.449
-74 Aspirasi pneumothorak
-1.020.408
-75 Intubasi dengan fleksibel bronkoskopi
-1.020.408
-76 TTNA dan TTB Guided CT
-1.020.408
+73 TBNA 1.122.449
+74 Aspirasi pneumothorak 1.020.408
+75 Intubasi dengan fleksibel bronkoskopi 1.020.408
+76 TTNA dan TTB Guided CT 1.020.408
 Hepatologi
-77 fibroscan
-2.244.898
-78 Biopsi hepar
-2.448.980
-79 Aspirasi abses hepar
-2.551.020
+77 fibroscan 2.244.898
+78 Biopsi hepar 2.448.980
+79 Aspirasi abses hepar 2.551.020
 80 Pungsi Ascites Guided USG 1.122.449
 81 Pungsi Ascites 1.122.449
 82 PTBD 8.775.510
-83 MRCP
-6.122.449
+83 MRCP 6.122.449
 Alergi Imunologi
-84 Provokasi oral tes
-561.224
-85 Provokasi obat suntik
-1.020.408
+84 Provokasi oral tes 561.224
+85 Provokasi obat suntik 1.020.408
 Kardiologi
-86 EKG
-510.204
+86 EKG 510.204
 87 Treadmill (pendampingan) 918.367
 88 Treadmill (intepretasi) 867.347
-89 Treadmill (pendampingan + intepretasi)
-867.347
+89 Treadmill (pendampingan + intepretasi) 867.347
 90 Holter reading 1.020.408
 91 Echocardiografi dasar 1.020.408
 92 Echocardiografi kompleks 1.224.490
@@ -3787,8 +3755,7 @@ Ginjal Hipertensi
 122 Peritoneal Dialisa PET set 1.836.735
 123 HD SLED 612.245
 D.Poli Paru
-No. Jenis Pelayanan
-Tarif (Rp.)
+No. Jenis Pelayanan Tarif (Rp.)
 1 Asma bronchitis moderat/severe 276.000
 2 Aspirasi pneumonia 375.000
 3 Emboli paru 375.000
@@ -3927,7 +3894,8 @@ Kegawatdaruratan Gigi dan Mulut
 
 32
 I. Saraf (Neurologi)
-No. Jenis Pelayanan Tarif (Rp.)
+No. Jenis Pelayanan
+Tarif (Rp.)
 1 Pemeriksaan Klinis Neurologi umum 327.000
 2 Lumbal Punksi 1.480.000
 3 EEG 1.327.000
@@ -3948,68 +3916,37 @@ No. Jenis Pelayanan Tarif (Rp.)
 18 TCD 1.327.000
 19 TCD Buble Contrast 1.327.000
 20 USG Neuromuscular 1.276.000
-Trigger Point Manual 592.000
-21
-Trigger Point USG 1.531.000
-22
-Intraartikuler 1 Manual 592.000
-23
-Intraartikuler 1 USG 1.480.000
-24
-Carpa! Tunnel Syndrome Manual 592.000
-25
-Carpal Tunnel Syndrome USG 1.480.000
-26
-De Quervain Syndrome Manual 592.000
-27
-De Quervain Syndrome usG 1.480.000
-28
-592.000
-29 Guyon Syndrome Manual
-1.480.000
-30 Guyon Syndrome USG
-Tennis Elbow Manual 592.000
-31
-Tennis Elbow UsG 1.480.000
-32
-Golter Elbow Manual 592.000
-33
-Golfer Elbow USG 1.480.000
-34
-Tendinitis Bicipitalis Manual 592.000
-35
-Tendinitis Bicipltalis USG 1.480.000
-36
-Impingenent USG 1.480.000
-37
-Supra Scapular USG 1.480.000
-38
-Supra Scapular C ARM 3.061.000
-39
-Gleno- Humeral USG 1.480.000
-40
-Gleno-humeral CARM 3.061.000
-41
-Acromio-Clavicular Joint USG 1.480.000
-42
-Teres mayor manual 592.000
-43
-Teres mayor USG 1.480.000
-44
-Injeksi Botox manual 2.960.000
-45
-injeksi Botox USG 4.439.000
-46
-Triger Finger manual 2.960.000
-47
-74 Trieger Finger USG 4.439.000
-48
-Fascitis Piantaris manual 2.960.000
-49
-4.439.000
-50 Fascitis Plantaris UsG
-2.960.000
-51 Tarsal Tunne/ Syndrome manual
+21 Trigger Point Manual 592.000
+22 Trigger Point USG 1.531.000
+23 Intraartikuler 1 Manual 592.000
+24 Intraartikuler 1 USG 1.480.000
+25 Carpa! Tunnel Syndrome Manual 592.000
+26 Carpal Tunnel Syndrome USG 1.480.000
+27 De Quervain Syndrome Manual 592.000
+28 De Quervain Syndrome usG 1.480.000
+29 Guyon Syndrome Manual 592.000
+30 Guyon Syndrome USG 1.480.000
+31 Tennis Elbow Manual 592.000
+32 Tennis Elbow UsG 1.480.000
+33 Golter Elbow Manual 592.000
+34 Golfer Elbow USG 1.480.000
+35 Tendinitis Bicipitalis Manual 592.000
+36 Tendinitis Bicipltalis USG 1.480.000
+37 Impingenent USG 1.480.000
+38 Supra Scapular USG 1.480.000
+39 Supra Scapular C ARM 3.061.000
+40 Gleno- Humeral USG 1.480.000
+41 Gleno-humeral CARM 3.061.000
+42 Acromio-Clavicular Joint USG 1.480.000
+43 Teres mayor manual 592.000
+44 Teres mayor USG 1.480.000
+45 Injeksi Botox manual 2.960.000
+46 injeksi Botox USG 4.439.000
+47 Triger Finger manual 2.960.000
+48 74 Trieger Finger USG 4.439.000
+49 Fascitis Piantaris manual 2.960.000
+50 Fascitis Plantaris UsG 4.439.000
+51 Tarsal Tunne/ Syndrome manual 2.960.000
 
 33
 No. Jenis Pelayanan Tarif (Rp.)
@@ -6142,7 +6079,8 @@ IV. PELAYANAN KESEHATAN BADAN LAYANAN UMUM DAERAH UNI7
 PELAKSANA TEKNIS PUSAT KESEHATAN MASYARAKAT DI KABUPATEN
 BENGKALIS.
 1. Pelayanan Kesehatan Puskesmas Rawat Jalan dan Rawat Inap
-No Jenis Pelayanan Tarif (Rp.)
+No Jenis Pelayanan
+Tarif (Rp.)
 1. Pelayanan Rawat Jalan Rp 10.000
 2. Pelayanan Rawat Inap
 Non Kelas Rp 150.000
@@ -6153,43 +6091,33 @@ Dokter Spesialis Rp 30.000
 2. Pelayanan Tindakan Gawat Darurat
 No Jenis Pelayanan Tarif (Rp.)
 1 Terapi Inhalasi Nebulizer Rp 30.000
-Rp 5.000
-2 Injeksi/Kali
-Resusitasi Rp 50.000
-3
+2 Injeksi/Kali Rp 5.000
+3 Resusitasi Rp 50.000
 4 Tindakan Hecting, <5 Rp 15.000
-Tindakan Hecting 5-15 Rp 30.000
-5
-Rp 45.000
-6 Tindakan Hecting, >15
-Ganti Perban Rp 5.000
-7
+5 Tindakan Hecting 5-15 Rp 30.000
+6 Tindakan Hecting, >15 Rp 45.000
+7 Ganti Perban Rp 5.000
 8 Debridemen Luka Rp 15.000
 9 Ekstraksi Kuku Rp 20.000
 10 Ekstraksi Korpus Alienum :
 a. Ekstremitas Rp 15.000
 b. Mata Rp 25.000
-Rp 20.000
-c. Telinga
-Rp 20.000
-d. Hidung
+c. Telinga Rp 20.000
+d. Hidung Rp 20.000
 11 Eksplorasi Luka Tusuk Rp 15.000
-Rp 15.000
-12 Pertolongan Luka Bakar
-Rp 10.000
-13 Pemasangan Kateter
-Pemasangan Infus (i.v. line) Pasien diatas 12 th Rp 10.000
-14
-Pemasangan Infus (i.v. line) Pasien dibawah 12 th Rp 15.000
-15
-Rp 30.000
-16 Minor-Surgery Ringan
+12 Pertolongan Luka Bakar Rp 15.000
+13 Pemasangan Kateter Rp 10.000
+14 Pemasangan Infus (i.v. line) Pasien diatas 12 th Rp 10.000
+15 Pemasangan Infus (i.v. line) Pasien dibawah 12 th Rp 15.000
+16 Minor-Surgery Ringan Rp 30.000
 
 81
-17 Minor-Surgery Sedang Rp 50.000
+17 Minor-Surgery Sedang Rp
+50.000
 18 Terapi Pemberian Oksigen / Hari Rp 100.000
 3. Pelayanan Tindakan Medik Dan Terapi
-No Jenis Pelayanan Tarif (Rp.)
+No Jenis Pelayanan
+Tarif (Rp.)
 1 Tindik Daun Telinga Rp 10.000
 2 Spoling Mata Rp 10.000
 3 Pencabutan Gigi Susu Per Gizi Rp 17.500
@@ -6198,48 +6126,32 @@ No Jenis Pelayanan Tarif (Rp.)
 6 Pencabutan Gigi Tetap Posterior Pergigi Rp 50.000
 7 Pencabutan Gigi Tetap dengan Faktor Penyulit Rp 100.000
 8 Penambalan Sementara Gigi Susu Per gigi Rp 15.000
-Penambalan Tetap Gigi Susu Pergigi Rp 20.000
-9
+9 Penambalan Tetap Gigi Susu Pergigi Rp 20.000
 10 Penambalan Sementara Gigi Permanen Pergigi Rp 50.000
 11 Penambalan tetap GIC Gigi Permanen pergigi Rp 50.000
-Rp 30.000
-12 Insisi Abses Gigi
-Pembersihan Karang Gigi/Scalling dengan Indikasi Rp 100.000
-13
+12 Insisi Abses Gigi Rp 30.000
+13 Pembersihan Karang Gigi/Scalling dengan Indikasi Rp 100.000
 Pembersihan Karang Gigi/ Scalling untuk
-Rp 75.000
-14
+14 Rp 75.000
 Pemeliharaan Kesehatan Gigi
-Penambalan Sinar Rp 100.000
-15
-Rp 250.000
-16 Sirkumsisi Pria
-Rp 150.000
-17 Terapi Krio
-Rp 100.000
-18 Akupresur
-Iva Test Rp 100.000
-19
-Pembersihan Karang Gigi Rp 100.000
-20
-Pemeriksaan HIV Rp 100.000
-21
-Pemeriksaan Buta Warna Rp 100.000
-22
+15 Penambalan Sinar Rp 100.000
+16 Sirkumsisi Pria Rp 250.000
+17 Terapi Krio Rp 150.000
+18 Akupresur Rp 100.000
+19 Iva Test Rp 100.000
+20 Pembersihan Karang Gigi Rp 100.000
+21 Pemeriksaan HIV Rp 100.000
+22 Pemeriksaan Buta Warna Rp 100.000
 23 Pemeriksaan Hepatitis Rp 100.000
-Rp 50.000
-24 Mandi Bayi
-Rp 75.000
-25 Pijat Bayi
-Rp 200.000
-26 P3K
-Rp 10.000
-27 Pemeriksaan gigi
-Rp 20.000
-28 Konsultasi
+24 Mandi Bayi Rp 50.000
+25 Pijat Bayi Rp 75.000
+26 P3K Rp 200.000
+27 Pemeriksaan gigi Rp 10.000
+28 Konsultasi Rp 20.000
 
 82
-29 Keterangan Rujukan Dokter Rp 10.000
+29 Keterangan Rujukan Dokter
+Rp 10.000
 30 Perawatan gigi tiruan /gigi palsu
 a. Gigi tiruan Lepasan
 1) Gigi pertama +plat per rahang Rp 800.000
@@ -6253,40 +6165,27 @@ b. Gigi tiruan akar
 3) Pengisian saluran akar Rp 50.000
 4. Pelayanan Tindakan Rawat Inap
 No Jenis Pelayanan Tarif (Rp.)
-Rp 5.000
-1 Injeksi/kali
-Rp 5.000
-2 Tukar Perban
-Rp 15.000
-3 Debridemen Luka
-Rp 10.000
-4 Suction
-Rp 30.000
-5 Terapi Inhalasi Nebulizer
-Rp 50.000
-6 Resusitasi
-Rp 10.000
-7 Pemasangan Kateter
-Rp 5.000
-8 Aff Kateter
-Pemasangan Infus (i.v. line) Pasien diatas 12 th Rp 10.000
-9
-Pemasangan Infus (i.v. line) Pasien dibawah 12 th Rp 15.000
-10
+1 Injeksi/kali Rp 5.000
+2 Tukar Perban Rp 5.000
+3 Debridemen Luka Rp 15.000
+4 Suction Rp 10.000
+5 Terapi Inhalasi Nebulizer Rp 30.000
+6 Resusitasi Rp 50.000
+7 Pemasangan Kateter Rp 10.000
+8 Aff Kateter Rp 5.000
+9 Pemasangan Infus (i.v. line) Pasien diatas 12 th Rp 10.000
+10 Pemasangan Infus (i.v. line) Pasien dibawah 12 th Rp 15.000
 5. Pelayanan Kebidanan dan Neonatal
 No Jenis Pelayanan Tarif (Rp.)
 Paket pemeriksaan Ante Natal Care (ANC)/
-1 Rp 20.000
-kunjungan rumah
+1
+kunjungan rumah Rp 20.000
 Pemeriksaan Post Natal Care (PNC)/Neonatus per
-2 Rp 25.000
-kali kunjungan rumah
-Persalinan normal oleh Bidan Rp 700.000
-3
-Persalinan normal oleh Dokter Rp 800.000
-4
-Rp 175.000
-5
+2
+kali kunjungan rumah Rp 25.000
+3 Persalinan normal oleh Bidan Rp 700.000
+4 Persalinan normal oleh Dokter Rp 800.000
+5 Rp 175.000
 Penanganan tindakan pasca persalinan (misal:
 
 83
@@ -6294,57 +6193,39 @@ Manual Placenta)
 Penanganan pendarahan pasca keguguran,
 6 persalinan pervaginaan dengan tindakan emergensi
 dasar di puskesmas PONED Rp 750.000
-Pelayanan pra rujukan pada komplikasi kebidanan
-7
+7 Pelayanan pra rujukan pada komplikasi kebidanan
 dan Neonatal Rp 125.000
 8 Pemasangan IUD Rp 100.000
 9 Pencabutan IUD Rp 100.000
 10 Pemasangan implant Rp 100.000
 11 Pencabutan Implant Rp 100.000
-Penanganan komplikasi KB pasca persalinan Rp 125.000
-12
-Pelayanan suntik KB Rp 15.000
-13
+12 Penanganan komplikasi KB pasca persalinan Rp 125.000
+13 Pelayanan suntik KB Rp 15.000
 6. Pelayanan Pemeriksaan Penunjang Diagnostik
 I. Pelayanan Diagnostik Elektromedik
 No Jenis Pelayanan Tarif (Rp.)
-EKG Rp 15.000
-1
-USG Rp 25.000
-2
+1 EKG Rp 15.000
+2 USG Rp 25.000
 II. Pelayanan Laboratorium Klinik
 a. Darah rutin
-Jenis Pelayanan Tarif (Rp.)
-No
-Rp 5.000
-1 Esonofil
-Rp 5.000
-2 Eritrosit
-Rp 10.000
-3 Golongan darah
-Rp 10.000
-4 Hematokrit
-Rp 5.000
-5 Hemoglobin
-Rp 5.000
-6 Hitung jenis leukosit
-Rp 5.000
-7 laju endapan darah
-Rp 5.000
-8 Leukosit
-Rp 5.000
-9 Malaria
-Rp 5.000
-10 Masa Pembekuan
-Rp 5.000
-11 Masa Pendarahan
-Rp 5.000
-12 Retuklosit
-Rp 10.000
-13 Thrombosit
+No Jenis Pelayanan Tarif (Rp.)
+1 Esonofil Rp 5.000
+2 Eritrosit Rp 5.000
+3 Golongan darah Rp 10.000
+4 Hematokrit Rp 10.000
+5 Hemoglobin Rp 5.000
+6 Hitung jenis leukosit Rp 5.000
+7 laju endapan darah Rp 5.000
+8 Leukosit Rp 5.000
+9 Malaria Rp 5.000
+10 Masa Pembekuan Rp 5.000
+11 Masa Pendarahan Rp 5.000
+12 Retuklosit Rp 5.000
+13 Thrombosit Rp 10.000
 
 84
-14 Widal test Rp 20.000
+14 Widal test
+Rp 20.000
 15 Darah Rutin Lengkap Rp 30.000
 b. Urine
 No Jenis Pelayanan Tarif (Rp.)
@@ -6356,42 +6237,34 @@ No Jenis Pelayanan Tarif (Rp.)
 c. Facces
 No Jenis Pelayanan Tarif (Rp.)
 1 Bakteri Rp 10.000
-Rp 5.000
-2 Makrokospis
+2 Makrokospis Rp 5.000
 d. Sputum
 No Jenis Pelayanan Tarif (Rp.)
-Rp 10.000
-1 Sputum
+1 Sputum Rp 10.000
 e. Pemeriksaan Napza
 No Jenis Pelayanan Tarif (Rp.)
-Rp 290.000
-1 Pemeriksaan Napza
+1 Pemeriksaan Napza Rp 290.000
 III. Pelayanan Laboratorium Mikrobiologi dan Laboratorium Lainnya
 No Jenis Pelayanan Tarif (Rp.)
-Rp 10.000
-1 Asam urat
-Rp 20.000
-2 Asam urat dengan rapid tesr (stick)
-Rp 15.000
-3 Glukosa darah PP
-Rp 15.000
-4 Glukosa darah puasa
-Glukosa darah sewaktu Rp 15.000
-5
-Rp 20.000
-6 Glukosa darah sewaktu dengan rapid test (stick)
-Rp 15.000
-7 Glukosa toleransi test
-Rp 12.000
-8 Albumin
-Rp 16.500
-9 Alkali Fosfatase
+1 Asam urat Rp 10.000
+2 Asam urat dengan rapid tesr (stick) Rp 20.000
+3 Glukosa darah PP Rp 15.000
+4 Glukosa darah puasa Rp 15.000
+5 Glukosa darah sewaktu Rp 15.000
+6 Glukosa darah sewaktu dengan rapid test (stick) Rp 20.000
+7 Glukosa toleransi test Rp 15.000
+8 Albumin Rp 12.000
+9 Alkali Fosfatase Rp 16.500
 
 85
-10 |Bilirubin Direk/Inderek Rp 12.000
-11 Bilirubin total Rp 12.000
-12 Gamma Gt Rp 16.500
-13 Globulin Rp 12.000
+10 |Bilirubin Direk/Inderek
+Rp 12.000
+11 Bilirubin total
+Rp 12.000
+12 Gamma Gt
+Rp 16.500
+13 Globulin
+Rp 12.000
 14 Protein total Rp 12.000
 15 SGOT Rp 20.000
 16 SGPT Rp 20.000
@@ -6401,83 +6274,60 @@ Rp 16.500
 20 Ureum Rp 12.000
 21 Cholesterol HDL Rp 20.000
 22 Cholesterol LDL Rp 20.000
-Cholesterol total Rp 20.000
-23
-Cholesterol Total dengan rapid test (Stick) Rp 25.000
-24
-Rp 22.000
-25 Trigliserida
-Rp 54.000
-26 Dangue Blot IgG
-Rp 54.000
-27 Dangue Blot IgM
-Rp 5.000
-28 Sediaan Langsung Pewarnaan BTA
-Rp 5.000
-29 Sediaan Langsung Pewarnaan Garam
+23 Cholesterol total Rp 20.000
+24 Cholesterol Total dengan rapid test (Stick) Rp 25.000
+25 Trigliserida Rp 22.000
+26 Dangue Blot IgG Rp 54.000
+27 Dangue Blot IgM Rp 54.000
+28 Sediaan Langsung Pewarnaan BTA Rp 5.000
+29 Sediaan Langsung Pewarnaan Garam Rp 5.000
 IV. Rapid Antigen
 No Jenis Pelayanan Tarif (Rp.)
-Rp 109.000
-1 RDT-Ag
+1 RDT-Ag Rp 109.000
 V. Pelayanan Pemeriksaan Anak dan Imunisasi
-Jenis Pelayanan Tarif (Rp.)
-No
-Rp 10.000
-1 Pengobatan dan Konsultasi
-Rp 15.000
-2 Imunisasi
+No Jenis Pelayanan Tarif (Rp.)
+1 Pengobatan dan Konsultasi Rp 10.000
+2 Imunisasi Rp 15.000
 VI. Pelayanan KIA dan KB
 No Jenis Pelayanan Tarif (Rp.)
-Rp 10.000
-1 Konseling KB
-Rp 20.000
-2 Imunisasi catin dan ibu hamil
-Rp 15.000
-3 Plano test
+1 Konseling KB Rp 10.000
+2 Imunisasi catin dan ibu hamil Rp 20.000
+3 Plano test Rp 15.000
 
 86
-4 Reduksi urine Rp 10.000
-5 Protein urine Rp 10.000
-6 HbsAg Rp 40.000
-7 Pemeriksaan sifilis Rp 40.000
+4 Reduksi urine
+Rp 10.000
+5 Protein urine
+Rp 10.000
+6 HbsAg
+Rp 40.000
+7 Pemeriksaan sifilis
+Rp 40.000
 7. Pelayanan Pengujian Kesehatan
 Tarif Kir Kesehatan tidak termasuk jasa pemeriksaan penunjang
 pelayanan
 No Jenis Pelayanan Tarif (Rp.)
 1 Kir Kesehatan
-Rp 5.000
-a. Kir Pelajar / Mahasiswa
+a. Kir Pelajar / Mahasiswa Rp 5.000
 b. Kir Umum Rp 15.000
-Rp 50.000
-c. Klir Haji
+c. Klir Haji Rp 50.000
 Pemeriksaan Visum et Repertum (visum luar orang
-2 Rp 100.000
-hidup)
-Pemeriksaan visum et Repertum (visum luar orang
-3 Rp 150.000
-mati)
+2
+hidup) Rp 100.000
+3 Pemeriksaan visum et Repertum (visum luar orang
+mati) Rp 150.000
 8. Pelayanan Komunikasi Informasi dan Edukasi (KIE)
 No Jenis Pelayanan Tarif (Rp.)
-Rp 30.000
-1 Konseling Jiwa
-Rp 5.000
-2 Konseling reproduksi remaja
-Rp 10.000
-3 Konsultasi kesehatan lingkungan
-Rp 10.000
-4 konseling promkes
-Rp 10.000
-5 Konseling Gizi
-Rp 50.000
-6 Spa Bayi
-Rp 50.000
-7 Pemeriksaan Nifas
-Rp 40.000
-4 Visum et repertum
-Rp 230.000
-8 Injeksi ABU
-Rp 100.000
-9 Injeksi ATS
+1 Konseling Jiwa Rp 30.000
+2 Konseling reproduksi remaja Rp 5.000
+3 Konsultasi kesehatan lingkungan Rp 10.000
+4 konseling promkes Rp 10.000
+5 Konseling Gizi Rp 10.000
+6 Spa Bayi Rp 50.000
+7 Pemeriksaan Nifas Rp 50.000
+4 Visum et repertum Rp 40.000
+8 Injeksi ABU Rp 230.000
+9 Injeksi ATS Rp 100.000
 
 87
 B. PELAYANAN KEBERSIHAN
@@ -6495,7 +6345,8 @@ keatas)
 5. Lain-lain tempat tinggal Rp. 6.000/bulan
 2 Rumah dan 1. Rumah Sangat Sederhana Rp. 10.000/bulan
 Memiliki Tempat (s 36 m²)
-Usaha 2. Rumah Sederhana (36 s/d Rp. 15.000/bulan
+Usaha
+2. Rumah Sederhana (36 s/d Rp. 15.000/bulan
 a. Usaha Dagang 54 m²)
 3. Rumah Menengah (54 s/d Rp. 25.000/bulan
 120 m²]
@@ -6505,26 +6356,19 @@ b. Home Industri 1. Rumah Sangat Sederhana Rp. 15.000/ bulan
 (36 s/d 54 m2)
 3. Rumah Menengah (54 s/d Rp. 50.000/ bulan
 120 m²)
-Apartemen/ Per Unit Rp. 15.000/bulan
-3
+3 Apartemen/ Per Unit Rp. 15.000/bulan
 rumah susun
 milik (rusunami)
-1. Kecil ( \leq 50 orang) Rp. 150.000/bulan
-4 Asrama
+4 Asrama 1. Kecil ( \leq 50 orang) Rp. 150.000/bulan
 2. Sedang (51 s/d 100 orang) Rp. 300.000/bulan
 3. Besar (\geq 100 s/d 200 Rp. 500.000/bulan
-1. Jumlah Kamar \leq 10 Rp. 200.000/bulan
-5 Homestay
+5 Homestay 1. Jumlah Kamar \leq 10 Rp. 200.000/bulan
 2. Jumlah Kamar 210 Rp.350.000/bulan
-Rumah Susun Sewa 1. Pemerintah/unit Rp. 15.000/bulan
-6
+6 Rumah Susun Sewa 1. Pemerintah/unit Rp. 15.000/bulan
 2. Swasta/unit Rp. 12.000/bulan
-Rumah Petak Per Unit Rp. 10.000/bulan
-7
-Kos-Kosan Per Kamar Rp. 5.000/bulan
-8
-1. Kecil ( \leq100 m²) Rp. 60.000/bulan
-9 Mini Market
+7 Rumah Petak Per Unit Rp. 10.000/bulan
+8 Kos-Kosan Per Kamar Rp. 5.000/bulan
+9 Mini Market 1. Kecil ( \leq100 m²) Rp. 60.000/bulan
 2. Sedang (101 s/d 300 m²) Rp. 150.000/bulan
 3. Besar (\geq 301 s/d 400 m²) Rp. 300.000/bulan
 4. Satu Lantai Rp. 50.000/bulan
@@ -8165,13 +8009,10 @@ XIV. Semen
 5. Kehalusan semen Rp. 17.100/benda uji
 6. Kadar air Rp. 2.200/benda uji
 7. Ketetapan bentuk/buah Rp. 4.800/benda uji
-8. Bobot Rp.
-2.400/benda uji
+8. Bobot Rp. 2.400/benda uji
 XV. Agregat
-1. Abrasi
-Rp. 13.000/benda uji
-2. Gradasi
-Rp. 11.900/benda uji
+1. Abrasi Rp. 13.000/benda uji
+2. Gradasi Rp. 11.900/benda uji
 3. Berat jenis Rp. 11.900/benda uji
 4. Berat isi Rp. 6.400/benda uji
 5. Kadar Lumpur Rp. 6.400/benda uji
@@ -8193,17 +8034,14 @@ XVII. Besi
 1. Kuat tarik Rp. 6.900/benda uji
 2. Kuat tekan Rp. 6.900/benda uji
 XVIII. Pengeboran Beton
-Pemetaan
-Rp. 31.200/benda uji
+Pemetaan Rp. 31.200/benda uji
 XIX. Tanah (bahan jalan)
-1. Kadar air Rp.
-4.100/benda uji
+1. Kadar air Rp. 4.100/benda uji
 2. Berat jenis Rp. 6.200/benda uji
 3. Allerberg limit Rp. 8.300/benda uji
 4. Analisa sarinagan Rp. 6.200/benda uji
 5. Pmadatan standar Rp. 31.800/benda uji
-6. Pemadatan modified
-Rp. 41.600/benda uji
+6. Pemadatan modified Rp. 41.600/benda uji
 7. C.B.R standard Rp. 35.700/benda uji
 8. C.B.R modified Rp. 36.400/benda uji
 XX. Aregat
@@ -8212,8 +8050,7 @@ XX. Aregat
 agregat kasar
 3. Berat jenis dan penyerapan Rp. 14.300/benda uji
 agregat halus
-4. Berat isi Rp.
-5.700/benda uji
+4. Berat isi Rp. 5.700/benda uji
 5. Kelekatan terhadap aspal Rp. 8.800/benda uji
 
 34
@@ -8235,8 +8072,7 @@ XXII. Ubin Semen
 2. Penyerapan Rp. 2.200/benda uji
 3. Berat isi Rp. 2.200/benda uji
 4. Keral lentur Rp. 5.300/benda uji
-5. Keausa Rp.
-1.700/benda uji
+5. Keausa Rp. 1.700/benda uji
 6. Ukuran
 XXIII. Bak Cetak Tras Kapur
 1. Kadar air Rp. 2.200/benda uji
@@ -8270,8 +8106,7 @@ mekanik
 6. Impact Rp. 300/benda uji
 7. Penyerapan air Rp. 1.800/benda uji
 8. Perubahan ukuran Rp. 1.900/benda uji
-9. Titik kelunakan Rp.
-700/benda uji
+9. Titik kelunakan Rp. 700/benda uji
 10. Kerapatan air Rp. 200/benda uji
 11. Visual
 XXVIII. Clining Kramik
@@ -8549,8 +8384,7 @@ IV. LINGKUNGAN
 2. Air limbah rumah sakit Parameter 375.000,-
 3. Limbah rumah tangga I Parameter 315.000,-
 4. Limbah rumah tangga II Parameter 196.000,-
-5. Kebisingan Lingkungan (Metoda
-Parameter 150.000,-
+5. Kebisingan Lingkungan (Metoda Parameter 150.000,-
 Pemeriksaan : Sound Level Meter)
 6. Pestisida Parameter 200.000,-
 7. Bakteri Udara Parameter 100.000,-
@@ -8682,24 +8516,19 @@ Indeks Bobot Indeks
 Fungsi Fungsi Klasifikasi Parameter Parameter Parameter
 (lf) (bp) (Ip)
 a. Sederhana 1
-Usaha 0,7 Kompleksitas 0,3 b. Tidak
-2
+Usaha 0,7 Kompleksitas 0,3 b. Tidak 2
 Sederhana
 Usaga a. Non 1
 (UMKM- 0,5 Permanensi 0,2 Permanen
 Prototipe) b. Permanen 2
 Hunian
 a. <100m2
-dan <2 0,15
-*)
-Lantai
-*) Mengikuti Mengikuti
-b. >100m2 Tabel
-Ketinggian Tabel
-dan >2 0,5
-0,17 Koefisien Koefisien
-Lantai Jumlah Lantai
-Jumlah
+dan <2 0,15 *)
+Lantai *) Mengikuti Mengikuti
+b. >100m2 Tabel Tabel
+Ketinggian 0,5
+dan >2 0,17 Koefisien Koefisien
+Lantai Jumlah Lantai Jumlah
 Keagamaan 0 Lantai
 Fungsi
 1
@@ -8707,7 +8536,8 @@ Khusus
 Sosial
 0,3
 Budaya 0
-Ganda/ a. Negara
+a. Negara
+Ganda/
 Faktor Kepemilikan (Fm) b. Perorangan
 Campuran
 /Badan
@@ -8734,41 +8564,27 @@ Basemen 1 lapis 1,197 33 1,704
 1 1 34 1,713
 2 1,090 35 1,722
 3 1,120 36 1,730
-4 1,135 37
-1,738
+4 1,135 37 1,738
 5 1,162 38 1,746
 6 1,197 39 1,754
-7 1,236 40
-1,761
-8 1,265 41
-1,768
-9 1,299 42
-1,775
+7 1,236 40 1,761
+8 1,265 41 1,768
+9 1,299 42 1,775
 10 1,333 43 1,782
 11 1,364 44 1,789
 12 1,393 45 1,795
 13 1,420 46 1,801
-14 1,445 47
-1,807
+14 1,445 47 1,807
 15 1,468 48 1,813
-16 1,489 49
-1,818
-17 1,508 50
-1,823
-18 1,525 51
-1,828
-19 1,541 52
-1,833
-20 1,556 53
-1,837
-21 1,570 54
-1,841
-22 1,584 55
-1,845
-23 1,597 56
-1,849
-24 1,610 57
-1,853
+16 1,489 49 1,818
+17 1,508 50 1,823
+18 1,525 51 1,828
+19 1,541 52 1,833
+20 1,556 53 1,837
+21 1,570 54 1,841
+22 1,584 55 1,845
+23 1,597 56 1,849
+24 1,610 57 1,853
 25 1,622 58 1,856
 26 1,634 59 1,859
 27 1,645 60 1,862
@@ -8861,7 +8677,8 @@ II. PRASARANA BANGUNAN GEDUNG
 Indeks Prasarana Bangunan Gedung (I)
 Harga Satuan Rusak Berat/ Rusak Sedang/
 No Jenis Prasarana Bangunan Retribusi Prasarana Pembang Pekerjaan Pekerjaan
-(HSPBG) unan Konstruksi Konstruksi Sebesar
+unan Konstruksi Konstruksi Sebesar
+(HSPBG)
 Baru Sebesar 65% Dari 45% Dari
 Bangunan Gedung Bangunan Gedung
 2 3 4 5 6 7
@@ -8873,8 +8690,7 @@ Rp. 3.000/m 1,00 0,65 x50% = 0,325 0,45 x 50% = 0,225
 kaveling/persil
 Konstruksi penanda Gapura Rp. 25.000/m2 1,00 0,65 x50% = 0,325 0,45 x 50% = 0,225
 2
-masuk lokasi
-Gerbang Rp. 25.000/m² 1,00 0,65 x50% = 0,325 0,45 x 50% = 0,225
+masuk lokasi Gerbang Rp. 25.000/m² 1,00 0,65 x50% = 0,325 0,45 x 50% = 0,225
 Jalan Rp. 3.000/m2 1,00 0,65 x50% = 0,325 0,45 x 50% = 0,225
 Lapangan Upacara Rp. 3.000/m2 1,00 0,65 x50% = 0,325 0,45 x 50% = 0,225
 3 Konstruksi perkerasan
@@ -8898,12 +8714,12 @@ Rp. 25.000/m2 1,00 0,65 x50% = 0,325 0,45 x 50% = 0,225
 Indeks Prasarana Bangunan Gedung (I)
 Harga Satuan Rusak Berat/ Rusak Sedang/
 No Jenis Prasarana Bangunan Retribusi Prasarana Pembang Pekerjaan Pekerjaan
-(HSPEC) unan Konstruksi Konstruksi Sebesar
+unan Konstruksi Konstruksi Sebesar
+(HSPEC)
 Baru Sebesar 65% Dari 45% Dari
 Bangunan Gedung Bangunan Gedung
 1 2 3 4 5 6 7
-Konstruksi penghubung
-Rp. 25.000/m2 0,65 x50% = 0,325 0,45 x 50% = 0,225
+Konstruksi penghubung Rp. 25.000/m2 0,65 x50% = 0,325 0,45 x 50% = 0,225
 8 (jembatan penyebrangan 1,00
 orang/barang)
 Konstruksi penghubung
