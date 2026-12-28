@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/85895/Perda%20No%2021.pdf
 sha256: 679b75bb5265595f752a7d1a27f0970cc03620c56f38738ca74ed599a8989430
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 5
+sheets: {1: 29, 2: 32, 3: 28, 4: 26}
 quality:
   words: 1239
   known: 0.964
