@@ -3162,8 +3162,8 @@ insisi/kunjungan
 -73-
 C. TARIF TINDAKAN POLIKLINIK/OK, GAWAT DARURAT DAN RAWAT INAP
 JASA JASA
-TARIF
-NO URAIAN SARANA PELAYANAN
+NO TARIF
+URAIAN SARANA PELAYANAN
 (Rp)
 (Rp) (Rp)
 1 Debridement (rawat luka) 5.000 10.000 15.000
@@ -3198,14 +3198,14 @@ Pemasangan Naso Gastric Tube
 14 Perawatan luka bakar grade 2 5.000 35.000 40.000
 15 Perawatan luka bakar grade 3 5.000 45.000 50.000
 16 Reposisi Tulang Sendi 5.000 25.000 30.000
-Fiksasi Eksterna/Pemasangan 20.000
-17 5.000 15.000
+Fiksasi Eksterna/Pemasangan
+17 5.000 15.000 20.000
 spalak atau bidai
-Pemakaian Oksigen 1 jam 10.000 15.000
-18 5.000
+Pemakaian Oksigen 1 jam
+18 5.000 10.000 15.000
 pertama
-Pemakaian Oksigen setiap jam 5.000 10.000
-19 5.000
+Pemakaian Oksigen setiap jam
+19 5.000 5.000 10.000
 berikutnya
 20 Suction (penyedotan) 30.000 40.000 70.000
 21 Pemakaian nebulizer tiap kali 5.000 20.000 25.000
@@ -3213,13 +3213,13 @@ berikutnya
 23 Bedah Minor 20.000 80.000 100.000
 24 Sirkumsisi 20.000 230.000 250.000
 25 Cross Insisi/Insisi Silang 5.000 15.000 20.000
-Ekstraksi kuku (pencabutan 25.000
-26 5.000 20.000
+Ekstraksi kuku (pencabutan
+26 5.000 20.000 25.000
 kuku)
 27 Perawatan Luka 10.000 25.000 35.000
 28 Tindik Telinga 5.000 10.000 15.000
-Pelepasan/pencabutan hecting 10.000
-29 3.000 7.000
+Pelepasan/pencabutan hecting
+29 3.000 7.000 10.000
 (jahitan luka)
 30 Pencabutan kateter urine 3.000 7.000 10.000
 31 Pencabutan infus/aff infus 3.000 7.000 10.000
@@ -3227,7 +3227,8 @@ Pelepasan/pencabutan hecting 10.000
 
 -74-
 33 Ganti verban 3.000 5.000 8.000
-34 Visite dokter 5.000 10.000 15.000
+34 Visite dokter 5.000 10.000
+15.000
 Pelayanan Asuhan
 35 2.500 7.500 10.000
 keperawatan/Asuhan kebidanan
@@ -3247,63 +3248,43 @@ NO URAIAN SARANA PELAYANAN
 (Rp) (Rp)
 1 Pemeriksaan kehamilan (ANC) 5.000 50.000 55.000
 2 Pemeriksaan ultrasonografi (USG) 40.000 100.000 140.000
-Pengambilan PAPSMEAR 25.000 50.000 75.000
-3
-Pengambilan SHK 10.000 25.000 35.000
-4
-Pelayanan MTBS/MTBM 10.000 25.000 35.000
-5
-10.000 25.000 35.000
-6 Pelayanan SDIDTK
-Imunisasi TT Bumil 5.000 10.000 15.000
-7
-Suntikan KB Jangka Waktu 3 15.000 25.000
-8 10.000
+3 Pengambilan PAPSMEAR 25.000 50.000 75.000
+4 Pengambilan SHK 10.000 25.000 35.000
+5 Pelayanan MTBS/MTBM 10.000 25.000 35.000
+6 Pelayanan SDIDTK 10.000 25.000 35.000
+7 Imunisasi TT Bumil 5.000 10.000 15.000
+Suntikan KB Jangka Waktu 3
+8 10.000 15.000 25.000
 Bulan
-Suntikan KB Jangka Waktu 1 20.000 35.000
-9 15.000
+Suntikan KB Jangka Waktu 1
+9 15.000 20.000 35.000
 Bulan
-1.500 8.500 10.000
-10 Pil KB
-Konsultasi KB 3.000 7.000 10.000
-11
-5.000 10.000 15.000
-12 Perawatan payudara
-5.000 10.000 15.000
-13 Perawatan luka perineum
-50.000 100.000 150.000
-14 Permasangan IUD
-20.000 100.000 120.000
-15 Pencabutan IUD
-40.000 65.000 105.000
-16 Pemasangan Implan
-40.000 65.000 105.000
-17 Pencabutan Implan
-10.000 20.000 30.000
-18 IVA Test
-25.000 30.000 55.000
-19 Pengambilan PAP Smear
-Pemeriksaan dalam dan Vulva 5.000 15.000 20.000
-20
+10 Pil KB 1.500 8.500 10.000
+11 Konsultasi KB 3.000 7.000 10.000
+12 Perawatan payudara 5.000 10.000 15.000
+13 Perawatan luka perineum 5.000 10.000 15.000
+14 Permasangan IUD 50.000 100.000 150.000
+15 Pencabutan IUD 20.000 100.000 120.000
+16 Pemasangan Implan 40.000 65.000 105.000
+17 Pencabutan Implan 40.000 65.000 105.000
+18 IVA Test 10.000 20.000 30.000
+19 Pengambilan PAP Smear 25.000 30.000 55.000
+20 Pemeriksaan dalam dan Vulva
+5.000 15.000 20.000
 Higiene
-Paket persalinan normal ditolong 200.000 500.000 700.000
-21
+21 Paket persalinan normal ditolong
+200.000 500.000 700.000
 Bidan
-Paket persalinan normal ditolong 250.000 650.000 900.000
-22
+22 Paket persalinan normal ditolong
+250.000 650.000 900.000
 Dokter
 Penanganan bayi dengan
-komplikasi (Termasuk resusitasi 50.000 100.000 150.000
-23
+23 komplikasi (Termasuk resusitasi 50.000 100.000 150.000
 dan lainnya)
-35.000 65.000 100.000
-24 Penggunaan inkubator perhari
-25.000 50.000 75.000
-25 Hecting vulva vagina
-3.000 12.000 15.000
-26 Perawatan tali pusat
-5.000 20.000 25.000
-27 Memandikan Bayi
+24 Penggunaan inkubator perhari 35.000 65.000 100.000
+25 Hecting vulva vagina 25.000 50.000 75.000
+26 Perawatan tali pusat 3.000 12.000 15.000
+27 Memandikan Bayi 5.000 20.000 25.000
 
 -75-
 28 Pemasangan kateter 5.000 25.000 30.000
@@ -3640,8 +3621,7 @@ IMMUNOSEROLOGIS
 35 CA15 3 200.000 50.000 250.000
 36 CA 19 9 200.000 50.000 250.000
 37 CA 125 100.000 50.000 150.000
-38 Beta HCG 200.000 100.000
-300.000
+38 Beta HCG 200.000 100.000 300.000
 39 Chikungunya IgM 200.000 50.000 250.000
 
 -81-
@@ -3689,16 +3669,16 @@ dr/drg Pemeriksaan
 b) Konsul ke Per
 (Poliklinik lain) 3.000 12.000 15.000 Pemeriksaan
 dr/drg
-c) Pemeriksaan
-5.000 20.000 25.000 ft
+c) Pemeriksaan 25.000 ft
+5.000 20.000
 dokter ahli Pemeriksaan
 Pelayanan Sore/Malam hari
 a) Pemeriksaan Per
 4.000 16.000 20.000
 dr/drg Pemeriksaan
 b) Pemeriksaan
-dokter ahli 35.000 Per
-7.000 28.000
+35.000 Per
+dokter ahli 7.000 28.000
 Pemeriksaan
 2 Tindakan
 Tumpatan
@@ -3803,8 +3783,8 @@ Hecting Ginggiva 11 Per
 Pemasangan arch Per
 450.000 300.000 750.000
 bar Tindakan
-Per
-Replantasi 250.000 300.000 550.000
+550.000 Per
+Replantasi 250.000 300.000
 Tindakan
 Per
 Reposisi
@@ -3819,17 +3799,17 @@ Papsmear Tindakan
 Per
 Vagina Toucher 15.000 30.000 45.000
 Tindakan
-Rectal Toucher Per
-15.000 30.000 45.000
+Per
+Rectal Toucher 15.000 30.000 45.000
 Tindakan
 Imunisasi TT ibu Per
 3.000 7.000 10.000
 hamil Tindakan
-Suntikan KB Per
-3.000 7.000 10.000
+Per
+Suntikan KB 3.000 7.000 10.000
 Tindakan
-Cross Incisi Per
-65.000 30.000 95.000
+Per
+Cross Incisi 65.000 30.000 95.000
 Tindakan
 Perawatan Luka Per
 30.000 10.000 40.000
@@ -3837,27 +3817,26 @@ Bakar <10% Tindakan
 Perawatan luka Per
 40.000 15.000 55.000
 bakar < 10%-20% Tindakan
-Perawatan Luka
-45.000 Per
-20.000 65.000
+Perawatan Luka Per
+45.000 20.000 65.000
 Bakar 20%-30% Tindakan
-Kateterisasi Urethra 17.500 Per
-15.000 32.500
+Per
+Kateterisasi Urethra 17.500 15.000 32.500
 Tindakan
 Wound Toilet Per
 22.000 18.000 40.000
 /Ganti Verband Tindakan
-Buka Gips Per
-20.000 55.000 75.000
+Per
+Buka Gips 20.000 55.000 75.000
 Tindakan
-Aff hecting Per
-22.500 15.000 37.500
+Per
+Aff hecting 22.500 15.000 37.500
 Tindakan
-Ekstraksi kuku Per
-50.000 70.000 120.000
+Per
+Ekstraksi kuku 50.000 70.000 120.000
 Tindakan
-Incisi Abces 75.000 Per
-70.000 145.000
+Per
+Incisi Abces 75.000 70.000 145.000
 Tindakan
 
 -84-
@@ -4085,32 +4064,32 @@ Tindakan
 
 -87-
 Tindakan
-Per
-Akupuntur 11 - 20 18.000 42.000 60.000
+60.000 Per
+Akupuntur 11 - 20 18.000 42.000
 Tindakan
 Jarum
 Tindakan
-Akupuntur 19.500 45.500 65.000 
-Tindakan
+19.500 45.500 65.000 
+Akupuntur Tindakan
 > 20 Jarum
 Tindakan
-Akupuntur Per
-21.000 39.000 60.000
+Akupuntur 60.000 Per
+21.000 39.000
 1 – 10 Jarum + Tindakan
 Electro Stimulator
 Tindakan
-Akupuntur 11 – 20
-24.500 45.500 70.000 
+Akupuntur 11 – 20 70.000 
+24.500 45.500
 Jarum + Electro Tindakan
 Stimulator
 Tindakan
-Akupuntur
-26.250 48.750 75.000 ,
+Akupuntur 75.000 ,
+26.250 48.750
 > 20 Jarum + Tindakan
 Electro Stimulator
 Tindakan
-Akupuntur
-21.000 39.000 60.000 *
+Akupuntur 60.000 *
+21.000 39.000
 1 – 10 Jarum + Tindakan
 TDP
 Tindakan
@@ -4122,21 +4101,15 @@ Jarum + TDP
 Terapi Moksibusi 6.000 14.000 20.000 Per Batang
 JASA
 JENIS TARIF
-No SARANA PELAYANAN
-PELAYANAN SATUAN
-(Rp)
+No SARANA PELAYANAN SATUAN
+PELAYANAN (Rp)
 (Rp) (Rp)
 1 Akomodasi Rawat Inap
-a. Kelas III 50.000 50.000
-Per Hari
-b. Kelas II 80.000
-80.000 Per Hari
-c. Kelas I 120.000 120.000
-Per Hari
-d. VIP 200.000
-200.000 Per Hari
-e. Paviliun 250.000 250.000
-Per Hari
+a. Kelas III 50.000 50.000 Per Hari
+b. Kelas II 80.000 80.000 Per Hari
+c. Kelas I 120.000 120.000 Per Hari
+d. VIP 200.000 200.000 Per Hari
+e. Paviliun 250.000 250.000 Per Hari
 f. High Care Unit 150.000 150.000 Per Hari
 g. Intensive Care
 200.000 200.000 Per Hari
@@ -4144,13 +4117,12 @@ Unit
 h.Ruang
 120.000 120.000 Per Hari
 Perinatologi
-i. Isolasi 50.000
-50.000 Per Hari
+i. Isolasi 50.000 50.000 Per Hari
 j. Kamar Tindakan Per
 15.000 15.000
-UGD
-Kunjungan
-k. Recovery Room 100.000 100.000 Per
+UGD Kunjungan
+100.000 Per
+k. Recovery Room 100.000
 Kunjungan
 
 -88-
@@ -4166,18 +4138,18 @@ c. Konsul 50.000 50.000 Per Hari
 Punctie Per
 85.000 70.000 155.000
 kuldosintesis Tindakan
-Insersi IUD Per
-35.000 80.000 115.000
+Per
+Insersi IUD 35.000 80.000 115.000
 Tindakan
 Ekstraksi IUD 30.000 80.000 110.000 
 Tindakan
 Insresi Implant 40.000 80.000 120.000 
 Tindakan
-Ekstraksi implant 40.000 125.000 Per
-85.000
+125.000 Per
+Ekstraksi implant 40.000 85.000
 Tindakan
-Ekstraksi polip Per
-75.000 125.000 200.000
+Ekstraksi polip 200.000 Per
+75.000 125.000
 cervix Tindakan
 Injeksi 2.000 2.000 10
 Tindakan
@@ -4187,11 +4159,11 @@ Observasi pasien 20.000 25.000 45.000 *
 Tindakan
 Induksi Partus 55.000 85.000 140.000 
 Tindakan
-Partus Fisiologis 200.000 Per
-500.000 700.000
+Per
+Partus Fisiologis 200.000 500.000 700.000
 Tindakan
-Partus Patologis 250.000 750.000 Per
-1.000.000
+Per
+Partus Patologis 250.000 750.000 1.000.000
 Tindakan
 Vacum ekstraksi 120.000 350.000 470.000 
 Tindakan
@@ -4203,24 +4175,25 @@ vagina Tindakan
 Rawat luka
 15.000 10.000 25.000 
 perineum
-Tampon Vagina
-35.000 65.000 100.000 
+Tampon Vagina 100.000 
+35.000 65.000
 Tindakan
 Pemasangan
 30.000 65.000 95.000 565
 Laminaria Tindakan
-Pemasangan CPAP 140.000 130.000 270.000 Per
+Per
+Pemasangan CPAP 140.000 130.000 270.000
 Tindakan
-Pemasangan
-10.000 15.000 25.000 Per
+Pemasangan Per
+10.000 15.000 25.000
 Suppositoria Tindakan
-Pemasangan infus 50.000 Per
-5.000 55.000
+Per
+Pemasangan infus 50.000 5.000 55.000
 Tindakan
 
 -89-
-Pemasangan Per
-55.000 15.000 70.000
+Pemasangan 70.000 Per
+55.000 15.000
 kateter biasa Tindakan
 Pemasangan Per
 55.000 75.000 125.000
@@ -4232,8 +4205,8 @@ Pemasangan Per
 55.000 10.000 65.000
 transfusi Tindakan
 Pemasangan
-Per
-nasogastric tube 45.000 15.000 60.000
+60.000 Per
+nasogastric tube 45.000 15.000
 Tindakan
 (NGT)
 Pemasangan Per
@@ -4269,55 +4242,55 @@ Mitela Tindakan
 Canulasi Vena Per
 35.000 60.000 95.000
 Perifer Tindakan
-Perawatan infuse Per
-5.000 6.000 11.000
+Per
+Perawatan infuse 5.000 6.000 11.000
 Tindakan
-Perawatan kateter Per
-5.000 6.000 11.000
+11.000 Per
+Perawatan kateter 5.000 6.000
 Tindakan
-Perawatan NGT Per
-5.000 6.000 11.000
+Per
+Perawatan NGT 5.000 6.000 11.000
 Tindakan
 Perawatan Per
 15.000 10.000 25.000
 payudara Tindakan
-Perawatan tali
-20.000 Per
-10.000 30.000
+Perawatan tali Per
+20.000 10.000 30.000
 pusat Tindakan
-Aff infus 5.000 Per
-5.000 10.000
+Per
+Aff infus 5.000 5.000 10.000
 Tindakan
-Aff kateter Per
-7.000 5.000 12.000
+Per
+Aff kateter 7.000 5.000 12.000
 Tindakan
-Aff hecting Per
-22.500 15.000 37.500
+Per
+Aff hecting 22.500 15.000 37.500
 Tindakan
-Aff NGT Per
-5.000 7.000 12.000
+Per
+Aff NGT 5.000 7.000 12.000
 Tindakan
 
 -90-
 Aff drain 25.000 7.000 32.000 
 Tindakan
-Aff ETT Per
-15.000 33.000 48.000
+Per
+Aff ETT 15.000 33.000 48.000
 Tindakan
-Aff kateter Per
-15.000 33.000 48.000
+Aff kateter 48.000 Per
+15.000 33.000
 epidural Tindakan
 Aff CVP/PICC 15.000 33.000 48.000 
-Personal hygine 10.000 Per
-20.000 30.000
+30.000 Per
+Personal hygine 10.000 20.000
 Tindakan
-Memandikan bayi 5.000 5.000 10.000 Per
+10.000 Per
+Memandikan bayi 5.000 5.000
 Tindakan
-Ganti Verband
-70.000 30.000 100.000 Per
+Ganti Verband Per
+70.000 30.000 100.000
 Post Operasi Tindakan
-Ganti verband 22.000 Per
-18.000 40.000
+40.000 Per
+Ganti verband 22.000 18.000
 Tindakan
 Kuretage 100.000 250.000 350.000 
 Tindakan
@@ -4334,28 +4307,32 @@ narkose tungkai 500.000 100.000 600.000
 atas
 Pasang gips tanpa
 narkose tungkai 800.000 200.000 1.000.000 
-bawah Tindakan
+Tindakan
+bawah
 Punctie Ascites 150.000 200.000 350.000 
 Tindakan
 Punctie Pleura 150.000 200.000 350.000 
 Tindakan
-Nebulizer 60.000 Per
-40.000 100.000
+Per
+Nebulizer 60.000 40.000 100.000
 Tindakan
-Suction 20.000 Per
-10.000 30.000
+Per
+Suction 20.000 10.000 30.000
 Tindakan
-Perawatan bayi
-85.000 70.000 155.000 Per
+Perawatan bayi Per
+85.000 70.000 155.000
 dengan inkubator Tindakan
-Fototerapi 70.000 45.000 115.000 Per
+Per
+Fototerapi 70.000 45.000 115.000
 Tindakan
-Infant Warmer 50.000 10.000 60.000 Per
+Per
+Infant Warmer 50.000 10.000 60.000
 Tindakan
-Aspirasi Hematom 100.000 45.000 145.000 Per
+Per
+Aspirasi Hematom 100.000 45.000 145.000
 Tindakan
-Embriotomi 100.000 300.000 Per
-400.000
+Embriotomi Per
+100.000 300.000 400.000
 Tindakan
 
 -91-
@@ -4435,11 +4412,11 @@ Blast Punctie 30.000 50.000 80.000 (*
 Tindakan
 
 -92-
-Per
-Cuci lambung 60.000 20.000 80.000
+80.000 Per
+Cuci lambung 60.000 20.000
 Tindakan
-Incisi herdeolum Per
-20.000 40.000 60.000
+Per
+Incisi herdeolum 20.000 40.000 60.000
 Tindakan
 Eksplorasi luka Per
 20.000 50.000 70.000
@@ -4450,20 +4427,20 @@ amputasi Tindakan
 Ekstraksi batu di Per
 50.000 150.000 200.000
 muara urethra Tindakan
-Kauterisasi Per
-35.000 20.000 55.000
+Per
+Kauterisasi 35.000 20.000 55.000
 Tindakan
-Rawat luka DM Per
-30.000 25.000 55.000
+Per
+Rawat luka DM 30.000 25.000 55.000
 Tindakan
-Skin Tes Per
-5.000 10.000 15.000
+Per
+Skin Tes 5.000 10.000 15.000
 Tindakan
-Bebat Tekan Per
-5.000 10.000 15.000
+Per
+Bebat Tekan 5.000 10.000 15.000
 Tindakan
-Irigasi Mata Per
-15.000 5.000 20.000
+Per
+Irigasi Mata 15.000 5.000 20.000
 Tindakan
 Pengaturan nutrisi Per
 10.000 40.000 50.000
@@ -4477,11 +4454,11 @@ enteral Tindakan
 Pemberian nutrisi Per
 45.000 50.000 95.000
 parenteral Tindakan
-Balance cairan 10.000 Per
-30.000 40.000
+Balance cairan Per
+10.000 30.000 40.000
 Tindakan
-Balance analgesia 10.000 Per
-30.000 40.000
+Per
+Balance analgesia 10.000 30.000 40.000
 Tindakan
 Injeksi kateter Per
 30.000 25.000 55.000
@@ -4489,14 +4466,15 @@ epidural Tindakan
 Brandt Draft Per
 35.000 70.000 105.000
 Manuver Tindakan
-Epidural Injeksi 250.000 480.000 Per
-230.000
+480.000 Per
+Epidural Injeksi 250.000 230.000
 Tindakan
-Triger Point Injeksi 135.000 125.000 260.000 Per
+Triger Point Injeksi 135.000 260.000 Per
+125.000
 Tindakan
 Steallate Ganglion
-Block (SGB) 200.000 380.000 Per
-180.000
+380.000 Per
+Block (SGB) 200.000 180.000
 Tindakan
 Injeksi
 
@@ -4705,12 +4683,12 @@ Colon In Loop
 
 -96-
 Follow
-Per
-Throught/Usus 234.000 156.000 390.000
+390.000 Per
+Throught/Usus 234.000 156.000
 Pemeriksaan
 Halus
-Cystography/Ur
-234.000 156.000 390.000 *
+Cystography/Ur 390.000 *
+234.000 156.000
 etrography Pemeriksaan
 Uretrocystograp
 hy/ 327.000 218.000 545.000 parerikanan
@@ -4719,8 +4697,8 @@ Lopography/Fis
 tulography/ 312.000 208.000 520.000 
 Pemeriksaan
 Ductulography
-Histerosalpingo
-375.000 250.000 625.000 
+Histerosalpingo 625.000 
+375.000 250.000
 grafi (HSG) Pemeriksaan
 IVP-
 IVU / Retrograde
@@ -4729,44 +4707,53 @@ Pyelography
 (RGP)
 3 Ultrasonografi (USG)
 USG
-Kepala/Neonata 156.000 Per
-104.000 260.000
-1 Cranial Pemeriksaan
-USG Mata Per
-126.000 84.000 210.000
+260.000 Per
+Kepala/Neonata 156.000 104.000
 Pemeriksaan
-USG
+1 Cranial
 Per
+USG Mata 126.000 84.000 210.000
+Pemeriksaan
+USG Per
 126.000 84.000 210.000
 Thyroid/Leher Pemeriksaan
-USG Thorax 126.000 210.000 Per
-84.000
+Per
+USG Thorax 126.000 84.000 210.000
 Pemeriksaan
-USG Whole
-156.000 104.000 260.000 Per
+USG Whole Per
+156.000 104.000 260.000
 Abdomen Pemeriksaan
 USG Saluran
-Cerna/Appendi 156.000 104.000 260.000 Per
-ks Pemeriksaan
+260.000 Per
+Cerna/Appendi 156.000 104.000
+Pemeriksaan
+ks
 USG Urologik 126.000 84.000 210.000 
 Pemeriksaan
 USG
 Kebidanan/Obs 126.000 84.000 210.000 
-tetrik Pemeriksaan
+Pemeriksaan
+tetrik
 USG
 Kandungan/ 126.000 84.000 210.000 
-Ginekologik Pemeriksaan
+Pemeriksaan
+Ginekologik
 USG
 Transvaginal/ 138.000 92.000 230.000 
-Transrectal Pemeriksaan
+Pemeriksaan
+Transrectal
 USG
 Testis/Scrotal/ 138.000 92.000 230.000 Per
-Inguinal Pemeriksaan
-USG Mammae 156.000 104.000 260.000 Per
+Pemeriksaan
+Inguinal
+USG Mammae 156.000 260.000 Per
+104.000
 Pemeriksaan
 USG Doppler
-Extremitas/ 219.000 146.000 365.000 Per
-Cimino Pemeriksaan
+Extremitas/ 219.000 365.000 Per
+146.000
+Pemeriksaan
+Cimino
 
 -97-
 USG Doppler 490.000 
@@ -4788,8 +4775,8 @@ USG Jantung
 /Echocardiogra 294.000 196.000 490.000 t
 Pemeriksaan
 phy
-USG 4 Dimensi Per
-390.000 260.000 650.000
+650.000 Per
+USG 4 Dimensi 390.000 260.000
 Pemeriksaan
 USG Elastografi Per
 294.000 196.000 490.000
@@ -4818,11 +4805,11 @@ Pendarahan Pemeriksaan
 Waktu Per
 10.000 5.000 15.000
 Pembekuan Pemeriksaan
-Hapusan
-10.000 40.000 50.000 
+Hapusan 50.000 
+10.000 40.000
 Darah tepi Pemeriksaan
-Retikulosit Per
-50.000 25.000 75.000
+75.000 Per
+Retikulosit 50.000 25.000
 Pemeriksaan
 2 URINALISA
 Urine Lengkap 15.000 5.000 20.000 565
@@ -4834,13 +4821,13 @@ Reduksi Urine 10.000 5.000 15.000
 Pemeriksaan
 bilirubin 10.000 5.000 15.000 565
 Pemeriksaan
-Urobilinogen 10.000 Per
-5.000 15.000
+Per
+Urobilinogen 10.000 5.000 15.000
 Pemeriksaan
 
 -98-
-Sedimen Per
-Urine 10.000 5.000 15.000
+15.000 Per
+Sedimen Urine 10.000 5.000
 Pemeriksaan
 Per
 Protein Urine 10.000 5.000 15.000
@@ -4850,8 +4837,8 @@ Widal Test 25.000 15.000 40.000
 Pemeriksaan
 Per
 Plano Test 20.000 10.000 30.000 Pemeriksaan
-Golongan
-10.000 5.000 15.000 *
+Golongan 15.000 *
+10.000 5.000
 Darah Pemeriksaan
 Per
 Hbs Ag 25.000 15.000 40.000
@@ -4860,56 +4847,57 @@ HCV 60.000 60.000 120.000
 Pemeriksaan
 Hbs Ag Ultra 66.000 44.000 110.000 
 Pemeriksaan
-Hbs Ag Ultra
-69.000 46.000 115.000 *
+Hbs Ag Ultra 115.000 *
+69.000 46.000
 Confirmation Pemeriksaan
-Hbc IgM 99.000 165.000 Per
-66.000
+165.000 Per
+Hbc IgM 99.000 66.000
 Pemeriksaan
 Anti HbS Total 111.000 74.000 185.000 
 Pemeriksaan
-Anti HbC Total 99.000 Per
-66.000 165.000
+Per
+Anti HbC Total 99.000 66.000 165.000
 Pemeriksaan
-Anti HbC/HbC Per
-75.000 50.000 125.000
+Per
+Anti HbC/HbC 75.000 50.000 125.000
 Pemeriksaan
-Anti HAV IgM Per
-90.000 60.000 150.000
+Per
+Anti HAV IgM 90.000 60.000 150.000
 Pemeriksaan
-Anti HAV Total Per
-90.000 60.000 150.000
+Per
+Anti HAV Total 90.000 60.000 150.000
 Pemeriksaan
-Anti HCV 150.000 Per
-100.000 250.000
+Per
+Anti HCV 150.000 100.000 250.000
 Pemeriksaan
-Sifilis 75.000 Per
-65.000 140.000
+Per
+Sifilis 75.000 65.000 140.000
 Pemeriksaan
-HIV 75.000 Per
-65.000 140.000
+Per
+HIV 75.000 65.000 140.000
 Pemeriksaan
-HIV Duo 180.000 Per
-120.000 300.000
+Per
+HIV Duo 180.000 120.000 300.000
 Pemeriksaan
-TSH 84.000 Per
-56.000 140.000
+Per
+TSH 84.000 56.000 140.000
 Pemeriksaan
-TSH3 156.000 Per
-104.000 260.000
+Per
+TSH3 156.000 104.000 260.000
 Pemeriksaan
-FT3 132.000 88.000 220.000 Per
+Per
+FT3 132.000 88.000 220.000
 Pemeriksaan
-FT4 141.000 Per
-94.000 235.000
+Per
+FT4 141.000 94.000 235.000
 Pemeriksaan
-Vidas T3 102.000 Per
-68.000 170.000
+Per
+Vidas T3 102.000 68.000 170.000
 Pemeriksaan
 
 -99-
-Per
-Vidas T4 102.000 68.000 170.000
+170.000 Per
+Vidas T4 102.000 68.000
 Pemeriksaan
 Per
 TPSA 135000 90000 225000
@@ -4917,43 +4905,46 @@ Pemeriksaan
 Per
 FPSA 240.000 160.000 400.000
 Pemeriksaan
-CEA Per
-144.000 96.000 240.000
+Per
+CEA 144.000 96.000 240.000
 Pemeriksaan
-AFP Per
-105.000 70.000 175.000
+Per
+AFP 105.000 70.000 175.000
 Pemeriksaan
-Ca.15.3 Per
-200.000 50.000 250.000
+250.000 Per
+Ca.15.3 200.000 50.000
 Pemeriksaan
-Ca.19.9 200.000 50.000 250.000 Per
+250.000 Per
+Ca.19.9 200.000 50.000
 Pemeriksaan
-Ca. 125 11 100.000 50.000 150.000 Per
+Per
+Ca. 125 11 100.000 50.000 150.000
 Pemeriksaan
 Per
 Alergi 99.000 66.000 165.000
 Pemeriksaan
 4 PARASITOLOGI
-Malaria Per
-25.000 10.000 35.000
+35.000 Per
+Malaria 25.000 10.000
 Pemeriksaan
-Feses Rutin Per
-15.000 10.000 25.000
+Per
+Feses Rutin 15.000 10.000 25.000
 Pemeriksaan
-Pem.BTA 25.000 Per
-20.000 45.000
+Per
+Pem.BTA 25.000 20.000 45.000
 Pemeriksaan
 5 PEMERIKSAAN KHUSUS
-Pem Gram 30.000 50.000 Per
-20.000
+50.000 Per
+Pem Gram 30.000 20.000
 Pemeriksaan
 Analisa Per
 30.000 20.000 50.000
 Sperma Pemeriksaan
-NS I Per
-150.000 100.000 250.000
+Per
+NS I 150.000 100.000 250.000
 Pemeriksaan
-IgG / IgM 120.000 100.000 220.000 Per
+220.000 Per
+IgG / IgM 120.000 100.000
 Pemeriksaan
 Analisa Gas Per
 400.000 100.000 500.000
@@ -4966,39 +4957,36 @@ ADT (Apusan Per
 50.000 40.000 90.000
 Darah Tepi) Pemeriksaan
 6 KIMIA DARAH
-Glukosa
-25.000 35.000 Per
-10.000
-Darah Pemeriksaan
-Asam Urat Per
+Glukosa Per
 25.000 10.000 35.000
+Darah Pemeriksaan
+Per
+Asam Urat 25.000 10.000 35.000
 Pemeriksaan
-Biillirubin
-25.000 Per
-10.000 35.000
+Biillirubin Per
+25.000 10.000 35.000
 Total Pemeriksaan
-Billirubin
-25.000 Per
-10.000 35.000
+Billirubin Per
+25.000 10.000 35.000
 Direk/indirek Pemeriksaan
 
 -100-
-Per
-SGOT 25.000 10.000 35.000
+35.000 Per
+SGOT 25.000 10.000
 Pemeriksaan
 Per
 SGPT 25.000 10.000 35.000
 Pemeriksaan
-Per
-Ureum 25.000 10.000 35.000
+35.000 Per
+Ureum 25.000 10.000
 Pemeriksaan
 Creatinin 25.000 10.000 35.000 
 Pemeriksaan
 Cholesterol Per
 25.000 10.000 35.000
 total Pemeriksaan
-Trigliserida 40.000 Per
-25.000 15.000
+40.000 Per
+Trigliserida 25.000 15.000
 Pemeriksaan
 HDL- Per
 35.000 15.000 50.000
@@ -5010,41 +4998,41 @@ Gamma GT 40.000 20.000 60.000 *
 Pemeriksaan
 GDP 35.000 15.000 50.000 *
 Pemeriksaan
-GD2PP 35.000 Per
-15.000 50.000
+Per
+GD2PP 35.000 15.000 50.000
 Pemeriksaan
 CK-MB 85.000 65.000 150.000 *
 Pemeriksaan
-CK.Nac Per
-85.000 65.000 150.000
+Per
+CK.Nac 85.000 65.000 150.000
 Pemeriksaan
-PT/APTT 65.000 Per
-55.000 120.000
+Per
+PT/APTT 65.000 55.000 120.000
 Pemeriksaan
-HbAlc 110.000 Per
-75.000 185.000
+Per
+HbAlc 110.000 75.000 185.000
 Pemeriksaan
-Elektrolit 110.000 Per
-55.000 165.000
+Per
+Elektrolit 110.000 55.000 165.000
 Pemeriksaan
-Biakan Kuman 165.000 Per
-50.000 215.000
+Per
+Biakan Kuman 165.000 50.000 215.000
 Pemeriksaan
-Protein Total 25.000 Per
-15.000 40.000
+Per
+Protein Total 25.000 15.000 40.000
 Pemeriksaan
-Albumine 25.000 40.000 Per
-15.000
+Per
+Albumine 25.000 15.000 40.000
 Pemeriksaan
 Tes Drug Abuse
-- 3 Panel 75.000 Per
-55.000 130.000
+Per
+- 3 Panel 75.000 55.000 130.000
 Pemeriksaan
-- 5 Panel 120.000 Per
-80.000 200.000
+Per
+- 5 Panel 120.000 80.000 200.000
 Pemeriksaan
--6 panel 150.000 Per
-100.000 250.000
+Per
+-6 panel 150.000 100.000 250.000
 Pemeriksaan
 
 -101-
@@ -5067,7 +5055,8 @@ Tindakan
 Per
 4 Infra Red Rays 25.000 10.000 35.000
 Tindakan
-Electrical Per
+Per
+Electrical
 5 20.000 10.000 30.000
 Stimulasi Tindakan
 Per
@@ -5081,7 +5070,8 @@ Diathermi Per
 8 30.000 10.000 40.000
 (Shortwave Tindakan
 Diathemi)
-Traksi Lumbal Per
+Per
+Traksi Lumbal
 9 20.000 10.000 30.000
 /Cervical Tindakan
 Per
@@ -5133,7 +5123,8 @@ PELAYANAN PELAYANAN (Rp)
 (Rp)
 1 Oksigen (per liter) 200 200 Per Liter
 Pemakaian
-2 Oksigen 50.000 50.000 Per
+50.000 Per
+2 Oksigen 50.000
 Tindakan
 Konsentrat
 E. TARIF PELAYANAN PENUNJANG NON MEDIK
@@ -5204,11 +5195,10 @@ pelayanan Plano
 Test, IMS, Hb,
 Gol Darah, HIV)
 Visum et
-3 30.000
-Repertum 20.000 50.000 n.1161
+3 30.000 20.000 50.000 n.1161
+Repertum
 Pelayanan
-4 Pemeriksaan 10.000 15.000 25.000
-Per Tindakan
+4 Pemeriksaan 10.000 15.000 25.000 Per Tindakan
 Kesehatan Jiwa
 E.4. Tarif Pemulasaran Jenazah
 JASA
@@ -5216,9 +5206,8 @@ JENIS TARIF
 No SARANA PELAYANAN SATUAN
 PELAYANAN (Rp)
 (Rp) (Rp)
-Perawatan
-1 10.000 Per
-5.000 15.000
+Perawatan Per
+1 10.000 5.000 15.000
 Jenazah Tindakan
 Freezer Jenazah Per
 2 30.000 20.000 50.000
@@ -5562,8 +5551,7 @@ Sapi/Kerbau/Kuda per ekor 25.000
 Kambing/Domba per ekor 10.000
 F. STRUKTUR DAN BESARAN TARIF RETRIBUSI JASA USAHA
 ATAS PELAYANAN JASA KEPELABUHANAN
-NO OBJEK/JENIS SATUAN
-TARIF (Rp)
+NO OBJEK/JENIS SATUAN TARIF (Rp)
 Tambat dan Berlabuh
 a. Tambat
 - 5 s/d 10 GT per hari 5.000
@@ -5665,45 +5653,38 @@ c. Lapangan Tennis Indoor Arifuddin Mattottorang
 - Pukul 18.00 s/d 06.00 per orang 10.000
 d. Sirkuit Balap Gareccing Sinjai Selatan
 - Even Balap per even 5.000.000
-- Latihan per orang/per
-50.000
+per orang/per
+- Latihan 50.000
 kali
 e. Lapangan Indoor Basket
 - Even Basket per jam 50.000
 f. Lapangan Indoor Futsal
 - Even Futsal per hari 500.000
-- Latihan per jam
-100.000
+- Latihan per jam 100.000
 g. Stadion H. Andi Bintang
 - Even Olahraga per even 2.000.000
-- Latihan
-per jam 100.000
+- Latihan per jam 100.000
 h. Lapangan Gelora Massa
 - Even Sepak Bola per even 1.000.000
 i. Well Panjat Tebing
 - Even Panjat Tebing per even 3.000.000
 j. Lapangan Gateball
-- Even Gateball
-per hari 150.000
+- Even Gateball per hari 150.000
 k. Lapangan Softball
-- Even Softball
-per hari 150.000
+- Even Softball per hari 150.000
 1. Lapangan Pentaque
-- Even Pentaque per hari
-100.000
+- Even Pentaque per hari 100.000
 H. STRUKTUR DAN BESARAN TARIF RETRIBUSI JASA USAHA ATAS
 PELAYANAN PENYEBERANGAN ORANG ATAU BARANG DENGAN
 MENGGUNAKAN KENDARAAN DI AIR
-NO OBJEK/JENIS
-SATUAN TARIF (Rp)
+NO OBJEK/JENIS SATUAN TARIF (Rp)
 Penyeberangan Orang dengan Kendaraan Air
-1 Pelabuhan Cappa Ujung – Pulau IX per kali/per
-15.000
+Pelabuhan Cappa Ujung – Pulau IX per kali/per
+1 15.000
 orang
 Pelabuhan Cappa Ujung – Pulau per kali/per
-2
-Larea-rea 20.000
-orang
+2 20.000
+Larea-rea orang
 
 -113-
 1 RETRIBUSI PENJUALAN PRODUKSI HASIL USAHA PEMERINTAH
@@ -5719,63 +5700,50 @@ a. Ukuran 1-3 cm per ekor 150
 b. Ukuran 3-5 cm per ekor 700
 c. Ukuran 5-8 cm per ekor 1.000
 3 Bibit Ikan Air Tawar (Lele)
-a. Ukuran 1-3 cm per ekor
-150
-b. Ukuran 3-5 cm per ekor
-700
+a. Ukuran 1-3 cm per ekor 150
+b. Ukuran 3-5 cm per ekor 700
 c. Ukuran 5-8 cm per ekor 1.000
 2. DINAS KOMUNIKASI, INFORMATIKA DAN PERSANDIAN
-NO JENIS SIARAN/IKLAN
-DURASI TARIF (Rp)
+NO JENIS SIARAN/IKLAN DURASI TARIF (Rp)
 RADIO SUARA BERSATU
-1 Iklan Komersil (produk, partai, calon 01-120 detik per
-legislatif, dll) 50.000
-1 kali tayang
-2 Adlibs (iklan baca) 01-120 per 1
-20.000
+Iklan Komersil (produk, partai, calon 01-120 detik per
+1 50.000
+legislatif, dll) 1 kali tayang
+01-120 per 1
+2 Adlibs (iklan baca) 20.000
 kali tayang
-3 Talk Show (dialog interaktif) 01-60 menit per
-500.000
+01-60 menit per
+3 Talk Show (dialog interaktif) 500.000
 1 kali tayang
 Sponsor Acara/Program :
-1 2 Adlibs + 3 Spot
-15 menit 150.000
-2 3 Adlibs + 4 Spot
-30 menit 200.000
-3 4 Adlibs + 6 Spot
-60 menit 250.000
-4 Iklan Layanan Masyarakat
-Gratis
-5 Pembuatan Spot 01-120 detik
-250.000
-6 Biaya Produksi
-per paket 300.000
-7 Bloocking Time
-Per paket 1.000.000
+1 2 Adlibs + 3 Spot 15 menit 150.000
+2 3 Adlibs + 4 Spot 30 menit 200.000
+3 4 Adlibs + 6 Spot 60 menit 250.000
+4 Iklan Layanan Masyarakat Gratis
+5 Pembuatan Spot 01-120 detik 250.000
+6 Biaya Produksi per paket 300.000
+7 Bloocking Time Per paket 1.000.000
 3xsiar + 1 extra
 1.500.000
 siar/hari
 6 x siar/hari + 1
 3.500.000
-8 extra siar/hari
-Paket Siar Spot Lepas 30 hari (1 bulan)
+extra siar/hari
+8 Paket Siar Spot Lepas 30 hari (1 bulan)
 8 x siar/hari +
 4.500.000
 lextra siar/hari
 10 x siar/hari +
 5.700.000
 1 extra siar/hari
-9 Processing Spot
-1 CD spot 300.000
+9 Processing Spot 1 CD spot 300.000
 
 -114-
 3. Struktur DAN BESARAN TARIF RETRIBUSI JASA USARA ATAS
-PEMANFAATAN ASET DAERAH YANG TIDAK
-MENGANGGU
+PEMANFAATAN ASET DAERAH YANG TIDAK MENGANGGU
 PENYELENGGARAN TUGAS DAN FUNGSI ORGANISASI
 pERANGKAT DAERAH DAN/ATAU OPTIMALISASI ASSET DAERAH
-DENGAN TIDAK MENGUBAH STATUS KEPEMILIKAN
-SESUAI
+DENGAN TIDAK MENGUBAH STATUS KEPEMILIKAN SESUAI
 DENGAN KETENTUAN PERATURAN PERUNDANG-UNDANGAN
 PERANGKAT
 NO OBJEK/JENIS SATUAN TARIF (Rp)
@@ -5783,8 +5751,7 @@ NO OBJEK/JENIS SATUAN TARIF (Rp)
 55.088.00
 a. Sewa Empang Cilellang (luas Ha/tahun
 0
-156.500 m²)
-M2/bulan 352.000
+156.500 m²) M2/bulan 352.000
 b. Pemanfaatan Aset Daerah Stasiun 85.000.00
 Per Tahun
 Pengisian Bahan Bakar Umum Nelayan 0
@@ -5793,53 +5760,43 @@ kegiatan tertentu (pomosi produk,
 hari 50.000
 marketing, dll) uk. 2x2 m2
 d. Kegiatan Family Gathering pada
-Taman Hutan Raya Abdul Latief per hari 75.000
+per hari 75.000
+Taman Hutan Raya Abdul Latief
 e. Pemanfaatan Pelataran Dermaga TPI per 1 x
-(Roda Empat) 5.000
-masuk
+5.000
+(Roda Empat) masuk
 f. Pemanfaatan Pelataran Dermaga TPI per 1 x
-(Roda Dua) 2.000
-masuk
+2.000
+(Roda Dua) masuk
 2 SEWA LAPANGAN
 a.Lapangan Sinjai Bersatu
-Organisasi 06.00 s/d a. 18.00 per hari
-50.000
+Organisasi 06.00 s/d a. 18.00 per hari 50.000
 Pelajar/Ma
-hasiswa 18.00 s/d 06.00 per malam 75.000
-Kegiatan 06.00 s/d 18.00 per hari
-200.000
+18.00 s/d 06.00 per malam 75.000
+hasiswa
+Kegiatan 06.00 s/d 18.00 per hari 200.000
 Umum
 18.00 s/d 06.00 per malam 250.000
-Kegiatan 06.00 s/d a. 18.00 per hari
-300.000
-Bisnis 18.00 s/d 06.00
-per malam 500.000
-Kegiatan 06.00 s/d 18.00 per hari
-300.000
-Pesta 18.00 s/d 06.00
-per malam 500.000
+Kegiatan 06.00 s/d a. 18.00 per hari 300.000
+Bisnis 18.00 s/d 06.00 per malam 500.000
+Kegiatan 06.00 s/d 18.00 per hari 300.000
+Pesta 18.00 s/d 06.00 per malam 500.000
 b.Tribun Lapangan Sinjai Bersatu
-Organisasi 06.00 s/d a. 18.00 per hari
-50.000
+Organisasi 06.00 s/d a. 18.00 per hari 50.000
 Pelajar/Ma
-hasiswa 18.00 s/d 06.00 per malam 100.000
-Kegiatan 06.00 s/d 18.00 per hari
-200.000
-Umum 18.00 s/d 06.00
-per malam 250.000
-Kegiatan 06.00 s/d a. 18.00 per hari
-300.000
-Bisnis 18.00 s/d 06.00
-per malam 500.000
-Kegiatan 06.00 s/d 18.00 per hari
-300.000
-Pesta 18.00 s/d 06.00
-per malam 500.000
+18.00 s/d 06.00 per malam 100.000
+hasiswa
+Kegiatan 06.00 s/d 18.00 per hari 200.000
+Umum 18.00 s/d 06.00 per malam 250.000
+Kegiatan 06.00 s/d a. 18.00 per hari 300.000
+Bisnis 18.00 s/d 06.00 per malam 500.000
+Kegiatan 06.00 s/d 18.00 per hari 300.000
+Pesta 18.00 s/d 06.00 per malam 500.000
 c. Lapangan
-Gelora Massa even bisnis per hari 1.000.000
+even bisnis per hari 1.000.000
+Gelora Massa
 d. Semi Indoor
-Lapangan even bisnis
-per hari 250.000
+Lapangan even bisnis per hari 250.000
 Basket
 
 -115-
@@ -5879,9 +5836,11 @@ Organisasi
 d. Sentra Industri Kecil dan Menengah Pengelolaan Hasil
 Perikanan
 -  Pemakaian Rumah Produksi untuk
-IKM per bulan 150.000
+per bulan 150.000
+IKM
 - Pemakaian Rumah Produksi untuk
-Perusahaan per bulan 1.000.000
+per bulan 1.000.000
+Perusahaan
 - Gedung Cold Storage per bulan 2.000.000
 -  Gedung Pertemuan IKM
 a. Pelajar/Mahasiswa per hari 150.000
@@ -5961,8 +5920,8 @@ Container
 w. Sewa Tenda Carnaville (Kerucut) per hari 500.000
 x.Infocus + Layar per hari 100.000
 y. Pemanfaatan Alat Pengambilan Gambar/Snapshot:
-Film Komersial per satu
-350.000
+per satu
+Film Komersial 350.000
 kali
 
 -117-
@@ -6454,48 +6413,27 @@ Basemen 3 lapis + (n) 1,393 + 0,1 (n) 31 1,686
 Basemen 3 lapis 1,393 32 1,695
 Basemen 2 lapis 1,299 33 1,704
 Basemen 1 lapis 1,197 34 1,713
-1 1 35
-1,722
-2 1,090 36
-1,730
-3 1,120 37
-1,738
-4 1,135 38
-1,746
-5 1,162 39
-1,754
-6 1,197 40
-1,761
-7 1,236 41
-1,768
-8 1,265 42
-1,775
-9 1,299 43
-1,782
-10 1,333 44
-1,789
-11 1,364 45
-1,795
-12 1,393 46
-1,801
-13 1,420 47
-1,807
-14 1,445 48
-1,813
-15 1,468 49
-1,811
-16 1,489 50
-1,823
-17 1,508 51
-1,828
-18 1,525 52
-1,833
-19 1,541 53
-1,837
-20 1,556 54
-1,841
-21 1,570 55
-1,845
+1 1 35 1,722
+2 1,090 36 1,730
+3 1,120 37 1,738
+4 1,135 38 1,746
+5 1,162 39 1,754
+6 1,197 40 1,761
+7 1,236 41 1,768
+8 1,265 42 1,775
+9 1,299 43 1,782
+10 1,333 44 1,789
+11 1,364 45 1,795
+12 1,393 46 1,801
+13 1,420 47 1,807
+14 1,445 48 1,813
+15 1,468 49 1,811
+16 1,489 50 1,823
+17 1,508 51 1,828
+18 1,525 52 1,833
+19 1,541 53 1,837
+20 1,556 54 1,841
+21 1,570 55 1,845
 
 -127-
 22 1,584 56 1,849
@@ -6625,8 +6563,7 @@ Olahraga m2 = 0,325 = 0,225
 Perkerasan m² = 0,325 = 0,225
 Aspal, Beto
 n
-5 Kontruksi 1.000/ 1,00 0,65 x 50%
-0,45 x 50%
+5 Kontruksi 1.000/ 1,00 0,65 x 50% 0,45 x 50%
 Perkerasan m² = 0,325 = 0,225
 Grassblock
 6 Kontruksi Jembatan 5.000/ 1,00 0,65 x 50% 0,45 x 50%
@@ -6768,65 +6705,43 @@ nnya)
 Antena
 Radio
 2) standin Ketinggian 350.000 0,65 x 50% 0,45 x 50%
-g tower 25-50m /unit 1,00 = 0,325
-= 0,225
+g tower 25-50m /unit 1,00 = 0,325 = 0,225
 dengan Ketinggian 600.000 0,65 x 50% 0,45 x 50%
-kontruk 51-75m /unit 1,00 = 0,325
-= 0,225
-si 3-4 Ketinggian 800.000
-0,65 x 50% 0,45 x 50%
-kaki 76-100m /unit
-1,00 = 0,325 = 0,225
+kontruk 51-75m /unit 1,00 = 0,325 = 0,225
+si 3-4 Ketinggian 800.000 0,65 x 50% 0,45 x 50%
+kaki 76-100m /unit 1,00 = 0,325 = 0,225
 Ketinggian 1.000.0 0,65 x 50% 0,45 x 50%
-101-125m 00/unit 1,00 = 0,325
-= 0,225
+101-125m 00/unit 1,00 = 0,325 = 0,225
 Ketinggian 1.250.0 0,65 x 50% 0,45 x 50%
-126-150m 00/unit 1,00 = 0,325
-= 0,225
+126-150m 00/unit 1,00 = 0,325 = 0,225
 Ketinggian 1.500.0 0,65 x 50% 0,45 x 50%
-diatas 00/unit 1,00
-= 0,325 = 0,225
+diatas 00/unit 1,00 = 0,325 = 0,225
 150m
-2) Sistem Ketinggian 500.000
-0,65 x 50% 0,45 x 50%
-gui 0-50m /unit 1,00
-= 0,325 = 0,225
-wire/benta Ketinggian 750.000
-0,65 x 50% 0,45 x 50%
-ng kawat 51-75m /unit
-1,00 = 0,325 = 0,225
-Ketinggian 1.000.0 0,65 x 50%
-0,45 x 50%
-76-100m 00/unit 1,00 = 0,325
-= 0,225
-Ketinggian 1.500.0 0,65 x 50%
-0,45 x 50%
-diatas 00/unit 1,00
-= 0,325 = 0,225
+2) Sistem Ketinggian 500.000 0,65 x 50% 0,45 x 50%
+gui 0-50m /unit 1,00 = 0,325 = 0,225
+wire/benta Ketinggian 750.000 0,65 x 50% 0,45 x 50%
+ng kawat 51-75m /unit 1,00 = 0,325 = 0,225
+Ketinggian 1.000.0 0,65 x 50% 0,45 x 50%
+76-100m 00/unit 1,00 = 0,325 = 0,225
+Ketinggian 1.500.0 0,65 x 50% 0,45 x 50%
+diatas 00/unit 1,00 = 0,325 = 0,225
 100m
 20 Kontruksi Menara
 antenna bersama
-(menara a. 12.500.
-0,65 x 50% 0,45 x 50%
-telekomuni Ketinggian 000/uni
-1,00 = 0,325 = 0,225
+(menara a. 12.500. 0,65 x 50% 0,45 x 50%
+telekomuni Ketinggian 000/uni 1,00 = 0,325 = 0,225
 kasi) kurang t
 dari 25m
-b. 37.500.
-0,65 x 50% 0,45 x 50%
-Ketinggian 000/uni 1,00 = 0,325
-= 0,225
+b. 37.500. 0,65 x 50% 0,45 x 50%
+Ketinggian 000/uni 1,00 = 0,325 = 0,225
 25-50m t
-c. 50.000.
-0,65 x 50% 0,45 x 50%
-Ketinggian 000/uni 1,00 = 0,325
-= 0,225
+c. 50.000. 0,65 x 50% 0,45 x 50%
+Ketinggian 000/uni 1,00 = 0,325 = 0,225
 diatas t
 50m
 Menara
 Mandiri
-a. 10.000.
-0,65 x 50% 0,45 x 50%
+a. 10.000. 0,65 x 50% 0,45 x 50%
 
 -133-
 Ketinggian 000/uni 1,00 = 0,325 = 0,225

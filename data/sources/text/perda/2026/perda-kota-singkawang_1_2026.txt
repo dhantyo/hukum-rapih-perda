@@ -1761,7 +1761,8 @@ TINDAKAN
 51 Cek BJA Rp 10.000
 52 CENTRAL VENOUS PRESSURE/DIALYSIS CATHETER Rp 2.275.000
 53 CENTRAL VENOUS PRESSURE/DIALYSIS CATHETER
-INSERTION (CVC Rp 2.475.000
+Rp 2.475.000
+INSERTION (CVC
 54 CENTRAL VENOUS PRESSURE/DIALYSIS CATHETER Rp 2.475.000
 55 CONTINOUS NEGATIVE PRESSURE VENTILATION (CNP) Rp 560.000
 56 CONTINOUS POSITIVE AIRWAY PRESSURE (CPAP) Rp 857.000
@@ -2818,8 +2819,7 @@ TINDAKAN
 89 RF Rp 90.000
 90 SGOT Rp 35.000
 91 SGPT Rp 35.000
-92 T3 Rp
-110.000
+92 T3 Rp 110.000
 93 T4 Rp 110.000
 94 TIBC Rp 130.000
 95 |TLC (total lymphocyte count) Rp 60.000
@@ -3452,17 +3452,14 @@ Supir, Perawat dan Dokter Rp. 16.000
 III. LABORATORIUM KESEHATAN MASYARAKAT
 TARIF (RP)
 OBJEK/ RINCIAN OBJEK/
-No. SATUAN Jasa
-DETAIL RINCIAN Jasa
-OBJEK
+No. SATUAN Jasa Jasa
+DETAIL RINCIAN OBJEK
 Jumlah
 Sarana Pelayanan
-1 2 3 4
-5 6
+1 2 3 4 5 6
 1 PENGAMBILAN SAMPEL
 1.1 Jasa Pengambilan Sampel (Contoh uji) diluar Laboratorium
-1 Udara emisi per titik 100.000 400.000
-500.000
+1 Udara emisi per titik 100.000 400.000 500.000
 
 2 Udara ambient per titik 60.000 240.000 300.000
 Air sungai/parit secara
@@ -3494,33 +3491,32 @@ Darah & cairan tubuh
 14 per sampel 10.000 40.000 50.000
 lain
 15 Pemeriksaan Skrining
-Hipotiroid Kongenital Per sampel 45.500 19.500 65.000
+Per sampel 45.500 19.500 65.000
+Hipotiroid Kongenital
 2 PELAYANAN LABORATORIUM KLINIK
 2.1 Bidang Patologi Klinik
 a. Hermatologi/Urinalisa
 Erithrosit : Hitung per
 1 8.400 3.600 12.000
 Jumlah parameter
-2 per
-Haemoglobin/ Hb 10.500 4.500 15.000
+per
+2 Haemoglobin/ Hb 10.500 4.500 15.000
 parameter
-3 Hematokrit per
-10.500 4.500 15.000
-parameter
-Hitung Jumlah per
-4 14.000 6.000
-Eosinofil 20.000
+per
+3 Hematokrit 10.500 4.500 15.000
 parameter
 Hitung Jumlah per
-5 14.000 6.000
-Retikulosit 20.000
-parameter
+4 14.000 6.000 20.000
+Eosinofil parameter
+Hitung Jumlah per
+5 14.000 6.000 20.000
+Retikulosit parameter
 Laju Endap Darah / per
 6 17.500 17.500 35.000
 LED parameter
 
-7 per
-Leucocsit : Hitung Jenis 8.400 3.600 12.000
+per 12.000
+7 Leucocsit : Hitung Jenis 8.400 3.600
 parameter
 Leucocsit : Hitung per
 8 8.400 3.600 12.000
@@ -3528,8 +3524,8 @@ Jumlah parameter
 Masa Pembekuan per
 9 17.000 3.000 20.000
 (Clotting Time ) parameter
-10 Masa Pendarahan per
-17.000 3.000 20.000
+Masa Pendarahan per
+10 17.000 3.000 20.000
 (Bleeding Time) parameter
 per
 11 MCH 8.400 3.600 12.000
@@ -3537,8 +3533,8 @@ parameter
 per
 12 MCHC 8.400 3.600 12.000
 parameter
-13 MCV per
-8.400 3.600 12.000
+per
+13 MCV 8.400 3.600 12.000
 parameter
 per
 14 Morfologi Sel 25.000 25.000 50.000
@@ -3549,45 +3545,45 @@ parameter
 Penetapan Golongan per
 16 24.000 6.000 30.000
 Darah parameter
-17 per
-Protrombin Plasma 14.000 6.000 20.000
+per
+17 Protrombin Plasma 14.000 6.000 20.000
 parameter
-18 per
-Retraksi Bekuan 8.400 3.600 12.000
+per
+18 Retraksi Bekuan 8.400 3.600 12.000
 parameter
-19 Sel L.E per
-35.000 15.000 50.000
+per
+19 Sel L.E 35.000 15.000 50.000
 parameter
-20 Thrombosit per
-8.400 3.600 12.000
+per
+20 Thrombosit 8.400 3.600 12.000
 parameter
-21 per
-Analisa Batu 10.700 9.300 20.000
+per
+21 Analisa Batu 10.700 9.300 20.000
 parameter
-22 Berat Jenis Urine per
-10.700 3.300 14.000
+per
+22 Berat Jenis Urine 10.700 3.300 14.000
 parameter
-23 Billirubin Urine per
-10.700 3.300 14.000
+per
+23 Billirubin Urine 10.700 3.300 14.000
 parameter
-24 per
-Fisik Urine ( Warna ) 6.200 3.800 10.000
+per
+24 Fisik Urine ( Warna ) 6.200 3.800 10.000
 parameter
-25 Glukose Urine per
-10.700 3.300 14.000
+per
+25 Glukose Urine 10.700 3.300 14.000
 parameter
-26 Kekeruhan per
-6.200 3.800 10.000
+per
+26 Kekeruhan 6.200 3.800 10.000
 parameter
 
-per
-27 PH Urine 10.700 3.300 14.000
+per 14.000
+27 PH Urine 10.700 3.300
 parameter
 per
 28 Protein Urine 10.700 3.300 14.000
 parameter
-29 per
-Sedimen Urine 8.200 6.800 15.000
+per
+29 Sedimen Urine 8.200 6.800 15.000
 parameter
 per
 30 Paket Urinalisa 10.700 29.300 40.000
@@ -3602,41 +3598,41 @@ parameter
 100.000 80.000 180.000
 (GDT) parameter
 b. Kimia Klinik
-1 Abumin per
-10.200 6.800 17.000
+per
+1 Abumin 10.200 6.800 17.000
 parameter
 per
 2 Alkali Fosfatase 12000 8000 20.000
 parameter
-3 per
-Asam Urat /Uric Acid 21.000 9.000 30.000
+per
+3 Asam Urat /Uric Acid 21.000 9.000 30.000
 parameter
 Bilirubin Total (Direct- per
 4 13.800 9.200 23.000
 Indirect) parameter
-5 per
-Cholestrol 22.000 8.000 30.000
+per
+5 Cholestrol 22.000 8.000 30.000
 parameter
-6 Creatinin per
-9.000 6.000 15.000
+per
+6 Creatinin 9.000 6.000 15.000
 parameter
-7 Gamma G T per
-12.000 8.000 20.000
+per
+7 Gamma G T 12.000 8.000 20.000
 parameter
-8 Globulin per
-13.800 9.200 23.000
+per
+8 Globulin 13.800 9.200 23.000
 parameter
-9 Glukose per
-10.200 6.800 17.000
+per
+9 Glukose 10.200 6.800 17.000
 parameter
-10 HDL per
-20.800 9.200 30.000
+per
+10 HDL 20.800 9.200 30.000
 parameter
-11 Kalium per
-15.000 10.000 25.000
+per
+11 Kalium 15.000 10.000 25.000
 parameter
-12 per
-Khlorida 15.000 10.000 25.000
+per
+12 Khlorida 15.000 10.000 25.000
 parameter
 
 per
@@ -3651,62 +3647,62 @@ parameter
 per
 16 Protein Total 10.200 6.800 17.000
 parameter
-17 per
-SGOT 22.000 8.000 30.000
+per
+17 SGOT 22.000 8.000 30.000
 parameter
-18 per
-SGPT 17.999 12.000 29.999
+per
+18 SGPT 17.999 12.000 29.999
 parameter
 18 Thymol Turbidy Test (T per
 10.800 7.200 18.000
 TT) parameter
-20 per
-Total Lipid 10.200 6.800 17.000
+per
+20 Total Lipid 10.200 6.800 17.000
 parameter
 per
 21 Triglyserida 15.000 10.000 25.000
 parameter
-22 per
-Ureum /Urea N /Bun 9.000 6.000 15.000
+per
+22 Ureum /Urea N /Bun 9.000 6.000 15.000
 parameter
-23 per
-Pemeriksaan HBA 1C 129.500 55.500 185.000
+per
+23 Pemeriksaan HBA 1C 129.500 55.500 185.000
 parameter
 2.2 Bidang Mikrobiologi Klinik
 a. Immunologi/Serologi
-1 per
-A S T O 16.100 6.900 23.000
+per
+1 A S T O 16.100 6.900 23.000
 parameter
-2 per
-Alfafeto Protein / AFP 35.000 15.000 50.000
+per
+2 Alfafeto Protein / AFP 35.000 15.000 50.000
 parameter
 Anti HBs/Anti Hepatitis per
 3 35.000 15.000 50.000
 B (Chromatography) parameter
-4 Anti HBs/Anti Hepatitis per
-73.000 27.000 100.000
+Anti HBs/Anti Hepatitis per
+4 73.000 27.000 100.000
 B (Elisa) parameter
 Anti HCV per
 5 35.000 15.000 50.000
 (Chromatography) parameter
-6 per
-Anti HCV (Elisa) 73.000 27.000 100.000
+per
+6 Anti HCV (Elisa) 73.000 27.000 100.000
 parameter
 Anti HIV per
 7 38.500 16.500 55.000
 (Chromatography) parameter
-8 per
-Anti HIV (Elisa) 73.000 27.000 100.000
+per
+8 Anti HIV (Elisa) 73.000 27.000 100.000
 parameter
 
-per
-9 Dengue Bloot (DBD) 87.500 37.500 125.000
+per 125.000
+9 Dengue Bloot (DBD) 87.500 37.500
 parameter
 HBS Ag - Hepatitis B per
 10 73.000 27.000 100.000
 (Elisa) parameter
-11 HBS Ag/Hepatitis B per
-35.000 15.000 50.000
+HBS Ag/Hepatitis B per
+11 35.000 15.000 50.000
 (Chromatography) parameter
 per
 12 Rhematoid Faktor / RF 41.000 9.000 50.000
@@ -3717,32 +3713,32 @@ parameter
 per
 14 T3 73.500 31.500 105.000
 parameter
-15 per
-T4 73.500 31.500 105.000
+per
+15 T4 73.500 31.500 105.000
 parameter
 per
 16 ТРНА 54.500 7.500 62.000
 parameter
-17 per
-Tes Kehamilan 17.500 7.500 25.000
+per
+17 Tes Kehamilan 17.500 7.500 25.000
 parameter
-18 Toxoplasma, Anti Toxo per
-105.000 45.000 150.000
+Toxoplasma, Anti Toxo per
+18 105.000 45.000 150.000
 IgG parameter
 19 Toxoplasma, Anti Toxo per
 105.000 45.000 150.000
 IgM parameter
-20 per
-VDRL 54.500 7.500 62.000
+per
+20 VDRL 54.500 7.500 62.000
 parameter
-21 FT3 per
-92.500 37.500 130.000
+per
+21 FT3 92.500 37.500 130.000
 parameter
-22 FT4 per
-92.500 37.500 130.000
+per
+22 FT4 92.500 37.500 130.000
 parameter
-23 TSHS per
-73.500 31.500 105.000
+per
+23 TSHS 73.500 31.500 105.000
 parameter
 Pemeriksa
 24 Amphetamine 35.000 15.000 50.000
@@ -3796,14 +3792,13 @@ Per
 14 Pewarnaan Gram 21.200 8.800 30.000
 Sampel
 Pewarnaan Zhiel Per
-15 16.200 8.800
-Neelsen 25.000
-Sampel
+15 16.200 8.800 25.000
+Neelsen Sampel
 Per
 16 Swab Genital 20.000 10.000 30.000
 Sampel
-17 Swab lain dari tubuh Per
-20.000 10.000 30.000
+Swab lain dari tubuh Per
+17 20.000 10.000 30.000
 manusia Sampel
 Per
 18 Swab Tenggorok 20.000 10.000 30.000
@@ -3811,8 +3806,7 @@ Sampel
 b.2 Biakan/Kultur dan Identifikasi
 1 Acinetobacter per bakteri 42.000 28.000 70.000
 2 Aeromonas per bakteri 42.000 28.000 70.000
-3 Bacillus Anthraxis per bakteri 45.000 30.000
-75.000
+3 Bacillus Anthraxis per bakteri 45.000 30.000 75.000
 
 4 Bacillus sp. per bakteri 42.000 28.000 70.000
 5 Bakteriodes per bakteri 42.000 28.000 70.000
@@ -3824,8 +3818,8 @@ b.2 Biakan/Kultur dan Identifikasi
 11 Edwarsigila per bakteri 42.000 28.000 70.000
 12 Enterobacter per bakteri 42.000 28.000 70.000
 13 Fusobakterium per bakteri 42.000 28.000 70.000
-14 Hitung Jumlah Kuman/
-per bakteri 42.000 28.000 70.000
+Hitung Jumlah Kuman/
+14 per bakteri 42.000 28.000 70.000
 Jamur
 15 Jamur Kapang /Biakan per bakteri 60.000 40.000 100.000
 16 Klebsiella per bakteri 42.000 28.000 70.000
@@ -4130,8 +4124,7 @@ Per
 8 Carbon monoksida 27.000 18.000 45.000
 Parameter
 Total sulfur tereduksi Per
-9 27.000 18.000
-45.000
+9 27.000 18.000 45.000
 (H2S) Parameter
 Per
 10 Air raksa (Hg) 27.000 18.000 45.000
@@ -4177,15 +4170,14 @@ Identifikasi jamur
 11 makanan/bahan per sampel 100.000 305.000 405.000
 padat /serbuk
 12 Identifikasi jamur swab
-peralatan per titik 100.000 305.000 405.000
+per titik 100.000 305.000 405.000
+peralatan
 13 Identifikasi jamur udara per titik 100.000 305.000 405.000
 MPN Coli form air
-14 badan air/ air baku/air per sampel 60.000 40.000
-100.000
+14 badan air/ air baku/air per sampel 60.000 40.000 100.000
 limbah
 MPN Coli form air
-15 per sampel 36.000 24.000
-60.000
+15 per sampel 36.000 24.000 60.000
 minum/ air perpipaan
 16 MPN Coli tinja per sampel 60.000 40.000 100.000
 c. Kimia
@@ -4193,11 +4185,10 @@ Per
 1 Arsen (AS) ICP 22.000 56.000 78.000
 Sampel
 Per
-2 Alumunium (AI) ICP 22.000 56.000
-78.000
+2 Alumunium (AI) ICP 22.000 56.000 78.000
 Sampel
-3 Per
-Besi (Fe) ICP 22.000 56.000 78.000
+Per
+3 Besi (Fe) ICP 22.000 56.000 78.000
 Sampel
 
 Per
@@ -4230,8 +4221,8 @@ calcoaceticus mikroba
 per
 2 Aspergillus niger 210.000 140.000 350.000
 mikroba
-3 Bacillus cereus per
-180.000 120.000 300.000
+per
+3 Bacillus cereus 180.000 120.000 300.000
 mikroba
 Bacillus per
 4 150.000 100.000 250.000
@@ -4239,23 +4230,23 @@ stearothermophilus mikroba
 per
 5 Bacteriodes fragilis 180.000 120.000 300.000
 mikroba
-6 per
-Brahamalla catharralis 180.000 120.000 300.000
+per
+6 Brahamalla catharralis 180.000 120.000 300.000
 mikroba
-7 per
-Candida albican 150.000 100.000 250.000
+per
+7 Candida albican 150.000 100.000 250.000
 mikroba
 per
 8 Candida sp. 120.000 80.000 200.000
 mikroba
-9 per
-Citrobacter freundi 150.000 100.000 250.000
+per
+9 Citrobacter freundi 150.000 100.000 250.000
 mikroba
 per
 10 Clostridium botulinum 240.000 160.000 400.000
 mikroba
-11 per
-Clostridium welchii 240.000 160.000 400.000
+per
+11 Clostridium welchii 240.000 160.000 400.000
 mikroba
 
 per
@@ -4264,8 +4255,8 @@ mikroba
 per
 13 Escherichia coli 150.000 100.000 250.000
 mikroba
-14 Fusobacterium per
-240.000 160.000 400.000
+Fusobacterium per
+14 240.000 160.000 400.000
 necrophorus mikroba
 per
 15 Hemophilus influenza 225.000 150.000 375.000
@@ -4288,8 +4279,8 @@ mikroba
 per
 21 Proteus mirabilis 120.000 80.000 200.000
 mikroba
-22 per
-Proteus retgeri 135.000 90.000 225.000
+per
+22 Proteus retgeri 135.000 90.000 225.000
 mikroba
 per
 23 Proteus vulgaris 135.000 90.000 225.000
@@ -4300,27 +4291,27 @@ aeruginosa mikroba
 Saccharomyces per
 25 210.000 140.000 350.000
 cereviceae mikroba
-26 per
-Salmonella enteritidis 180.000 120.000 300.000
+per
+26 Salmonella enteritidis 180.000 120.000 300.000
 mikroba
 Salmonella per
 27 165.000 110.000 275.000
 typhimurium mikroba
-28 per
-Serratia marcescens 150.000 100.000 250.000
+per
+28 Serratia marcescens 150.000 100.000 250.000
 mikroba
 per
 29 Shigella flexneri 180.000 120.000 300.000
 mikroba
-30 per
-Staphylococcus aureus 150.000 100.000 250.000
+per
+30 Staphylococcus aureus 150.000 100.000 250.000
 mikroba
 Staphylococcus per
 31 150.000 100.000 250.000
 epidermidis mikroba
 
-32 Streptococcus per
-210.000 140.000 350.000
+Streptococcus per
+32 210.000 140.000 350.000
 agalactiae mikroba
 per
 33 Streptococcus faecalis 210.000 140.000 350.000
@@ -4337,8 +4328,8 @@ mikroba
 per
 37 Trichophyton 210.000 140.000 350.000
 mikroba
-38 per
-Vibrio cholera 01 210.000 140.000 350.000
+per
+38 Vibrio cholera 01 210.000 140.000 350.000
 mikroba
 per
 39 Vibrio cholera non 01 225.000 150.000 375.000
@@ -4354,14 +4345,14 @@ a.2 Media dan Reagen
 8 BHI Broth per tabung 6.500 3.500 10.000
 9 Bile Esculin per tabung 9.100 4.900 14.000
 10 Blood Plate Agar Plate per plate 13.975 7.525 21.500
-11 Buffer phospate cair
-per botol 107.250 57.750 165.000
+Buffer phospate cair
+11 per botol 107.250 57.750 165.000
 (per 100 ml)
 Cat Gram A, B, C, D @
 12 per kit 141.700 76.300 218.000
 100 ml
-13 Cat Zhiel Nelsen A, B, C
-per kit 109.850 59.150 169.000
+Cat Zhiel Nelsen A, B, C
+13 per kit 109.850 59.150 169.000
 @ 100 ml (1:3:1)
 14 Chocolate Agar per plate 26.325 14.175 40.500
 15 Columbia Agar per gram 5.200 2.800 8.000
@@ -4404,8 +4395,7 @@ tabung)
 per plate 4.550 2.450 7.000
 (per plate)
 39 TSIA per tabung 4.550 2.450 7.000
-40 Urease per tabung 6.500 3.500
-10.000
+40 Urease per tabung 6.500 3.500 10.000
 a.3 Pemantapan Mutu Eksternal (PME)
 Pereparat mikroskopis
 1 per slide 15.000 10.000 25.000
@@ -4486,23 +4476,23 @@ Persampahan /Kebersihan (Rp)
 Jarak < 5 km,
 1 Sekolah, perguruan tinggi 300.000
 10 rit/bulan
-2 Sekolah, perguruan tinggi Jarak 5 s/d 10
-350.000
+Jarak 5 s/d 10
+2 Sekolah, perguruan tinggi 350.000
 km, 10 rit/bulan
-3 Jarak > 10 km,
-Sekolah, perguruan tinggi 400.000
+Jarak > 10 km,
+3 Sekolah, perguruan tinggi 400.000
 10 rit/bulan
 4 Instansi pemerintah 100.000
 BUMN, BUMD, Lembaga swasta
 5 300.000
 perkantoran, perbankan
 6 Bengkel sepeda 50.000
-7 Salon Kecantikan, Panti pijat,
-50.000
+Salon Kecantikan, Panti pijat,
+7 50.000
 pangkas rambut/barbershop
 Warnet, Rental (rental PS, rental
-8 sound system, rental alat musik,
-50.000
+sound system, rental alat musik,
+8 50.000
 rental studio musik, rental
 mobil/motor/sepeda, dsb)
 9 Bengkel dan/atau Showroom mobil 300.000
@@ -4515,14 +4505,14 @@ radio /televise
 14 Jasa catering 150.000
 15 Minimarket 200.000
 16 Industri pembuatan bakery/cake 300.000
-17 Rumah kost, asrama dan mess \leq 10 pintu, 15
-200.000
+\leq 10 pintu, 15
+17 Rumah kost, asrama dan mess 200.000
 rit/bulan
-18 Rumah kost, asrama dan mess 10-20 pintu, 15
-350.000
+10-20 pintu, 15
+18 Rumah kost, asrama dan mess 350.000
 rit/bulan
-19 Rumah kost, asrama dan mess \geq 21 pintu, 15
-500.000
+\geq 21 pintu, 15
+19 Rumah kost, asrama dan mess 500.000
 rit/bulan
 20 Rumah makan/restoran s 30 kursi 100.000
 21 Rumah makan/restoran 31-59 kursi 300.000
@@ -4533,8 +4523,8 @@ No. Keterangan
 Persampahan/Kebersihan (Rp)
 23 Pencucian kendaraan 100.000
 balai pengobatan, klinik, konsultasi
-24 kecantikan, apotek, optik, praktek
-Rawat jalan 100.000
+kecantikan, apotek, optik, praktek
+24 Rawat jalan 100.000
 dokter, praktek kebidanan, usaha
 terapi
 25 Laboratorium medis 100.000
@@ -4542,13 +4532,13 @@ terapi
 27 Ruko 100.000
 28 Tempat hiburan, karaoke, café 250.000
 Hotel non bintang (hotel kelas
-29 \leq 20 kamar, 15
-melati, losmen, penginapan, wisma, 300.000
+\leq 20 kamar, 15
+29 melati, losmen, penginapan, wisma, 300.000
 rit/bulan
 homestay, dll)
 Hotel non bintang (hotel kelas
-30 > 20 kamar, 15
-melati, losmen, penginapan, wisma, 400.000
+> 20 kamar, 15
+30 melati, losmen, penginapan, wisma, 400.000
 rit/ bulan
 homestay, dll)
 31 Stasiun pengisian bahan bakar 300.000
@@ -4664,14 +4654,12 @@ Pneumatic Tire Roller 8-
 > 5
 14. Asphalt Finisher 10 Ton < 5 746.000,00 5.222.000,00 1.393.000,00 9.751.000,00
 > 5
-15. Compressor 4000-6500 < 5
-40.000,00 280.000,00 277.000,00 1.939.000,00
+15. Compressor 4000-6500 < 5 40.000,00 280.000,00 277.000,00 1.939.000,00
 L\M
 > 5
 16. Asphalt Sprayer 850 Liter < 5 11.000,00 77.000,00 146.000,00 1.022.000,00
 > 5
-17. Asphalt Distributor 4000 < 5
-82.000,00 574.000,00 528.000,00 3.696.000,00
+17. Asphalt Distributor 4000 < 5 82.000,00 574.000,00 528.000,00 3.696.000,00
 Liter
 > 5
 18. Jack Hammer < 5 6.000,00 42.000,00 77.000,00 539.000,00
@@ -4702,20 +4690,18 @@ Panjang Bentang Tarif Per
 Luas Tanah Keterangan
 Bilboard Tahun (Rp.)
 0,1 M s/d 2 M 2 M x 2 M 500.000  Pembayaran dilakukan
-2,1 M s/d 2 M 2 M x 4 M 600.000 dimuka sekaligus untuk 3
+600.000 dimuka sekaligus untuk 3
+2,1 M s/d 2 M 2 M x 4 M
 tahun
 4,1 M s/d 2 M 2 M x 6 M 750.000
 > 6 M 2 M x 8 M 1.000.000
 E. OBJEK LAINNYA
-NO OBJEK RETRIBUSI
-BESARNYA TARIF (Rp.)
+NO OBJEK RETRIBUSI BESARNYA TARIF (Rp.)
 1. Pemakaian Aula:
 a. Sekretariat Daerah 2.500.000/hari
 b. Dinas/Badan/Kantor/Kecamatan 350.000/ hari
-c. Kelurahan
-200.000/ hari
-2. Kendaraan Bermotor
-750.000/ hari
+c. Kelurahan 200.000/ hari
+2. Kendaraan Bermotor 750.000/ hari
 a. Bus (sewa bus dan awak kendaraan) 750.000/ hari
 b. Mobil Jenazah (Dalam Kota) 200.000/ hari
 
@@ -4728,13 +4714,15 @@ c. Mobil Jenazah luar kota (Max 200 km] 200.000/ hari
 3) Supir, Perawat dan Dokter 750.000/ hari
 d. Kendaraan Roda 4 (empat) lainnya 200.000/ hari
 5. Truck PJU dengan attachment Hidraulik
-(dishub) 545.000/ hari
+545.000/ hari
+(dishub)
 6. Mobil Derek
 a. Kecamatan Singkawang Tengah dan Barat 400.000/kegiatan
 b. Kecamatan Singkawang Timur, Utara dan 500.000/kegiatan
 Selatan
 7. Pemakaian/sewa tempat, tanah di wilayah
-terminal 1.000/m²/ hari
+1.000/m²/ hari
+terminal
 8. Pemakaian/ sewa kolam ikan 5.000/m²/ tahun
 F. TATA CARA PENGHITUNGAN BESARAN TARIF PELAYANAN
 PEMANFAATAN ASET DAERAH BERUPA PEMANFAATAN BARANG
