@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/264902/1051.%20PERDA%20NOMOR%2015%
 sha256: 889772e76a9825dd8d2ac9978f288ccd55836e093fd55db733a85352c1001910
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 14
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14]
   head_cut: []
   edge_rows: {}
 quality:

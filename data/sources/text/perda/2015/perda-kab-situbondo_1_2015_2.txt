@@ -2235,8 +2235,7 @@ Pulp Capping 9.000 6.000 15.000
 11 Cetak Gigi 30.000 20.000 50.000
 12 Angkat Jahitan 12.000 8.000 20.000
 Tindakan Sedang
-Bongkar Crown / Brige pergigi 21.000 14.000 35.000
-1
+1 Bongkar Crown / Brige pergigi 21.000 14.000 35.000
 2 Tumpatan Amalgam 18.000 12.000 30.000
 3 Tumpatan Glas I onom 30.000 20.000 50.000
 1 Tumpatan Glass I onom Besar 45.000 30.000 75.000
@@ -2333,12 +2332,9 @@ Tabcl 2.6.Tarif Pelayanan Tindakan Keperawatan
 Jasa Jasa
 No Jenis Pelayanan Jumlah
 sarana Pelayanan
-3.000 2.000 5.000
-1 Tindakan Sederhana
-6.000 4.000 10.000
-2 Tindakan Kecil
-Tindakan Sedang 9.000 6.000 15.000
-3
+1 Tindakan Sederhana 3.000 2.000 5.000
+2 Tindakan Kecil 6.000 4.000 10.000
+3 Tindakan Sedang 9.000 6.000 15.000
 1 Tindakan Bcsar 12.000 8.000 20.000
 Tabcl 2.7. Tarif Pelayanan Rchabilitasi Medik/Fisioterapi Kelas IIl
 Jasa Jasa
@@ -2452,11 +2448,9 @@ b. Sedang
 8 Scrining Tes Narkoba (per 1 macam 90.000 60.000 150.000
 pemeriksaan)
 9 TPHA 26.500 4.000 30.500
-17.600 2.400 20.000
-10 VDRL
+10 VDRL 17.600 2.400 20.000
 11 Rematoid Factor (RF) 47.000 11.000 58.000
-80.000 20.000 100.000
-12 Antigen MTbc
+12 Antigen MTbc 80.000 20.000 100.000
 13 Dengue Ns1 Antigen 162.000 40.000 202.000
 c. Canggih
 1 CRP Kuantitatif 70.000 15.000 85.000

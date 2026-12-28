@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/238170/perda%20no%2012%20tahun%202
 sha256: ff88fd01166a56e063f8af5389c8c0a9410ea7e57b310a3be81dbb2e22d72b48
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 10
+sheets: {1: 8, 2: 28, 3: 31, 4: 30, 5: 31, 6: 27, 7: 28, 8: 31, 9: 32}
 ocr:
   engine: indra
   version: 1

@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/5289/NO%2004%202013%20PJ%20APBD%20
 sha256: c49013332c2327d6eb7e82eaddec968b2531edb0da6cb0373a4211e3e40afde4
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 8
+sheets: {1: 25, 2: 33, 3: 31, 4: 34, 5: 34, 6: 28, 7: 27, 8: 31}
 quality:
   words: 1608
   known: 0.992

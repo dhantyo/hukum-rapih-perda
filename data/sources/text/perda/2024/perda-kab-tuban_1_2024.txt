@@ -55186,62 +55186,30 @@ Kode
 
 - 3 -
 Kelompok Belanja
-Kode Uraian
-Jumlah
-Operasi Modal Tidak Terduga
-Transfer
-3 04 3 31 Perindustrian 2.987.546.437,00
-177.719.775,00 0,00 0,00
-3.165.266.212,00
+Kode Uraian Jumlah
+Operasi Modal Tidak Terduga Transfer
+3 04 3 31 Perindustrian 2.987.546.437,00 177.719.775,00 0,00 0,00 3.165.266.212,00
 4 PERLINDUNGAN LINGKUNGAN HIDUP
-4 05 1 03 Pekerjaan Umum dan Penataan Ruang 14.624.681.000,00
-0,00 0,00
-0,00 14.624.681.000,00
-4 05 2 11 Lingkungan Hidup 11.765.372.770,00
-10.592.232.620,00 0,00
-0,00 22.357.605.390,00
+4 05 1 03 Pekerjaan Umum dan Penataan Ruang 14.624.681.000,00 0,00 0,00 0,00 14.624.681.000,00
+4 05 2 11 Lingkungan Hidup 11.765.372.770,00 10.592.232.620,00 0,00 0,00 22.357.605.390,00
 5 PERUMAHAN DAN FASILITAS UMUM
-5 06 1 03 Pekerjaan Umum dan Penataan Ruang 14.769.626.000,00
-0,00 0,00
-0,00 14.769.626.000,00
-5 06 1 04 Perumahan Rakyat dan Kawasan Permukiman 2.000.000.000,00
-2.865.000.000,00 0,00
-0,00 4.865.000.000,00
+5 06 1 03 Pekerjaan Umum dan Penataan Ruang 14.769.626.000,00 0,00 0,00 0,00 14.769.626.000,00
+5 06 1 04 Perumahan Rakyat dan Kawasan Permukiman 2.000.000.000,00 2.865.000.000,00 0,00 0,00 4.865.000.000,00
 6 KESEHATAN
-6 07 1 02 Kesehatan 106.991.510.096,00
-35.214.505.774,00 0,00
-0,00 142.206.015.870,00
-6 07 2 14 Pengendalian Penduduk dan Keluarga Berencana 13.905.734.500,00
-0,00 0,00
-0,00 13.905.734.500,00
+6 07 1 02 Kesehatan 106.991.510.096,00 35.214.505.774,00 0,00 0,00 142.206.015.870,00
+6 07 2 14 Pengendalian Penduduk dan Keluarga Berencana 13.905.734.500,00 0,00 0,00 0,00 13.905.734.500,00
 7 PARIWISATA
-7 08 3 26 Pariwisata 4.395.486.220,00
-999.972.610,00 0,00
-0,00 5.395.458.830,00
+7 08 3 26 Pariwisata 4.395.486.220,00 999.972.610,00 0,00 0,00 5.395.458.830,00
 8 PENDIDIKAN
-8 10 1 01 Pendidikan 156.732.288.706,00 105.857.992.918,00
-0,00 0,00
-262.590.281.624,00
-8 10 2 19 Kepemudaan dan Olahraga 9.861.214.620,00
-0,00 0,00
-0,00 9.861.214.620,00
-8 10 2 22 Kebudayaan 3.436.062.950,00 461.836.750,00
-0,00 0,00 3.897.899.700,00
-8 10 2 23 Perpustakaan 1.663.199.280,00 13.299.300,00
-0,00 0,00
-1.676.498.580,00
+8 10 1 01 Pendidikan 156.732.288.706,00 105.857.992.918,00 0,00 0,00 262.590.281.624,00
+8 10 2 19 Kepemudaan dan Olahraga 9.861.214.620,00 0,00 0,00 0,00 9.861.214.620,00
+8 10 2 22 Kebudayaan 3.436.062.950,00 461.836.750,00 0,00 0,00 3.897.899.700,00
+8 10 2 23 Perpustakaan 1.663.199.280,00 13.299.300,00 0,00 0,00 1.676.498.580,00
 9 PERLINDUNGAN SOSIAL
-9 11 1 06 Sosial 27.280.077.233,00
-0,00 0,00 0,00
-27.280.077.233,00
-9 11 2 08 Pemberdayaan Perempuan dan Perlindungan Anak 983.688.760,00
-0,00 0,00
-0,00 983.688.760,00
-9 11 3 32 Transmigrasi 166.554.800,00
-0,00 0,00
-0,00 166.554.800,00
-TOTAL 2.156.494.652.107,00 798.829.700.307,00
-24.173.464.819,00 494.833.249.200,00 3.474.331.066.433,00
+9 11 1 06 Sosial 27.280.077.233,00 0,00 0,00 0,00 27.280.077.233,00
+9 11 2 08 Pemberdayaan Perempuan dan Perlindungan Anak 983.688.760,00 0,00 0,00 0,00 983.688.760,00
+9 11 3 32 Transmigrasi 166.554.800,00 0,00 0,00 0,00 166.554.800,00
+TOTAL 2.156.494.652.107,00 798.829.700.307,00 24.173.464.819,00 494.833.249.200,00 3.474.331.066.433,00
 Bupati Tuban
 ADITYA HALINDRA FARIDZKY
 
@@ -63686,37 +63654,29 @@ SIPD-RI
 RKPD PPAS Rancangan APBD
 Kode Uraian
 (Rp) (Rp) (Rp)
-8.01.0.00.0.00.01.0000 8 01 01 2.05 0002 Pengadaan Pakaian Dinas beserta Atribut Kelengkapannya 0,00 0,00
-0,00
-8.01.0.00.0.00.01.0000 8 01 01 2.06 Administrasi Umum Perangkat Daerah 375.609.260,00
-375.609.260,00 375.609.040,00
+8.01.0.00.0.00.01.0000 8 01 01 2.05 0002 Pengadaan Pakaian Dinas beserta Atribut Kelengkapannya 0,00 0,00 0,00
+8.01.0.00.0.00.01.0000 8 01 01 2.06 Administrasi Umum Perangkat Daerah 375.609.260,00 375.609.260,00 375.609.040,00
 8.01.0.00.0.00.01.0000 8 01 01 2.06 0001 Penyediaan Komponen Instalasi Listrik/Penerangan Bangunan Kantor 14.447.950,00 14.447.950,00 14.447.950,00
-8.01.0.00.0.00.01.0000 8 01 01 2.06 0002 Penyediaan Peralatan dan Perlengkapan Kantor 39.803.510,00 39.803.510,00
-39.803.290,00
-8.01.0.00.0.00.01.0000 8 01 01 2.06 0004 Penyediaan Bahan Logistik Kantor 56.835.910,00 56.835.910,00
-56.835.910,00
+8.01.0.00.0.00.01.0000 8 01 01 2.06 0002 Penyediaan Peralatan dan Perlengkapan Kantor 39.803.510,00 39.803.510,00 39.803.290,00
+8.01.0.00.0.00.01.0000 8 01 01 2.06 0004 Penyediaan Bahan Logistik Kantor 56.835.910,00 56.835.910,00 56.835.910,00
 8.01.0.00.0.00.01.0000 8 01 01 2.06 0005 Penyediaan Barang Cetakan dan Penggandaan 27.991.270,00 27.991.270,00 27.991.270,00
 8.01.0.00.0.00.01.0000 8 01 01 2.06 0006 Penyediaan Bahan Bacaan dan Peraturan Perundang-undangan 4.107.300,00 4.107.300,00 4.107.300,00
-8.01.0.00.0.00.01.0000 8 01 01 2.06 0009 Penyelenggaraan Rapat Koordinasi dan Konsultasi SKPD 232.423.320,00 232.423.320,00
-232.423.320,00
-8.01.0.00.0.00.01.0000 8 01 01 2.07 Pengadaan Barang Milik Daerah Penunjang Urusan Pemerintah Daerah 53.313.400,00 53.313.400,00
-53.313.400,00
+8.01.0.00.0.00.01.0000 8 01 01 2.06 0009 Penyelenggaraan Rapat Koordinasi dan Konsultasi SKPD 232.423.320,00 232.423.320,00 232.423.320,00
+8.01.0.00.0.00.01.0000 8 01 01 2.07 Pengadaan Barang Milik Daerah Penunjang Urusan Pemerintah Daerah 53.313.400,00 53.313.400,00 53.313.400,00
 8.01.0.00.0.00.01.0000 8 01 01 2.07 0007 Pengadaan Aset Tetap Lainnya 53.313.400,00 53.313.400,00 53.313.400,00
 8.01.0.00.0.00.01.0000 8 01 01 2.08 Penyediaan Jasa Penunjang Urusan Pemerintahan Daerah 162.074.860,00 162.074.860,00 181.574.860,00
 8.01.0.00.0.00.01.0000 8 01 01 2.08 0001 Penyediaan Jasa Surat Menyurat 2.548.490,00 2.548.490,00 2.548.490,00
 8.01.0.00.0.00.01.0000 8 01 01 2.08 0002 Penyediaan Jasa Komunikasi, Sumber Daya Air dan Listrik 54.413.370,00 54.413.370,00 69.413.370,00
 8.01.0.00.0.00.01.0000 8 01 01 2.08 0003 Penyediaan Jasa Peralatan dan Perlengkapan Kantor 14.988.180,00 14.988.180,00 14.988.180,00
-8.01.0.00.0.00.01.0000 8 01 01 2.08 0004 Penyediaan Jasa Pelayanan Umum Kantor 90.124.820,00 90.124.820,00
-94.624.820,00
+8.01.0.00.0.00.01.0000 8 01 01 2.08 0004 Penyediaan Jasa Pelayanan Umum Kantor 90.124.820,00 90.124.820,00 94.624.820,00
 8.01.0.00.0.00.01.0000 8 01 01 2.09 Pemeliharaan Barang Milik Daerah Penunjang Urusan Pemerintahan Daerah 255.683.190,00 255.683.190,00 455.683.189,00
-8 01 01 2.09 0001 Penyediaan Jasa Pemeliharaan, Biaya Pemeliharaan, dan Pajak Kendaraan
-8.01.0.00.0.00.01.0000 171.452.440,00 171.452.440,00 171.452.439,00
+0001 Penyediaan Jasa Pemeliharaan, Biaya Pemeliharaan, dan Pajak Kendaraan
+8.01.0.00.0.00.01.0000 8 01 01 2.09 171.452.440,00 171.452.440,00 171.452.439,00
 Perorangan Dinas atau Kendaraan Dinas Jabatan
 8.01.0.00.0.00.01.0000 8 01 01 2.09 0005 Pemeliharaan Mebel 10.000.000,00 10.000.000,00 10.000.000,00
-8.01.0.00.0.00.01.0000 8 01 01 2.09 0006 Pemeliharaan Peralatan dan Mesin Lainnya 23.990.100,00 23.990.100,00
-23.990.100,00
-8.01.0.00.0.00.01.0000 8 01 01 2 00 0010 Pemeliharaan/Rehabilitasi Sarana dan Prasarana Gedung Kantor atau Bangunan
-50.240.650,00 50.240.650,00 250.240.650,00
+8.01.0.00.0.00.01.0000 8 01 01 2.09 0006 Pemeliharaan Peralatan dan Mesin Lainnya 23.990.100,00 23.990.100,00 23.990.100,00
+8 01 01 2 00 0010 Pemeliharaan/Rehabilitasi Sarana dan Prasarana Gedung Kantor atau Bangunan 50.240.650,00 50.240.650,00 250.240.650,00
+8.01.0.00.0.00.01.0000
 TOTAL 3.520.694.355.302,00 2.812.423.385.302,00 3.474.331.066.433,00
 Bupati Tuban
 ADITYA HALINDRA FARIDZKY
@@ -64002,41 +63962,33 @@ TAHUN ANGGARAN 2024
 Jumlah
 Bentuk Jumlah Modal
 Jumlah Modal Yang Jumlah Modal Yang Jumlah Sisa Modal
-Tahun Nama Penyertaan Penyertaan Penyertaan Sisa Modal
-Dasar Hukum Penyertaan Hasil Penyertaan (Investasi)
-No. Penyertaan Telah Disertakan Telah Disertakan (Investasi) Yang
-Badan/Lembaga/ Modal Modal Modal Tahun Yang Belum Modal (Investasi Yang Akan
+Tahun Nama Penyertaan Penyertaan Penyertaan Sisa Modal Hasil Penyertaan (Investasi)
+Dasar Hukum Penyertaan Telah Disertakan Telah Disertakan (Investasi) Yang
+No. Penyertaan Badan/Lembaga/ Modal Modal Modal Tahun Yang Belum Modal (Investasi Yang Akan
 Modal (Investasi Daerah) Sampai Tahun Sampai Dengan Disertakan Sampai
-Modal Pihak Ketiga (Investasi (Investasi Ini
-Disertakan Daerah) Tahun Ini Diterima
+Modal Pihak Ketiga (Investasi (Investasi Ini Disertakan Daerah) Tahun Ini Diterima
 Anggaran Lalu Tahun Ini Dengan Tahun Ini
 Daerah) Daerah) Kembali
 Tahun Ini
-1 2 3 4 5 6 7 8 9 = 7 + 8
-10 11 12 13=9+11-12
+1 2 3 4 5 6 7 8 9 = 7 + 8 10 11 12 13=9+11-12
 Instruksi Gubernur Kepala
-1 1967 BPD Jatim Daerah Tk.I Jatim No. 31 Uang 0 54.354.601.000 0 54.354.601.000
-11.527.524.000 0 65.882.125.000
+1 1967 BPD Jatim Daerah Tk.I Jatim No. 31 Uang 0 54.354.601.000 0 54.354.601.000 11.527.524.000 0 65.882.125.000
 Th.1999
 Perda No. 18 tahun 2011
 Perda No. 17 Tahun 2014
-2 1983 PDAM Perda No. 18 tahun 2011 Lainnya 128.682.053.992 0 128.682.053.992 7.590.000.000
-0 0 136.272.053.992
+2 1983 PDAM Perda No. 18 tahun 2011 Lainnya 128.682.053.992 0 128.682.053.992 0 7.590.000.000 0 136.272.053.992
 Perda No. 17 Tahun 2014
 Perda No. 9 Tahun 2018
-3 2003 PD. Aneka Tambang Perda No. 17 Tahun 2014 Lainnya 0 1.468.026.579 0 1.468.026.579
-165.665.000 0 1.633.691.579
+3 2003 PD. Aneka Tambang Perda No. 17 Tahun 2014 Lainnya 0 1.468.026.579 0 1.468.026.579 165.665.000 0 1.633.691.579
 PT. Ronggolawe
-4 2016 Perda No. 17 Tahun 2014 Uang 0 5.924.078.335 0 5.924.078.335
-Sukses Mandiri 0 0 0 5.924.078.335
+4 2016 Perda No. 17 Tahun 2014 Uang 0 5.924.078.335 0 5.924.078.335 0 0 0 5.924.078.335
+Sukses Mandiri
 Perda No. 9 Tahun 2018
 Perusahaan Daerah
-5 2014 Perda No. 17 Tahun 2014 Uang 0 566.274.546 0 566.274.546
-0 0 0 566.274.546
+5 2014 Perda No. 17 Tahun 2014 Uang 0 566.274.546 0 566.274.546 0 0 0 566.274.546
 Minyak dan Gas Bumi
 Perda No. 9 Tahun 2018
-Jumlah 0 190.995.034.452 0 190.995.034.452 0 19.283.189.000
-210.278.223.452
+Jumlah 0 190.995.034.452 0 190.995.034.452 0 19.283.189.000 210.278.223.452
 Bupati Tuban
 ADITYA HALINDRA FARIDZKY
 

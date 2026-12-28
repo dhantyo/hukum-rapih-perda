@@ -859,8 +859,8 @@ Rp Rp 6 Rp Rp (%)
 PENDAPATAN ASLI DAERAH 15.484.396.522,00 19.289.568.832,51 124,57 12.890.096.650,00 6.399.472.182,51 49,65
 1 Pendapatan Pajak Daerah 10.710.546.270,00 12.222.265.134,00 114,11 7.804.348.931,00 4.417.916.203,00 56,61
 2 Pendapatan Retibusi Daerah 839.804.100,00 1.299.220.740,00 154,71 397.832.320,00 901.388.420,00 226,57
-Pendapatan Hasil Pengelolaan Kekayaan 461.777.786,00 48,71
-1.409.788.093,00 1.409.788.093,00 100.00 948.010.307,00
+Pendapatan Hasil Pengelolaan Kekayaan
+1.409.788.093,00 1.409.788.093,00 100.00 948.010.307,00 461.777.786,00 48,71
 Daerah Yang Dipisahkan
 4 Lain-lain Pendapatan Asli Daerah yang Sah 2.524.258.059,00 4.358.294.865,51 172,66 3.739.905.092.00 618.389.773,51 16,53
 6.1.1.1.1. Pajak Daerah
@@ -1603,8 +1603,8 @@ Non Fisik
 5 DAK Non Fisik-BOP PAUD 1.554.750.000,00 1.520.183.550,00 97,78 579.618.000,00 940.565.550,00 162,27
 6 DAK Non Fisik-BOP Pendidikan Kesetaraan 446.630.000,00 446.630.000,00 100,00 0,00 446.630.000,00 100,00
 7 DAK Non Fisik-BOKKB-BOK 4.311.377.000,00 7.746.422.900,00 179,67 5.386.810.342,00 2.359.612.558,00 43,80
-DAK Non Fisik-BOKKB-Pengawasan Obat dan 0,00 0.00 0,00 0,00
-8 338.918.000,00 0,00
+DAK Non Fisik-BOKKB-Pengawasan Obat dan
+8 338.918.000,00 0,00 0,00 0.00 0,00 0,00
 Makanan
 CATATAN ATAS LAPORAN KEUANGAN AUDITED 2023
 
@@ -2069,8 +2069,8 @@ Rp Rp 6 Rp Rp (%)
 Belanja Penerimaan Lainnya Pimpinan
 343.145.948,00 334.416.516,00 97,46 304.400.000,00 30.016.516,00 9,86
 DPRD serta KDHWKDH
-Belanja Dana Operasional Pimpinan 0,00
-110.880.000,00 104.400.000,00 94,16 104.400.000.00 0,00
+Belanja Dana Operasional Pimpinan
+110.880.000,00 104.400.000,00 94,16 104.400.000.00 0,00 0,00
 DPRD
 2 Belanja Dana Operasional KDHWKDH 232.265.948,00 230.016.516,00 99,03 200.000.000,00 30.016.516,00 15,01
 6.1.2.1.2. Belanja Barang dan Jasa
@@ -2148,15 +2148,16 @@ Rp Rp % Rp Rp (%)
 10 Belanja Suku Cadang-Suku Cadang Alat Bengkel 10.000.000,00 9.990.800,00 99,91 0,00 9.990.800,00 100,00
 11 Belanja Suku Cadang-Suku Cadang Lainnya 0.00 0,00 0,00 870.000,00 (870.000,00) (100,00)
 12 Belarja AlatBahan untuk Kegiatan Kantor-Alat Tuis Kantor 760.521.938,00 698.191.237,00 91,80 713.279.652,00 (15.088.415,00) (2,12)
-Belanja AlatBahan untuk Kegiatan Kanlor- Kertas dan 970.794.874,00 916.323.540,00 94.39 982.677.946.00 (66.354.406,00) (6,75)
+Belanja AlatBahan untuk Kegiatan Kanlor- Kertas dan
+970.794.874,00 916.323.540,00 94.39 982.677.946.00 (66.354.406,00) (6,75)
 Cover
 14 Belanja AlatBahan untuk Kegiatan Kanlor- Bahan Cetak 1.661.729.043,00 1.371.229.394,00 82,52 1.434.054.946,00 (62.825,552,00) (4,38)
 15 Belanja AlatBahan untuk Kegiatan Kantor-Benda Pos 251.060.810,00 233.391.218,00 92.96 247.546.888,00 (14.155.670,00) (5.72)
 16 Belarja AlavBahan untuk Kegiatan Kanlor-Bahan Komputer 588.725.440,00 544.146.732,00 92,43 654.299.451,00 (110.152.719,00) (16,84)
 17 Belanja AlatBahan untuk Kegiatan Kanlor-Perabot Kantor 8.991.000,00 8.910.000,00 99,10 10.740.990,00 (1.830.990,00) (17,05)
 18 Belarja AlatBahan untuk Kegiatan Kanlor-Alat Listrik 290.602.948,00 276.853.710,00 95,27 326.938.816,00 (50.085.106,00) (15,32)
-. Belaria AlatBahan untik Kegialan Kantor- 0,00 0,00 11.544.000,00 (11.544.000,00) (100,00)
-0.00
+. Belaria AlatBahan untik Kegialan Kantor-
+0.00 0,00 0,00 11.544.000,00 (11.544.000,00) (100,00)
 SuveniriCendera Mata
 721,575.930,00 692.934.027,00 96,03 767.418.616,00 (74.484.589,00) (9.71)
 21 Belanja Obat-Obatar-Obat 2.008.500.560,00 1.873.822.924,00 93,29 2.216.699.840,00 (342.876.916,00) (15,47)
@@ -2164,11 +2165,11 @@ SuveniriCendera Mata
 32. Belanja Barang unin Dipartiserarkan kepada 3.453.072.221,00 3.308.,409.770,00 95,81 2.032.523.291,00 1.275.886.479,00 62,77
 24 Belarja Makanan dan Minuman Rapat 3.187.945.746,00 2.787.365.679,00 87.43 2.193.976.873,00 593.388.806,00 27,05
 25 Belanja Makanan dan Minuman Jamuan Tamu 2.729.459.331,00 2.708.261.053,00 99,22 3.054.003.537,00 (345.742.484,00) (11,32)
-Belarja Makanan dan Minuman pada Fasiltas Pelayanan 614.109.000,00 90,35 470.843.890,00 143.265.110,00 30.43
-26 679.680.000,00
+Belarja Makanan dan Minuman pada Fasiltas Pelayanan
+26 679.680.000,00 614.109.000,00 90,35 470.843.890,00 143.265.110,00 30.43
 Uusan Pendidikan
-. Belaria Makaran dan Miruman pada Fasitas Pelayanan 281.685.231,00 40,11 9.906.500,00 271.778.731,00 2.743,44
-702.303.630,00
+. Belaria Makaran dan Miruman pada Fasitas Pelayanan
+702.303.630,00 281.685.231,00 40,11 9.906.500,00 271.778.731,00 2.743,44
 Urusan Kesehatan
 28 Belanja Makanan dan Minuman Aktivitas Lapangan 33.040.000,00 32.371.000,00 97,98 52.670.000,00 (20.299.000,00) (38,54)
 29 Belanja Pakaian Dinas KDH dan WKDH 352.030.000,00 350.777.000,00 99.64 288.526.000,00 62.251.000,00 21,58

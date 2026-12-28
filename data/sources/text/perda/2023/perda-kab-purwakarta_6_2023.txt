@@ -711,17 +711,13 @@ Ciamis 26.273 26.048 27.218
 Bandung Barat 28.209 26.088 26.879
 Subang 25.983 25.208 26.348
 Majalengka 25.812 24.726 25.964
-Sukabumi 26.968 24.838
-25.615
-Garut 22.116 22.480
-23.356
+Sukabumi 26.968 24.838 25.615
+Garut 22.116 22.480 23.356
 Kota Banjar 23.508 22.189 23.003
-Cirebon 22.506 21.869
-22.833
+Cirebon 22.506 21.869 22.833
 Kuningan 23.152 21.996 22.805
 Tasikmalaya 20.925 20.120 20.855
-Cianjur 20.373 19,239
-20.002
+Cianjur 20.373 19,239 20.002
 Sumber: Badan Pusat Statistik Jawa Barat
 Data tersebut menujukan, kondisi Kabupaten Purwakarta dalam nilai
 PDRB atas dasar harga berlaku, menjangkau angka yang terbilang
@@ -787,8 +783,7 @@ No. Lapangan Usaha
 3 Industri Pengolahan 5,22 5,38 3,09 -2,85 3,52
 4 Pengadaan Listrik dan Gas 2,77 3,94 5,28 -1.92 11,63
 Pengadaan Air, Pengelolaan Sampah, Limbah
-4,74 6.5 4,74 12,8 9.63
-dan Daur Ulang
+dan Daur Ulang 4,74 6.5 4,74 12,8 9.63
 6 Konstruksi 7,09 2,52 5,88 -5,09 5,24
 Perdagangan Besar dan Eceran, Reparasi
 Mobil dan Sepeda Motor 4,34 4.11 7,52 4.8 2,09
@@ -799,8 +794,7 @@ Mobil dan Sepeda Motor 4,34 4.11 7,52 4.8 2,09
 12. Real Estate 6,65 8,04 9.3 0,22 9,46
 13. Jasa Perusahaan 8,16 8,05 9,23 -5,72 8.31
 Administrasi Pemerintahan, Pertahanan dan
-14 2.92 1,46 5,24 -4,44 -2,24
-Jaminan Sosial Wajıb
+14 Jaminan Sosial Wajıb 2.92 1,46 5,24 -4,44 -2,24
 15. Jasa Pendidikan 8,67 4,88 5.24 5.9 1.4
 16. Jasa Kesehatan dan Kegiatan Sosial 8.38 6.8 8,38 -0,89 6,54
 17 Jasa Lainnya 9.25 7,3 8,09 -3,52 0.98
@@ -823,12 +817,12 @@ Pertanian, Kehutanan, dan Perikanan -0,01 1.94 2.15 0,19 1,64
 2 Pertambangan dan Penggalian 0,27 1.1 -0,08 -2,13 8,32
 3 Industri Pengolahan 5,22 5,38 3,09 -2,85 3,52
 4 Pengadaan Listrik dan Gas 2,77 3,94 5,28 -1,92 11,63
-Pengadaan Air, Pengelolaan Sampah, Limbah dan 4.74 6.5 4,74 12,8 9,63
-5
+Pengadaan Air, Pengelolaan Sampah, Limbah dan
+5 4.74 6.5 4,74 12,8 9,63
 Daur Ulang
 6 Konstruksi 7,09 2,52 5,88 -5,09 5.24
-Perdagangan Besar dan Eceran, Reparasi Mobil 7,52 -4.8 2,09
-7 4,34 4,11
+Perdagangan Besar dan Eceran, Reparasi Mobil
+7 4,34 4,11 7,52 -4.8 2,09
 dan Sepeda Motor
 8 Transportasi dan Pergudangan 5.31 5.3 6,48 -2,87 0,79
 9 Penyedia Akomodasi dan Makan Minum 8,25 8,2 7,65 -3.1 0,88
@@ -836,8 +830,8 @@ dan Sepeda Motor
 11 Jasa Keuangan dan Asuransi 3,27 7,18 4,01 0,65 6.81
 12. Real Estate 6.65 8,04 9.3 0,22 9,46
 13 Jasa Perusahaan 8,16 8,05 9.23 -5,72 8.31
-Administrasi Pemerintahan, Pertahanan dan 5.24 -4.44 -2,24
-14 2.92 1,46
+Administrasi Pemerintahan, Pertahanan dan
+14 2.92 1,46 5.24 -4.44 -2,24
 Jaminan Sosial Wajib
 15. Jasa Pendidikan 8.67 4,88 5,24 5.9 1.4
 16. Jasa Kesehatan dan Kegiatan Sosial 8,38 6.8 8,38 -0,89 6,54
@@ -957,14 +951,11 @@ No. Jenis Industri
 Besar Menengah Kecil
 1 Industri Makanan 16 11 453
 2 Industr Tekstil 62 10
-41 8
-3 Industri Pakaran Jadi
+3 Industri Pakaran Jadi 41 8
 4 Industri Kertas dan Barang dan Kertas 12
 5 Industri Bahan Kimia dan Barang dari Bahan Kimia 29.
-29. 7
-6 Industri Karct, Barang dari Karet dan Plastik
-12 7
-7 Industri Barang Galian bukan Logam
+6 Industri Karct, Barang dari Karet dan Plastik 29. 7
+7 Industri Barang Galian bukan Logam 12 7
 Industri Komputer, Barang Elektronik dan Optik 10
 9. Industri Kendaraan Bermotor, Trailer dan Semi Trailer 42
 32
@@ -1276,8 +1267,7 @@ Untuk informasi dari masing-masing komponen dalam pengukuran
 IPM di Kabupaten Purwakarta diketahui dengan kondisi berikut.
 Tabel II.17 Indeks Pembangunan Manusia Tahunan 2019-2021
 Indeks Pembangunan
-Manusia
-Komponen IPM
+Komponen IPM Manusia
 2019 2020 2021
 Angka Harapan Hidup (AHH) 70.80 70.99 71.18
 Harapan Lama Sekolah (HLS) 12.10 12.11 12.12
@@ -1602,13 +1592,12 @@ Bukan Logam
 4 Industri Pakaian Jadi 248 Rp 2.409.750.000 58
 5 Industri Kimia Dan Farmasi 42 Rp 1.303.000.000 15
 Industri Logam Dasar,
-Barang Logam, Bukan Rp 1.033.000.000 6
-6 17
+Barang Logam, Bukan
+6 17 Rp 1.033.000.000 6
 Mesin dan Peralatannya
 7 Industri Lainnya 65 Rp 1.755.350.000 14
 Industri Kertas dan
-8 29 Rp 670.000.000 11
-Percetakan
+8 Percetakan 29 Rp 670.000.000 11
 9 Industri Kayu 33 Rp 567.425.000 10
 Industri KendaraanBermotor
 dan Alat
@@ -2302,44 +2291,37 @@ Setelah dilakukan penempatan industri prioritas sesuai dengan program tahapan pe
 Purwakarta.
 a. Program Industri Unggulan
 JENIS PERIODE
-PEMANGKU KEPENTINGAN PROGRAM
-INDUSTRI
+INDUSTRI PEMANGKU KEPENTINGAN
+PROGRAM
 UNGGULAN 2022-2027 2028-2042
-• Dinas Koperasi, UKM, Perdagangan dan 1) Survei dan pendataan secara spesifik kebutuhan dan 1) Peningkatan kompetensi untuk SDM yangberperan
-Industri Pangan
-sumber bahan baku pada masing-masing jenis langsung dalam aktivitas industri pengolahan
-Perindustrian Kabupaten Purwakarta
-industri. makanan;
-• Badan Pusat Statistik Kabupaten
-2). Pelaksanaan pengembangan kompetensi SDM 2) Pemanfaatan sumiber daya industri yang dapat
-• Dinas Ketenagakerjaan dan Transmigrasi dipertanggungjawabkan untuk mewujudkan
-berdasarkan kebutuhan industri;
-Kabupaten Purwakarta aktivitas industri yang berkelanjutan,
-3) Penerapan proses pengolahan yang memiliki
-• Dinas Kesehatan Kabupaten Purwakarta standardisasi resmi atau berkoordinasi dengan pihak 3) Pencrapan sistem pengolahan pada aktivitas
-• Dinas Lingkungan Hidup Kabupaten terkait untuk melakukan verifikasi pengolahan industri yang memperhatikan daya dukung
-Purwakarta bahan pangan, lingkungan dan sosial ekonomi.
+Industri Pangan • Dinas Koperasi, UKM, Perdagangan dan 1) Survei dan pendataan secara spesifik kebutuhan dan 1) Peningkatan kompetensi untuk SDM yangberperan
+Perindustrian Kabupaten Purwakarta sumber bahan baku pada masing-masing jenis langsung dalam aktivitas industri pengolahan
+• Badan Pusat Statistik Kabupaten industri. makanan;
+• Dinas Ketenagakerjaan dan Transmigrasi 2). Pelaksanaan pengembangan kompetensi SDM 2) Pemanfaatan sumiber daya industri yang dapat
+Kabupaten Purwakarta berdasarkan kebutuhan industri; dipertanggungjawabkan untuk mewujudkan
+• Dinas Kesehatan Kabupaten Purwakarta 3) Penerapan proses pengolahan yang memiliki aktivitas industri yang berkelanjutan,
+standardisasi resmi atau berkoordinasi dengan pihak 3) Pencrapan sistem pengolahan pada aktivitas
+• Dinas Lingkungan Hidup Kabupaten terkait untuk melakukan verifikasi pengolahan industri yang memperhatikan
+daya dukung
+Purwakarta
+bahan pangan, lingkungan dan sosial ekonomi.
 • Konsultan Industri/ instansi terkait laimnya 4) Pemahaman dan pencrapan sistem informasi 4) Memperkuat dan memperluas jangkauan pasar
 teknologi industri (manajemen komputerisasi, hingga hilir yang sejalan dengan memastikan
 pemasaran digital, penggunaan mesin tepat guna) rantai pasok berjalan dengan baik
-1) Survei keberadaan industri dan pendataan terkait 1) Meningkatkan kemampuan SDM dalam
-Industri Tekstıl • Dinas Koperasi, UKM, Perdagangan dan
-sumber daya yang dibutuhkan, menciptakan dan menumbuh kembangkan industri
-Perindustrian Kabupaten Purwakarta
-2) Pemetaan jangkauan pasar secara luas yang turunan dari-pengolahan tekstil;
-• Badan Pusat Statistik Kabupaten dalam
-berorientasi pada pasar domestik dan ekspor, 2) Mewujudkan kemampuan alternatif
-• Dinas Ketenagakerjaan dan Transmigrasi pemenuhan bahan baku berkualitas dengan
-3) Meningkatkan kompetensi kinerja SDM untuk
-Kabupaten Purwakarta dari penerapan sistem pengolahan berbasis teknologi,
-menjawab kebutuhan konsumen, bahkan
-• Dinas Lingkungan Hidup Kabupaten 3) Pemerataan aktivitas industri turunan pengolahan
-jangkauan hilir,
-Purwakarta tekstil yang melibatkan peran serta masyarakat
-4) Pemahaman dan pertimbangan aktivitas industri
-• Dinas Perindustrian dan Perdagangan Jawa dengan pencrapan sistem yang mengarah pada secara sektoral di wilayah daerah Kabupaten
-Barat lingkungan (pengolahan limbah, Purwakarta
-wawasan
+Industri Tekstıl • Dinas Koperasi, UKM, Perdagangan dan 1) Survei keberadaan industri dan pendataan terkait 1) Meningkatkan kemampuan SDM dalam
+Perindustrian Kabupaten Purwakarta sumber daya yang dibutuhkan, menciptakan dan menumbuh kembangkan industri
+• Badan Pusat Statistik Kabupaten 2) Pemetaan jangkauan pasar secara luas yang turunan dari-pengolahan tekstil;
+• Dinas Ketenagakerjaan dan Transmigrasi berorientasi pada pasar domestik dan ekspor, 2) Mewujudkan kemampuan alternatif dalam
+Kabupaten Purwakarta 3) Meningkatkan kompetensi kinerja SDM untuk pemenuhan bahan baku berkualitas dengan
+menjawab kebutuhan konsumen, bahkan dari penerapan sistem pengolahan berbasis teknologi,
+• Dinas Lingkungan Hidup Kabupaten
+jangkauan hilir, 3) Pemerataan aktivitas industri turunan pengolahan
+Purwakarta
+4) Pemahaman dan pertimbangan aktivitas industri tekstil yang melibatkan peran serta masyarakat
+• Dinas Perindustrian dan Perdagangan Jawa
+dengan pencrapan sistem yang mengarah pada secara sektoral di wilayah daerah Kabupaten
+Barat
+wawasan lingkungan (pengolahan limbah, Purwakarta
 • Konsultan Industri/ instansi terkait lainnya pemanfaatan sumber daya alam berkelanjutan)
 70
 
@@ -2381,29 +2363,21 @@ lingkungan dan daya dukung sosial ekonomi
 71
 
 JENIS
-INDUSTRI PERIODE
-PEMANGKU KEPENTINGAN
-POTENSIAL PROGRAM
+PERIODE
+INDUSTRI PEMANGKU KEPENTINGAN
+PROGRAM
+POTENSIAL
 2022-2027 2028-2042
-Industri Furnitur • Dinas Koperasi, UKM, 1) Industri dengan pemanfaatan bahan baku
-1) Pemanfaatan sumber daya industri yang
+Industri Furnitur • Dinas Koperasi, UKM, 1) Industri dengan pemanfaatan bahan baku 1) Pemanfaatan sumber daya industri yang
 Perdagangandan Perindustrian yang cenderung sama, memiliki wawasan memperhatikan aktivitas industri berkelanjutan
-Industri Kayu, • Dinas Lingkungan Hidup terkait dayadukung lingkungan terhadap nilai
-atasdampak lingkungan dan alam;
-Barang dari Kabupaten Purwakarta jual produk;
-2) Kebijakan dan regulasi terkait penggunaan
-Kayudan Gabus • Dinas Ketenagakerjaan dan 2) Pemberdayaan masyarakat untuk dapat
-bahanbaku langka yang berpotensi
-(tidak termasuk Transmigrasi Kabupaten meningkatkan kemampuan menguasai
-menyalahgunakan aktivitas industri tanpa
-furnitur)dan Purwakarta pengolahan yang menjaga nilai-nilai budaya dan
-wawasan lingkungan;
-Barang • Dinas Lingkungan Hidup aktivitas sosialdi daerah,
-3) Peningkatan kemampuan SDM untuk dapat
-Anyaman dari Kabupaten Pur wakarta 3) Memfasilitasi jalur kerja sama dan distribusi
-mendelegasikan kemampuan pengolahan
-Bambu, Rotan produkakhir dengan industri sejenis seperti
-• Dinas Perindustrian dan yang tetap mempertahankan kekhasan
+Industri Kayu, • Dinas Lingkungan Hidup terkait dayadukung lingkungan terhadap nilai atasdampak lingkungan dan alam;
+Barang dari Kabupaten Purwakarta jual produk; 2) Kebijakan dan regulasi terkait penggunaan
+Kayudan Gabus • Dinas Ketenagakerjaan dan 2) Pemberdayaan masyarakat untuk dapat bahanbaku langka yang berpotensi
+(tidak termasuk Transmigrasi Kabupaten meningkatkan kemampuan menguasai menyalahgunakan aktivitas industri tanpa
+furnitur)dan Purwakarta pengolahan yang menjaga nilai-nilai budaya dan wawasan lingkungan;
+Barang • Dinas Lingkungan Hidup aktivitas sosialdi daerah, 3) Peningkatan kemampuan SDM untuk dapat
+Anyaman dari Kabupaten Pur wakarta 3) Memfasilitasi jalur kerja sama dan distribusi mendelegasikan kemampuan pengolahan
+Bambu, Rotan • Dinas Perindustrian dan produkakhir dengan industri sejenis seperti yang tetap mempertahankan kekhasan
 dan sejenisnya PerdaganganJawa Barat menampilkan produk khas daerah; produk daerah.
 • Konsultan Industri/ instansi 4) Peningkatan jangkauan pasar yang berorientasi
 terkaitlainnya ekspor yang difasilitasi dengan regulasi
@@ -2918,8 +2892,8 @@ Pertumbuhan 2027 2034 2042
 Kontribusi Industri Pengolahan Non-
 Migas terhadap Nilai PDRB 2% /tahun 49,705532 57.096.033 66,897.102
 (jutarupiah)
-Pertumbuhan Sektor Industri (persen 3 3
-> 2
+Pertumbuhan Sektor Industri (persen
+> 2 3 3
 untuk total semua klasifikasi
 4
 industri)
@@ -2927,7 +2901,8 @@ Penyerapan Jumlah Tenaga Kerja di 8 11 14
 5%
 Pertumbuhan Nilai Ekspor (USD) 716.490,742 742 868,87 780,012.31
 3% 4 8
-Laju Pertumbuhan Investasi PMA dan 5 5 5
+Laju Pertumbuhan Investasi PMA dan
+5 5 5
 PMDN (persen)
 3%
 Sumber: Hasil pengolahan dan analisis

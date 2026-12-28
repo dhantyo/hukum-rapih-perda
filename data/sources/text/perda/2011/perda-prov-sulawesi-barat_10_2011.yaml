@@ -6,11 +6,17 @@ bpk_url: https://peraturan.bpk.go.id/Download/67006/PERDA%20NO%2010%20THN%202011
 sha256: eeb925ec6ebe3fe27977d13869174e195e94b9cad18eb4fe76e3cfeb80ebaf4c
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
 quality:
-  words: 36
-  known: 1.0
+  words: 1441
+  known: 0.978
   low_pages: []
   doubtful_pages: []
   blank_pages: []

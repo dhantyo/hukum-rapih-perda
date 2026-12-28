@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/230303/KAB_BANYUMAS_14_2003.pdf
 sha256: 32264747d61119e6d8b64c8340f3d75abd5734b1114c9cf57733b54777f3c064
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 4
+sheets: {2: 22, 3: 20}
 ocr:
   engine: indra
   version: 1

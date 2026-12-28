@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/346769/LD%204%20TH%202013.pdf
 sha256: 564f5f8898d2dfff05432c584d5d379fd903c60b9e0300b057ec1051b5175425
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 13
+sheets: {1: 18, 2: 37, 3: 31, 4: 36, 5: 27, 6: 29, 7: 24, 8: 35, 9: 27, 10: 30, 11: 37, 12: 28, 13: 30}
 quality:
   words: 3424
   known: 0.997

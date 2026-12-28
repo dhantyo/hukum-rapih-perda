@@ -4772,7 +4772,8 @@ Kode Kabupaten Nama Pulau Lintang DD Bujur_DD Keterangan
 75.001.0026 Gorontalo Utara Duyonumo, Pulau 0.9882 122.5239 BP
 75.001.0027 Gorontalo Utara Hokimu, Pulau 0.8556 122.8986 TBP
 75.001.0028 Gorontalo Utara Huha, Pulau 0.9850 122.9322 TBP
-75.001.0029 Gorontalo Utara Hulawa Kiki, Pulau 0.9664 122.8894 TBP
+75.001.0029 0.9664 122.8894 TBP
+Gorontalo Utara Hulawa Kiki, Pulau
 75.001.0030 Gorontalo Utara Hulawa, Pulau 1.0035 122.5064 BP, ada mercusuar
 75.001.0031 Gorontalo Utara Hulawa, Pulau 0.9650 122.8908 TBP
 75.001.0032 Gorontalo Utara Huliyahu Bunggu, Pulau 0.9564 122.9378 TBP
@@ -4780,23 +4781,27 @@ Kode Kabupaten Nama Pulau Lintang DD Bujur_DD Keterangan
 75.001.0034 Gorontalo Utara Hutakalo, Pulau 1.0052 122.4380 TBP
 75.001.0035 Gorontalo Utara Kaposo Kiki, Pulau 0.8918 122.8153 TBP
 75.001.0036 Gorontalo Utara Kaposo, Pulau 0.8900 122.8180 TBP
-75.001.0037 Gorontalo Utara Karangbogisa, Pulau 0.9361 122.8619 TBP
+75.001.0037 Gorontalo Utara 0.9361 122.8619 TBP
+Karangbogisa, Pulau
 75.001.0038 Gorontalo Utara Katialada, Pulau 0.8559 122.9069 TBP
 75.001.0039 Gorontalo Utara Limuyudu, Pulau 0.8821 122.7194 TBP
 75.001.0040 Gorontalo Utara Lumboso Da'a, Pulau 0.8628 122.8073 TBP
-75.001.0041 Gorontalo Utara Lumboso Kiki, Pulau 0.8681 122.7996 TBP
+75.001.0041 Gorontalo Utara 0.8681 122.7996 TBP
+Lumboso Kiki, Pulau
 75.001.0042 Gorontalo Utara Mohinggito, Pulau 0.9237 122.8757 BP
 75.001.0043 Gorontalo Utara Mongaila, Pulau 0.8839 122.7410 TBP
 75.001.0044 Gorontalo Utara Motuo, Pulau 0.9963 122.6605 TBP
-75.001.0045 Gorontalo Utara Otilade, Pulau 0.9045 122.8470 BP
+75.001.0045 0.9045 122.8470 BP
+Gorontalo Utara Otilade, Pulau
 75.001.0046 Gorontalo Utara Otiola Da'a, Pulau 0.8758 122.8858 TBP
 75.001.0047 Gorontalo Utara Otiola Kiki, Pulau 0.8706 122.8773 TBP
 75.001.0048 Gorontalo Utara Palowa, Pulau 0.9234 122.8614 TBP
-75.001.0049 Gorontalo Utara Ponelo, Pulau 0.8598 122.8964 BP
+75.001.0049 Ponelo, Pulau 0.8598 122.8964 BP
+Gorontalo Utara
 75.001.0050 Gorontalo Utara Popaya, Pulau 0.9960 122.6370 TBP
 75.001.0051 Gorontalo Utara Saronde, Pulau 0.9258 122.8647 TBP
-APIt.KARO
-KADIS ASISTEN Plh.SKDA WAGUB
+APIt.KARO WAGUB
+KADIS ASISTEN Plh.SKDA
 HUKUM
 16 R
 
@@ -4873,37 +4878,25 @@ AR KADIS ASISTEN PIh.SEKDA WAGUB
 
 -6-
 Kode Kabupaten Nama Pulau Lintang DD Bujur_DD Keterangan
-75.004.0033 Pahuwato TBP
-Pasir, Pulau 0.4928 121.5269
-75.004.0034 Pahuwato TBP
-Payata, Pulau 0.5081 121.5750
-75.004.0035 Pahuwato Piloduhuge, Pulau TBP
-0.4911 121.5275
-75.004.0036 Pahuwato BP
-Pomoliia Da'a, Pulau 0.4449 121.9688
-75.004.0037 Pahuwato BP
-Pomoliia Kiki, Pulau 0.4461 121.9819
-75.004.0038 Pahuwato Puntu Da'a, Pulau 0.4986 TBP
-121.6931
-75.004.0039 Pahuwato Puntu Kiki, Pulau BP
-0.5108 121.6769
-75.004.0040 Pahuwato TBP
-Putia, Pulau 0.5275 121.5478
-75.004.0041 Pahuwato TBP
-Saharina, Pulau 0.4900 121.6689
-75.004.0042 Pahuwato Samaunu, Pulau BP
-0.5137 121.6195
-75.004.0043 Pahuwato Sandaa, Pulau 0.4369 TBP
-121.5183
-75.004.0044 Pahuwato Sandii, Pulau TBP
-0.4359 121.5016
-75.004.0045 Pahuwato Tanjungbajo, Pulau BP
-0.4925 122.3494
-75.004.0046 Pahuwato Tanjungkalapa, Pulau 0.4986 121.5272 TBP
-75.004.0047 Pahuwato Tomelo, Pulau TBP
-0.4744 122.1072
-75.004.0048 Pahuwato TBP
-Walea, Pulau 0.4567 121.6669
+75.004.0033 Pahuwato Pasir, Pulau 0.4928 121.5269 TBP
+75.004.0034 Pahuwato 0.5081 121.5750 TBP
+Payata, Pulau
+75.004.0035 Pahuwato Piloduhuge, Pulau 0.4911 121.5275 TBP
+75.004.0036 Pahuwato Pomoliia Da'a, Pulau 0.4449 121.9688 BP
+75.004.0037 Pahuwato Pomoliia Kiki, Pulau 0.4461 121.9819 BP
+75.004.0038 Pahuwato Puntu Da'a, Pulau 0.4986 121.6931 TBP
+75.004.0039 Pahuwato Puntu Kiki, Pulau 0.5108 121.6769 BP
+75.004.0040 Pahuwato Putia, Pulau 0.5275 121.5478 TBP
+75.004.0041 Pahuwato Saharina, Pulau 0.4900 121.6689 TBP
+75.004.0042 0.5137 121.6195 BP
+Pahuwato Samaunu, Pulau
+75.004.0043 Pahuwato Sandaa, Pulau 0.4369 121.5183 TBP
+75.004.0044 Pahuwato Sandii, Pulau 0.4359 121.5016 TBP
+75.004.0045 Pahuwato Tanjungbajo, Pulau 0.4925 122.3494 BP
+75.004.0046 Pahuwato 0.4986 121.5272 TBP
+Tanjungkalapa, Pulau
+75.004.0047 Pahuwato Tomelo, Pulau 0.4744 122.1072 TBP
+75.004.0048 Pahuwato Walea, Pulau 0.4567 121.6669 TBP
 Keterangan: TBP = Tidak Berpenduduk BP = Berpenduduk
 VGUBERNUR GORONTALO S
 I HABIBI

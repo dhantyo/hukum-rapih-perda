@@ -4728,41 +4728,28 @@ LAIN
 96
 
 13 LAIN-LAIN
-1 ECG
-50.000
-2 Foto Thorax Per Posisi
-70.000
-3 Pap Smear
-110.000
-4 BTA
-25.000
-5 Pemeriksaan Dokter
-30.000
-6 Legalisir Hasil Pengujian
-2.500
+1 ECG 50.000
+2 Foto Thorax Per Posisi 70.000
+3 Pap Smear 110.000
+4 BTA 25.000
+5 Pemeriksaan Dokter 30.000
+6 Legalisir Hasil Pengujian 2.500
 14 PAKET GENERAL CHECK UP
-1 Paket 1
-239.000
+1 Paket 1 239.000
 2 (DL, UL, OT, PT, GDA, Cholest, TG, HDL,
 LDL, Urea, Creat, UA)
-3 Paket 2
-359.000
+3 Paket 2 359.000
 4 (DL, UL, OT, PT, GDA, Cholest, TG, HDL,
 LDL , Urea, Creat, UA, ECG, Rongent)
 15 PAKET PEMERIKSAAN HAJI
-1 Pemeriksaan Dokter
-20.000
-2 (UL,DL, Gula Darah, LDL,
-Cholesterol, 125.000
+1 Pemeriksaan Dokter 20.000
+2 (UL,DL, Gula Darah, LDL, Cholesterol, 125.000
 golongan darah)
 16 PELAYANAN PENGAMBILAN SAMPEL
 DARAH
-1 Pengambilan Sampel Darah
-5.000
-2 Pengambilan Sampling Jarak ( 1-5 ) km
-20.000
-3 Pengambilan Sampling Jarak (6-10) km
-25.000
+1 Pengambilan Sampel Darah 5.000
+2 Pengambilan Sampling Jarak ( 1-5 ) km 20.000
+3 Pengambilan Sampling Jarak (6-10) km 25.000
 Pj. BUPATI PAMEKASAN,
 MASRUKIN
 97
@@ -6309,22 +6296,22 @@ INDEKS PRASARANA BANGUNAN GEDUNG (I)
 RUSAK
 RUSAK
 HARGA SATUAN BERAT/PEKERJAAN
-NO JENIS PRASARANA BANGUNAN SEDANG/PEKERJAAN
-RETRIBUSI PEMBANGUNAN KONSTRUKSI
+SEDANG/PEKERJAAN
+NO JENIS PRASARANA BANGUNAN RETRIBUSI PEMBANGUNAN KONSTRUKSI
 KONSTRUKSI
 PRASARANA (HS PBG) BARU SEBESAR 65% DARI
 SEBESAR 45% DARI
 BANGUNAN
 BANGUNAN GEDUNG
 GEDUNG
-f) Ketinggian Rp 26.748.333,91
-1,00 0,65 x 50 % = 0,325 0,45 x 50% = 0,225
+f) Ketinggian Rp 26.748.333,91 0,45 x 50% = 0,225
+1,00 0,65 x 50 % = 0,325
 63 s/d 72 m /Unit
-g) Ketinggian Rp 36.124.320,40
-1,00 0,65 x 50 % = 0,325 0,45 x 50% = 0,225
+g) Ketinggian Rp 36.124.320,40 0,45 x 50% = 0,225
+1,00 0,65 x 50 % = 0,325
 73 s/d 82 m /Unit
-h) Ketinggian Rp 38.609.363,16
-1,00 0,65 x 50 % = 0,325 0,45 x 50% = 0,225
+h) Ketinggian Rp 38.609.363,16 0,45 x 50% = 0,225
+1,00 0,65 x 50 % = 0,325
 83 s/d 92 m /Unit
 Keterangan:
 1. RB = Rusak Berat

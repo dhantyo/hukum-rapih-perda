@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/346460/LD%2011%20TH%202014%20menar
 sha256: 16cad0bc6cce7756197b1faa892ca79167ce90bec00097242b8f4ccbebfc356c
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 13
+sheets: {1: 20, 2: 36, 3: 39, 4: 31, 5: 37, 6: 30, 7: 28, 8: 30, 9: 27, 10: 35, 11: 17, 12: 28}
 quality:
   words: 3423
   known: 0.995
