@@ -2775,19 +2775,27 @@ NO RINCIAN JENIS LAYANAN TARIF RETRIBUSI
 PENGGUNAAN
 (Rp)
 JASA
-1 2 3 4
-8 Akomodasi ruang jenazah Per 1 harı 50 000
-9 Akomodasi ruang operasi Per 1 kalı 100 000
-10 Akomodasi ruang recovery Per 1 kalı 100 000
-11 Akomodasi ruang transit Per 1 harı 100 000
-12 |Akomodası one day care Per kunjungan 100 000
+1 2 3
+4
+8 Akomodasi ruang jenazah Per 1 harı
+50 000
+9 Akomodasi ruang operasi Per 1 kalı
+100 000
+10 Akomodasi ruang recovery Per 1 kalı
+100 000
+11 Akomodasi ruang transit Per 1 harı
+100 000
+12 |Akomodası one day care Per kunjungan
+100 000
 B. MEDIK OPERATIF
 I. PELAYANAN RAWAT JALAN
-TARIF RETRIBUSI (Rp)
-NO RINCIAN JENIS LAYANAN
+NO TARIF RETRIBUSI (Rp)
+RINCIAN JENIS LAYANAN
 REGULER NON REGULER
-I 2 3 4
-1 Intervensi nyeri 250 000 375 000
+I 2 3
+4
+1 Intervensi nyeri 250 000
+375 000
 II. PELAYANAN RAWAT INAP
 TARIF RETRIBUSI (Rp)
 NO RINCIAN JENIS LAYANAN
