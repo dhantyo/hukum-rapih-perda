@@ -5133,11 +5133,11 @@ Per
 8) Diffcount cell 20.000
 Pemeriksaan
 Per
-20.000
-9) CT (Masa Pembekuan) Pemeriksaan
+9) CT (Masa Pembekuan) 20.000
+Pemeriksaan
 Per
-20.000
-10) BT (Masa Pendarahan) Pemeriksaan
+10) BT (Masa Pendarahan) 20.000
+Pemeriksaan
 Per
 11) Golongan Darah+Rhesus 25.000
 Pemeriksaan
@@ -5152,62 +5152,46 @@ B Pemeriksaan Urine
 Per
 2) Sedimen urine 20.000
 Pemeriksaan
-Per 20.000
-3) Protein Urin
+Per
+3) Protein Urin 20.000
 Pemeriksaan
-Per 20.000
-4) Reduksi
+Per
+4) Reduksi 20.000
 Pemeriksaan
 
-Per
-5) Bilirubin Urin 20.000
-Pemeriksaan
+Per 20.000
+5) Bilirubin Urin Pemeriksaan
 C Pemeriksaan Kimia Klinik
-Per
-1) SGOT, SGPT 20.000
-Pemeriksaan
-Per
-2) Cholesterol Total 35.000
-Pemeriksaan
-Per
-- HDL 35.000
-Pemeriksaan
-Per
-- LDL 50.000
-Pemeriksaan
-Per
-3) Trigliserida 50.000
-Pemeriksaan
-Per
-4) Ureum 30.000
-Pemeriksaan
-Per
-5) Creatinin 30.000
-Pemeriksaan
-Per
-6) Gula darah 20.000
-Pemeriksaan
-Per
-7) Uric Acid 25.000
-Pemeriksaan
-Per
-8) Billirubin Total 20.000
-Pemeriksaan
 Per 20.000
-- Billirubin Direct
-Pemeriksaan
-Per
-9) Alkali Phosphate 20.000
-Pemeriksaan
-Per
-10) Total Protein 25.000
-Pemeriksaan
+1) SGOT, SGPT Pemeriksaan
+Per 35.000
+2) Cholesterol Total Pemeriksaan
+Per 35.000
+- HDL Pemeriksaan
+Per 50.000
+- LDL Pemeriksaan
+Per 50.000
+3) Trigliserida Pemeriksaan
+Per 30.000
+4) Ureum Pemeriksaan
+Per 30.000
+5) Creatinin Pemeriksaan
 Per 20.000
-- Albumin
-Pemeriksaan
+6) Gula darah Pemeriksaan
+Per 25.000
+7) Uric Acid Pemeriksaan
 Per 20.000
-- Globulin
-Pemeriksaan
+8) Billirubin Total Pemeriksaan
+Per 20.000
+- Billirubin Direct Pemeriksaan
+Per 20.000
+9) Alkali Phosphate Pemeriksaan
+Per 25.000
+10) Total Protein Pemeriksaan
+Per 20.000
+- Albumin Pemeriksaan
+Per 20.000
+- Globulin Pemeriksaan
 D Serology dan Imunology
 Per 35.000
 1) HBS Ag Pemeriksaan
@@ -5218,17 +5202,13 @@ Per 35.000
 Per 35.000
 3) Siphilis Pemeriksaan
 Per 50.000
-4) RPR Siphilis
-Pemeriksaan
+4) RPR Siphilis Pemeriksaan
 Per 15.000
-5) Planotest
-Pemeriksaan__
+5) Planotest Pemeriksaan__
 Per 50.000
-6) Widal Test
-Pemeriksaan
+6) Widal Test Pemeriksaan
 Per 40.000
-7) ASTO
-Pemeriksaan
+7) ASTO Pemeriksaan
 Per 40.000
 8) RF Pemeriksaan
 
@@ -5354,7 +5334,8 @@ Tind Bolus Obat-Obatan Per tindakan 10.000
 Tind. Pemasangan Oksigen
 - Oksigen Dewasa perjam Per jam 20.000
 - Oksigen Anak perjam Per jam 15.000
-Tindakan Penyuntikan ABU dan ATS diluar Per tindakan 30.000
+Tindakan Penyuntikan ABU dan ATS diluar Per tindakan
+30.000
 Obat
 Tindakan Penyuntikan tetagam diluar Obat Per tindakan 20.000
 7 Tindakan Kecil
@@ -5431,33 +5412,31 @@ Jahit 16 – 25 130.000
 Per tindakan
 Jahit > 25 150.000
 Per Tindakan
-240.000
-Traumatik amputasi
+Traumatik amputasi 240.000
 Per tindakan
 Buka Jahit 1 – 5 10.000
 Per Tindakan
 Buka Jahit 6 – 15 12.000
-Per tindakan 15.000
-Buka Jahit 16 – 25
 Per tindakan
-20.000
-Buka Jahit > 25
+Buka Jahit 16 – 25 15.000
 Per tindakan
-15.000
-Ganti Balut < 5 lembar
-Per tindakan 20.000
-Ganti Balut 6 - 10 lembar
-Per tindakan 25.000
-Ganti Balut > 10 lembar
-Per tindakan 30.000
+Buka Jahit > 25 20.000
+Per tindakan
+Ganti Balut < 5 lembar 15.000
+Per tindakan
+Ganti Balut 6 - 10 lembar 20.000
+Per tindakan
+Ganti Balut > 10 lembar 25.000
+Per tindakan
+30.000
 Explorasi luka kecil
-Per tindakan 20.000
-Insisi Kecil
+Per tindakan
+Insisi Kecil 20.000
 Per tindakan 40.000
 Insisi Sedang
 
-Per spesimen 35.000
-Exterpasi Kuku
+Per spesimen
+Exterpasi Kuku 35.000
 Per tindakan
 Corpus Alienum mata 30.000
 Per tindakan
@@ -5487,8 +5466,8 @@ Persalinan Normal Per tindakan 1.000.000
 Vena Seksi Per tindakan 100.000
 Inspiculo Per tindakan 50.000
 Bolus Obat-obatan Per tindakan 20.000
-Per 75.000
-Observasi Intensif
+Per
+Observasi Intensif 75.000
 pemeriksaan
 
 Incubator / incubator transportasi Per hari 45.000
@@ -5532,11 +5511,11 @@ kunjungan
 Per
 Reposisi uretus 30.000
 kunjungan
-Per 170.000
-Spirometri
+Per
+Spirometri 170.000
 kunjungan
-Per 100.000
-USG
+Per
+USG 100.000
 kunjungan
 Per 20.000
 Tampon
@@ -5551,8 +5530,8 @@ Per 20.000
 Imunisasi TT
 
 Per
-350.000
-Papsmear kunjungan
+Papsmear 350.000
+kunjungan
 Per
 Biopsi 55.000
 kunjungan
@@ -5560,17 +5539,17 @@ kunjungan
 Per
 USG 85.000
 kunjungan
-Per 50.000
-EKG
+Per
+EKG 50.000
 kunjungan
-Per 350.000
-Endoscopy
+Per
+Endoscopy 350.000
 kunjungan
 Per 250.000
 Anuscopy
 kunjungan
-Per 100.000
-Injeksi Intra Articular
+Per
+Injeksi Intra Articular 100.000
 kunjungan
 Per
 Injeksi Kenacort 150.000
@@ -5624,16 +5603,17 @@ Odontektomi Per tindakan 250.000
 Fixsasi Wiring Per tindakan 150.000
 Exterpasi tumor Per tindakan 150.000
 Dry Socket Per tindakan 25.000
-Pembersihan karang gigi manual rahang Per tindakan
-100.000
+Pembersihan karang gigi manual rahang
+Per tindakan 100.000
 atas dan bawah
-pembersihan karang gigi manual 1/2 Per tindakan 50.000
+pembersihan karang gigi manual 1/2
+Per tindakan 50.000
 rahang
 Pembersihan karang gigi dengan alat
 Per tindakan 150.000
 khusus rahang atas dan bawah
-Pembersihan karang gigi dengan alat 75.000
-Per tindakan
+Pembersihan karang gigi dengan alat
+Per tindakan 75.000
 khusus 1/2 rahang
 Per
 Kontrol Post Operasi 25.000
@@ -5649,77 +5629,59 @@ Per
 Hemoglobin 20.000
 pemeriksaan
 
-Per
-Hematokrit 20.000
-pemeriksaan
-Per
-Leukosit 20.000
-pemeriksaan
-Per
-Hitung jenis leukosit 20.000
-pemeriksaan
-Per
-Eritrosit 20.000
-pemeriksaan
-Per
-Trombosit 20.000
-pemeriksaan
-Per
-MCV/MCH/MCHC 45.000
-pemeriksaan
+Per 20.000
+Hematokrit pemeriksaan
+Per 20.000
+Leukosit pemeriksaan
+Per 20.000
+Hitung jenis leukosit pemeriksaan
+Per 20.000
+Eritrosit pemeriksaan
+Per 20.000
+Trombosit pemeriksaan
+Per 45.000
+MCV/MCH/MCHC pemeriksaan
 Non Complit Blood Count (non CBC)
-Per
-LED 20.000
-pemeriksaan
-Per
-Retikulosit 20.000
-pemeriksaan
-Darah Rutin (Hb, leukosit, eritrosit, ht, Per
-55.000
-trombosit) pemeriksaan
-Per
-Hitung jenis (diff count) 20.000
-pemeriksaan
 Per 20.000
-Waktu pendarahan (BT)
-pemeriksaan
+LED pemeriksaan
 Per 20.000
-Waktu Pembekuan (CT)
+Retikulosit pemeriksaan
+Per 55.000
+Darah Rutin (Hb, leukosit, eritrosit, ht,
 pemeriksaan
-Per
-Rumple leede 20.000
-pemeriksaan
+trombosit)
+Per 20.000
+Hitung jenis (diff count) pemeriksaan
+Per 20.000
+Waktu pendarahan (BT) pemeriksaan
+Per 20.000
+Waktu Pembekuan (CT) pemeriksaan
+Per 20.000
+Rumple leede pemeriksaan
 URINE
-Urine rutin(protein, bilirubin, reduksi, Per 50.000
-sedimen) pemeriksaan
+Per 50.000
+Urine rutin(protein, bilirubin, reduksi,
+pemeriksaan
+sedimen)
 Per 20.000
-Protein urin
-pemeriksaan
+Protein urin pemeriksaan
 Per 20.000
-Glukosa urine
-pemeriksaan
+Glukosa urine pemeriksaan
 Per 20.000
-Bilirubin urine
-pemeriksaan
+Bilirubin urine pemeriksaan
 Per 20.000
-Sedimen urin
-pemeriksaan
+Sedimen urin pemeriksaan
 Per 20.000
-Reduksi urin
-pemeriksaan
-Per
-PH urine 20.000
-pemeriksaan
-Per
-Berat jenis urine 20.000
-pemeriksaan
+Reduksi urin pemeriksaan
+Per 20.000
+PH urine pemeriksaan
+Per 20.000
+Berat jenis urine pemeriksaan
 FESES
-Per
-Feses rutin 40.000
-pemeriksaan
-Per
-Sisa Pencernaan feses 40.000
-pemeriksaan
+Per 40.000
+Feses rutin pemeriksaan
+Per 40.000
+Sisa Pencernaan feses pemeriksaan
 KIMIA DARAH
 
 Per
@@ -5858,16 +5820,12 @@ Spirometer Per Tindakan 50.000
 A.FISIOTHERAPY TINDAKAN SEDANG I
 Shot Wave Diatermi (SWD) Per terapi 145.000
 
-Per terapi 85.000
-Micro Wave Diatermi (MWD)
+Micro Wave Diatermi (MWD) Per terapi 85.000
 Tens Stimulation Per terapi 135.000
-Per terapi 45.000
-Manual Terapi
+Manual Terapi Per terapi 45.000
 B.FISIOTHERAPY TINDAKAN SEDANG II
-Per terapi 60.000
-Ultra Sound Therapy
-Per terapi 35.000
-Exercise therapy
+Ultra Sound Therapy Per terapi 60.000
+Exercise therapy Per terapi 35.000
 Parafin Bath Per terapi 45.000
 Traksi Electrical Per terapi 68.000
 C.FISIOTHERAPY TINDAKAN SEDANG
@@ -5913,8 +5871,8 @@ Sectio Caesaria Per tindakan 3.380.000
 Pemeriksaan kesehatan jasmani (berbadan Per
 20.000
 sehat) pemeriksaan
-Per 50.000
-Pemeriksaan Kesehatan Calon Jamaah Haji
+Per
+Pemeriksaan Kesehatan Calon Jamaah Haji 50.000
 pemeriksaan
 Per
 Pemeriksaan Kesehatan Buta Warna 20.000
@@ -5979,10 +5937,8 @@ a ANORGANIK LOGAM
 11 Kobalt (Co ) Per test 40,000
 12 Krom Total Per test 30,000
 13 Mangan (Mn ) Per test 30,000
-Per test 75,000
-14 Natrium - Na
-Per test 40,000
-15 | Perak - Ag
+14 Natrium - Na Per test 75,000
+15 | Perak - Ag Per test 40,000
 
 16 | Selenium (Se) Per test 30,000
 17 Calsium (Ca) Per test 25,000
@@ -6044,8 +6000,8 @@ II URINALISA
 4 Teks Kehamilan Per test 30,000
 III HEMATOLOGI
 Darah Lengkap
-(Hb, Leukosit, Eritrosit, Trombosit, 70,000
-1 Per test
+1 (Hb, Leukosit, Eritrosit, Trombosit,
+Per test 70,000
 Hematokrit, MCV, MCH, MCHC, LED &
 Hitung Jenis)
 1 Parameter Darah (Hb/ Leukosit/
@@ -6080,8 +6036,8 @@ NO RINCIAN PELAYANAN SATUAN TARIF ( Rp)
 RAWAT DARURAT
 NO RINCIAN PELAYANAN SATUAN TARIF ( Rp)
 1 Konsultasi Medis Antar Dokter Spesialis Per Orang 30.000
-Pelayanan Poliklinik Umum / Gigi Per Orang 30.001
-2
+2 Pelayanan Poliklinik Umum / Gigi
+Per Orang 30.001
 3 Pelayanan Poliklinik Spesialis Per Orang 50.000
 Konsultasi dari dokter umum ke
 4 dr. Spesialis atau antar dr.spesialis Per Orang 80.000
@@ -6090,34 +6046,21 @@ Konsultasi dari dokter umum ke
 4 Konsultasi VCT Per Orang 20.000
 5 Konsultasi HIV Per Orang 50.000
 Konsultasi (Laktasi, Tumbuh Kembang,
-Per Orang 30.000
-6 Remaja) per item
+6 Remaja) per item Per Orang 30.000
 Konsultasi Medik Spesialis Oncall Pada
-7 Per Orang 60.000
-Pasien Rawat Darurat
+7 Pasien Rawat Darurat Per Orang 60.000
 Konsultasi Medik Spesialis Onsite Pada
-Pasien Rawat Darurat Per Orang 150.000
-8
-Per Orang 50.000
-9 Konseling HIV terintegrasi
-Per Orang 20.000
-10 Konsultasi Lainnya
-Per Orang 30.000
-11 Konseling VCT
-Konsultasi Psikologis Klinis Per Orang 50.000
-12
-Konsultasi Psikiater Per Orang 60.000
-13
-Pemeriksaan Dokter Spesialis Pagi Per Orang 45.000
-14
-Pemeriksaan Dokter Spesialis Sore Per Orang 60.000
-15
-Pemeriksaan Dokter Subpesialis Pagi Per Orang 60.000
-16
-Pemeriksaan Dokter Subspesialis Sore Per Orang 80.000
-17
-Pemeriksaan Dokter Rawat Darurat Per Orang 31.000
-18
+8 Pasien Rawat Darurat Per Orang 150.000
+9 Konseling HIV terintegrasi Per Orang 50.000
+10 Konsultasi Lainnya Per Orang 20.000
+11 Konseling VCT Per Orang 30.000
+12 Konsultasi Psikologis Klinis Per Orang 50.000
+13 Konsultasi Psikiater Per Orang 60.000
+14 Pemeriksaan Dokter Spesialis Pagi Per Orang 45.000
+15 Pemeriksaan Dokter Spesialis Sore Per Orang 60.000
+16 Pemeriksaan Dokter Subpesialis Pagi Per Orang 60.000
+17 Pemeriksaan Dokter Subspesialis Sore Per Orang 80.000
+18 Pemeriksaan Dokter Rawat Darurat Per Orang 31.000
 Pemeriksaan Kesehatan Dokter Umum/
 19 Gigi Per Orang 25.000
 Pemeriksaan Pasien dan Pembuatan
@@ -6139,8 +6082,7 @@ Pemeriksaan Pasien di IGD (Kejahatan
 28 Ekspertise VeR Mati Per Orang 78.000
 3. TINDAKAN MEDIS RAWAT DARURAT
 N
-RINCIAN PELAYANAN SATUAN TARIF ( Rp)
-O
+O RINCIAN PELAYANAN SATUAN TARIF ( Rp)
 1 Perawatan Luka Bersih tanpa Hecting
 - Ukuran Kecil ukuran < 5 cm Per Tindakan 35.000
 - Ukuran Sedang ukuran 5 - 15 cm Per Tindakan 50.000
@@ -6205,31 +6147,21 @@ c. Besar Per Tindakan 120.000
 Fisioterapi dada
 28 keperawatan/Extremitas Per Tindakan 50.000
 29 Pemberian Suppostoria Per Tindakan 20.000
-Skin Test Per Tindakan 15.000
-30
+30 Skin Test Per Tindakan 15.000
 31 Necrotomy Per Tindakan 100.000
 32 Pengawasan Transfusi/kantong 35.000
 33 Trombolitik/kali per kali 1.700.000
 34 Terapi UFH/heparJn + LMWH Per Tindakan 66.800
 35 O2 Jaksoon rees kecil Per Tindakan 100.000
-O2 Jaksoon rees besar >12 jam Per Tindakan 200.000
-36
-Per Tindakan 75.000
-37 Pemasangan wann blanket
-Per Tindakan 100.000
-38 Bronchial Washing
-Per Tindakan 150.000
-39 Incersi Vena Profunda
-Per Tindakan 75.000
-40 Perekaman jantung 12 lead
-Per Tindakan 300.000
-41 Pemasangan HD Cath
-Per Tindakan 45.000
-42 Spoeling mata
-Epislotomi Per Tindakan 48.000
-43
-Jahit perlneum Per Tindakan 120.000
-44
+36 O2 Jaksoon rees besar >12 jam Per Tindakan 200.000
+37 Pemasangan wann blanket Per Tindakan 75.000
+38 Bronchial Washing Per Tindakan 100.000
+39 Incersi Vena Profunda Per Tindakan 150.000
+40 Perekaman jantung 12 lead Per Tindakan 75.000
+41 Pemasangan HD Cath Per Tindakan 300.000
+42 Spoeling mata Per Tindakan 45.000
+43 Epislotomi Per Tindakan 48.000
+44 Jahit perlneum Per Tindakan 120.000
 45 Heacting bekas tindik telinga Per Tindakan 80.000
 Sircumsisi/ Sunat laki-laki dengan
 46 penyulit Per Tindakan 800.000
@@ -6509,13 +6441,11 @@ Protesa Penuh Biasa Per tindakan 2.900.000
 4 Odontektomi simpel Per tindakan 350.000
 5 Odontektomi sedang Per tindakan 650.000
 6 Fiksasi eyelet/splinting Per tindakan 80.000
-Eksisi epulis/ fibroma Per tindakan 200.000
-7
+7 Eksisi epulis/ fibroma Per tindakan 200.000
 8 Marsupialisasi mukokel Per tindakan 200.000
 9 Enukleasi kista kecil Per tindakan 200.000
 10 insisi abses intra oral Per tindakan 100.000
-Insisi abses ekstra oral Per tindakan 200.000
-11
+11 Insisi abses ekstra oral Per tindakan 200.000
 12 Frenektomi Per tindakan 150.000
 13 Alveolektomi Per tindakan 200.000
 14 Gingivektomi Per tindakan 200.000
@@ -6596,8 +6526,7 @@ Ekstraksi / Irigasi Serumen dengan
 Ekstraksi / Irigasi Serumen dengan
 25 penyulit Bilateral Per tindakan 330.000
 Ekstraksi Benda Asing Faring dengan
-Per tindakan 315.000
-26 Endoskopi
+26 Endoskopi Per tindakan 315.000
 27 Ekstraksi Benda Asing Hidung Per tindakan 195.000
 Ekstraksi Benda Asing Hidung dengan
 28 Penyulit Per tindakan 315.000
@@ -6661,8 +6590,7 @@ Angkat Kanul Trakeostomi /
 75 Antrostomi Per tindakan 525.000
 Biopsi Faring (Nasofaring / Orofaring /
 76 Hipofaring) Per tindakan 525.000
-Biopsi Hidung Per tindakan 525.000
-77
+77 Biopsi Hidung Per tindakan 525.000
 78 Biopsi Laring Per Endoskopik Per tindakan 675.000
 79 Biopsi Oral Cavity Per tindakan 525.000
 80 Biopsi Sinus Paranasalis Per tindakan 525.000
@@ -6977,8 +6905,8 @@ NO|RINCIAN PELAYANAN SATUAN TARIF ( Rp)
 9 Pasang Sling per tindakan 50.000
 10 Exterpasi Corpus Allienum Kecil per tindakan 40.000
 Exterpasi Corpus Allienum dengan
-per tindakan
-11 Penyulit 100.000
+11 per tindakan
+Penyulit 100.000
 12 Exterpasi Kuku per tindakan 100.000
 12 Aspirasi per tindakan
 Aspirasi (diameter < 5 cm) per tindakan 30.000
@@ -7020,22 +6948,16 @@ Paket II Per Paket 375.000
 Paket III Per Paket 850.000
 
 18.SURAT KETERANGAN
-RINCIAN PELAYANAN SATUAN TARIF ( Rp)
-NO
+NO RINCIAN PELAYANAN SATUAN TARIF ( Rp)
+1 SKK Umum / Pelajar Per orang 30.000
+Surat Keterangan Tidak bertato /
 Per orang 30.000
-1 SKK Umum / Pelajar
-Surat Keterangan Tidak bertato / Per orang
-30.000
 2 bertindik
-Per orang 35.000
-3 Surat Keterangan tidak buta warna
-Per orang 35.000
-4 Surat Keterangan Kematian
-Per orang 50000
-5 Surat Keterangan Asuransi
+3 Surat Keterangan tidak buta warna Per orang 35.000
+4 Surat Keterangan Kematian Per orang 35.000
+5 Surat Keterangan Asuransi Per orang 50000
 6 Surat Keterangan Tidak Cacat
-Per orang 35.000
-a. Dokter Umum
+a. Dokter Umum Per orang 35.000
 b. Dokter Spesialis Per orang 65.000
 Surat Keterangan Bebas Penyakit
 7 Menular
@@ -7098,8 +7020,7 @@ Latihan lompat dekat dan jauh Per Tindakan 20.000
 Latihan lari Per Tindakan 20.000
 2 Motorik halus
 Latihan ketepatan dan kekuatan jari
-Per Tindakan 20.000
-tangan
+tangan Per Tindakan 20.000
 Latihan pegang benda dengan jari Per Tindakan 20.000
 Latihan menulis Per Tindakan 20.000
 Latihan taktil kinestetik Per Tindakan 20.000
@@ -7131,8 +7052,7 @@ NO RINCIAN PELAYANAN SATUAN TARIF ( Rp)
 
 c. FISIOTHERAPY TINDAKAN SEDANG SEDERHANA
 NO RINCIAN PELAYANAN SATUAN TARIF ( Rp)
-Infra Red ( IR ) Per tindakan 103.227
-1
+1 Infra Red ( IR ) Per tindakan 103.227
 2 Ultra Violet ( UV ) Per tindakan 94.611
 3 Exercise therapy aktif Per tindakan 51.745
 d. FISIOTHERAPY TINDAKAN KHUSUS
@@ -7192,8 +7112,7 @@ c. urinalisis
 5. EKG
 6. Rontgen Thorak
 7. dr. Spesialis Interne
-Per Paket 850.000
-3 Paket II
+3 Paket II Per Paket 850.000
 1. Karcis
 2. rekam Medis
 3. Pemeriksaan Fisik ( dr. Umum)
@@ -7213,8 +7132,7 @@ d. NAPZA / MMPI ( salah satunya)
 6. Rontgen Thorak
 7. dr. Spesialis Interne
 8. dr. Spesialis Jiwa
-Per Paket 900.000
-4 Paket III
+4 Paket III Per Paket 900.000
 1. Karcis
 2. rekam Medis
 3. Pemeriksaan Fisik ( dr. Umum)
@@ -7323,34 +7241,24 @@ NO |RINCIAN PELAYANAN SATUAN TARIF ( Rp)
 1 plebotomi Dewasa Per test 14.000
 2 Plebotomi Bayi/Anak Per test 35.000
 PEMERIKSAAN HEMATOLOGI
-Hematologi Otomatis Per test 60.000
-1
-Per test 90.000
-2 Hematologi Otomatis + Hitung Jenis
+1 Hematologi Otomatis Per test 60.000
+2 Hematologi Otomatis + Hitung Jenis Per test 90.000
 Hematologi Otomatis + Hitung Jenis +
 3 Gambaran Darah Tepi + Retikulosit Per test 150.000
-Per test 35.000
-4 Retikulosit
-Per test 55.000
-5 Malaria
+4 Retikulosit Per test 35.000
+5 Malaria Per test 55.000
 6 Mikrofilaria Per test 55.000
 7 LED Per test 32.000
 8 IT Rasio Per test 75.000
 9 Eosinofilia Count Per test 75.000
 10 |Sel LE Per test 75.000
 
-Per test 15.000
-11 Bleeding Time
-Per test 15.000
-12 Clothing Time
-Per test 20.000
-13 Retraksi Bekuan
-Per test 100.000
-14 PT dan INR
-Per test 70.000
-15 aPTT
-D-dimer Per test 200.000
-16
+11 Bleeding Time Per test 15.000
+12 Clothing Time Per test 15.000
+13 Retraksi Bekuan Per test 20.000
+14 PT dan INR Per test 100.000
+15 aPTT Per test 70.000
+16 D-dimer Per test 200.000
 17 Golongan Darah + Rhesus Per test 40.000
 18 Pelayanan Darah Per test 350.000
 19 Croosmatch Per test 150.000
@@ -7363,8 +7271,7 @@ D-dimer Per test 200.000
 26 Transferin Per test 160.000
 27 Ferritin Per test 245.000
 28 G6PD Per test 160.000
-Pewarnaan Besi Per test 80.000
-29
+29 Pewarnaan Besi Per test 80.000
 30 Pewarnaan Sitokimia Besi Per test 80.000
 31 Sudan Black B Per test 105.000
 32 Sitokimia Peroksidase Per test 105.000
@@ -7421,11 +7328,9 @@ PEMERIKSAAN MIKROBIOLOGI
 5 Pemeriksaan Langsung Jamur Per test 30.000
 6 Kultur M. Tuberculose Per test 300.000
 7 Kultur Empedu Per test 150.000
-Kultur Jamur Per test 195.000
-8
+8 Kultur Jamur Per test 195.000
 PEMERIKSAAN IMUNOSEROLOGI
-Widal Per test 80.000
-1
+1 Widal Per test 80.000
 2 Salmonella IgM (Tubex) Per test 180.000
 3 VDRL Per test 40.000
 4 ASTO Per test 58.000
@@ -7433,29 +7338,18 @@ Widal Per test 80.000
 6 Rheumatoid Fc (KUANTITATIF) Per test 60.000
 7 Tes Kehamilan (Plano Test Urine) Per test 35.000
 
-Per test 200.000
-8 T3
-Per test 205.000
-9 T4
-Per test 325.000
-10 TSH
-Per test 275.000
-11 FT3
-Per test 390.000
-12 FT4
-Per test 47.000
-13 HBsAg (Rapid)
-Per test 490.000
-14 HBsAg (ELISA)
-Per test 360.000
-15 Anti HBs Total
-Per test 50.000
-16 Anti HBs Rapid
-Per test 590.000
-17 HIV (ELISA)
+8 T3 Per test 200.000
+9 T4 Per test 205.000
+10 TSH Per test 325.000
+11 FT3 Per test 275.000
+12 FT4 Per test 390.000
+13 HBsAg (Rapid) Per test 47.000
+14 HBsAg (ELISA) Per test 490.000
+15 Anti HBs Total Per test 360.000
+16 Anti HBs Rapid Per test 50.000
+17 HIV (ELISA) Per test 590.000
 18 Anti HIV (Rapid) Per test 150.000
-Anti HCV (RAPID) Per test 75.000
-19
+19 Anti HCV (RAPID) Per test 75.000
 20 Anti HCV Per test 400.000
 21 HAV IgM Per test 476.000
 22 Anti HAV Total Per test 480.000
@@ -7472,16 +7366,13 @@ Anti HCV (RAPID) Per test 75.000
 33 Helicobacter Pylori IgG Per test 250.000
 34 |Helicobacter Pylori IgM Per test 250.000
 
-Per test 454.000
-35 Toxo IgG
+35 Toxo IgG Per test 454.000
 36 Toxo IgM Per test 452.000
 37 Toxo IgG Avidity Per test 454.000
 38 Rubella IgG Per test 220.000
 39 Rubella IgM Per test 454.000
-Per test 250.000
-40 CMV IgG
-41 Per test 350.000
-CMV IgM
+40 CMV IgG Per test 250.000
+41 CMV IgM Per test 350.000
 42 TPHA Per test__ 85.000
 43 Anti Dengue Ig G Per test 85.000
 44 Anti Dengue Ig M Per test 190.000
@@ -7492,14 +7383,10 @@ CMV IgM
 49 Hs CRP Per test 200.000
 50 Sarcov-2 Ag (Rapid) Per test 200.000
 51 Anti HSV I Ig M Per test 315.000
-52 Per test 320.000
-Anti HSV I Ig G
-53  Per test 310.000
-Anti HSV II Ig M
-Per test 310.000
-54 Anti HSV II Ig G
-55  Per test 260.000
-Beta HCG
+52 Anti HSV I Ig G Per test 320.000
+53  Anti HSV II Ig M Per test 310.000
+54 Anti HSV II Ig G Per test 310.000
+55  Beta HCG Per test 260.000
 56 CKMB (Elisa) Per test 570.000
 57  Troponin I (Elisa) Per test 500.000
 58 NT pro BNP (Elisa) Per test 930.000
@@ -7521,18 +7408,13 @@ abdomen, sikator/bilasen bronlabs,
 4 Papsmear ( Diambil oleh dokter PA) Per test 175.000
 Papsmear ( Dikirim berupa slide) Per test 140.000
 FNAB SUPERFISIAL Per test 390.000
-Per test 455.000
-FNAB DEEP
-Per test 227.500
-Sputum
+FNAB DEEP Per test 455.000
+Sputum Per test 227.500
 Sitologi Cairan Per test 422.500
-Per test 195.000
-Pap Smear (Slaid)
+Pap Smear (Slaid) Per test 195.000
 VC Kecil Per test 520.000
-Per test 650.000
-VC Sedang
-Per test 780.000
-VC Besar
+VC Sedang Per test 650.000
+VC Besar Per test 780.000
 Konsul Slaid (Per 2 Slaid) Per test 260.000
 Konsul Blok (Per 2 Blok) Per test 390.000
 Sedia Apus 1 - 3 Slaid Per test 260.000
@@ -7550,37 +7432,27 @@ c. > 1 Jaringan (> 8 cup) Per test 1.100.000
 22. PEMERIKSAAN RADIOLOGI
 NO NAMA PELAYANAN SATUAN TARIF ( Rp)
 Per
-pemeriksaan 115.000
-1 Scapula
+1 Scapula pemeriksaan 115.000
 Per
-Clavicula pemeriksaan 115.000
-2
+2 Clavicula pemeriksaan 115.000
 Per
-pemeriksaan 210.000
-3 Calcaneus
+3 Calcaneus pemeriksaan 210.000
 Per
-pemeriksaan 115.000
-4 Mastoid
+4 Mastoid pemeriksaan 115.000
 Per
-Sinus paranasal (SPN) pemeriksaan 210.000
-5
+5 Sinus paranasal (SPN) pemeriksaan 210.000
 Per
-Mandibula pemeriksaan 210.000
-6
+6 Mandibula pemeriksaan 210.000
 Per
-Thoracolumbal pemeriksaan 115.000
-7
+7 Thoracolumbal pemeriksaan 115.000
 Per
-Rontgen Thoracolumbal AP/Lateral pemeriksaan 210.000
-8
+8 Rontgen Thoracolumbal AP/Lateral pemeriksaan 210.000
 Per
-Lumbosacral pemeriksaan 115.000
-9
+9 Lumbosacral pemeriksaan 115.000
 Per
 10 Rontgen Lumbasacral AP/Lateral pemeriksaan 210.000
 Per
-Sacrum pemeriksaan 210.000
-11
+11 Sacrum pemeriksaan 210.000
 Per
 12 Cocygis pemeriksaan 210.000
 Per
@@ -7607,8 +7479,7 @@ Per
 Per
 23 Thorax 2 posisi pemeriksaan 210.000
 Per
-Abdomen 1 posisi pemeriksaan 115.000
-24
+24 Abdomen 1 posisi pemeriksaan 115.000
 Per
 25 Abdomen 2 posisi pemeriksaan 210.000
 Per
@@ -7640,8 +7511,7 @@ Per
 Per
 39 Genu pemeriksaan 210.000
 Per
-Genu Bilateral pemeriksaan 336.000
-40
+40 Genu Bilateral pemeriksaan 336.000
 Per
 41 Manus (AP/Lateral) pemeriksaan 210.000
 Per
@@ -7769,14 +7639,11 @@ Per
 15 CT Scan Cervical pemeriksaan 1.680.000
 
 Per
-CT Scan Lumbal pemeriksaan 1.680.000
-16
+16 CT Scan Lumbal pemeriksaan 1.680.000
 Per
-CT Scan Thoracal pemeriksaan 1.680.000
-17
+17 CT Scan Thoracal pemeriksaan 1.680.000
 Per
-CT Scan Extremitas Atas pemeriksaan 1.000.000
-18
+18 CT Scan Extremitas Atas pemeriksaan 1.000.000
 Per
 19 CT Scan Extremitas Bawah pemeriksaan 1.000.000
 Per
@@ -8044,53 +7911,31 @@ Kenaikan
 3 c. Modal Rp. > 500.000 20%
 IV. PERAWATAN JENAZAH
 NO NAMA PELAYANAN SATUAN TARIF ( Rp)
-Pemeriksaan Luar Per Orang 910.000
-1
+1 Pemeriksaan Luar Per Orang 910.000
 2 Pemeriksaan Dalam
-Per Orang 2.210.000
-a. Kasus Biasa
-Per Orang 3.250.000
-b. Kasus dengan Penyulit
-Per Orang 3.640.000
-c. Busuk Lanjut
-Per Orang 3.250.000
-3 Pemeriksaan Luar WNA
-Per Orang 3.640.000
-4 Pemeriksaan Dalam WNA
-Per Orang 2.730.000
-5 Pengawetan Jenazah
-Per Orang 2.925.000
-6 Pengawetan Jenazah Pasca Otopsi
-Per Orang 3.640.000
-7 Pengawetan Jenazah WNA
-Per Orang 3.640.000
-8 Pemeriksaan Kerangka
-Per Orang 910.000
-9 Perawatan Jenazah Muslim Dewasa
-Per Orang 910.000
-10 Perawatan Jenazah Non Muslim
-Per Orang 364.000
-11 Perawaan Jenazah Balita ( 0-5) tahun
-Per Orang 455.000
-12 Perawatan Jenazah Anak < 12 tahun
-Per Orang 910.000
-13 Perawatan Jenazah Beresiko
+a. Kasus Biasa Per Orang 2.210.000
+b. Kasus dengan Penyulit Per Orang 3.250.000
+c. Busuk Lanjut Per Orang 3.640.000
+3 Pemeriksaan Luar WNA Per Orang 3.250.000
+4 Pemeriksaan Dalam WNA Per Orang 3.640.000
+5 Pengawetan Jenazah Per Orang 2.730.000
+6 Pengawetan Jenazah Pasca Otopsi Per Orang 2.925.000
+7 Pengawetan Jenazah WNA Per Orang 3.640.000
+8 Pemeriksaan Kerangka Per Orang 3.640.000
+9 Perawatan Jenazah Muslim Dewasa Per Orang 910.000
+10 Perawatan Jenazah Non Muslim Per Orang 910.000
+11 Perawaan Jenazah Balita ( 0-5) tahun Per Orang 364.000
+12 Perawatan Jenazah Anak < 12 tahun Per Orang 455.000
+13 Perawatan Jenazah Beresiko Per Orang 910.000
 Penyimpanan Mayat pada Lemari Pendingin Per
-Orang/Hari 195.000
-14 Sementara/hari
-Per Orang 110.000
-15 Perawatan Jenazah Non Infeksius
-Per Orang 180.000
-16 Perawatan Jenazah Infeksius
-Per Orang 221.000
-17 Rekonstruksi Jenazah Ringan
-Per Orang 331.500
-18 Rekonstruksi Jenazah Sedang
-Per Orang 435.500
-19 Rekonstruksi Jenazah Berat
+14 Sementara/hari Orang/Hari 195.000
+15 Perawatan Jenazah Non Infeksius Per Orang 110.000
+16 Perawatan Jenazah Infeksius Per Orang 180.000
+17 Rekonstruksi Jenazah Ringan Per Orang 221.000
+18 Rekonstruksi Jenazah Sedang Per Orang 331.500
+19 Rekonstruksi Jenazah Berat Per Orang 435.500
 Per
-Orang/Jam 25.000
-20 |Sewa Kamar Jenazah/ Jam
+20 |Sewa Kamar Jenazah/ Jam Orang/Jam 25.000
 Per
 21 Sewa Kontainer Jenazah/ freezer/ hari Orang/Hari 625.000
 22 Penggunaan Peti jenazah permayat Per Orang 1.500.000
@@ -8113,13 +7958,12 @@ Pemeriksaan dan Pengisian Blanko Asuransi
 VI. PEMAKAIAN GAS MEDIK
 NO NAMA PELAYANAN SATUAN TARIF ( Rp)
 1 Pemakaian Oksigen per menit
-Liter/Menit 66
-a. Kecepatan liter/menit
+a. Kecepatan liter/menit Liter/Menit 66
 VII. PENGOLAHAN LIMBAH
 NO NAMA PELAYANAN SATUAN TARIF ( Rp)
 Biaya Pengangkutan, dan
-Pemusnahan Limbah Medis dan 33.200
-1
+Pemusnahan Limbah Medis dan
+1 33.200
 Limbah B3 oleh Pihak Ketiga/ kg
 (Sesuai MOU)
 Biaya Pengangkutan dan
@@ -8231,7 +8075,8 @@ TENTANG
 PAJAK DAERAH DAN RETRIBUSI DAERAH
 STRUKTUR DAN BESARAN TARIF RETRIBUSI
 JASA UMUM ATAS PELAYANAN KEBERSIHAN
-NO JENIS PELAYANAN SATUAN TARIF ( Rp )
+NO JENIS PELAYANAN SATUAN
+TARIF ( Rp )
 1 Rumah Tangga :
 a. Keluarga Miskin Per bulan 20.000
 b. Keluarga Bawah Per bulan 20.000
@@ -8248,21 +8093,15 @@ a. Pemerintah Per bulan 50.000
 b. Swasta Per bulan 50.000
 c. BUMN, BUMD Per bulan 250.000
 4 Pasar Per Kontainer 250.000
-Rumah makan Per bulan 500.000
-5
-Per bulan 500.000
-6 Swalayan
-Per bulan 500.000
-7 Klinik Kesehatan
+5 Rumah makan Per bulan 500.000
+6 Swalayan Per bulan 500.000
+7 Klinik Kesehatan Per bulan 500.000
 8 Hotel/Penginapan Per bulan 500.000
-Per Kontainer 250.000
-9 Pelayanan Sampah
+9 Pelayanan Sampah Per Kontainer 250.000
 Menggunakan Kontainer
 10  Penyedotan Kakus 1 x Kegiatan 750.000
-1 x Pemakaian 2.000
-11 MCK/Pemandian
-Per bulan 500.000
-12 Masyarakat/Pihak ke Tiga
+11 MCK/Pemandian 1 x Pemakaian 2.000
+12 Masyarakat/Pihak ke Tiga Per bulan 500.000
 yang Menggunakan Fasilitas
 TPA
 BUPATI PASAMAN BARAT,
@@ -8294,8 +8133,7 @@ Berat, Gandeng dan Sejenisnya
 3 a. Sepeda Motor 2.000 Kawasan
 Wisata
 b. Taxi/Mobil Penumpang Umum 5.000
-5.000
-c. Pick Up/Mobil Pribadi dan
+c. Pick Up/Mobil Pribadi dan 5.000
 Sejenisnya
 d. Bus/ Truk,CPO,Angkutan Alat 6.000
 Berat, Gandeng dan Sejenisnya
@@ -8463,20 +8301,13 @@ No. Jenis Satuan Tarif (Rp)
 7 Bibit Karet Arabika Per batang 6.000
 8 Bibit Kelapa Dalam Per batang 15.000
 9 Bibit Pinang Batara Per batang 10.000
-Bibit Pinang Wangi Per batang 9.000
-10
-Per batang 25.000
-11 Bibit Aren
-Per batang 2.000
-12 Bibit Nilam
-Per batang 8.000
-13  Bibit Kayu Manis
-Per batang 2.000
-14 Bibit Garda Munggu
-Per batang 2.000
-15 Bibit Lada
-Per batang 10.000
-16 Bibit Cengkeh
+10 Bibit Pinang Wangi Per batang 9.000
+11 Bibit Aren Per batang 25.000
+12 Bibit Nilam Per batang 2.000
+13  Bibit Kayu Manis Per batang 8.000
+14 Bibit Garda Munggu Per batang 2.000
+15 Bibit Lada Per batang 2.000
+16 Bibit Cengkeh Per batang 10.000
 17 Bibit Pala Per batang 15.000
 18 Benih Ikan :
 a. Bibit/benih ikan lele
@@ -8487,56 +8318,35 @@ Ukuran 8-9 cm Per ekor 400
 Ukuran 10-12cm Per ekor 700
 
 b. Bibit/benih ikan nila
-Per ekor 100
--  Ukuran 2-3 cm
-Per ekor 200
-- Ukuran 4-5 cm
-Per ekor 300
-Ukuran 6-7 cm
-Per ekor 350
-Ukuran 8-9 cm
-Per ekor 600
-- Ukuran 10-12 cm
+-  Ukuran 2-3 cm Per ekor 100
+- Ukuran 4-5 cm Per ekor 200
+Ukuran 6-7 cm Per ekor 300
+Ukuran 8-9 cm Per ekor 350
+- Ukuran 10-12 cm Per ekor 600
 c. Bibit/benih ikan mas
-Per ekor 200
-- Ukuran 2-3 cm
-Per ekor 350
-- Ukuran 4-5 cm
-Per ekor 450
-- Ukuran 6-7 cm
-Per ekor 550
-Ukuran 8-9 cm
-Per ekor 700
-Ukuran 10-12 cm
+- Ukuran 2-3 cm Per ekor 200
+- Ukuran 4-5 cm Per ekor 350
+- Ukuran 6-7 cm Per ekor 450
+Ukuran 8-9 cm Per ekor 550
+Ukuran 10-12 cm Per ekor 700
 d. Bibit/benih ikan gurami
 Ukuran 2-3cm Per ekor 1.200
 Ukuran 4-5 cm Per ekor 2.500
 Ukuran 6-7 cm Per ekor 3.500
-Per ekor 5.000
-- Ukuran 8-9 cm
-Per ekor 7.000
-- Ukuran 10-12 cm
+- Ukuran 8-9 cm Per ekor 5.000
+- Ukuran 10-12 cm Per ekor 7.000
 e. Bibit/benih ikan koi
-Per ekor 20.000
-Ukuran 3-5 cm
-Per ekor 25.000
-- Ukuran 6-7 cm
-Per ekor 35.000
-Ukuran 8-10 cm
+Ukuran 3-5 cm Per ekor 20.000
+- Ukuran 6-7 cm Per ekor 25.000
+Ukuran 8-10 cm Per ekor 35.000
 f. Bibit/benih ikan koki
-Per ekor 7.000
--  Ukuran 2-3 cm
-Per ekor 15.000
-- Ukuran 4-5 cm
-Per ekor 20.000
--  Ukuran 6-7 cm
+-  Ukuran 2-3 cm Per ekor 7.000
+- Ukuran 4-5 cm Per ekor 15.000
+-  Ukuran 6-7 cm Per ekor 20.000
 g. Bibit/benih ikan komet
-Per ekor 5.000
-- Ukuran 2-3 cm
-Per ekor 8.000
-Ukuran 4-5 cm
-Per ekor 13.000
-- Ukuran 6-7 cm
+- Ukuran 2-3 cm Per ekor 5.000
+Ukuran 4-5 cm Per ekor 8.000
+- Ukuran 6-7 cm Per ekor 13.000
 BUPATI PASAMAN BARAT,
 H.HAMSUARDI
 
@@ -8981,34 +8791,30 @@ NO URAIAN SATUAN SHST
 
 Tabel 1. Indeks Terintegrasi (It)
 Indeks bobot Indeks
-Klasifikasi paramet Parameter Parameter
-Fungsi Fungsi
+Fungsi Fungsi Klasifikasi paramet Parameter Parameter
 (1) er (bp) (Ip)
-Usaha 0,3 Sederhana 1
-0,7
+Usaha 0,7 0,3 Sederhana 1
 Kompleksitas Tidak
 2
 Sederhana
 Usaha
 Non
 (UMKM- 0,5 0,2 1
-Permanen
-Permanensi
+Permanensi Permanen
 Prototipe)
 Permanen 2
 Hunian
 *Mengikut
-i
-< 100 m2 dan < *)Mengikut
+< 100 m2 dan < i
+*)Mengikut
 0,15
 2 Lantai i Tabel Tabel
 Koefisien
-Jumlah Koefisien
-> 100 m2 dan > Ketinggian 0,5
+> 100 m2 dan > Ketinggian 0,5 Jumlah Koefisien
 0,17
-2 Lantai Lantai Jumlah
+2 Lantai Jumlah
 Lantai
-Keagamaan 0
+Keagamaan 0 Lantai
 Fungsi Khusus 1
 
 Faktor
@@ -9407,7 +9213,8 @@ TENTANG
 PAJAK DAERAH DAN RETRIBUSI DAERAH
 STRUKTUR DAN BESARAN TARIF RETRIBUSI
 JASA UMUM ATAS PELAYANAN KEBERSIHAN
-NO JENIS PELAYANAN SATUAN TARIF (Rp )
+NO JENIS PELAYANAN SATUAN
+TARIF (Rp )
 1 Rumah Tangga :
 a. Keluarga Miskin Per bulan 20.000
 b. Keluarga Bawah Per bulan 20.000
@@ -9421,29 +9228,18 @@ yang menggunakan
 tenda, payung/lainnya
 3 Perkantoran
 a. Pemerintah Per bulan 50.000
-Per bulan 50.000
-b. Swasta
-Per bulan 250.000
-c. BUMN, BUMD
-Per Kontainer 250.000
-4 Pasar
-Per bulan 500.000
-5 Rumah makan
-Per bulan 500.000
-6 Swalayan
-Per bulan 500.000
-7 Klinik Kesehatan
-Per bulan 500.000
-8 Hotel/Penginapan
-Per Kontainer 250.000
-9 Pelayanan Sampah
+b. Swasta Per bulan 50.000
+c. BUMN, BUMD Per bulan 250.000
+4 Pasar Per Kontainer 250.000
+5 Rumah makan Per bulan 500.000
+6 Swalayan Per bulan 500.000
+7 Klinik Kesehatan Per bulan 500.000
+8 Hotel/Penginapan Per bulan 500.000
+9 Pelayanan Sampah Per Kontainer 250.000
 Menggunakan Kontainer
-1 x Kegiatan 750.000
-10 Penyedotan Kakus
-1 x Pemakaian 2.000
-11 MCK/Pemandian
-Per bulan 500.000
-12 Masyarakat/Pihak ke Tiga
+10 Penyedotan Kakus 1 x Kegiatan 750.000
+11 MCK/Pemandian 1 x Pemakaian 2.000
+12 Masyarakat/Pihak ke Tiga Per bulan 500.000
 yang Menggunakan Fasilitas
 TPA
 BUPATI PASAMAN BARAT,
@@ -9500,14 +9296,10 @@ PAJAK DAERAH DAN RETRIBUS DAERAH
 STRUKTUR BESARAN TARIF RETRIBUSI
 JASA UMUM ATAS PELAYANAN PASAR
 No JENIS PELAYANAN SATUAN TARIF ( Rp )
-Per M2/hari pasar 1.000
-1 Pelataran
-Los Tambahan Per transaksi Jual Beli 10.000
-2
-Kios Pasar Ternak Per petak/ bulan 100.000
-3
-Per ekor/malam 5.000
-4 Los Penginapan Ternak
+1 Pelataran Per M2/hari pasar 1.000
+2 Los Tambahan Per transaksi Jual Beli 10.000
+3 Kios Pasar Ternak Per petak/ bulan 100.000
+4 Los Penginapan Ternak Per ekor/malam 5.000
 BUPATI PASAMAN BARAT,
 H.HAMSUARDI
 
@@ -9639,41 +9431,27 @@ Ukuran 10-12 cm Per ekor 600
 c. Bibit/benih ikan mas
 -  Ukuran 2-3 cm Per ekor 200
 Ukuran 4-5 cm Per ekor 350
-Ukuran 6-7 cm Per ekor 450
--
+- Ukuran 6-7 cm Per ekor 450
 - Ukuran 8-9 cm Per ekor 550
-Per ekor 700
-Ukuran 10-12 cm
+Ukuran 10-12 cm Per ekor 700
 d. Bibit/benih ikan gurami
 - Ukuran 2-3cm Per ekor 1.200
 Ukuran 4-5 cm Per ekor 2.500
-Per ekor 3.500
-- Ukuran 6-7 cm
-Per ekor 5.000
-- Ukuran 8-9 cm
-Per ekor 7.000
-- Ukuran 10-12 cm
+- Ukuran 6-7 cm Per ekor 3.500
+- Ukuran 8-9 cm Per ekor 5.000
+- Ukuran 10-12 cm Per ekor 7.000
 e. Bibit/benih ikan koi
-Per ekor 20.000
-Ukuran 3-5 cm
-Per ekor 25.000
-Ukuran 6-7 cm
-Per ekor 35.000
-Ukuran 8-10 cm
+Ukuran 3-5 cm Per ekor 20.000
+Ukuran 6-7 cm Per ekor 25.000
+Ukuran 8-10 cm Per ekor 35.000
 f. Bibit/benih ikan koki
-Per ekor 7.000
-- Ukuran 2-3 cm
-Per ekor 15.000
-- Ukuran 4-5 cm
-Per ekor 20.000
-- Ukuran 6-7 cm
+- Ukuran 2-3 cm Per ekor 7.000
+- Ukuran 4-5 cm Per ekor 15.000
+- Ukuran 6-7 cm Per ekor 20.000
 g. Bibit/benih ikan komet
-Per ekor 5.000
-- Ukuran 2-3 cm
-Per ekor 8.000
-- Ukuran 4-5 cm
-Per ekor 13.000
-Ukuran 6-7 cm
+- Ukuran 2-3 cm Per ekor 5.000
+- Ukuran 4-5 cm Per ekor 8.000
+Ukuran 6-7 cm Per ekor 13.000
 BUPATI PASAMAN BARAT,
 H.HAMSUARDI
 
@@ -9737,10 +9515,8 @@ TENTANG
 PAJAK DAERAH DAN RETRIBUSI DAERAH
 STRUKTUR DAN BESARAN TARIF RETRIBUSI
 PERIZINAN TERTENTU ATAS PENGGUNAAN TENAGA KERJA ASING
-JENIS LAYANAN SATUAN TARIF
-NO
-Per Orang /bulan /Jabatan USD 100
-1 Penggunaan
+NO JENIS LAYANAN SATUAN TARIF
+1 Penggunaan Per Orang /bulan /Jabatan USD 100
 Tenaga Kerja
 Asing
 BUPATI PASAMAN BARAT,
