@@ -6,11 +6,17 @@ bpk_url: https://peraturan.bpk.go.id/Download/1145/PERDA-KOTA-PALEMBANG-NO.6-TH-
 sha256: 35319d33808833a28807766c01ac11a9e6e5c6d87e147bf4b7aa70d822065041
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 10
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+  head_cut: []
+  edge_rows: {}
 quality:
-  words: 20
-  known: 1.0
+  words: 2136
+  known: 0.977
   low_pages: []
   doubtful_pages: []
   blank_pages: []
