@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/70523/Perda%20no.%209-2003%20ttg%2
 sha256: d329c2620ca79c3973d01087018ddf5d055d1c2ebc8b1c3f5f8feda0a0e6e8e6
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 14
+sheets: {1: 26, 2: 30, 3: 35, 4: 30, 5: 32, 6: 30, 7: 28, 8: 32, 9: 30, 10: 31, 11: 34, 12: 34, 13: 37}
 quality:
   words: 4591
   known: 0.996

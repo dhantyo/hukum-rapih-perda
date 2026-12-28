@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/247691/205.%20Perda%20prov%20jamb_
 sha256: 6b70bd5972f92d748e86409cd6405122641fc73126c24136d29a0255d4e10213
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 7
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7]
+  pages: [1, 2, 3, 4, 5, 7]
   head_cut: []
   edge_rows: {}
 quality:
