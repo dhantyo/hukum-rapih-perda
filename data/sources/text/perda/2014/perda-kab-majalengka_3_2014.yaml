@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/52853/Peraturan-Daerah-Nomor-3-Tah
 sha256: 3498083d38148cb3f94a196925d0023b2f217b550f18e3a34aae50ffec8ea6fb
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 10
+sheets: {1: 24, 2: 41, 3: 37, 4: 38, 5: 39, 6: 28, 7: 31, 8: 33, 9: 32, 10: 28}
 ocr:
   engine: indra
   version: 1

@@ -6,8 +6,11 @@ bpk_url: https://peraturan.bpk.go.id/Download/225329/Perda-No.10-Thn-2011-ttg-Pe
 sha256: c243f99da44e04e703c273d24cd91c47ce2901940224ef01478ddbad7c32e06a
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 33
+sheets: {2: 34, 3: 32, 4: 31, 6: 28, 7: 29, 8: 25, 9: 31, 10: 25, 11: 29, 12: 28, 13: 28, 14: 24, 15: 31,
+  16: 28, 17: 27, 18: 29, 19: 29, 20: 31, 21: 26, 22: 29, 23: 28, 24: 31, 25: 31, 26: 26, 27: 28, 28: 29,
+  29: 28, 30: 29, 31: 26, 32: 26}
 ocr:
   engine: indra
   version: 1
