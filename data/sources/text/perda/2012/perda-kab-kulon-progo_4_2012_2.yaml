@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/4670/Lampiran%20I%20Perda%20Kab.Ku
 sha256: f94445f1ac331f77aa2bc9413294a9c4eff67f55cfdd14fdd6becaf44389dd54
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 6
+sheets: {2: 44, 3: 41, 4: 41, 5: 34}
 quality:
   words: 538
   known: 0.903

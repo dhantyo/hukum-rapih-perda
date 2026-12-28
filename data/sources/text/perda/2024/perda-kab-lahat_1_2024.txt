@@ -2143,8 +2143,8 @@ No Jenis Pelayanan Tarif
 11 Bedah Listrik Lokasi kecil 155.000
 12 Bedah Listrik lokasi sedang 309.000
 13 Biopsi Eksisi in toto 195.000
-Bedah kecil (Ekstirpasi, enukleasi, eksisi,
-14 309.000
+Bedah kecil (Ekstirpasi, enukleasi, eksisi, 309.000
+14
 kistektomi kecil
 15 Ekstraksi Batu Uretra 309.000
 16 Ekstraksi Kuku 98.000
@@ -2195,11 +2195,11 @@ kistektomi kecil
 59 Insersi Implat tanpa penyulit 188.000
 60 Insersi Implat dengan penyulit 200.000
 61 Lisis Adhesi labia minora 78.000
-Perawatan luka episiotomy/luka post operasi
-62 38.000
+Perawatan luka episiotomy/luka post operasi 38.000
+62
 tanpa komplikasi
-Perawatan luka episiotomy/luka post operasi
-63 90.000
+Perawatan luka episiotomy/luka post operasi 90.000
+63
 dengan komplikasi
 64 Suntik KB 30.000
 65 Surat keterangan Hamil/tidak Hamil 38.000
@@ -2290,11 +2290,10 @@ TARIF PELAYANAN POLI THT
 139 Timpanometri 50.000
 140 Ekstraksi Jaringan Granulasi Telinga 150.000
 141 Kaustik Jaringan Granulasi Telinga dan Hidung 100.000
-142 Ekstraksi Benda Asing Telinga, Hidung dan
-100.000
+142 Ekstraksi Benda Asing Telinga, Hidung dan 100.000
 tenggorokan
-143 Ekstraksi Benda Asing Telinga, Hidung dan
-100.000
+Ekstraksi Benda Asing Telinga, Hidung dan 100.000
+143
 tenggorokan dengan Penyulit
 144 Ekstrasi Benda Asing Orofaring 80.000
 145 Irigasi Telinga 1X 50.000
@@ -2310,8 +2309,7 @@ tenggorokan dengan Penyulit
 155 Insisi Abses Ekstra Oral 180.000
 156 Biopsi Hidung, Telinga dan Orafaring 200.000
 157 Aspirasi / Insisi Pseudokista + Pemasangan Gips 150.000
-12n Miringotmi (pungsi/ Aspirasi membran Tempani )
-100.000
+12n Miringotmi (pungsi/ Aspirasi membran Tempani ) 100.000
 1X
 150 Miringotmi (pungsi/ Aspirasi membran Tempani ) 200.000
 160 Pungsi Irigasi Sinus Hidung 500.000
@@ -2654,7 +2652,8 @@ No Jenis Pelayanan Tarif
 - 54 -
 
 2. Tarif Pelayanan Tindakan Gawat Darurat
-No Jenis Pelayanan Tarif
+Tarif
+No Jenis Pelayanan
 1 Amputasi per jari 400.000
 2 Angkat jahitan s\leq 10 jahitan 75.000
 3 Angkat jahitan > 10 jahitan 200.000
@@ -2671,8 +2670,7 @@ No Jenis Pelayanan Tarif
 14 Biopsi Eksisi in toto 240.000
 Bedah kecil (Ekstirpasi, enukleasi, eksisi,
 15
-kistektomi kecil
-385.000
+kistektomi kecil 385.000
 16 Ekstraksi Batu Uretra 385.000
 17 Ekstraksi Kuku 130.000
 18 Ganti verban \leq 5 lokasi 75.000
@@ -2712,14 +2710,16 @@ kistektomi kecil
 50 Resusitasi / RJP berat 350.000
 51 Reposisi mandibula (TMJ) 150.000
 52 Supra pubik fungsi (SPF) 125.000
-53 Pemakain O2 1-4 L/menit (perjam) 32.000
-54 Pemakaian 02 1-4 L/menit (> 4 jam atau 1 hari) 100.000
-55 Pemakaian O2 > 8 L/menit (> 4 jam atau 1 hari) 52.000
-Pemakaian 02 > 8 L/menit selama 1 hari (> 4 jam
-56 172.000
+Pemakain O2 1-4 L/menit (perjam) 32.000
+53
+Pemakaian 02 1-4 L/menit (> 4 jam atau 1 hari) 100.000
+54
+Pemakaian O2 > 8 L/menit (> 4 jam atau 1 hari) 52.000
+55
+Pemakaian 02 > 8 L/menit selama 1 hari (> 4 jam 172.000
+56
 atau 1 hari)
-Pemakaian 02 5-8 L /menit selama 1 hari (>4 jam
-57 124.000
+57 Pemakaian 02 5-8 L /menit selama 1 hari (>4 jam 124.000
 atau 1 hari)
 58 Pemakaian O2 5-8 L (per jam) 40.000
 59 pengambilan sampel labor 58.000
@@ -3240,20 +3240,21 @@ Sterilisasi Uap Panas / Steam
 6 Tenun Sedang (Kemasan < 30cm x 30cm x 8cm) 28.000
 - 65 -
 
-7 Tenun Besar (kemasan > 30cm x 40cm x 10cm) 77.000
+Tenun Besar (kemasan > 30cm x 40cm x 10cm) 77.000
+7
 Sterilisasi Plasma
 8 Instrumen Satuan 7.000
 9 Instrumen Set Kecil (Jumlah Instrumen < 10) 33.000
 10 Instrumen Set Sedang (Jumlah Instrumen < 20) 66.000
 11 Instrumen Set Besar (Jumlah Instrumen \leq 30) 99.000
-Alat Plastik / Fiber Kecil (Kemasan < 10cm x
-12 17.000
+Alat Plastik / Fiber Kecil (Kemasan < 10cm x 17.000
+12
 20cm)
-Alat Plastik / Fiber Sedang (Kemasan < 20cm x
-13 27.500
+Alat Plastik / Fiber Sedang (Kemasan < 20cm x 27.500
+13
 30cm)
-Alat Plastik / Fiber Besar (Kemasan > 30cm x
-14 28.000
+Alat Plastik / Fiber Besar (Kemasan > 30cm x 28.000
+14
 40cm)
 Dekontaminasi Desinfektan Tingkat Tinggi
 15 Selang Kecil 9.000
@@ -3288,11 +3289,11 @@ Jenazah
 3 Pengawetan Jenazah/Formalin 1.500.000
 III.12
 No Jenis Pelayanan IPSRS Tarif
-1 Incenerator Sampah medis dari Dokter praktek
-100.000
+Incenerator Sampah medis dari Dokter praktek
+1 100.000
 perkilogram
-2 Sampah medis dari klinik Pratama, Madya,
-100.000
+Sampah medis dari klinik Pratama, Madya,
+2 100.000
 Utama Perkilogram
 3 Sampah medis dari RS Swasta perkilogram 100.000
 - 66 -
