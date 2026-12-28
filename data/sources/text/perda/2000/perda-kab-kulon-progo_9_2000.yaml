@@ -6,11 +6,17 @@ bpk_url: https://peraturan.bpk.go.id/Download/375648/Perda%20Kulon%20Progo%20Nom
 sha256: 2d22ba765401786ff0a09a9f0e460b3222425774bf17ec73edb7ecf35d1b9c62
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 13
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
 quality:
-  words: 3150
-  known: 0.984
+  words: 3140
+  known: 0.982
   low_pages: []
   doubtful_pages: []
   blank_pages: []
