@@ -432,14 +432,11 @@ a. Pemakaian Kendaraan bermotor dan Alat Berat :
 Tahun Tarif sewa Alat Berat
 Jenis Ke
 No Tipe/Merek Kapasitas
-Peralatan Peroleha
-1 Hari t
+Peralatan Peroleha 1 Hari t
 n Per Jam
 7 (jam)
-1 2 3 4 5 6
-8
-1. BULDOZER CAT D6 125.140 HP 2007
-185.000 1.295.000
+1 2 3 4 5 6 8
+1. BULDOZER CAT D6 125.140 HP 2007 185.000 1.295.000
 Dipindai dengan CamScanner
 
 10
@@ -452,8 +449,8 @@ LC 200-6
 4. EXCAVATOR KOMATSU
 0,80 M3 2001 160.000 1.120.000
 200-6
-5. MOTOR CAT 120 175.000 1.225.000
-125-140 HP 2008
+5. MOTOR CAT 120
+125-140 HP 2008 175.000 1.225.000
 GRADER
 6. MOTOR KOMATSU
 GRADER 125 HP 2002 160.000 1.120.000
@@ -465,19 +462,17 @@ LOADER 1,5 M3 2005 150.000 1.050.000
 LOADER 1,5 M3 1995 130.000 910.000
 SL-120
 9. VIBRO BOMAG 2001
-ROLLER S/D 150.000 1.050.000
-12 TON
-BW-211 D3
+ROLLER S/D
+BW-211 D3 12 TON 150.000 1.050.000
 2002
-10. VIBRO DYNAPAC 1.190.000
-12 TON 2007 170.000
+10. VIBRO DYNAPAC
+12 TON 2007 170.000 1.190.000
 ROLLER
 11. THREE BARATA
-8 TON 1995 55.000 385.000
-WHEEL
+WHEEL 8 TON 1995 55.000 385.000
 ROLLER MG-8
-12. MOBIL NISSAN 2002 LS/KM 750.000
-20 TON
+12. MOBIL NISSAN
+20 TON 2002 LS/KM 750.000
 TRYLER
 13. DUMP TRUCK COLT
 DISEL 110 4 M3 2007 LS 250.000
@@ -490,7 +485,8 @@ Dipindai dengan CamScanner
 11
 b. Alat Laboratorium
 2. Pemeriksaan Bahan Pekerjaan Timbunan
-NO JENIS PENGUJIAN BESAR SEWA (Rp)
+BESAR SEWA (Rp)
+NO JENIS PENGUJIAN
 Rp. 4.800,-
 1. Analisa Saringan
 Rp. 3.200,-
@@ -503,10 +499,12 @@ Rp. 24.500,-
 5. Pemadatan Standar
 Rp. 32.000,-
 6. CBR Laboratorium
-JUMLAH Rp. 75.000,-
+Rp. 75.000,-
+JUMLAH
 3. Pemeriksaan Bahan Dan Perencanaan Campuran Pekerjaan Lapis
 Pondasi Kelas, C, B, dan A.
-NO JENIS PENGUJIAN BESAR SEWA (Rp)
+BESAR SEWA (Rp)
+NO JENIS PENGUJIAN
 1. Gradasi Rp. 9.200,-
 2. Kadar Air Agregat Rp. 3.200,-
 3. Berat Jenis dan Penyerapan Agregat Rp. 4.800,-
@@ -514,7 +512,8 @@ NO JENIS PENGUJIAN BESAR SEWA (Rp)
 5. CBR Laboratorium Rp. 32.000,-
 6. Berat Isi Rp. 3.200
 7. Abrasi Rp. 10.000,- .
-JUMLAH Rp. 94.000,-
+Rp. 94.000,-
+JUMLAH
 Dipindai dengan CamScanner
 
 12
@@ -773,7 +772,8 @@ dian alahnagu pang etisestrakan, dimiliki, dan/atau dikelola
 oleh pemerintah, BUMIN, BUMID, dam pihak swasta.
 Pasal 
 Subjek Retribusi Tempat Rekreasi lahraga adalah orang
-pribadi atau Badan yang menggun menikmati pelayanan
+menikmati pelayanan
+pribadi atau Badan yang menggun
 tempat rekreasi, pariwisata, dan olahru
 Paragraf
 Cara Mengukur Tingkat i i naan Jasa
@@ -801,18 +801,15 @@ Pasal 27
 Olahraga ditetapkan sebagai berikut :
 BESARAN TARIF
 JENIS GOLONGAN
-NO NAMA OBJEK
-HARI HARI
+NO NAMA OBJEK HARI HARI
 PELAYANAN TARIF
 BIASA MINGGU/LIBUR
-OBJEK WISATA CANDI MUARA MASUK -  ANAK Rp.3000,-
-Rp.4000,-
-TAKUS LOKASI
-- DEWASA Rp.4000;- Rp.5000,-
-MASUK - ANAK Rp.3000,-
-2. SIRKUIT OTOMOTIF DANAU Rp.4000,-
-LOKASI • DEWASA Rp.+000,-
-RUSA PLTA Rp.5000,-
+OBJEK WISATA CANDI MUARA MASUK -  ANAK Rp.3000,- Rp.4000,-
+TAKUS LOKASI - DEWASA Rp.4000;- Rp.5000,-
+MASUK - ANAK Rp.3000,- Rp.4000,-
+2. SIRKUIT OTOMOTIF DANAU
+LOKASI • DEWASA Rp.+000,- Rp.5000,-
+RUSA PLTA
 Dipindai dengan CamScanner
 
 -
@@ -875,16 +872,15 @@ ukuran produksi.
 (3) Struktur dan besarnya tarif sebagaimana dimaksud pada ayal
 (1) dan (2) ditetapkan sebagai berikut :
 a. Komoditas Peternakan
-No Jenis produksi Tarif Per Ekor
-Ukuran
+Tarif Per Ekor
+No Jenis produksi Ukuran
 (Rp)
 1. Bibit Unggas Umur 1 hari 2.500,-
 Umur 1 bulan 7.500,-
 Umur 3 bular. 15.000,-
 2. Telur 600,-/butir
 b. Komoditas Pertanian
-No Jenis Produksi
-Tarif (Rp)
+No Jenis Produksi Tarif (Rp)
 1. Benih padi bermutu 1.200,-/Kg
 2. Benih Jagung 1.000,-/Kg
 3. Benih Kacang Tanah 4.000,-/Kg
@@ -894,13 +890,10 @@ Tarif (Rp)
 7. Bibit salak pondoh 7.500/bibit
 8. Bibit pisang (anakan) 300/buah
 9. Bibit pisang (kultur jaringan) 2.000,-bibit
-10. Bibit nenas (anakan)
-500,-/anakan
+10. Bibit nenas (anakan) 500,-/anakan
 11. Bibit nenas (kultur jaringan) 200,-/anakan
-12. Bibit buah-buahan (sliding)
-5.000/bibit
-13. |Benih sayuran
-10.000/kg
+12. Bibit buah-buahan (sliding) 5.000/bibit
+13. |Benih sayuran 10.000/kg
 Dipindai dengan CamScanner
 
 20
@@ -951,36 +944,31 @@ B. Tanaman MPTS
 Dipindai dengan CamScanner
 
 21
-2. Sibit bunga matahari >3 bulan 6.800,-
-3. Durian okulasi >60 Cm 3.600,-
-4. kopo 2.400,-
+2. Sibit bunga matahari
+>3 bulan 6.800,-
+3. Durian okulasi
+>60 Cm 3.600,-
+4. kopo
+2.400,-
 C. Benih Non Kayu
-265.000,-
-1. Benih lebah madu 1 stup
+1. Benih lebah madu 265.000,-
+1 stup
 (koloni) bibit lebah
 madu apis cerana.
 e. Perkebunan
-Tarif Per Batang (Rp)
-No Komoditas Jenis Produksi
-1.700,-
-1. Karet Stump mata tidur payung 4.375,-
-satuentrys karet seeling
-2.125,-
-unggul
-Kakao Umur 4 s/d 6 bulan bibit
-2.
-polibags. 8.000,-
--  Sambung
-4.000,-
-Anakan
-2.500,-
-3. Kelapa dalam Umur 10 s/d 12 bulan
+No Komoditas Jenis Produksi Tarif Per Batang (Rp)
+1. Karet Stump mata tidur payung 1.700,-
+satuentrys karet seeling 4.375,-
+unggul 2.125,-
+2. Kakao Umur 4 s/d 6 bulan bibit
+polibags.
+-  Sambung 8.000,-
+Anakan 4.000,-
+3. Kelapa dalam Umur 10 s/d 12 bulan 2.500,-
 Bibit non polibags
-4.000,-
-6 s/d 12 bulan bibit
+6 s/d 12 bulan bibit 4.000,-
 polibags
-15.000,-
-4. Kelapa sawit
+4. Kelapa sawit 15.000,-
 Umur 10 s/d 12 bulan
 BAB III
 WAJIB RETRIBUSI JASA USAHA
@@ -1157,11 +1145,10 @@ tanggal diterimanya Surat Teguran tersebut.
 dimaksud pada ayat (2) huruf b, adalah Wajib Retribusi
 dengan kesadarannya menyatakm masih mempunyai utang
 Retribusi dan belum melunasinyu ia Pemerintah Daerah.
-utang. Retribusi ra tidak langsung
-(5) Pengukuan uruf b dapat diketahui
-sebagaimana dimaksud pada ayut . ran atau penundaan
-dari pengajuan permohonan un n oleh Wajib Retribusi.
-pembayaran dan permohonan kel
+(5) Pengukuan utang. Retribusi ra tidak langsung
+sebagaimana dimaksud pada ayut . uruf b dapat diketahui
+dari pengajuan permohonan un ran atau penundaan
+pembayaran dan permohonan kel n oleh Wajib Retribusi.
 Pasal 47.
 (1) Piutang Retribusi yang tidak mu.  n ditagih lagi karena hak
 untuk melakukan penagihan suiah kadaluwarsa dapat

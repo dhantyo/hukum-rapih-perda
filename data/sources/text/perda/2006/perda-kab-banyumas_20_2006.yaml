@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/238163/perda%20no%2020%20tahun%202
 sha256: 2ba0ba483cb339276420eebe28258b841d298840994018bb367aeacdbf64487b
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 8
+sheets: {1: 7, 2: 28, 3: 31, 4: 30, 5: 26, 7: 30, 8: 34}
 ocr:
   engine: indra
   version: 1

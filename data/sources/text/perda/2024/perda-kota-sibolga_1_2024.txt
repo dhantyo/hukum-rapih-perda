@@ -4312,8 +4312,7 @@ NO JENIS PELAYANAN TARIF
 4 Vaginal Toucher 50,000
 5 Ganti Verban 90,000
 6 Visum 60,000
-USG Ginekologi (Trans Abdominal, Trans 125,000
-7
+7 USG Ginekologi (Trans Abdominal, Trans 125,000
 Vaginal, Bayi) /tindakan
 8 USG Bayi (Dopler / 4 Dimensi) /tindakan 250,000
 4
@@ -5194,16 +5193,12 @@ A. HEMATOLOGI
 Darah Rutin (Hb,Leukosit, Eritrosit, hitung 54.000 54.000 54.000
 1 jenis, LED, trombosit, hematocit, MCV,
 | AACA MIACY
-7.000 7.000 10.000
-4 Hb
-7.000 7.000 7.000
-3 Leukosit
+4 Hb 7.000 7.000 10.000
+3 Leukosit 7.000 7.000 7.000
 4 Eritrosit 7.000 7.000 7.000
-5 8.000 8.000 8.000
-Hitung Jenis
+5 Hitung Jenis 8.000 8.000 8.000
 6 LED 7.000 7.000 7.000
-Trombosit 8.000 7.000 7.000
-7
+7 Trombosit 8.000 7.000 7.000
 8 Retikulosit X
 9 Hematokrit 5.000
 10 MCV, MCH, MCHC 5.000
@@ -5262,27 +5257,19 @@ NO. URAIAN
 LABORATORIUM PEND. LUAR WIL. KERJA
 PEND. WIL KERJA
 w. Calsium 65.000
-25.000 25.000 25.000
-x. Gula Darah
+x. Gula Darah 25.000 25.000 25.000
 z. HBA1C 100.000
 c. IMMUNOLOGI
-205.000 205.000 205.000
-Tubex Test
-50.000 X X
-1 Widal
+Tubex Test 205.000 205.000 205.000
+1 Widal 50.000 X X
 2 Reumatoid Faktor 35.000
-206.000 206.000 206.000
-3 Dengue lgD, IgM
+3 Dengue lgD, IgM 206.000 206.000 206.000
 4 TPHA 23.000
-23.000 23.000 23.000
-5 VDRL
-40.000 40.000
-6 HbsAg/ Anti Hbs 40.000
-10.000 10.000
-7 Tes Kehamilan 10.000
+5 VDRL 23.000 23.000 23.000
+6 HbsAg/ Anti Hbs 40.000 40.000 40.000
+7 Tes Kehamilan 10.000 10.000 10.000
 8 ASTO 40.000
-46.000 46.000 46.000
-9 HIV
+9 HIV 46.000 46.000 46.000
 10 |HCV 55.000
 11 Anti HCV 55.000
 12 CRP 23.000
@@ -5292,20 +5279,13 @@ Tubex Test
 16 HSV I IgG, IgM 270.000
 17 HSV II IgG, IgM 266.000
 D. TOKSIKOLOGI
-35.000 35.000 35.000
-1 Cannabinoid
-35.000 35.000 35.000
-2 Amphetamin
-35.000 35.000 35.000
-3 Methampetamin
-35.000 35.000 35.000
-4 Cocain
-35.000 35.000 35.000
-5 Morfin
-35.000 35.000 35.000
-6 Metadon
-30.000 30.000 30.000
-7 Arsen (reaksi)
+1 Cannabinoid 35.000 35.000 35.000
+2 Amphetamin 35.000 35.000 35.000
+3 Methampetamin 35.000 35.000 35.000
+4 Cocain 35.000 35.000 35.000
+5 Morfin 35.000 35.000 35.000
+6 Metadon 35.000 35.000 35.000
+7 Arsen (reaksi) 30.000 30.000 30.000
 8 Mercury (Reaksi] 30.000
 9 Plumbum (reaksi) 30.000
 10 Selenium (reaksi) 25.000
@@ -5313,20 +5293,13 @@ D. TOKSIKOLOGI
 12 Cromium (reaksi) 25.000
 13 Cianida (reaksi) 30.000
 14 Formalin 35.000 X
-35.000 X X
-15 Boraks
-Rhodamin 8 35.000 X X
-16
-35.000 X X
-17 Methany! Yellow
-55.000 X X
-18 Sakarin (kuantitatif)
-19 55.000 X X
-Siklamat (kuantitatif)
-Chlorin 25.000 X X
-20
-25.000 X X
-21 Iodium
+15 Boraks 35.000 X X
+16 Rhodamin 8 35.000 X X
+17 Methany! Yellow 35.000 X X
+18 Sakarin (kuantitatif) 55.000 X X
+19 Siklamat (kuantitatif) 55.000 X X
+20 Chlorin 25.000 X X
+21 Iodium 25.000 X X
 22 Kadar Air 30.000
 23 Kadar Alkohol 25.000
 24 Kadar Abu 25.000
@@ -5361,93 +5334,57 @@ Limbah Padat Infeksius (83) 1.200.000
 PEMERIKSAAN LABORATORIUM DASAR DI
 H.
 PUSKESMAS
-10.000 10.000
-1 Pemeriksaan malaria
-25.000 25.000
-2 Pemeriksaan kusta
-X X
-3 Planotes
-5.000 5.000
-4 Protein urine
-5.000 5.000
-5 Glukose urine
-210.000 210.000
-6 DHF
-10.000 10.000
-7 KGD Metode stik
-X X
-8 Manganese test
-x X
-9 iron test
-X X
-10 Nitrate test
+1 Pemeriksaan malaria 10.000 10.000
+2 Pemeriksaan kusta 25.000 25.000
+3 Planotes X X
+4 Protein urine 5.000 5.000
+5 Glukose urine 5.000 5.000
+6 DHF 210.000 210.000
+7 KGD Metode stik 10.000 10.000
+8 Manganese test X X
+9 iron test x X
+10 Nitrate test X X
 1. PELAYANAN MEDIS TEKNIS
 Pelayanan medis tekhnis tarif keseluruhan
 pemeriksaan, pengobatan tiap kali
-10.000 10.000
-1. kunjungan Puskesmas, Puskesmas
+1. kunjungan Puskesmas, Puskesmas 10.000 10.000
 pembantu, puskesmas keliling dan
 PosKeskel_
-375.000 375.000
-2. Vaksinasi anti rabies/vial
-170.000 170.000
-3. Vaksinasi influenza bagi calon haji
-170.000 170.000
-4. Vaksinasi influenza bagi caion umroh
-gratis 75.000
-5. Ambulance dalam kota Sibolga
+2. Vaksinasi anti rabies/vial 375.000 375.000
+3. Vaksinasi influenza bagi calon haji 170.000 170.000
+4. Vaksinasi influenza bagi caion umroh 170.000 170.000
+5. Ambulance dalam kota Sibolga gratis 75.000
 75.000+2.000/km, 75.000+2.000/km,
 6 Ambulance luar kota Sibolga
 J. PELAYANAN KESEHATAN GIGI
-25.000 25.000
-1 Pencabutan gigi sulung/susu
-40.000 50.000
-2 Pencabutan gigi tetap/permanen
-X X
-3 Pencabutan gigi dengan komplikasi
-25.000 45.000
-4 Tumpatan sementara
+1 Pencabutan gigi sulung/susu 25.000 25.000
+2 Pencabutan gigi tetap/permanen 40.000 50.000
+3 Pencabutan gigi dengan komplikasi X X
+4 Tumpatan sementara 25.000 45.000
 Tumpatan GIA SS lonomer cement (gic) 35.000 35.000
 6 Scaling/Regio 40.000/Regio 40.000/Regio
-25.000 25.000
-7 Incisi/Regio
-Curretage/Regio 35.000 35.000
-8
-9 40.000 40.000
-Tumpatan Resin Komplit ( RK ) Light cure
+7 Incisi/Regio 25.000 25.000
+8 Curretage/Regio 35.000 35.000
+9 Tumpatan Resin Komplit ( RK ) Light cure 40.000 40.000
 10 Pencabutan gigi dengan komplikasi 35.000 35.000
-Pencabutan gigi dengan penyulit 30.000 30.000
-11
-Tambalan sementara X X
-12
+11 Pencabutan gigi dengan penyulit 30.000 30.000
+12 Tambalan sementara X X
 PEMERIKSAAN KEHAMILAN DI
 K.
 PUSKESMAS
-Persalinan normal 800.000 800.000
-1
-950.000 950.000
-2 Persalinan dengan penyulit
+1 Persalinan normal 800.000 800.000
+2 Persalinan dengan penyulit 950.000 950.000
 3 asuhan neonatal 60.000 60.000
-500.000 500.000
-4 Curetage abortus Incompletus
-25.000 25.000
-5 IVA
-Suntik KB 1 bulan 20.000 20.000
-6
-Suntik KB 3 Bulan 25.000 30.000
-7
-105.000 105.000
-8 Pasang IUD
-Buka 1UD 105.000 105.000
-9
-105.000 105.000
-10 Pasang Implant
-105.000 105.000
-11 Buka Implant
-50.000 50.000
-12 Vagina Toilet
-140.000 140.000
-13 USG
+4 Curetage abortus Incompletus 500.000 500.000
+5 IVA 25.000 25.000
+6 Suntik KB 1 bulan 20.000 20.000
+7 Suntik KB 3 Bulan 25.000 30.000
+8 Pasang IUD 105.000 105.000
+9 Buka 1UD 105.000 105.000
+10 Pasang Implant 105.000 105.000
+11 Buka Implant 105.000 105.000
+12 Vagina Toilet 50.000 50.000
+13 USG 140.000 140.000
 
 TARIF RETRIBUSI
 PUSKESMAS
@@ -5526,20 +5463,14 @@ NO. URAIAN
 LABORATORIUIM PEND. LUAR WIL. KERJA
 PEND. WIL. KERJA
 0. BABY SPA
-100.000 100.000
-1 Perawatan Baby Spa
+1 Perawatan Baby Spa 100.000 100.000
 P HOME CARE
-100.000 100.000
-1 Perawat
-200.000 200.000
-2 Dokter
-75.000 75.000
-3 Tenaga Kesehatan Lainnya
-100.000 100.000
-4 Bidan (memandikan bayi)
+1 Perawat 100.000 100.000
+2 Dokter 200.000 200.000
+3 Tenaga Kesehatan Lainnya 75.000 75.000
+4 Bidan (memandikan bayi) 100.000 100.000
 Q SENAM KESEHATAN
-20.000/Sesi 20.000/Sesi
-Member
+Member 20.000/Sesi 20.000/Sesi
 KET:
 X cetak miring
 WALI KOTA SIBOLGA,
@@ -5651,8 +5582,7 @@ E. Kamar Mandi di Tempat Rekreasi, Pariwisata dan Olah Raga
 2 Buang Air Kecil
 2 Ganti Pakaian
 WALI KOTA SIBOLGA.
-dto.
-Salinan sssuai dengan aslinya
+Salinan sssuai dengan aslinya dto.
 KEFALABAGIAN HUKUM, JAMALUDDIN POHAN
 GABE TORG SIPAHUTAR, S.H.,M.M.
 NIP.19810705 200804 1 001
@@ -5703,7 +5633,8 @@ Lantai III 1/2 1.000/hari/pelataran
 2 Pemakaian Meja Daging 10.000/hari/meja
 3 Pemakaian Meja Ikan 5.000/hari/meja
 4 Pemakaian Pelataran Meja Unggas 10.000/hari
-5 Mesin Pengelola (kopi, tepung, bumbu- 5.000/unit/hari
+5 Mesin Pengelola (kopi, tepung, bumbu-
+5.000/unit/hari
 bumbu, cabe, kelapa, unggas dan lain-lain)
 6 |Pemakaian Listrik 40.000/bulan
 II. PASAR INPRES AEK HABIL
@@ -5741,7 +5672,8 @@ IV Controlling Atmosfer Storage (CAS) 100/kg/hari
 V. PASAR PANOMBOMAN
 1 Kawasan Pelataran 2.000/hari
 1.000/karung/potong
-2 Biaya Bongkar Barang Masuk /keranjang
+2 Biaya Bongkar Barang Masuk
+/keranjang
 3 Biaya Meja 3.000/hari/meja
 VI. PASAR IKAN MODERN
 1 Pemakaian Cold Storage 800/kg/bln
@@ -6029,7 +5961,8 @@ I AULA PERKANTORAN
 1 Dinas/Badan Rp. 300.000,-/hari
 2 Kecamatan Rp. 300.000,-/hari
 200.000/6 Jam pertama dan
-3 Puskesmas selanjutnya 50.000/ jam
+3 Puskesmas
+selanjutnya 50.000/ jam
 J PEMAKAIAN COOL ROOM Rp. 200/Kg/Hari
 K PEMAKAIAN MOBIL PEMADAM KEBAKARAN UNTUK PEMBERSIHAN
 L PENGGALIAN DAERAH MILIK JALAN Rp. 250.000,-/M3
@@ -6159,27 +6092,21 @@ INDEKS INDEKS
 NO FUNGSI KLASIFIKASI PARAMETER PARAMETER
 FUNGSI (If) PARAMETER (Ip)
 (Bp)
-0,70 Kompleksitas 0,3 Sederhana 1
-1 Usaha
+1 Usaha 0,70 Kompleksitas 0,3 Sederhana 1
 Tidak Sederhana 2
-0,5 Permanensi 0,2 Non permanen 1
-2
+2 0,5 Permanensi 0,2 Non permanen 1
 Usaha (UMKM- Prototipe)
 Permanen 2
-Hunian Ketinggian 0,5 *) Mengikuti *) Mengikuti Tabel
-3
+3 Hunian Ketinggian 0,5 *) Mengikuti *) Mengikuti Tabel
 Tabel Koefisien Koefisien Jumlah
-0,15 Jumlah lantai lantai
-a.
+a. 0,15 Jumlah lantai lantai
 <100 m2 dan < 2 lantai
 b. 0,17
 > 100 m2 dan > 2 lantai
 4 Keagamaan 0
 5 Fungsi Khusus 1
-Faktor kepemilikan ( Fm) a. Negara 0
-6 Sosial Budaya 0,3
-b .Perorangan/ 1
-7 Ganda / Campuran
+6 Sosial Budaya 0,3 Faktor kepemilikan ( Fm) a. Negara 0
+7 Ganda / Campuran b .Perorangan/ 1
 Badan Usaha
 a. 0,6
 Luas < 500 m2 dan < 2 lantai
@@ -6314,53 +6241,38 @@ Indeks Prasarana Bangunan Gedung
 RUSAK RUSAK
 BERAT/PEKERJAAN SEDANG/PEKERJAAN
 PEMBANGUNAN KONTRUKSI KONTRUKSI TARIF
-BARU SEBESAR 65% DARI SEBESAR 45% DARI RETRIBUSI
-NO JENIS PRASARANA BANGUNAN SATUAN
+NO JENIS PRASARANA BANGUNAN SATUAN BARU SEBESAR 65% DARI SEBESAR 45% DARI RETRIBUSI
 BANGUNAN BANGUNAN (Rupiah)
 GEDUNG GEDUNG
 Indeks Indeks Indeks
-5 6 8
-1 2 3 4
-m’ 1.00 0,65 x 50% 0,45 x 50% 2,000.00
-1. Kontruksi Pembatas/Penahan/ Pengaman Pagar
-m1 1.00 0,65 x 50% 0,45 x 50% 2,000.00
-Tanggul / retaining wall
-m2 1.00 0,65 x 50% 0,45 x 50% 2,000.00
-Turap batas Kaveling/persil
-m 1.00 0,65 x 50% 0,45 x 50% 2,000.00
-2. Kontruksi penanda masuk Gapura
-m2 1.00 0,65 x 50% 0,45 x 50% 2,000.00
-lokasi Gerbang
-m. 1.00 0,65 x 50% 0,45 x 50% 2,000.00
-3. Kontruksi perkerasan Jalan
-m“ 1.00 0,65 x 50% 0,45 x 50% 2,000.00
-Lapangan upacara
-m 1.00 0,65 x 50% 0,45 x 50% 2,000.00
-Lapangan olahraga terbuka
-m 1.00 0,65 x 50% 0,45 x 50% 2,000.00
-4. Kontruksi perkerasan aspal, beton
-m2 1.00 0,65 x 50% 0,45 x 50% 2,000.00
-5. Kontruksi perkerasan grassblock
-m 1.00 0,65 x 50% 0,45 x 50% 2,000.00
-6. Kontruksi penghubung Jembatan
-1.00 0,65 x 50% 0,45 x 50% 2,000.00
-Box culvert
+1 2 3 4 5 6 8
+1. Kontruksi Pembatas/Penahan/ Pengaman Pagar m’ 1.00 0,65 x 50% 0,45 x 50% 2,000.00
+Tanggul / retaining wall m1 1.00 0,65 x 50% 0,45 x 50% 2,000.00
+Turap batas Kaveling/persil m2 1.00 0,65 x 50% 0,45 x 50% 2,000.00
+2. Kontruksi penanda masuk Gapura m 1.00 0,65 x 50% 0,45 x 50% 2,000.00
+lokasi Gerbang m2 1.00 0,65 x 50% 0,45 x 50% 2,000.00
+3. Kontruksi perkerasan Jalan m. 1.00 0,65 x 50% 0,45 x 50% 2,000.00
+Lapangan upacara m“ 1.00 0,65 x 50% 0,45 x 50% 2,000.00
+Lapangan olahraga terbuka m 1.00 0,65 x 50% 0,45 x 50% 2,000.00
+4. Kontruksi perkerasan aspal, beton m 1.00 0,65 x 50% 0,45 x 50% 2,000.00
+5. Kontruksi perkerasan grassblock m2 1.00 0,65 x 50% 0,45 x 50% 2,000.00
+6. Kontruksi penghubung Jembatan m 1.00 0,65 x 50% 0,45 x 50% 2,000.00
+Box culvert 1.00 0,65 x 50% 0,45 x 50% 2,000.00
 Kontruksi penghubung (jembatan antar
-7. m2 1.00 0,65 x 50% 0,45 x 50% 2,000.00
-gedung)
+7.
+gedung) m2 1.00 0,65 x 50% 0,45 x 50% 2,000.00
 Kontruksi penghubung (jembatan
-8. m² 1.00 0,65 x 50% 0,45 x 50% 2,000.00
-penyebrangan
+8.
+penyebrangan m² 1.00 0,65 x 50% 0,45 x 50% 2,000.00
 orang/barang)
-9. Kontruksi penghubung (jembatan bawah 0,45 x 50% 2,000.00
-m 1.00 0,65 x 50%
-tanah/
+9. Kontruksi penghubung (jembatan bawah
+tanah/ m 1.00 0,65 x 50% 0,45 x 50% 2,000.00
 underpass)
 
 10. Kontruksi kolam / reservoir bawah tanah Kolam renang m 1.00 0,65 x 50% 0,45 x 50% 2,000.00
 Kolam pengolahan air reservior
-11. m2 1.00 0,65 x 50% 0,45 x 50% 2,000.00
-Kontruksi septic tank, sumur resapan dibawah tanah
+11.
+Kontruksi septic tank, sumur resapan dibawah tanah m2 1.00 0,65 x 50% 0,45 x 50% 2,000.00
 12. Kontruksi menara Menara reservior Per 5 m2 1.00 0,65 x 50% 0,45 x 50% 2,000.00
 Cerobong Per 5 m 1.00 0,65 x 50% 0,45 x 50% 2,000.00
 13. Kontruksi menara air Per 5 m2 1.00 0,65 x 50% 0,45 x 50% 2,000.00
@@ -6368,32 +6280,28 @@ Cerobong Per 5 m 1.00 0,65 x 50% 0,45 x 50% 2,000.00
 Patung Unit 1.00 0,65 x 50% 0,45 x 50% 2,000.00
 Di dalam persii Unit 1.00 0,65 x 50% 0,45 x 50% 2,000.00
 Di luar persil Unit 1.00 0,65 x 50% 0,45 x 50% 2,000.00
-Instalasi listrik Unit (luas 1.00 0,65 x 50% 0,45 x 50% 2,000.00
-15. Kontruksi instalasi/gardu listrik
+15. Kontruksi instalasi/gardu listrik Instalasi listrik Unit (luas 1.00 0,65 x 50% 0,45 x 50% 2,000.00
 maksimum
 10m2),
 apabila unit lebih
 dari 10m2
 dikenakan biaya
 tambahan per m2
-Unit (luas 1.00 0,65 x 50% 0,45 x 50% 2,000.00
-Instalasi telepon/komunikasi
+Instalasi telepon/komunikasi Unit (luas 1.00 0,65 x 50% 0,45 x 50% 2,000.00
 maksimum
 10m2),
 apabila unit lebih
 dari 10m2
 dikenakan biaya
 tambahan per m2
-Unit (luas 1.00 0,65 x 50% 0,45 x 50% 2,000.00
-Instalasi pengolahan
+Instalasi pengolahan Unit (luas 1.00 0,65 x 50% 0,45 x 50% 2,000.00
 maksimum
 10m2),
 apabila unit lebih
 dari 10m2
 dikenakan biaya
 tambahan per m2
-Billdoard papan iklan Unit dan 1.00 0,65 x 50% 0,45 x 50%
-16. Kontruksi reklame/papan
+16. Kontruksi reklame/papan Billdoard papan iklan Unit dan 1.00 0,65 x 50% 0,45 x 50%
 nama penambahannya
 
 Papan nama (berdiri Unit dan 1.00 0,65 x 50% 0,45 x 50%
@@ -6401,8 +6309,8 @@ sendiri atau berupa penambahannya
 tembok pagar)
 17. Pondasi mesin (diluar bangunan) Unit mesin 1.00 0,65 x 50% 0,45 x 50% 100,000.00
 maksimal 100m, selebihnya
-18. Kontruksi menara televisi 0,45 x 50%
-dihitung kelipatannya) Unit (tinggi 1.00 0,65 x 50%
+18. Kontruksi menara televisi
+dihitung kelipatannya) Unit (tinggi 1.00 0,65 x 50% 0,45 x 50%
 maksimal 100 m,
 selebihnya
 dihitung
@@ -6422,8 +6330,7 @@ Ketinggian 76-100 m 1.00 0,65 x 50% 0,45 x 50%
 Ketinggian diatas 100 m 1.00 0,65 x 50% 0,45 x 50%
 20. Kontruksi antena (tower telekomunikasi) Menara bersama
 a) Ketinggian kurang dari 25
-Unit 1.00 0,65 x 50% 0,45 x 50% 75,000.00
-m
+m Unit 1.00 0,65 x 50% 0,45 x 50% 75,000.00
 b) Ketinggian 25-50 m Unit 1.00 0,65 x 50% 0,45 x 50% 100,000.00
 c) Ketinggian diatas 50 m Unit 1.00 0,65 x 50% 0,45 x 50% 125,000.00
 Menara mandiri

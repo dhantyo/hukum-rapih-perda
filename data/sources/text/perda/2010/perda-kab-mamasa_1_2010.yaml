@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/65655/Perda%20Kab.%20Mamasa%20Tahu
 sha256: fc7fbb4e84b3f681247620c36d15cb2ac8d930d952eb2a74bae402b9b7b20b65
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 6
+sheets: {1: 34, 2: 42, 3: 43, 4: 36}
 quality:
   words: 1633
   known: 0.985

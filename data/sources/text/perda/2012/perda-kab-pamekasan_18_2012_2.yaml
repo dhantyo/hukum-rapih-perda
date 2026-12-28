@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/49985/PERDA%20NOMOR%2018%20TAHUN%2
 sha256: dca336f7c98b964178875333a85456512c59cb58db0196f5d6f0396357779ff5
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 18
+sheets: {1: 24, 2: 25, 6: 36, 10: 35, 11: 34, 12: 35, 13: 36, 14: 34, 15: 34, 16: 41, 17: 36}
 ocr:
   engine: indra
   version: 1

@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/334633/PERDA_kab__No_14_Tahun_2008
 sha256: ba0208955c5100bd09a91925a88b8079e9021bf70c4444c78ac348c1ee4dba46
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 6
+sheets: {2: 41, 3: 37, 4: 33, 5: 25, 6: 27}
 quality:
   words: 1343
   known: 0.981

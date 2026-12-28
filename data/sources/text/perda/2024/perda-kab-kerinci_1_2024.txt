@@ -4541,8 +4541,7 @@ a. Operasi kecil berupa insisi, eksisi dan pengeluaran benda 50.000
 asing
 b. Operasi sedang berupa ekstraksi kuku dan tumor kecil 100.000
 c. Jahitan Luka
-20.000
-1) Jahit luka pertama
+1) Jahit luka pertama 20.000
 2) Jahit luka kedua dan seterusnya + perubahan 15.000
 d. Perawatan luka kecil 50.000
 e. Perawatan luka luas 70.000
@@ -5598,20 +5597,21 @@ PRASARANA BANGUNAN GEDUNG (I)
 INDEKS PRASARANA BANGUNAN GEDUNG (I)
 HARGA SATUAN
 RETRIBUSI RUSAK RUSAK
-PRASARANA BERAT/PEKERJAAN SEDANG/PEKERJAAN
-No JENIS PRASARANA BANGUNAN PEMBANGUNAN
+JENIS PRASARANA PRASARANA BERAT/PEKERJAAN SEDANG/PEKERJAAN
+No BANGUNAN
+PEMBANGUNAN
 (HSPBG) KONSTRUKSI SEBESAR KONSTRUKSI SEBESAR
 BARU
 65% DARI BANGUNAN 45% DARI BANGUNAN
 GEDUNG GEDUNG
-2 3 4 5 6 7
-1
-1. Konstruksi pembatas/penahan/ Rp 5.000,-/m 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-Pagar
+1 2 3 4 5 6 7
+1. Konstruksi pembatas/penahan/
+Pagar Rp 5.000,-/m 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 pengaman
 Tanggul/ retaining wall Rp 5.000,-/m 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 Turap batas kaveling/persil Rp 5.000,-/m 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-2. Konstruksi penanda masuk lokasi Gapura Rp 7.500,-/m 2 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+2. Konstruksi penanda masuk lokasi 0,65 x50% = 0,325
+Gapura Rp 7.500,-/m 2 1,00 0,45 x50% = 0,225
 Gerbang Rp 7.500,-/m 2 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 3. Konstruksi perkerasan Jalan Rp 4.000,-/m 2 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 Lapangan upacara Rp 1.000,-/m 2 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
@@ -5663,14 +5663,16 @@ dikenakan biaya 1,00
 tambahan Rp 5.000
 m
 Instalasi Rp 225.000 Unit 0,65 x50% = 0,325 0,45 x50% = 0,225
-telepon /komunikasi (luas maksimum 10
+telepon /komunikasi
+(luas maksimum 10
 m2. apabila ada
 penambahan luas unit,
 dikenakan biaya 1,00
 tambahan Rp 5.000
 m2)
 Instalasi Rp 225.000 Unit 0,65 x50% = 0,325 0,45 x50% = 0,225
-telepon/komunikasi (luas maksimum 10
+telepon/komunikasi
+(luas maksimum 10
 m2. apabila ada
 penambahan luas unit,
 dikenakan biaya 1,00
@@ -5689,8 +5691,7 @@ dikenakan retribusi
 sebesar 250.000
 17. Fondasi mesin (diluar bangunan)
 Rp 250.000/Unit mesin 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-Rp 25.000.000/Unit 0,65 x50% = 0,325 0,45 x50% = 0,225
-18. Konstruksi menara televisi
+18. Konstruksi menara televisi Rp 25.000.000/Unit 0,65 x50% = 0,325 0,45 x50% = 0,225
 (tinggi maksimal 100 m,
 apabila ada
 penambahan
@@ -5716,20 +5717,21 @@ Ketinggian diatas 100 m Rp 5.000.000/unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,2
 telekomunikasi]
 Menara bersama
 a) Ketinggian kurang
-dari 25 m 0,65 x50% = 0,325 0,45 x50% = 0,225
-Rp 2.500.000/unit 1,00
+dari 25 m
+Rp 2.500.000/unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 b) Ketinggian 25-50 m
 Rp 5.500.000/unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 c) Ketinggian diatas 50 m
 Rp 11.000.000/unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 Menara mandiri
 a) Ketinggian kurang
-dari 25 m Rp 1.000.000/unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
+dari 25 m 0,65 x50% = 0,325
+Rp 1.000.000/unit 1,00 0,45 x50% = 0,225
 b) Ketinggian 25-50 m
 Rp 2.000.000/unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 c Ketinggian diatas 50
-m 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-Rp 3.000.000/unit
+m 0,45 x50% = 0,225
+Rp 3.000.000/unit 1,00 0,65 x50% = 0,325
 21. Tangki tanam bahan bakar
 Rp 1.300.000/unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 22. Pekerjaan drainase (dalam persil)

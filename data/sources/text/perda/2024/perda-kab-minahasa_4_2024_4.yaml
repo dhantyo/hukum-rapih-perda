@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/370691/Perda%20No.%204%20Tahun%202
 sha256: c2d6ced79ca73e826e285449d058f1ca6fe1bcc75b5ab04d6c84134f4b6b4f60
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 200
 ocr:
   engine: indra
