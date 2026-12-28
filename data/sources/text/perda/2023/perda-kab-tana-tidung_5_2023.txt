@@ -4984,7 +4984,8 @@ Bupati Tana Tidung
 Ibrahim Ali
 470000mT 490000 510000 530000 550000 570000 590000mT
 
-470000mT 490000 510000 530000 550000 570000 590000 mT PETA RENCANA POLA RUANG PERSUB
+470000mT 490000 510000 530000 550000 570000 590000 mT
+PETA RENCANA POLA RUANG PERSUB
 PEMERINTAH KABUPATEN TANA TIDUNG
 PROVINSI KALIMANTAN UTARA
 + + + + +
@@ -5006,8 +5007,7 @@ t
 DIAGRAM LOKASI
 KETERANGAN :
 Ibukota Pemerintahan Batas Administrasi Pyrairan
-*= Batas Kabupaten Garis Pantai
-(6) ibukota Kabupaten
+(6) ibukota Kabupaten *= Batas Kabupaten Garis Pantai
 Ibukota Kecamatan " * Batas Kecamatan
 • Ibukota Desa  Batas Desa/Kelurahan
 Rencana Pola Ruang
@@ -5033,13 +5033,13 @@ p Kawasan Tanaman Pangan
 p.2 Kawasan Mortikultura yag Kawasan Hutan Produksi yang dapat
  Kawasan Perkebunan
 p.4 Kawasan Peternakan for Kawasan Hutan Produksi yang dapat
-Kawasan Perikanan K Kawasan Hutan Produksi yang dapat
+Kawasan Perikanan
+K Kawasan Hutan Produksi yang dapat
 g.2 Kawasan Perlkanan Budi Daya Dikonversi/Kawasan PermukIman
 Kawasan Pariwisata
-w Kawasan Pariwisata HgKipg Kawasan Hutan Produksi yang dapat
-KABUPATEN Dikonversi/Kawasan Permukiman
-KABUPATEN BULUNGAN Kawasan Pertahanan den Keamanan
-MALINAU
+KABUPATEN w Kawasan Pariwisata HgKipg Kawasan Hutan Produksi yang dapat
+Dikonversi/Kawasan Permukiman
+MALINAU KABUPATEN BULUNGAN Kawasan Pertahanan den Keamanan
  Kawasan Pertahanan dan Keamanan
 Kawasan Pembangkitan Yenaga Listrik
 gyg| Kawasan Pembangkitan Tenaga Listrik
@@ -5273,8 +5273,7 @@ Ibrahim Al
 45 00 BT
 570000 590000mT
 
-490000 510000 530000 550000 570000 590000 mT
-470000mT
+470000mT 490000 510000 530000 550000 570000 590000 mT
 PEMERINTAH KABUPATEN TANA TIDUNG
 PROVINSI KALIMANTAN UTARA
 + + + +
@@ -5319,12 +5318,12 @@ Jaringan Bergerak Seluler
 Jalan Lokal Primer
 Daringan Tetap
 Jalan Lokal Sekunder
-Sistem jaringan Presurana Lainnya
-KOTA TARAKĀN
+KOTA TARAKĀN Sistem jaringan Presurana Lainnya
 - Jatan Lingkungen Primer
 Sistem Penyediaan Alr Minum (SPAM)
 Jatan Lingkungan Sekunder Unti Air Baku
-Jalan Khusus Unk Produkal
+Jalan Khusus
+Unk Produkal
 Siatem Jaringan Transportaai Darat
 on minis Jaringan Air Baku
 Tarminal Panumpang Tipe B
@@ -5335,10 +5334,10 @@ Sistem Jaringan Transportasi Laut
  Tempet Pengelolaan Sampah Reuse, Reduce,
 Pelabuhan Pengumpan Reglanal
 Sistem Pengeiolaan Air Limbah (SPAL)
- Pelabuhan Penyeberangen Kelas Il Infrastruktur Sistem Pengeiclaan Air Limbah
-KABUPATEN 6. Damestik
-KABUPATEN BULUNGAN (D) Terminal Khusus
-MALINAU Infrascruktur Sistem Pengelolnan Afr Limbah
+KABUPATEN  Pelabuhan Penyeberangen Kelas Il Infrastruktur Sistem Pengeiclaan Air Limbah
+KABUPATEN BULUNGAN 6. Damestik
+MALINAU (D) Terminal Khusus
+Infrascruktur Sistem Pengelolnan Afr Limbah
 b)
 Non Damestik
 Sistem Jaringan Sungal, Danan, dan Penyeberangin  Sistem Pengelolaan Limbah Bahan Berbahaya
@@ -5346,8 +5345,10 @@ dan Beracun (83)
 Pelabuhan Sungal dan Denal Pengumpan
 Sistem Jaringan Evakuasi Bancana
 Sistem Jaringan Sumber Daya Air Tempat Evakuasi Bencana
-• Bangunan Sumber Daya   Jglur Evakuasi Bencana
-+ + +  Jaringan irigasi
+• Bangunan Sumber Daya
+  Jglur Evakuasi Bencana
++ + +
+ Jaringan irigasi
 Sistem Drainase
 L A U T S U L A W E S T Adiuji daringan irigasi wi nen Jaringan Drainase Primer
 +-willil Jaringan Irlgasl w e n Jaringen Drainase Sekunder
@@ -5522,8 +5523,7 @@ Datum Horizontal : Datum WGS 1984
 Datum Vertikal : Gecld EGM 2008
 DIAGRAM LOKASI
 KETERANGAN :
-Ibukota Pemerintahan Peralran
-idung
+idung Ibukota Pemerintahan Peralran
 6 Ibukota Kabupaten Garis Pantal
 O Ibukota Kecamatan Sungai
 • ibukota Desa
@@ -5582,8 +5582,7 @@ Datum Vertikal : Geald EGM 2008
 +
 DIAGRAM LOKASI
 KETERANGAN :
-Ibukota Pemerintahan Perairan
-Tanatidung
+Tanatidung Ibukota Pemerintahan Perairan
 (6) Ibukota Kabupaten Garis Pantal
 O Ibukota Kecamatan Badan Air
 • ibukota Desa
@@ -5606,20 +5605,20 @@ Jenis Tanah
 Alluvial
 Latosol
 Podsol
-KABUPATEN Regosol
+KABUPATEN
+Regosol
 MALINAU KABUPATEN BULUNGAN
 + + +
 L A U T S U L A W E S T
-orehel dan dates internasi Gonopast 1818; than 2009
-10 en data tahu
+10 orehel dan dates internasi Gonopast 1818; than 2009
+en data tahu
 Data ini bukan referensi reami mengenai puris-paria balas edemioistani
 Mangetahul,
 Bupall Kabupaten Tana Tidung
 Absatis Ali
 470000mi 490000 510000 530000 550000 570000 590000m
 
-490000 510000 530000 550000 570000 590000 mT
-470000mT
+470000mT 490000 510000 530000 550000 570000 590000 mT
 PEMERINTAH KABUPATEN TANA TIDUNG
 PROVINSI KALIMANTAN UTARA
 + + + +
@@ -5657,7 +5656,8 @@ simammas Jalan Kolektor Primer
 - Jalan Kolektor Sekunder
 Lalan Lokal Primer
 Jalan Lokal Sekunder
-KOTA TARAKÀN Jalan Linglungan Primer
+KOTA TARAKÀN
+Jalan Linglungan Primer
 Jalan Lingkungan Sekunder
 - Jalan Khusus
 Sistem Jaringan Transportasi Darat
@@ -5666,10 +5666,8 @@ Terminal Penumpang Tipe C
 Jembatan
 Satem Jaringan Transportasi Laut
 Pelabuhan Sungal dan Danau Pengumbah
-Pelabuhan Penyeberangen Kelas Il
-KABUPATEN
-KABUPATEN BULUNGAN  Terminal Khusus
-MALINAU
+KABUPATEN Pelabuhan Penyeberangen Kelas Il
+MALINAU KABUPATEN BULUNGAN  Terminal Khusus
 Sistem Jaringan Sungai, Dahau, dan Punyeberangan
 Pelabuhan Pengumpan Regianal
 +
@@ -5743,8 +5741,7 @@ Kabupatan Tana Tidung
 Ibrahim A
 470000m? 490000 510000 530000 550000 570000 590000m
 
-490000 510000 530000 550000 570000 590000 mT
-470000mT
+470000mT 490000 510000 530000 550000 570000 590000 mT
 PEMERINTAH KABUPATEN TANA TIDUNG
 PROVINSI KALIMANTAN UTARA
 + +
@@ -5792,8 +5789,7 @@ Jalan Lokal Sekunder
 Jalan Lingkungan Sekunder
 Jalan Khurus
 KABUPATEN
-KABUPATEN BULUNGAN
-MALINAU
+MALINAU KABUPATEN BULUNGAN
 +
 L A U T S U L A R E S T
 Sietem Jaringan Prasarana Lainnya
@@ -5805,8 +5801,7 @@ Para bana dan Pain Taman
 Mengetahui,
  Kabupaten Tana Tidung
 brahite Aff
-490000 510000. 530000 550000 570000 590000mT
-470000mi
+470000mi 490000 510000. 530000 550000 570000 590000mT
 
 000099 000009 000019 000069 10000024
 +
@@ -5996,8 +5991,7 @@ Jalen Lokal Primer
 Jaian Lokai Sekunder
 Jaien Lingkungan Primer
 + 4 Jalan Lingkungan Sekunder
-Jalan Khusua
-L A U T S U L A W E S T
+L A U T S U L A W E S T Jalan Khusua
 SULGER OATADAN RIWAVAT PETA
 3. Pengoishan data tahun 2019 - 2023
 Mengetahui,
@@ -6030,8 +6024,7 @@ KETERANGAN :
 Ibukota Pemerintahan Batas Administrasi Perairan
 === Batas Kabupaten Garls Pantai
 (6) Ibukota Kabupaten
-|bukota Kecamatan •• Batas Kecamatan
-O
+O |bukota Kecamatan •• Batas Kecamatan
 • Ibukota Desa - Batas Desa/Kelurahan
 Rencana Pola Ruang
 Kawasan Lindung Kawasan Hutan
@@ -6050,8 +6043,7 @@ Kawasan Permukiman
 Tetap/Kawasan Permukiman
 e Kawasan Permukiman Perkotaan Perdesaan
 g Kawasan Permukiman Perdesaan Tiike Kawasan Hutan Produksi
-Tetap/Kawasan Peruntukan Industri
-Kawasan Peruntukan Industri
+Kawasan Peruntukan Industri Tetap/Kawasan Peruntukan Industri
 KOTA TARAKÀN Kawasan Peruntukan Industri  Kawasan Hutan Produksi
 Tetap/Kawasan Transportasi
 Kawasan Pertanian
@@ -6065,11 +6057,9 @@ Kawasan Perikanan
 Kawasan Pariwisata
 Hpy Kawasan Hutan Produksi yang dapat
 KABUPATEN w Kawasan Parlwisata
-KABUPATEN BULUNGAN Kawasan Pertahanan dan Keamanan  Kawasan Hutan Produksi yang dapat
-MALINAU
+MALINAU KABUPATEN BULUNGAN Kawasan Pertahanan dan Keamanan  Kawasan Hutan Produksi yang dapat
  Kawasan Pertahanan dan Keamanan
-Hgwipg Kawasan Hutan Produksi yang dapat
-Kawasan Pembangkit Tenaga Listrik
+Kawasan Pembangkit Tenaga Listrik Hgwipg Kawasan Hutan Produksi yang dapat
 Dikonversi/Kawasan Permukiman
 gyg| Kawasan Pembangkitan Tenaga Listri
 E
@@ -6132,8 +6122,7 @@ Bupati Kabupaten Tana Tidung
 bratism Ali
 470000mT 490000 510000 530000 $60000 570000 590000mT
 
-490000 510000 530000 550000 570000 590000 m
-470000mT
+470000mT 490000 510000 530000 550000 570000 590000 m
 PEMERINTAH KABUPATEN TANA TIDUNG
 PROVINSI KALIMANTAN UTARA
 + + + +
@@ -6158,8 +6147,7 @@ KETERANGAN :
 Ibukota Pemerintahan Batas Administrasi Peralran
 •= Batas Kabupaten Garis Pantai
 (6) Ibukota Kabupaten
-Ibukota Kecamatan • Batas Kecamatan
-O
+O Ibukota Kecamatan • Batas Kecamatan
 • Ibukota Desa Batas Desa/Kelurahan
 Rencana Pola Ruang
 Kawasan Budi Daya
@@ -6222,8 +6210,7 @@ KETERANGAN :
 Ibukota Pemerintahan Batas Administrasi Peralran
 === Batas Kabupaten Garis Pantal
 (6 Ibukota Kabupaten
-=== Batas Kecamatan
-O Ibukota Kecamatan
+O Ibukota Kecamatan === Batas Kecamatan
 • Ibukota Desa • Batas Desa/kelurahan
 Rencana Pola Ruang
 Kawasan Budi Daya
@@ -6273,8 +6260,7 @@ KETERANGAN :
 Ibukota Pemerintahan Batas Administrasi Peralran
 •== Batas Kabupaten Garis Pantal
 (6) Ibukota Kabupaten
-Ibukota Kecamatan • Batas Kecamatan
-O
+O Ibukota Kecamatan • Batas Kecamatan
 • Ibukota Desa  Batas Desa/kelurahan
 Rencana Pola Ruang
 Kawasan Lindung
@@ -6335,8 +6321,7 @@ KETERANGAN :
 Ibukota Pemerintahan Batas Administrasi Peralran
 •== Batas Kabupaten Garis Pantai
 Ibukota Kabupaten
-Ibukota Kecamatan " Batas Kecamatan
-o
+o Ibukota Kecamatan " Batas Kecamatan
 • Ibukota Desa - Batas Desa/kelurahan
 Rencana Pola Ruang
 Kawasan Lindung
@@ -6496,8 +6481,7 @@ pali Tana Tidung
 Ibrahim Ali
 470000m 490000 510000 530000 550000 520000 590000m
 
-510000 530000 550000 570000 590000 mT
-470000mT 490000
+470000mT 490000 510000 530000 550000 570000 590000 mT
 PEMERINTAH KABUPATEN TANA TIDUNG
 PROVINSI KALIMANTAN UTARA
 + + + + + +
@@ -6546,8 +6530,7 @@ Terminal khusus
 Sisterm Jaringan Sungal, Danau, dan Ponyebarangan
 Pelabuhan Pengumpan Reglonal
 KABUPATEN
-KABUPATEN BULUNGAN
-MALINAU
+MALINAU KABUPATEN BULUNGAN
 + +
 LAUT SUL TREST
 A pa (4
@@ -6556,8 +6539,7 @@ ang inted to
 Mengetahui,
 Bupati Tana Tidung
 rahim All •
-490000 510000 530000 550000 570000 590000mT
-470000m.,
+470000m., 490000 510000 530000 550000 570000 590000mT
 
 470000mT 490000 510000 530000 550000
 17.
@@ -6661,8 +6643,7 @@ Bupati Tana Tidung
 |brahim Ali
 570000 590000 m
 
-510000 530000 550000 570000 590000 mT
-470000mT 490000
+470000mT 490000 510000 530000 550000 570000 590000 mT
 117 00
 PEMERINTAH KABUPATEN TANA TIDUNG
 PROVINSI KALIMANTAN UTARA
@@ -6712,8 +6693,7 @@ Pete ini bukan raferansi rəsm gen ai paris is bal istrasi
 Mengetahui,
 ti Kabupaten Tana Tidung
 min All
-490000 510000. 530000 550000 570000 500000 T
-470000mT
+470000mT 490000 510000. 530000 550000 570000 500000 T
 
 470000mT 490000 510000 530000 550000 570000 590000 mT
 754
@@ -6865,8 +6845,7 @@ Jalan Lingkungan Sekunder
 +
 KOTA TARAKAN - - - Jalan Khusus
 KABUPATEN
-KABUPATEN BULUNGAN
-MALINAU
+MALINAU KABUPATEN BULUNGAN
 + +
 L A U T S U L A W E S T
 Sistem Jaringan Sumber Daya Alr
@@ -6880,8 +6859,7 @@ Mengetahui,
 Ibrahim Ali
 420000m 490000 510000 530000 550000 570000 590000mT
 
-490000 510000 530000 550000 570000 590000 mT
-470000mT
+470000mT 490000 510000 530000 550000 570000 590000 mT
 PEMERINTAH KABUPATEN TANA TIDUNG
 PROVINSI KALIMANTAN UTARA
 + + + + + + +
@@ -6925,8 +6903,7 @@ Jalan Lingkungan Piet
 Jalan Lingkungan tekunder
 - Jalan Kni
 KABUPATEN
-KABUPATEN BULUNGAN
-MALINAU
+MALINAU KABUPATEN BULUNGAN
 + +
 LA U T S O L A N E S T
 Sistem Jaringan Pramarana Lainnya.
@@ -7058,8 +7035,7 @@ KETERANGAN :
 Ibukota Pemerintahan Batas Administrasi Peralran
 === Batas Kabupaten Garis Pantal
 © Ibukota Kabupaten
-Ibukota Kecamatan •== Batas Kecamatan Badan Alr
-O
+O Ibukota Kecamatan •== Batas Kecamatan Badan Alr
 • Ibukota Desa  Batas Desa/Kelurahan
 Kawasan Strategis Kabupaten
 Fungsi dan Daya Dukung Lingkungan Hidup
@@ -7285,8 +7261,7 @@ KETERANGAN :
 Ibukota Pemerintahan datas Administrasi Peralran
 •== Batas Kabupaten Garis Pantal
 O Ibukota Kabupaten
-•= Batas Kecamatan
-O Ibukota Kecamatan
+O Ibukota Kecamatan •= Batas Kecamatan
 • |bukota Desa = Batas Desa/Kelurahan
 Rencana Pola Ruang
 Kawasan Lindung

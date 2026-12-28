@@ -1702,8 +1702,8 @@ dlm anestesi lokal
 c. Poliklinik Penyakit Dalam, Anak dan Syaraf
 TARIF
 Jumlah
-No Jasa
-Jenis Pelayanan Jasa Sarana
+No Jenis Pelayanan Jasa
+Jasa Sarana
 Pelayanan (Rp)
 (Rp)
 (Rp)
@@ -1799,14 +1799,15 @@ II. PELAYANAN GAWAT DARURAT
 A. KONSULTASI MEDIS DAN ASUHAN KEPERAWATAN
 TARIF
 Jumlah
-No Jasa
-Jenis Pelayanan Jasa Sarana
+No Jenis Pelayanan Jasa
+Jasa Sarana
 Pelayanan (Rp)
 (Rp)
 (Rp)
 1. Konsultasi dokter gawat 6.000 24.000 30.000
 darurat
-2. Konsultasi dokter 30.000 30.000
+2. Konsultasi dokter
+30.000 30.000
 spesialis pada jam kerja
 (onsite)
 3. Konsultasi dokter 35.000 35.000
@@ -1830,8 +1831,8 @@ spesialis diluar jam kerja
 B. TINDAKAN MEDIK
 TARIF
 Jumlah
-Jasa
-No Jenis Pelayanan Jasa Sarana
+No Jasa
+Jenis Pelayanan Jasa Sarana
 Pelayanan (Rp)
 (Rp)
 (Rp)
@@ -2799,8 +2800,7 @@ III USG
 tissue/thoraks
 5 USG 66.000 44.000 110.000
 Urologi/prostat/testis
-6 USG Dopler 105.000 70.000
-175.000
+6 USG Dopler 105.000 70.000 175.000
 
 66
 IV CT Scan
@@ -3008,37 +3008,33 @@ g. SGOT 16.000 5.000 21.000
 h. SGPT 16.000 5.000 21.000
 i. Protein Total 14.000 9.000 23.000
 
-๐ ( 2
-C (๑) C D
-O O C (a)
-၁ )
-၀ C ၀ o ၁ O O 1
+C ๐ (๑) ( 2
+O O ) C (a) C D
+၀ ၁ C ၀ o ၁
+O O 1
 o 10 ၁ ၁ ๐ O O
-ہسم N N N N N N N
-b N
-၁ (D D (D
-C ๑ Q ๐ ๐ Q ၁
-๐ ๐ ၁ (D D
-๐ ၁ O (2) ()
-5 5 o ๐ ၁ o ၁ ၁ O
-o
-00 10 10 ၁ 寸 (D 10 1
-D 1 10 On
-N 10 N بم
-N N 4سم
+ہسم
+b N N N N N N N N
+C ๑ Q ๐ ๐ Q ၁ ၁ (D D (D
+๐ ๐ ๐ ၁ (D D
+5 5 o ๐ o ၁ O (2) ()
+o ၁ ၁ ၁ O
+D 00 10 10 ၁ 寸 (D 10
+10 1 10 1 On
+N N 4سم N N بم
 c)
 ๙
 Di
-๐ 56 () (D
-O ၀ Q ၁ o 2 ၁ o ၀
-- D (D O O O
-o o ๐ 5 ๐ ၀ ๐ ๐ o
-(d) 1 10 O
-၀ ၁ ၁ ၀ ၀ ๐ O )
-o (D u D O 5 U
-1 on N ๒ 10 10 ၀
-- -
-4 N N N N N N N ()
+๐
+O ၀ Q ၁ o 2 ၁ o 56 () (D
+၀ -
+o o ๐ 5 ๐ ၀ ๐ ๐ o D (D O O O
+(d)
+၀ ၁ ၁ ၀ ၀ ๐ O 1 10 O
+)
+o
+1 on N ๒ 10 10 ၀ (D u D O 5 U
+4 N N N N N N N () - -
 ๗
 4)
 D)
@@ -3056,8 +3052,8 @@ Q
 ๒
 c
 C d
-4 N 4
-N 1 D 0 თ
+4 N
+N 1 D 0 თ 4
 men
 
 73

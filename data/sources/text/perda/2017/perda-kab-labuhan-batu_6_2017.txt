@@ -789,9 +789,9 @@ TARIF LAYANAN KESEHATAN KELAS III PADA BADAN LAYANAN UMUM DAERAH
 RUMAH SAKIT UMUM DAERAH RANTAUPRAPAT
 KOMPONEN TARIF
 VOLUME / JUMLAH
-JENIS PELAYANAN JASA JASA KET
-NO
-SATUAN RUMAH PELAYANA (Rp)
+NO JENIS PELAYANAN JASA JASA KET
+SATUAN (Rp)
+RUMAH PELAYANA
 SAKIT (Rp) N (Rp)
 3 5 6 7
 A RAWAT JALAN
@@ -812,48 +812,30 @@ a. Tindakan Umum
 4 Lepas K-Wire / tindakan 81.000 24 000 105.000
 5 Lepas-PD Cekat / tindakan 81 000 24 000 105 000
 6 Mumifikasi / tindakan 28 000 12.000 40.000
-Pembersihan karang gigi manual / tindakan 61.000 24.000 85.000
-7
-Pembersihan karang gigi ultrasonic / tindakan 61.000 24.000 85.000
-8
-Pencabutan gigi permanen / tindakan 61.000 24.000 85.000
-9
-10 Pencabutan gigi permanen 24.000 105.000
-/ tindakan 81.000
+7 Pembersihan karang gigi manual / tindakan 61.000 24.000 85.000
+8 Pembersihan karang gigi ultrasonic / tindakan 61.000 24.000 85.000
+9 Pencabutan gigi permanen / tindakan 61.000 24.000 85.000
+10 Pencabutan gigi permanen
+/ tindakan 81.000 24.000 105.000
 (Komplikasi)
-11 Pencabutan gigi permanen dengan 33.000 12.000 45.000
-/ tindakan
-topical anestesi
-Pencabutan gigi sulung / tindakan 33.000 12.000 45.000
-12
-/ tindakan 63.000 12.000 75.000
-13 Penghentian Perdarahan
-/ tindakan 28:000 12.000 40.000
-14 Perawatan Pulpa
-/ tindakan 15.000 10.000 25.000
-15 Perforasi akar
-/ tindakan 15.000 10.000 25.000
-16 Solux gigi
-Tambalan tetap compocite Sedang / tindakan 72.000 48.000 120.000
-17
-Tambalan tetap compocite Besar / tindakan 120.000 80.000 200.000
-18
-/ tindakan 53.000 12.000 65.000
-19 Tambalan tetap amalgam
-/ tindakan 53.000 12.000 65.000
-20 Tambalan tetap fuji
+11 Pencabutan gigi permanen dengan
 / tindakan 33.000 12.000 45.000
-21 Trepanasi pulpa
-/ tindakan 15.000 10.000 25.000
-22 Premedikasi
-Pulpektomi (Perawatan Syaraf / tindakan 75.000 50.000 125.000
-23
-/ tindakan 90.000 60.000 150.000
-24 Trapanasi Gigi Depan
-/ tindakan 115.000 75.000 190.000
-25 Grinding Trauma Oklusı
-Trapanasi Gigi Belakang / tindakan 195 000 125.000 320.000
-26
+topical anestesi
+12 Pencabutan gigi sulung / tindakan 33.000 12.000 45.000
+13 Penghentian Perdarahan / tindakan 63.000 12.000 75.000
+14 Perawatan Pulpa / tindakan 28:000 12.000 40.000
+15 Perforasi akar / tindakan 15.000 10.000 25.000
+16 Solux gigi / tindakan 15.000 10.000 25.000
+17 Tambalan tetap compocite Sedang / tindakan 72.000 48.000 120.000
+18 Tambalan tetap compocite Besar / tindakan 120.000 80.000 200.000
+19 Tambalan tetap amalgam / tindakan 53.000 12.000 65.000
+20 Tambalan tetap fuji / tindakan 53.000 12.000 65.000
+21 Trepanasi pulpa / tindakan 33.000 12.000 45.000
+22 Premedikasi / tindakan 15.000 10.000 25.000
+23 Pulpektomi (Perawatan Syaraf / tindakan 75.000 50.000 125.000
+24 Trapanasi Gigi Depan / tindakan 90.000 60.000 150.000
+25 Grinding Trauma Oklusı / tindakan 115.000 75.000 190.000
+26 Trapanasi Gigi Belakang / tindakan 195 000 125.000 320.000
 
 -2-
 1 4 5 6
@@ -956,18 +938,14 @@ Kelompok I
 10 Crusis AP/L / film 108.000 18.000 126.000
 11 Knee Joint AP/L / film 108.000 18.000 126.000
 12 Femur APIL / film 108.000 18.000 126.000
-13 HIP Joint AP / film 108.000 18.000
-126.000
+13 HIP Joint AP / film 108.000 18.000 126.000
 14 HIP Joint Axial / film 108.000 18.000 126.000
-15 Coxae AP / film 108.000 18.000
-126 000
+15 Coxae AP / film 108.000 18.000 126 000
 16 Pelvis AP / film 108.000 18.000 126.000
 17 BNO AP (Supine) / film 108.000 18.000 126.000
 18 BNO Erect / film 108.000 18.000 126.000
-19 BNO LLD I film 108.000 18.000
-126.000
-20 Thorax AP/PA / film 108.000 18.000
-126.000
+19 BNO LLD I film 108.000 18.000 126.000
+20 Thorax AP/PA / film 108.000 18.000 126.000
 21 Thorax Lateral / film 108.000 18.000 126.000
 
 4
@@ -1178,13 +1156,11 @@ a. Kimia Klinik (KK)
 11 Gamma GT / tindakan 40.000 10.000 50.000
 12 Ureum / tindakan 21.000 10 000 31.000
 13 Creatinin / tindakan 17.000 10.000 27.000
-14 Uric Acid / UA / tindakan 19.000 10.000
-29.000
+14 Uric Acid / UA / tindakan 19.000 10.000 29.000
 15 Total Protein / tindakan 26.000 10.000 36.000
 16 Albumin / tindakañ 26.000 10.000 36.000
 17 CK-MB / tindakan 213 000 10.000 223 000
-18 CK-NAC / tindakan 213.000 10 000
-223.000
+18 CK-NAC / tindakan 213.000 10 000 223.000
 
 -8-
 3 4 5 6 7
@@ -1300,63 +1276,43 @@ b. Partus Patologis
 
 -10-
 3 5 6
-1 167.000 778.000 1.945.000
-1). Partus Non Instrumen
-1.410.000 940.000 2.350.000
-2). Partus Instrumen
+1). Partus Non Instrumen 1 167.000 778.000 1.945.000
+2). Partus Instrumen 1.410.000 940.000 2.350.000
 3). Partus Instrumen dengan Pemberat 1 762 500 1.175.000 2.937.500
 2. Tindakan
 1. Heacting perineum Drajat II – III / tindakan 900.000 600.000 1.500.000
 2. Heacting Perineum Drajat III – IV / tindakan 1.500.000 1.000.000 2.500.000
-/ tindakan 900.000 600.000 1.500.000
-3. Heacting porsio
-/ tindakan 570.000 380.000 950.000
-4. Manual plasenta
-/ tindakan 180.000 120.000 300.000
-5. Pasang Laminaria
+3. Heacting porsio / tindakan 900.000 600.000 1.500.000
+4. Manual plasenta / tindakan 570.000 380.000 950.000
+5. Pasang Laminaria / tindakan 180.000 120.000 300.000
 b. Rawat Inap Kelas III
-Orang / hari 38.000 38.000
-1 Kamar
-Orang / hari 20.000 20.000
-2 Visite dokter spesialis
-Konsultasi dokter spesialis 10.000 10.000
-3
-Paket Perawatan 25.000 25.000
-4
+1 Kamar Orang / hari 38.000 38.000
+2 Visite dokter spesialis Orang / hari 20.000 20.000
+3 Konsultasi dokter spesialis 10.000 10.000
+4 Paket Perawatan 25.000 25.000
 C. TINDAKAN MEDIK NON OPERATIF RAWAT JALAN
 1. Poli Cardiologi
 Kelompok 1 (ringan)
-/ tindakan 70.000 45.000 115.000
-Injeksi Benzathyl Penicilin
+Injeksi Benzathyl Penicilin / tindakan 70.000 45.000 115.000
 2. Poli Orthopedy
 a. Kelompok 2 (sedang)
-/ tindakan 300.000 200.000 500.000
-- Injeksi peredangan pada
-/ tindakan 300.000 200.000 500.000
-- ATT Hecting
+- Injeksi peredangan pada / tindakan 300.000 200.000 500.000
+- ATT Hecting / tindakan 300.000 200.000 500.000
 b. Kelompok 3 (berat)
-/ tindakan 160.000 110.000 270.000
-Pemasangan Plester Cast/Gips
+Pemasangan Plester Cast/Gips / tindakan 160.000 110.000 270.000
 3. Poli THT
 Kelompok 1 (ringan)
-/ tindakan 115.000 85.000 200 000
-Corpus Hidung
-/ tindakan 115.000 85.000 200-000
-Cuci Hidung
-/ tindakan 75.000 50.000 125.000
-Suction Hidung
-/ tindakan 115.000 85.000 200.000
-Corpus Teling
-/ tindakan 75.000 50.000 125.000
-Suction Telinga
-/ tindakan 115.000 85.000 200.000
-Corpus Tonsil
-/ tindakan 115.000 85.000 200.000
-Corpus Fungi
+Corpus Hidung / tindakan 115.000 85.000 200 000
+Cuci Hidung / tindakan 115.000 85.000 200-000
+Suction Hidung / tindakan 75.000 50.000 125.000
+Corpus Teling / tindakan 115.000 85.000 200.000
+Suction Telinga / tindakan 75.000 50.000 125.000
+Corpus Tonsil / tindakan 115.000 85.000 200.000
+Corpus Fungi / tindakan 115.000 85.000 200.000
 4. Poli Kulit dan Kelamin
 a. Kelompok 1 (ringan)
-O / tindakan 75.000 50.000 125.000
-ED Kuret < 5
+O
+ED Kuret < 5 / tindakan 75.000 50.000 125.000
 ED Moluskum < 5 / tindakan 75.000 50.000 125.000
 ED Milia < 5 / tindakan 75.000 50.000 125.000
 b. Kelompok 2 (sedang)
@@ -1366,11 +1322,9 @@ ED Skin Taq / tindakan 150.000 100.000 250.000
 c. Kelompok 3 (berat)
 ED Candiloma / Alumineta/ Verula / tindakan 300.000 200.000 500 000
 5. Poli Mata
-/ tindakan 9.000 6.000 15.000
-Ganti Verban
+Ganti Verban / tindakan 9.000 6.000 15.000
 a. Kelompok 1 (ringan)
-/ tindakan 75.000 50.000 125.000
-Fundoskopy
+Fundoskopy / tindakan 75.000 50.000 125.000
 b. Kelompok 2 (sedang)
 
 -11-
@@ -1506,20 +1460,16 @@ Blighted Ovum
 Death Conseptus
 
 2-
-3 4 5 6 8
-2
-1.177.500 785.000 235.500 2.198.000
-8 CURETAGE SEDANG
+2 3 4 5 6 8
+8 CURETAGE SEDANG 1.177.500 785.000 235.500 2.198.000
 Antara lain:
 Abortus dengan perdarahan
 Mola Hydatidosa (di VK)
-1.312.500 875.000 262.500 2 450 000
-9 CURETAGE BERAT
+9 CURETAGE BERAT 1.312.500 875.000 262.500 2 450 000
 Antara lain
 Mola Hydatidosa (Masive) di
 Abortus Infeksius di OK / IBS
-150.000 100.000 250 000
-10 TINDAKAN KECIL
+10 TINDAKAN KECIL 150.000 100.000 250 000
 Antara lain
 - Pasang/ Cabut IUD
 Pasang/ Cabut Implan
@@ -1527,10 +1477,8 @@ Jahitan Perineum Grade 1 – II
 11 TINDAKAN SEDANG
 Antara lain :
 - Manual Plasenta 750.000 500.000 150.000 1.400.000
-750.000 500.000 150.000 1.400.000
-Kista Bartolini
-750.000 500.000 150.000 1.400 000
-Sterilisasi Laparaskopis
+Kista Bartolini 750.000 500.000 150.000 1.400.000
+Sterilisasi Laparaskopis 750.000 500.000 150.000 1.400 000
 - Sterilisasi Durante SC 750.000 500.000 1.250.000
 - Penatalaksanaan Atonia Uteri 750.000 500.000 1.250.000
 BUPATI LABUHANBATU,

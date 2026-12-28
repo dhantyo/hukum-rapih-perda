@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/2766/Perda%20Buton%20No.11%20Tahun
 sha256: cbe69ceb827cf6731e07f84c8f2f622b51599a3149ae001a607e41b8efe39b37
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 11
+sheets: {1: 27, 2: 31, 3: 32, 4: 33, 5: 29, 6: 36, 7: 38, 8: 28, 9: 30, 10: 24}
 quality:
   words: 2788
   known: 0.988

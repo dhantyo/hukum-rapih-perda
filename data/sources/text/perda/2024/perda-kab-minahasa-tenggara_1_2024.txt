@@ -2490,25 +2490,24 @@ Tindakan
 
 - 69 
 JASA
-NO. JENIS PELAYANAN UNICOST PELAYANAN TOTAL BIAYA
-SATUAN
+NO. JENIS PELAYANAN UNICOST TOTAL BIAYA
+PELAYANAN SATUAN
 (Rp) (Rp)
 (Rp)
-1. Portus Normal
-Per
+1. Portus Normal Per
 140.000 560.000 700.000
 Tindakan
 2. Persalinan
-pervaginam dengan Per
-150.000 800.000 950.000
-tindakan emergensi Tindakan
-3 Jahit Iuka
 Per
+pervaginam dengan 150.000 800.000 950.000
+Tindakan
+tindakan emergensi
+3 Jahit Iuka Per
 35.000 140.000 175.000
 perineum (jelujur) Tindakan
 4 Pelayanan
-Tindakan Pasca Per
-35.000 140.000 175.000
+Per
+Tindakan Pasca 35.000 140.000 175.000
 Tindakan
 5 Evakuasi Digital Per
 12.000 50.000 62.000
@@ -2516,15 +2515,13 @@ Placenta Tindakan
 6 Evakuasi Manual Per
 20.000 50.000 70.000
 Placenta Tindakan
-7 Toucher/Kontrol IUD
-Per
+7 Toucher/Kontrol IUD Per
 10.000 30.000 40.000
 Tindakan
 8 Pemasangan IUD Per
 20.000 50.000 70.000
 Tindakan
-9 Pelepasan IUD
-Per
+9 Pelepasan IUD Per
 20.000 30.000 50.000
 Tindakan
 10 Pemasangan dan Per
@@ -2539,8 +2536,7 @@ Tindakan
 13 Pemaeangan dan Per
 30.000 70.000 100.000
 lepas/norplant Tindakan
-14 IVA
-Per
+14 IVA Per
 5.000 20.000 25.000
 Tindakan
 15 Suntik KB Per
@@ -2557,10 +2553,8 @@ perdarahan PP Tindakan
 Tindakan
 20 Perpaket minimal 4 40.000 160.000 200.000 Per
 kali Perkunjungan Tindakan
-21 Post natal 10.000 40.000 50.000
-Per
-care/kunjungan
-Tindakan
+21 Post natal 10.000 40.000 50.000 Per
+care/kunjungan Tindakan
 22 Post natal 5.000 20.000 25.000 Per
 care/kunjungan Tindakan
 
@@ -2744,13 +2738,12 @@ duh tubuh
 20.000 5.000 25.000 Per Tindakan
 rapid test
 30 Pemeriksaan sipilis 25.000 5.000 30.000 Per Tindakan
-31 Rapid test HIV 50.000 20.00C
-70.000 Per Tindakan
+31 Rapid test HIV 50.000 20.00C 70.000 Per Tindakan
 c. Tarif Pelayanan Kesehatan Tradisional
 JASA
 UNIT TOTAL
-No. PELAYANAN SATUAN
-JENIS PELAYANAN COST (Rp) BIAYA (Rp)
+PELAYANAN SATUAN
+No. JENIS PELAYANAN COST (Rp) BIAYA (Rp)
 (Rp)
 1. Akupresur 2.000 15.000 17.00 Per Tindakan
 2. Akupuntur 20.000 20.000 40.000 Per Tindakan
@@ -2777,7 +2770,8 @@ A. TINDAKAN
 Specimen Swab PCR
 2. Pengambilan dan
 pemeriksaan Per Tindakan
-Specimen Swab PCR 175.500 100.000 275.000
+175.500 100.000 275.000
+Specimen Swab PCR
 3. Pengambilan dan
 pemeriksaan Rapid
 76.300 Per Tindakan
@@ -2840,38 +2834,26 @@ Imunisasi
 ~ 75~
 TARIF (Rp)
 PASIEN LAMA (Rp) PASIEN BARU(Rp) SATUAN
-NO JASA
-KLINIK JASA JASA
-JUMLA JASA JUMLA
+NO JASA JASA
+KLINIK JASA JUMLA JASA JUMLA
 PELAYANA PELAYA
-SARANA H SARANA
-N H
-NAN
-4. Klinik Gizi 8.000 12.000 20.000 13.000
-17.000 30.000 Per
+SARANA H SARANA H
+N NAN
+4. Klinik Gizi 8.000 12.000 20.000 13.000 17.000 30.000 Per
 kunjungan
-5. Klinik 8.000 12.000 20.000
-13.000 17.000 30.000 Per
-Fisioterapi
-kunjungan
+5. Klinik 8.000 12.000 20.000 13.000 17.000 30.000 Per
+Fisioterapi kunjungan
 INSTALASI RAWAT DARURAT
-PAGI (08.00- 18.000 27.000 45.000 23.000
-27.000 50.000 Per
-14.00)
-kunjungan
-SORE (14.00 – 22.000 33.000 55.000 27.000
-33.000 60.000 Per
-19.00)
-kunjungan
-MALAM (19.00 – 26.000 39.000 65.000 31.000 39.000
-70.000 Per
-08.00)
-kunjungan
+PAGI (08.00- 18.000 27.000 45.000 23.000 27.000 50.000 Per
+14.00) kunjungan
+SORE (14.00 – 22.000 33.000 55.000 27.000 33.000 60.000 Per
+19.00) kunjungan
+MALAM (19.00 – 26.000 39.000 65.000 31.000 39.000 70.000 Per
+08.00) kunjungan
 B. Tindakan dan Terapi Rawat jalan
-JENIS TINDAKAN PELAYANAN RAWAT JASA JASA
-SATUAN TARIF
-JALAN SARANA PELAYANAN
-(Rp)
+JENIS TINDAKAN PELAYANAN RAWAT JASA JASA TARIF
+SATUAN
+JALAN SARANA PELAYANAN (Rp)
 a. Tindakan dan Terapi Rawat Jalan
 1. Tindakan Kecil
 a. Semua Poliklinik
@@ -2906,26 +2888,20 @@ B/DPT/Campak/BCG
 - Pungsi (Hematom. Abses) per tindakan 16.000 24.000 40.000
 
 ~ 76~
-JENIS TINDAKAN PELAYANAN RAWAT JASA JASA
-SATUAN TARIF
-JALAN SARANA
-PELAYANAN (Rp)
-- Aff Hecting < 5 jahitan per tindakan 12.000 18.000
-30.000
-- Aff Kateter Urine per tindakan 12.000
-18.000 30.000
-- penggunaan O2 Liter/ Menit 20 30
-50
+JENIS TINDAKAN PELAYANAN RAWAT JASA JASA TARIF
+SATUAN
+JALAN SARANA PELAYANAN (Rp)
+- Aff Hecting < 5 jahitan per tindakan 12.000 18.000 30.000
+- Aff Kateter Urine per tindakan 12.000 18.000 30.000
+- penggunaan O2 Liter/ Menit 20 30 50
 b. Poliklinik Penyakit Dalam
-- Pemeriksaan ABI per tindakan 50.000
-75.000 125.000
+- Pemeriksaan ABI per tindakan 50.000 75.000 125.000
 - Perawatan Kaki Diabetik Ringan per tindakan 50.000 75.000 125.000
 (Tanpa Ulkus)
 - Pemeriksaan Ultrasonography per tindakan 60.000 90.000 150.000
 (USG) Abdomen
 - Ekspertisi/ Konsul EKG per tindakan 20.000 30.000 50.000
-- Pemeriksaan Glukosa Darah per tindakan 14.000 21.000
-35.000
+- Pemeriksaan Glukosa Darah per tindakan 14.000 21.000 35.000
 Sewaktu (GDS) Bedside
 - Comprehensive Geriatric Per 40.000 60.000 100.000
 Assesment (CGA) Pemeriksaan
@@ -3761,8 +3737,7 @@ INTENSIF (HCU)
 7. ONE DAYCARE (6 – 12 per hari 52.000 78.000 130.000
 
 ~ 91~
-NO. RUANG PERAWATAN Satuan JASA JASA
-JUMLAH (Rp)
+NO. RUANG PERAWATAN Satuan JASA JASA JUMLAH (Rp)
 SARANA (Rp) PELAYANAN
 (Rp)
 JAMI
@@ -3787,82 +3762,57 @@ d. VIP per hari 227.500 341.250 568.750
 B. Tarif Visite Dokter Perkunjungan
 VISITE DOKTER UMUM VISITE DOKTER AHLI
 JASA JASA JASA JASA SATUAN
-NO RUANG JUMLAH JUMLAH
-SARANA PELAYAN SARAN PELAYA
-PERAWATAN (Rp) (Rp)
-(Rp) AN (Rp) A (Rp) NAN (Rp)
-1 Ruang Rawat 55.000 80.000
-Per
-Non Intensif
-kunjung
+JUMLAH JUMLAH
+NO RUANG SARANA PELAYAN SARAN PELAYA
+(Rp) (Rp)
+PERAWATAN (Rp) AN (Rp) A (Rp) NAN (Rp)
+1 Ruang Rawat 55.000 80.000 Per
+Non Intensif kunjung
 (VIP, I, II, III) an
-2. RUANG 24.000 36.000 60.000 34.000 51.000 85.000
-Per
-PERAWATAN
-kunjung
-INTENSIF (HCU)
-an
-3. PERINATOLOGI 24.000 36.000 60.000 34.000 51.000 85.000
-Per
+2. RUANG 24.000 36.000 60.000 34.000 51.000 85.000 Per
+PERAWATAN kunjung
+INTENSIF (HCU) an
+3. PERINATOLOGI 24.000 36.000 60.000 34.000 51.000 85.000 Per
 kunjung
 an
-4. ONE DAYCARE 18.000 27.000 45.000 24.000 36.000 60.000
-Per
+4. ONE DAYCARE 18.000 27.000 45.000 24.000 36.000 60.000 Per
 (6 – 12 JAM) kunjung
 an
-5. PEMULIHAN 24.000 36.000 60.000 24.000 36.000 60.000
-Per
+5. PEMULIHAN 24.000 36.000 60.000 24.000 36.000 60.000 Per
 kunjung
 an
-6. RUANG 24.000 36.000 60.000 34.000 51.000 85.000
-Per
-INTENSIVE
-kunjung
-BAYI /NICU
-an
-7. RUANG 24.000 36.000 60.000 34.000 51.000 85.000
-Per
-INTENSIVE
-kunjung
-ANAK/PICU
-an
-8. RUANG ISOLASI 48.000 72.000 120.000 60.000 90.000
-150.000 Per
-RAWAT INAP
-kunjung
-TEKANAN
-an
+6. RUANG 24.000 36.000 60.000 34.000 51.000 85.000 Per
+INTENSIVE kunjung
+BAYI /NICU an
+7. RUANG 24.000 36.000 60.000 34.000 51.000 85.000 Per
+INTENSIVE kunjung
+ANAK/PICU an
+8. RUANG ISOLASI 48.000 72.000 120.000 60.000 90.000 150.000 Per
+RAWAT INAP kunjung
+TEKANAN an
 NEGATIF (RITN)
-9. RUANG ISOLASI 24.000 36.000 60.000 34.000 51.000 85.000
-Per
-NON RITN
-kunjung
+9. RUANG ISOLASI 24.000 36.000 60.000 34.000 51.000 85.000 Per
+NON RITN kunjung
 an
 
 ~ 92~
 C. Tarif Konsultasi Dokter
 TARIF KONSULTASI DOKTER TARIF KONSULTASI DOKTER
 SPESIALIS UMUM
-NO RUANG JASA JASA
-JASA JASA SATUAN
-PERAWATAN JUMLAH JUMLAH
-SARAN PELAYANA SARANA PELAYANA
+NO RUANG JASA JASA JASA JASA SATUAN
+JUMLAH JUMLAH
+PERAWATAN SARAN PELAYANA SARANA PELAYANA
 (Rp) (Rp)
 A (Rp) N (Rp) (Rp) N (Rp)
 1. Ruang Rawat 60.000 60.000 40.000 40.000 Per
-Non Intensif
-Konsultasi
+Non Intensif Konsultasi
 (VIP, I, II, III)
-2. RUANG 100.000 100.000 75.000
-75.000 Per
-PERAWATAN
-Konsultasi
+2. RUANG 100.000 100.000 75.000 75.000 Per
+PERAWATAN Konsultasi
 INTENSIF (ICU)
-3. PERINATOLOGI 100.000 100.000 75.000 75.000
-Per
+3. PERINATOLOGI 100.000 100.000 75.000 75.000 Per
 Konsultasi
-4. ONE DAYCARE 60.000 60.000 45.000 45.000
-Per
+4. ONE DAYCARE 60.000 60.000 45.000 45.000 Per
 (6 – 12 JAM) Konsultasi
 5. PEMULIHAN 60.000 60.000 45.000 45.000 Per
 Konsultasi
@@ -3880,8 +3830,7 @@ NEGATIF (RITN)
 NON RITN Konsultasi
 D. Tarif Konsultasi Gizi
 TARIF KONSULTASI GIZI
-NO. RUANG PERAWATAN JASA SARANA JASA
-JUMLAH (Rp)
+NO. RUANG PERAWATAN JASA SARANA JASA JUMLAH (Rp)
 (Rp) PELAYANAN SATUAN
 (Rp)
 1. KELAS III 60.000 Per Konsultasi
@@ -4842,8 +4791,8 @@ JASA JASA
 JENIS PEMERIKSAAN SATUAN TARIF (Rp)
 SARANA PELAYANAN
 pemeriksaan
-h) Bilirubin Total per
-18.000 27.000 45.000
+per
+h) Bilirubin Total 18.000 27.000 45.000
 pemeriksaan
 per
 i) Bilirubin Direct 18.000 27.000 45.000
@@ -4851,14 +4800,14 @@ pemeriksaan
 per
 j) Bilirubin Indirect 18.000 27.000 45.000
 pemeriksaan
-k) GGT per
-16.000 24.000 40.000
+per
+k) GGT 16.000 24.000 40.000
 pemeriksaan
 per
 1) Ureum 16.000 24.000 40.000
 pemeriksaan
-m) Creatinin per
-16.000 24.000 40.000
+per
+m) Creatinin 16.000 24.000 40.000
 pemeriksaan
 per
 n) Asam Urat 18.000 27.000 45.000
@@ -4872,8 +4821,8 @@ pemeriksaan
 per
 q) LDL 28.400 42.600 71.000
 pemeriksaan
-r) Triglyserid per
-18.000 27.000 45.000
+per
+r) Triglyserid 18.000 27.000 45.000
 pemeriksaan
 per
 s) CKMB 100.000 150.000 250.000
@@ -5176,17 +5125,13 @@ Day Care Tindakan
 
 ~ 113~
 Tindakan
-4. VIP 3.193.750 4.015.000
-1.916.250 9.125.000 Per
+4. VIP 3.193.750 4.015.000 1.916.250 9.125.000 Per
 Tindakan
-5. VVIP 3.436.563 4.320.250
-2.061.938 9.818.750 Per
+5. VVIP 3.436.563 4.320.250 2.061.938 9.818.750 Per
 Tindakan
 Keterangan Tindakan:
-KECIL SEDANG BERAT
-KHUSUS
-Bedah Bedah Bedah
-Bedah
+KECIL SEDANG BERAT KHUSUS
+Bedah Bedah Bedah Bedah
 Obsgyn
 1. Operasi Hernia tanpa 1. Apendektomi Akut 1. Apendektomi 1. Adesiolisis
 Komplikasi Perforata
@@ -5304,10 +5249,8 @@ Digit) Nerve Digital
 dengan Narkose Pembuluh Darah
 
 ~ 115~
-KECIL SEDANG BERAT
-KHUSUS
-Bedah Bedah Bedah
-Bedah
+KECIL SEDANG BERAT KHUSUS
+Bedah Bedah Bedah Bedah
 Obsgyn
 38. Pengangkatan 38. Debridement 38. Reposisi Fraktur
 Ganglion Poplitea Dengan Skin Grafting Rahang Simple
@@ -5565,20 +5508,20 @@ JAM)
 
 ~ 119~
 FOTOTERAPI (PER HARI PEMAKAIAN)
-NO RUANG JASA SATUAN
-PERAWATAN JASA SARANA
+JASA SATUAN
+NO RUANG PERAWATAN JASA SARANA
 PELAYANAN JUMLAH (Rp)
 (Rp)
 (Rp)
 ANAK/PICU
 11. ISOLER Per Hari
-12. INSTALASI RAWAT 12.000 18.000 30.000
-Per Hari
+12. INSTALASI RAWAT 12.000 18.000 30.000 Per Hari
 DARURAT
 13. INSTALASI RAWAT JALAN 12.000 18.000 30.000 Per Hari
 g. Perimetri/Refraksi/Slitlamp/Tonometri/Campimetri
 PERIMETRI/ REFRAKSI/ SLITLAMP/ TONOMETRI/
-NO RUANG PERAWATAN CAMPIMETRI SATUAN
+CAMPIMETRI SATUAN
+NO RUANG PERAWATAN
 JASA PELAYANAN
 JASA SARANA (Rp) JUMLAH (Rp)
 (Rp)
@@ -5626,21 +5569,16 @@ DARURAT
 ~ 120~
 i. USG
 USG
-NO RUANG PERAWATAN JASA
-JASA JUMLAH (Rp)
+NO RUANG PERAWATAN JASA JASA JUMLAH (Rp)
 SARANA (Rp) PELAYANAN
 (Rp)
-1. KELAS III 120.000 180.000 300.000
-Per
+1. KELAS III 120.000 180.000 300.000 Per
 Pemeriksaan
-2. KELAS II 120.000 180.000 300.000
-Per
+2. KELAS II 120.000 180.000 300.000 Per
 Pemeriksaan
-3. KELAS I 120.000 180.000 300.000
-Per
+3. KELAS I 120.000 180.000 300.000 Per
 Pemeriksaan
-4. VIP 200.000 300.000 500.000
-Per
+4. VIP 200.000 300.000 500.000 Per
 Pemeriksaan
 5. RUANG PERAWATAN 200.000 300.000 500.000 Per
 INTENSIF (ICU) Pemeriksaan
@@ -5808,10 +5746,9 @@ XI. PEMERIKSAAN PAKET SEHAT JASMANI ROHANI DAN NARKOBA
 No Pelayanan Satuan Tarif
 A. PAKET 1 Terdiri dari:
 1 Pemeriksaan Dokter
-Pemeriksaan Laaboratorium (Urine
-2 Per paket
-Narkoba) 295.000
-pemeriksaan
+Pemeriksaan Laaboratorium (Urine Per paket
+2 295.000
+Narkoba) pemeriksaan
 3 Surat Keterangan Sehat Jasmani
 Surat Keterangan Hasil Pemeriksaan Bebas
 4
@@ -5820,8 +5757,8 @@ B PAKET 2 Terdiri dari:
 1 Pemeriksaan Dokter
 2. Pemeriksaan Laboratorium (Urine Narkoba)
 Per paket
-3 Pemeriksaan Radiologi 485.000
-pemeriksaan
+485.000
+3 Pemeriksaan Radiologi pemeriksaan
 4 Surat Keterangan Sehat Jasmani
 Surat Keterangan Hasil Pemeriksaan Bebas
 5
@@ -5882,21 +5819,18 @@ sebesar 44% dari tarif sewa kendaraan ambulance/mobil jenazah.
 ~ 124~
 XIII. GELANG PASIEN
 JASA JASA
-A. Jasa Lain-lain Satuan SARANA PELAYANAN
-Tarif (Rp)
+A. Jasa Lain-lain Satuan SARANA PELAYANAN Tarif (Rp)
 (Rp) (Rp)
-GELANG IDENTITAS per gelang 6.000 9.000
-15.000
+GELANG IDENTITAS per gelang 6.000 9.000 15.000
 B. Pelayanan Kebersihan
 1. Pengambilan/pengumpulan /pengangkutan /pengolahan sampah
-No Sistem Tarif Tetap Satuan
-Kategori Kelas
+Sistem Tarif Tetap Satuan
+No Kategori Kelas
 (Rp.)
 Kelas Miskin 5.000 Per Bulan
 Rumah Kelas bawah 7.000 Per Bulan
 a
-Tangga Kelas Menengah 10.000
-Per Bulan
+Tangga Kelas Menengah 10.000 Per Bulan
 Kelas Atas 15.000 Per Bulan
 Bisnis Kecil 20.000 Per Bulan
 b Bisnis Bisnis Menegah 30.000 Per Bulan
@@ -5931,10 +5865,8 @@ pemanfaatan
 
 ~ 125 
 C. Pelayanan Parkir di Tepi Jalanan Umum
-No Jenis Kendaraan Tarif (Rp.)
-Satuan
-1 Kendaraan roda dua 2.000
-Per Sekali Parkir
+No Jenis Kendaraan Tarif (Rp.) Satuan
+1 Kendaraan roda dua 2.000 Per Sekali Parkir
 2 Kendaraan roda empat 3.000 Per Sekali Parkir
 3 Kendaraan roda enam 5.000 Per Sekali Parkir
 4 Kendaraan Lebih dari Roda 10.000 Per Sekali Parkir
@@ -6093,11 +6025,9 @@ D. Penyediaan tempat penginapan/pesanggrahan/vila
 1. Penginapan /Pesanggrahan/vila
 No Jenis Sarana dan Tipe Tarif (Rp) Satuan
 1 Panggung Terbuka 500.000 per hari
-2 Aula 1.000.000
-per hari
+2 Aula 1.000.000 per hari
 3 Kamar Standar 200.000 per hari
-4 Kamar VVIP 400.000
-per hari
+4 Kamar VVIP 400.000 per hari
 2. Cotage/Pondok Wisata
 No Jenis Sarana dan Tipe Tarif/ Rp Satuan
 1. Kelas I 300.000 per kamar per hari/malam
@@ -6127,8 +6057,8 @@ Minahasa Tenggara kunjungan
 2 Jasa labuh kapal domisili luar per GT per
 3.000
 Kabupaten Minahasa Tenggara kunjungan
-3 Pas Penumpang
-1.000 per orang per
+3 Pas Penumpang per orang per
+1.000
 berangkat/pengantar/penjemput kunjungan
 
 ~ 130~
@@ -6137,8 +6067,7 @@ No Tempat Jenis Golongan Tarif (Rp.) Satuan
 Pelayanan Pelayanan
 1 \Tempat Masuk Anak-Anak (2-15 3.000 Per Orang
 Rekreasi Kawasan Tahun)
-dan Dewasa ( Di Atas 5.000
-Per Orang
+dan Dewasa ( Di Atas 5.000 Per Orang
 Pariwi- 15 Tahun)
 sata Penggunaan Fasilitas
 a. Perahu Anak-Anak (2-15 5.000 Per Orang/
@@ -6174,8 +6103,10 @@ Produksi
 1 Usaha a. Ikan Mas:
 Perikanan pada 1) Benih: 1-3 cm 250 per ekor
 UPTD Balai 2) Benih: 3-5 cm 400 per ekor
-Benih Ikan Air 3) Benih: 5-8 cm 600 per ekor
-Tawar: 4) Calon induk 60.000 per Kg
+3) Benih: 5-8 cm 600 per ekor
+Benih Ikan Air
+4) Calon induk 60.000 per Kg
+Tawar:
 5) Induk 75.000 per Kg
 b. Ikan Nila:
 1) Benih: 1-3 cm 200 per ekor
@@ -6200,11 +6131,9 @@ e. Packaging:
 15.000
 per paket
 (satu) lapis plastik
-2) Packing oksigen 2 (dua)
-30.000
+2) Packing oksigen 2 (dua) 30.000
 lapis plastik Per paket
-2 Usaha Kemasan 1. Kemasan Botol 2 Liter
-3.000Botol
+2 Usaha Kemasan 1. Kemasan Botol 2 Liter 3.000Botol
 2. Kemasan Botol 1 Liter 2.500 Botol
 3. Kemasan Botol 600 M1 2.250 Botol
 4. Kemasan Botol 500 M1 2.000 Botol
@@ -6212,18 +6141,20 @@ lapis plastik Per paket
 1.750 Botol
 250 ml
 6. Kemasan Sachet 2
-Liter 2.000 Sachet
+2.000 Sachet
+Liter
 7. Kemasan Sachet 1 Liter 1.500Sachet
 8. Kemasan Sachet 500
-ml 1.000 Sachet ?
+1.000 Sachet ?
+ml
 9. Kemasan Sachet 250
 1. 750 Sachet
 ml
 10. Pengemasan
 Sachet Cair dan 1.600 Meter
 Pasta
-11. Pengemasan
-Sachet Bubuk 1.600 Meter
+11. Pengemasan 1.600 Meter
+Sachet Bubuk
 12. Digital Printing
 Machine Rhinotec 30.200 Meter
 GP-60
@@ -6231,16 +6162,16 @@ GP-60
 14. Hand Sealer 1.400 Meter
 15. Laser Cutting 1.500 Meter
 16. Mesin Laminating 1.400 Meter
-17. Mesin Cetak
-Digital Offset 500 Meter
+17. Mesin Cetak 500 Meter
+Digital Offset
 18. Mesin Cetak Laser
 Jet HP MFP M177 1.400 Meter
 fw
 19. Alat Cetak Kode
 Produksi dan 200 Meter
 Kedaluwarsa
-20. Mesin Vacum
-Sealer Berdiri 1.400 Meter
+20. Mesin Vacum 1.400 Meter
+Sealer Berdiri
 21. Mesin Sealer
 Kemasan Gelas 1.400 Meter
 Otomatis
@@ -6250,12 +6181,12 @@ Otomatis
 23. Mesin Vacum
 Sealer Kapasitas 1.400 Meter
 14,5 M3/Jam
-24. Continous Band
-Sealer 1 Unit 1.400 Meter
-25. Roll –to Roll Label
-Printer 2.000 Meter
-26. Mesin Printer
-Flatbed UV LED 34.600 Meter
+24. Continous Band 1.400 Meter
+Sealer 1 Unit
+25. Roll –to Roll Label 2.000 Meter
+Printer
+26. Mesin Printer 34.600 Meter
+Flatbed UV LED
 
 ~ 132~
 Jenis Rincian Jenis Hasil
@@ -6318,8 +6249,7 @@ a Operasi ringan 50.000 Per Ekor
 ~ 133~
 No Jenis Pelayanan Tarif (Rp) Satuan
 b Operasi berat 100.000 Per Ekor
-Pelayanan Pengobatan di Puskeswan dan Pasar
-II
+II Pelayanan Pengobatan di Puskeswan dan Pasar
 Hewan (per ekor)
 1 Ternak Besar (sapi kerbau dan kuda/ekor) 5.000 Per Ekor
 2 Ternak kecil (kambing, domba) 2.000 Per Ekor
@@ -6327,8 +6257,7 @@ Hewan (per ekor)
 4 Jasa pelayanan Inseminasi Buatan 50.000 Per Ekor
 5 Jasa pelayanan Pemeriksaan Kebuntingan 2.000 Per Ekor
 6 Vaksinasi Rabies 5.000 Per Ekor
-Vaksinasi CSF (Classical Swine Fever/Hog Per Ekor
-7
+7 Vaksinasi CSF (Classical Swine Fever/Hog Per Ekor
 Cholera) 5.000
 III Pelayanan rumah pemotongan hewan
 1 Rumah Potong
@@ -6660,9 +6589,9 @@ C. Indeks Lokalitas (Ilo)
 Indeks Lokalitas
 Fungsi Keterangan Jalan
 Jalan Jalan Jalan
-Bangunan Lingkung
-Nasional Provins Kabupaten
-i an
+Bangunan Nasional Provins Kabupaten Lingkung
+an
+i
 Hunian Sederhana 0,5 0,5 0,5 0,4
 Tidak 0,5 0,5 0,5 0,4
 Sederhana
@@ -6839,24 +6768,24 @@ perkerasan Jalan /m 1,00 0,325 0,225
 ~ 143~
 Indeks Prasarana Bangunan Gedung (I)
 Harga Satuan Rusak
-Jenis Prasarana Rusak berat/pe
-Sedang/ pekerj
-No Bangunan
-Prasarana Bangunan Pemba kerjaan konstru aan konstr
+Prasarana Rusak berat/pe Sedang/ pekerj
+Jenis
+No Bangunan Bangunan Pemba
+Prasarana kerjaan konstru aan konstr
 Gedung (HSPBG) ngunan ksi sebesar 65% uksi sebesa r
 Dalam Rupiah baru dari banguna n 45% dari
 gedung bangun an
 Gedung
-1 2 3
-4 5 6 7
+1 2 3 4 5 6 7
 Lapangan 0,65 x 50% = 0,45 x 50% =
 upacara /m 1,00 0,325 0,225
 Lapangan
-olahraga 0,65 x 50% = 0,45 x 50% =
-terbuka /m 1,00 0,325 0,225
+0,65 x 50% = 0,45 x 50% =
+olahraga
+/m 1,00 0,325 0,225
+terbuka
 4 Konstruksi
-Perkerasan 0,65 x 50% =
-0,45 x 50% =
+Perkerasan 0,65 x 50% = 0,45 x 50% =
 Aspal/ /m2 1,00 0,325 0,225
 Beton
 5 perkerasan
@@ -6864,24 +6793,27 @@ grassblock 0,65 x 50% = 0,45 x 50% =
 an /m2 1,00
 0,325 0,225
 6 Konstruksi Rp.
-Penghubun g 120.000 0,65 x 50% = 0,45 x 50% =
+0,65 x 50% = 0,45 x 50% =
+Penghubun g 120.000
 Jembatan /m2 1,00 0,325 0,225
 ,00
 Rp.
-Box culvert 0,65 x 50% = 0,45 x 50% =
-80.000,0 /m2 1,00
+0,65 x 50% = 0,45 x 50% =
+Box culvert 80.000,0 /m2 1,00
 0,325 0,225
 0
 7 Konstruksi
 Penghubun g Rp.
-(Jembatan 45.000, 0,65 x 50% = 0,45 x 50% =
+0,65 x 50% = 0,45 x 50% =
+(Jembatan 45.000,
 /m2 1,00 0,325 0,225
 Antar 00
 Gedung)
 8 Konstruksi
 Penghubung
 (Jembatan
-Penyebera 0,65 x 50% = 0,45 x 50% =
+0,65 x 50% = 0,45 x 50% =
+Penyebera
 /m2 1,00 0,325 0,225
 ngan
 Orang/Bara
@@ -6889,17 +6821,18 @@ ng)
 9 Konstruksi
 Penghubug
 (jembatan 0,65 x50% 0,45 x50% =
-bawah /m2 1,00 = 0,325 0,225
-$
+bawah $ /m2 1,00 = 0,325 0,225
 tanah/unde
 rpass)
 10 Konstruksi
-kolam/rese Kolam 0,65 x50% 0,45 x50% =
+Kolam 0,65 x50% 0,45 x50% =
+kolam/rese
 rvoir bawah renang /m2 1,00 = 0,325 0,225
 tanah
 Kolam
 pengolaha n air
-reservoir di 0,65 x50% 0,45 x50% =
+0,65 x50% 0,45 x50% =
+reservoir di
 /m2 1,00 = 0,325 0,225
 bawah tanah
 11 Konstruksi
@@ -7163,10 +7096,10 @@ Gedung
 Rusak
 Berat
 Harga Satuan Rusak Berat
-Jenis Sarana Retribusi Prasarana Pekerjaan
-No Bangunan Pemba- Pekerjaan
-dan Prasarana Konsutruksi
-dan Sarana Bangunan Konsutruksi
+Jenis Sarana Pekerjaan
+Retribusi Prasarana Pekerjaan
+No Bangunan Pemba- Konsutruksi
+dan Prasarana dan Sarana Bangunan Konsutruksi
 ngunan Sebesar
 Gedung (HSPBG) (Rp.) Sebesar 45% dari
 Baru 65% dari
@@ -7209,8 +7142,7 @@ menarea air
 Tugu /Unit 1 0,325 0,225
 Konstruki Patung /Unit 1 0,325 0,225
 14
-Monumen Di dalam persil /Unit 1 0,325 0,225
-$
+Monumen Di dalam persil $ /Unit 1 0,325 0,225
 Di luar persil /Unit 1 0,325 0,225
 225.000,00 / uni (luas
 maksimun 10 m2.
@@ -7258,10 +7190,10 @@ Gedung
 Rusak
 Berat
 Harga Satuan Rusak Berat
-Jenis Sarana Retribusi Prasarana Pekerjaan
-No Bangunan Pemba- Pekerjaan
-dan Prasarana Konsutruksi
-dan Sarana Bangunan Konsutruksi
+Jenis Sarana Pekerjaan
+Retribusi Prasarana Pekerjaan
+No Bangunan Pemba- Konsutruksi
+dan Prasarana dan Sarana Bangunan Konsutruksi
 ngunan Sebesar
 Gedung (HSPBG) (Rp.) Sebesar 45% dari
 Baru 65% dari
@@ -7276,8 +7208,8 @@ Menara Radio
 Ketinggian 25-50 4.000.000,00 UNI
 1 0,325 0,225
 m
-Ketinggian 51 -75 /Unit
-6.000.000,00 1 0,325 0,225
+Ketinggian 51 -75 6.000.000,00 /Unit
+1 0,325 0,225
 m
 a. Standing Ketinggian 76 - 8.000.000,00 (411
 1 0,325 0,225
@@ -7288,8 +7220,8 @@ konstruksi Ketinggian 101 -
 Ketinggian 126- 12.000.000,00 UNI
 1 0,325 0,225
 150 m
-Ketinggian di
-12.000.000,00 (411 1 0,325 0,225
+Ketinggian di 12.000.000,00 (411
+1 0,325 0,225
 atas 150 m
 Ketinggian 25-50 /Unit
 4.000.000,00 1 0,325 0,225
@@ -7311,32 +7243,31 @@ Ketinggian 25 – 27.000.000,00 /Un1l
 1 0,325 0,225
 50 m
 Konstruksi
-Ketin ggian di /Unit
-antenna 36.000.000,00 1 0,325 0,225
+Ketin ggian di 36.000.000,00 /Unit
+antenna 1 0,325 0,225
 atas 50 m
 20 (Tower
 Menara Mandiri
 telekomu-
-nikasi) Ketinggian /Unit
-18.000.000,00 1 0,325 0,225
+Ketinggian 18.000.000,00 /Unit
+nikasi) 1 0,325 0,225
 kurang dari 25 m
 Ketinggian 25 – /Unit
 27.000.000,00 1 0,325 0,225
 50 m
-Ketin ggian di /Unit
-36.000.000,00 1 0,325 0,225
+Ketin ggian di 36.000.000,00 /Unit
+1 0,325 0,225
 atas 50 m
 Kapasitas /Unit
-Tanki tanam
-21 10.000,00 – 4.000.000,00 1 0,325 0,225
+Tanki tanam 0,225
+21 10.000,00 – 4.000.000,00 1 0,325
 bahan bakar
 60.000 Liter
 35 Tangki kilang Kapasitas 60.000 /Unit
 9.150.000,00 1 0,325 0,225
 bahan bakar – 100.000 liter
 Kapasitas /Unit
-22 Tangki bahan 3.000,00 –
-350.000,00 1 0,325 0,225
+22 Tangki bahan 3.000,00 – 350.000,00 1 0,325 0,225
 bakar lai nya
 10.000,00 liter
 Pekerjaan Saluran 2.000,00 /m 1 0,325 0,225

@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/346006/5.%20Pembentukan%20Organisa
 sha256: 8a408ba29bfa1fcf9791af93a9d2a80bafb9913bb44429ab0e7f0ff588e6a292
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 9
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  pages: [1, 2, 3, 4, 5, 6, 8, 9]
   head_cut: []
   edge_rows: {}
 quality:

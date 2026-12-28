@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/214283/1524231610-perda-8-tahun-20
 sha256: e5b7bf51aa5188c8d6b8ca5aa39dd19ffce2bd0f3d5e13be0ae5da05465672c0
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 11
+sheets: {2: 34, 3: 33, 4: 34, 5: 27, 6: 25, 7: 25, 8: 28, 9: 25}
 quality:
   words: 1986
   known: 0.993

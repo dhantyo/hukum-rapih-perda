@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/230502/KabBanyumas3_2004.pdf
 sha256: 86706b72d05ce947cf57d6889be7176e66aa595b22d2837e4d8a913d808a426b
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 8
+sheets: {2: 24, 3: 25, 4: 32, 5: 36, 6: 30, 8: 28}
 ocr:
   engine: indra
   version: 1

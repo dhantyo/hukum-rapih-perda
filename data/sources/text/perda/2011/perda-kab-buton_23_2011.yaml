@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/2722/Perda%20Buton%20No.23%20Tahun
 sha256: 63f31548f532dfd4d5266b22d91adadba2fb5e8dd12e5a0ff4958a5950425179
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 5
+sheets: {1: 22, 2: 23, 3: 17, 4: 20}
 quality:
   words: 706
   known: 0.965
