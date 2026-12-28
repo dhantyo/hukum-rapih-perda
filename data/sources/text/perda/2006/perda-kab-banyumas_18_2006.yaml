@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/238165/perda%20no%2018%20tahun%202
 sha256: 5852aa5a6b020bb40564793813722de9604c4f1f318483662e311561fdd5764b
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 10
+sheets: {1: 7, 2: 34, 3: 36, 4: 33, 5: 28, 6: 26, 7: 29, 9: 29, 10: 35}
 ocr:
   engine: indra
   version: 1

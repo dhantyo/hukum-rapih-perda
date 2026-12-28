@@ -6,8 +6,10 @@ bpk_url: https://peraturan.bpk.go.id/Download/334649/PERDA_kab__No_16_Tahun_2008
 sha256: 4a12b402e3acccc1ee3d56c2a585fcfded5c94cee9b130c6886675ad767a13a7
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 18
+sheets: {2: 37, 3: 41, 4: 31, 5: 34, 6: 32, 7: 26, 8: 32, 9: 32, 10: 28, 11: 31, 12: 31, 13: 30, 14: 32,
+  15: 29, 16: 33, 17: 28, 18: 33}
 quality:
   words: 4627
   known: 0.995
