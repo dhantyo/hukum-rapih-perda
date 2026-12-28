@@ -1434,7 +1434,8 @@ E E E S S 32 3 3
 3 3 8 8 8 8 8 3 8 8 8 8 8 8 8 8 3 3 8 8 8 8 8 8 8 8 8 38
 88 333
 PR
-S 3 3 3 3 3
+3 3 3 3 3
+S
 3 3 5 3 3
 8 ਨੇ ਤੁ ਤ ਕੇ ਕ # ਕੇ ਕ
 
@@ -3595,39 +3596,35 @@ Administrasi Kependudukan
 
 12 2 0 0
 - - - -
-14
-14 10 12
+14 14 10 12
 12. 12
 13 (a)
 -
 5 3 ၁
 2 19 14
-- - - -
-- - - - - -
-13 13 12.
-1  0 13 13
-- ၁
-၁ o o ၁ 6 6 ၁ ၁
+- - - - - - - -
+- -
+13 13 12. 1  0 13 13
+- ၁ ၁ o o ၁ 6 6 ၁
+၁
 - - - - - - - - - - - -
-13 13.
-53
-- ၁ ၁
-- - -
-on o 보 보 Ի
-آییا
-- - -
-- ၁ 二
+13 13. 53
+- ၁ - ၁
+- - 보 보
+on o Ի آییا
+-
+- - 二
+- ၁
 - - -
 12 (2 - - - سیا
-wh
-LA
-- - - - - - - -
-- - - - -
+wh LA
+- - - - - - - - - - - -
+-
 -
 모 2 > 
 () (1) (7)
-5
-2 5 E. 2.
+5 E. 2.
+2 5
 Z • Z
 ا -
 2. E E 3 8. >
@@ -3650,15 +3647,14 @@ E 5.
 60 60 - 00 50 00
 - - نما قيا اقما 14 13
 164 ၁၀ - 00 00 60
-Ժ -
-n I 00 Un 14 40 06
+-
+Ժ n I 00 Un 14 40 06
 - -
 - ၁၀ -
-- - - - - Ժ
-(
+- - - - - Ժ (
 -
-- - - - - ၁
-- - ၁ 5 - -
+- - ၁
+- - - - - ၁ 5 - -
 -
 (a)
 •
@@ -8439,8 +8435,7 @@ E E E I E E E
 ᄀ 5
 -
 ᄋ 2 E
-2
-2 2
+2 2 2
 ha
 -
 E
@@ -8452,8 +8447,8 @@ E
 •
 ၁ ๘ 3
 E
-- 5
-- 00
+- 5 00
+-
 •
 곡 2 곡 2 2 2
 -
@@ -8847,28 +8842,24 @@ R 2 2
 
 E 2.
 - -
-- -
--
-• 5 - • -
-5
+- - -
+• 5 - • - 5
 2
 - -
 -
 d
-2 8
-న
+2 8 న
 19 ده
 8 •
-3
-السا فعا
+3 السا فعا
 • 1
-2
-L
+2 L
 أغيا
 00
 •
 ၁
-E 2
+2
+E
 فیا 593 3
 din
 5
@@ -9169,18 +9160,19 @@ o •
 2
 5 8 E
 3 5
-3 5
-3
+5
+3 3
 in فما با
 2 4
 E 3
 2 2 2 2
-2 2 2 2 2
-2
+2 2
+2 2 2 2
 ४
 2
 g 8 8 8
-2 2 2 2 2 2
+2 2 2
+2 2 2
 2 2 2
 z 용 2 옹 8 2
 E
@@ -9220,13 +9212,13 @@ E
 3. 3
 2 2
 3 2 2
-3 2 50 X
-20 00
+3 2 50 X 00
+20
 -
 종
 2
-• 2 - 2
-R 2 2
+- 2
+• 2 R 2 2
 2 2 2
 R 2 g 긍 2 2
 2
@@ -9480,8 +9472,8 @@ E
 2 2 2
 2 2 2
 우 2
-2
-2 2 2
+2 2
+2 2
 
 § 되 회 회 회 외 § § E 2 2 2
 2
@@ -9490,8 +9482,7 @@ E E
 8
 2 2 2 2 5
 옹 2
-3 3 8 § 8 3 둥 B
-8 8 옹
+3 3 8 § 8 3 둥 B 8 8 옹
 등 § 8 8
 용 등 중 3 3 3 3
 3 영 등 3 8 3 3
@@ -9621,8 +9612,8 @@ R E
 증
 5
 2 2 2
-2
 2 2
+2
 옹 2 국 옹
 2 2
 8 응 8
@@ -9638,8 +9629,7 @@ g 8
 § 3 3
 § 3 g 3 3
 
-• • 2 그 2 2 E
-2
+• • 2 그 2 2 E 2
 2 2 2 2
 E 옹 E
 • •
@@ -9651,28 +9641,26 @@ o 으 •
 25
 00
 온
-2
-3 g
+2 g
+3
 2 E 8
 2 2
-2 2
-8 R 2
+2 2 2
+8 R
 2 2
 2
 
-2 2 2 2 2
-2 2
-2 2 수 •
-•
+2 2 2 2 2 2 2
+2 2 수 • •
 •
 응 5
 5
-2 •
-2
+2 2 •
 5 5
 3
 3
-3 E E 3
+3
+3 E E
 2
 -
 곡 곡
@@ -9682,8 +9670,8 @@ o 으 •
 E 옹
 2
 2 2 2
-2 2 2 2
-국
+2 2 2
+2 국
 3
 2
 
@@ -9708,8 +9696,7 @@ E
 2
 • • •
 3 6 5
-응
-3
+응 3
 -
 3.
 3
@@ -9782,12 +9769,10 @@ Kendaraan Dinas Jabatan
 • •
 ၁
 5
-E
-E
+E E
 • ၁
 2
-• •
-2
+• • 2
 3
 -
 E 5
@@ -9799,19 +9784,17 @@ De
 2 2
 R 2 2 R 8
 2
-2
-2 2 2 2
+2 2 2
+2 2
 2 2
 8 3 8 옹 3 응
 2
 
 2 즈
-R 공
-E
+R 공 E
 5
 •
-2
-5 •
+2 5 •
 8
 극 2
 2 2
@@ -9820,8 +9803,8 @@ E
 2 3 8
 2 2
 E 2 2 8 2
-2 2 2
-B 2
+2 2
+B 2 2
 E 2
 g
 
@@ -9930,8 +9913,7 @@ E
 • 2
 E
 56
-- 2 2
-g
+- 2 2 g
 5
 2
 융
@@ -9964,8 +9946,7 @@ g 3 8 8
 2
 5
 ا
-5
-3
+5 3
 5 옥
 50
 Se 3
@@ -13691,8 +13672,7 @@ E 8 8 8
 ๘
 8 8 8
 2 2 8 g 8 8
-8 in
-on ๑
+8 in on ๑
 8
 8
 
@@ -15952,27 +15932,20 @@ Dana BOS 0,00 0,00
 Reklas dari KIB B 783.873.790,00 5.012.000,00
 Reklas dari KIB C 0,00 0,00
 Reklas dari KIB D 69.430.500,00 595.588.913,00
-0,00 0,00
-Reklas dari B/J
-0,00 0,00
-Hibah
-0,00 0,00
-Hutang Pihak III
-0.00 0,00
-Koreksi Pencatatan
+Reklas dari B/J 0,00 0,00
+Hibah 0,00 0,00
+Hutang Pihak III 0,00 0,00
+Koreksi Pencatatan 0.00 0,00
 Jumlah Pertambahan 6.693.235.990,00 5.773.540.723,00
 Pengurangan
 Mutasi Lintas SKPD 0,00 0,00
-0,00 0,00
-Reklas ke KIB A
+Reklas ke KIB A 0,00 0,00
 Reklas Ke KIB B 38.906.300,00 113.249.000,00
 Reklas Ke KIB C 0,00
 Reklas ke KIB D 0,00
-0,00 151.238.056,00
-Reklas Ke Aset Lainnya
+Reklas Ke Aset Lainnya 0,00 151.238.056,00
 Reklas ke BHP 0,00 20.000.000,00
-0,00 51.669.165,99
-Penghapusan
+Penghapusan 0,00 51.669.165,99
 Hutang Pihak III 0,00
 115
 
@@ -16022,8 +15995,7 @@ LAPORAN KEUANGAN
 PEMERINTAH KABUPATEN HUMBANG HASUNDUTAN
 TAHUN 2024
 Pengurangan
-Posting ke KIB B 0,00
-0,00
+Posting ke KIB B 0,00 0,00
 Posting ke KIB C 0,00 5.168.832.248,72
 Posting ke KIB D 645.997.614,90 7.340.305.297,02
 Beban dibayar dimuka 0,00 320.000,00
@@ -16335,8 +16307,8 @@ TAHUN 2024
 tersebut sebesar Rp41.220.014,08
 Tabel 5.37 Daftar Penyesuaian Aset Tetap atas Kekurangan Volume Pekerjaan
 Tanggal SKPD
-No. Penyedia Uraian Pekerjaan Penyetoran
-Nilai (Rp)
+No. Penyedia Penyetoran
+Uraian Pekerjaan Nilai (Rp)
 ke Kas
 Daerah
 A Jalan, Irigasi, dan Jaringan
@@ -16346,8 +16318,8 @@ Rekonstruksi Jalan Ruas Pusuk 1- PUTR
 2 PT SMJ 16.896.396,4 14-Mei-25
 Parlilitan Kec. Parlilitan
 3 PT MKS Pengaspalan Jalan SMP 5 Pollung 1.744.432,43 14-Mei-25 PUTR
-4 PT MKS Pengaspalan Jalan Parsingguran- PUTR
-1.243.603,6 14-Mei-25
+Pengaspalan Jalan Parsingguran- PUTR
+4 PT MKS 1.243.603,6 14-Mei-25
 Ronggurnihuta
 B Gedung dan Bangunan
 1 CV TJM Tempat Ibadah 2.303.558,95 07-Mei-25 DISPARORA
@@ -16468,8 +16440,7 @@ Utang Belanja Alat Tulis Kantor 0,00 15.416.960,00
 LAPORAN KEUANGAN
 PEMERINTAH KABUPATEN HUMBANG HASUNDUTAN
 TAHUN 2024
-Uraian 2024 (Rp)
-2023 (Rp)
+Uraian 2024 (Rp) 2023 (Rp)
 Utang Belanja Bahan Obat-obatan 5.523.117.745,00 3.006.529.004,00
 Utang Belanja Bahan Pakai Habis Kantor Lainnya 66.940.000,00 5.929.600,00
 Utang Belanja Jasa Listrik 47.107.367,00 57.708.389,00
