@@ -965,12 +965,12 @@ Ibu Kota Ibu Kota
 Ibu Kota
 provinsi Kab/Kota Desa
 Kecamatan
-N Rp. Ketip Rp.700/M2
-Klas Luas Rp. 800/M²
-o Jabatan/Golongan 1.000/12 Rp.900/M2
-Type (M2)
-Sewa/Bulan Sewa/Bula Sewa/Bula
-Sewa/Bulan
+Rp. Ketip Rp.700/M2
+N Klas Luas Rp. 800/M²
+Jabatan/Golongan 1.000/12 Rp.900/M2
+o Type (M2)
+Sewa/Bula Sewa/Bula
+Sewa/Bulan Sewa/Bulan
 n n
 (Rp.) (Rp.)
 (Rp.) (Rp.)
@@ -981,7 +981,8 @@ n n
 1. Kepala Biro/Klas
 Klas IV 96
 2. IV/Dinas/Direktorat 400.000,00 350.000,00 300.000,00 250.000,00
-2. Gol IV Type B s/d
+Type B s/d
+2. Gol IV
 185
 70
 1. Kepala Bagian Pejabat
@@ -1075,8 +1076,7 @@ A. Penjualan Ternak Bibit
 Ayam Buras
 a. (Kampung)
 DOC 1 4 hari ekor 8,500
-• Jantan 4 6 bulan ekor
-100,000
+• Jantan 4 6 bulan ekor 100,000
 Betina 4 6 bulan ekor 50,000
 Jantan 6 7 bulan ekor 150,000
 Betina 6 7 bulan 1 ekor 75,000
@@ -1149,19 +1149,14 @@ Betina Berat Hidup 65.000 / Kg
 Kambing
 Boer
 Jantan Berat Hidup 65.000 / Kg
-Betina Berat Hidup
-65.000 / Kg
+Betina Berat Hidup 65.000 / Kg
 Kambing
 Berawa
-Jantan Berat Hidup
-65.000 / Kg
-Betina Berat Hidup
-65.000 / Kg
+Jantan Berat Hidup 65.000 / Kg
+Betina Berat Hidup 65.000 / Kg
 Rusa
-• Jantan Berat Hidup
-65.000 / Kg
-Betina Berat Hidup
-65.000 / Kg
+• Jantan Berat Hidup 65.000 / Kg
+Betina Berat Hidup 65.000 / Kg
 3. Ternak Kelinci
 Jantan Berat Hidup 40.000 / Kg
 Betina Berat Hidup 40.000 / Kg
@@ -1332,14 +1327,12 @@ Kelapa Sawit (TBS) Umur Tanaman 3 - Harga
 7 tahun Pasar
 Kelapa Sawit (TBS) Umur Tanaman > Harga
 2. 100%
-7 tahun Pasar
-- Harga
+7 tahun Pasar - Harga
 Harga Pasar
-3. Kelapa Cungkil 90% Pasar
-ditetapkan
+3. Kelapa Cungkil 90% Pasar ditetapkan
 lebih
-4. Harga lanjut
-Kelapa Konsumsi 90%
+Harga lanjut
+4. Kelapa Konsumsi 90%
 Pasar dengan
 Harga keputusan
 5. Biji Kakao Kering 90%
@@ -1347,16 +1340,16 @@ Pasar Gubernur
 Harga berdasarka
 6. Lada 90%
 Pasar n harga
-7. Harga yang
-Cengkeh Kering 90%
+Harga yang
+7. Cengkeh Kering 90%
 Pasar berlaku di
 Harga umum.
 8. Pala 90%
 Pasar
 30
 
-9. Harga
-Kopi Arabica Beras 90%
+Harga
+9. Kopi Arabica Beras 90%
 Pasar
 Penyusunan
 Harga
