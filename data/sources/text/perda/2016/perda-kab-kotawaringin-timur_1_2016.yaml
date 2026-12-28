@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/226240/Perda%20No.1%20Thn%202016%2
 sha256: 0bc11613e9ff53ad8e9caaf6d9deeff45db6bfbef191c3d6326f4cf448d18415
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 17
+sheets: {7: 33, 8: 38, 9: 35, 10: 37, 11: 37, 12: 37, 13: 36, 14: 38, 15: 39, 16: 40}
 ocr:
   engine: indra
   version: 1

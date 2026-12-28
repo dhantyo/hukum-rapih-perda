@@ -545,24 +545,16 @@ Besaran Retribusi
 Pasal 16
 Besarnya tarif digolongkan berdasarkan jenis fasilitas, luas, kelas pasar dan
 jangka waktu kontrak, ditetapkan sebagai berikut :
-FASILITAS LUAS JANGKA WAKTU BESARNYA
-KELAS/
-KONTRAK TARIF (Rp.)
-PASAR
-4 x 6 1 Tahun 20.000/m2/Th
-Toko
-Kios Permanen 3 x 4 1 Tahun 15.000/m2/Th
-I
+KELAS/ FASILITAS LUAS JANGKA WAKTU BESARNYA
+PASAR KONTRAK TARIF (Rp.)
+Toko 4 x 6 1 Tahun 20.000/m2/Th
+I Kios Permanen 3 x 4 1 Tahun 15.000/m2/Th
 Kios Sederhana 2 x 3 1 Tahun 10.000/m2/Th
-4 x 6 1 Tahun 15.000/m2/Th
-Toko
-Kios Permanen 3 x 4 1 Tahun 10.000/m2/Th
-II
+Toko 4 x 6 1 Tahun 15.000/m2/Th
+II Kios Permanen 3 x 4 1 Tahun 10.000/m2/Th
 Kios Sederhana 2 x 3 1 Tahun 5.000/m2/Th
-4 x 6 1 Tahun 10.000/m2/Th
-Toko
-Kios Permanen 3 x 4 1 Tahun 5.000/m2/Th
-III
+Toko 4 x 6 1 Tahun 10.000/m2/Th
+III Kios Permanen 3 x 4 1 Tahun 5.000/m2/Th
 Kios Sederhana 2 x 3 1 Tahun 2.500/m2/Th
 17
 
@@ -838,16 +830,16 @@ NO JENIS PELAYANAN JENIS HEWAN TARIF/EKOR
 - Kambing 500
 - Ayam 100
 3  Pemeriksaan Kesehatan Hewan - Sapi / Kerbau 2.000
-sebelum dipotong 1.000
-- Kambing
+sebelum dipotong
+- Kambing 1.000
 4 - Ayam 100
-Pemeriksaan Daging Hewan - Sapi/Kerbau 2.000
+Pemeriksaan Daging Hewan
+- Sapi/Kerbau 2.000
 setelah dipotong (Keur Master)
 - Kambing 500
 - Ayam 100
 Pengangkutan Daging dari
-- Sapi/Kerbau 50.000
-RumahPotong
+RumahPotong - Sapi/Kerbau 50.000
 - Kambing 20.000
 - Ayam 5.000
 27
@@ -973,12 +965,9 @@ Kepentingan Sendiri Dan Di Terminal Khusus.
 1) Apabila menggunakan kapal tunda yang dimiliki
 pelabuhan umum :
 a) Kapal Angkutan Laut Luar Negeri
-Per unit per jam US.$ 80
-(1) Kapal s/d 1500 GT
-Per unit per jam US.$ 200
-(2) Kapal 1501 GT s/d 8000 GT
-Per unit per jam US.$ 400
-(3) Kapal 8001 GT s/d 18000 GT
+(1) Kapal s/d 1500 GT Per unit per jam US.$ 80
+(2) Kapal 1501 GT s/d 8000 GT Per unit per jam US.$ 200
+(3) Kapal 8001 GT s/d 18000 GT Per unit per jam US.$ 400
 (4) Kapal 18001 GT s/d 75000 GT Per unit per jam US.$ 700
 (5) Kapal diatas 75000 GT Per unit per jam US.$ 1.050,-
 b) Kapal Angkutan Laut Dalam Negeri
@@ -2336,8 +2325,7 @@ Selisih lebih/(kurang) Rp(72.203.226.369,00)
 
 Pasal 5
 Seraea sebagaimana dimaksud pada Pasal 1 huruf b per 31 Desember Tabun 2011 sebanni berikan.
-a. Jumlah asset
-Rp 506.943.400.666,51
+a. Jumlah asset Rp 506.943.400.666,51
 b. Jumlah kewajiban Rp 3.228.113.296,50
 c. Jumlah Equitas dana Rp 503.715.287.370,01
 Pasal 6

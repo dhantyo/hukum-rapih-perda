@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/380782/201811069.pdf
 sha256: 03d048ec521985476eaeb393de9f76c8c20d1530fdcb3fd2ebdc2920bb062089
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 11
 ocr:
   engine: indra

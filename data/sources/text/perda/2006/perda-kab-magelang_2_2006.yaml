@@ -6,8 +6,10 @@ bpk_url: https://peraturan.bpk.go.id/Download/214385/2074616084-perda-2-tahun-20
 sha256: 855c9e742a208c7e1cfa43f2f25b084d9d8531b68dffbdca6f3658538c94a2f5
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 26
+sheets: {2: 33, 3: 32, 4: 27, 5: 25, 6: 25, 7: 24, 8: 25, 9: 29, 10: 25, 11: 29, 12: 25, 13: 25, 14: 29,
+  15: 31, 16: 30, 17: 30, 18: 31, 19: 26, 20: 34, 21: 30, 22: 34, 23: 32, 24: 32, 25: 26, 26: 29}
 quality:
   words: 5680
   known: 0.982

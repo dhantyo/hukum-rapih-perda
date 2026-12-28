@@ -6,13 +6,19 @@ bpk_url: https://peraturan.bpk.go.id/Download/1099/PERDA-KOTA-PALEMBANG-NO.3-TH-
 sha256: bd6532bc31fda4819aebc9f01fc63ebf05737ca40d2b4ea68dea2a4323c49ca2
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 5
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5]
+  head_cut: []
+  edge_rows: {}
 quality:
-  words: 10
-  known: 1.0
+  words: 787
+  known: 0.983
   low_pages: []
-  doubtful_pages: []
+  doubtful_pages: [4]
   blank_pages: []
   maps: []
   languages: {}

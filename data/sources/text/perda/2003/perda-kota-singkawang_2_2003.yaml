@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/70433/Perda%20no.%202-2003%20ttg%2
 sha256: 426bffa78c3915217dfceb19402ac7f14b3b4c03a275ee09334369cad637f761
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 7
+sheets: {1: 25, 2: 32, 3: 29, 4: 25, 5: 19, 6: 15, 7: 10}
 quality:
   words: 1465
   known: 0.97

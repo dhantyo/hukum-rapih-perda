@@ -2036,8 +2036,7 @@ Lampiran IV Peraturan Daerah Kabupaten Semarang
 Nomor 25 Tahun 2008
 Tanggal 22 - 09 - 2008
 Biaya Pelayanan Kesehatan di Instalasi Rawat Jalan
-KOMPONEN (Rp)
-NO JENIS PELAYANAN KESEHATAN
+NO JENIS PELAYANAN KESEHATAN KOMPONEN (Rp)
 Jasa Sarana Jasa Pelayanan
 RAWAT JALAN
 1 Karcis
@@ -2254,32 +2253,32 @@ Kelas| Rp 60,000
 Kelas il Rp 45,000
 Kelas Ill Rp 22,500
 VIP Klas I Klas li Klas Ill
-Jasa Jasa Pelayanan Jasa Jasa Pelayanan Jasa Jasa Pelayanan
-NO JENIS TINDAKAN Jasa Pelayanan
-Jasa Sarana Dr. Umum Dr. Spesialis Sarana Dr. Umum Dr. Spesialis Sarana Dr. Umum Dr. Spesialis
-Dr. Umum Dr. Spesialis Sarana
-10,000 13,500 3,000 9,000 11,000 2,500 7,500 10,000 1,500 4,000 5,000
-1 KECIL 3,500
-27,000 40,500 3,000 22,000 32,000 2,500 18,000 27,000 1,500 10,000 13,500
-2 SEDANG 3,500
-48,000 72,000 8,000 43,000 58,000 7,000 36,000 48,000 3,500 18,000 24,000
-3 BESAR 10,000
-60,000 90,000 11,000 48,000 72,000 9,000 45,000 60,000 5,000 22,500 30,000
-4 KHUSUS 14,000
+NO JENIS TINDAKAN Jasa Pelayanan Jasa Jasa Pelayanan Jasa Jasa Pelayanan Jasa Jasa Pelayanan
+Jasa Sarana
+Dr. Umum Dr. Spesialis Sarana Dr. Umum Dr. Spesialis Sarana Dr. Umum Dr. Spesialis Sarana Dr. Umum Dr. Spesialis
+1 KECIL 3,500 10,000 13,500 3,000 9,000 11,000 2,500 7,500 10,000 1,500 4,000 5,000
+2 SEDANG 3,500 27,000 40,500 3,000 22,000 32,000 2,500 18,000 27,000 1,500 10,000 13,500
+3 BESAR 10,000 48,000 72,000 8,000 43,000 58,000 7,000 36,000 48,000 3,500 18,000 24,000
+4 KHUSUS 14,000 60,000 90,000 11,000 48,000 72,000 9,000 45,000 60,000 5,000 22,500 30,000
 Catatan : Semua Bahan Habis Pakai dihitung
 Catatan ; untuk one day care semua biaya pelayanan meliputi akomodasi, tindakan, jasa rumah sakit, jasa pelayanan, dikenakan tarif
 kelas I
 
 Biaya Rawat Inap
-NO JENIS PELAYANAN KESEHATAN KOMPONEN (Rp)
+NO JENIS PELAYANAN KESEHATAN
+KOMPONEN (Rp)
 Jasa Sarana Jasa Pelayanan
 RAWAT INAP/ RUANGAN PERAWATAN
-1 Dokumen Rekam Medis (selama perawatan) Rp 5,500 Rp 1,000
+1 Dokumen Rekam Medis (selama perawatan) Rp
+5,500 Rp 1,000
 Visite
 2 Dr, Spesialis
-- VP Rp 80,000
--. Klas ! Rp 48,000
--. Klas Il Rp 36,000
+- VP Rp
+80,000
+-. Klas ! Rp
+48,000
+-. Klas Il Rp
+36,000
 -. Kias III Rp 15,000
 3 Dr. Umum
 - VIP - Rp 45,000
@@ -2323,8 +2322,7 @@ dokter spesialis
 - VIP Rp 7,500
 1. Klas I Rp 6,000
 - Klas il Rp 5,000
-- Rp 2,500
--. Klas Ill
+-. Klas Ill - Rp 2,500
 
 JASA PELAYANAN DOKTER SPESIALIS
 Pelayanan
@@ -2393,12 +2391,13 @@ Semua Bahan Habis Pakai persalinan / curetage dihitung
 
 TARIF BAGIAN REHABILITASI MEDIK
 FISIOTERAPI
-VIP KELASI KELASII KELAS III
-JENIS TINDAKAN Jasa Pelayanan Jasa Sarana Jasa Pelayanan
-NO Jasa Sarana Jasa Pelayanán Jasa Sarana Jasa Pelayanan Jasa Sarana
+VIP KELASI KELASII
+JENIS TINDAKAN KELAS III
+NO Jasa Sarana Jasa Pelayanán Jasa Sarana Jasa Pelayanan
+Jasa Sarana Jasa Pelayanan Jasa Sarana Jasa Pelayanan
 FISIOTERAPI
-Rep 13,500 Rp 3,000 Ap 11,000 Rp 2,000 Rp 10,000 Rp 1,000 Rp 5,000
-KECIL Rp 3,500
+KECIL Rp 3,500 Rep 13,500 Rp 3,000 Ap 11,000 Rp
+2,000 Rp 10,000 Rp 1,000 Rp 5,000
 1 Latihan fisik
 (exercise terapi)
 2 Massape lökal
@@ -2411,8 +2410,8 @@ KECIL Rp 3,500
 7 Sinar Infra Merah
 8 Ultra violet
 9 Hot Peek
-6,000 Rp 17,000 Rp 5,000 Rp 14,000 Rp 2,500 Rp 7,000
-SEDANG Rp 7,000 Rp 20,000 Rp
+SEDANG Rp 7,000 Rp 20,000 Rp 6,000 Rp 17,000 Rp 5,000 Rp 14,000 Rp 2,500
+Rp 7,000
 1 Short Wave Diathermi
 (SWD)
 2 Microwave Diathermi
@@ -2432,18 +2431,11 @@ SEDANG Rp 7,000 Rp 20,000 Rp
 12 Magnetoterapi
 13. Muscle Test
 14. Senam hamil i Stroke
-7,000 Rp 18,000 Ap 3,500 Rp 9,000
-10,000 Rp 27,000 Rp 8,000 Ap 22,500 Ap
-BESAR Rp
+BESAR Rp 10,000 Rp 27,000 Rp 8,000 Ap 22,500 Ap 7,000 Rp 18,000 Ap 3,500 Rp 9,000
 1 Leser
-KELAS II KELAS III
-OKUPASI VIP KELASI
-NO Jasa Sarana Jasa Pelayanan
-Jasa Sarana Jasa Pelayanan Jasa Sarana Jasa Pelsyanan
-Jasa Sarana Jasa Pelayanan
-5,000 Rp 14,000 Rp 2,500 Rp 7,000
-20,000 Rp 6,000 Ap 17,000 Rp
-7,000 Rp
+NO OKUPASI VIP KELASI KELAS II KELAS III
+Jasa Sarana Jasa Pelayanan Jasa Sarana Jasa Pelayanan Jasa Sarana Jasa Pelsyanan Jasa Sarana Jasa Pelayanan
+7,000 Rp 20,000 Rp 6,000 Ap 17,000 Rp 5,000 Rp 14,000 Rp 2,500 Rp 7,000
 1. ARI ADL
 2. Terapi edukasi l
 Ergonomi (PBM) /
@@ -2452,34 +2444,20 @@ Support Mentai
 4 Terapi anak CP
 5 Akt Penguatan / Lingkup
 gerak sendi / Ketahanan
-KELAS II KELAS III
-VIP KELASI
-NO SOSIAL MEDIK Jasa Pelayanan Jasa Sarana Jasa Pelayanan
-Jasa Sarana Jasa Pelayanan Jasa Sárana
-Jasa Sarana Jasa Pelayanan 3,500
-2,000 Rp 7,000 Ap 1,000 Rp
-13,000 Rp 3,000 Rp 9,500 Rp
-KECEL Ro 4,000 Rp
+NO SOSIAL MEDIK VIP KELASI KELAS II KELAS III
+Jasa Sarana Jasa Pelayanan Jasa Sarana Jasa Pelayanan Jasa Sárana Jasa Pelayanan Jasa Sarana Jasa Pelayanan
+KECEL Ro 4,000 Rp 13,000 Rp 3,000 Rp 9,500 Rp 2,000 Rp 7,000 Ap 1,000 Rp 3,500
 1 Conceling
 2 Education
-14,000 • Rp 7,000
-Rp 17,000 Rp
-SEDANG Rp 20,000
+SEDANG Rp 20,000 Rp 17,000 Rp 14,000 • Rp 7,000
 1 Home visit
 (dalam kote)
-18,000 - Ap 9,000
-Rp 22,500 Rp
-BESAR Rp 27,000
+BESAR Rp 27,000 Rp 22,500 Rp 18,000 - Ap 9,000
 1 Home visit
 luar kota)
-KELAS II KELAS II
-VIP KELAS I
-NO TERAPI WICARA Jasa Pelayanan Jasa Sarana Jasa Pelayanan
-Jasa Sarana Jasa Pelayanan Jasa Sarana
-Jasa Sarana Jasa Pelayanan 7,000
-5,000 Rp 14,000 Rp 2,500 Rp
-20,000 Ap 6,000 Ap 17,000 Rp
-Rp 7,000 Rp
+NO TERAPI WICARA VIP KELAS I KELAS II KELAS II
+Jasa Sarana Jasa Pelayanan Jasa Sarana Jasa Pelayanan Jasa Sarana Jasa Pelayanan Jasa Sarana Jasa Pelayanan
+Rp 7,000 Rp 20,000 Ap 6,000 Ap 17,000 Rp 5,000 Rp 14,000 Rp 2,500 Rp 7,000
 1 Konsultasi terapi wdara
 ATI SEMARANG,
 E ÀTHONAH
@@ -2579,10 +2557,12 @@ perawatan)
 Catatan Medik ICU/ CM 19 (setiap Rp 11,000 Rp 1,000
 hari)
 1 Keias Perawatan
-VIP Rp 380,000 Rp 100,000 Rp 100,000
+VIP Rp 380,000 100,000
+Rp Rp 100,000
 Kelas i Rp 275,000 Rp 72,000 Rp 72,000
 Kelas Il Rp 220,000 Rp 60,000 Rp 60,000
-Kelas III Rp 110,000 Rp 30,000 Rp 30,000
+Kelas III 110,000 Rp 30,000 Rp 30,000
+Rp
 2 Tindakan DI ICU
 Ventilator Rp 100,000 Rp 45,000 Rp 27,000
 Defibrilator Rp 10,000 Rp 45,000 Rp 27,000
@@ -2870,7 +2850,8 @@ Nomor 25 Tahun 2008
 Tanggal 22 - 09 - 2008
 Biaya Pemeriksaan Radiodiagnostic dan Elektromedik
 KOMPONEN (Rp)
-NO JENIS PELAYANAN KESEHATAN Jasa Pelayanan
+NO JENIS PELAYANAN KESEHATAN
+Jasa Pelayanan
 Jasa Sarana
 Kontras Non Kontras
 RADIOLOGI
@@ -2894,14 +2875,10 @@ Kelas II Rp 25,000 Rp 36,000 Rp 18,000
 Kelas II Rp 12,000 Rp 36,000 Rp 18,000
 -. Kelas Ill Rp 6,000 Rp 18,000 Rp 9,000
 5 Pemakaian Film 18 x 24 di Rawat Inap
-Rp 9,000 Rp 45,000 Rp 22,500
-. VIP
-Rp 8,000 Rp 40,000 Rp 20,000
--. Kelas I
-Rp 6,000 Rp 36,000 Rp 18,000
--. Kelas II
-Rp 3,000 Rp 18,000 Rp 9,000
--. Kelas III
+. VIP Rp 9,000 Rp 45,000 Rp 22,500
+-. Kelas I Rp 8,000 Rp 40,000 Rp 20,000
+-. Kelas II Rp 6,000 Rp 36,000 Rp 18,000
+-. Kelas III Rp 3,000 Rp 18,000 Rp 9,000
 
 KOMPONEN (Rp)
 NO JENIS PELAYANAN KESEHATAN
