@@ -6,14 +6,8 @@ bpk_url: https://peraturan.bpk.go.id/Download/403259/Perda%20No.%209%20Tahun%201
 sha256: d05da2cc01f872283858a6b1731ab15dcfc86d82d6b68fa47d3baf0fea889637
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 5
-ocr:
-  engine: indra
-  version: 1
-  pages: [5]
-  head_cut: []
-  edge_rows: {}
 quality:
   words: 722
   known: 0.942

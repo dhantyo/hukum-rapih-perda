@@ -1363,48 +1363,31 @@ Kolom 4 diisi dengan hal dan isi singkat surat yang dikirim
 Kolom 5 diisi dengan instansi yang dituju
 Kolom 6 diisi dengan penjelasan atau catatan lain jika ada
 
-KET 16
-Tahun
-RUSAK 15
-KEADAAN BARANG/ BANGUNAN AKHIR TAHUN Bulan, BPD...........
-BAIK 14
-……………………………
-TANGGAL PENGHAPUSAN 13 .....,Tanggal, Sekretaris
-PENGHAPUSAN
-DISUMBANGKAN 12
-TANGGAL tahun tahun
-DIJUAL 11
-awal akhir
-RUSAK 10
-pada pada
-ada
-KEADAAN BARANG/ BANGUNAN TAHUN RUSAK 9 jika
-inventaris penghapusan
-AWAL lain
-BAIK 8 barang/bangunan barang/bangunan
-berurut barang/bangunan catatan
-SUMBANGAN 7
-barang/bangunan tanggal atau
-secara keadaan keadaan
-KOTA asal dan
-6
-BARANG/BANGUNAN nomor pilihan pilihan pilihan pilihan penjelasan
-PROV 5 jenis
-BANTUAN
-dengan dengan dengan dengan dengan dengan dengan
-ASAL PEMERINTAH 4
-BPD BPD......... …………………….
-diisi diisi diisi diisi diisi diisi diisi
-Mengetahui
-APB Desa 3 Ketua
-Inventaris 13 15
-7 9
-s.d s.d s.d s.d
-Pengisian: 10 14 16
-Data JENIS BARANG/ BANGUNAN 2 1 2 3 8
-Buku Cara Kolom Kolom Kolom Kolom Kolom Kolom Kolom
-NO 1
-4.
+4. Buku Data Inventaris BPD
+KEADAAN
+KEADAAN
+BARANG/
+BARANG/
+JENIS ASAL BARANG/BANGUNAN TANGGAL PENGHAPUSAN BANGUNAN
+BANGUNAN
+NO BARANG/ AKHIR KET
+AWAL TAHUN
+BANGUNAN TAHUN
+APB BANTUAN TANGGAL
+SUMBANGAN BAIK RUSAK RUSAK DIJUAL DISUMBANGKAN BAIK RUSAK
+Desa PEMERINTAH PROV KOTA PENGHAPUSAN
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
+Mengetahui .....,Tanggal, Bulan, Tahun
+Ketua BPD......... Sekretaris BPD...........
+……………………. ……………………………
+Cara Pengisian:
+Kolom 1 diisi dengan nomor secara berurut
+Kolom 2 diisi dengan jenis barang/bangunan inventaris
+Kolom 3 s.d 7 diisi dengan pilihan asal barang/bangunan
+Kolom 8 s.d 9 diisi dengan pilihan keadaan barang/bangunan pada awal tahun
+Kolom 10 s.d 13 diisi dengan pilihan dan tanggal penghapusan
+Kolom 14 s.d 15 diisi dengan pilihan keadaan barang/bangunan pada akhir tahun
+Kolom 16 diisi dengan penjelasan atau catatan lain jika ada
 
 5. Buku Laporan Keuangan BPD
 PENERIMAAN PENGELUARAN
@@ -1436,45 +1419,30 @@ Kolom 5 diisi dengan alamat
 Kolom 6 diisi dengan keperluan/tujuan tamu
 Kolom 7 diisi dengan tanda tangan tamu
 
-Tahun
-KET 11
-Bulan, BPD........... ……………………………
-DAN .....,Tanggal, Desa
-TANGGAL KEPUTUSAN PEMBERHENTIAN Sekretaris
-10
-NOMOR
-Permusyawaratan anggota
-DAN
-TANGGAL KEPUTUSAN PENGANGKATAN kelahiran
-9
-NOMOR pengangkatan pemberhentian
-Badan tahun
-pada
-PENDIDIKAN TERAKHIR serta keputusan keputusan
-8
-jabatan bulan diperlukan
-dengan tahun tahun
-JABATAN 7 tanggal, jika
-dan dan
-sesuai dan bulan bulan lain
-AGAMA terakhir
-6
-berurut anggota anggota anggota kelahiran tanggal, tanggal, catatan
-dianut formal atau
-TEMPAT, TANGGAL LAHIR 5 secara lengkap induk serta serta
-kelamin yang
-nomor nomor tempat/kota agama jabatan pendidikan nomor nomor penjelasan
-JENIS KELAMIN 4 BPD......... nama jenis
-…………………….
-BPD Mengetahui dengan dengan dengan dengan dengan dengan dengan dengan dengan dengan dengan
-NIP 3 Ketua
-Anggota diisi diisi diisi diisi diisi diisi diisi diisi diisi diisi diisi
-Pengisian:
-NAMA LENGKAP 1 2 3 4 5 6 7 8 9 10 11
-Data 2
-Buku Cara Kolom Kolom Kolom Kolom Kolom Kolom Kolom Kolom Kolom Kolom Kolom
-NO 1
-7.
+7. Buku Data Anggota BPD
+NOMOR DAN NOMOR DAN
+TEMPAT,
+NAMA JENIS PENDIDIKAN TANGGAL TANGGAL
+NO NIP TANGGAL AGAMA JABATAN KET
+LENGKAP KELAMIN TERAKHIR KEPUTUSAN KEPUTUSAN
+LAHIR
+PENGANGKATAN PEMBERHENTIAN
+1 2 3 4 5 6 7 8 9 10 11
+Mengetahui .....,Tanggal, Bulan, Tahun
+Ketua BPD......... Sekretaris BPD...........
+……………………. ……………………………
+Cara Pengisian:
+Kolom 1 diisi dengan nomor secara berurut sesuai dengan jabatan pada Badan Permusyawaratan Desa
+Kolom 2 diisi dengan nama lengkap anggota
+Kolom 3 diisi dengan nomor induk anggota
+Kolom 4 diisi dengan jenis kelamin anggota
+Kolom 5 diisi dengan tempat/kota kelahiran dan tanggal, bulan serta tahun kelahiran anggota
+Kolom 6 diisi dengan agama yang dianut
+Kolom 7 diisi dengan jabatan
+Kolom 8 diisi dengan pendidikan formal terakhir
+Kolom 9 diisi dengan nomor serta tanggal, bulan dan tahun keputusan pengangkatan
+Kolom 10 diisi dengan nomor serta tanggal, bulan dan tahun keputusan pemberhentian
+Kolom 11 diisi dengan penjelasan atau catatan lain jika diperlukan
 
 8. Buku Data Kegiatan BPD
 JENIS AGENDA DAN

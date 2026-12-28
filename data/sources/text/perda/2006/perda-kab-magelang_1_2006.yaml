@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/214383/504677095-perda-1-tahun-200
 sha256: b28fd1763e55cab276f68379f2dc9818b143a58232c5b454ac88fabf4d0f6ad1
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 5
+sheets: {2: 33, 3: 34, 4: 21}
 quality:
   words: 785
   known: 0.99

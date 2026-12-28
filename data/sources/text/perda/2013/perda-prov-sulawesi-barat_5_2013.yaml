@@ -6,13 +6,19 @@ bpk_url: https://peraturan.bpk.go.id/Download/66929/PERDA%20NO%205%20THN%202013.
 sha256: 5a984c715a8689d39d9138a7403c0ed86cef0544af2caed3d644e5d6ac281257
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 9
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9]
+  head_cut: []
+  edge_rows: {}
 quality:
-  words: 36
-  known: 1.0
+  words: 1255
+  known: 0.962
   low_pages: []
-  doubtful_pages: []
+  doubtful_pages: [9]
   blank_pages: []
   maps: []
   languages: {}
