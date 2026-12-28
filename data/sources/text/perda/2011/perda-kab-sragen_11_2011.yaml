@@ -6,8 +6,10 @@ bpk_url: https://peraturan.bpk.go.id/Download/205438/LAMPIRAN%20INDIKASI%20PROGR
 sha256: 86871487db5b7ebbee681265a2e8b345af266cee679e26525ef691175495f687
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 14
+sheets: {1: 43, 2: 37, 3: 47, 4: 45, 5: 46, 6: 44, 7: 46, 8: 45, 9: 36, 10: 37, 11: 44, 12: 31, 13: 37,
+  14: 7}
 quality:
   words: 3730
   known: 0.911

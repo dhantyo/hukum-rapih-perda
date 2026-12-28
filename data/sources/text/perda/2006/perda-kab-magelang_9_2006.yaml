@@ -8,15 +8,10 @@ extract_version: 1
 judge_version: 4
 read_on: '2026-12-28'
 pages: 7
-ocr:
-  engine: indra
-  version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7]
-  head_cut: []
-  edge_rows: {}
+sheets: {2: 28, 3: 27, 4: 22, 5: 23, 6: 23}
 quality:
-  words: 1157
-  known: 0.985
+  words: 1160
+  known: 0.988
   low_pages: []
   doubtful_pages: []
   blank_pages: []

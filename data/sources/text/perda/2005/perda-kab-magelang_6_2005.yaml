@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/214245/1699394413-perda-6-tahun-20
 sha256: d36b5829e64140b10ebf6e0f6db1405b23ce01ab24d0f10989891e78799ecc04
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 5
+sheets: {2: 33, 3: 24, 4: 15}
 quality:
   words: 726
   known: 0.946

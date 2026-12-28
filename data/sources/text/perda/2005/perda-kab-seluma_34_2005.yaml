@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/48432/2005%2034%20Perda.pdf
 sha256: a81dc11c75bf18317401383cd42fd0b5ad04a4d3fc2766fa5151b93143a03cc3
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 10
+sheets: {1: 18, 2: 22, 3: 20, 4: 22, 5: 20, 6: 21, 7: 24, 8: 23, 9: 21}
 quality:
   words: 1672
   known: 0.987
