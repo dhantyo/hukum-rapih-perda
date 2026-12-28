@@ -6,8 +6,10 @@ bpk_url: https://peraturan.bpk.go.id/Download/5731/Perda%20Kab.Kulon%20Progo%20N
 sha256: c874aec540644e072376a2b6b398fdd751ab905137bd780e45da7bc10b49a4bd
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 21
+sheets: {1: 22, 2: 37, 3: 36, 4: 37, 5: 33, 6: 30, 7: 27, 8: 29, 9: 33, 10: 32, 11: 32, 12: 30, 13: 29,
+  14: 32, 15: 35, 16: 25, 17: 34, 18: 38, 19: 40, 20: 39}
 quality:
   words: 5765
   known: 0.992
