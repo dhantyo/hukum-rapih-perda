@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/200246/LD.%20PERDA%20NO.%201%20TH.
 sha256: 14adc6c8e1ea51849d14de715c70d9f2b90db9e73a446f971f3393cf44b07e42
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 13
+sheets: {1: 23, 2: 35, 3: 35, 4: 33, 5: 35, 6: 33, 7: 32, 8: 34, 9: 29, 10: 23, 11: 29, 12: 32}
 quality:
   words: 3278
   known: 0.998
