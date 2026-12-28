@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/241806/perda_9_th_2006.pdf
 sha256: 041ea76e86b6eb7b701ce2a21bbafb18430b79c26c44958242fa5e184ec995b7
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 7
+sheets: {2: 28, 3: 28, 4: 28, 5: 22}
 ocr:
   engine: indra
   version: 1
