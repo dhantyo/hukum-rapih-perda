@@ -33604,26 +33604,20 @@ ASET LAIN-LAIN 2A.3, 4f
 Piutang Usaha Macet 7.130,940.614 6.811,955,964
 Cad. Kerugian Piutang Usaha Macet (1,426,188,123) (1,362,391,193)
 5,704,752,491 5,449,564,771
-JUMLAH ASET
-6,895,586,648 7.137,932,563
+JUMLAH ASET 6,895,586,648 7.137,932,563
 KEWAJIBAN DAN EKUITAS
 KEWAJIBAN
 KEWAJIBAN JANGKA PENDEK 2A.4
-Biaya Yang Masih Harus Dibayar 272,278,281
-2,738,700
-Utang Lain-Lain 263,271,942
-235,527,561
-Jumlah Kewajiban Jangka Pendek 535,550,223
-238,266,261
+Biaya Yang Masih Harus Dibayar 272,278,281 2,738,700
+Utang Lain-Lain 263,271,942 235,527,561
+Jumlah Kewajiban Jangka Pendek 535,550,223 238,266,261
 EKUITAS
-Modal Saham Disetor
-10,200.000,000 10,200,000,000
-Saldo Laba Ditahan
-(3,300,333,698) (1.724,414,114)
-Saldo Laba Tahun Berjalan (539.629,875)
-(1.575,919,584)
-Jumlah Ekuitas
-6.360,036,427 6,899,666,302
+Modal Saham Disetor 10,200.000,000 10,200,000,000
+Saldo Laba Ditahan (3,300,333,698)
+(1.724,414,114)
+Saldo Laba Tahun Berjalan (539.629,875) (1.575,919,584)
+Jumlah Ekuitas 6.360,036,427
+6,899,666,302
 JUMLAH KEWAJIBAN DAN EKUITAS 6.895,586,649
 7.137,932,563
 Lihat Catatan Atas Laporan Keuangan
@@ -33637,22 +33631,15 @@ PT. MANGGARAI MULTI INVESTASI, KABUPATEN MANGGARAI
 LAPORAN LABA - RUGI DAN PENGHASILAN KOMPREHENSIF LAIN
 Periode Yang Berakhir 31 Desember 2025 dan 2024
 (Disajikan dalam Rupiah, kecuali dinyatakan lain)
-Catatan Tahun 2025 Tahun 2024
-Uraian
+Uraian Catatan Tahun 2025 Tahun 2024
 PENDAPATAN 28. 1
-27,316,000 439,705,500
-- Pendapatan Hasil Penjualan
-1,595,000
-- Pendapatan Jasa
-27,316,000 441,300,500
-Jumlah Pendapatan
-18,854,869 688.769,886
-BEBAN HARGA POKOK PENJUALAN
-8,461,131 (247,469,386)
-LABA KOTOR
+- Pendapatan Hasil Penjualan 27,316,000 439,705,500
+- Pendapatan Jasa 1,595,000
+Jumlah Pendapatan 27,316,000 441,300,500
+BEBAN HARGA POKOK PENJUALAN 18,854,869 688.769,886
+LABA KOTOR 8,461,131 (247,469,386)
 BEBAN USAHA 28. 2
-3,850,000 471,000
-- Beban Penjualan
+- Beban Penjualan 3,850,000 471,000
 • Beban Umum dan Administrasi 544,130,330 1,333,852,317
 Jumlah Beban Operasional 547,980,330 1,334,323,317
 LABA USAHA (539,519,199) (1,581,792,703)
@@ -33678,8 +33665,7 @@ PT. Manggaral Multi investasi,
 2
 Drs. Jahang Fansi Aldus
 •
-•
-PIt. Direktur Utama
+PIt. Direktur Utama •
 
 PT. MANGGARAI MULTI INVESTASI, KABUPATEN MANGGARAI
 LAPORAN PERUBAHAN EKUITAS
@@ -33716,65 +33702,46 @@ PT. MANGGARAI MULTI INVESTASI, KABUPATEN MANGGARAI
 LAPORAN ARUS KAS
 Periode Yang Berakhir 31 Desember 2025 dan 2024
 (Disajikan dalam Rupiah, kecuali dinyatakan lain)
-URAIAN Tahun 2025 Tahun 2024
+Tahun 2025 Tahun 2024
+URAIAN
 Rp Rp
 A ARUS KAS OPERASI
 I PENERIMAAN
-1 Penerimaan dari Penjualan 27,316,000 441,300,500
+27,316,000 441,300,500
+1 Penerimaan dari Penjualan
 2 Penerimaan dari Penagihan Piutang 110,034,000 441,571,200
 3 Penerimaaan dari Jasa Giro Bank 34,073 447,140
-4 Penerimaan Lain-Lain
-413,244 5,825,188
-JUMLAH PENERIMAAN
-137,797,317 889,144,028
+4 Penerimaan Lain-Lain 413,244 5,825,188
+JUMLAH PENERIMAAN 137,797,317 889,144,028
 II PENGELUARAN :
-1 Beban Gaji Pegawai 117,924,322
-322,438,809
-2 Beban Lembur
-4,040,000 354,000
-3 Pembelian Barang Dagang
-459,252,200
-4 Beban Kendaraan
-4,600,000 35,740,508
-5 Beban Audit
-14,000,000 30,000,000
+1 Beban Gaji Pegawai 117,924,322 322,438,809
+2 Beban Lembur 4,040,000 354,000
+3 Pembelian Barang Dagang 459,252,200
+4 Beban Kendaraan 4,600,000 35,740,508
+5 Beban Audit 14,000,000 30,000,000
 6 Beban Promosi dan Penjualan 3,850,000
-7 Beban Perjalanan Dinas
-3,300,000 2,500,000
-8 Pembayaran luran BPJS Kesehatan dan Tenaga Kerja
-10,589,310
-9 Pengobatan Pegawai
-9,000,000
-10 Beban Kantor
-3,016,000 13,425,575
-11 Beban Pemeriksaan Kasus
-13,000,000 20,000,000
-12 Pembayaran Dividen
-150,300,822
-13 Pemberian Pinjaman
-4,000,000 141,996,581
-14 Pembayaran Sewa
-10,250,000
-15 Beban Biaya Bank dan Pajak Jasa Giro
-246,675 939,750
-16 Beban Rupa-Rupa
-8.000,000 20,528,000
-JUMLAH PENGELUARAN
-175,976,997 1,227,315,555
-ARUS KAS BERSIH DARI AKTIVITAS OPERASI
-(38,179,681) (338,171,527)
+7 Beban Perjalanan Dinas 3,300,000 2,500,000
+8 Pembayaran luran BPJS Kesehatan dan Tenaga Kerja 10,589,310
+9 Pengobatan Pegawai 9,000,000
+10 Beban Kantor 3,016,000 13,425,575
+11 Beban Pemeriksaan Kasus 13,000,000 20,000,000
+12 Pembayaran Dividen 150,300,822
+13 Pemberian Pinjaman 4,000,000 141,996,581
+14 Pembayaran Sewa 10,250,000
+15 Beban Biaya Bank dan Pajak Jasa Giro 246,675 939,750
+16 Beban Rupa-Rupa 8.000,000 20,528,000
+JUMLAH PENGELUARAN 175,976,997 1,227,315,555
+ARUS KAS BERSIH DARI AKTIVITAS OPERASI (38,179,681) (338,171,527)
 B ARUS KAS DARI AKTIVITAS INVESTASI
 Penambahan Aset Tetap
 Arus Kas Bersih digunakan Aktivitas Investasi
 c ARUS KAS DARI AKTIVITAS PENDANAAN
 Penambahan PMP
 ARUS KAS BERSIH UNTUK AKTIVITAS PENDANAAN
-D KENAIKAN/BERKURANG BERSIH KAS DAN SETARA KAS
-(38,179,681) (338,171,527)
-E SALDO KAS SETARA KAS AWAL TAHUN
-40,820,095 378,991,622
-F SALDO KAS SETARA KAS AKHIR TAHUN
-2,640,414 40,820,095
+D KENAIKAN/BERKURANG BERSIH KAS DAN SETARA KAS (38,179,681) (338,171,527)
+E SALDO KAS SETARA KAS AWAL TAHUN 40,820,095
+378,991,622
+F SALDO KAS SETARA KAS AKHIR TAHUN 2,640,414 40,820,095
 Lihat Catatan Atas Laporan Keuangan
 Yang Merupakan Bagian Tidak Terpisahkan Dari Laporan Keuangan
 Ruteng, 27 April 2026

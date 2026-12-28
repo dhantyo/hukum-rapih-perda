@@ -107,8 +107,8 @@ waktu 24 bulan lebih telah menunggak atas pengembalian/penyetoran
 setiap bulannya.
 (4) Menghitung jumlah penyisihan sesuai aging schedule dengan prosentase
 sebagai berikut:
-No. Prosentase
-Penggolongan sesuai Aging Schedule
+Prosentase
+No. Penggolongan sesuai Aging Schedule
 Penyisihan
 1. Kurang Lancar 25%
 2. Diragukan dapat ditagih 50%
@@ -474,14 +474,14 @@ Gedung.
 Adapun Rincian Retribusi Daerah per Organisasi Perangkat Daerah (OPD) adalah
 sebagai berikut.
 Tabel 5.9 Rincian Pendapatan Retribusi Daerah per OPD
-JENIS RETRIBUSI ANGGARAN TAHUN 2023 REALISASI TAHUN 2023 REALISASI TAHUN 2022
-JENIS RETRIBUSI 6
+ANGGARAN TAHUN 2023 REALISASI TAHUN 2023 REALISASI TAHUN 2022
+JENIS RETRIBUSI JENIS RETRIBUSI 6
 (Rp) (Rp) (Rp)
 1 Dinas Kesehatan Retribusi Pelayanan Kesehatan 2.655.000.000,00 2.503.086.200,00 94,28 1.214.411.000,00
 2 Dinas Pekerjaan Umum Pemakaian Kekayaan Daetah 10.000.000,00 0,00 0,00 9.635.000,00
 Retribusi Izin Mendirikan Bangunan 190.000.000,00 89.033.000,00 46,86 26.888.400,00
-3 Dinas Lingkungan Hidup Daerah RetribusiPelayanan
-150.000.000,00 134.190.350,00 89,46 130.403.600,00
+RetribusiPelayanan
+3 Dinas Lingkungan Hidup Daerah 150.000.000,00 134.190.350,00 89,46 130.403.600,00
 Persampahan/Kebersihan
 Retribusi Pelayanan Parkir di Tepi
 4 Dinas Perhubungan 175.000.000,00 67.850.000,00 38,77 59.050.000.00
@@ -492,8 +492,8 @@ Daerah (Penyewaan Tanah Bangunan)
 Retribusi Terminal 90.000.000,00 50.339,000,00 55,93 46.470.000,00
 Retribusi Tempat Parkir Khusus 47.665.000,00 0,00 0,00
 Retribusi Pelayanan Kepelabuhan 652.500.000,00 54.000.000,00 8,28 466.426.000,00
-6 Dinas Pariwisata Daerah Retribusi Tempat Rekreasi dan
-250.200.000,00 60.244.000,00 24,08 66.625.000,00
+Retribusi Tempat Rekreasi dan
+6 Dinas Pariwisata Daerah 250.200.000,00 60.244.000,00 24,08 66.625.000,00
 Olahraga
 7 Dinas Perindustrian dan
 Perdagangan Daerah Retribusi Pelayanan pemeriksaan dan/
@@ -508,8 +508,7 @@ Tanah dan Bangunan)
 Retribusi Penjualan Produksi Usaha
 600.000.000,00 501.362.323,00 83,56 545.862.024,00
 Daerah
-Jumlah 6.206.325.000,00
-5.160.246.873,00 83,14 4.275.600.524,00
+Jumlah 6.206.325.000,00 5.160.246.873,00 83,14 4.275.600.524,00
 5.1.1.1.3 Pendapatan Hasil Pengelolaan Kekayaan Daerah Yang Dipisahkan – LRA
 Secara umum realisasi pencapaian Hasil Pengelolaan Kekayaan Daerah yang
 dipisahkan atas bagian laba penyertaan modal PT. Bank SulutGo pada tahun 2023 mencapai
@@ -988,16 +987,11 @@ Tabel 5.27 Realisasi Belanja Operasi Tahun 2023
 ANGGARAN 2023 REALISASI 2023 REALISASI 2022
 No JENIS BELANJA OPERASI
 (Rp) (Rp) (%) (Rp)
-1 Belanja Pegawai 403.158.757.475,00 374.089.576.004,00 92,79
-386.995.607.862,00
-2 Belanja Barang dan Jasa 270.111.339.319,00 249.960.502.825,00 92,54
-267.487.163.223,00
-3 Belanja Bunga 12.110.224.124,00 12.110.224.124,00
-100,00 6.044.722.252,00
-4 Belanja Hibah 15.208.149.358,00 13.865.833.702,00
-91,17 11.562.306.100,00
-5 Belanja Bantuan Sosial 326.500.000,00 300.383.000,00
-92,00 5.007.896.133,00
+1 Belanja Pegawai 403.158.757.475,00 374.089.576.004,00 92,79 386.995.607.862,00
+2 Belanja Barang dan Jasa 270.111.339.319,00 249.960.502.825,00 92,54 267.487.163.223,00
+3 Belanja Bunga 12.110.224.124,00 12.110.224.124,00 100,00 6.044.722.252,00
+4 Belanja Hibah 15.208.149.358,00 13.865.833.702,00 91,17 11.562.306.100,00
+5 Belanja Bantuan Sosial 326.500.000,00 300.383.000,00 92,00 5.007.896.133,00
 Jumlah Belanja Operasi 700.914.970.276,00 650.326.519.655,00 92,78 677.097.695.570,00
 LKPD 2023 – Audited
 391
@@ -1131,8 +1125,7 @@ ANGGARAN 2023 REALISASI 2023 REALISASI 2022
 URAIAN %
 (Rp) (Rp) (Rp)
 A Belanja Barang 47.890.761.953,00 42.878.498.593,00 89,53 68.270.372.735,00
-a) Belanja Bahan Pakai Habis 47.890.761.953,00 42.878.498.593,00
-89,53 68.270.372.735,00
+a) Belanja Bahan Pakai Habis 47.890.761.953,00 42.878.498.593,00 89,53 68.270.372.735,00
 B Belanja Jasa 102.921.584.830,00 93.092.374.892,00 90,45 94.067.020.853,00
 a) Belanja Jasa Kantor 68.161.031.143,00 62.325.441.003,00 91,44 58.898.564.573,00
 b) Belanja luran Jaminan/ Asuransi 27.665.727.734,00 24.792.911.821,00 89,62 26.443.494.453,00
@@ -1150,7 +1143,8 @@ a) Belanja Pemeliharaan Tanah 0,00 0,00 9.842.500,00
 b) Belanja Pemeliharaan Peralatan dan Mesin 1.725.867.522,00 1.358.933.205,00 78,74 1.656.071.857,00
 c) Belanja Pemeliharaan Gedung dan Bangunan 6.904.229.500,00 6.438.184.000,00 93,25 1.184.885.990,00
 Belanja Pemeliharaan Jalan, Jaringan dan
-89 Irigasi 2.579.676.301,00 2.028.236.852,00 78,62 1.237.403.619,00
+2.579.676.301,00 2.028.236.852,00 78,62 1.237.403.619,00
+89 Irigasi
 d) Belanja Pemeliharaan Aset Tidak Berwujut 200.000.000,00 199.411.500,00 99,71
 D Belanja Perjalanan Dinas 46.821.453.075,00 40.394.692.641,00 86,27 37.760.829.576,00
 a) Belanja Perjalanan Dinas 46.821.453.075,00 40.394.692.641,00 86,27 37.760.829,576,00
@@ -1391,8 +1385,7 @@ f) Partai Berkarya 35.945.300,00 35.945.300,00 100,00 35.945.300,00
 g) Partai Persatuan Indonesia 31.244.500,00 31.244.500,00 100,00 31.244.500,00
 h) Partai Hati Nurani Rakyat 21.718.600,00 21.718.600,00 100,00 21.718.600,00
 i) Partai Keadilan Persatuan Indonesia 18.068.700,00 18.068.700,00 100,00 18.068.700,00
-TOTAL 451.468.900,00 451.468.900,00 100,00
-404.167.100,00
+TOTAL 451.468.900,00 451.468.900,00 100,00 404.167.100,00
 5.1.2.1.5 Belanja Bantuan Sosial
 Realisasi Belanja Bantuan Sosial sampai dengan 31 Desember 2023 mencapai
 92,00% dari anggaran Perubahan berdasarkan Peraturan Bupati Kepulauan Sangihe Nomor 6
@@ -1407,8 +1400,7 @@ Belanja Bantuan Sosial 326.500.000,00 300.383.000,00 92,00 5.007.896.133,00
 Belanja Bantuan Sosial merupakan belanja yang dianggarkan untuk pemberian
 bantuan yang bersifat sosial kemasyarakatan dalam bentuk uang kepada kelompok/anggota
 masyarakat dan diberikan secara selektif, tidak terus menerus/tidak mengikat serta memiliki
-kejelasan peruntukkan penggunaannya dengan mempertimbangkan kemampuan keuangan
-N
+kejelasan peruntukkan penggunaannya dengan mempertimbangkan kemampuan keuangan N
 LKPD 2023 – Audited
 398
 
@@ -1439,16 +1431,14 @@ Tabel 5.40 Realisasi Belanja Modal Tahun 2023
 ANGGARAN 2023 REALISASI 2023 REALISASI 2023
 JENIS BELANJA MODAL %
 (Rp) (Rp) (Rp)
-a) Belanja Tanah 0,00 0,00 0.00
-0,00
+a) Belanja Tanah 0,00 0,00 0.00 0,00
 b) Belanja Peralatan dan Mesin 32.400.897.381,00 29.990.770.289,00 92,56 55.224.985.888,00
 c) Belanja Bangunan dan Gedung 30.299.702.140,00 27.139.374.597,00 89,57 84.094.755.629,00
 Belanja Jalan, Irigasi dan
 d) 32.605.103.969,00 31.345.833,817,00 96,14 124.889.748.339,00
 Jaringan
 e) Belanja Aset Tetap Lainnya 1.082.882.039,00 795.435.169,00 73,46 598.225.624,00
-TOTAL 96.388.585.529,00 89.271.413.872,00 92.62
-264.807.715.480,00
+TOTAL 96.388.585.529,00 89.271.413.872,00 92.62 264.807.715.480,00
 Bila dibandingkan dengan realisasi tahun 2022 sebesar Rp264.807.715.480,00
 maka realisasi pada Tahun 2023 mengalami penurunan sebesar Rp175.536.301.608,00 atau
 turun 66,29%.
@@ -1501,8 +1491,8 @@ Permukiman serta Pertanahan
 5 Dinas Sosial 27.168.181,00 27.168.136,00 100,00 138.245.000,00
 6 Dinas Tenaga Kerja 19.681.819,00 19.681.819,00 100,00 5.845.455,00
 Dinas Pemberdayaan Perempuan dan Perlindungan
-Anak 42.390.094,00 32.000.000,00
-42.353.000,00 99,91
+32.000.000,00
+Anak 42.390.094,00 42.353.000,00 99,91
 8 Dinas Pangan 7.500.000,00 7.500.000,00 100,00 18.000.000,00
 9 Dinas Lingkungan Hidup 36.499.998,00 34.800.000,00 95,34 50.200.000,00
 10 Dinas Kependudukan dan Pencatalan Sipil 100.000.000,00 99.999.900,00 100,00 343.420.854,00
@@ -1511,8 +1501,7 @@ Anak 42.390.094,00 32.000.000,00
 13 Dinas Perhubungan 179.300.000,00 175.852.000,00 98,08 333.176.000,00
 14 Dinas Komunikasi dan Informatika 87.522.725,00 87.522.725,00 100,00 203.902.790,00
 15 Dinas Koperasi Usaha Kecil dan Menengah 21.475.909,00 20.574.000,00 95,80 42.490.272,00
-1 Omas Penanaman Modal dan Pelayanan Terpadu
-27.807.653,00
+1 Omas Penanaman Modal dan Pelayanan Terpadu 27.807.653,00
 17 Dinas Kepemudaan dan Olahraga 296.749.889,00 285.331.900,00 96,15 73.727.273,00
 18 Dinas Perpustakaan dan Kearsipan 307.653.170,00
 19 Dinas Perikanan Daerah 8.000.000,00 6.131.250,00 76,64 36.977.450,00
@@ -2507,8 +2496,8 @@ berikut :
 Tabel 5.82 Rincian dan mutasi Piutang Pajak Daerah per 31 Desember 2023
 Saldo Awal Penambahan 2023 Pengurangan
 Saldo Akhir 2023
-2022
-Jenis Piutang (Rp) (Rp)
+2022 (Rp) (Rp)
+Jenis Piutang
 (Rp) Piutang 2022 Koreksi Penyetoran 2022 (Rp)
 Piutang Pajak Hotel
 11.212.500,00 0,00 0,00 11.212.500,00
@@ -2519,8 +2508,7 @@ Piutang Pajak
 112.030.700,00 0,00 3.205.000,00 108.825.700,00
 Reklame
 PPJU 426.011.043,00 473.390.615,00 0,00 426.011.043,00 473.390.615,00
-Piutang Pajak MBLB 601.581.745,00 1.080.200.642,00 0,00 11.000.000,00
-1.670.782.387,00
+Piutang Pajak MBLB 601.581.745,00 1.080.200.642,00 0,00 11.000.000,00 1.670.782.387,00
 PBB 1.400.354.043,00 559.456.165,00 0,00 97.178.391,00 1.862.631.817,00
 Piutang BPHTB 51.833.050,00 14.337.000,00 0,00 66.170.050,00
 Jumlah 2.613.344.581,00 2.127.384.422,00 0,00 537.394.434,00 4.203.334.569,00
@@ -2632,16 +2620,15 @@ Desember 2023. Penyisihan Piutang Transfer antar Daerah Tahun 2023 adalah sebaga
 berikut.
 Tabel 5.90 Piutang Transfer antar Daerah per 31 Desember 2023
 Piutang Penyisihan Piutang Piutang Neto Per
-NO Uraian Per 31 Desember 2023 Per 31 Desember 2023 31 Desember 2023
-Keterangan
+NO Uraian Per 31 Desember 2023 Per 31 Desember 2023 31 Desember 2023 Keterangan
 (Rp) (Rp) (Rp)
 1 Pajak Kendaraan Bermotor 2.024.723.780,00 10.123.618,90 2.014.600.161,10
 2 Bea Balik Nama Kendaraan Bermotor 992.266.610,00 4.961.333,05 987.305.276,95
 3 Pajak Bahan Bakar Kendaraan Bermotor 7.464.719.601,00 37.323.598,01 7.427.396.002,99
 Pajak Pengambilan dan Pemanfaatan Air 71.398.124,00
 4 Permukaan 356,990,62 71.041.133,38
-5 Pajak Rokok 1.057.525.438,00
-5.287.627,19 1.052.237.810,81
+1.057.525.438,00 5.287.627,19 1.052.237.810,81
+5 Pajak Rokok
 Jumlah 11.610.633.553,00 58.063.167,77 11.552.580.385,23
 V
 LKPD 2023 – Audited
@@ -2740,12 +2727,12 @@ Penyisihan Piutang per 31 Desember 2023 dan 2022 sebesar -Rp7.655.469.824,85
 dan -Rp6.517.489.891,44 hal ini menunjukan adanya peningkatan sebesar
 -Rp1.137.979.933,41 atau 17,46% yang terdiri dari :
 Tabel 5.96 Rincian Penyisihan Piutang per 31 Desember 2023 dan 31 Desember 2022
-NO Uraian
-per 31 Desember 2023 (Rp) | per 31 Desember 2022 (Rp)
+NO Uraian per 31 Desember 2023 (Rp) | per 31 Desember 2022 (Rp)
 1 Penyisihan Piutang Pajak (1.317.731.361,02) (834.567.437,49)
 2 Penyisihan Piutang Retribusi (319.056.750,00) (368.250.500,00)
 Penyisihan Piutang Bagian Laba yang dibagikan
-kepada Pemerintah Daerah (Deviden) (9.400.298,99)
+(9.400.298,99)
+kepada Pemerintah Daerah (Deviden)
 3 Penyisihan Lain-Lain PAD yang Sah (1.943.665.597,42) (1.721.762.432,20)
 4 Penyisihan Piutang Transfer Antar Daerah (58.053.167,79) (57.344.762,36)
 5 Bagian lancar TGR (3.892.316.270,63) (3.461.711.056,13)
@@ -3114,8 +3101,7 @@ dijelaskan melalui Surat Kepala Bagian Ekonomi Sekretariat Daerah Kabupaten
 Kepulauan Sangihe Nomor 04/Ekon/I/2024 Tanggal 24 Januari 2024, dimana sejak
 Tahun 2016 sampai dengan saat ini PD Pembangunan Bersatu sudah tidak aktif
 beroperasi. Sehingga PD Pembangunan Bersatu tidak menyampaikan laporan keuangan
-Tahun 2023 kepada Pemerintah Kabupaten Kepulauan Sangihe.
-N
+Tahun 2023 kepada Pemerintah Kabupaten Kepulauan Sangihe. N
 LKPD 2023 – Audited
 436
 
@@ -3177,8 +3163,8 @@ luasan, karena belum di sertifikat dengan rincian sebagai berikut.
 Tabel 5.112 Mutasi Aset Tetap Tanah Tahun 2023
 Jenis/ Nama Barang Kode barang & Register Tahun Lokasi Harga UPB
 Pengadaan
-Tanah Untuk Jalan Kabupaten 01.01.03.07.003.00001 2016 1.300.000.000,00 Dinas Lngkungan
-Kel. Santiago Kec. Tahuna
+2016 Dinas Lngkungan
+Tanah Untuk Jalan Kabupaten 01.01.03.07.003.00001 Kel. Santiago Kec. Tahuna 1.300.000.000,00
 Hidun
 Tanah Bangunan 2023 Kog. Tariang Lama, Kec.
 01.01.01.04.006.000011 120.00,00 Dinas Kesehatan
@@ -3344,16 +3330,17 @@ beberapa Aset tetap Gedung dan Bangunan yang dijadikan sebagai Properti Investas
 menghasilkan pendapatan sewa atau untuk meningkatkan nilai aset atau keduanya dan tidak
 untuk digunakan dalam kegiatan pemerintahan.
 Tabel 5.115 Daftar Aset Tetap Properti Investasi
-Uraian Kode Barang & Register Pihak Penyewa Nilai
-OPD Pengguna
+Uraian Kode Barang & Register Pihak Penyewa Nilai OPD Pengguna
 Gedung
-Pertokoan/Koperasi/Pasar 03.01.01.12.001.000012 Dinas Perindustrian dan
-Pengusaha/ Penjual 8,227,823,360.90
-Permanen perdagangar
+Dinas Perindustrian dan
+Pertokoan/Koperasi/Pasar 03.01.01.12.001.000012 Pengusaha/ Penjual 8,227,823,360.90
+perdagangar
+Permanen
 Gedung
-Pertokoan/Koperasi/Pasar 03.01.01.12.001.000034 Dinas Perindustrian dan
-Pengusaha/ Penjual 31,807,921,000.00
-Permanen perdagangan
+Dinas Perindustrian dan
+Pertokoan/Koperasi/Pasar 03.01.01.12.001.000034 Pengusaha/ Penjual 31,807,921,000.00
+perdagangan
+Permanen
 Dinas Perumahan dan
 Rumah Khusus 03.01.02.12.003.000001 ASN 28,323,300,918.00 Permukiman serta
 Pertanahan
@@ -3585,8 +3572,7 @@ Aset yang akan diserahkan
 3 19,523,646,072.42 19,523,646,072.42
 ke masyarakat
 Aset yang akan di serahkan
-4 ke sekolah swasta 72,929,020,208.91
-72,929,020,208.91
+4 ke sekolah swasta 72,929,020,208.91 72,929,020,208.91
 Aset yang akan di diserahkan
 5 ke provinsi 40,831,047,772.00 40,831,047,772.00
 Koreksi Atas Pembulatan
@@ -3594,20 +3580,16 @@ Koreksi Atas Pembulatan
 Aset yang direklas dari aset
 7 tetap 195,101,645,012.77 20,765,509,397.71 5,784,094,551.10 210,083,059,859.38
 Jumlah Aset Tetap yang
-A direklas ke Aset lain-lain 333,603,316,774.01 20,765,509,397.71 5,784,094,551.10
-348,584,731,620.62
+A direklas ke Aset lain-lain 333,603,316,774.01 20,765,509,397.71 5,784,094,551.10 348,584,731,620.62
 Piutang TP/TGR belum ada
 9 pembebanan 9,630,078,304.49 5,377,946,623.06 569,801,099.72 14,438,223,827.83
-10 Piutang Restitusi Pajak 1,398,899,467.00
-1,398,899,467.00
-11 Dana TDF
-2,796,317,207.00 0.00 2,796,317,207.00 0.00
+10 Piutang Restitusi Pajak 1,398,899,467.00 1,398,899,467.00
+11 Dana TDF 0.00
+2,796,317,207.00 2,796,317,207.00 0.00
 Jumlah Aset Lain-lain
-B selain yang berasal dari 13,825,294,978.49 5,377,946,623.06
-3,366,118,306.72 15,837,123,294.83
+B selain yang berasal dari 13,825,294,978.49 5,377,946,623.06 3,366,118,306.72 15,837,123,294.83
 reklas aset tetap
-Jumlah A + B 347,428,611,752.50 26,143,456,020.77 9,150,212,857.82
-364,421,854,915.45
+Jumlah A + B 347,428,611,752.50 26,143,456,020.77 9,150,212,857.82 364,421,854,915.45
 Penambahan Aset Lainnya Rp26.143.456.020,77 terdiri dari:
 a) Reklasifikasi aset tetap Peralatan dan Mesin yang berdasarkan hasil inventarisasi 2023
 telah berubah kondisi rusak berat/ hilang/ tidak diketemukan sebesar
@@ -3794,8 +3776,7 @@ Rincian Pendapatan diterima dimuka adalah sebagai berikut.
 Tabel 5.131 Rincian Pendapatan Diterima dimuka per 31 Desember 2023
 Pendapatan Pendapatan
 No Harga Sewa Diterima Penambahan Pengurangan Diterima Dimuka
-Uraian Periode Sewa Dimuka 2022 Lokasi
-2023
+Uraian Periode Sewa Dimuka 2022 2023 Lokasi
 (Rp) (Rp) (Rp) (Rp) (Rp)
 PKS NO
 I OSPESTINTI  36.507.00,00 23.582.989,05 12.157.896,90 11.45.092,15 Kantor Bupati
@@ -4223,35 +4204,26 @@ LKPD 2023 –Audited
 459
 
 Tabel 5.146 Perbandingan Rincian Pendapatan Transfer –- LO Tahun 2023 dan Tahun 2022
-2023 2022
-Naik/Turun
+2023 2022 Naik/Turun
 (Rp) (Rp) (Rp)
-1 Pendapatan Transfer 658.698.071.900,00
-684.600.853.168,00 (25.902.781.268,00)
+1 Pendapatan Transfer 658.698.071.900,00 684.600.853.168,00 (25.902.781.268,00)
 Pemerintah Pusat-Dana
 Perimbangan
-3 Pendapatan Transfer 24.895.567.320,00
-29.944.802.974,00 (5.049.235.654,00)
+3 Pendapatan Transfer 24.895.567.320,00 29.944.802.974,00 (5.049.235.654,00)
 Pemerintah Provinsi
-Jumlah 683.593,639.220,00 714.545.656.142,00
-(30.952.016.922,00)
+Jumlah 683.593,639.220,00 714.545.656.142,00 (30.952.016.922,00)
 Secara lebih terperinci per masing-masing Pendapatan Transfer - LO dapat dilihat
 pada tabel berikut ini:
 Tabel 5.147 Realisasi Pendapatan Transfer – LO Tahun 2023 dan Tahun 2022
-NO URAIAN 2023 2022 Kenaikan/
+2023 2022 Kenaikan/
+NO URAIAN
 (Rp) (Rp) (Penurunan)
-1 Pendapatan Transfor Pemerintah Pusat-L0
-668,688,071,900.00 684,600,883,168.00 19,818,975,576.00
-- Dana Bagi Hasil (DBH): 12,841,473,000.00
-38, 102,991,280.00 (25,261,518,280.00)
-Bagi fasi dari Pajak uni dan Bangunan 947,576,000.00 7,021,963,883.00
-(6,074,387,883.00)
-Bagi Hasil Ph Pasal 21 4.282.543,000.00
-4,902,875,768.00 (820,332, 786.00)
-Bagi Hasil Ph pasal 25 dan 29 WP Orang Pribadi dalam Negeri 582,103,041.00
-(582,103,041.00
-Sagi Had Sunter Daya Alam Pengusahan Panas Buni 513,206,000.00 2,548,107,458.00
-(2,034,901,458.0)
+1 Pendapatan Transfor Pemerintah Pusat-L0 668,688,071,900.00 684,600,883,168.00 19,818,975,576.00
+- Dana Bagi Hasil (DBH): 12,841,473,000.00 38, 102,991,280.00 (25,261,518,280.00)
+Bagi fasi dari Pajak uni dan Bangunan 947,576,000.00 7,021,963,883.00 (6,074,387,883.00)
+Bagi Hasil Ph Pasal 21 4.282.543,000.00 4,902,875,768.00 (820,332, 786.00)
+Bagi Hasil Ph pasal 25 dan 29 WP Orang Pribadi dalam Negeri 582,103,041.00 (582,103,041.00
+Sagi Had Sunter Daya Alam Pengusahan Panas Buni 513,206,000.00 2,548,107,458.00 (2,034,901,458.0)
 Bagi Hasi Sumber Daya Alam Mineral dan Batubara - Landient 152,958,423.00 (152,958,423.00
 Bagi Hasi Sumber Daya Alam Mineral dan Batubara - Royali 2,435,743,000.00 20,723, 914.532.00 (18,288,171,532.00)
 Bagi Hasl Sumber Daya Alam Kehutanan-PSOH 5,863,000.00 1,003,366.00 4,859,034.00
@@ -4259,8 +4231,7 @@ Bagi Hasil Sumber Daya Alam Perikanan 4,656,542,000.00 2,170,064.211.00 2,486,47
 - Dana Alokasi Umum (DAU) : 815,081,173,000.00 492,162,712,900.00 22,918, 480, 100.00
 Dana Alkasi Umum 481,606,385,000.00 492,162,712,900.00 (10,56,327,900.00)
 DAI) Tambahan Duilungan Pendanaan Kelsahan - 10 4,400,000,000.00 4,400,00,000.00
-UAU Tanbanan Lucurgan Pendaran aias Kebitakan Penggaនា Fegavel Pomeintah
-29,074,788,000.00 29,074,788,00.00
+UAU Tanbanan Lucurgan Pendaran aias Kebitakan Penggaនា Fegavel Pomeintah 29,074,788,000.00 29,074,788,00.00
 denan Perianiian Keria - 1
 - Dana Alokasi Khusus (DAK): 130,775,425,900.00 139,560,866,125,00 (3, 186,44,28.00)
 DAK Fisk Bidiang Pendidikan Regukr - PAUD 512,936,550.00 424,212,800.00 88,723,730.00
@@ -4323,8 +4294,8 @@ LKPD 2023 – Audited
 Tabel 5.148 Pendapatan Transfer pada LO dan LRA yang Memiliki Selisih
 LO LRA SELISIH
 (Rp) (Rp) (Rp)
-1 Bagi Hasil dari Pajak
-947.576.000,00 1.526.886.465,00 (579.310.465,00)
+Bagi Hasil dari Pajak (579.310.465,00)
+1 947.576.000,00 1.526.886.465,00
 Bumi dan Bangunan
 2 Bagi Hasil dari PPh
 4.282.543.000,00 4.820.076.047,00 (537.533.047,00)
@@ -4338,15 +4309,15 @@ Bagi Hasil Sumber Daya
 Bagi Hasil Sumber Daya
 5 Alam Kehutanan - Provisi 5.863.000,00 5.960.966,00 (97.966,00)
 Sumber Daya Hutan
-6 Bagi Hasil Sumber Daya
-4.656.542.000,00 4.868.295.211,00 (211.753.211,00)
+Bagi Hasil Sumber Daya
+6 4.656.542.000,00 4.868.295.211,00 (211.753.211,00)
 Alam Perikanan
-7 Bagi Hasil dari Pajak Kendaraan
-3.413.589.501,00 3.856.850.962,00 (443.261.461,00)
+Bagi Hasil dari Pajak Kendaraan
+7 3.413.589.501,00 3.856.850.962,00 (443.261.461,00)
 Bermotor
 8 Bagi Hasil dari BBNKB 1.598.517.416,00 1.717.789.485,00 (119.272.069,00)
-9 Bagi Hasil dari Pajak Bahan
-12.505.121.620,00 12.824.639.523,00 (319.517.903,00)
+Bagi Hasil dari Pajak Bahan
+9 12.505.121.620,00 12.824.639.523,00 (319.517.903,00)
 Bakar KB
 Bagi Hasil dari Pajak
 10 Pengambilan dan Pemanfaatan 109.356.470,00 143.149.392,00 (33.792.922,00)
@@ -4421,8 +4392,8 @@ Jumlah 27.792.629.058,00 54.887.632.543,51 (27.095.003.485,51)
 Secara lebih terperinci per masing-masing Lain-lain Pendapatan Daerah yang Sah - LO
 dapat dilihat pada tabel berikut ini.
 Tabel 5.150 Realisasi Lain-Lain Pendapatan Daerah yang Sah-LO Tahun 2023
-NO NILAI
-URAIAN
+NILAI
+NO URAIAN
 (Rp)
 1 Pendapatan Hibah - LO 19.572.583.321,00
 - Pendapatan Hibah dari Badan/Lembaga/Organisasi Dalam Negeri - LO 857.000.000,00
@@ -4534,8 +4505,7 @@ No. Uraian
 6 Beban Penyusutan dan Amortisasi 120,493,812,286.53 124,567,000,035.42 (4,073,187,748.89)
 7 Beban Penyisihan Piutang 1,347,872,749.50 948,745,927.44 399,126,822.06
 8 Beban Transfer 54,764,641,091.00 55,862,998,652.00 (1,098,357,561.00)
-9 Beban Lain-lain 550,204,969.99 379,429,192.00
-170,775,777.99
+9 Beban Lain-lain 550,204,969.99 379,429,192.00 170,775,777.99
 Jumlah 850,363,446,636.66 851,782,867,572.68 (1,419,420,936.02)
 IV
 LKPD 2023 – Audited
@@ -4643,8 +4613,7 @@ Tempo (Rp)
 10 31 Oktober 2023 Oktober 2023 1,028,539,583.00
 11 30 November 2023 November 2023 995,360,887.00
 12 31 Desember 2023 Desember 2023 1,027,034,440.00
-Jumlah
-12,108,718,981.00
+Jumlah 12,108,718,981.00
 5.4.2.4 Beban Hibah
 Beban Hibah sampai dengan 31 Desember 2023 mencapai Rp13.916.198.271,11.
 Jika dibandingkan dengan Tahun 2022 sebesar Rp17.859.147.802,00 maka pada Tahun 2023
@@ -4731,8 +4700,8 @@ atau turun 1,97 %. Terdapat Perbedaan antara Beban Transfer dan Belanja Transfer
 sebesar Rp107.491.407.902 pada LRA disebabkan karena adanya Belanja Transfer Dana
 Desa yang bersumber dari APBN. Beban Transfer terdiri dari ;
 Tabel 5.161 Rincian Beban Transfer Tahun 2023 dan Tahun2022
-No. 2023 2022 Kenalkan /
-Uraian
+2023 2022 Kenalkan /
+No. Uraian
 (Rp) (Rp) (Penurunan)
 1 Beban Bagi Hasil 2.335.858.581,00 1.911.079.759,00 424.778.822
 - Beban Bagi Hasil Pajak Daerah Kepada
@@ -5507,8 +5476,7 @@ perkebunan lainnya, komoditas perkebunan utama yang menjadi andalan di Sangihe
 adalah kelapa, cengkeh dan pala dan sagu, dengan luas lahan sepert table berikut.
 Tabel 6.7 Luas Lahan Tanaman Perkebunan (ha)
 KOMODITI
-TAHUN Kelapa Kelapa Cengkih Pala
-Sagu
+TAHUN Kelapa Kelapa Cengkih Pala Sagu
 Dalam Hibrida
 2019 25.171,40 305,50 4.158,38 5.885,80 1.649,80
 2020 25.159,78 322,90 4.192,85 5.861,80 1.649,80
@@ -5520,8 +5488,7 @@ Adapun Produksi akan Tanaman Perkebunan dalam 5 Tahun terakhir adalah
 sebagai berikut
 Tabel 6.8 Produksi Tanaman Perkebunan (ton)
 KOMODITI
-TAHUN Kelapa Kelapa Cengkih Pala
-Sagu
+TAHUN Kelapa Kelapa Cengkih Pala Sagu
 Dalam Hibrida
 2019 24.457,60 502,90 1.878,70 4.285,50 2.320,30
 2020 23.675,64 506,86 2.474,00 3.871,03 2.320,25
@@ -7154,37 +7121,25 @@ LAPORAN LABA RUGI
 LEBIH (KURANG)
 U R A I A N 2023 2022
 Jumlah %
-10.784.886.409,00 9.781.222.029,00 1.003.664.380,00 10.26
-Jumlah Beban Pegawai Umum Dan Administrası
+Jumlah Beban Pegawai Umum Dan Administrası 10.784.886.409,00 9.781.222.029,00 1.003.664.380,00 10.26
 JUMLAH BEBAN PEGAWAI 10.784.886.409,00 9.781.222.029,00 1.003.664.380,00 10.26
 BEBAN HUBUNGAN LANGGANAN
 Beban Hubungan Langganan
-250.000.00 0,00 250.000,00
-Biaya Pengawasan Meter
-34.577.000,00 24.655.000,00 9.922.000,00 40.24
-Biaya Pembacaan Meter
-205.552,101,00 256.872.671,00 51 320,570,00) 19,97
-Biaya Penagihan Rek Air
-13 272.025,00 10 834 000,00 2.438,025,00 22,50
-Rupa-rupa Biaya Langganan
-253.651.126,00 292.361.671,00 ( 38.710.545,00) ( 13,24)
-Jumlah Beban Hubungan Langganan
+Biaya Pengawasan Meter 250.000.00 0,00 250.000,00
+Biaya Pembacaan Meter 34.577.000,00 24.655.000,00 9.922.000,00 40.24
+Biaya Penagihan Rek Air 205.552,101,00 256.872.671,00 51 320,570,00) 19,97
+Rupa-rupa Biaya Langganan 13 272.025,00 10 834 000,00 2.438,025,00 22,50
+Jumlah Beban Hubungan Langganan 253.651.126,00 292.361.671,00 ( 38.710.545,00) ( 13,24)
 JUMLAH BEBAN HUBUNGAN LANGGANAN 253.651.126.00 292.361.671,00 ( 38.710.545,00) ( 13.24)
 BEBAN OPERASI LAINNYA
 Beban Operasi Lainnya Umum Dan Administrasi
-15.098 200,00 50.656 850,00 35.558 650,00 ( 70,19)
-Biaya ATK & foto Copy
+Biaya ATK & foto Copy 15.098 200,00 50.656 850,00 35.558 650,00 ( 70,19)
 Perlengkapan Komputer 39 703 303,00 36.867 701.00 2.835.602.00 7,69
-5.114 000,00 9.035.000,00 3 921 000.00) 43,39)
-Biaya Telpon Teleks, & Telegram
-21.415.016,00 1 977 000,00 19 438 016,00 983,20
-Biaya Rapat & Tamu
-9.761, 400.00 28 496 900,00 18. 735 500,00) 65.74)
-Biaya Konsumsi
-2.676.000,00 4.168.000,00 1.492.000,00) 35.79)
-Biaya Pos & Meterai
-80.188,931,00 79.879.262,00 309 669,00 0,38
-Biaya Listrik Kantor
+Biaya Telpon Teleks, & Telegram 5.114 000,00 9.035.000,00 3 921 000.00) 43,39)
+Biaya Rapat & Tamu 21.415.016,00 1 977 000,00 19 438 016,00 983,20
+Biaya Konsumsi 9.761, 400.00 28 496 900,00 18. 735 500,00) 65.74)
+Biaya Pos & Meterai 2.676.000,00 4.168.000,00 1.492.000,00) 35.79)
+Biaya Listrik Kantor 80.188,931,00 79.879.262,00 309 669,00 0,38
 Rupa-rupa Biaya Kantor 12.988.300,00 14.880.295,00 1 891 995,00) 12,71)
 Biaya Survey & Penelitian 0.00 100,000,00 100.000,00
 Biaya Perjalanan Dinas 132.462.521,00 169 923 466,00 37 460 945,00 22,04)
@@ -7193,14 +7148,12 @@ Biaya Audit 44.400.000,00 50 000.000,00 5.600.000,00) 11,20)
 Biaya Asuransi Kesehatan 84.745.020,00 96.896,574,00 12.151.554,00) 12,54)
 Biaya PBB 3.464.252,00 3.500.652,00 36.400,00 ( 1,03)
 Retribusi PAD 1.960 000,00 1.260.000,00 700.000,00 55.55
-0,00 0,00 0.00
-Biaya Retribusi/ Perijinan
+Biaya Retribusi/ Perijinan 0,00 0,00 0.00
 Sumbangan 1.000.000,00 0,00 1.000.000,00
 Rupa-rupa Biaya Umum Lainnya 367.455.017,00 652 741.644,00 285.286.627,00) 43.70)
 Dana Representasi 0,00 9.815 000,00 9 815.000,00
 Biaya Bahan Bakar Kendaraan 41.516,550,00 49 946 938,00 8.430.388,00 16,87
-21.046.000,00 17 563 000,00 3.483.000,00 19,83
-BBM Tengki
+BBM Tengki 21.046.000,00 17 563 000,00 3.483.000,00 19,83
 Jumlah Beban Operasi Lainnya Umum Dan 884.994.510,00 1.282.708.282,00 l 397.713.772,00) 31,00)
 JUMLAH BEBAN OPERASI LAINNYA 884.994.510,00 1.282.708.282,00 397.713.772,00) 31,00)
 BEBAN PEMELIHARAAN
@@ -7211,8 +7164,7 @@ Pemel Kendaraan Angkut Barang 7.963 000,00 16.095,800,00 8.132.800,00) C 50.52
 Pemel Kendaraan Tangki Air 14.459.500,00 50 626 000,00 36 166.500,00) 71.43
 Pemel Kendaraan Roda Dua 29.222 000,00 23.983 000,00 5.239 000,00 21.84
 Pemeliharaan Bangunan 3 008.000,00 6 772 500,00 3 764 500,00) 55,58
-382 000,00 1.195.000,00 813 000,00) ( 68,03)
-Pemel Taman & Lapangan
+Pemel Taman & Lapangan 382 000,00 1.195.000,00 813 000,00) ( 68,03)
 Jumlah Beban Pemeliharaan Umum Dan Administrasi 84.589.540,00 117.341.300,00 ( 32.751.760,00) 27,91)
 JUMLAH BEBAN PEMELIHARAAN 84.589.540.00 117.341.300.00 ( 32.751.760,00) 27.91)
 

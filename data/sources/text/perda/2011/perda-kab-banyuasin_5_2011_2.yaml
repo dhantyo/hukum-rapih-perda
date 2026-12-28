@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/260993/Perda-No.5-Thn-2011-ttg-Ped
 sha256: d2d30ad733a07a34e6a4de8f838ca15c98c9fad98749f0df625145a793c25457
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 14
+sheets: {1: 30, 2: 29, 3: 32, 4: 22, 5: 32, 6: 30, 7: 32, 8: 30, 9: 31, 10: 30, 11: 30, 12: 30, 13: 30}
 ocr:
   engine: indra
   version: 1
