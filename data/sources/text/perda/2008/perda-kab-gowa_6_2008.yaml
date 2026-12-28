@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/243881/perda-gowa-tahun-2008-nomor
 sha256: 210569f647ed3c5aeed7fe5c5997fb3b9d725173369b4d86f381ae04875c44fb
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 11
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  pages: [3, 5, 7, 8, 9, 10, 11]
   head_cut: []
   edge_rows: {}
 quality:
