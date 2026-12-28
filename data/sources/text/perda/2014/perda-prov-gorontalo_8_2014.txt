@@ -2939,16 +2939,16 @@ Spinal Stenosisi with Satabilitation
 17 Spinal Osteotomi 11,000,000 10,000,000 9,500,000
 18 13,000,000 12,000,000 11,500,000
 19 Synovectomy 7,000,000 6,000,000 5,500,000
-Complicated Functional Neuro Percutaneus 15,000,000 14,000,000 13,500,000
-1
+Complicated Functional Neuro Percutaneus
+1 15,000,000 14,000,000 13,500,000
 Kardotomi
-Complicated Functional Neuro Percutaneus 16,000,000 15,000,000 14,500,000
+Complicated Functional Neuro Percutaneus
+16,000,000 15,000,000 14,500,000
 “ Paraverteb / Viceral Block
 Complicated Functional Neuro Percutaneus
-19,000,000 18,000,000 17,500,000
-◦Stereotaxy Kompleks
-Complicated Functional Neuro Percutaneus 16,000,000
-4 17,500,000 16,500,000
+◦Stereotaxy Kompleks 19,000,000 18,000,000 17,500,000
+Complicated Functional Neuro Percutaneus
+4 17,500,000 16,500,000 16,000,000
 Stereotaxy Sederhana
 5 Dekompresi Saraf 6,500,000 5,500,000 5,000,000
 6 Dekompresi Saraf Tepi 11,500,000 10,500,000 10,000,000
@@ -2962,8 +2962,7 @@ EMG / Evoked untuk Intra Operating Monitoring
 12 Kranitomi + Endoskopi 19,000,000 18,000,000 17,500,000
 13 Laminektomi Kompleks 15,000,000 14,000,000 13,500,000
 14 Laminektomi Sederhana 15,000,000 14,000,000 13,500,000
-15 Neurektomi / Neurolise 14,000,000 13,000,000 12,500,000
-VIII Saraf
+VIII Saraf 15 Neurektomi / Neurolise 14,000,000 13,000,000 12,500,000
 16 Operasi Fusi Korpus Vertebra Approach Anterior 19,500,000 18,500,000 18,000,000
 17 Operasi Fusi Korpus Vertebra Approach Posterior 16,000,000 15,000,000 14,500,000
 15,500,000 14,500,000 14,000,000
@@ -2971,7 +2970,8 @@ VIII Saraf
 20 Operasi Mikro Cranialis / Spinal Perifer 17,500,000 16,500,000 16,000,000
 5 Operasi Mikro Pleksus Brakhialis / Lumbalis 19,000,000 18,000,000 17,500,000
 32 Operasi Pemasangan Fiksasi Interna pada Kasus 15,000,000 14,000,000 13,500,000
-„„ Operasi Pemasangan Traksi Cervical / dan 11,000,000 10,000,000 9,500,000
+„„ Operasi Pemasangan Traksi Cervical / dan 11,000,000 10,000,000
+9,500,000
 Pemasangan HaloVest
 24 Operasi Tumor Spinal Daerah Servikal 17,500,000 16,500,000 16,000,000
 25 Operasi Tumor Spinal Daerah Kranioplasti 19,000,000 18,000,000 17,500,000
@@ -2982,11 +2982,12 @@ Posterior)
 29 Simple Fungtional Nsurgery 11,500,000 10,500,000 10,000,000
 30 Vertikulestomi / VE Drainase 7,000,000 6,000,000 5,500,000
 IX THT 1 BSEF / FESS 3 : Mini + Frontal / Sfenoid 6,500,000 5,500,000 5,000,000
-BSEF / FESS 3 : Mini + Maksila / Etmoid + 5,500,000 5,000,000
-6,500,000
+BSEF / FESS 3 : Mini + Maksila / Etmoid +
+6,500,000 5,500,000 5,000,000
 “ Frontal / Sfenoid
-BSEF / FESS Lanjut Ekstirpasi Tumor 6,500,000 5,500,000 5,000,000
-3 Penutupan Defek Intrakranial
+BSEF / FESS Lanjut Ekstirpasi Tumor
+3 6,500,000 5,500,000 5,000,000
+Penutupan Defek Intrakranial
 4 Eksisi Angiofibroma Nasofaring 7,000,000 6,000,000 5,500,000
 5 Fungsional Endoskopy Sinus Surgery (FESS) 6,500,000 5,500,000 5,000,000
 6 Implantasi Koklea 14,500,000 13,500,000 13,000,000
@@ -3471,8 +3472,8 @@ JASA JASA
 NO JENIS PELAYANAN
 SARANAI DOKTER FARMASI
 Harga Jual Obat/BHP 100% = Harga
-Beli (Harga Obat Ditetapkan = Harga 125%
-1 119% 1% 5%
+Beli (Harga Obat Ditetapkan = Harga
+1 119% 1% 5% 125%
 Beli + 25%) Keuntungan maksimum
 25%
 
@@ -3502,8 +3503,8 @@ JASA JASA
 NO JENIS PELAYANAN JUMLAH
 SARANA DOKTER FARMASI
 Harga Jual Obat/BHP 100% = Harga
-Beli (Harga Obat Ditetapkan = Harga 313 1,250
-I 875 63
+Beli (Harga Obat Ditetapkan = Harga
+I 875 63 313 1,250
 Beli + 25%) Keuntungan maksimum
 25%
 Q.6 PELAYANAN FARMASI 20% 80%

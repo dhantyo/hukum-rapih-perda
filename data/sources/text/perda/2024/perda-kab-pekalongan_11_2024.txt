@@ -679,15 +679,14 @@ Pembiayaan Netto 55.000.000.000,00 120.347.796.505,00 65.347.796.505,00
 1
 
 JUMLAH (Rp)
-KODE BERKURANG /
-URAIAN
+BERKURANG /
+KODE URAIAN
 BERTAMBAH
 SEBELUM (Rp) SESUDAH (Rp)
-1 2 3
-4 5
+1 2 3 4 5
 Sisa Lebih Pembiayaan Anggaran Daerah Tahun Berkenaan
-6.3 0,00
-|(SILPA) 0,00 0,00
+6.3 0,00 0,00 0,00
+|(SILPA)
 Pjs. BUPATI PEKALONGAN
 TTD
 WIDI HARTANTO
@@ -1053,23 +1052,21 @@ Timur
 
 Belanja
 Pendapatan
-Kode Urusan Pemerintah Daerah Operasi
-Modal Tidak Terduga Transfer
+Kode Urusan Pemerintah Daerah Operasi Modal Tidak Terduga Transfer
 Bertambah/Berkuran
 Jumlah Sebelum Jumlah Sesudah
-Sebelum Sesudah Sebelum Sesudah Sebelum Sesudah Sebelum Sesudah Sebelum Sesudah g
+g
+Sebelum Sesudah Sebelum Sesudah Sebelum Sesudah Sebelum Sesudah Sebelum Sesudah
 UNSUR PEMERINTAHAN
-8 0,00 0,00 36.710.914.200,00 52.764.645.684,00 11.405.000,00 11.405.000,00
-UMUM 0.00 0,00 0,00 0,00 36.722.319.200,00 52.776.050.684,00 16.053.731.484,00
+8 0,00 0,00 36.710.914.200,00 52.764.645.684,00 11.405.000,00 11.405.000,00 0.00 0,00 0,00 0,00 36.722.319.200,00 52.776.050.684,00 16.053.731.484,00
+UMUM
 KESATUAN BANGSA DAN
-8 01 0,00 0,00 36.710.914.200,00 52.764.645.684,00 11.405.000,00 11.405.000,00
-POLITIK 0,00 0,00 0,00 0,00 36.722.319.200,00 52.776.050.684,00 16.053.731.484,00
-8 01 8.01.0.00.0.00.01.0000 Sadan Kesatuan Bangsa dan 0,00 0,00 36.710.914.200,00 52.764.645.684,00
-11.405.000,00 11.405.000,00 0,00 0,00 0,00 0,00 36.722.319.200,00 52.776.050.684,00 16.053.731.484,00
-2.335.862.884.000,0 2.451.085.466.980,0 1.696.108.856.451,0 1.821.814.467.739,0 305.809.543.549,0 353.469.079.746,0 6.000.000.000,0 4.430.000.000,0 382.944.484.000,0
-TOTAL 391.719.716.000,0 2.390.862.884.000,0 2.571.433.263.485,0
-0 0 0 0 180.570.379.485,00
-0 0 0 0 0 0
+8 01 0,00 0,00 36.710.914.200,00 52.764.645.684,00 11.405.000,00 11.405.000,00 0,00 0,00 0,00 0,00 36.722.319.200,00 52.776.050.684,00 16.053.731.484,00
+POLITIK
+8 01 8.01.0.00.0.00.01.0000 Sadan Kesatuan Bangsa dan 0,00 0,00 36.710.914.200,00 52.764.645.684,00 11.405.000,00 11.405.000,00 0,00 0,00 0,00 0,00 36.722.319.200,00 52.776.050.684,00 16.053.731.484,00
+2.335.862.884.000,0 2.451.085.466.980,0 1.696.108.856.451,0 1.821.814.467.739,0 305.809.543.549,0 353.469.079.746,0 6.000.000.000,0 4.430.000.000,0 382.944.484.000,0 391.719.716.000,0 2.390.862.884.000,0 2.571.433.263.485,0
+TOTAL 180.570.379.485,00
+0 0 0 0 0 0 0 0 0 0
 Pjs. BUPATI PEKALONGAN
 TTD
 WIDI HARTANTO
@@ -39124,24 +39121,20 @@ Konflik di Daerah
 
 Capalan Kinerja Dan Kerangka Pendanaan
 Urusan / Bidang Urusan / Pagu Indikatif Belanja (Rp)
-No Kode Indikator Program / Kegiatan /
-Program / Keglatan / Sub
+Indikator Program / Kegiatan /
+No Kode Program / Keglatan / Sub
 Sub Kegiatan
-Kegiatan Target
-Operasi Modai Tidak Terduga Transfer Total
+Kegiatan Target Operasi Modai Tidak Terduga Transfer Total
 Sumber Dana
-Sebelum Sesudah Sebelum Sesudah Sebelum Sesudah
-Sebelum Sesudah Sebelum Sesudah
-2 3 4 5 6 7
-8 9 10 11 12 13 14 15 16
+Sebelum Sesudah Sebelum Sesudah Sebelum Sesudah Sebelum Sesudah Sebelum Sesudah
+2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
 Pelaksanaan Forum Koordinasi
 2043 8.01.06.2.01.0006 Pimpinan Daerah
 Kabupaten/Kota
 Jumlah Dokumen Hasil
-Pelaksanaan Forum Koordinasi 12
-106.140.000,00 106.140.000,00 0,00 0.00 Dana Transfer Umum-Dana Alokasi
-Pimpinan Daerah Dokumen 0,00 0,00 0,00 0.00 106.140.000.00 106.140.000.00
-Umum
+Pelaksanaan Forum Koordinasi 12 Dana Transfer Umum-Dana Alokasi
+106.140.000,00 106.140.000,00 0,00 0.00 0,00 0,00 0,00 0.00 106.140.000.00 106.140.000.00
+Pimpinan Daerah Dokumen Umum
 Kabupaten/Kota
 Pjs. BUPATI PEKALONGAN
 TTD
@@ -39548,8 +39541,7 @@ Total 89.303.800,00 311.703.800,00
 Alokasi Anggaran (Rp)
 No Jenis Pelayanan Dasar Sub Kegiatan
 Sebelum Sesudah
-1 2 3 4
-5
+1 2 3 4 5
 5. Perlindungan dan jaminan sosial Pelayanan Dukungan Psikososial 20.525.000,00 20.525.000,00
 pada saat dan setelah tanggap
 darurat bencana bagi korban Penanganan Khusus bagi Kelompok Rentan 11.927.500,00 11.927.500,00
@@ -45008,30 +45000,29 @@ berkualitas
 
 Alokasi Anggaran Belanja Dalam Rancangan APBD
 Jumlah
-Priorltas Pembangunan SKPD Pelaksana Operasi Modal Tidak Terduga Transfer
-No Prioritas Pembangunan Provinsi Program
+Priorltas Pembangunan
+No Prioritas Pembangunan Provinsi Program SKPD Pelaksana Operasi Modal Tidak Terduga Transfer
 Nasional
 Sebelum Sesudah Sebelum Sesudah Sebelum Sesudah Sebelum Sesudah Sebelum Sesudah
 Memperkuat Infrastruktur
-Untuk Mendukung PROGRAM PEMBERDAYAAN MASYARAKAT DESA DAN 0.00 0.00 0.00 500.000.000.00 500.000.000,00
-4. Perbaikan tata kelola pemerintahan yang adaptif dan kolaboratif Kelurahan Bener 300.555.350,00 303.335.350,00 199.444.650,00 196.664.650,00 0.00
-162
+Untuk Mendukung PROGRAM PEMBERDAYAAN MASYARAKAT DESA DAN
+162 4. Perbaikan tata kelola pemerintahan yang adaptif dan kolaboratif Kelurahan Bener 300.555.350,00 303.335.350,00 199.444.650,00 196.664.650,00 0.00 0.00 0.00 0.00 500.000.000.00 500.000.000,00
 Pengembangan Ekonomi KELURAHAN
 Dan Pelayanan Dasar
 Memperkuat Infrastruktur 1. Poningkatan kapasitas perekonomian yang berdaya saing dan
-Untuk Mendukung merata berbasis sektor unggulan didukung dengan pengendalian PROGRAM PEMBERDAYAAN MASYARAKAT DESA DAN 0.00 0.00 0.00 0.00 0.00 38.500.000,00 38.500.000,00
-163 Kecamatan Karanganyar 38.500.000.00 38.500.000,00 0.00
+Untuk Mendukung merata berbasis sektor unggulan didukung dengan pengendalian PROGRAM PEMBERDAYAAN MASYARAKAT DESA DAN
+163 Kecamatan Karanganyar 38.500.000.00 38.500.000,00 0.00 0.00 0.00 0.00 0.00 0.00 38.500.000,00 38.500.000,00
 Pengembangan Ekonomi inflasi yang lebih optimal dan infratruktur yang merala dan KELURAHAN
 Dan Pelayanan Dasar berkualitas
-Meningkatkan Sumber Daya 2. Peningkatan kualitas sumber daya manusia yang lebih pintar, PROGRAM PENUNJANG URUSAN PEMERINTAHAN
-Puskesmas Karangdadap 2.886.269.212,00 2.928.756.962,00 650.000.000.00 650.000.000,00 0.00 0.00 0.00 0.00 3.536.269.212,00 3.578.756.962,00
-164 Manusia Yang Berkualitas DAERAH KABUPATEN/KOTA
-sehat, bugar, dan adaptif secara inklusif dan merata
+Meningkatkan Sumber Daya
+2. Peningkatan kualitas sumber daya manusia yang lebih pintar, PROGRAM PENUNJANG URUSAN PEMERINTAHAN
+164 Manusia Yang Berkualitas Puskesmas Karangdadap 2.886.269.212,00 2.928.756.962,00 650.000.000.00 650.000.000,00 0.00 0.00 0.00 0.00 3.536.269.212,00 3.578.756.962,00
+sehat, bugar, dan adaptif secara inklusif dan merata DAERAH KABUPATEN/KOTA
 Dan Berdaya Saing
-Meningkatkan Sumber Daya 2. Peningkatan kualitas sumber daya manusia yang lebih pintar, Dinas Koperasi, Usaha Kecil dan
-PROGRAM PENGEMBANGAN UMKM 35.000.000,00 35.000.000,00 0,00 0,00 0.00 0,00 0,00 0,00 35.000.000,00 35.000.000,00
-165 Manusia Yang Berkualitas Menengah dan Tenaga Kerja
-sehat, bugar, dan adaptif secara inklusif dan merata
+Meningkatkan Sumber Daya 2. Peningkatan kualitas sumber daya manusia yang lebih pintar,
+Dinas Koperasi, Usaha Kecil dan
+165 Manusia Yang Berkualitas PROGRAM PENGEMBANGAN UMKM 35.000.000,00 35.000.000,00 0,00 0,00 0.00 0,00 0,00 0,00 35.000.000,00 35.000.000,00
+sehat, bugar, dan adaptif secara inklusif dan merata Menengah dan Tenaga Kerja
 Dan Berdaya Saing
 TOTAL 362.024.829.431,00 396.560.692.013,00 79.164.944.025,00 78.504.681.753,00 0,00 0,00 0,00 0,00 441.189.773.456,00 475.065.373.766,00
 Pjs. BUPATI PEKALONGAN
@@ -45057,49 +45048,36 @@ ESELON
 GOLONGAN TENAGA FUNGSIONAL JUMLAH
 STAF
 I II III IV V PENDIDIKAN  KESEHATAN LAINNYA
-6 6
-GOLONGAN IV/E
+GOLONGAN IV/E 6 6
 GOLONGAN IV/D 1 1 2
-20 1 11 15 2 49
-GOLONGAN IV/C
+GOLONGAN IV/C 20 1 11 15 2 49
 GOLONGAN IV/B 7 48 126 49 7 237
-44 23 650 83 25 11 909
-GOLONGAN IV/A 73
-JUMLAH 1.203
-27 122 44 23 788 154 34 11
+GOLONGAN IV/A 73 44 23 650 83 25 11 909
+JUMLAH
+27 122 44 23 788 154 34 11 1.203
 GOLONGAN IV
-37 244 174 503 397 95 98 1.548
-GOLONGAN III/D
+GOLONGAN III/D 37 244 174 503 397 95 98 1.548
 GOLONGAN III/C 3 50 48 717 251 32 69 1.170
-16 33 493 207 75 260 1.084
-GOLONGAN III/B
-3 11 573 197 55 388 1.227
-GOLONGAN III/A
-JUMLAH 5.029
-40 313 266 2.286 1.052 257 815
+GOLONGAN III/B 16 33 493 207 75 260 1.084
+GOLONGAN III/A 3 11 573 197 55 388 1.227
+JUMLAH
+40 313 266 2.286 1.052 257 815 5.029
 GOLONGAN III
-1 80 32 478 591
-GOLONGAN II/D
-6 82 17 194 299
-GOLONGAN II/C
-3 9 110 122
-GOLONGAN II/B
-42 42
-GOLONGAN II/A
-JUMLAH 1.054
-10 162 58 824
+GOLONGAN II/D 1 80 32 478 591
+GOLONGAN II/C 6 82 17 194 299
+GOLONGAN II/B 3 9 110 122
+GOLONGAN II/A 42 42
+JUMLAH
+10 162 58 824 1.054
 GOLONGAN II
-29 29
-GOLONGAN I/D
-4 4
-GOLONGAN I/C
+GOLONGAN I/D 29 29
+GOLONGAN I/C 4 4
 GOLONGAN I/B
 GOLONGAN I/A
-JUMLAH 33
-33
+JUMLAH
+33 33
 GOLONGAN I
-357 289 3.084 1.368 349 1.683 7.319
-TOTAL 27 162
+TOTAL 27 162 357 289 3.084 1.368 349 1.683 7.319
 Pjs. BUPATI PEKALONGAN
 TTD
 WIDI HARTANTO

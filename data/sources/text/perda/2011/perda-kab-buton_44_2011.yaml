@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/2753/Perda%20Buton%20No.44%20Tahun
 sha256: e28dfe04613d99e61bd26daaee1e45107d1644c69632a445b29fbda0f26601c2
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 4
+sheets: {1: 21, 2: 23, 3: 22, 4: 22}
 quality:
   words: 721
   known: 0.958
