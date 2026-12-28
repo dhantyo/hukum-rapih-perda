@@ -3291,7 +3291,8 @@ TARIF PELAYANAN MEDIS
 A. RAWAT JALAN
 1. Tarif Kunjungan dan Konsultasi
 Sarana Jasa Askep Tarif
-No Jenis Pelayanan
+No
+Jenis Pelayanan
 (Rp) (Rp) (Rp) (Rp)
 1. Poli Spesialis 13.500 30.000 1.500 45.000
 2. Poli Umum 8.500 15.000 1.500 25.000
@@ -3679,8 +3680,8 @@ AGA/ AGB
 
 E. BANK DARAH RUMAH SAKIT (BDRS)
 Biaya Jasa Tarif
-No. Tindakan (Rp)
-(Rp) (Rp)
+No. Tindakan
+(Rp) (Rp) (Rp)
 1. Sediaan Whole Blood 118.000 372.000 490.000
 (WB)
 2. Sediaan Fresh Frozen 118.000 372.000 490.000
@@ -3695,8 +3696,7 @@ F. LAYANAN KAMAR JENAZAH
 Biaya Jasa Tarif
 No. Tindakan
 (Rp) (Rp) (Rp)
-Perawatan Jenazah 221.000 90.000 311.000
-1.
+1. Perawatan Jenazah 221.000 90.000 311.000
 2. Pemandian Jenazah 320.000 120.000 440.000
 B. PUSKESMAS, PUSKESMAS PEMBANTU, PUSKESMAS BLUD DAN
 POS KESEHATAN DESA
@@ -4206,8 +4206,8 @@ RAWAT SEWA KAMAR PAKET DIET
 4 KELAS VIP 202.000 48.000 250.000
 5 KELAS VVIP 294.000 56.000 350.000
 KELAS
-6 294.000 342.000 636.000
-KHUSUS
+6 294.000 342.000
+KHUSUS 636.000
 A.2. Tarif Jasa Visite Dan Konsultasi Dokter Per Kunjungan
 NO KELAS JASA VISITE DAN KONSULTASI DOKTER
 DOKTER SPESIALIS DOKTER JAGA
@@ -5132,18 +5132,18 @@ Fm : Faktor Kepemilikan
 Tabel 1. Indeks Fungsi
 Indek
 Bobot Indeks
-s Parameter Parameter Parameter
-Fungsi Klasifikasi
+s
+Fungsi Klasifikasi Parameter Parameter Parameter
 Fungs
 (bp) (Ip)
 i (1f)
 Usaha Kompleksita a. Sederhana 1
-s b. Tidak 2
-0,7 0,3
+s b. Tidak
+0,7 0,3 2
 Sederhana
 Usaha (UMKM- Permanensi a. Non 1
-Prototipe) Permanen
-0,5 0,2
+Prototipe)
+0,5 0,2 Permanen
 b. Permanen 2
 Hunian Ketinggian *)Mengikuti *)Mengikuti
 a. <100 m2 dan Tabel Koefisien Tabel
@@ -5158,8 +5158,7 @@ Fungsi Khusus 1
 Sosial Budaya 0,3 Faktor Kepemilikan (Fm) a. Negara o
 Ganda/Campur b. Perorangan /
 an Badan
-0,6 Usaha 1
-b. <500 m2 dan
+b. <500 m2 dan 0,6 Usaha 1
 <2 Lantai
 c. >500 m2 dan
 0,8
@@ -5176,7 +5175,8 @@ E. Berat
 Pelestarian / Pemugaran :
 a. Pratama 0,65 x 50% = 0,325
 0,45 x 50% = 0,225
-b. Madya 0,30 x 50% = 0,150
+b. Madya
+0,30 x 50% = 0,150
 c. Utama
 Tabel 3. Koefisien Jumlah Lantai
 Koefisien Jumlah Koefisien Jumlah
@@ -5285,14 +5285,12 @@ JIn. Merdeka Talang Ubi, Penukal Abab Lematang Ilir
 Kepada Yth : Bupatienukal Abab Lematang Ilir
 Melalui ekretaris Daerah / Asisten Administrasi Umum
 Setda Kab. Penukal Abab Lematang Ilir
-Dari
-: Kabag Hukum Setda Kabupaten Penukal Abab Lematang Ilir
+Dari : Kabag Hukum Setda Kabupaten Penukal Abab Lematang Ilir
 Nomor : 180/ /HK-III/2024
 Tanggal : 2 Januari 2024
 Sifat : Biasa
 Lampiran : 1 (satu) berkas
-Hal
-: Peraturan Daerah Kabupaten Penukal Abab Lematang Ilir
+Hal : Peraturan Daerah Kabupaten Penukal Abab Lematang Ilir
 Disampaikan Peraturan Daerah Kabupaten Penukal Abab Lematang Ilir
 tentang Pajak Daerah dan Retribusi Daerah Kabupaten Penukal Abab
 Lematang Ilir yang telah diperbaiki/ disempurnakan melalui Biro Hukum
