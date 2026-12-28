@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/85894/Perda%20No%209.pdf
 sha256: 2abfccf5425514c90102a62877fa5ba2d0fb2413f88e84382098e511d022b3c3
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 8
+sheets: {1: 40, 2: 56, 3: 45, 4: 45, 5: 40, 6: 49, 7: 21, 8: 57}
 quality:
   words: 4066
   known: 0.994

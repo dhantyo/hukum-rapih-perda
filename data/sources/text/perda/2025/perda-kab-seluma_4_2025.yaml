@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/407475/Peraturan_Daerah_Kabupaten_
 sha256: 98a0e4c1d5d41a6ffb10ef091f801693db39ce79e8b80c138bc9fcde1957b21b
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 408
 ocr:
   engine: indra

@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/5293/NO%2005%202013%20PERUBAHAN%20
 sha256: 6e55275a81294c2bfcdbef6091ad68717bd81cb1f76f16f905f8f4da4466a614
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 9
+sheets: {1: 30, 2: 34, 3: 37, 4: 36, 5: 33, 6: 40, 7: 42, 8: 37}
 quality:
   words: 2106
   known: 0.998

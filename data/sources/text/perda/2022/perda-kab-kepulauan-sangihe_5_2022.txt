@@ -846,8 +846,8 @@ Jumlah Penerimaan Pembiayaan 64.833.322.126 296.400.058.717 231.566.736.591 357 
 6.2.01 Pembentukan Dana Cadangan 0 1.000.000.000 1.000.000.000 100 %
 Jumlah Pengeluaran Pembiayaan 0 1.000.000.000 1.000.000.000 100 %
 Pembiayaan Netto 64.833.322.126 295.400.058.717 230.566.736.591 356 %
-6.3 Sisa Lebih Pembiayaan Anggaran
-0 0 0 0 %
+Sisa Lebih Pembiayaan Anggaran
+6.3 0 0 0 0 %
 Daerah Tahun Berkenaan
 Pj. Bupati Kepulauan
 Sapgihe
@@ -5225,8 +5225,8 @@ TAHUN ANGGARAN 2022
 Urusan Pemerintahan : 1.06 URUSAN PEMERINTAHAN BIDANG SOSIAL
 Organisasi : 1.06.0.00.0.00.01 Dinas Sosial Daerah
 Sebelum Sesudah Dasar
-Kode Rekening Uraian Bertambah/(Berkurang) Hukum
-Perubahan Perubahan
+Kode Rekening Uraian Bertambah/(Berkurang)
+Perubahan Perubahan Hukum
 Belanja
 1 06 1.06.0.00.0.00.01.0000 01 2.09 01 5 1 02 Barang dan 125.704.773 125.704.773 0
 Jasa
@@ -6297,8 +6297,7 @@ Sebelum Sesudah Dasar
 Kode Rekening Uraian Bertambah/(Berkurang)
 Perubahan Perubahan Hukum
 Belanja Barang dan
-01 2.09 06 5 1 02 1.800.000 1.800.000 0
-2 09 2.09.0.00.0.00.01.0000
+2 09 2.09.0.00.0.00.01.0000 01 2.09 06 5 1 02 1.800.000 1.800.000 0
 Jasa
 Pemeliharaan/Rehabilitasi
 Sarana dan Prasarana
@@ -17127,37 +17126,31 @@ TAHUN ANGGARAN 2022
 Urusan Pemerintahan : 7.01 KECAMATAN
 Organisasi : 7.01.0.00.0.00.10 Kecamatan Tabukan Selatan Tengah
 Sebelum Sesudah Dasar
-Kode Rekening Uraian
-Perubahan Perubahan Bertambah/(Berkurang)
+Kode Rekening Uraian Bertambah/(Berkurang)
+Perubahan Perubahan
 PROGRAM PEMBERDAYAAN
-7 01 7.01.0.00.0.00.10.0000 03 0.00 00 MASYARAKAT DESA DAN 4.500.000 4.500.000
-0
+7 01 7.01.0.00.0.00.10.0000 03 0.00 00 MASYARAKAT DESA DAN 4.500.000 4.500.000 0
 KELURAHAN
-7 01 7.01.0.00.0.00.10.0000 03 2.01 00 Koordinasi Kegiatan
-4.500.000 4.500.000 0
+Koordinasi Kegiatan
+7 01 7.01.0.00.0.00.10.0000 03 2.01 00 4.500.000 4.500.000 0
 Pemberdayaan Desa
 Peningkatan Partisipasi
 Masyarakat dalam Forum
-7 01 7.01.0.00.0.00.10.0000 03 2.01 01 Musyawarah 4.500.000 4.500.000
-0
+7 01 7.01.0.00.0.00.10.0000 03 2.01 01 Musyawarah 4.500.000 4.500.000 0
 Perencanaan
 Pembangunan di Desa
-7 01 7.01.0.00.0.00.10.0000 03 2.01 01 5 1 BELANJA OPERASI 4.500.000 4.500.000
-0
-7 01 7.01.0.00.0.00.10.0000 Belanja Barang dan
-03 2.01 01 5 1 02 4.500.000 4.500.000
-0
+7 01 7.01.0.00.0.00.10.0000 03 2.01 01 5 1 BELANJA OPERASI 4.500.000 4.500.000 0
+Belanja Barang dan
+7 01 7.01.0.00.0.00.10.0000 03 2.01 01 5 1 02 4.500.000 4.500.000 0
 Jasa
 PROGRAM
 PENYELENGGARAAN
-7 01 7.01.0.00.0.00.10.0000 05 0.00 00 8.095.455 8.095.455
-0
+7 01 7.01.0.00.0.00.10.0000 05 0.00 00 8.095.455 8.095.455 0
 URUSAN PEMERINTAHAN
 UMUM
 Penyelenggaraan Urusan
 Pemerintahan Umum
-7 01 7.01.0.00.0.00.10.0000 05 2.01 00 8.095.455 8.095.455
-0
+7 01 7.01.0.00.0.00.10.0000 05 2.01 00 8.095.455 8.095.455 0
 sesuai Penugasan Kepala
 Daerah
 Pembinaan Wawasan
@@ -17167,8 +17160,7 @@ dalam rangka
 Memantapkan
 Pengamalan Pancasila,
 Pelaksanaan Undang-
-7 01 7.01.0.00.0.00.10.0000 05 2.01 01 Undang Dasar Negara 8.095.455 8.095.455
-0
+7 01 7.01.0.00.0.00.10.0000 05 2.01 01 Undang Dasar Negara 8.095.455 8.095.455 0
 Republik Indonesia Tahun
 1945, Pelestarian
 Bhinneka Tunggal Ika
@@ -17177,8 +17169,8 @@ Pemeliharaan Keutuhan
 Negara Kesatuan
 Republik Indonesia
 7 01 7.01.0.00.0.00.10.0000 05 2.01 01 5 1 BELANJA OPERASI 8.095.455 8.095.455 0
-7 01 7.01.0.00.0.00.10.0000 Belanja Barang dan
-05 2.01 01 5 1 02 8.095.455 8.095.455 0
+Belanja Barang dan
+7 01 7.01.0.00.0.00.10.0000 05 2.01 01 5 1 02 8.095.455 8.095.455 0
 Jasa
 Jumlah Belanja 1.889.303.879 2.074.463.443 185.159.564
 Total Surplus/(Defisit) (1.889.303.879) (2.074.463.443) (185.159.564)
@@ -17188,8 +17180,7 @@ Jumlah Penerimaan Pengeluaran 0 0 0
 Pj. Bupati Køpulaqan Sangihe
 RINNY TAMINTUAN
 213
-of 3
-11/2/2022, 11:47 PM
+of 3 11/2/2022, 11:47 PM
 
 Sistem Informasi Pemerintahan Daerah - Lampiran 3 APBD https://sangihekab.sipd.kemendagri.go.id/daerah/main?aWF8w@sw...
 Lampiran III : Peraturan Daerah Kabupaten
@@ -17784,31 +17775,29 @@ Organisasi : 7.01.0.00.0.00.13 Kecamatan Tahuna Barat
 Sebelum Sesudah Dasar
 Kode Rekening Uraian Bertambah/(Berkurang)
 Perubahan Perubahan
-7 01 7.01.0.00.0.00.13.0000 Pembangunan Sarana
-03 2.02 02 932.908.805 932.908.805 0
+Pembangunan Sarana
+7 01 7.01.0.00.0.00.13.0000 03 2.02 02 932.908.805 932.908.805 0
 dan Prasarana Kelurahan
-7 01 7.01.0.00.0.00.13.0000 03 2.02 02 5 1 BELANJA OPERASI 198.989.265 199.080.174
-90.909
-7 01 7.01.0.00.0.00.13.0000 Belanja Barang dan
-03 2.02 02 5 1 02 198.989.265 199.080.174 90.909
+7 01 7.01.0.00.0.00.13.0000 03 2.02 02 5 1 BELANJA OPERASI 198.989.265 199.080.174 90.909
+Belanja Barang dan
+7 01 7.01.0.00.0.00.13.0000 03 2.02 02 5 1 02 198.989.265 199.080.174 90.909
 Jasa
 7 01 7.01.0.00.0.00.13.0000 03 2.02 02 5 2 BELANJA MODAL 733.919.540 733.828.631 (90.909)
 Belanja Modal
 7 01 7.01.0.00.0.00.13.0000 03 2.02 02 5 2 02 77.000.000 76.909.091 (90.909)
 Peralatan dan Mesin
 Belanja Modal
-7 01 7.01.0.00.0.00.13.0000 03 2.02 02 5 2 03 Gedung dan 115.480.000 115.480.000
-0
+7 01 7.01.0.00.0.00.13.0000 03 2.02 02 5 2 03 Gedung dan 115.480.000 115.480.000 0
 Bangunan
-7 01 7.01.0.00.0.00.13.0000 03 2.02 02 5 2 04 Belanja Modal Jalan,
-541.439.540 541.439.540 0
+Belanja Modal Jalan,
+7 01 7.01.0.00.0.00.13.0000 03 2.02 02 5 2 04 541.439.540 541.439.540 0
 Jaringan, dan Irigasi
-7 01 7.01.0.00.0.00.13.0000 Pemberdayaan
-03 2.02 03 542.087.822 542.087.822 0
+Pemberdayaan
+7 01 7.01.0.00.0.00.13.0000 03 2.02 03 542.087.822 542.087.822 0
 Masyarakat di Kelurahan
 7 01 7.01.0.00.0.00.13.0000 03 2.02 03 5 1 BELANJA OPERASI 542.087.822 530.185.595 (11.902.227)
-7 01 7.01.0.00.0.00.13.0000 Belanja Barang dan
-0 03 2.02 03 5 1 02 542.087.822 530.185.595 (11.902.227)
+Belanja Barang dan
+7 01 7.01.0.00.0.00.13.0000 0 03 2.02 03 5 1 02 542.087.822 530.185.595 (11.902.227)
 Jasa
 7 01 7.01.0.00.0.00.13.0000 03 2.02 03 5 2 BELANJA MODAL 0 11.902.227 11.902.227
 Belanja Modal
@@ -18000,29 +17989,25 @@ Organisasi : 7.01.0.00.0.00.14 Kecamatan Tabukan Selatan Tenggara
 Sebelum Sesudah
 Kode Rekening Uraian Bertambah/(Berkurang) 
 Perubahan Perubahan
-7 01 7.01.0.00.0.00.14.0000 03 2.01 01 5 1 02 Belanja Barang dan
-4.500.000 4.500.000 0
+Belanja Barang dan
+7 01 7.01.0.00.0.00.14.0000 03 2.01 01 5 1 02 4.500.000 4.500.000 0
 Jasa
 PROGRAM PEMBINAAN
-7 01 7.01.0.00.0.00.14.0000 06 0.00 00 DAN PENGAWASAN 4.500.000 4.500.000
-0
+7 01 7.01.0.00.0.00.14.0000 06 0.00 00 DAN PENGAWASAN 4.500.000 4.500.000 0
 PEMERINTAHAN DESA
 Fasilitasi, Rekomendasi
 dan Koordinasi
-7 01 7.01.0.00.0.00.14.0000 06 2.01 00 Pembinaan dan 4.500.000 4.500.000
-0
+7 01 7.01.0.00.0.00.14.0000 06 2.01 00 Pembinaan dan 4.500.000 4.500.000 0
 Pengawasan
 Pemerintahan Desa
 Koordinasi Pelaksanaan
 Pembangunan Kawasan
-7 01 7.01.0.00.0.00.14.0000 06 2.01 18 4.500.000 4.500.000
-0
+7 01 7.01.0.00.0.00.14.0000 06 2.01 18 4.500.000 4.500.000 0
 Perdesaan di Wilayah
 Kecamatan
-7 01 7.01.0.00.0.00.14.0000 06 2.01 18 5 1 BELANJA OPERASI 4.500.000 4.500.000
-0
-7 01 7.01.0.00.0.00.14.0000 06 2.01 18 5 1 02 Belanja Barang dan
-4.500.000 4.500.000 0
+7 01 7.01.0.00.0.00.14.0000 06 2.01 18 5 1 BELANJA OPERASI 4.500.000 4.500.000 0
+Belanja Barang dan
+7 01 7.01.0.00.0.00.14.0000 06 2.01 18 5 1 02 4.500.000 4.500.000 0
 Jasa
 Jumlah Belanja 1.955.814.457 1.954.031.772 (1.782.685)
 Total Surplus/(Defisit) (1.955.814.457) (1.954.031.772) 1.782.685
@@ -18826,9 +18811,8 @@ TAHUN ANGGARAN 2022
 Urusan Pemerintahan : 8.01 KESATUAN BANGSA DAN POLITIK
 Organisasi : 8.01.0.00.0.00.01 Badan Kesatuan Bangsa dan Politik Daerah
 Sebelum Sesudah Dasar
-Kode Rekening Uraian
-Perubahan Bertambah/(Berkurang)
-Perubahan
+Kode Rekening Uraian Bertambah/(Berkurang)
+Perubahan Perubahan
 Jumlah Belanja 8.074.321.772 9.768.111.707 1.693.789.935
 Total Surplus/(Defisit) (8.074.321.772) (9.768.111.707) (1.693.789.935)
 0 00 8.01.0.00.0.00.01.0000 00 0.00 00 6 PEMBIAYAAN
@@ -28047,8 +28031,7 @@ ORGANISASI
 KEMASYARAKATAN
 Perumusan Kebijakan Teknis
 dan Pemantapan Pelaksanaan
-8 01 8.01.0.00.0.00.01.0000 04 2.01 Bldang Pemberdayaan dan 58.727.573 0 0 0 58,727.573 58.727.573 0 58.727.573
-0 0
+8 01 8.01.0.00.0.00.01.0000 04 2.01 Bldang Pemberdayaan dan 58.727.573 0 0 0 58,727.573 58.727.573 0 0 58.727.573 0
 Pengawasan Organisasi
 Kemasyarakatan
 Pelaksanaan Kebijakan
@@ -28060,33 +28043,32 @@ Pengawasan Ormas dan
 Ommas Asing di Daersh
 PROGRAM PEMBINAAN DAN
 PENGEMGANGAN KETAHANAN
-8 01 8.01.0.00.0.00.01.0000 05 2.709.788.909 0 0 0 2.709.788.909 4.381.388.909 4.381.388.909
-EKONOMI, SOSIAL, DAN 1.671.600.000
+8 01 8.01.0.00.0.00.01.0000 05 2.709.788.909 0 0 0 2.709.788.909 4.381.388.909 4.381.388.909 1.671.600.000
+EKONOMI, SOSIAL, DAN
 BUDAYA
 Perumusan Kebijakan Teknis
 dan Pemantapan Pelaksansan
-8 01 8.01.000.000.01.0000 05 201 2.709.788.909 0 0 0 2.709.788.909 4.381.388.909
-Bidang Ketahanan Ekonomi, o 4.381.388.909 1.671.600.000
+8 01 8.01.000.000.01.0000 05 201 2.709.788.909 0 0 0 2.709.788.909 4.381.388.909 o 4.381.388.909 1.671.600.000
+Bidang Ketahanan Ekonomi,
 Sosial dan Budaya
 Pelaksanaan Koordinasi di
 Bidang Ketahanan Ekonomi,
 Sosial, Budaya dan Fasilitasi
 Pencegahan Penyalagunaan
-8 01 8.01.0.00.0.00.01.0000 05 2.01 64 2.709.788.909 0 0 0 2.709.788.909 4.381.388.909 0 4.381.388.909
-Narkotika, Fesilitasi 1.671.600,000
+8 01 8.01.0.00.0.00.01.0000 05 2.01 64 2.709.788.909 0 0 0 2.709.788.909 4.381.388.909 0 4.381.388.909 1.671.600,000
+Narkotika, Fesilitasi
 Kerukunan Umat Beragama
 dan Penghayat Kepercayaan
 di Daerah
 PROGRAM PENINGKATAN
 KEWASPADAAN NASIONAL
-8 01 8.01.0.00.0.00.01.0000 06 DAN PENINGKATAN KUALITAS 1.498.476.054 0 0 0 1.498.476.054 1.485.788.233 0
-0 1.485.788.233 (12.,687.821)
+8 01 8.01.0.00.0.00.01.0000 06 DAN PENINGKATAN KUALITAS 1.498.476.054 0 0 0 1.498.476.054 1.485.788.233 0 0 1.485.788.233 (12.,687.821)
 DAN FASILITASI PENANGANAN
 KONFUK SOSIAL
 Perumusan Kebijakan Teknis
 dan Pelaksanaan Pemantapan
-8 01 8.01.0.00.0.00.01.0000 06 2.01 1.498,476.054 0 0 0 1.498.476.054 1.485.788.233
-Kewaspadaan Nasional dan 0 0 0 1.485.788.233 (12.687,821)
+8 01 8.01.0.00.0.00.01.0000 06 2.01 1.498,476.054 0 0 0 1.498.476.054 1.485.788.233 0 0 0 1.485.788.233 (12.687,821)
+Kewaspadaan Nasional dan
 Penanganan Konfik Sosial
 Pelaksanaan Koordinasi di
 Bidang Kewaspadaan Dini,
@@ -28094,8 +28076,7 @@ Kerjasəma Intelijen,
 Pemantauan Orang Asing,
 Tenaga Kerja Asing dan
 Lembaga Asing,
-8 01 8.01.0.00.0.00.01.0000 06 2.01 64 1.498,476.054 0 0 0 1.498.476.054 1.485.788.233
-0 0 1.485.788.233 (12.687.821)
+8 01 8.01.0.00.0.00.01.0000 06 2.01 64 1.498,476.054 0 0 0 1.498.476.054 1.485.788.233 0 0 1.485.788.233 (12.687.821)
 Kewaspadaan Perbatasan
 Antar Negara, Fasilitasi
 Kelembagaan Bidang
@@ -43076,26 +43057,21 @@ RINNY TAMUNTUAN
 Lampiran XIII a : Rancangan Peraturan Daerah
 Kabupaten Kepulauan Snghihe
 KABUPATEN KEPULAUAN SANGIHE Nomor : 5 TAHUN 2022
-DAFTAR PERKIRAAN PENAMBAHAN DAN PENGURANGAN ASET TETAP DAERAH Tanggal : 2 Nopember 2022
+Tanggal : 2 Nopember 2022
+DAFTAR PERKIRAAN PENAMBAHAN DAN PENGURANGAN ASET TETAP DAERAH
 KABUPATEN KEPULAUAN SANGIHE TAHUN ANGGARAN 2022
-NO Nama Aset Saldo pada akhir Perkiraan penambahan Perkiraan pengurangan perkiraan saldo pada
-Jenis Aset
+Saldo pada akhir Perkiraan penambahan Perkiraan pengurangan perkiraan saldo pada
+NO Nama Aset Jenis Aset
 tahun T-2 tahun T-1 tahun T-1 akhir tahun T-1
-1 2 3 4 5
-6 7=4+5-6
-1 Tanah Tanah 147.235.137.037,64
-3.266.887.732,10 3.374.055.432,10 147.127.969.337,64
-2 Peralatan dan Mesin Peralatan dan Mesin 382.263.822.712,45 45.225.386.525,85
-36.021.427.048,85 391.467.782.189,45
-3 Gedung dan Bangunan Gedung dan Bangunan 480.659.674.810,24 58.797.933.346,00
-7.737.467.406,00 531.720.140.750,24
+1 2 3 4 5 6 7=4+5-6
+1 Tanah Tanah 147.235.137.037,64 3.266.887.732,10 3.374.055.432,10 147.127.969.337,64
+2 Peralatan dan Mesin Peralatan dan Mesin 382.263.822.712,45 45.225.386.525,85 36.021.427.048,85 391.467.782.189,45
+3 Gedung dan Bangunan Gedung dan Bangunan 480.659.674.810,24 58.797.933.346,00 7.737.467.406,00 531.720.140.750,24
 Jalan, Irigasi dan
-4 Jalan, Irigasi dan Jaringani 927.229.497.415,25 55.503.471.611,00
-Iaringani 23.820.000,00 982.709.149.026,25
-5 Lainnya Lainnya 23.813.784.746,20 1.351.415.325,00 2.413.919.110,00
-22.751.280.961,20
-JUMLAH 1.961.201.916.721,78 164.145.094.539,95 49.570.688.996,95
-2.075.776.322.264,78
+4 Jalan, Irigasi dan Jaringani 927.229.497.415,25 55.503.471.611,00 23.820.000,00 982.709.149.026,25
+Iaringani
+5 Lainnya Lainnya 23.813.784.746,20 1.351.415.325,00 2.413.919.110,00 22.751.280.961,20
+JUMLAH 1.961.201.916.721,78 164.145.094.539,95 49.570.688.996,95 2.075.776.322.264,78
 PJ. BUPATI KEPUKAUAN SANGIHE
 RINN TAMATTAN
 532
@@ -43127,8 +43103,8 @@ TAHUN ANGGARAN 2022
 Jumlah Sisa Anggaran yang Dianggarkan
 Jumlah Anggaran T-1 (Rp)
 dalam Tahun Ini (Rp)
-No. Nama SKPD Jumlah Realisasi Sampai
-Nama Sub Kegiatan Lokasi Sub Kegiatan
+Jumlah Realisasi Sampai
+No. Nama SKPD Nama Sub Kegiatan Lokasi Sub Kegiatan
 Dengan Akhir TA T-1 (Rp)
 Perubahan Perubahan APBD TA
 APBD TA T-1 APBD TA T

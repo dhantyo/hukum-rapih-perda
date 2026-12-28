@@ -6,8 +6,10 @@ bpk_url: https://peraturan.bpk.go.id/Download/215788/2051523417-4_-perda-4-retri
 sha256: b3a919861cf64b35add417326d3ab42228c1d71d26e1e4324b1edf0032488cef
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 28
+sheets: {1: 28, 2: 40, 3: 38, 4: 31, 5: 39, 6: 37, 7: 31, 8: 26, 9: 33, 10: 30, 11: 27, 12: 30, 13: 38,
+  14: 29, 15: 29, 16: 28, 17: 28, 18: 33, 19: 28, 20: 32, 21: 43, 22: 31, 23: 31, 24: 33, 25: 11, 26: 31}
 quality:
   words: 7270
   known: 0.983
