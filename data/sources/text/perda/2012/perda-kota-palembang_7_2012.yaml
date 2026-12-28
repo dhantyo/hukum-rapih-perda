@@ -6,16 +6,21 @@ bpk_url: https://peraturan.bpk.go.id/Download/226286/PERDA-KOTA-PALEMBANG-NO.7-T
 sha256: 21be6571fac9ea76d0d84f1cb51023b71d2fcc57b10ea3609940ff5874e4f8aa
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 6
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6]
+  head_cut: []
+  edge_rows: {}
 quality:
-  words: 906
-  known: 0.717
-  low_pages: [1, 4]
-  doubtful_pages: []
-  blank_pages: [6]
+  words: 907
+  known: 0.971
+  low_pages: []
+  doubtful_pages: [5]
+  blank_pages: []
   maps: []
   languages: {}
-verdict: poor
-problems: [72% of the words are known, 'page 1: under 70% of its words known', 'page 4: under 70% of its
-    words known', 'page 6: a picture and no text']
+verdict: ok
+problems: []

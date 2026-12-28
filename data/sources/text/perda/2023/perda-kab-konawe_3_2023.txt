@@ -5476,8 +5476,8 @@ Cerobong 350.000/m² 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 13. Konstruksi 350.000/m² 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 menara air
 14. Konstruksi Tugu 40.000/m² 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-monument 0,65 x50% = 0,325 0,45 x50% = 0,225
-Patung 40.000/m² 1,00
+monument
+Patung 40.000/m² 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 Di dalam persil 40.000/m² 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 Di luar persil 40.000/m² 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 15. Konstruksi Instalasi listrik 40.000/ma 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
@@ -5538,8 +5538,7 @@ kelipatannya)
 antena radio
 Ketinggian 25- 350.000/unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 1) Standing 50 m
-Ketinggian 51- 350.000/unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-tower
+tower Ketinggian 51- 350.000/unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 dengan 75 m
 konstruksi Ketinggian 76- 350.000/unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 3-4 kaki: 100 m
@@ -5579,7 +5578,8 @@ diatas 50 m
 bahan bakar
 Pekerjaan 1) Saluran 15.000/m 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 drainase (dalam 2) Kolam 40.000/ma 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
-persil) tampung
+persil)
+tampung
 Ketinggian 80.000/unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225
 101-125 m
 Ketinggian 80.000/unit 1,00 0,65 x50% = 0,325 0,45 x50% = 0,225

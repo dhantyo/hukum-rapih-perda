@@ -2594,17 +2594,13 @@ v. Pelayanan Gizi
 Tarif Kelas Tarif Kelas Tarif Kelas Tarif Kelas Keteranga
 No Jenis Pelayanan
 III (Rp) II (Rp) I (Rp) VIP (Rp) n
-1 Diet Rendah 15.000 20.000 25.000 30.000
-/makan
+1 Diet Rendah 15.000 20.000 25.000 30.000 /makan
 Garam
-2 Diet Rendah 15.000 20.000 25.000 30.000
-/makan
+2 Diet Rendah 15.000 20.000 25.000 30.000 /makan
 Serat
 3 Diet Biasa 15.000 20.000 25.000 30.000 /makan
-4 Diet Cair 12.000 17.000 22.000 27.000
-/makan
-5 TKTP 12.500 17.500 22.500 27.500
-/makan
+4 Diet Cair 12.000 17.000 22.000 27.000 /makan
+5 TKTP 12.500 17.500 22.500 27.500 /makan
 6 Snack 4.000 9.000 14.000 19.000 /snack
 Air Panas 1.000 2.000 3.000 5.000 /termos
 w. Pelayanan Konsultasi Khusus
@@ -2646,20 +2642,21 @@ Kelas I, II, III (Infeksius) 11.000 /hari
 Ruang Bersalin (Infeksius) 12.000 /hari
 bb. Pemakaian Mobil Ambulance
 Jarak Tarif (Rp)
-Dengan
-Dengan Pendamping Dokter
+Dengan Dengan Pendamping Dokter
 Pendamping
 Umum
 Paramedis
 <10 km 60.000 70.000
->10 km 70.000+ 80.000+
+70.000+ 80.000+
+>10 km
 3.000/km 3.000/km
 
 cc. Pemakaian Mobil Jenazah
 1) Dalam wilayah Kabupaten Kupang
 Jarak Tarif (Rp)
 <10 km 45.000
->10 km 60.000+
+>10 km
+60.000+
 1.500/km
 Pemakaman 100.000
 2) Keluar Wilayah Kabupaten Kupang
@@ -2672,8 +2669,8 @@ dd. Pelayanan Farmasi
 Kategori Tarif (Rp)
 Harga obat/bahan sesuai faktur terakhir 125 %
 2. RETRIBUSI PELAYANAN KESEHATAN DI PUSAT KESEHATAN MASYARAKAT (PUSKESMAS)
-Tarif Retribusi
-No Jenis Pelayanan
+No Tarif Retribusi
+Jenis Pelayanan
 (Rp)
 12 0 0
 1 Rawat jalan:

@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/335191/Perbup%20Kab.%20Banyumas%20
 sha256: 6c507f2ce32f7898ba7bf17c394fb4fdd7b1c2bb321c9083b987df0a89e2243b
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 9
 ocr:
   engine: indra
