@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/250907/Perda%20Tapanuli%20Tengah%2
 sha256: 13ab2d086f76598f203840669255d09497703c19f8241b5d9a85074f6b82a672
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 13
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  pages: [1, 2, 3, 4, 5, 6, 11, 12, 13]
   head_cut: []
   edge_rows: {}
 quality:

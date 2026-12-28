@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/214428/152054481-perda-7-tahun-200
 sha256: f5dc64afef4f555ac9db1fb9b1ea81f679e238f4df1b10a0318ed8713166c52f
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 5
+sheets: {2: 30, 3: 32, 4: 24}
 quality:
   words: 799
   known: 0.985

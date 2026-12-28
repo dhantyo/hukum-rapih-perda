@@ -49,8 +49,8 @@ PULAU
 24 Pulau Dudepo Gorontalo Utara 00°52'27.99" U 122°47'56.00" T
 25 Pulau Mohinggito Gorontalo Utara 00°55'25.38" U 122°52'32.63" T
 26 Pulau Mongaila Gorontalo Utara 00°53'02.00" U 122°44'27.54" T
-KEPALA BIRO KADIS SEKDA
-ASISÇEN
+KEPALA BIRO KADIS
+ASISÇEN SEKDA
 HUKUM
 
 JUMLAH
@@ -84,8 +84,8 @@ PULAU
 52 Pulau Duyonumo Gorontalo Utara 00°59'17.61" U 122°31'26.02" T
 53 Pulau Hokimu Gorontalo Utara 00°51'20.30" U 122°53'55.13" T
 54 Pulau Huha Gorontalo Utara 00°59'06.17" U 122°55'56.00" T
-KEPALA BIRO 18
-ASISTEN SEKDA
+KEPALA BIRO
+18 ASISTEN SEKDA
 HUKUM PKP
 
 JUMLAH
@@ -119,7 +119,8 @@ PULAU
 80 Pulau Burung Kecil Pohuwato 00°32'29.00" U 121°31'30.00" T
 81 Pulau Putia Pohuwato 00°32'33.13" U 121°36'54.50" T
 82 Pulau Oluwo Pohuwato 00°28'57.28" U 122°06'52.79" T
-KEPALA BIRO KADIS ASISŞEN SKA
+KEPALA BIRO KADIS
+ASISŞEN SKA
 HUKUM 77
 
 JUMLAH
@@ -179,8 +180,7 @@ PULAU
 Pj. G/BERNUR GORONTALO
 RUDY SALAHUDBIN
 KEPALA BIRO KADIS
-ASISTEN QEKDA
-Hukum
+Hukum ASISTEN QEKDA
 2
 
 LAMPIRAN II
@@ -436,35 +436,34 @@ HUUM PUP R-PKP
 2. Kawasan Pencadangan Konservasi di Laut
 Lokasi
 Koordinat Pemanfaatan Ruang
-Kab/Kota Nama Luas Ketentuan
-Kode Perairan
-Rencana Pola Zona
-Objek/Topo (ha) Khusus
+Rencana Pola Kode Perairan Kab/Kota Nama Luas Ketentuan
 Zona
-Ruang Long (x)
-nimi Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
+Zona Objek/Topo (ha) Khusus
+Ruang
+nimi Long (x)
+Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (BT)
-Gorontalo KK Sumalata 14.317, 122923" 107' 53.003” Arahan zonasi dengan Arahan zonasi dengan Arahan zonasi dengan Kawasan Khusus
-Konservasi KK-01 Laut
+Konservasi KK-01 Laut Gorontalo KK Sumalata 14.317, 122923" 107' 53.003” Arahan zonasi dengan Arahan zonasi dengan Arahan zonasi dengan Kawasan Khusus
 Sulawesi Utara 73 31.072" memperhatikan: memperhatikan: memperhatikan: Migrasi Satwa
 Pemanfaatan ruang Usaha wisata edukasi pengambilan terumbu
 untuk penanaman Usaha wisata selam karang.
 tanaman bakau dan Usaha wisata memancing Penangkapan ikan
-KK-02 Laut Gorontalo KK 2,095.2 122* 13' 1" 3' 58.418" nipah Usaha wisata selancar dengan kapasitas kapal 2
+KK-02 Laut Gorontalo KK 2,095.2 122* 13' 1" 3' 58.418" nipah Usaha wisata selancar
+dengan kapasitas kapal 2
 Sulawesi Utara Tolinggula 9 23.325" Pemanfaatan ruang Usaha wisata olahraga 30GT.
 untuk Budidaya tirta Budidaya Ikan hasil
 mangrove Usaha dermaga wisata rekayasa genetic
 Pemanfaatan ruang Usaha kegiatan hiburan Penangkapan ikan
 KK-03 Teluk Pohuwato KK 8,584.8 121* 26' 0° 24' 22.065"
 untuk Perlindungan dan rekreasi menggunakan pukat hela
-Tomini Maruangi 4 25.455" Usaha wisata ekstrim
-keanekaragaman hayati (trawis), payang,
-Mabasar (beresiko tinggi cantrang, jaring lampara,
-Pemanfaatan ruang
+Tomini Maruangi 4 25.455"
+keanekaragaman hayati Usaha wisata ekstrim (trawis), payang,
+Mabasar
+Pemanfaatan ruang (beresiko tinggi cantrang, jaring lampara,
 untuk Penyelamatan Usaha angkutan laut dogol, dan sejenisnya
 dan perlindungan wisata dalam negeri Penangkapan ikan
-Iingkungan Usaha angkutan laut menggunakan seine net
-KK-04 Teluk Pohuwato KK 2,984.0 121° 38' * 29' 55.395"
+* 29' 55.395" Iingkungan Usaha angkutan laut menggunakan seine net
+KK-04 Teluk Pohuwato KK 2,984.0 121° 38'
 internasional wisata dan sejenisnya
 Tomini Olinggobe 9 31.534"
 Usaha jasa perjalanan Penangkapan ikan
@@ -476,8 +475,8 @@ Tomini 1 18.953" Usaha wisata tontonan menggunakan Pancing
 Usaha wisata berenang rawe Dasar
 Usaha wisata alam Penangkapan ikan
 perairan menggunakan Long line
-Teluk Boalemo KK Monduli 7,385.0 122° 11' O° 26' 13.258" Kawasan Khusus
-KK-06 Jasa Wisata Tirta (bahari) (rawai Tuna)
+KK-06 Teluk Boalemo KK Monduli 7,385.0 122° 11' O° 26' 13.258" Kawasan Khusus
+Jasa Wisata Tirta (bahari) (rawai Tuna)
 Tomini 4 46.861" Mlgrasi Satwa
 Pengambilan foto/video Tidakndiperbolehkan
 bawah laut Penangkapan ikan
@@ -500,16 +499,14 @@ HUGUM PUP-PKP
 
 Lokasi
 Koordinat Pemanfaatan Ruang
-Kode Kab/Kota Nama Luas Ketentuan
-Perairan
+Kode Perairan Kab/Kota Nama Luas Ketentuan
 Rencana Pola Zona
-Objek/Topo (he) Khusus
-Zona
-Ruang Long (x)
-nimi Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
+Zona Objek/Topo (he) Khusus
+Ruang
+nimi Long (x)
+Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (BT)
-Gorontalo KK 43,759. 122" 46' 0 59' 31.949" Penangkapan ikan Eksplorasi mineral logam, Kawasan Khusus
-KK-O8 Laut
+KK-O8 Laut Gorontalo KK 43,759. 122" 46' 0 59' 31.949" Penangkapan ikan Eksplorasi mineral logam, Kawasan Khusus
 Sulawesi Utara Gorontalo 62 36.612" dengan kapasitas kapal < mineral bukan logam, Mlgrasi Satwa
 Utara 10GT batuan, batubara,
 Penangkapan ikan mineral radioaktif
@@ -560,13 +557,13 @@ HU PUP
 
 Lokasi
 Koordinat Pemanfaatan Ruang
-Nama Luas Ketentuan
-Kode Perairan Kab/Kota
-Rencana Poia Zona
-Objek/Topo (ha) Khusus
+Kode Perairan Kab/Kota Nama Luas Ketentuan
+Rencana Poia
 Zona
-Ruang Long (x)
-nimi Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
+Zona Objek/Topo (ha) Khusus
+Ruang
+nimi Long (x)
+Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (BT)
 Hidup Berbendera Usaha pelayanan logistik
 Indonesia dan perbekalan kapal
@@ -619,13 +616,12 @@ HUKUM PUPR-PKP
 
 Lokasi
 Koordinat Pemanfaatan Ruang
-Nama Luas Ketentuan
-Kode Perairan Kab/Kota
+Kode Perairan Kab/Kota Nama Luas Ketentuan
 Rencana Poia Zona
-Objek/Topo (ha) Khusus
-Zona
-Ruang Long (x)
-nimi Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
+Zona Objek/Topo (ha) Khusus
+Ruang
+nimi Long (x)
+Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (BT)
 Pembangunan turap Operasi Kapal Angkutan
 (revetment) dan Penyeberangan Dalam
@@ -678,13 +674,12 @@ HUKUM PUPR РКР
 
 Lokasi
 Koordinat Pemanfaatan Ruang
-Nama Luas Ketentuan
-Kode Perairan Kab/Kota
+Kode Perairan Kab/Kota Nama Luas Ketentuan
 Rencana Pola Zona
-Objek/Topo (ha) Khusus
-Zona
-Ruang Long (x)
-nimi Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
+Zona Objek/Topo (ha) Khusus
+Ruang
+nimi Long (x)
+Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (BT)
 Kegiatan perbaikan atau
 pemeliharaan kapal/alat-
@@ -735,12 +730,12 @@ HUKUM PUPRPKP
 
 Lokasi
 Koordinat Pemanfaatan Ruang
-Nama Luas Ketentuan
-Kode Perairan Kab/Kota
-Rencana Pola Zona Khusus
-Zona Objek/Topo (ha)
-Ruang Long (x)
-nimi Lat (Y) (1U) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
+Kode Perairan Kab/Kota Nama Luas Ketentuan
+Rencana Pola Zona
+Zona Objek/Topo (ha) Khusus
+Ruang
+nimi Long (x)
+Lat (Y) (1U) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (BT)
 kegiatan dumping hasil
 pengerukan dasar
@@ -751,86 +746,70 @@ ASISTEN SEKDA
 HUKUM PUPR-PKP
 
 Lokasi Koordinat Pemanfaatan Ruang
-Ketentuan
-Nama Luas
-Zona Kode Zona Long (x) Lat (Y) Khusus
-Rencana Pola Perairan Kab/Kota Objek/Toponim Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
-(BT) (14)
-Ruang I
-Arahan zonasi dengan Arahan zonasi dengan Arahan zonasi dengan Ketentuan
-Kawasan Pariwisata
-Pariwisata memperhatikan: memperhatikan: memperhatikan: Khusus
-Pariwisata 0 48'
-Gorontalo 122° 50'
-Laut Sulawesi Mangrove 1.81 - Diperbolehkan Usaha Usaha wisata selam Pengambilan terumbu Pertambangan
-KPU-W-01
+Nama Ketentuan
+Zona Kode Zona Luas Long (x) Lat (Y)
+Rencana Pola Khusus
+Perairan Kab/Kota Objek/Toponim Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
+Ruang (BT) (14)
+I
+Kawasan Pariwisata Arahan zonasi dengan Arahan zonasi dengan Arahan zonasi dengan Ketentuan
+Pariwisata Pariwisata memperhatikan: memperhatikan: memperhatikan: Khusus
+Gorontalo 122° 50' 0 48'
+KPU-W-01 Laut Sulawesi Mangrove 1.81 - Diperbolehkan Usaha Usaha wisata selam Pengambilan terumbu Pertambangan
 Utara 32.599" 32.784"
-wisata edukasi Usaha wisata memancing karang Mineral dan
-Langge
+Langge wisata edukasi Usaha wisata memancing karang Mineral dan
 Diperbolehkan Usaha Usaha wisata selancar Pemungutan hasil hutan Batubara
 wisata olahraga tirta Usaha wisata ekstrim bukan kayu pada hutan Ketentuan
 - Diperbolehkan Usaha (beresiko tinggi) mangrove (madu; getah; Khusus
 Gorontalo Pariwisata Pulau 122* 31' 0° 59'
-Laut Sulawesi 4.24 dermaga wisata - Usaha angkutan laut wisata daun; buah dan biji; Pertambangan
-KPU-W-02
+KPU-W-02 Laut Sulawesi 4.24 dermaga wisata - Usaha angkutan laut wisata daun; buah dan biji; Pertambangan
 Utara Diyonumo 18.719" 17.310"
 - Diperbolehkan Usaha dalam negeri tanin; ikan; hasil hutan Mineral dan
 kegiatan hiburan dan - Usaha angkutan laut bukan kayu lainnya) Batubara
 rekreasi intenasional wisata Penangkapan ikan Ketentuan
 - Diperbolehkan Usaha - Usaha vila (cottage) di atas dengan kapasitas kapal Khusus
 jasa perjalanan wisata laut 10-30 GT Pertambangan
-Gorontalo Pariwisata Pulau 122* 52' 00 51' Penanaman tanaman Penangkapan ikan Mineral dan
-Laut Sulawesi 21.40 - Diperbolehkan Usaha
-KPU-W-03
-Utara Katialada 41.962" 54.629" dengan kapasitas kapal z Batubara
-wisata snorkeling bakau dan nipah
+Gorontalo Pariwisata Pulau 122* 52' 00 51'
+KPU-W-03 Laut Sulawesi 21.40 - Diperbolehkan Usaha Penanaman tanaman Penangkapan ikan Mineral dan
+Utara Katialada 41.962" 54.629"
+wisata snorkeling bakau dan nipah dengan kapasitas kapal z Batubara
 • Diperbolehkan Usaha - Budidaya mangrove 30GT
 wisata tontonan - Perlindungan Pembudidayaan ikan
 Usaha wisata berenang keanekaragaman hayati untuk kepentingan Ketentuan
 - Diperbolehkan Usaha - Penyelamatan dan industri Khusus
-Gorontalo Pariwisata 122° 40' 0° 54' wisata alam perairan perlindungan lingkungan Pengambilan sumber Pertambangan
-KPU-W-04 Laut Sulawesi 1.12
+Gorontalo Pariwisata 122° 40' 0° 54' wisata alam perairan perlindungan lingkungan Pengambilan sumber
+KPU-W-04 Laut Sulawesi 1.12 Pertambangan
 Utara Pantai Sogu 30.444" 50.328" Diperbolehkan Jasa - Penelitian kegiatan daya laut non ikan untuk Mineral dan
 Wisata Tirta (bahari) konservasi kepentingan ekonomi Batubara
 - Diperbolehkan - Pendidikan kegiatan Pembudidayaan sumber
-Ketentuan
-Pengambilan foto/video konservasi daya laut non ikan untuk
-Khusus Rawan
-bawah laut -  Survei dan/atau penelitian kepentingan ekonomi
-Diperbolehkan ilmiah Pengangkutan ikan hasil Bencana,
--
+Pengambilan foto/video konservasi daya laut non ikan untuk Ketentuan
+bawah laut -  Survei dan/atau penelitian kepentingan ekonomi Khusus Rawan
+- Diperbolehkan ilmiah Pengangkutan ikan hasil Bencana,
 Ketentuan
 Pembangunan Penangkapan ikan dengan budidaya dengan Kapal
-Khusus
-breakwater (pemecah kapasitas kapal <10GT Pengangkut Ikan Hidup
+breakwater (pemecah kapasitas kapal <10GT Pengangkut Ikan Hidup Khusus
 Gorontalo Pariwisata 123° 6' 00 55'
-Laut Sulawesi 84.14 Berbendera Indonesia Sempadan dan
-KPU-W-05 gelombang) Pelepasan jangkar
+KPU-W-05 Laut Sulawesi 84.14 gelombang) Pelepasan jangkar Berbendera Indonesia Sempadan dan
 Utara Pantai Minanga 34.639" 39.385"
-Ketentuan
-- Diperbolehkan Penggunaan galah untuk - Budidaya Ikan hasil
-Khusus
-Pembangunan turap mendorong perahu rekayasa genetik
+Diperbolehkan Penggunaan galah untuk - Budidaya Ikan hasil Ketentuan
+-
+mendorong perahu Khusus
+Pembangunan turap rekayasa genetik
 (revetment) dan - Usaha pembudidayaan - Pemasangan Keramba Pertambangan
-Mineral dan
-pembangunan groin ikan laut Jaring Apung
-- Pengambilan air laut untuk Pemasangan rumpon Batubara
-- Diperbolehkan
-perairan dalam Ketentuan
-pembudidayaan ikan
-Pemasangan rumpon Khusus
--  Pemasangan Pipa air laut
+ikan laut Mineral dan
+pembangunan groin Jaring Apung
+- Diperbolehkan - Pengambilan air laut untuk Pemasangan rumpon Batubara
+pembudidayaan ikan perairan dalam Ketentuan
+-  Pemasangan Pipa air laut Pemasangan rumpon Khusus
 Gorontalo Pariwisata 122° 41' D° 53'
-Laut Sulawesi 10.35 untuk pembudidayaan ikan perairan dangkal Pertambangan
-KPU-W-06
-Utara Pantai Monano 46.209" 31.357" Mineral dan
-- Usaha budidaya perikanan Pengangkutan ikan hasil
+KPU-W-06 Laut Sulawesi 10.35 untuk pembudidayaan ikan perairan dangkal Pertambangan
+Utara Pantai Monano 46.209" 31.357"
+- Usaha budidaya perikanan Pengangkutan ikan hasil Mineral dan
 terapung (jaring apung) penangkapan dengan Batubara
 -  Pengangkutan ikan hasil Kapal Pengangkut Ikan Ketentuan
 Pariwisata budidaya dengan Kapal Hidup Berbendera Khusus
 Gorontalo 122° 17' 1° O'
-Laut Sulawesi Pantai 33.89 nelayan kecil Indonesia Pertambangan
-KPU-W-07
+KPU-W-07 Laut Sulawesi Pantai 33.89 nelayan kecil Indonesia Pertambangan
 Utara 4.050" 20.940"
 Malangoso - Bongkar muat ikan Mineral dan
 Batubara
@@ -840,101 +819,92 @@ HUKUM PUPE PKP
 J.
 
 Lokasi Koordinat Pemanfaatan Ruang
-Ketentuan
-Nama
-Zona Kode Zona Luas Long (x) Let (V) Khusus
-Rencana Pola Perairan Kab/Kota Objek/Toponim Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
-(BT) (LU)
-Ruang
+Nama Ketentuan
+Zona Kode Zona Luas Long (x) Let (V)
+Rencana Pola Khusus
+Perairan Kab/Kota Objek/Toponim Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
+Ruang (BT) (LU)
 Penelitian dan - Penangkapan ikan Ketentuan
 Pariwisata pengembangan perikanan menggunakan pukat hela Khusus
 Gorontalo 122° 56' 00 54'
-Laut Sulawesi Pantai 6.58 - Pembangunan FPSO (trowls), payang, Pertambangan
-KPU-W-08
+KPU-W-08 Laut Sulawesi Pantai 6.58 - Pembangunan FPSO (trowls), payang, Pertambangan
 Utara 48.498" 47.687"
 Molantandu (Floating Production cantrang, jaring lampara, Mineral dan
 Storage and Offloading) dogol, dan sejenisnya Batubara
 - Pembangunan PLTU Penangkapan ikan Ketentuan
 Pariwisata Pembangunan menggunakan Gill Net Khusus
 Gorontalo 122° 56' 0° 57'
-Laut Sulawesi Pantai Mutiara 42.79 anjungan/platform migas (Jaring insang) dan Pertambangan
-KPU-W-09
+KPU-W-09 Laut Sulawesi Pantai Mutiara 42.79 anjungan/platform migas (Jaring insang) dan Pertambangan
 Utara 38.332" 41.582"
-- Pembangunan Floating sejenisnya Mineral dan
-Laut
+Laut - Pembangunan Floating sejenisnya Mineral dan
 Storage Offloading (FSO) Penangkapan ikan Batubara
 Pembangunan Fasilitas menggunakan seine net Ketentuan
 Terapung (Floating Facility) dan sejenisnya Khusus
-Gorontalo Pariwisata 122° 53' 00 53' Penangkapan ikan
-Laut Sulawesi 8.54 Migas: Mooring Pertambangan
-KPU-W-10
-Utara Pantaí Balabatu 18.078" 25.720" menggunakan Long bag Mineral dan
-- Pembangunan,
+Gorontalo Pariwisata 122° 53' 00 53'
+KPU-W-10 Laut Sulawesi 8.54 Migas: Mooring Penangkapan ikan Pertambangan
+Utara Pantaí Balabatu 18.078" 25.720"
+- Pembangunan, menggunakan Long bag Mineral dan
 pemindahan, dan/atau set net (jaring kantong Batubara
 pembongkaran bangunan besar) Ketentuan
 atau instalasi Penangkapan ikan Khusus
-Gorontalo Pariwisata Pulau 175.2 122° 55' 0 59' Penanaman kabel menggunakan Pancing
-Laut Sulawesi Pertambangan
-KPU-W-11
-Utara Huha 3 59.695" 3.546" Pembangunan kabel rawe Dasar
-- Mineral dan
+Gorontalo Pariwisata Pulau 175.2 122° 55' 0 59'
+KPU-W-11 Laut Sulawesi Penanaman kabel menggunakan Pancing Pertambangan
+Utara Huha 3 59.695" 3.546"
+- Pembangunan kabel rawe Dasar Mineral dan
 telekomunikasi Local Port Penangkapan ikan Batubara
 Service (LPS) menggunakan Long line Ketentuan
 Penanaman dan atau (rawai Tuna) Khusus
-Pariwisata 122° 27' ° 30' pemancangan kabel atau Penangkapan ikan
-Teluk Tomini Boalemo 12.48 Pertambangan
-KPU-W-12
-Pantai Langala 42.544" 21.293" tiang serta sarana di laut menggunakan Pole dan
-Mineral dan
+Pariwisata 122° 27' ° 30'
+KPU-W-12 Teluk Tomini Boalemo 12.48 pemancangan kabel atau Penangkapan ikan Pertambangan
+Pantai Langala 42.544" 21.293"
+tiang serta sarana di laut menggunakan Pole dan Mineral dan
 - Pembangunan Sarana line Batubara
 Bantu Navigasi Pelayaran Penangkapan ikan Ketentuan
 (SBNP) menggunakan Bagan Khusus
 Pariwisata 122" 39' 00 30' Penetapan tempat labuh Apung
-Teluk Tomini Gorontalo 9.38 Pertambangan
-KPU-W-13
+KPU-W-13 Teluk Tomini Gorontalo 9.38 Pertambangan
 Pantai Bilato 48.002" 45.704" - Penetapan alur pelayaran Kegiatan pengujian kapal
 Mineral dan
 dari dan ke pelabuhan perikanan/perahu ikan Batubara
 -  Pembangunan dermaga bermotor
 Ketentuan
 perikanan Eksplorasi mineral logam, Khusus KKOP,
-- Pembangunan tambatan mineral bukan logam, Ketentuan
-Pariwisata
+- Pembangunan tambatan mineral bukan logam,
+Pariwisata Ketentuan
 perahu batuan, batubara, Khusus Rawan
 Pantai Pohon 121° 57' 0 27'
-KPU-W-14 Teluk Tomini Pohuwato 30.51 Pembangunan dan mineral radioaktif Bencana dan
-Cinta Pohuwato 22.034" 1.894"
-pengoperasian Jetty Pengangkutan minerai Ketentuan
-Timur
+KPU-W-14 Teluk Tomini Pohuwato 30.51 Pembangunan dan mineral radioaktif
+Cinta Pohuwato 22.034" 1.894" Bencana dan
+pengoperasian Jetty Pengangkutan minerai
+Timur Ketentuan
 Pengembangan Reklamasi logam, mineral bukan Khusus
-di KPU-W-42 logam, batuan, batubara, Sempadan
+di KPU-W-42 logam, batuan, batubara,
+Sempadan
 Kegiatan penerbangan di mineral radioaktif
 Ketentuan
 atas alur kepulauan Pengerukan perairan
 Pariwisata Khusus
 122° 0' 0° 27' Usaha pelayanan jasa dengan capital dredging
-Pohuwato Pantai Tanjung 7.24 Pertambangan
-KPU-W-15 Teluk Tomini
+KPU-W-15 Teluk Tomini Pohuwato Pantai Tanjung 7.24 Pertambangan
 2.899" 35.201" pemanduan kapal. Pengerukan perairan laut
 Maleo Mineral dan
-dengan capital dredging Batubara
+dengan capital dredging
+Batubara
 KARO KADIS
 ASIŞTEN SENDA
 HUKUM PUPR-PKP
 11
 
 Lokasi Koordinat Pemanfaatan Ruang
-Ketentuan
-Nama Luas
-Zona Kode Zona Long (x) Lat (Y) Khusus
-Rencana Pola Perairan Kab/Kota Objek/Toponim Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
-(BT) (LU)
-Ruang
+Nama Ketentuan
+Zona Kode Zona Luas Long (x) Lat (Y)
+Rencana Pola Tidak Diperbolehkan Khusus
+Perairan Kab/Kota Objek/Toponim Diperbolehkan Diperbolehkan dengan syarat
+Ruang (BT) (LU)
 - Pembangunan dan yang memotong material Ketentuan
 pengoperasian terminal karang dan/atau batu Khusus
 Pariwisata 121° 28' 0 28'
-Teluk Tomini Pohuwato 16.79 khusus Eksploitasi (Operasi Pertambangan
-KPU-W-16
+KPU-W-16 Teluk Tomini Pohuwato 16.79 khusus Eksploitasi (Operasi Pertambangan
 Pantai Lalape 12.259" 44.931"
 -  Konstruksi Pertambangan Produksi) Batubara Mineral dan
 Garam Eksploitasi (Operasi Batubara
@@ -945,15 +915,12 @@ KPU-W-17 Teluk Tomini Pohuwato 32.38 Primer, Sekunder dan Pemurnian Mineral loga
 Pantai Pentadu 15.957" 39.273"
 pantai air) Pemasangan fasilitas
 - Pembangunan stasiun turbin generator energi
-Ketentuan
-pengisian bahan bakar Kegiatan Instalasi
-Pembangkit Listrik Khusus
-nelayan
+pengisian bahan bakar Kegiatan Instalasi Ketentuan
+nelayan Pembangkit Listrik Khusus
 Pariwisata 122° 0' 0 27'
 KPU-W-18 Teluk Tomini Pohuwato 3.46 Latihan militer Tenaga Arus Laut (PLTAL) Pertambangan
 Pantai Libuo 44.270" 55.129"
-Pemasangan fasilitas Mineral dan
-- Pembangunan
+- Pembangunan Pemasangan fasilitas Mineral dan
 Sarana/Prasarana mesin kalor Batubara
 Pertahanan/Keamanan/Ke Eksplorasi energi OTEC Ketentuan
 polisian Penetapan tempat alih Khusus Rawan
@@ -961,8 +928,7 @@ Penyediaan pipa air bersih muat antar kapal Bencana,
 bawah laut Pembangunan Kolam Ketentuan
 Pariwisata Penyediaan pipa migas dan pelabuhan untuk Khusus
 122" 11' 0° 28'
-Teluk Tomini Boalemo Pantai 32.04 energi bawah laut kebutuhan sandar dan Sempadan dan
-KPU-W-19
+KPU-W-19 Teluk Tomini Boalemo Pantai 32.04 energi bawah laut kebutuhan sandar dan Sempadan dan
 37.727" 34.435"
 Bolihutuo olah gerak kapal Ketentuan
 Pembangunan terminal Khusus
@@ -972,16 +938,14 @@ curah kering Batubara
 Pembangunan terminal Ketentuan
 Pariwisata curah CAIR Khusus
 124.7 122' 17' 0 26'
-Teluk Tomini Boalemo Pantai Pulo Pembangunan terminal Pertambangan
-KPU-W-20
+KPU-W-20 Teluk Tomini Boalemo Pantai Pulo Pembangunan terminal Pertambangan
 5 30.716" 52.584"
 Cinta Roro Mineral dan
 Pembangunan Tempat Batubara
 perbaikan kapal Ketentuan
 Penempatan kapal mati Khusus
 Pariwisata Pulau 122° 19 0° 27'
-Teluk Tomini Boalemo 8.75 Pembangunan TPI Pertambangan
-KPU-W-21
+KPU-W-21 Teluk Tomini Boalemo 8.75 Pembangunan TPI Pertambangan
 Molopinggulo 44.506" 23.719"
 Uji coba kapal Mineral dan
 Usaha pelayanan Batubara
@@ -992,11 +956,10 @@ KPU-W-22 Teluk Tomini Pohuwato Pantai Taman perikanan
 6 16.130" 17.731"
 Laut Pulau Bitila Usaha bongkar muat
 barang : pengemasan,
-Ketentuan
-penumpukan, dan
+penumpukan, dan Ketentuan
 Pariwisata Khusus
-penyimpanan di
-Bone 123° 16' 0 19'
+123° 16' 0 19' penyimpanan di
+Bone
 KPU-W-23 Teluk Tomini Pantai Pesisir 78.56 pelabuhan Pertambangan
 Bolango 10.819" 26.818"
 Bulawa Mineral dan
@@ -1006,34 +969,29 @@ ASISEN SEKDA
 HUKUM PUPS PKP
 
 Lokasi Koordinat Pemanfaatan Ruang
-Ketentuan
-Nama
+Nama Ketentuan
 Zona Kode Zona Luas Long (x) Lat (Y)
-Rencana Pola Tidak Diperbolehkan Khusus
-Perairan Kab/Kota Objek/Toponim Diperbolehkan Diperbolehkan dengan syarat
-(8T) (1U)
-Ruang
+Rencana Pola Khusus
+Perairan Kab/Kota Objek/Toponim Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
+Ruang (8T) (1U)
 Usaha tally mandiri : Ketentuan
 kegiatan cargodoring, Khusus
 Bone Pariwisata 123° 14' 0 20'
-Teluk Tomini 54.85 receiving/delivery, Pertambangan
-KPU-W-24
+KPU-W-24 Teluk Tomini 54.85 receiving/delivery, Pertambangan
 Bolango Pantai Uabanga 8.728" 42.139"
 stuffing, dan stripping Mineral dan
 peti kemas bagi Batubara
 kepentingannya sendiri. Ketentuan
 Pariwisata Pembangunan dan Khusus
 Bone 123° 27' 00 190
-Teluk Tomini Pantai 13.87 pengoperasian cement Pertambangan
-KPU-W-25
+KPU-W-25 Teluk Tomini Pantai 13.87 pengoperasian cement Pertambangan
 Bolango 56.972" 33.162"
 Moodoliu grinding plant dan Mineral dan
 cement packing plant Batubara
 Pariwisata Pengoperasian Pelabuhan
 Gugusan Pulau Pengumpan Regional dan
 181.5 122° 20' 00 29'
-Lokal
-KPU-W-26 Teluk Tomini Boalemo Asiangi, Pulau
+KPU-W-26 Teluk Tomini Boalemo Asiangi, Pulau Lokal
 4 54.681" 0.548"
 Lipodo dan Pengerukan di wilayah
 Pulau Biato perairan Pelabuhan
@@ -1058,24 +1016,21 @@ peralatan angkutan laut Batubara
 Pengelolaan (TUKS) di Ketentuan
 Pariwisata Pulau dalam DLKR/DLKP Khusus
 188.6 121° 34' 00 29'
-Teluk Tomini Pohuwato Pasigiogo pelabuhan utama dan Pertambangan
-KPU-W-29
+KPU-W-29 Teluk Tomini Pohuwato Pasigiogo pelabuhan utama dan Pertambangan
 15.437" 24.014"
 Bagian Utara pengumpan regional. Mineral dan
 Operasi Kapal Angkutan Batubara
 Penyeberangan Dalam Ketentuan
 Provinsi Khusus
 Gorontalo Pariwisata Pulau 135.4 122° 52' 00 53'
-Laut Sulawesi Penetapan rute pelayaran Pertambangan
-KPU-W-30
+KPU-W-30 Laut Sulawesi Penetapan rute pelayaran Pertambangan
 Utara Otiola Da'a 6 34.091" 0.769"
 internasional Mineral dan
 Kegiatan bongkar muat Batubara
 oleh kapal asing Ketentuan
 Pariwisata Kegiatan riset atau survei Khusus
 122" 21' 00 30'
-Pantai Pentadu 9.43 hidrografi oleh kapal Pertambangan
-KPU-W-31 Teluk Tomini Boalemo
+KPU-W-31 Teluk Tomini Boalemo Pantai Pentadu 9.43 hidrografi oleh kapal Pertambangan
 1.439" 16.794"
 Barat asing Mineral dan
 Batubara
@@ -1084,19 +1039,16 @@ ASISTEN  ŞEKDA
 HUKUM PUPR-PKP
 
 Lokasi Koordinat Pemanfaatan Ruang
-Ketentuan
-Nama Luas
-Zona Kode Zona Long (x) Lat (Y) Khusus
-Rencana Pola Perairan Objek/Toponim Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
-Kab/Kota
-(BT) (LU)
-Ruang
+Nama Ketentuan
+Zona Kode Zona Luas Long (x) Lat (Y)
+Rencana Pola Khusus
+Perairan Kab/Kota Objek/Toponim Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
+Ruang (BT) (LU)
 Kegiatan berlabuh Khusus
 jangkar kecuali dalam Sempadan dan
 Pariwisata keadaan force majeure Ketentuan
 122 21' 0 29'
-1.55 oleh kapal asing Khusus
-KPU-W-32 Teluk Tomini Boalemo Budaya Tanjung
+KPU-W-32 Teluk Tomini Boalemo Budaya Tanjung 1.55 oleh kapal asing Khusus
 4.958" 38.305"
 Bajo Pelatihan perang dengan Pertambangan
 menggunakan amunisi Mineral dan
@@ -1104,52 +1056,44 @@ oleh kapal asing Batubara
 Industri penggaraman Ketentuan
 Pariwisata Kegiatan pengumpulan, Khusus
 Bone 123° 24' " 18'
-Teluk Tomini Selam Tumbuh 44.92 pemanfaatan, Pertambangan
-KPU-W-33
+KPU-W-33 Teluk Tomini Selam Tumbuh 44.92 pemanfaatan, Pertambangan
 Bolango 17.865" 47.755"
 Mekar pengolahan, Mineral dan
 pembuangan, dan Batubara
 penimbunan limbah B3 Ketentuan
 Pariwisata Kegiatan pengumpulan, Khusus
 Bone 123° 17' 0 19
-Teluk Tomini Selam 38.95 pemanfaatan, Pertambangan
-KPU-W-34
+KPU-W-34 Teluk Tomini Selam 38.95 pemanfaatan, Pertambangan
 Bolango 45.962" 0.799"
-pengolahan, Mineral dan
-Mamungaa
+Mamungaa pengolahan, Mineral dan
 pembuangan, dan Batubara
 penimbunan limbah non Ketentuan
-B3 Khusus
-Pariwisata
-Bone 123° 19' " 18' Kegiatan Industri
-Teluk Tomini Selam 39.26 Pertambangan
-KPU-W-35
-Bolango 41.681" 38.651" Galangan Kapal dengan
-Mootinelo Mineral dan
+Pariwisata B3 Khusus
+Bone 123° 19' " 18'
+KPU-W-35 Teluk Tomini Selam 39.26 Kegiatan Industri Pertambangan
+Bolango 41.681" 38.651"
+Mootinelo Galangan Kapal dengan Mineral dan
 sistem Graving Dock Batubara
 Kapal Ketentuan
-Pembangunan industri Khusus
-Pariwisata
-Bone 123° 22' O' 18' yang terintegrasi dengan
-Teluk Tomini Selam Mootawa 14.52 Pertambangan
-KPU-W-36
-Bolango 9.615" 42.372" pelabuhan
-1 Mineral dan
+Pariwisata Pembangunan industri Khusus
+Bone 123° 22' O' 18'
+KPU-W-36 Teluk Tomini Selam Mootawa 14.52 yang terintegrasi dengan Pertambangan
+Bolango 9.615" 42.372"
+1 pelabuhan Mineral dan
 Kegiatan pembuatan Batubara
 kapal/alat terapung saja Ketentuan
 Kegiatan perbaikan atau Khusus
-Bone Pariwisata 123° 12' 0 22' pemeliharaan kapal/alat-
-Teluk Tomini 21.55 Pertambangan
-KPU-W-37
-Bolango Selam Tihu 55.397" 9.638" alat terapung saja;
-Mineral dan
+Bone Pariwisata 123° 12' 0 22'
+KPU-W-37 Teluk Tomini 21.55 pemeliharaan kapal/alat- Pertambangan
+Bolango Selam Tihu 55.397" 9.638"
+alat terapung saja; Mineral dan
 Kegiatan pembuatan Batubara
 mesin-mesin
 Ketentuan
-utama/pembantu; Khusus
+utama/pembantu;
+Khusus
 Gorontalo Pariwisata Pulau 123° 2' 00 56' Kegiatan pembuatan alat-
-Laut Sulawesi 85.75 Pertambangan
-KPU-W-38
+KPU-W-38 Laut Sulawesi 85.75 Pertambangan
 Utara Dokokayu 18.576" 53.872" alat perlengkapan lain
 Mineral dan
 yang khusus Batubara
@@ -1158,29 +1102,26 @@ Ketentuan
 kapal;
 Pariwisata Khusus
 122" 24' Or 30' Kegiatan pembuatan alat-
-Teluk Tomini Boalemo Pantai Ratu 28.50 Pertambangan
-KPU-W-39
+KPU-W-39 Teluk Tomini Boalemo Pantai Ratu 28.50 Pertambangan
 43.538" 8.728" alat maritim lainnya
 Boalemo Mineral dan
 Batubara
 KARO KADIS
-ASISTEN SEKDA
-HUKUM PUPR-PKP
+PUPR-PKP ASISTEN SEKDA
+HUKUM
 
 Lokasi Koordinat Pemanfaatan Ruang
-Ketentuan
-Nama Luas
-Zona Kode Zona Long (x) Lat (Y) Khusus
-Rencana Pola Perairan Kab/Kota Objek/Toponim Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
-(BT) (EU)
-Ruang
+Nama Ketentuan
+Zona Kode Zona Luas Long (x) Lat (Y)
+Rencana Pola Khusus
+Perairan Kab/Kota Objek/Toponim Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
+Ruang (BT) (EU)
 Kegiatan pekerjaan Ketentuan
 penyelaman (diving Khusus
 works dalam rangka Pertahanan
 Pariwisata industri maritim). dan Keamanan
 122° 54' 00 29'
-Teluk Tomini Gorontalo Pantai Karang 25.47 Kegiatan membantu dan Ketentuan
-KPU-W-40
+KPU-W-40 Teluk Tomini Gorontalo Pantai Karang 25.47 Kegiatan membantu dan Ketentuan
 18.440" 29.130"
 Putih pekerjaan teknis Khusus
 terhadap kapal-kapal Pertambangan
@@ -1190,65 +1131,53 @@ malapetaka Khusus
 Kegiatan pemindahan Sempadan dan
 Pariwisata muatan dan atau bahan Ketentuan
 121" 26' 0 28'
-17.56 bakar (cargo and fuel Khusus
-KPU-W-41 Teluk Tomini Pohuwato Budaya
+KPU-W-41 Teluk Tomini Pohuwato Budaya 17.56 bakar (cargo and fuel Khusus
 11.864" 15.124"
 Torosijae transferring) Pertambangan
 Penarikan (Towing) Mineral dan
 Pengapungan (refloating) Batubara
 Kegiatan budidaya biota Ketentuan
-laut untuk kepentingan Khusus
-Pariwisata
+Pariwisata laut untuk kepentingan Khusus
 Gorontalo 122° 31' 0 58'
-Laut Sulawesi Pantai Sumalata 11.42 industri Biofarmakologi Pertambangan
-KPU-W-42
+KPU-W-42 Laut Sulawesi Pantai Sumalata 11.42 industri Biofarmakologi Pertambangan
 Utara 32.198" 37.387"
-/Bíoteknologi Laut Mineral dan
-Waterpark
+Waterpark /Bíoteknologi Laut Mineral dan
 Pengintroduksian Batubara
 organisme hasil rekayasa Ketentuan
-genetika ke lingkungan Khusus
-Pariwisata
-Gorontalo 122" 56' ° 53' Pembangunan
-Laut Sulawesi Pantai 10.06 Pertambangan
-KPU-W-43
-Utara 3.993" 17.144" pembangkitan, transmisi, Mineral dan
-Botudidingga
+Pariwisata genetika ke lingkungan Khusus
+Gorontalo 122" 56' ° 53'
+KPU-W-43 Laut Sulawesi Pantai 10.06 Pembangunan Pertambangan
+Utara 3.993" 17.144"
+Botudidingga pembangkitan, transmisi, Mineral dan
 distribusi dan penjualan Batubara
-tenaga listrik Ketentuan
-KPU-W-44 Teluk Tomini Boalemo Pariwisata 10.27 122° 12' 0 28'
-43.492" Kegiatan Dumping Hasil Khusus
-Pantai Tapaa 43.167"
+KPU-W-44 Teluk Tomini Boalemo Pariwisata 10.27 122° 12' 0 28' tenaga listrik Ketentuan
+Pantai Tapaa 43.167" 43.492" Kegiatan Dumping Hasil Khusus
 Pengerukan Dasar Pertambangan
 Perairan Mineral dan
 Batubara
 KARO KADIS
-ASISPEN 5 - SEKDA
-HUKUM PUPR-PKP
+PUPR-PKP ASISPEN 5 - SEKDA
+HUKUM
 ਹ
 
 4. Kawasan Pengelolaan Ekosistem Pesisir
 Lokasi Koordinat
-Kode Ketentuan
-Rencana Pola Zona Luas
-Nama Khusus
-Zona Kab/Ko Long (x)
-Ruang Lat (Y) (W) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
-Perairan Objek/To
+Rencana Pola Kode Ketentuan
+Zona Nama Luas
+Zona Khusus
+Ruang Kab/Ko Long (x)
+Perairan Objek/To Lat (Y) (W) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 ta (BT)
 ponimi
-Pengelolan KPU- Teluk Pohuw Mangrove 12.22 122° 6' * 29' Arahan zonasi dengan Arahan zonasi dengan Arahan zonasi dengan
-Kawasan
-Ekosistem PEP-01 Tomini ato Paguat 59.872" 46.961" memperhatikan: memperhatikan: memperhatikan:
-Ekosistem
-Pemanfaatan ruang Usaha wisata memancing Usaha wisata selam
-Mangrove Pesisir
+Kawasan Pengelolan KPU- Teluk Pohuw Mangrove 12.22 122° 6' * 29' Arahan zonasi dengan Arahan zonasi dengan Arahan zonasi dengan
+Ekosistem Ekosistem PEP-01 Tomini ato Paguat 59.872" 46.961" memperhatikan: memperhatikan: memperhatikan:
+Mangrove Pesisir Pemanfaatan ruang Usaha wisata memancing Usaha wisata selam
 untuk Usaha wisata Usaha dermaga wisata Usaha wisata selancar
 edukasi Usaha kegiatan hiburan dan Usaha wisata olahraga
-Pohuw 36.44 121" 26' 0 28' Ketentuan
-KPU- Teluk Mangrove - Pemanfaatan ruang rekreasi tirta
-PEP-02 Tomini ato Torosiaje 27.511" 13.229" Khusus
-untuk Penanaman Usaha wisata ekstrim Usaha angkutan laut
+KPU- Teluk Pohuw Mangrove 36.44 121" 26' 0 28' rekreasi tirta Ketentuan
+- Pemanfaatan ruang
+PEP-02 Tomini ato Torosiaje 27.511" 13.229" untuk Penanaman Usaha wisata ekstrim Khusus
+Usaha angkutan laut
 tanaman bakau dan (beresiko tinggi) wisata dalam negeri Sempadan
 nipah Usaha angkutan laut Pengambilan terumbu
 Pemanfaatan ruang internasional wisata karang
@@ -1261,15 +1190,18 @@ Pemanfaatan ruang Usaha wisata snorkeling dengan kapasitas kapal
 untuk Penyelamatan Usaha wisata tontonan 10-30 GT
 dan perlindungan Usaha wisata berenang Penangkapan ikan
 lingkungan Usaha wisata alam perairan dengan kapasitas kapal 2
-KPU- Laut Goront Mangrove 28.90 122° 50' On 48' Pemanfaatan ruang Jasa Wisata Tirta (bahari) 30GT
-PEP-04 Sulawesi alo Langge 52.081" 17.402" untuk Penelitian Pengambilan foto/video Pelepasan jangkar
-Utara kegiatan konservasi bawah laut Penggunaan galah untuk
+KPU- Laut Goront Mangrove 28.90 122° 50' On 48' 30GT
+Pemanfaatan ruang Jasa Wisata Tirta (bahari)
+PEP-04 Sulawesi alo Langge 52.081" 17.402" untuk Penelitian Pengambilan foto/video
+Pelepasan jangkar
+Utara kegiatan konservasi bawah laut
+Penggunaan galah untuk
 -  Pemanfaatan ruang Penangkapan ikan dengan mendorong perahu
 untuk Pendidikan kapasitas kapal < 10GT Pembudidayaan ikan
-kegiatan konservasi Usaha pembudidayaan ikan untuk kepentingan Ketentuan
-KPU- Teluk Pohuw Mangrove 26.59 121° 55' 0° 26'
-Pemanfaatan ruang laut industry Khusus KKOP
-PEP-05 Tomini ato Buntulia 14.672" 42.806"
+Teluk Pohuw 121° 55' 0° 26' kegiatan konservasi Usaha pembudidayaan ikan untuk kepentingan
+KPU- Mangrove 26.59 Ketentuan
+42.806" Pemanfaatan ruang laut industry
+PEP-05 Tomini ato Buntulia 14.672" Khusus KKOP
 untuk Survei Pengambilan air laut untuk Usaha budidaya
 Barat
 dan/atau penelitian pembudidayaan ikan perikanan terapung
@@ -1292,13 +1224,11 @@ ASISPEN ŞEKDA
 H PUPR-PKP
 
 Lokasi Koordinat
-Ketentuan
-Rencana Pola Kode
-Zona Luas Khusus
-Nama
-Zona Long (x)
-Ruang Kab/Ko Diperbolehkan dengan syarat Tidak Diperbolehkan
-Perairan Objek/To Lot (Y) (LU) Diperbolehkan
+Rencana Pola Kode Ketentuan
+Zona Luas
+Zona Nama Khusus
+Ruang Kab/Ko Long (x)
+Perairan Objek/To Lot (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 ta (BT)
 ponimi
 Pembangunan, pemindahan, Budidaya Ikan hasil
@@ -1351,13 +1281,12 @@ ASISEN SEKDA
 HU M PUPR-PKP
 
 Lokasi Koordinat
-Ketentuan
-Kode
-Rencana Pola Zona Luas
-Nama Khusus
-Zona Kab/Ko Long (x)
-Ruang Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
-Perairan Objek/To Lat (Y) (LU)
+Kode Ketentuan
+Rencana Pola
+Zona Luas
+Zona Nama Khusus
+Ruang Kab/Ko Long (x)
+Perairan Objek/To Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 ta (BT)
 ponimí
 Eksplorasi mineral logam,
@@ -1622,30 +1551,24 @@ ASISEN ŞEKDA
 HUKUM PUPR-PKP
 
 5. Kawasan Permukiman
-Lokasi Ketentuan
+Lokasi
+Ketentuan
 Koordinat Pemanfaatan Rueng
-Khusus
-Kode Perairan Kab/Ko Nama Luas
+Kode Perairan Kab/Ko Nama Luas Khusus
 Rencana Pola Zona
-Zona ta Objek/To (ha)
-Ruang Long (x)
-ponimi Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
+Ruang Zona ta Objek/To (ha)
+ponimi Long (x)
+Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (8T)
-Pemukim 121° 26' 0 28' Arahan zonasi dengan Arahan zonasi dengan Arahan zonasi dengan Ketentuan
-Kawasan Kawasan KPU- Teluk Pohuw 7.29
-an Suku 11.567" 18.347" memperhatikan: memperhatikan: memperhatikan: khusus
-Permukiman Permukiman PM-01 Tomini ato
+Kawasan Kawasan KPU- Teluk Pohuw Pemukim 7.29 121° 26' 0 28' Arahan zonasi dengan Arahan zonasi dengan Arahan zonasi dengan Ketentuan
+Permukiman Permukiman PM-01 Tomini ato an Suku 11.567" 18.347" memperhatikan: memperhatikan: memperhatikan: khusus
 Bajo - Pemanfaatan ruang Usaha wisata memancing Usaha wisata selam Pertambangan
-untuk Usaha wisata Usaha wisata ekstrim Usaha wisata selancar Mineral dan
-Torosiaje
+Torosiaje untuk Usaha wisata Usaha wisata ekstrim Usaha wisata selancar Mineral dan
 edukasi (beresiko tinggi) Usaha wisata olahraga Batubara
-122° 21' * 29' Pemanfaatan ruang Usaha angkutan laut wisata tirta Ketentuan
-KPU- Teluk Boalem Pemukim 103.88
-an Suku 32.113" 3.419" untuk Usaha dalam negeri Pengambilan terumbu Khusus
-PM-02 Tomini o
+KPU- Teluk Boalem Pemukim 103.88 122° 21' * 29' Pemanfaatan ruang Usaha angkutan laut wisata tirta Ketentuan
+PM-02 Tomini o an Suku 32.113" 3.419" untuk Usaha dalam negeri Pengambilan terumbu Khusus
 Bajo dermaga wisata Usaha angkutan laut karang Sempadan dan
-Pemanfaatan ruang internasional wisata Penangkapan ikan Ketentuan
-Tilamuta
+Tilamuta Pemanfaatan ruang internasional wisata Penangkapan ikan Ketentuan
 untuk Usaha Usaha jasa perjalanan wisata dengan kapasitas kapal Khusus
 kegiatan hiburan dan Usaha vila (cottage) di atas 10-30 GT Pertambangan
 rekreasi laut Penangkapan ikan Mineral dan
@@ -1909,53 +1832,42 @@ KARO KADIS
 ASISTEN SEKDA
 HUUM PUPR-PKP
 
-Lokasi Ketentuan
+Lokasi
+Ketentuan
 Koordinat Pemanfaatan Ruang
-Khusus
-Kode Perairan Kab/Ko Nama Luas
+Kode Perairan Kab/Ko Nama Luas Khusus
 Rencana Pola Zona
 Zona ta Objek/To (ha)
-Ruang Long (x)
-ponimi Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
+Ruang
+ponimi Long (x)
+Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (BT)
 6. Kawasan Pergaraman
 Lokasi
 Koordinat Pemanfaatan Ruang
-Perairan Nama Luas Ketentuan
-Kode Kab/Ko
-Rencana Pola Zona
-Khusus
-Zona ta Objek/To (ha)
-Ruang Long (x)
-ponimi Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
+Kode Perairan Kab/Ko Nama Luas Ketentuan
+Rencana Pola
+Zona
+Zona ta Objek/To (ha) Khusus
+Ruang
+ponimi Long (x)
+Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (BT)
-Pohuw Kawasan 169.70 121° 45' 0° 27' Arahan zonasi dengan Arahan zonasi dengan Arahan zonasi dengan Ketentuan
-Kawasan Pergaraman KPU- Teluk
-Tomini 8.824" 40.419" memperhatikan: memperhatikan: memperhatikan: khusus KKOP
-Pergaraman GR-01 ato Pergaram
--  Pemanfaatan ruang Usaha wisata selam Usaha angkutan laut dan Ketentuan
-an Rakyat
-untuk Usaha wisata Usaha wisata memancing wisata dalam negeri khusus
-Siduwong
-edukasi Usaha wisata selancar Usaha angkutan laut Pertambangan
-e
+Kawasan Pergaraman KPU- Teluk Pohuw Kawasan 169.70 121° 45' 0° 27' Arahan zonasi dengan Arahan zonasi dengan Arahan zonasi dengan Ketentuan
+Pergaraman GR-01 Tomini ato Pergaram 8.824" 40.419" memperhatikan: memperhatikan: memperhatikan: khusus KKOP
+an Rakyat -  Pemanfaatan ruang Usaha wisata selam Usaha angkutan laut dan Ketentuan
+Siduwong untuk Usaha wisata Usaha wisata memancing wisata dalam negeri khusus
+e edukasi Usaha wisata selancar Usaha angkutan laut Pertambangan
 - Pemanfaatan ruang Usaha wisata olahraga tirta internasional wisata Mineral dan
 untuk Penanaman Usaha dermaga wisata Usaha jasa perjalanan Batubara
-36.88 121° 30' 0 31' tanaman bakau dan Usaha kegiatan hiburan dan wisata Ketentuan
-KPU- Teluk Pohuw Kawasan
-Tomini 53.622" 40.275" nipah rekreasi Pengambilan terumbu khusus
-GR-02 ato Pergaram
-Pemanfaatan ruang Usaha wisata ekstrim karang Pertambangan
-an Rakyat
-untuk Budidaya (beresiko tinggi) Pemungutan hasil hutan Mineral dan
-Popayato
+KPU- Teluk Pohuw Kawasan 36.88 121° 30' 0 31' tanaman bakau dan Usaha kegiatan hiburan dan wisata Ketentuan
+GR-02 Tomini ato Pergaram 53.622" 40.275" nipah rekreasi Pengambilan terumbu khusus
+an Rakyat Pemanfaatan ruang Usaha wisata ekstrim karang Pertambangan
+Popayato untuk Budidaya (beresiko tinggi) Pemungutan hasil hutan Mineral dan
 Timur mangrove Usaha vila (cottage) di atas bukan kayu pada hutan Batubara
-Kawasan 28.64 121" 31' 0* 30' Pemanfaatan ruang laut mangrove (madu; getah; Ketentuan
-KPU- Teluk Pohuw
-3.624" 43.756" untuk Perlindungan Usaha wisata snorkeling daun; buah dan biji; khusus
-GR-03 Tomini ato Pergaram
-keanekaragaman Usaha wisata tontonan tanin; ikan; hasil hutan Pertambangan
-an
+KPU- Teluk Pohuw Kawasan 28.64 121" 31' 0* 30' Pemanfaatan ruang laut mangrove (madu; getah; Ketentuan
+GR-03 Tomini ato Pergaram 3.624" 43.756" untuk Perlindungan Usaha wisata snorkeling daun; buah dan biji; khusus
+an keanekaragaman Usaha wisata tontonan tanin; ikan; hasil hutan Pertambangan
 Londoun hayati Usaha wisata berenang bukan kayu lainnya) Mineral dan
 -  Pemanfaatan ruang Usaha wisata alam perairan Penangkapan ikan Batubara
 untuk Penyelamatan Jasa Wisata Tirta (bahari) dengan kapasitas kapal
@@ -1973,12 +1885,12 @@ HUKUM PUPR-PKP
 
 Lokasi
 Koordinat Pemanfaatan Ruang
-Kab/Ko Nama Luas Ketentuan
-Kode Perairan
-Rencana Pola Zona Khusus
-Zona ta Objek/To (ha)
-Ruang Long (x)
-ponimi Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
+Kode Perairan Kab/Ko Nama Luas Ketentuan
+Rencana Pola Zona
+Zona ta Objek/To (ha) Khusus
+Ruang
+ponimi Long (x)
+Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (BT)
 dan/atau penelitian Penelitian dan Pembudidayaan ikan
 ilmiah pengembangan perikanan untuk kepentingan
@@ -2026,17 +1938,17 @@ Penangkapan ikan
 menggunakan seine net
 dan sejenisnya
 KARO KADIS
-ASISTEN SEKDA
-HUKUM PUP PKP
+PKP ASISTEN SEKDA
+HUKUM PUP
 
 Lokasi
 Koordinat Pemanfaatan Ruang
 Kode Perairan Kab/Ko Nama Luas Ketentuan
 Rencana Pola Zona
-Objek/To (ha) Khusus
-Zona ta
-Ruang Long (x)
-ponimi Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
+Zona ta Objek/To (ha) Khusus
+Ruang
+ponimi Long (x)
+Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (8T)
 Penangkapan ikan
 menggunakan Long bag
@@ -2087,13 +1999,12 @@ HUKUM PUPR-PKP
 
 Lokasi
 Koordinat Pemanfaatan Ruang
-Nama Luas Ketentuan
-Kode Perairan Kab/Ko
+Kode Perairan Kab/Ko Nama Luas Ketentuan
 Rencana Pola Zona
-Objek/To (ha) Khusus
-Zona ta
-Ruang Long (x)
-ponimi Lat (Y) (LU) Diperbolehkan Diperbolehken dengan syarat Tidak Diperbolehkan
+Zona ta Objek/To (ha) Khusus
+Ruang
+ponimi Long (x)
+Lat (Y) (LU) Diperbolehkan Diperbolehken dengan syarat Tidak Diperbolehkan
 (BT)
 Kegiatan Instalasi
 Pembangkit Listrik
@@ -2146,13 +2057,12 @@ HUKUM PUPR-PKP
 
 Lokasi
 Koordinat Pemanfaatan Ruang
-Nama Luas Ketentuan
-Kode Perairan Kab/Ko
+Kode Perairan Kab/Ko Nama Luas Ketentuan
 Rencana Pola Zona
-Khusus
-Zona ta Objek/To (ha)
-Ruang Long (x)
-ponimi Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
+Zona ta Objek/To (ha) Khusus
+Ruang
+ponimi Long (x)
+Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (BT)
 peti kemas bagi
 kepentingannya sendiri.
@@ -2204,13 +2114,12 @@ HUKUM PUPR-PKP
 
 Lokasi
 Koordinat Pemanfaatan Ruang
-Perairan Nama Luas Ketentuan
-Kode Kab/Ko
-Rencana Pola Zona
-Objek/To (ha) Khusus
-Zona ta
-Ruang Long (x)
-ponimi Lat (Y) (IU) Diperbolehkan Diperbolehkan dengen syarat Tidak Diperbolehkan
+Rencana Pola Kode Perairan Kab/Ko Nama Luas Ketentuan
+Zona
+Zona ta Objek/To (ha) Khusus
+Ruang
+ponimi Long (x)
+Lat (Y) (IU) Diperbolehkan Diperbolehkan dengen syarat Tidak Diperbolehkan
 (8T)
 Kegiatan riset atau survei
 hidrografi oleh kapal
@@ -2265,10 +2174,10 @@ Lokasi
 Koordinat Pemanfaatan Ruang
 Kode Perairan Kab/Ko Nama Luas Ketentuan
 Rencana Pola Zona
-Objek/To (ha) Khusus
-Zona ta
-Ruang Long (x)
-ponimi Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
+Zona ta Objek/To (ha) Khusus
+Ruang
+ponimi Long (x)
+Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (BT)
 Kegiatan pembuatan
 mesin-mesin
@@ -2321,12 +2230,12 @@ HUKUM PUPR-PKP
 
 Lokasi
 Koordinat Pemanfaatan Ruang
-Nama Luas Ketentuan
-Kode Perairan Kab/Ko
-Rencana Pola Zona Khusus
-Zona ta Objek/To (ha)
-Ruang Long (x)
-ponimi Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
+Rencana Pola Kode Perairan Kab/Ko Nama Luas Ketentuan
+Zona
+Zona ta Objek/To (ha) Khusus
+Ruang
+ponimi Long (x)
+Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (BT)
 Kegiatan Dumping Hasil
 Pengerukan Dasar
@@ -2336,21 +2245,18 @@ perairan.
 7. Kawasan Perdagangan dan Jasa
 Lokasi
 Koordinat Pemanfaatan Ruang
-Perairan Kab/Ko Nama Luas Ketentuan
-Rencana Pola Kode
-Zona Khusus
-Zona ta Objek/To (ha)
-Ruang Long (x)
-ponimi Let (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
+Rencana Pola Kode Perairan Kab/Ko Nama Luas Ketentuan
+Zona
+Zona ta Objek/To (ha) Khusus
+Ruang
+ponimi Long (x)
+Let (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (BT)
-Kawasan 10.16 122° 54' 00 51' Arahan zonasi dengan Arahan zonasi dengan Arahan zonasi dengan Ketentuan
-Kawasan Perdagangan KPU-JP- Laut Goront
-alo Water 14.386" 13.497" memperhatikan: memperhatikan: memperhatikan: khusus
-Permukiman dan Jasa 01 Sulawesi
+Kawasan Perdagangan KPU-JP- Laut Goront Kawasan 10.16 122° 54' 00 51' Arahan zonasi dengan Arahan zonasi dengan Arahan zonasi dengan Ketentuan
+Permukiman dan Jasa 01 Sulawesi alo Water 14.386" 13.497" memperhatikan: memperhatikan: memperhatikan: khusus
 Utara Front City • Pemanfaatan ruang Usaha wisata Edukasi Pemungutan hasil hutan Pertambangan
 Gorontalo untuk Penanaman Usaha wisata selam bukan kayu pada hutan Mineral dan
-tanaman bakau dan Usaha wisata memancing mangrove (madu; getah; Batubara
-Utara
+Utara tanaman bakau dan Usaha wisata memancing mangrove (madu; getah; Batubara
 nipah Usaha wisata selancar daun; buah dan biji;
 • Pemanfaatan ruang Usaha wisata olahraga tirta tanin; ikan; hasil hutan
 untuk Pembangunan Usaha dermaga wisata bukan kayu lainnya)
@@ -2430,10 +2336,10 @@ Lokasi
 Koordinat Pemanfaatan Ruang
 Kode Peralran Kab/Ko Nama Luas Ketentuan
 Rencana Pola Zona
-ta Objek/To (ha) Khusus
-Zona
-Ruang Long (x)
-ponimi Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
+Zona ta Objek/To (ha) Khusus
+Ruang
+ponimi Long (x)
+Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (8T)
 Penanaman dan atau Penangkapan ikan
 pemancangan kabel atau menggunakan Pancing
@@ -2486,13 +2392,12 @@ HU M PUPR-PKP
 
 Lokasi
 Koordinat Pemanfaatan Ruang
-Kab/Ko Nama Luas Ketentuan
-Kode Perairan
+Kode Perairan Kab/Ko Nama Luas Ketentuan
 Rencana Pola Zona
-Objek/To (ha) Khusus
-Zona ta
-Ruang Long (x)
-ponimi Lat (Y) (LU) Diperbolehkan Diperbolehkan dengen syarat Tidak Diperbolehkan
+Zona ta Objek/To (ha) Khusus
+Ruang
+ponimi Long (x)
+Lat (Y) (LU) Diperbolehkan Diperbolehkan dengen syarat Tidak Diperbolehkan
 (BT)
 Pembangunan Kolam
 pelabuhan untuk
@@ -2547,10 +2452,10 @@ Lokasi
 Koordinat Pemanfaatan Ruang
 Kode Perairan Kab/Ko Nama Luas Ketentuan
 Rencana Pola Zona
-Objek/To (ha) Khusus
-Zona ta
-Ruang Long (x)
-ponimi Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
+Zona ta Objek/To (ha) Khusus
+Ruang
+ponimi Long (x)
+Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (BT)
 Pengerukan di wilayah
 perairan Pelabuhan
@@ -2602,13 +2507,11 @@ HUM PUPR PKP
 
 Lokasi
 Koordinat Pemanfaatan Ruang
-Ketentuan
-Kode Perairan Kab/Ko Nama Luas
-Rencana Pola Zona
-Khusus
-Zona ta Objek/To (ho)
-Ruang Long (x)
-ponimi Let (y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
+Rencana Pola Kode Perairan Kab/Ko Nama Luas Ketentuan
+Zona
+Ruang Zona ta Objek/To (ho) Khusus
+ponimi Long (x)
+Let (y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (BT)
 Kegiatan pengumpulan,
 pemanfaatan,
@@ -2659,12 +2562,12 @@ HIKUM PUPR-PKP
 
 Lokasi
 Koordinat Pemanfaatan Ruang
-Nama Luas Ketentuan
-Kode Perairan Kab/Ko
-Rencana Pola Zona Khusus
-Zona ta Objek/To (ha)
-Ruang Long (x)
-ponimi Lot (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
+Kode Perairan Kab/Ko Nama Luas Ketentuan
+Rencana Pola Zona
+Zona ta Objek/To (ha) Khusus
+Ruang
+ponimi Long (x)
+Lot (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (BT)
 pemindahan muatan dan
 atau bahan bakar (cargo
@@ -2689,43 +2592,37 @@ Kegiatan dumping
 8. Kawasan Pertahanan dan Keamanan
 Lokasi
 Koordinat Pemanfaatan Ruang
-Ketentuan
-Kode Luas
-Rencana Pola Zona Nama
-Kab/Ko Khusus
-Zona Objek/To (ha)
-Ruang Perairan Long (x) Lat (Y) (LU)
-ta Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
-ponimi (87)
-KPU- Teluk Kota Pangkalan 6.44 123° 4' * 29' Arahan zonasi dengan Arahan zonasi dengan Arahan zonasi dengan
-Kawasan Pertahanan
-PK-01 Tomini Goront AL 43.268" 22.446" memperhatikan: memperhatikan: memperhatikan:
-Pertahanan dan
-alo Gorontalo Pemanfaatan ruang Usaha wisata edukasi Pemungutan hasil hutan
-dan Keamanan
-untuk Pembangunan Usaha wisata selam bukan kayu pada hutan
-Keamanan
+Rencana Pola Kode Luas Ketentuan
+Zona Nama
+Zona Kab/Ko (ha) Khusus
+Ruang Perairan Objek/To
+ta Long (x) Lat (Y) (LU)
+ponimi Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
+(87)
+Kawasan Pertahanan KPU- Teluk Kota Pangkalan 6.44 123° 4' * 29' Arahan zonasi dengan Arahan zonasi dengan Arahan zonasi dengan
+Pertahanan dan PK-01 Tomini Goront AL 43.268" 22.446" memperhatikan: memperhatikan: memperhatikan:
+dan Keamanan alo Gorontalo Pemanfaatan ruang Usaha wisata edukasi Pemungutan hasil hutan
+Keamanan untuk Pembangunan Usaha wisata selam bukan kayu pada hutan
 KARO KADIS
 ASIŞTEN SEKDA
 HUKUM PUPR PKP
 
 Lokasi
 Koordinat Pemanfaatan Ruang
-luas Ketentuan
-Kode
-Rencana Pola Zona Nama
-Kab/Ko (ha) Khusus
-Zona
-Ruang Perairan Objek/To Long (x) Lat (Y) (LU)
-ta Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
-ponimi (BT)
+Rencana Pola Kode luas Ketentuan
+Zona Nama
+Zona Kab/Ko (ha) Khusus
+Ruang Perairan Objek/To Lat (Y) (LU)
+ta Long (x)
+ponimi Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
+(BT)
 KPU- Laut Goront Pangkalan 199.42 122° 39' 0 56' Sarana/Prasarana Usaha wisata memancing mangrove (madu; getah;
 PK-02 Sulawesi alo AL 47.994" 20.617" Pertahanan/Keaman Usaha wisata selancar daun; buah dan biji;
 Utara Kwandan an/Kepolisian Usaha wisata olahraga tirta tanin; ikan; hasil hutan
-Usaha dermaga wisata bukan kayu lainnya)
-g
+g Usaha dermaga wisata bukan kayu lainnya)
 Usaha kegiatan hiburan dan Penangkapan ikan
-KPU- Laut Goront Posal 2.12 122" 47' ° 50' rekreasi dengan kapasitas kapal <
+KPU- Laut Goront Posal 2.12 122" 47' ° 50' rekreasi
+dengan kapasitas kapal <
 PK-03 Sulawesi alo Kwandan 56.375" 44.423" Usaha wisata ekstrim 10GT
 Utara g (beresiko tinggi) Penangkapan ikan
 Usaha angkutan laut wisata dengan kapasitas kapal
@@ -2736,17 +2633,17 @@ PK-04 Sulawesi alo Keamana 33.865" 18.186"
 internasional wisata dengan kapasitas kapal 2
 Utara n Laut
 Usaha jasa perjalanan wisata 30GT
-Atinggola Usaha vila (cottage) di atas Pengambilan air laut
-laut untuk pembudidayaan
-KPU- Laut Goront Posal 10.34 122° 27' 1° 1'
-Usaha wisata snorkeling Ikan
-PK-05 Sulawesi alo Sumalata 33.953" 42.611"
+Atinggola
+Usaha vila (cottage) di atas Pengambilan air laut
+122° 27' laut untuk pembudidayaan
+KPU- Laut Goront Posal 10.34 1° 1'
+Sulawesi alo 33.953" 42.611" Usaha wisata snorkeling Ikan
+PK-05 Sumalata
 Usaha wisata tontonan Pemasangan Pipa air laut
 Utara
 Usaha wisata berenang untuk pembudidayaan
 Usaha wisata alam perairan ikan
-Laut Goront Posal 0.61 123° 2' 00 56' Jasa Wisata Tirta (bahari) Pembudidayaan ikan
-KPU-
+KPU- Laut Goront Posal 0.61 123° 2' 00 56' Jasa Wisata Tirta (bahari) Pembudidayaan ikan
 PK-06 Sulawesi alo Gentuma 26.352" 4.387" Pengambilan foto/video untuk kepentingan
 Utara bawah laut industri
 penanaman tanaman bakau Usaha budidaya
@@ -2762,16 +2659,14 @@ PK-08 Tomini alo Batuda’a 56.751" 57.937"
 Pengambilan terumbu karang daya laut non ikan untuk
 Survei dan/atau penelitian kepentingan ekonomi
 ilmiah Pengangkutan ikan hasil
-Pelepasan jangkar budidaya dengan Kapal
-KPU- Teluk Pohuw Posal 1.45 122* 6' Or 29'
-- Penggunaan galah untuk Pengangkut Ikan Hidup
-PK-09 Tomini ato Paguat 42.699" 8.667"
+KPU- Teluk Pohuw Posal 1.45 122* 6' Or 29' Pelepasan jangkar budidaya dengan Kapal
+PK-09 Tomini 42.699" 8.667" - Penggunaan galah untuk Pengangkut Ikan Hidup
+ato Paguat
 mendorong perahu Berbendera Indonesia
 Usaha pembudidayaan ikan Pengangkutan ikan hasil
 laut budidaya dengan Kapal
 KPU- Teluk Bone Posai 1.45 123° 27' 0 19' Penelitian dan pengembangan nelayan kecil
-Tomini Bolang Taludaa 47.786" 46.894" perikanan Budidaya Ikan hasil
-PK-10
+PK-10 Tomini Bolang Taludaa 47.786" 46.894" perikanan Budidaya Ikan hasil
 o rekayasa genetic
 KARO KADIS
 ASIŞTEN SEKDA
@@ -2779,20 +2674,20 @@ HIKUM PUPR-PKP
 
 Lokasi
 Koordinat Pemanfaatan Ruang
-Luas Ketentuan
-Kode
-Rencana Pola Zona Nama
-Kab/Ko Khusus
-Zona (he)
-Ruang Perairan Objek/To Long (x) Lat (Y) (ԱU)
-ta Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
-ponimi (BT)
+Rencana Pola Kode Luas Ketentuan
+Zona Nama
+Zona Kab/Ko (he) Khusus
+Ruang Perairan Objek/To
+ta Long (x) Lat (Y) (ԱU)
+ponimi Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
+(BT)
 KPU- Teluk Bone Polairud 3.46 123° 8' * 25' Pembangunan FPSO (Floating Pemasangan Keramba
 PK-11 Tomini Bolang Polda 16.967" 26.192" Production Storage and Jaring Apung
 o Gorontalo Offloading) Pemasangan rumpon
 Pembangunan perairan dalam
 anjungan/platform migas Pemasangan rumpon
-KPU- Laut Goront PAM 2.69 122° 11' 1° 2' 0.992" Pembangunan Floating perairan dangkal
+KPU- Laut Goront PAM 2.69 122° 11' 1° 2' 0.992"
+Pembangunan Floating perairan dangkal
 PK-12 Sulawesi alo Tanjung 44.410" Storage Offloading (FSO) Pengangkutan ikan hasil
 Utara Bulanga Pembangunan Fasilitas penangkapan dengan
 Terapung (Floating Facility) Kapal Pengangkut Ikan
@@ -2804,22 +2699,21 @@ dan/atau pembongkaran Bongkar muat ikan
 Utara
 bangunan atau instalasi Penangkapan ikan
 Penanaman kabel menggunakan pukat hela
-Pembangunan kabel (trawls), payang,
-KPU- Laut Goront PAM 0.47 123° 4' 0 55'
+KPU- Laut Goront PAM 0.47 123° 4' 0 55' Pembangunan kabel (trawls), payang,
 telekomunikasi Local Port cantrang, jaring lampara,
 PK-14 Sulawesi alo Tanjung 56.559" 47.001"
-Service (LPS) dogol, dan sejenisnya
-Utara Pulolas
+Pulolas Service (LPS) dogol, dan sejenisnya
+Utara
 Penanaman dan atau Penangkapan ikan
 pemancangan kabel atau tiang menggunakan Gill Net
 KPU- Teluk Bone PAM 1.24 123" 13' O 21' serta sarana di laut (Jaring insang) dan
 PK-15 Tomini Bolang Tanjung 19.844" 40.993" Pembangunan Sarana Bantu sejenisnya
-Tongo Navigasi Pelayaran (SBNP) Penangkapan ikan
-o
+o Tongo Navigasi Pelayaran (SBNP) Penangkapan ikan
 Pembangunan breakwater menggunakan seine net
 (pemecah gelombang) dan sejenisnya
 KPU- Teluk Goront PAM 2.55 122* 53' * 29' Pembangunan turap Tidak diperbolehkan
-PK-16 Tomini alo Tanjung 9.194" 12.155" (revetment) dan Penangkapan ikan
+PK-16 Tomini alo Tanjung 9.194" 12.155"
+(revetment) dan Penangkapan ikan
 Wolihedu pembangunan groin menggunakan Long bag
 Penetapan alur pelayaran dari set net (jaring kantong
 dan ke pelabuhan besar)
@@ -2829,10 +2723,9 @@ PK-17 Tomini o Tilamuta 29.127" 30.535"
 perahu menggunakan Pancing
 pelatihan perang dengan rawe Dasar
 menggunakan amunisi oleh Penangkapan ikan
-kapal asing menggunakan Long line
-KPU- Teluk Pohuw PAM 0.88 121" 56' 0° 26'
-pembangunan fasilitas (rawai Tuna)
-PK-18 Tomini ato Marisa 39.598" 53.273"
+KPU- Teluk Pohuw PAM 0.88 121" 56' 0° 26' kapal asing menggunakan Long line
+Tomini Marisa 39.598" 53.273" pembangunan fasilitas (rawai Tuna)
+PK-18 ato
 infrastruktur (aluran primer, Penangkapan ikan
 sekunder, dan pantai air) menggunakan Pole dan
 kegiatan pekerjaan line
@@ -2846,18 +2739,16 @@ H UM PUPR-PKP
 
 Lokasi
 Koordinat Pemanfaatan Ruang
-Luas Ketentuan
-Kode
-Rencana Pola Zona Nama Khusus
-Zona Kab/Ko (ha)
-Ruang Perairan Objek/To Long (x) Lat (Y) (LU)
-ta Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
-ponimi (BT)
+Rencana Pola Kode Luas Ketentuan
+Zona Nama
+Zona Kab/Ko (ha) Khusus
+Ruang Perairan Objek/To
+ta Long (x) Lat (Y) (LU)
+ponimi Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
+(BT)
 KPU- Laut Goront PAM 0.62 123° 2' 0 56' hasil pengerukan dasar Kegiatan pengujian kapal
-Sulawesi alo Tanjung 27.738" 9.033" perairan perikanan/perahu ikan
-PK-20
-Penyediaan pipa air bersih bermotor
-Utara Kelapa
+PK-20 Sulawesi alo Tanjung 27.738" 9.033" perairan perikanan/perahu ikan
+Utara Kelapa Penyediaan pipa air bersih bermotor
 bawah laut Eksplorasi mineral logam,
 Penyediaan pipa migas dan mineral bukan logam,
 energi bawah laut batuan, batubara,
@@ -2961,17 +2852,15 @@ KARO KADIS
 ASISTEN SEKDA
 HUKUM PUPR-PKP
 
-Lokasi
-Koordinat Pemanfaatan Ruang
-Luas Ketentuan
-Kode
-Rencana Pola Zona Nama
-Kab/Ko Khusus
-Zona (ha)
-Ruang Perairan Objek/To Long (x) Lat (Y) (LU)
-ta Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
-ponimi (BT)
-Usaha angkutan laut
+Lokasi Pemanfaatan Ruang Ketentuan
+Koordinat
+Khusus
+Luas
+Kode Nama
+Rencana Pola Zona Kab/Ko (ha) Tidak Diperbolehkan
+Zona Perairan Objek/To Long (x) Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat
+Ruang ta
+ponimi (BT) Usaha angkutan laut
 pelayaran rakyat atau
 badan usaha pada lintas
 pelabuhan antar kab/kota
@@ -3015,20 +2904,19 @@ pengumpulan, pemanfaat
 an, pengolahan,
 pembuangan, dan
 penimbunan limbah 83
-KARO KADIS
-ASISTEN ŞEKDA
+KARO KADIS ŞEKDA
+ASISTEN
 ніким PUPS-PKP
 
-Lokasi
-Koordinat Pemanfaatan Ruang
-Ketentuan
-Kode Luas
-Rencane Pola Zona Nama Khusus
-Zona Kab/Ko (ha)
-Ruang Perairan Objek/To Long (x) Let (Y) (LU)
-ta Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
-ponimi (8T)
-Kegiatan pengumpulan,
+Lokasi Pemanfaatan Ruang Ketentuan
+Koordinat
+Khusus
+Luas
+Kode Nama
+Rencane Pola Zona Kab/Ko (ha) Tidak Diperbolehkan
+Zona Perairan Objek/To Long (x) Let (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat
+Ruang ta
+ponimi (8T) Kegiatan pengumpulan,
 pemanfaatan,
 pengolahan,
 pembuangan, dan
@@ -3072,19 +2960,19 @@ bakar (cargo and fuel
 transferring)
 Penarikan (Towing)
 Pengapungan (refloating)
-KARO KADIS
-ASISPEN SEKDA
+KARO KADIS SEKDA
+ASISPEN
 HUKUM PUPR-PKP
 
 Lokasi
 Koordinst Pemanfaatan Ruang
-Ketentuan
-Kode Luas
-Rencana Pola Zona Nama Khusus
-Zona Kab/Ko (ha)
-Ruang Perairan Objek/To Long (x) Lat (Y) (LU)
-ta Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
-ponimi (BT)
+Rencana Pola Kode Luas Ketentuan
+Zona Nama
+Zona Kab/Ko (ha) Khusus
+Ruang Perairan Objek/To
+ta Long (x) Lat (Y) (LU)
+ponimi Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
+(BT)
 Kegiatan budidaya biota
 laut untuk kepentingan
 industri Biofarmakologi
@@ -3101,34 +2989,25 @@ pengisian bahan bakar
 nelayan
 kegiatan dumping
 9. Kawasan Pelabuhan Laut
-Lokasi Ketentuan
+Lokasi
+Ketentuan
 Koordinat Pemanfaatan Ruang
-Khusus
-Rencana Pola Kode Perairan Kab/Ko Nama Luas
+Rencana Pola Kode Perairan Kab/Ko Nama Luas Khusus
 Zona
 Ruang Zona ta Objek/To (ha)
-ponimi Long (x) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
-Lat (1) (10)
+ponimi Long (x)
+Lat (1) (10) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (BT)
-0 29' Arahan zonasi dengan Arahan zonasi dengan Arahan zonasi dengan Ketentuan
-Kawasan Pelabuhan KPU- Teluk Kota Pelabuha 184.93 123* 3'
-59.227" memperhatikan: memperhatikan: memperhatikan: khusus
-Transportasi Laut PU-01 Tomini Goront n 42.392"
-Pemanfaatan Usaha wisata edukasi Pemungutan hasil hutan Pertambangan
-alo Pengump
-ruang untuk Usaha wisata memancing bukan kayu pada hutan Mineral dan
-ul
+Kawasan Pelabuhan KPU- Teluk Kota Pelabuha 184.93 123* 3' 0 29' Arahan zonasi dengan Arahan zonasi dengan Arahan zonasi dengan Ketentuan
+Transportasi Laut PU-01 Tomini Goront n 42.392" 59.227" memperhatikan: memperhatikan: memperhatikan: khusus
+alo Pengump Pemanfaatan Usaha wisata edukasi Pemungutan hasil hutan Pertambangan
+ul ruang untuk Usaha wisata memancing bukan kayu pada hutan Mineral dan
 Gorontalo Penanaman dan Usaha dermaga wisata mangrove (madu; getah; Batubara
-0 52' atau pemancangan Usaha kegiatan hiburan dan daun; buah dan biji; Ketentuan
-KPU- Laut Goront Pelabuha 1,488.85 122" 49'
-7.361" kabel atau tiang rekreasi tanin; ikan; hasil hutan khusus
-PU-02 Sulawesi alo n 2.184"
-serta sarana di laut Usaha wisata ekstrim bukan kayu lainnya) Sempadan dan
-Utara Pengump
-Pemanfaatan (beresiko tinggi) Penangkapan ikan Ketentuan
-ul
-ruang untuk Usaha angkutan laut wisata dengan kapasitas kapal khusus
-Anggrek
+KPU- Laut Goront Pelabuha 1,488.85 122" 49' 0 52' atau pemancangan Usaha kegiatan hiburan dan daun; buah dan biji; Ketentuan
+PU-02 Sulawesi alo n 2.184" 7.361" kabel atau tiang rekreasi tanin; ikan; hasil hutan khusus
+Utara Pengump serta sarana di laut Usaha wisata ekstrim bukan kayu lainnya) Sempadan dan
+ul Pemanfaatan (beresiko tinggi) Penangkapan ikan Ketentuan
+Anggrek ruang untuk Usaha angkutan laut wisata dengan kapasitas kapal khusus
 Pembangunan dalam negeri 10-30 GT Pertambangan
 Sarana Bantu Usaha angkutan laut Mineral dan
 internasional wisata Batubara
@@ -3137,93 +3016,69 @@ ASIS*EN SEKDA
 никим PUR-PKP
 Graf
 
-Lokasi Ketentuan
+Lokasi
+Ketentuan
 Koordinat Pemanfaatan Ruang
-Luas Khusus
-Rencana Pola Kode Perairan Kab/Ko Nama
+Rencana Pola Kode Perairan Kab/Ko Nama Luas Khusus
 Zona
 Ruang Zona ta Objek/To (ha)
-Long (x)
-ponimi Let (Y) (LW) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
+ponimi Long (x)
+Let (Y) (LW) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (BT)
-Teluk Boalem Pelabuha 24.15 122° 21' 0° 30' Navigasi Pelayaran Usaha jasa perjalanan wisata Penangkapan ikan Ketentuan
-KPU-
-PU-03 Tomini 19.227" 24.221" (SBNP) Usaha vila (cottage) di atas dengan kapasitas kapal 2 khusus
-o n
+KPU- Teluk Boalem Pelabuha 24.15 122° 21' 0° 30' Navigasi Pelayaran Usaha jasa perjalanan wisata Penangkapan ikan Ketentuan
+PU-03 Tomini o n 19.227" 24.221" (SBNP) Usaha vila (cottage) di atas dengan kapasitas kapal 2 khusus
 Pengump Pemanfaatan laut 30GT Pertambangan
-ruang untuk Usaha wisata snorkeling usaha pembudidayaan Mineral dan
-an
+an ruang untuk Usaha wisata snorkeling usaha pembudidayaan Mineral dan
 Regional Penetapan tempat Usaha wisata tontonan ikan laut Batubara
 Tilamuta labuh Usaha wisata alam perairan Pembudidayaan ikan
-Laut Goront Pelabuha 11.55 122" 53' 0 51' Pemanfaatan Jasa Wisata Tirta (bahari) untuk kepentingan Ketentuan
-KPU-
-Sulawesi alo 51.024" 20.291" ruang untuk Penanaman tanaman bakau industri khusus
-PU-04 n
+KPU- Laut Goront Pelabuha 11.55 122" 53' 0 51' Pemanfaatan Jasa Wisata Tirta (bahari) untuk kepentingan Ketentuan
+PU-04 Sulawesi alo n 51.024" 20.291" ruang untuk Penanaman tanaman bakau industri khusus
 Utara Pengump Penetapan tempat dan nipah Pengambilan sumber Pertambangan
-alih muat antar Perlindungan daya laut non ikan untuk Mineral dan
-an
+an alih muat antar Perlindungan daya laut non ikan untuk Mineral dan
 Regional kapal keanekaragaman hayati kepentingan ekonomi Batubara
 Kwandan Pemanfaatan Penyelamatan dan Pembudidayaan sumber
-ruang untuk perlindungan lingkungan daya laut non ikan untuk
-g
-Teluk Pohuw Pelabuha 32.13 122° 6' 0 28' Pembangunan Penelitian kegiatan konservasi kepentingan ekonomi Ketentuan
-KPU-
-Tomini 29.782" 59.854" Kolam pelabuhan Pendidikan kegiatan Budidaya Ikan hasil khusus
-PU-05 ato n
-untuk kebutuhan konservasi rekayasa genetic Pertambangan
-Pengump
+g ruang untuk perlindungan lingkungan daya laut non ikan untuk
+KPU- Teluk Pohuw Pelabuha 32.13 122° 6' 0 28' Pembangunan Penelitian kegiatan konservasi kepentingan ekonomi Ketentuan
+PU-05 Tomini ato n 29.782" 59.854" Kolam pelabuhan Pendidikan kegiatan Budidaya Ikan hasil khusus
+Pengump untuk kebutuhan konservasi rekayasa genetic Pertambangan
 an Lokal sandar dan olah Survei dan/atau penelitian Pemasangan Keramba Mineral dan
-gerak kapal ilmiah Jaring Apung Batubara
-Bumbulan
-Pelabuha 121° 41' 9° 30' Pemanfaatan penangkapan ikan dengan Pemasangan rumpon Ketentuan
-KPU- Teluk Pohuw 6.07
-19.616" 47.172" ruang untuk kapasitas kapal < 10 GT perairan dalam khusus
-PU-06 Tomini ato n
-Pembangunan penangkapan ikan dengan Pemasangan rumpon Pertambangan
-Pengump
+Bumbulan gerak kapal ilmiah Jaring Apung Batubara
+KPU- Teluk Pohuw Pelabuha 6.07 121° 41' 9° 30' Pemanfaatan penangkapan ikan dengan Pemasangan rumpon Ketentuan
+PU-06 Tomini ato n 19.616" 47.172" ruang untuk kapasitas kapal < 10 GT perairan dalam khusus
+Pengump Pembangunan penangkapan ikan dengan Pemasangan rumpon Pertambangan
 an Lokal terminal peti kapasitas kapal > 30 GT perairan dangkal Mineral dan
-kemas Pelepasan jangkar Penangkapan ikan Batubara
-Wonggara
-Pemanfaatan Penggunaan galah untuk menggunakan pukat hela
-si
-ruang untuk mendorong perahu (trawls), payang, Ketentuan
-KPU- Teluk Bone Pelabuha 7.36 123° 27' 0 20'
-Pembangunan Penelitian dan pengembangan cantrang, jaring lampara, khusus
-PU-07 Tomini Bolang n 40.470" 5.555"
-terminal curah perikanan dogol, dan sejenisnya Pertambangan
-o Pengump
-kering pengambilan air laut untuk Penangkapan ikan Mineral dan
-an Lokal
-Pemanfaatan pembudidayaan ikan menggunakan Gill Net Batubara
-Taludaa
-ruang untuk pemasangan pipa air laut (Jaring insang) dan
-Bone
-" 59' Pembangunan untuk pembudidayaan ikan sejenisnya Ketentuan
-KPU- Laut Goront Pelabuha 8.12 122° 24'
-terminal curah pengangkutan ikan hasil Penangkapan ikan khusus
-PU-08 Sulawesi alo n 42.282" 43.586"
-CAIR budidaya dengan kapal menggunakan seine net Pertambangan
-Utara Pengump
-Pemanfaatan pengangkut ikan hidup dan sejenisnya Mineral dan
-an Lokal
-ruang untuk berbendera Indonesia Penangkapan ikan Batubara
-Bolontio
-Pembangunan pengangkutan ikan hasil menggunakan Long bag Ketentuan
-KPU- Laut Goront Pelabuha 6.34 122° 42' 0 53'
-terminal Roro budidaya dengan kapal set net (jaring kantong khusus
-PU-09 Sulawesi alo n 3.962" 24.111"
-Pemanfaatan nelayan kecil besar) Pertambangan
-Utara Pengump
-ruang untuk pengangkutan ikan hasil Penangkapan ikan Mineral dan
-an Lokal
-Pembangunan penangkapan dengan kapal menggunakan Pancing Batubara
-Monano
+Wonggara kemas Pelepasan jangkar Penangkapan ikan Batubara
+si Pemanfaatan Penggunaan galah untuk menggunakan pukat hela
+KPU- Teluk Bone Pelabuha 7.36 123° 27' 0 20' ruang untuk mendorong perahu (trawls), payang, Ketentuan
+PU-07 Tomini Bolang n 40.470" 5.555" Pembangunan Penelitian dan pengembangan cantrang, jaring lampara, khusus
+terminal curah perikanan dogol, dan sejenisnya
+o Pengump Pertambangan
+an Lokal kering pengambilan air laut untuk Penangkapan ikan Mineral dan
+Taludaa Pemanfaatan pembudidayaan ikan menggunakan Gill Net Batubara
+Bone ruang untuk pemasangan pipa air laut (Jaring insang) dan
+KPU- Laut Goront Pelabuha 8.12 122° 24' " 59' Pembangunan untuk pembudidayaan ikan sejenisnya Ketentuan
+42.282" 43.586" terminal curah pengangkutan ikan hasil Penangkapan ikan
+PU-08 Sulawesi alo n khusus
+CAIR budidaya dengan kapal menggunakan seine net
+Utara Pengump Pertambangan
+Pemanfaatan pengangkut ikan hidup dan sejenisnya
+an Lokal Mineral dan
+Bolontio ruang untuk berbendera Indonesia Penangkapan ikan
+Batubara
+0 53' Pembangunan pengangkutan ikan hasil menggunakan Long bag
+KPU- Laut Goront Pelabuha 6.34 122° 42' Ketentuan
+terminal Roro budidaya dengan kapal set net (jaring kantong
+PU-09 Sulawesi alo n 3.962" 24.111" khusus
+Pemanfaatan nelayan kecil besar)
+Utara Pengump Pertambangan
+an Lokal ruang untuk pengangkutan ikan hasil Penangkapan ikan
+Mineral dan
+Pembangunan penangkapan dengan kapal menggunakan Pancing
+Monano Batubara
 Tempat perbaikan pengangkut ikan hidup rawe Dasar
-Laut Goront Pelabuha 8.85 122' 27' 1" 1' 8.137" Ketentuan
-KPU-
+KPU- Laut Goront Pelabuha 8.85 122' 27' 1" 1' 8.137" Ketentuan
 kapal berbendera Indonesia Penangkapan ikan
-Sulawesi alo 45.479" khusus
-PU-10 n
+PU-10 Sulawesi alo n 45.479" khusus
 Pemanfaatan Diperbolehkan secara bongkar menggunakan Long line
 Utara Pengump Pertambangan
 ruang untuk muat ikan (rawai Tuna)
@@ -3231,163 +3086,127 @@ KARO KADIS
 ASIŞ*EN SEKDA
 HUKUM PUP-PKP
 
-Lokasi Ketentuan
+Lokasi
+Ketentuan
 Koordinat Pemanfatan Ruang
-Luas Khusus
-Rencana Pola Kode Perairan Kab/Ko Nama
+Rencana Pola Kode Perairan Kab/Ko Nama Luas Khusus
 Zona
 Ruang Zona ta Objek/To (ha)
-Long (x) Tidak Diperbolehkan
-ponimi Lat (Y) (U) Diperbolehkan Diperbolehkan dengan syarat
+ponimi Long (x)
+Lat (Y) (U) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (BT)
 an Lokal Penempatan kapal kegiatan pengujian kapal Penangkapan ikan Mineral dan
 Sumalata mati perikanan/perahu ikan menggunakan Pole dan Batubara
 Pemanfaatan bermotor line
 ruang untuk eksplorasi mineral logam, Penangkapan ikan
 Pembangunan mineral bukan logam, batuan, menggunakan Bagan
-Goront Pelabuha 31.73 122" 12' 1° 1' Ketentuan
-KPU- Laut breakwater batubara, mineral aktif Apung
-Sulawesi alo 12.525" 40.281" khusus
-PU-11 n (pemecah pengangkutan mineral logam, Eksplorasi mineral logam,
+KPU- Laut Goront Pelabuha 31.73 122" 12' 1° 1' breakwater batubara, mineral aktif Ketentuan
+Apung
+PU-11 Sulawesi alo n 12.525" 40.281" (pemecah pengangkutan mineral logam, khusus
+Eksplorasi mineral logam,
 Utara Pengump gelombang) mineral bukan logam, batuan, mineral bukan logam, Pertambangan
-an Lokal Mineral dan
-Pemanfaatan batubara, mineral aktif batuan, batubara,
-Tolinggula mineral radioaktif Batubara
-ruang untuk Pembangunan
-Teluk Pohuw Pelabuha 13.61 121' 24' Or 29' Pengangkutan mineral Ketentuan
-KPU- Pembangunan anjungan/platform migas
-Tomini 51.635" 2.790" khusus
-PU-12 ato n turap (revetment) Pembangunan Floating logam, mineral bukan
+an Lokal Pemanfaatan batubara, mineral aktif Mineral dan
+batuan, batubara,
+Tolinggula ruang untuk Pembangunan mineral radioaktif Batubara
+KPU- Teluk Pohuw Pelabuha 13.61 121' 24' Or 29' Pembangunan anjungan/platform migas Pengangkutan mineral Ketentuan
+PU-12 Tomini ato n 51.635" 2.790" turap (revetment) Pembangunan Floating logam, mineral bukan khusus
 Pengump dan pembangunan Storage Offloading (FSO) logam, batuan, batubara, Pertambangan
-an Lokal mineral radioaktif Mineral dan
-groin Pembangunan Fasilitas
+an Lokal groin Pembangunan Fasilitas mineral radioaktif Mineral dan
 Popayato Pemanfaatan Terapung (Floating Facility) Konstruksi Pertambangan Batubara
-Pelabuha 27.30 122° 46' 0 52' Migas: Mooring Garam Ketentuan
-KPU- Laut Goront ruang untuk Uji
-Sulawesi alo 30.982" 46.963" eksploitasi (operasi produksi) Industri penggaraman khusus
-PU-13 n coba kapal
+KPU- Laut Goront Pelabuha 27.30 122° 46' 0 52' ruang untuk Uji Migas: Mooring Garam Ketentuan
+PU-13 Sulawesi alo n 30.982" 46.963" coba kapal eksploitasi (operasi produksi) Industri penggaraman khusus
 Utara Penyeber Pemanfaatan batubara Kegiatan budidaya biota Pertambangan
-ruang untuk Usaha eksploitasi (operasi produksi) laut untuk kepentingan Mineral dan
-angan
+angan ruang untuk Usaha eksploitasi (operasi produksi) laut untuk kepentingan Mineral dan
 Anggrek bongkar muat mineral logam industri Biofarmakologi Batubara
-Teluk Goront Pelabuha 180.81 122° 40' 0° 30' barang pengolahan dan pemurnian /Bioteknologi Laut Ketentuan
-KPU-
-Tomini alo 12.121" 21.671" mineral logam Pengintroduksian khusus
-PU-14 n :pengemasan,
+KPU- Teluk Goront Pelabuha 180.81 122° 40' 0° 30' barang pengolahan dan pemurnian /Bioteknologi Laut Ketentuan
+PU-14 Tomini alo n 12.121" 21.671" :pengemasan, mineral logam Pengintroduksian khusus
 Pengump penumpukan, dan Pemasangan fasilitas turbin organisme hasil rekayasa Pertambangan
 an Lokal penyimpanan di generator energi genetika ke lingkungan Mineral dan
 Bilato pelabuhan Kegiatan Instalasi Pembangkit Kegiatan pengumpulan, Batubara
-Teluk Bone Pelabuha 6.74 123° 10' N° 23' Pemanfaatan Listrik Tenaga Arus Laut pemanfaatan, Ketentuan
-KPU-
-26.636" 50.975" ruang untuk Usaha (PLTAL) pengolahan, khusus
-PU-15 Tomini Bolang n
-Pengump tally mandiri : Pemasangan fasilitas mesin pembuangan, dan Pertambangan
-o
+KPU- Teluk Bone Pelabuha 6.74 123° 10' N° 23' Pemanfaatan Listrik Tenaga Arus Laut pemanfaatan, Ketentuan
+PU-15 Tomini Bolang n 26.636" 50.975" ruang untuk Usaha (PLTAL) pengolahan, khusus
+o Pengump tally mandiri : Pemasangan fasilitas mesin pembuangan, dan Pertambangan
 an Lokal kegiatan kalor penimbunan limbah B3 Mineral dan
 Bone cargodoring, Eksplorasi energi OTEC Kegiatan pengumpulan, Batubara
 Pantai receiving/delivery, Pembangunan, pemindahan, pemanfaatan,
-Goront Pelabuha 7.99 123° 2' 0° 56' stuffing, dan dan/atau pembongkaran pengolahan, Ketentuan
-KPU- Laut
-Sulawesi alo 21.055" 3.352" stripping peti bangunan atau instalasi pembuangan, dan khusus
-PU-16 n
-Pengump kemas bagi Penanaman kabel penimbunan limbah non Pertambangan
-Utara
+KPU- Laut Goront Pelabuha 7.99 123° 2' 0° 56' stuffing, dan dan/atau pembongkaran pengolahan, Ketentuan
+PU-16 Sulawesi alo n 21.055" 3.352" stripping peti bangunan atau instalasi pembuangan, dan khusus
+Utara Pengump kemas bagi Penanaman kabel penimbunan limbah non Pertambangan
 an Lokal kepentingannya Pembangunan kabel B3 Mineral dan
 Gentuma sendiri. telekomunikasi Local Port Batubara
-Teluk Bone Pelabuha 7.05 123" 7' 0° 26' Pemanfaatan Service (LPS) Ketentuan
-KPU-
-Tomini 30.200" 41.973" ruang untuk Pembangunan TPI khusus
-PU-17 Bolang n
-Pengump Pembangunan dan Penetapan alur pelayaran dari Pertambangan
-o
+KPU- Teluk Bone Pelabuha 7.05 123" 7' 0° 26' Pemanfaatan Service (LPS) Ketentuan
+PU-17 Tomini Bolang n 30.200" 41.973" ruang untuk Pembangunan TPI khusus
+o Pengump Pembangunan dan Penetapan alur pelayaran dari Pertambangan
 an Lokal pengoperasian dan ke pelabuhan Mineral dan
 Molotabu Jetty Batubara
 KARO KADIS
 ASISTEN EKDA
 HUKUM PUP PKP
 
-Lokasi Ketentuan
+Lokasi
+Ketentuan
 Koordinat Pemanfaatan Ruang
-Khusus
-Kode Perairan Keb/Ko Nama Luas
-Rencana Pola
+Rencana Pola Kode Perairan Keb/Ko Nama Luas Khusus
 Zona
 Ruang Zona ta Objek/To (ha)
-Long (x) Tidak Diperbolehkan
-ponimi Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat
+ponimi Long (x)
+Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (BT)
-Pelabuha 32.13 122° 6' 0 28' Pemanfaatan Usaha pelayanan perbaikan Ketentuan
-KPU- Teluk Pohuw
-Tomini 29.782" 59.854" ruang untuk dan pemeliharaan kapal khusus
-PU-18 ato n
+KPU- Teluk Pohuw Pelabuha 32.13 122° 6' 0 28' Pemanfaatan Usaha pelayanan perbaikan Ketentuan
+PU-18 Tomini ato n 29.782" 59.854" ruang untuk dan pemeliharaan kapal khusus
 Penyeber Pengoperasian perikanan Pertambangan
-Pelabuhan Usaha pelayanan logistik dan Mineral dan
-angan
+angan Pelabuhan Usaha pelayanan logistik dan Mineral dan
 Marisa Pengumpan perbekalan kapal perikanan Batubara
-Teluk Pelabuha 18.92 123° 4' Or 29' Regional dan Lokal Pembangunan dermaga Ketentuan
-KPU- Kota
-Goront 12.815" 45.063" Pemanfaatan perikanan khusus
-PU-19 Tomini n
+KPU- Teluk Kota Pelabuha 18.92 123° 4' Or 29' Regional dan Lokal Pembangunan dermaga Ketentuan
+PU-19 Tomini Goront n 12.815" 45.063" Pemanfaatan perikanan khusus
 alo Penyeber ruang untuk Usaha Pembangunan tambatan Pertambangan
-angkutan laut perahu Mineral dan
-angan
+angan angkutan laut perahu Mineral dan
 Gorontalo badan usaha pada Pembangunan dan Batubara
-Teluk Boalem Terminal 4.43 122° 33' * 30' lintas pelabuhan pengoperasian cement Ketentuan
-KPU-
-Khusus 3.370" 31.279" antar kab/kota grinding plant dan cement khusus
-PU-20 Tomini o
+KPU- Teluk Boalem Terminal 4.43 122° 33' * 30' lintas pelabuhan pengoperasian cement Ketentuan
+PU-20 Tomini o Khusus 3.370" 31.279" antar kab/kota grinding plant dan cement khusus
 Pertamba dalam Provinsi packing plant Pertambangan
-Pemanfaatan Pengerukan di wilayah Mineral dan
-ngan
+ngan Pemanfaatan Pengerukan di wilayah Mineral dan
 Mineral ruang untuk Usaha perairan Pelabuhan Batubara
 Bubaa angkutan laut Pengembangan Reklamasi di
-Terminal 11.80 122° 27' 00 30' pelayaran rakyat KPU-PU-01 sampai dengan Ketentuan
-KPU- Teluk Boalem
-Khusus 18.706" 21.400" atau badan usaha KPU-PU-38 khusus
-PU-21 Tomini o
+KPU- Teluk Boalem Terminal 11.80 122° 27' 00 30' pelayaran rakyat KPU-PU-01 sampai dengan Ketentuan
+PU-21 Tomini o Khusus 18.706" 21.400" atau badan usaha KPU-PU-38 khusus
 Minyak pada lintas Operasi Kapal Angkutan Pertambangan
 Kelapa pelabuhan antar Penyeberangan Dalam Mineral dan
-kab/kota dalam Provinsi Batubara
-Sawit
+Sawit kab/kota dalam Provinsi Batubara
 Dulupi Provinsi, antar Kegiatan penerbangan di atas
-122° 0' 0 27' provinsi dan alur kepulauan Ketentuan
-KPU- Teluk Pohuw Terminal 6.99
-28.726" 48.344" pelabuhan Penetapan rute pelayaran khusus
-PU-22 Tomini ato Khusus
-internasional înternasional Pertambangan
-PLTG
+KPU- Teluk Pohuw Terminal 6.99 122° 0' 0 27' provinsi dan alur kepulauan Ketentuan
+PU-22 Tomini ato Khusus 28.726" 48.344" pelabuhan Penetapan rute pelayaran khusus
+PLTG internasional înternasional Pertambangan
 Pemanfaatan Pelatihan perang dengan Mineral dan
 Paguat
 ruang untuk Usaha menggunakan amunisi oleh Batubara
-jasa angkutan kapal asing Ketentuan
-KPU- Laut Goront Terminal 13.95 122° 43' 0 52'
-perairan Kegiatan membantu pekerjaan khusus
-PU-23 Sulawesi alo Khusus 3.093" 48.903"
-pelabuhan teknis terhadap kapal-kapal Pertambangan
-Utara Perkayua
-Pemanfaatan yang masih mengapung tetapi Mineral dan
-n Monano
+KPU- Goront Terminal 122° 43' 0 52' jasa angkutan kapal asing Ketentuan
+Laut 13.95
+PU-23 Sulawesi alo Khusus 3.093" 48.903" perairan Kegiatan membantu pekerjaan khusus
+pelabuhan teknis terhadap kapal-kapal
+Utara Perkayua Pertambangan
+n Monano Pemanfaatan yang masih mengapung tetapi Mineral dan
 ruang untuk Usaha sedang mendapat malapetaka Batubara
-jasa penyewaan Kegiatan pemindahan muatan Ketentuan
-KPU- Laut Goront Terminal 87.61 123° 0' 0 57'
-peralatan dan atau bahan bakar (cargo khusus
-PU-24 Sulawesi alo Khusus 10.661" 22.125"
-angkutan laut and fuel transferring) Pertambangan
-Utara PLTU
-Pemanfaatan Penarikan (Towing) Mineral dan
-Tanjung
+Terminal 123° 0' 0 57' jasa penyewaan Kegiatan pemindahan muatan
+KPU- Laut Goront 87.61 Ketentuan
+Sulawesi Khusus 10.661" 22.125" peralatan dan atau bahan bakar (cargo
+PU-24 alo khusus
+angkutan laut and fuel transferring)
+Utara PLTU Pertambangan
+Pemanfaatan Penarikan (Towing)
+Tanjung Mineral dan
 ruang untuk Pengapungan (refloating) Batubara
 Karang
-Pengelolaan Pembangunan pembangkitan, Ketentuan
-KPU- Teluk Pohuw Terminal 5.84 122" 0' 00 27'
-(TUKS) di dalam transmisi, distribusi dan khusus
-PU-25 Tomini ato Khusus 18.925" 47.267"
-DLKR/DLKP penjualan tenaga listrik Pertambangan
-Minyak
-pelabuhan utama Pembangunan stasiun Mineral dan
-Kelapa
-dan pengumpan pengisian bahan bakar Batubara
-Sawit
+Pengelolaan Pembangunan pembangkitan,
+KPU- Teluk Pohuw Terminal 5.84 122" 0' 00 27' Ketentuan
+(TUKS) di dalam transmisi, distribusi dan
+PU-25 Tomini ato Khusus 18.925" 47.267" khusus
+DLKR/DLKP penjualan tenaga listrik
+Minyak Pertambangan
+pelabuhan utama Pembangunan stasiun
+Kelapa Mineral dan
+dan pengumpan pengisian bahan bakar
+Sawit Batubara
 regional. nelayan
 Tanjung
 Latihan militer
@@ -3396,88 +3215,68 @@ KARO KADIS
 ASISTEN ERDA
 HUUM PUPR-PKP
 
-Lokasi Ketentuan
+Lokasi
+Ketentuan
 Koordinat Pemanfaatan Ruang
-Khusus
-Kode Perairan Keb/Ko Nama Luas
-Rencana Pola
+Rencana Pola Kode Perairan Keb/Ko Nama Luas Khusus
 Zona
 Ruang Zona ta Objek/To (ha)
 Long (x)
 ponimi Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (BT)
-Terminal 4.25 122" 42' Or 53' Pemanfaatan Pembangunan Ketentuan
-KPU- Laut Goront
-Sulawesi alo Khusus 12.265" 24.858” ruang untuk Sarana/Prasarana khusus
-PU-26
+KPU- Laut Goront Terminal 4.25 122" 42' Or 53' Pemanfaatan Pembangunan Ketentuan
+PU-26 Sulawesi alo Khusus 12.265" 24.858” ruang untuk Sarana/Prasarana khusus
 Utara Minyak Kegiatan bongkar Pertahanan/Keamanan/Kepoli Pertambangan
 Kelapa muat oleh kapal sian Mineral dan
 Sawit asing Kegiatan Dumping Hasil Batubara
 Monano Pemanfaatan Pengerukan Dasar Perairan
-Goront Terminal 3.37 122° 28' 1° 0' ruang untuk Eksploitasi (Operasi Produksi) Ketentuan
-KPU- Laut
-Sulawesi alo Khusus 7.870" 54.934" Kegiatan riset atau Batubara khusus
-PU-27
+KPU- Laut Goront Terminal 3.37 122° 28' 1° 0' ruang untuk Eksploitasi (Operasi Produksi) Ketentuan
+PU-27 Sulawesi alo Khusus 7.870" 54.934" Kegiatan riset atau Batubara khusus
 Utara Pertamba survei hidrografi Eksploitasi (Operasi Produksi) Pertambangan
-oleh kapal asing Mineral logam Mineral dan
-ngan
+ngan oleh kapal asing Mineral logam Mineral dan
 Mineral Pemanfaatan Pengolahan dan Pemurnian Batubara
 Sumalata ruang untuk Mineral logam
 Timur Kegiatan berlabuh Penyediaan pipa air bersih
-Terminal 122° 56' 0 54' jangkar kecuali bawah laut Ketentuan
-KPU- Laut Goront 15.24
-Sulawesi alo Khusus 52.490" 21.914" dalam keadaan Penyediaan pipa migas dan khusus
-PU-28
-Pertamba force majeure oleh energi bawah laut Pertambangan
-Utara
-kapal asing Mineral dan
-ngan
+KPU- Laut Goront Terminal 15.24 122° 56' 0 54' jangkar kecuali bawah laut Ketentuan
+PU-28 Sulawesi alo Khusus 52.490" 21.914" dalam keadaan Penyediaan pipa migas dan khusus
+Utara Pertamba force majeure oleh energi bawah laut Pertambangan
+ngan kapal asing Mineral dan
 Mineral Pemanfaatan Batubara
 Tomilito ruang untuk Usaha
-Teluk Boalem Terminal 8.46 122" 37' 0° 29' pelayanan jasa Ketentuan
-KPU-
-Khusus 45.176" 10.256" pemanduan kapal. khusus
-PU-29 Tomini o
-Pemanfaatan Pertambangan
-Pertamba
-ruang untuk Mineral dan
-ngan
+KPU- Teluk Boalem Terminal 8.46 122" 37' 0° 29' pelayanan jasa Ketentuan
+PU-29 Tomini o Khusus 45.176" 10.256" pemanduan kapal. khusus
+Pertamba Pemanfaatan Pertambangan
+ngan ruang untuk Mineral dan
 Mineral Pembangunan dan Batubara
 Paguyama pengoperasian
-terminal khusus
-n Pantai
-122° 17' 1° O' Pemanfaatan Ketentuan
-KPU- Laut Goront Terminal 7.00
-Khusus 56.051" 26.291" ruang untuk khusus
-PU-30 Sulawesi alo
-Pembangunan Pertambangan
-Utara Pertamba
+n Pantai terminal khusus
+KPU- Laut Terminal 122° 17' 1° O' Pemanfaatan
+Goront 7.00 Ketentuan
+PU-30 Sulawesi alo Khusus 56.051" 26.291" ruang untuk khusus
+Utara Pertamba Pembangunan Pertambangan
 Fasilitas Mineral dan
 ngan
-Infrastruktur Batubara
-Mineral
-(Saluran Primer,
-Sumalata
-Sekunder dan Ketentuan
-KPU- Teluk Pohuw Terminal 208.37 121" 28' 0° 28'
-pantai air) khusus
-PU-31 Tomini ato Khusus 47.648" 35.889"
-Pemanfaatan Pertambangan
-Perkayua
+Mineral Infrastruktur Batubara
+Sumalata (Saluran Primer,
+Terminal 121" 28' 0° 28' Sekunder dan
+KPU- Teluk Pohuw 208.37 Ketentuan
+Tomini Khusus 47.648" 35.889" pantai air)
+PU-31 ato khusus
+Pemanfaatan
+Perkayua Pertambangan
 ruang untuk Mineral dan
 n
-Kegiatan Industri Batubara
-Popayato
-Galangan Kapal Ketentuan
-KPU- Teluk Bone Terminal 5.06 123° 6' 0 27'
-dengan sistem khusus
-PU-32 Tomini Bolang Khusus 28.407" 54.228"
-Graving Dock Pertambangan
-o Pertamba
+Popayato Kegiatan Industri Batubara
+Teluk Terminal 123° 6' 0 27' Galangan Kapal
+KPU- Bone 5.06 Ketentuan
+54.228" dengan sistem
+PU-32 Tomini Bolang Khusus 28.407" khusus
+Graving Dock
+o Pertamba Pertambangan
 Kapal Mineral dan
 ngan
-Pemanfaatan Batubara
-Mineral
+Pemanfaatan
+Mineral Batubara
 ruang untuk
 Huangobo
 Pembangunan
@@ -3486,76 +3285,57 @@ KARO KADIS
 ASISPEN SEKDA
 HUKUM PUPR-PKP
 
-Lokasi Ketentuan
+Lokasi
+Ketentuan
 Koordinat Pemanfaatan Ruang
-Khusus
-Rencana Pola Kode Perairan Kab/Ko Nama Luas
+Rencana Pola Kode Perairan Kab/Ko Nama Luas Khusus
 Zona
 Ruang Zona ta Objek/To (ha)
-ponimi Long (x) Diperbolehkan dengan syarat Tidak Diperbolehkan
-lat (Y) (LU) Diperbolehkan
+ponimi Long (x)
+lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (BT)
-Teluk Bone Terminal 3.99 123° 8' * 25' industri yang Ketentuan
-KPU-
-Khusus 11,489" 35.758" terintegrasi khusus
-PU-33 Tomini Bolang
-Minyak dengan pelabuhan Pertambangan
-o
+KPU- Teluk Bone Terminal 3.99 123° 8' * 25' industri yang Ketentuan
+PU-33 Tomini Bolang Khusus 11,489" 35.758" terintegrasi khusus
+o Minyak dengan pelabuhan Pertambangan
 dan Gas Pemanfaatan Mineral dan
 Kabila ruang untuk Batubara
 Bone Kegiatan
-Terminal 7.72 123° 7' 0 25' pembuatan Ketentuan
-KPU- Teluk Bone
-Tomini Khusus 58.135" 56.371" kapal/alat khusus
-PU-34 Bolang
-PLTU terapung saja; Pertambangan
-o
+KPU- Teluk Bone Terminal 7.72 123° 7' 0 25' pembuatan Ketentuan
+PU-34 Tomini Bolang Khusus 58.135" 56.371" kapal/alat khusus
+o PLTU terapung saja; Pertambangan
 Molotabu Pemanfaatan Mineral dan
 ruang untuk Batubara
-Terminal 14.74 122° 22' ° 59' Kegiatan Ketentuan
-KPU- Laut Goront
-Sulawesi alo Khusus 25.865" 47.099" perbaikan atau khusus
-PU-35
+KPU- Laut Goront Terminal 14.74 122° 22' ° 59' Kegiatan Ketentuan
+PU-35 Sulawesi alo Khusus 25.865" 47.099" perbaikan atau khusus
 Utara Pertamba pemeliharaan Pertambangan
-kapal/alat-alat Mineral dan
-ngan
+ngan kapal/alat-alat Mineral dan
 Mineral terapung saja; Batubara
 Kasia Pemanfaatan
-Terminal 5.20 122" 56' 0° 56' ruang untuk Ketentuan
-KPU- Laut Goront
-Sulawesi alo Khusus 26.943" 32.534" Kegiatan khusus
-PU-36
-Pertamba pembuatan mesin- Pertambangan
-Utara
-mesin Mineral dan
-ngan
+KPU- Laut Goront Terminal 5.20 122" 56' 0° 56' ruang untuk Ketentuan
+PU-36 Sulawesi alo Khusus 26.943" 32.534" Kegiatan khusus
+Utara Pertamba pembuatan mesin- Pertambangan
+ngan mesin Mineral dan
 Mineral utama/pembantu; Batubara
-Pemanfaatan
-Tanjung
+Tanjung Pemanfaatan
 Karang ruang untuk
-Pelabuha 13.20 122° 13' 00 59' Kegiatan Ketentuan
-KPU- Teluk Boalem
-48.061" 38.092" pembuatan alat- khusus
-PU-37 Tomini o n
-alat perlengkapan Pertambangan
-Pengump
+KPU- Teluk Boalem Pelabuha 13.20 122° 13' 00 59' Kegiatan Ketentuan
+PU-37 Tomini 48.061" 38.092" pembuatan alat- khusus
+o n
+Pengump alat perlengkapan Pertambangan
 an Lokal lain yang khusus Mineral dan
-dipergunakan Batubara
-Biao
-00 18' dalam kapal; Ketentuan
-KPU- Teluk Bone Terminal 10.55 123° 20'
-Pemanfaatan khusus
-PU-38 Tomini Bolang Khusus 11.202" 30.010"
-ruang untuk Pertambangan
-o Pertamba
+Biao dipergunakan Batubara
+Teluk Bone Terminal 10.55 123° 20' 00 18' dalam kapal; Ketentuan
+KPU-
+Tomini Khusus 30.010" Pemanfaatan
+PU-38 Bolang 11.202" khusus
+Pertamba ruang untuk Pertambangan
+o
 Kegiatan Mineral dan
 ngan
-pembuatan alat- Batubara
-Mineral
+Mineral pembuatan alat- Batubara
 alat maritim
 Bone
-lainnya
-Raya
+Raya lainnya
 Pemanfaatan
 ruang untuk
 Kegiatan
@@ -3568,16 +3348,14 @@ KARO KADIS
 ASISPEN_ SEKDA
 HUKUM PUPR PKP
 
-Lokasi Ketentuan
+Lokasi
+Ketentuan
 Koordinat Pemanfaatan Ruang
-Khusus
-Kode Peralran Kab/Ko Nama Luas
-Rencana Pola
+Rencana Pola Kode Peralran Kab/Ko Nama Luas Khusus
 Zona
-Zona ta Objek/To (ha)
-Ruang
-ponimi Long (x) Diperbolehkan dengan syarat Tidak Diperbolehkan
-Lat (Y) (LU) Diperbolehkan
+Ruang Zona ta Objek/To (ha)
+ponimi Long (x)
+Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (BT)
 Pemanfaatan
 ruang untuk
@@ -3598,29 +3376,23 @@ ruang untuk
 Pembangunan
 PLTU
 10. Kawasan Pelabuhan Perikanan
-Lokasi Ketentuan
+Lokasi
+Ketentuan
 Koordinat Pemanfaatan Ruang
-Khusus
-Kode Perairan Kab/Ko Nama Luas
-Rencana Pola
+Rencana Pola Kode Perairan Kab/Ko Nama Luas Khusus
 Zona
 Ruang Zona ta Objek/To (ha)
-ponimi Long (x) Diperbolehkan dengan syarat Tidak Diperbolehkan
-Lat (Y) (LU) Diperbolehkan
+ponimi Long (x)
+Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (BT)
-Kota Pelabuha 56.05 122" 53' 00 51' Arahan zonasi dengan Arahan zonasi dengan Arahan zonasi dengan Ketentuan
-Kawasan Pelabuhan KPU- Laut
-Goront 38.114" 6.836" memperhatikan: memperhatikan: memperhatikan: khusus
-Transportasi Perikanan PP-01 Sulawesi n
+Kawasan Pelabuhan KPU- Laut Kota Pelabuha 56.05 122" 53' 00 51' Arahan zonasi dengan Arahan zonasi dengan Arahan zonasi dengan Ketentuan
+Transportasi Perikanan PP-01 Sulawesi Goront n 38.114" 6.836" memperhatikan: memperhatikan: memperhatikan: khusus
 alo Perikanan Pembangunan Usaha wisata edukasi Usaha wisata selam Pertambangan
-Nusantara PLTU Usaha wisata memancing Usaha wisata selancar Míneral dan
-Utara
+Utara Nusantara PLTU Usaha wisata memancing Usaha wisata selancar Míneral dan
 Kwandan Penanaman dan Usaha dermaga wisata Usaha wisata olahraga Batubara
-atau pemancangan Usaha kegiatan hiburan dan tirta
-g
+g atau pemancangan Usaha kegiatan hiburan dan tirta
 kabel atau tiang rekreasi Usaha angkutan laut Ketentuan
-serta sarana di laut Usaha wisata ekstrim internasional wisata khusus
-Pelabuhan
+Pelabuhan serta sarana di laut Usaha wisata ekstrim internasional wisata khusus
 KPU-PP- Bone 123° 6'
 Teluk Tomini Perikanan 7.77 0 28' 8.477" Pembangunan (beresiko tinggi) Usaha jasa perjalanan Pertambangan
 02 Bolango 14.558"
@@ -3629,8 +3401,8 @@ Navigasi Pelayaran dalam negeri Usaha wisata snorkeling Batubara
 (SBNP) Usaha vila (cottage) di atas Usaha wisata berenang Ketentuan
 Pembangunan laut Pengambilan foto/video khusus
 Pelabuhan
-KPU-PP- Bone 123° 13' Usaha wisata tontonan bawah laut
-Teluk Tomini Perikanan 3.35 0° 21' 46.954" Kolam pelabuhan Pertambangan
+KPU-PP- Bone 123° 13'
+Teluk Tomini Perikanan 3.35 0° 21' 46.954" Kolam pelabuhan Usaha wisata tontonan bawah laut Pertambangan
 03 Bolango 16.564"
 Tongo untuk kebutuhan Usaha wisata alam perairan Budidaya mangrove Mineral dan
 Jasa Wisata Tirta (bahari) Batubara
@@ -3640,15 +3412,16 @@ HUKUM PUPR-PKP
 
 Lokasi Ketentuan
 Koordinat Pemanfaatan Ruang
-Khusus
-Rencana Pola Kode Perairan Kab/Ko Nama Luas
+Kode Perairan Kab/Ko Nama Luas Khusus
+Rencana Pola
 Zona
 Ruang Zona ta Objek/To (ha)
-ponimi Long (x) Diperbolehkan dengan syarat Tidak Diperbolehkan
-Lat (Y) (LU) Diperbolehkan
+ponimi Long (x)
+Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (8T)
 sandar dan olah Penanaman tanaman bakau Pengambilan terumbu Ketentuan
-Pelabuhan gerak kapal dan nipah karang khusus
+Pelabuhan
+gerak kapal dan nipah karang khusus
 KPU-PP- Pohuwat Perikanan 121° 41'
 Teluk Tomini 3.08 0 30' 52.556" Pembangunan TPI Perlindungan Pengambilan terumbu Pertambangan
 04 oa Wonggarasi 25.570"
@@ -3657,8 +3430,8 @@ Timur
 breakwater Penyelamatan dan Pemungutan hasil hutan Batubara
 (pemecah perlindungan lingkungan bukan kayu pada hutan Ketentuan
 Pangkalan gelombang) Penelitian kegiatan konservasi mangrove (madu; getah; khusus
-KPU-PP- Gorontal Pendaratan 123° 2' daun; buah dan biji; tanin; Pertambangan
-Laut Sulawesi 7.72 0° 56' 1.413" Pembangunan Pendidikan kegiatan
+KPU-PP- Gorontal Pendaratan 123° 2'
+Laut Sulawesi 7.72 0° 56' 1.413" Pembangunan Pendidikan kegiatan daun; buah dan biji; tanin; Pertambangan
 05 o Utara Ikan 12.311"
 turap (revetment) konservasi ikan; hasil hutan bukan Mineral dan
 Gentuma
@@ -3681,8 +3454,7 @@ dilaut) Pengangkut Ikan Hidup kepentingan ekonomi
 uji coba kapal Berbendera Indonesia Budidaya Ikan hasil
 Pangkalan Pengangkutan ikan hasil rekayasa genetic
 KPU-PP- Pendaratan 122" 21'
-Boalerno 5.66 0 30' 32.356" budidaya dengan Kapal Pemasangan Keramba
-Teluk Tomini
+Teluk Tomini Boalerno 5.66 0 30' 32.356" budidaya dengan Kapal Pemasangan Keramba
 06 Ikan 24.178"
 nelayan kecil Jaring Apung
 Tilamuta
@@ -3706,15 +3478,15 @@ KARO KADIS
 ASISTEN  SEKDA
 HUKUM PUBR-PKP
 
-Lokasi Ketentuan
+Lokasi
+Ketentuan
 Koordinat Pemanfaatan Ruang
-Khusus
-Kode Perairan Keb/Ko Nama tuas
+Kode Perairan Keb/Ko Nama tuas Khusus
 Rencana Pola
 Zona
 Ruang Zona ta Objek/To (ha)
-Long (x) Diperbolehkan dengan syarat Tidak Diperbolehkan
-ponimi Lat (Y) (LU) Diperbolehkan
+ponimi Long (x)
+Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (BT)
 Pengerukan perairan laut Penangkapan ikan
 dengan capital dredging yang menggunakan Long bag
@@ -3869,38 +3641,36 @@ KARO KADIS
 ASISEN SEKDA
 HUKUM PUPR-PKP
 
-Lokasi Ketentuan
+Lokasi
+Ketentuan
 Koordinat Pemanfaatan Ruang
-Khusus
-Rencana Pola Kode Perairan Kab/Ko Nama Luas
+Rencana Pola Kode Perairan Kab/Ko Nama Luas Khusus
 Zona
 Ruang Zona ta Objek/To (ha)
 ponimi Long (x) Lat (Y) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
-KPU-PT- Arahan zonasi dengan Arahan zonasi dengan Arahan zonasi dengan Ketentuan
-Kawasan Perikanan
-01 memperhatikan: memperhatikan: memperhatikan: khusus
-Perikanan Tangkap
+Kawasan Perikanan KPU-PT- Arahan zonasi dengan Arahan zonasi dengan Arahan zonasi dengan Ketentuan
+Perikanan 01 memperhatikan: khusus
+Tangkap memperhatikan: memperhatikan:
 Pembangunan Usaha wisata selam Pelatihan perang dengan Sempadan,
 Usaha wisata Usaha wisata selancar menggunakan amunisi Ketentuan
 edukasi Usaha wisata olahraga tirta oleh kapal asing Khusus
 Pembangunan Usaha wisata ekstrim Kegiatan pengumpulan, Pertahanan
-Usaha wisata (beresiko tinggi) pemanfaatan, dan
-Perikanan
-Tangkap 203,968.0 122° 38' memancing Usaha angkutan laut wisata pengolahan, Keamanan,
-Gorontal
+Perikanan Usaha wisata (beresiko tinggi) pemanfaatan, dan
+Gorontal Tangkap 203,968.0 122° 38' memancing Usaha angkutan laut wisata pengolahan, Keamanan,
 Laut Sulawesi 1* 3' 43.097"
 o Utara Laut 3 24.659" Pembangunan dalam negeri pembuangan, dan Ketentuan
-Sulawesi Usaha dermaga Usaha angkutan laut penimbunan limbah B3 khusus
+Sulawesi Usaha angkutan laut penimbunan limbah B3 khusus
+Usaha dermaga
 wisata internasional wisata Kegiatan pengumpulan, Pertambangan
 Pembangunan Usaha jasa perjalanan wisata pemanfaatan, Mineral dan
 Usaha kegiatan Usaha vila (cottage) di atas pengolahan, Batubara dan
 hiburan dan laut pembuangan, dan Ketentuan
 rekreasi Usaha wisata snorkeling penimbunan limbah non khusus Migrasi
 Pembangunan Usaha wisata tontonan B3 Satwa
-Teluk Tomini Teluk Perikanan 519,974.4 122* 48' 0 18 " 23.537" Usaha wisata Usaha wisata alam perairan Kegiatan perbaikan atau Ketentuan
-KPU-PT-
+KPU-PT- Teluk Tomini Teluk Perikanan 519,974.4 122* 48' 0 18 " 23.537" Usaha wisata Usaha wisata alam perairan Kegiatan perbaikan atau Ketentuan
 02 Tomini Tangkap 3 34.282" berenang Jasa Wisata Tirta (bahari) pemeliharaan kapal/alat- khusus KKOP,
-Teluk Pembangunan Pengambilan foto/video alat terapung saja; Ketentuan
+Teluk
+Pembangunan Pengambilan foto/video alat terapung saja; Ketentuan
 Tomini
 Penanaman bawah laut Kegiatan pembuatan khusus
 tanaman bakau Pengambilan terumbu karang mesin-mesin Sempadan,
@@ -3931,9 +3701,10 @@ KARO KADIS
 ASISTEN SEKDA
 H PUP PKP
 
-Lokasi Ketentuan
-Koordinat Pemanfaatan Ruang Khusus
-Rencana Pola Kode Perairan Kab/Ko Nama Luas
+Lokasi
+Ketentuan
+Koordinat Pemanfaatan Ruang
+Rencana Pola Kode Perairan Kab/Ko Nama Luas Khusus
 Zona
 Ruang Zona ta Objek/To (ha)
 ponimi Long (x) Lat (Y) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
@@ -3985,10 +3756,10 @@ KARO KADIS
 ASISEN  —SEKDA
 HUKUM PUPR-PKP
 
-Lokasi Ketentuan
+Lokasi
+Ketentuan
 Koordinat Pemanfaatan Ruang
-Khusus
-Rencana Pola Kode Perairan Kab/Ko Nama Luas
+Rencana Pola Kode Perairan Kab/Ko Nama Luas Khusus
 Zona
 Ruang Zona ta Objek/To (ha)
 ponimi Long (x) Lat (Y) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
@@ -4041,10 +3812,10 @@ KARO KADIS
 ASISTEN SNKDA
 HVKUM PUPR-PKP
 
-Lokasi Ketentuan
+Lokasi
+Ketentuan
 Koordinat Pemanfaatan Ruang
-Khusus
-Rencana Pola Kode Perairan Kab/Ko Nama Luas
+Rencana Pola Kode Perairan Kab/Ko Nama Luas Khusus
 Zona
 Ruang Zona ta Objek/To (ha)
 ponimi Long (x) Lat (Y) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
@@ -4096,9 +3867,10 @@ KARO KADIS
 ASISলEN SEKDA
 H JM PUPR PKP
 
-Lokasi Ketentuan
-Koordinat Pemanfaatan Ruang Khusus
-Rencana Pola Kode Perairan Kab/Ko Nama Luas
+Lokasi
+Ketentuan
+Koordinat Pemanfaatan Ruang
+Rencana Pola Kode Perairan Kab/Ko Nama Luas Khusus
 Zona
 Ruang Zona ta Objek/To (ha)
 ponimi Long (x) Lat (Y) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
@@ -4141,77 +3913,71 @@ bawah laut
 Penyediaan pipa migas dan
 energi bawah laut
 KARO KADIS
-ASISEN SEKDA
-HIKUM PUPR-PKP
+PUPR-PKP ASISEN SEKDA
+HIKUM
 
 12. Kawasan Perikanan Budidaya
-Lokasi Ketentuan
-Koordinat Pemanfaatan Ruang Khusus
-Rencana Pola Kode Perairan Kab/Ko Nama Luas
+Lokasi
+Ketentuan
+Koordinat Pemanfaatan Ruang
+Rencana Pola Kode Perairan Kab/Ko Nama Luas Khusus
 Zona
 Ruang Zona ta Objek/To (ha)
-ponimi Long (x) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
-Lat (Y) (LU)
+ponimi Long (x)
+Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (8T)
-Arahan zonasi dengan Arahan zonasi dengan Arahan zonasi dengan Ketentuan
-Kawasan Perikanan
-Perikanan memperhatikan; memperhatikan: memperhatikan: khusus
-Perikanan Budidaya ° 30'
-KPU- Teluk Boalem 122° 33'
+Kawasan Perikanan Arahan zonasi dengan Arahan zonasi dengan Arahan zonasi dengan Ketentuan
+Perikanan Budidaya Perikanan memperhatikan; memperhatikan: memperhatikan: khusus
+KPU- Teluk Boalem 122° 33' ° 30'
 Budidaya 82.55 Pembangunan Usaha wisata selam Pemasangan rumpon Pertambangan
-PB-01 Tomini o 49.521" 34.097" Mineral dan
-Bubaa Usaha wisata Usaha wisata selancar perairan dalam
+PB-01 Tomini o 49.521" 34.097"
+Bubaa Usaha wisata Usaha wisata selancar perairan dalam Mineral dan
 edukasi Usaha wisata olahraga tirta Pemasangan rumpon Batubara
-Perikanan 596.19 122° 10' 0 27' Pembangunan Usaha wisata ekstrim perairan dangkal Ketentuan
-KPU- Teluk Boalem
-8.916" 56.245" Usaha wisata (beresiko tinggi) Penangkapan ikan khusus
-PB-02 Tomini o Budidaya
+KPU- Teluk Boalem Perikanan 596.19 122° 10' 0 27' Pembangunan Usaha wisata ekstrim perairan dangkal Ketentuan
+PB-02 Tomini o Budidaya 8.916" 56.245" Usaha wisata (beresiko tinggi) Penangkapan ikan khusus
 Bolihutuo memancing Usaha angkutan laut wisata menggunakan pukat hela Pertambangan
 Pembangunan dalam negeri (trawls), payang, Mineral dan
 Usaha dermaga Usaha angkutan laut cantrang, jaring lampara, Batubara
-wisata internasional wisata dogol, dan sejenisnya Ketentuan
-Perikanan
-Pembangunan Usaha jasa perjalanan wisata Penangkapan ikan khusus
-Budidaya
-122° 14' 0 28' Usaha kegiatan Usaha vila (cottage) di atas menggunakan Gill Net Pertambangan
-KPU- Teluk Boalem Dulangey
-385.87 hiburan dan laut (Jaring insang) dan Mineral dan
-PB-03 Tomini o a, 43.738" 47.500"
-rekreasi Usaha wisata snorkeling sejenisnya Batubara
-Hutamon
-Pembangunan Usaha wisata tontonan Penangkapan ikan
-u
+Perikanan wisata internasional wisata dogol, dan sejenisnya Ketentuan
+Budidaya Pembangunan Usaha jasa perjalanan wisata Penangkapan ikan khusus
+KPU- Teluk Boalem Dulangey 122° 14' 0 28' Usaha kegiatan Usaha vila (cottage) di atas menggunakan Gill Net Pertambangan
+385.87
+PB-03 Tomini o a, 43.738" 47.500" hiburan dan laut (Jaring insang) dan Mineral dan
+Hutamon rekreasi Usaha wisata snorkeling sejenisnya Batubara
+u Pembangunan Usaha wisata tontonan Penangkapan ikan
 Usaha wisata Usaha wisata alam perairan menggunakan seine net Ketentuan
-berenang Jasa Wisata Tirta (bahari) dan sejenisnya khusus
-Perikanan
-KPU- Teluk Boalem 122° 36' * 29' Penangkapan ikan
-Budidaya 75.48 Pembangunan Pengambilan foto/video Pertambangan
-PB-04 Tomini o 57.081" 24.929" bawah laut menggunakan Long bag Mineral dan
-Olibu Penanaman
+Perikanan berenang Jasa Wisata Tirta (bahari) dan sejenisnya khusus
+KPU- Teluk Boalem 122° 36' * 29'
+Budidaya 75.48 Pembangunan Pengambilan foto/video Penangkapan ikan Pertambangan
+PB-04 Tomini o 57.081" 24.929"
+Olibu Penanaman bawah laut menggunakan Long bag Mineral dan
 tanaman bakau Pembangunan Penangkapan set net (jaring kantong Batubara
 dan nipah ikan dengan kapasitas kapal besar) Ketentuan
-Perikanan Pembangunan 10-30 GT Penangkapan ikan khusus
-KPU- Teluk Pohuw Budidaya 122° 5' 00 28' Pembangunan Penangkapan menggunakan Pancing
-19.20 Budidaya Pertambangan
-PB-05 Tomini ato Bumbulan 10.464" 47.911" ikan dengan kapasitas kapal 2 rawe Dasar Mineral dan
-mangrove
-1 Pembangunan 30GT Penangkapan ikan Batubara
+Perikanan 10-30 GT Penangkapan ikan
+Pembangunan khusus
+KPU- Teluk Pohuw Budidaya 122° 5' 00 28'
+19.20 Budidaya Pembangunan Penangkapan menggunakan Pancing Pertambangan
+PB-05 Tomini ato Bumbulan 10.464" 47.911"
+mangrove ikan dengan kapasitas kapal 2 rawe Dasar Mineral dan
+1 30GT
+Pembangunan Penangkapan ikan Batubara
 Perlindungan Pembangunan Pelepasan menggunakan Long line Ketentuan
-keanekaragaman jangkar (rawai Tuna) khusus
-Perikanan
-KPU- Teluk Boalem 122° 31' 0° 30’ hayati Pembangunan Penggunaan Penangkapan ikan
-Budidaya 43.03 Pertambangan
-PB-06 Tomini o 41.181" 7.946" Pembangunan galah untuk mendorong menggunakan Pole dan
-Mineral dan
-Limbatihu
-Penyelamatan dan perahu line Batubara
+Perikanan keanekaragaman jangkar (rawai Tuna) khusus
+KPU- Teluk Boalem 122° 31' 0° 30’
+Budidaya 43.03 hayati Pembangunan Penggunaan Penangkapan ikan Pertambangan
+PB-06 Tomini o 41.181" 7.946"
+Limbatihu Pembangunan galah untuk mendorong menggunakan Pole dan Mineral dan
+Penyelamatan dan perahu line
+Batubara
 perlindungan Pengambilan terumbu karang Penangkapan ikan
-Perikanan lingkungan Survei dan/atau penelitian menggunakan Bagan
-KPU- Teluk Pohuw Budidaya 121" 57' 0 27' ilmiah Apung
-13.07 Pembangunan
-PB-07 Tomini ato Pohuwato 45.696" 5.117" Eksplorasi mineral logam,
-Penelitian kegiatan Pemungutan hasil hutan
-Timur konservasi bukan kayu pada hutan mineral bukan logam,
+Perikanan
+lingkungan Survei dan/atau penelitian menggunakan Bagan
+KPU- Teluk Pohuw Budidaya 121" 57' 0 27'
+13.07 Pembangunan ilmiah Apung
+PB-07 Tomini ato Pohuwato 45.696" 5.117"
+Penelitian kegiatan Pemungutan hasil hutan Eksplorasi mineral logam,
+Timur
+konservasi bukan kayu pada hutan mineral bukan logam,
 Pembangunan mangrove (madu; getah; batuan, batubara, mineral Ketentuan
 Perikanan Pendidikan daun; buah dan biji; tanin; radioaktif khusus
 KPU- Teluk Boalem 122° 8' 0° 28'
@@ -4222,14 +3988,14 @@ KARO KADIS
 ASISTEN SEKDA
 HYNUM PUPR-PKP
 
-Lokasi Ketentuan
+Lokasi
+Ketentuan
 Koordinat Pemanfaatan Ruang
-Khusus
-Rencana Pola Kode Perairan Kab/Ko Nema Luas
+Rencana Pola Kode Perairan Kab/Ko Nema Luas Khusus
 Zona
 Ruang Zona ta Objek/To (ha)
-ponimi Long (x) Diperbolehkan dengan syarat Tidak Diperbolehkan
-Lat (Y) (LU) Diperbolehkan
+ponimi Long (x)
+Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (BT)
 Pembangunan Budidaya Ikan hasil rekayasa logam, batuan, batubara, Mineral dan
 Penangkapan ikan genetic mineral radioaktif Batubara
@@ -4240,296 +4006,280 @@ Ketentuan
 Usaha Berbendera Indonesia dengan capital dredging
 khusus
 pembudidayaan Kegiatan pengujian kapal yang memotong material
-Perikanan karang dan/atau batu Pertambangan
-ikan laut perikanan/perahu ikan
+Perikanan Pertambangan
+ikan laut perikanan/perahu ikan karang dan/atau batu
 Budidaya Mineral dan
 Pembangunan bermotor Eksploitasi (Operasi
 Bone Cendana Batubara
-Teluk 123° 26' 00 19’ Pengambilan air Pembangunan FPSO (Floating Produksi) Batubara
-KPU-
-Bolang Putih, 106.77 Eksploitasi (Operasi
-PB-09 Tomini 31.764" 24.737" laut untuk Production Storage and
-o Sogitia, Offloading) Produksi) Mineral logam
-pembudidayaan
+KPU- Teluk 123° 26' 00 19’ Pengambilan air Pembangunan FPSO (Floating Produksi) Batubara
+Bolang Putih, 106.77
+PB-09 Tomini 31.764" 24.737" laut untuk Production Storage and Eksploitasi (Operasi
+o Sogitia,
+pembudidayaan Offloading) Produksi) Mineral logam
 Molamoh
 ikan Pembangunan PLTU Pengolahan dan
-u Pemurnian Mineral logam
-Pembangunan Pembangunan
+u
+Pembangunan Pembangunan Pemurnian Mineral logam
 Pemasangan Pipa anjungan/platform migas Pemasangan fasilitas
-air laut untuk Pembangunan Floating turbin generator energi Ketentuan
+air laut untuk Pembangunan Floating turbin generator energi
+Ketentuan
 Perikanan pembudidayaan Storage Offloading (FSO) Kegiatan Instalasi
 khusus
 KPU- Teluk Pohuw Budidaya 121° 58' 0° 26' ikan Pembangunan Fasilitas Pembangkit Listrik Tenaga
 277.99 Pertambangan
-PB-10 Tomini ato Pomolia 35.853" 40.707" Pembangunan Terapung (Floating Facility) Arus Laut (PLTAL) Mineral dan
+PB-10 Tomini ato Pomolia 35.853" 40.707" Pembangunan Terapung (Floating Facility) Arus Laut (PLTAL)
+Mineral dan
 Pembudidayaan Migas: Mooring Pemasangan fasilitas Batubara
 ikan untuk Pembangunan Bongkar muat mesin kalor
 Ketentuan
 kepentingan ikan Eksplorasi energi OTEC
-khusus
-Perikanan
-KPU- Teluk Pohuw 122° 49' 0° 29' industri Pembangunan TPI Uji coba kapal Pertambangan
-Budidaya 8.16
-PB-11 Tomini ato 35.604" 39.771" Pembangunan Pembangunan, pemindahan, Usaha pelayanan Mineral dan
-Luluo
-Usaha budidaya dan/atau pembongkaran perbaīkan dan Batubara
+Perikanan khusus
+KPU- Teluk Pohuw 122° 49' 0° 29' industri Pembangunan TPI Uji coba kapal
+Budidaya 8.16 Pertambangan
+PB-11 Tomini ato 35.604" 39.771" Pembangunan Pembangunan, pemindahan, Usaha pelayanan
+Luluo Mineral dan
+Usaha budidaya dan/atau pembongkaran perbaīkan dan
+Batubara
 perikanan bangunan atau instalasi pemeliharaan kapal
 Ketentuan
 Perikanan terapung (jaring Penanaman kabel perikanan
-khusus
-Goront Usaha pelayanan logistik
-KPU- Laut Budidaya 122° 51' 0 50' apung) Pembangunan kabel
+Goront khusus
+KPU- Laut Budidaya 122° 51' 0 50' apung) Pembangunan kabel Usaha pelayanan logistik
 alo 143.41 Pertambangan
 PB-12 Sulawesi Mootinel 25.122" 12.295" Pembangunan telekomunikasi Local Port dan perbekalan kapal
-Mineral dan
-Utara
-Pengambilan Service (LPS) perikanan
-o Batubara
+Utara Mineral dan
+o Pengambilan Service (LPS) perikanan
+Batubara
 sumber daya laut Penanaman dan atau Usaha bongkar muat
 Ketentuan
 Perikanan non ikan untuk pemancangan kabel atau tiang barang :pengemasan,
-khusus
-Goront serta sarana di laut penumpukan, dan
-KPU- Laut Budidaya 122° 56' 0 55' kepentingan
+Goront khusus
+KPU- Laut Budidaya 122° 56' 0 55' kepentingan serta sarana di laut penumpukan, dan
 alo 143.50 Pertambangan
 PB-13 Sulawesi Molantad 2.763" 18.532" ekonomi Pembangunan Sarana Bantu penyimpanan di
-Mineral dan
-Utara pelabuhan
-u Pembangunan Navigasi Pelayaran (SBNP)
+Utara Mineral dan
+u Pembangunan Navigasi Pelayaran (SBNP) pelabuhan
 Batubara
 Pembudidayaan Penetapan tempat labuh Usaha tally mandiri:
 Ketentuan
 sumber daya laut Penetapan tempat alih muat kegiatan cargodoring,
-Perikanan khusus
-Goront non ikan untuk antar kapal receiving/delivery,
-KPU- Laut 122* 25' 00 59'
+Goront Perikanan khusus
+KPU- Laut 122* 25' 00 59' non ikan untuk antar kapal receiving/delivery,
 alo Budidaya 140.22 Pertambangan
-40.689" 44.768" kepentingan stuffing, dan stripping
-PB-14 Sulawesi Mineral dan
-Utara Hutakalo
+PB-14 Sulawesi 40.689" 44.768" kepentingan stuffing, dan stripping
+Utara Hutakalo Mineral dan
 ekonomi
 Batubara
 KARO KADIS
 ASISPEN EKDA
 HIKUM PUPR-PKP
 
-Lokasi Ketentuan
-Koordinat Pemanfaatan Ruang Khusus
-Rencana Pola Kode Perairan Kab/Ko Nema Luas
+Lokasi
+Ketentuan
+Koordinat Pemanfaatan Ruang
+Rencana Pola Kode Perairan Kab/Ko Nema Luas Khusus
 Zona
 Ruang Zona ta Objek/To (ha)
-ponimi Long (x) Diperbolehkan dengan syarat Tidak Diperbolehkan
-Lat (Y) (LU) Diperbolehkan
+ponimi Long (x)
+Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (8T)
 Pembangunan Pembangunan Kolam peti kemas bagi Ketentuan
-Perikanan Pengangkutan ikan pelabuhan untuk kebutuhan kepentingannya sendiri. khusus
-Goront
-KPU- Laut 122' 14' 1° O' Pertambangan
-alo Budidaya 65.66 hasil budidaya sandar dan olah gerak kapal Pembangunan dan
-PB-15 Sulawesi 49.123" 28.269" Mineral dan
-Utara Topi dengan Kapal Pembangunan terminal peti pengoperasian Jetty
+Goront Perikanan Pengangkutan ikan pelabuhan untuk kebutuhan kepentingannya sendiri. khusus
+KPU- Laut 122' 14' 1° O'
+alo Budidaya 65.66 hasil budidaya sandar dan olah gerak kapal Pembangunan dan Pertambangan
+PB-15 Sulawesi 49.123" 28.269"
+Utara Topi dengan Kapal Pembangunan terminal peti pengoperasian Jetty Mineral dan
 Pengangkut Ikan kemas Pembangunan dan Batubara
 Hidup Berbendera Pembangunan terminal curah pengoperasian cement Ketentuan
 Indonesia kering grinding plant dan khusus
 Perikanan Pembangunan Pembangunan terminal curah cement Sempadan dan
-Goront CAIR packing plant Ketentuan
-KPU- Laut Budidaya 122° 35' 0 57' Pengangkutan ikan
-alo 1,697.81 Pengoperasian Pelabuhan khusus
-PB-16 Sulawesi Sumalata 59.400" 34.571" hasil budidaya Pembangunan terminal Roro
-Utara Pengumpan Regional dan Pertambangan
-Timur dengan Kapal Pembangunan Tempat
+Goront
+KPU- Laut Budidaya 122° 35' 0 57' Pengangkutan ikan CAIR packing plant Ketentuan
+alo 1,697.81
+PB-16 Sulawesi Sumalata 59.400" 34.571" hasil budidaya Pembangunan terminal Roro Pengoperasian Pelabuhan khusus
+Utara
+Timur dengan Kapal Pembangunan Tempat Pengumpan Regional dan Pertambangan
 nelayan kecil perbaikan kapal Lokal Mineral dan
 Pembangunan Penempatan kapal mati Pengerukan di wilayah Batubara
 Pemasangan Pembangunan turap perairan Pelabuhan Ketentuan
-Keramba Jaring (revetment) dan Usaha angkutan laut khusus
-Goront Perikanan
-KPU- Laut 123° 5’ 00 54' badan usaha pada lintas Pertambangan
-alo Budidaya 186.46 Apung pembangunan groin
-PB-17 Sulawesi 18.999" 54.557" pelabuhan antar kab/kota Mineral dan
-Utara Atinggola Pembangunan Penetapan alur pelayaran dari
+Goront Perikanan Keramba Jaring (revetment) dan Usaha angkutan laut khusus
+KPU- Laut 123° 5’ 00 54'
+alo Budidaya 186.46 Apung pembangunan groin badan usaha pada lintas Pertambangan
+PB-17 Sulawesi 18.999" 54.557"
+Utara Atinggola Pembangunan Penetapan alur pelayaran dari pelabuhan antar kab/kota Mineral dan
 Penelitian dan dan ke pelabuhan dalam Provinsi Batubara
 pengembangan Pembangunan dermaga Usaha angkutan laut Ketentuan
-Perikanan perikanan perikanan pelayaran rakyat atau khusus
-Goront
-KPU- Laut Budidaya 123° 3' 00 55' Pembangunan tambatan badan usaha pada lintas
-alo 82.02 Pembangunan TPI Pertambangan
-PB-18 Sulawesi Dumolod 24.852" 46.644" perahu pelabuhan antar kab/kota Mineral dan
-Utara Pembangunan
-o breakwater Pembangunan dan dalam Provinsi, antar Batubara
+Perikanan
+Goront perikanan perikanan pelayaran rakyat atau khusus
+KPU- Laut Budidaya 123° 3' 00 55'
+alo 82.02 Pembangunan TPI Pembangunan tambatan badan usaha pada lintas Pertambangan
+PB-18 Sulawesi Dumolod 24.852" 46.644"
+Utara Pembangunan perahu pelabuhan antar kab/kota Mineral dan
+o
+breakwater Pembangunan dan dalam Provinsi, antar Batubara
 (pemecah pengoperasian terminal provinsi dan pelabuhan Ketentuan
-Perikanan gelombang) khusus internasional khusus
-KPU- Teluk Boalem Budidaya 122" 30' 00 30' Konstruksi Pertambangan Usaha jasa angkutan
-271.40 Pertambangan
-PB-19 Tomini o Tabongo, 20.954" 14.298" Garam perairan pelabuhan Mineral dan
-Limbatihu Pembangunan Fasilitas Usaha jasa penyewaan Batubara
+Perikanan internasional
+gelombang) khusus khusus
+KPU- Teluk Boalem Budidaya 122" 30' 00 30'
+271.40 Konstruksi Pertambangan Usaha jasa angkutan Pertambangan
+PB-19 Tomini o Tabongo, 20.954" 14.298"
+Garam perairan pelabuhan Mineral dan
+Limbatihu
+Pembangunan Fasilitas Usaha jasa penyewaan Batubara
 Infrastruktur (Saluran Primer, peralatan angkutan laut Ketentuan
-Perikanan Sekunder dan pantai air) Pengelolaan (TUKS) di khusus
-KPU- Teluk Boalem Budidaya 122 28' 0 30' Industri penggaraman dalam DLKR/DLKP Pertambangan
-85.17
-PB-20 Tomini o Tabongo 19.224" 7.947" Kegiatan budidaya biota laut pelabuhan utama dan Mineral dan
-1 untuk kepentingan industri pengumpan regional. Batubara
+Perikanan Sekunder dan pantai air) Pengelolaan (TUKS) di
+khusus
+KPU- Teluk Boalem Budidaya 122 28' 0 30'
+85.17 Industri penggaraman dalam DLKR/DLKP Pertambangan
+PB-20 Tomini o Tabongo 19.224" 7.947"
+Kegiatan budidaya biota laut pelabuhan utama dan Mineral dan
+1
+untuk kepentingan industri pengumpan regional. Batubara
 Biofarmakologi /Bioteknologi Operasi Kapal Angkutan Ketentuan
-Perikanan Laut Penyeberangan Dalam khusus
+Perikanan Laut Penyeberangan Dalam
+khusus
 KPU- Teluk Boalem Budidaya 122° 28' 0 30' Pengintroduksian organisme Provinsi
 11.31 Pertambangan
-PB-21 Tomini o Tabongo 2.984" 18.067" hasil rekayasa genetika ke Kegiatan penerbangan di Mineral dan
-2 lingkungan atas alur kepulauan Batubara
+PB-21 Tomini o Tabongo 2.984" 18.067" hasil rekayasa genetika ke Kegiatan penerbangan di
+Mineral dan
+2 lingkungan atas alur kepulauan
+Batubara
 Pembangunan pembangkitan, Penetapan rute pelayaran Ketentuan
 Perikanan transmisi, distribusi dan internasional
 khusus
-KPU- Teluk Boalem Budidaya 122° 21' * 30' penjualan tenaga listrik Kegiatan bongkar muat Pertambangan
-43.98
-PB-22 Tomini o Pentadu 47.129" 13.480" oleh kapal asing Mineral dan
-Timur Batubara
+KPU- Teluk Boalem Budidaya 122° 21' * 30' penjualan tenaga listrik Kegiatan bongkar muat
+43.98 Pertambangan
+PB-22 Tomini o Pentadu 47.129" 13.480" oleh kapal asing
+Mineral dan
+Timur
+Batubara
 KARO KADIS
 ASI EKI
 HUKUM PUPR
 
-Lokasi Ketentuan
+Lokasi
+Ketentuan
 Koordinat Pemanfaatan Ruang
-Khusus
-Rencana Pola Kode Perairan Kab/Ko Nama Luas
+Rencana Pola Kode Perairan Kab/Ko Nama Luas Khusus
 Zona
 Ruang Zona ta Objek/To (ha)
-Long (x) Tidak Diperbolehkan
-ponimi Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat
+ponimi Long (x)
+Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (8T)
 Pembangunan stasiun Kegiatan riset atau survei Ketentuan
 Perikanan pengisian bahan bakar hidrografi oleh kapal khusus
 Budidaya nelayan asing Sempadan dan
-Teluk 122° 17' 0 28' Pembangunan Kegiatan berlabuh jangkar Ketentuan
-KPU- Boalem Botumoit
-146.21 kecuali dalam keadaan khusus
-PB-23 Tomini o o, 27.108" 48.561" Sarana/Prasarana
+KPU- Teluk Boalem Botumoit 122° 17' 0 28' Pembangunan Kegiatan berlabuh jangkar Ketentuan
+146.21
+PB-23 Tomini o o, 27.108" 48.561" Sarana/Prasarana kecuali dalam keadaan khusus
 Patoame Pertahanan/Keamanan/Kepoli force majeure oleh kapal Pertambangan
-sian. asing Mineral dan
-me
+me sian. asing Mineral dan
 Penyediaan pipa air bersih Pelatihan perang dengan Batubara
 bawah laut. menggunakan amunisi Ketentuan
 Penyediaan pipa migas dan oleh kapal asing khusus
 energi bawah laut Usaha pelayanan jasa Sempadan dan
-Perikanan pemanduan kapal. Ketentuan
-KPU- Teluk Boalem 122' 19' * 29'
-Budidaya 546.11 khusus
-PB-24 Tomini 41.948" 42.954" Kegiatan pengumpulan,
-o
-Tilamuta Pertambangan
-pemanfaatan,
+Perikanan
+KPU- Teluk Boalem 122' 19' * 29' pemanduan kapal. Ketentuan
+Budidaya 546.11
+PB-24 Tomini o 41.948" 42.954" Kegiatan pengumpulan, khusus
+Tilamuta
+pemanfaatan, Pertambangan
 pengolahan, Mineral dan
 pembuangan, dan Batubara
 penimbunan limbah 83 Ketentuan
 Perikanan Kegiatan pengumpulan, khusus
-KPU- Teluk Boalem 122° 12' 0 28' pemanfaatan,
-Budidaya 95.88 Pertambangan
-PB-25 Tomini o 39.110" 26.917" Mineral dan
-Tapadaa pengolahan,
+KPU- Teluk Boalem 122° 12' 0 28'
+Budidaya 95.88 pemanfaatan, Pertambangan
+PB-25 Tomini o 39.110" 26.917"
+Tapadaa pengolahan, Mineral dan
 pembuangan, dan Batubara
 penimbunan limbah non Ketentuan
-B3 khusus
-Goront Perikanan
-KPU- Laut 122° 41' 0 54' Kegiatan Industri
-alo Budidaya 415.49 Pertambangan
-PB-26 Sulawesi 25.136" 21.087" Galangan Kapal dengan Mineral dan
-Utara Sogu
+Goront Perikanan B3 khusus
+KPU- Laut 122° 41' 0 54'
+alo Budidaya 415.49 Kegiatan Industri Pertambangan
+PB-26 Sulawesi 25.136" 21.087"
+Utara Sogu Galangan Kapal dengan Mineral dan
 sistem Graving Dock Batubara
 Kapal Ketentuan
-Pembangunan industri khusus
-Goront Perikanan
-KPU- Laut 122" 43' 0 53' yang terintegrasi dengan
-alo Budidaya 74.81 Pertambangan
-PB-27 Sulawesi 24.603" 25.059" pelabuhan Mineral dan
-Utara Pilohulata
+Goront Perikanan Pembangunan industri khusus
+KPU- Laut 122" 43' 0 53'
+alo Budidaya 74.81 yang terintegrasi dengan Pertambangan
+PB-27 Sulawesi 24.603" 25.059"
+Utara Pilohulata pelabuhan Mineral dan
 Kegiatan pembuatan Batubara
 kapal/alat terapung saja; Ketentuan
-Kegiatan perbaikan atau khusus
-Goront Perikanan
-KPU- Laut 122° 45' 0 52' pemeliharaan kapal/alat-
-alo Budidaya 134.44 Pertambangan
-PB-28 Sulawesi 1.553" 58.759" alat terapung saja; Mineral dan
-Utara Garapia
+Goront Perikanan Kegiatan perbaikan atau khusus
+KPU- Laut 122° 45' 0 52'
+alo Budidaya 134.44 pemeliharaan kapal/alat- Pertambangan
+PB-28 Sulawesi 1.553" 58.759"
+Utara Garapia alat terapung saja; Mineral dan
 Kegiatan pembuatan Batubara
 mesin-mesin Ketentuan
-utama/pembantu; khusus
-Goront Perikanan
-KPU- Teluk 122° 50' 0* 49' Kegiatan pembuatan alat-
-alo Budidaya 507.47 Pertambangan
-PB-29 Tomini 25.599" 17.147" alat perlengkapan lain Mineral dan
-Utara Anggrek
+Perikanan utama/pembantu; khusus
+Goront
+KPU- Teluk 122° 50' 0* 49'
+alo Budidaya 507.47 Kegiatan pembuatan alat- Pertambangan
+PB-29 Tomini 25.599" 17.147" alat perlengkapan lain
+Utara Anggrek Mineral dan
 yang khusus Batubara
 KARO KADIS
 ASISEN SEKDA
 HUM PUPR- PKP
 )
 
-Lokasi Ketentuan
-Koordinat Pemanfaatan Ruang Khusus
-Rencana Pola Kode Perairan Kab/Ko Nama Luas
+Lokasi
+Ketentuan
+Koordinat Pemanfaatan Ruang
+Rencana Pola Kode Perairan Kab/Ko Nama Luas Khusus
 Zona
 Ruang Zona ta Objek/To (ha)
-ponimi Long (x) Diperbolehkan dengan syarat Tidak Diperbolehkan
-Lat (Y) (LU) Diperbolehkan
+ponimi Long (x)
+Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (BT)
 dipergunakan dalam Ketentuan
 kapal; khusus KKOP
-Perikanan dan Ketentuan
-Kegiatan pembuatan alat-
-KPU- Teluk Pohuw Budidaya 121" 40' O° 31' khusus
-76.67 alat maritim lainnya
+Perikanan
+Kegiatan pembuatan alat- dan Ketentuan
+KPU- Teluk Pohuw Budidaya 121" 40' O° 31'
+76.67 alat maritim lainnya khusus
 PB-30 Tomini ato Wonggara 44.065" 1.293"
 Kegiatan pekerjaan Pertambangan
-si Timur penyelaman (diving works Mineral dan
+si Timur
+penyelaman (diving works Mineral dan
 dalam rangka industri Batubara
-maritim). Ketentuan
-Perikanan
-Kegiatan membantu khusus
-Budidaya
+Perikanan maritim). Ketentuan
+Budidaya Kegiatan membantu khusus
 KPU- Teluk Pohuw 121° 38' On 32'
 Suka 290.90 pekerjaan teknis terhadap Pertambangan
-PB-31 Tomini ato 43.125" 8.390" Mineral dan
-Damai, kapal-kapal yang masih
-mengapung tetapi sedang Batubara
-Yipilo
-0 32' mendapat malapetaka Ketentuan
-KPU- Teluk Pohuw Perikanan 475.56 121" 36'
-11.142" Kegiatan pemindahan khusus
-PB-32 Tomini ato Budidaya 26.206"
-muatan dan atau bahan Pertambangan
-Wonggara
-bakar (cargo and fuel Mineral dan
-si Barat,
-transferring) Batubara
-Wonggara
-Penarikan (Towing)
-si Timur
-Pengapungan (refloating) Ketentuan
-KPU- Teluk Pohuw Perikanan 384.03 122" 33' 00 31'
-Latihan militer khusus
-PB-33 Tomini ato Budidaya 51.855" 56.610"
-Kegiatan Dumping Hasil Pertambangan
-Lemito
+PB-31 Tomini ato 43.125" 8.390"
+Damai, kapal-kapal yang masih Mineral dan
+Yipilo mengapung tetapi sedang Batubara
+KPU- Teluk Pohuw Perikanan 475.56 121" 36' 0 32' mendapat malapetaka Ketentuan
+PB-32 Tomini ato Budidaya 26.206" 11.142" Kegiatan pemindahan khusus
+Wonggara muatan dan atau bahan Pertambangan
+si Barat, bakar (cargo and fuel Mineral dan
+Wonggara transferring) Batubara
+si Timur Penarikan (Towing)
+KPU- Teluk Pohuw Perikanan 384.03 122" 33' 00 31' Pengapungan (refloating) Ketentuan
+PB-33 Tomini ato Budidaya 51.855" 56.610" Latihan militer khusus
+Lemito Kegiatan Dumping Hasil Pertambangan
 Pengerukan Dasar Mineral dan
 Perairan Batubara
-Pengembangan Reklamasi Ketentuan
-KPU- Teluk Pohuw Perikanan 5.21 122* 1' 0 28'
-untuk mitigasi bencana khusus
-PB-34 Tomini ato Budidaya 6.805" 2.803"
+KPU- Teluk Pohuw Perikanan 5.21 122* 1' 0 28' Pengembangan Reklamasi Ketentuan
+PB-34 Tomini ato Budidaya 6.805" 2.803" untuk mitigasi bencana khusus
 Libuo Sempadan dan
 Ketentuan
 khusus
 Pertambangan
 Mineral dan
 Batubara
-121° 27' 0 28' Ketentuan
-KPU- Teluk Pohuw Perikanan 42.62
-30.007" 19.099" khusus
-PB-35 Tomini ato Budidaya
+KPU- Teluk Pohuw Perikanan 42.62 121° 27' 0 28' Ketentuan
+PB-35 Tomini ato Budidaya 30.007" 19.099" khusus
 Torosiaje Pertambangan
 Mineral dan
 Batubara
-121° 29' 0 28' Ketentuan
-KPU- Teluk Pohuw Perikanan 32.73
-49.343" khusus
-PB-36 Tomini ato Budidaya 19.755"
+KPU- Teluk Pohuw Perikanan 32.73 121° 29' 0 28' Ketentuan
+PB-36 Tomini ato Budidaya 19.755" 49.343" khusus
 Popayato Pertambangan
 Mineral dan
 Batubara
@@ -4538,75 +4288,67 @@ ASISTEN SE DA
 HUKUM PUPR-PKP
 لو 1
 
-Lokasi Ketentuan
-Koordinat Pemanfaatan Ruang Khusus
-Rencana Pola Kode Perairan Kab/Ko Nama Luas
+Lokasi
+Ketentuan
+Koordinat Pemanfaatan Ruang
+Rencana Pola Kode Perairan Kab/Ko Nama Luas Khusus
 Zona
 Ruang Zona ta Objek/To (ha)
-ponimi Long (x) Diperbolehkan dengan syarat Tidak Diperbolehkan
-Let (Y) (U) Diperbolehkan
+ponimi Long (x)
+Let (Y) (U) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (8T)
-Perikanan 12.47 121° 59' of 27' Ketentuan
-KPU- Teluk Pohuw
-43.892" 32.133" khusus
-PB-37 Tomini ato Budidaya
+KPU- Teluk Pohuw Perikanan 12.47 121° 59' of 27' Ketentuan
+PB-37 Tomini ato Budidaya 43.892" 32.133" khusus
 Maleo Pertambangan
 Mineral dan
 Batubara
-122° 53' 0 52' Ketentuan
-KPU- Teluk Goront Perikanan 39.05
-40.860" 33.392" khusus
-PB-38 Tomini alo Budidaya
+KPU- Teluk Goront Perikanan 39.05 122° 53' 0 52' Ketentuan
+PB-38 Tomini alo Budidaya 40.860" 33.392" khusus
 Utara Ponelo Pertambangan
 Mineral dan
 Batubara
-Perikanan 122" 6' 0 29' Ketentuan
-KPU- Teluk Pohuw 26.15
-10.277" 8.443” khusus
-PB-39 Tomini ato Budidaya
+KPU- Teluk Pohuw Perikanan 26.15 122" 6' 0 29' Ketentuan
+PB-39 Tomini ato Budidaya 10.277" 8.443” khusus
 Bumbulan Pertambangan
 Mineral dan
 Batubara
 Ketentuan
-Perikanan khusus
+Perikanan
+khusus
 KPU- Teluk Boalem Budidaya 122° 33' 0 25'
 5,860.19 Pertambangan
-PB-40 Tomini o Paguyama 16.831" 13.279" Mineral dan
-n Pantai Batubara
-Ketentuan
-khusus
-Perikanan
-KPU- Teluk Boalem 122° 26' 00 30'
-Budidaya 23.03 Pertambangan
-PB-41 Tomini o 36.751" 39.423" Mineral dan
-Dulupi 1
+PB-40 Tomini o Paguyama 16.831" 13.279"
+Mineral dan
+n Pantai
 Batubara
 Ketentuan
-khusus
-Perikanan
+Perikanan khusus
+KPU- Teluk Boalem 122° 26' 00 30'
+Budidaya 23.03 Pertambangan
+PB-41 Tomini o 36.751" 39.423"
+Dulupi 1 Mineral dan
+Batubara
+Ketentuan
+Perikanan khusus
 KPU- Teluk Boalem 122° 25' 0 ° 30'
 Budidaya 32.22 Pertambangan
-PB-42 Tomini o 58.086" 9.479" Mineral dan
-Dulupi 2
+PB-42 Tomini o 58.086" 9.479"
+Dulupi 2 Mineral dan
 Batubara
 Ketentuan
 Perikanan khusus
 KPU- Laut Boalem 122° 24' On 30'
 Budidaya 251.59 Pertambangan
-PB-43 Sulawesi o 9.565" 46.522" Mineral dan
-Dulupi 3
+PB-43 Sulawesi o 9.565" 46.522"
+Dulupi 3 Mineral dan
 Batubara
-Ketentuan
-Perikanan
-khusus
-Goront Budidaya
+Perikanan Ketentuan
+Goront Budidaya khusus
 KPU- Laut 122° 52' 0* 49'
-66.16 Pertambangan
-alo Leboto,
-PB-44 Sulawesi 22.527" 46.496" Mineral dan
-Utara Mootinel
-Batubara
-o
+alo Leboto, 66.16 Pertambangan
+PB-44 Sulawesi 22.527" 46.496"
+Utara Mootinel Mineral dan
+o Batubara
 Ketentuan
 Goront Perikanan khusus
 KPU- Laut 122° 53' 0 50'
@@ -4617,100 +4359,75 @@ KARO KADIS
 ASISTEN S KDA
 HIKUM PUP PKP
 
-Lokasi Ketentuan
-Koordinat Pemanfaatan Ruang Khusus
-Rencana Pola Kode Perairan Kab/Ko Nama Luas
+Lokasi
+Ketentuan
+Koordinat Pemanfaatan Ruang
+Rencana Pola Kode Perairan Kab/Ko Nama Luas Khusus
 Zona
 Ruang Zona ta Objek/To (ha)
-ponimi Long (x) Diperbolehkan dengan syarat Tidak Diperbolehkan
-Lat (Y) (LU) Diperbolehkan
+ponimi Long (x)
+Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (BT)
 Mineral dan
 Batubara
-121* 58' 0 27' Ketentuan
-KPU- Teluk Pohuw Perikanan 19.82
-27.923" khusus
-PB-46 Tomini ato Budidaya 25.191"
+KPU- Teluk Pohuw Perikanan 19.82 121* 58' 0 27' Ketentuan
+PB-46 Tomini ato Budidaya 25.191" 27.923" khusus
 Palopo Pertambangan
 Mineral dan
 Batubara
-0 28' Ketentuan
-KPU- Teluk Pohuw Perikanan 22.60 121' 23'
-10.412" 43.625" khusus
-PB-47 Tomini ato Budidaya
+KPU- Teluk Pohuw Perikanan 22.60 121' 23' 0 28' Ketentuan
+PB-47 Tomini ato Budidaya 10.412" 43.625" khusus
 Persatuan Pertambangan
-Mineral dan
-, Padengo
+, Padengo Mineral dan
 Batubara
-0 28' Ketentuan
-KPU- Teluk Pohuw Perikanan 60.85 121' 24'
-12.495" 55.197" khusus
-PB-48 Tomini ato Budidaya
+KPU- Teluk Pohuw Perikanan 60.85 121' 24' 0 28' Ketentuan
+PB-48 Tomini ato Budidaya 12.495" 55.197" khusus
 Padengo Pertambangan
 Mineral dan
 Batubara
-* 29' Ketentuan
-KPU- Teluk Pohuw Perikanan 162.92 121" 26'
-4.412" 26.561" khusus
-PB-49 Tomini ato Budidaya
+KPU- Teluk Pohuw Perikanan 162.92 121" 26' * 29' Ketentuan
+PB-49 Tomini ato Budidaya 4.412" 26.561" khusus
 Popayato Pertambangan
-Mineral dan
-Barat,
+Barat, Mineral dan
+Popayato Batubara
+KPU- Teluk Pohuw Perikanan 122.55 121 31' 0 29' Ketentuan
+PB-50 Tomini ato Budidaya 4.533" 52.890" khusus
+Bunto, Pertambangan
+Londoun Mineral dan
 Batubara
-Popayato
-0 29' Ketentuan
-KPU- Teluk Pohuw Perikanan 122.55 121 31'
-52.890" khusus
-PB-50 Tomini ato Budidaya 4.533"
-Pertambangan
-Bunto,
-Mineral dan
-Londoun
-Batubara
-0 28' Ketentuan
-KPU- Teluk Pohuw Perikanan 842.68 121" 44'
-51.115" 6.155" khusus KKOP
-PB-51 Tomini ato Budidaya
-dan Ketentuan
-Limbula
+KPU- Teluk Pohuw Perikanan 842.68 121" 44' 0 28' Ketentuan
+PB-51 Tomini ato Budidaya 51.115" 6.155" khusus KKOP
+Limbula dan Ketentuan
 khusus
 Pertambangan
 Mineral dan
 Batubara
-121° 47' 0 25' Ketentuan
-KPU- Teluk Pohuw Perikanan 107.35
-22.020" khusus
-PB-52 Tomini ato Budidaya 40.174"
+KPU- Teluk Pohuw Perikanan 107.35 121° 47' 0 25' Ketentuan
+PB-52 Tomini ato Budidaya 40.174" 22.020" khusus
 Siduwong Pertambangan
-Mineral dan
-e
+e Mineral dan
 Batubara
 KARO KADIS
 ASISTEN SEKDA
 HIKUM PUPPKP
 
-Lokasi Ketentuan
+Lokasi
+Ketentuan
 Koordinat Pemanfaatan Ruang
-Khusus
-Rencana Pola Kode Perairan Kab/Ko Narna Luas
+Rencana Pola Kode Perairan Kab/Ko Narna Luas Khusus
 Zona
 Ruang Zona ta Objek/To (ha)
-Long (x) Tidak Diperbolehkan
-ponimi Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat
+ponimi Long (x)
+Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (BT)
-121" 50' 0 25' Ketentuan
-KPU- Teluk Pohuw Perikanan 33.44
-21.339" 29.224" khusus
-PB-53 Tomini ato Budidaya
+KPU- Teluk Pohuw Perikanan 33.44 121" 50' 0 25' Ketentuan
+PB-53 Tomini ato Budidaya 21.339" 29.224" khusus
 Imbodu Pertambangan
 Mineral dan
 Batubara
-Perikanan 121* 52' 0 26' Ketentuan
-KPU- Teluk Pohuw 42.69
-50.767" 13.295" khusus KKOP ,
-PB-54 Tomini ato Budidaya
-Ketentuan
-Duhiadaa
+KPU- Teluk Pohuw Perikanan 42.69 121* 52' 0 26' Ketentuan
+PB-54 Tomini ato Budidaya 50.767" 13.295" khusus KKOP ,
+Duhiadaa Ketentuan
 khusus
 Pertambangan
 Mineral dan
@@ -4718,100 +4435,70 @@ Batubara dan
 Ketentuan
 khusus Migrasi
 Satwa
-121 54' 0° 26' Ketentuan
-KPU- Teluk Pohuw Perikanan 49.65
-34.238" khusus
-PB-55 Tomini ato Budidaya 23.967"
+KPU- Teluk Pohuw Perikanan 49.65 121 54' 0° 26' Ketentuan
+PB-55 Tomini ato Budidaya 23.967" 34.238" khusus
 Duhiadaa, Pertambangan
-Mineral dan
-Buntulia
-Batubara
-Barat
-122° 7' 0° 29' Ketentuan
-KPU- Teluk Pohuw Perikanan 281.67
-16.820" khusus
-PB-56 Tomini ato Budidaya 29.842"
+Buntulia Mineral dan
+Barat Batubara
+KPU- Teluk Pohuw Perikanan 281.67 122° 7' 0° 29' Ketentuan
+PB-56 Tomini ato Budidaya 29.842" 16.820" khusus
 Paguat Sempadan dan
 Ketentuan
 khusus
 Pertambangan
 Mineral dan
 Batubara
-122" 39' Os 30' Ketentuan
-KPU- Teluk Boalem Perikanan 24.70
-24.654" 49.350" khusus
-PB-57 Tomini o Budidaya
+KPU- Teluk Boalem Perikanan 24.70 122" 39' Os 30' Ketentuan
+PB-57 Tomini o Budidaya 24.654" 49.350" khusus
 Lomata Pertambangan
 Mineral dan
 Batubara
-123° 20' 00 18' Ketentuan
-KPU- Teluk Bone Perikanan 15.97
-23.498" khusus
-PB-58 Tomini Bolang Budidaya 31.958"
-Moopiya Pertambangan
-o
+KPU- Teluk Bone Perikanan 15.97 123° 20' 00 18' Ketentuan
+PB-58 Tomini Bolang Budidaya 31.958" 23.498" khusus
+o Moopiya Pertambangan
 Mineral dan
 Batubara
-Perikanan 123° 22' 00 18' Ketentuan
-KPU- Teluk Bone 8.54
-36.604" 42.787" khusus
-PB-59 Tomini Bolang Budidaya
-Bilolantun Pertambangan
-o
-Mineral dan
-ga
+KPU- Teluk Bone Perikanan 8.54 123° 22' 00 18' Ketentuan
+PB-59 Tomini Bolang Budidaya 36.604" 42.787" khusus
+o Bilolantun Pertambangan
+ga Mineral dan
 Batubara
 KARO KADIS
 ASIŞTEN SEKDA
 HUM PUPS PKP
 
-Lokasi Ketentuan
-Koordinat Pemanfaatan Ruang Khusus
-Rencana Pola Kode Perairan Kab/Ko Nama Luas
+Lokasi
+Ketentuan
+Koordinat Pemanfaatan Ruang
+Rencana Pola Kode Perairan Kab/Ko Nama Luas Khusus
 Zona
 Ruang Zona ta Objek/To (ha)
-Long (x) Diperbolehkan dengan syarat Tidak Diperbolehkan
-ponimi Lat (Y) (LU) Diperbolehkan
+ponimi Long (x)
+Lat (Y) (LU) Diperbolehkan Diperbolehkan dengan syarat Tidak Diperbolehkan
 (BT)
-0° 19' Ketentuan
-KPU- Teluk Bone Perikanan 1.53 123° 28'
-12.191" 18.454" khusus
-PB-60 Tomini Bolang Budidaya
-Pertambangan
-o Moodulio
+KPU- Teluk Bone Perikanan 1.53 123° 28' 0° 19' Ketentuan
+PB-60 Tomini Bolang Budidaya 12.191" 18.454" khusus
+o Moodulio Pertambangan
 Mineral dan
 Batubara
-123° 25' 0° 18' Ketentuan
-KPU- Teluk Bone Perikanan 5.71
-42.493" khusus
-PB-61 Tomini Bolang Budidaya 7.128"
-Tumbuh Pertambangan
-o
-Mineral dan
-Mekar
+KPU- Teluk Bone Perikanan 5.71 123° 25' 0° 18' Ketentuan
+PB-61 Tomini Bolang Budidaya 7.128" 42.493" khusus
+o Tumbuh Pertambangan
+Mekar Mineral dan
 Batubara
-122" 48' 0° 50' Ketentuan
-KPU- Laut Goront Perikanan 75.77
-9.385" 13.064" khusus
-PB-62 Sulawesi alo Budidaya
-Pertambangan
-Utara Putiana
+KPU- Laut Goront Perikanan 75.77 122" 48' 0° 50' Ketentuan
+PB-62 Sulawesi alo Budidaya 9.385" 13.064" khusus
+Utara Putiana Pertambangan
 Mineral dan
 Batubara
-122° 52' 0 54' Ketentuan
-KPU- Laut Goront Perikanan 172.48
-10.920" khusus
-PB-63 Sulawesi alo Budidaya 24.009"
-Ponelo Pertambangan
-Utara
+KPU- Laut Goront Perikanan 172.48 122° 52' 0 54' Ketentuan
+PB-63 Sulawesi alo Budidaya 24.009" 10.920" khusus
+Utara Ponelo Pertambangan
 Mineral dan
 Batubara
-0° 28' Ketentuan
-KPU- Teluk Pohuw Perikanan 7.72 122° 2'
-22.636" khusus
-PB-64 Tomini ato Budidaya 25.558"
-Sempadan dan
-Libuo
+KPU- Teluk Pohuw Perikanan 7.72 122° 2' 0° 28' Ketentuan
+PB-64 Tomini ato Budidaya 25.558" 22.636" khusus
+Libuo Sempadan dan
 Ketentuan
 khusus
 Pertambangan
@@ -4866,72 +4553,63 @@ PETA PERATURAN KESESUAIAN
 KEGIATAN PEMANFAATAN RUANG LAUT
 or Peter 2017-04
 414.150.000
-29 74
+29
+74
 Prayakni
-Salam Grid - Grad Geographic
+Salam Grid -
+Grad Geographic
 Dallars Harinental - LTM Zone 511 WCS 1584
 INSET PETA INDEKS IPETA
 LEGENDA
-ADRONISTRASI ETRUKTUR RUANG LAUT
-fistian daringen Trainaportani
-Bu fata futupidan
-Faither Fengungul
-the Note Priminal
+ADRONISTRASI
+ETRUKTUR RUANG LAUT
+Bu fata futupidan fistian daringen Trainaportani
+the Note Priminal Faither Fengungul
 Peritatal. Pongarrien Riganan
 Feladahan Pengangan Lista
 Termini nataat
-Pasal Partumbuhan Malautan dan
-" Bates Pangemen Lai Perikanan
-Pertahan Pennan hierans
-•
+" Bates Pangemen Lai Pasal Partumbuhan Malautan dan
+Perikanan
+• Pertahan Pennan hierans
 • Farguatan Pancasten kan
 • Santa Negatan Parikanan hacisagra
 () Sentra Kagamen Parikanen Tangian
-RENCANA POLA RLINE LAUT Sarite fagatan Lata Caram
+RENCANA POLA RLINE LAUT
+Sarite fagatan Lata Caram
 KALASAR PELANGARIAN UNI
 1 Portagenger Bering decline Ana Pusat industri etantan
 - inducet Pangatahan ian
-Energi dan Ketanagaliarian
-Feltunan Perkunan
+Feltunan Perkunan Energi dan Ketanagaliarian
 Fairbatan taut
-intern Jacingan Sumber Days Air
-Pergareten
+Pergareten intern Jacingan Sumber Days Air
 Penannt Burlin
-ALUR MIGRASI BOTA
-- Parikanan Tangkapt
+- ALUR MIGRASI BOTA
+Parikanan Tangkapt
 Sir rogna Sol Dino na
 Parmaanan
-10. Ala Migrata Digong
-i Perintanas die Raamaanan
-5 Murilagree riutari
-KANASAN KOHSERVASI
+i Perintanas die Raamaanan 10. Ala Migrata Digong
+KANASAN KOHSERVASI 5 Murilagree riutari
 6. Alu Migua Luros Lanen
-• Ha Migran thin
-NETBTLAN KAULUS
-42 Mar Mignaal Pangu
-- Dannah Lanhan Militer
-Aus Migrana Praen
-Prov. Kabupaten Alar Aligrani Biota Bemilai Ekonomis
-Gorontalo - Alar Migran Tuna
-Gorontalo Bei Migun
-Utara
-Kec Sumalata
+NETBTLAN KAULUS • Ha Migran thin
+Prov. Kabupaten - Dannah Lanhan Militer 42 Mar Mignaal Pangu
+Gorontalo Aus Migrana Praen
+Gorontalo
+Utara Alar Aligrani Biota Bemilai Ekonomis
+Kec Sumalata Bei Migun - Alar Migran Tuna
 KETERANGAN RIVAYAT DAN SUMBER PETA
-- Face face Burm. Indonests (FS) Sketa 1.50 000 Tahun 2001, Sedan Indonesi (B2)
 Koe
-Cecipaisin
-Sumalata
+Sumalata - Face face Burm. Indonests (FS) Sketa 1.50 000 Tahun 2001, Sedan Indonesi (B2)
+Tinnun Cecipaisin
 • Poor Legiungen Perta indonesia (PG) Skala 1.50.000 Tahun 2017 Badan internani
-Tinnun
 Geosparsat (816)
 pes Asse Huang Reite. Provine Gerontato Shale 150000 letun 2018 2000.
 Famerinian Provine Goontato
-Note Pois das Sankte Fang RR Provine Goonin State 1.250 000 Tahun
+Kec. Biau Note Pois das Sankte Fang RR Provine Goonin State 1.250 000 Tahun
 2011. 2011, Pensinal Promes Gontale
-Kec. Biau
-KEPALA DIRO KADIS
-ASISTIN SKDA
-JKUM P
+KEPALA DIRO
+KADIS
+JKUM ASISTIN SKDA
+P
 
 MERINTAH PROVINSI GORONTALO
 LAMPIRAN XIII
