@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/4998/Perda%20Konawe%20No%208%20Tah
 sha256: e3d6b52a1247d96031cd53a9c8bcd140784901643b384136b7e7fd70a4a7ad07
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 17
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17]
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 17]
   head_cut: []
   edge_rows: {}
 quality:

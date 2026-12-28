@@ -6,11 +6,17 @@ bpk_url: https://peraturan.bpk.go.id/Download/1245/PERDA-1-2012.pdf
 sha256: 6a1c23e3572101f411648409994464675b7c0164c2da1d0e129b1cd6f52f3979
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 3
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3]
+  head_cut: []
+  edge_rows: {}
 quality:
-  words: 6
-  known: 1.0
+  words: 458
+  known: 0.987
   low_pages: []
   doubtful_pages: []
   blank_pages: []
