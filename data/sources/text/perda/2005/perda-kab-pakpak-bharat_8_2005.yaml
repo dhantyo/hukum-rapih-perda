@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/253175/KAB_PAKPAK%20BARAT_8_2005_O
 sha256: d57aaeb93afff548290a246552b6ef231aa73fee347f703ca9313ef6dbcc7bac
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 8
+sheets: {1: 27, 2: 24, 3: 22, 4: 21, 5: 22, 6: 15, 7: 17}
 quality:
   words: 1493
   known: 0.875

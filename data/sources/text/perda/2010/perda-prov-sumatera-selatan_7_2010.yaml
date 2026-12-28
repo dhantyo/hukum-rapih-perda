@@ -8,15 +8,21 @@ bpk_sha256: c3e66bf4c8b7b4ea6dffc58d446e2b6e0dcf589d5eeaaedcc2eaeda1669f85eb
 original: missing
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 14
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  head_cut: []
+  edge_rows: {}
 quality:
-  words: 1883
-  known: 0.907
-  low_pages: [12]
-  doubtful_pages: []
+  words: 1855
+  known: 0.917
+  low_pages: [11]
+  doubtful_pages: [10, 11]
   blank_pages: []
-  maps: [11]
+  maps: []
   languages: {}
 checked:
   by: Claude agent, from the picture alone
@@ -26,4 +32,4 @@ checked:
   unreadable: []
   edge_rows: {}
 verdict: poor
-problems: ['page 12: under 70% of its words known']
+problems: ['page 11: under 70% of its words known']
