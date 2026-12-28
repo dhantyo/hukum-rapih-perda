@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/2778/Perda%20Buton%20No.13%20Tahun
 sha256: 03f008d4239c8db0381b5dc7e8d8bfe7b36a3443269f46257cc6709031bd255a
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 6
+sheets: {1: 30, 2: 29, 3: 26, 4: 25, 5: 31, 6: 30}
 quality:
   words: 1548
   known: 0.995

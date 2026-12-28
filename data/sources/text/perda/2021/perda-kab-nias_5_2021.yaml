@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/220955/Perda%20Nomor%205%20tahun%2
 sha256: 3142d54686a02d084c3e13d7f416e1a137e6006265095fbaaffe299df18e93eb
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 13
+sheets: {1: 25, 2: 31, 3: 35, 4: 31, 5: 29, 6: 34, 7: 32, 8: 34, 9: 30, 10: 22, 11: 25, 12: 28}
 quality:
   words: 3026
   known: 0.993

@@ -6,8 +6,10 @@ bpk_url: https://peraturan.bpk.go.id/Download/5673/Perda%20Kota%20Baubau%20No.%2
 sha256: a02f627d98dcc2b31ec9f6c7d7ab6d84d3eb76d3ca05ed70b1dec6571d8e7bdf
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 20
+sheets: {1: 17, 2: 27, 3: 24, 4: 28, 5: 28, 6: 25, 7: 23, 8: 27, 9: 28, 10: 25, 11: 28, 12: 25, 13: 25,
+  14: 27, 15: 27, 16: 24, 17: 26, 18: 27, 19: 29}
 quality:
   words: 5578
   known: 0.987

@@ -8,13 +8,19 @@ bpk_sha256: 44540b26a9c2e43d733e22bbbe718f42e2ce9de6f7ecf0aaaf49fec7ce163a01
 original: missing
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 12
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 7, 8, 9, 10, 11]
+  head_cut: []
+  edge_rows: {}
 quality:
-  words: 1802
-  known: 0.796
+  words: 1771
+  known: 0.944
   low_pages: []
-  doubtful_pages: []
+  doubtful_pages: [11]
   blank_pages: []
   maps: []
   languages: {}
@@ -26,5 +32,5 @@ checked:
   unreadable: []
   edge_rows:
     6: [0]
-verdict: poor
-problems: [80% of the words are known]
+verdict: ok
+problems: []

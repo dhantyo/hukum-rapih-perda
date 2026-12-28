@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/325468/PERBUP%20NOMOR%2057%20TAHUN
 sha256: 57e2c78e030a0ec4f79966d5eff48344a35d08ec1cfdd5c093eab30479b0e6c1
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 77
 ocr:
   engine: indra

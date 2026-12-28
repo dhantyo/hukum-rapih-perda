@@ -2145,39 +2145,27 @@ c Untuk pemasangan utilitas umum kabel di dalam bangunan utilitas m/tahun
 - Kabupaten Serang
 2.500
 
-- Kabupaten Pandeglang
-2.500
-- Kabupaten Lebak
-2.500
-Untuk pemasangan utilitas umum tiang telekomunikasi atau sejenis yang mengubah
-d Titik/tahun
-fungsi tanah 500.000 30.000
-2 Untuk pendirian papan Reklame (Billboard) m2/tahun
-- Kota Tangerang
-60.000
-- Kota Tangerang Selatan
-60.000
-- Kabupaten Tangerang
-50.000
-- Kota Cilegon
-40.000
-- Kota Serang
-40.000
-- Kabupaten Serang
-30.000
-- Kabupaten Pandeglang
-30.000
-- Kabupaten Lebak
-30.000
-3 Untuk pendirian papan Reklame (Bando) m2/tahun
-- Kota Tangerang
-60.000
-- Kota Tangerang Selatan
-60.000
-- Kabupaten Tangerang
-50.000
-- Kota Cilegon
-40.000
+- Kabupaten Pandeglang 2.500
+- Kabupaten Lebak 2.500
+Untuk pemasangan utilitas umum tiang telekomunikasi atau sejenis yang mengubah Titik/tahun
+d 500.000 30.000
+fungsi tanah
+Untuk pendirian papan Reklame (Billboard) m2/tahun
+2
+- Kota Tangerang 60.000
+- Kota Tangerang Selatan 60.000
+- Kabupaten Tangerang 50.000
+- Kota Cilegon 40.000
+- Kota Serang 40.000
+- Kabupaten Serang 30.000
+- Kabupaten Pandeglang 30.000
+- Kabupaten Lebak 30.000
+Untuk pendirian papan Reklame (Bando) m2/tahun
+3
+- Kota Tangerang 60.000
+- Kota Tangerang Selatan 60.000
+- Kabupaten Tangerang 50.000
+- Kota Cilegon 40.000
 
 - Kota Serang
 40.000
@@ -2641,70 +2629,42 @@ I JENIS ALAT
 5 Oven Max. 2 titik
 200.000
 
-6 Liquid Bath
-200.000
-7 Furnace
-200.000
-8 Incubator Max. 2 titik
-200.000
-9 Hygrometer
-100.000
-10 Thermohygrometer
-150.000
-11 Weight ( Conventional Mas ) / biji
-30.000
-12 Electronic Balance
-200.000
-13 Mechanical Balance
-250.000
-14 Volumetric Proving Measures
-200.000
-15 Volumetric Glassware
-100.000
-16 Pressure Gauge
-200.000
-17 Pressure Testing Gauge
-200.000
-18 Tensile Testing Machine
-200.000
-19 Compressive Testing Machine
-200.000
-20 Micrometer
-100.000
-21 Vernier Caliper
-100.000
+6 Liquid Bath 200.000
+7 Furnace 200.000
+Max. 2 titik
+8 Incubator 200.000
+9 Hygrometer 100.000
+10 Thermohygrometer 150.000
+/ biji
+11 Weight ( Conventional Mas ) 30.000
+12 Electronic Balance 200.000
+13 Mechanical Balance 250.000
+14 Volumetric Proving Measures 200.000
+15 Volumetric Glassware 100.000
+16 Pressure Gauge 200.000
+17 Pressure Testing Gauge 200.000
+18 Tensile Testing Machine 200.000
+19 Compressive Testing Machine 200.000
+20 Micrometer 100.000
+21 Vernier Caliper 100.000
 
-22 Dial Indicator
-100.000
-23 Ruller
-100.000
+22 Dial Indicator 100.000
+23 Ruller 100.000
 5 meter pertama Rp.100.000,- per 5
-24 Roll Mater
-meter berikutnya Rp. 50.000,-
-25 Stopwach
-100.000
-26 Timer
-100.000
-27 Spectrophotometer
-150.000
-28 pH Meter
-100.000
-29 Viscometer
-150.000
-30 Volt meter
-100.000
-31 Ampere Meter
-100.000
-32 Ohm Meter
-100.000
-33 Kapasitor
-100.000
-34 Tensimeter
-100.000
-35 Infra red Thermometer
-100.000
-36 Gauge Block Untuk 1 unit
-25.000
+24 Roll Mater meter berikutnya Rp. 50.000,-
+25 Stopwach 100.000
+26 Timer 100.000
+27 Spectrophotometer 150.000
+28 pH Meter 100.000
+29 Viscometer 150.000
+30 Volt meter 100.000
+31 Ampere Meter 100.000
+32 Ohm Meter 100.000
+33 Kapasitor 100.000
+34 Tensimeter 100.000
+35 Infra red Thermometer 100.000
+Untuk 1 unit
+36 Gauge Block 25.000
 
 37 Sounding Tape
 300.000
@@ -3060,38 +3020,36 @@ Mortem 100.000
 4 PemeriksaanDarah/ Haematology Spesimen/Reagent
 10.000
 
-5 Pemeriksaan Kimia Darah Spesimen/Reagent
-20.000
-6 Pemeriksaan Urin/ Urine Analyzer Spesimen/Reagent
-10.000
-7 Pemeriksaan Histopatologi Spesimen
-80.000
-8 Serologis Rose Bengal Test Spesimen
-30.000
+Pemeriksaan Kimia Darah Spesimen/Reagent 20.000
+5
+Pemeriksaan Urin/ Urine Analyzer Spesimen/Reagent 10.000
+6
+7 Pemeriksaan Histopatologi Spesimen 80.000
+8 Serologis Rose Bengal Test Spesimen 30.000
 9 FAT Rabies Spesimen
 50.000
-10 ELISA Rabies Spesimen
-150.000
-11 UjiSedimentasi Spesimen
-10.000
-12 UjiApung Spesimen
-10.000
-13 PemeriksaanQuantitatifTelurCacing Spesimen
-20.000
-14 UjiMicrohaematocrite Centrifuge Test (MHCT) Spesimen
-15.000
-15 Uji Complement Fixation Test (CFT) Spesimen
-50.000
-16 ELISA Brucella Spesimen
-150.000
-17 RT. PCR Spesimen
-450.000
-18 PCR Qualitative Spesimen
-150.000
-19 HaemaglutinasiInibisi Test (HI) Spesimen
-30.000
-20 SerologisPullorum Spesimen
-5.000
+ELISA Rabies Spesimen 150.000
+10
+Spesimen
+11 UjiSedimentasi 10.000
+Spesimen
+12 UjiApung 10.000
+PemeriksaanQuantitatifTelurCacing Spesimen
+13 20.000
+UjiMicrohaematocrite Centrifuge Test (MHCT) Spesimen
+14 15.000
+Uji Complement Fixation Test (CFT) Spesimen
+15 50.000
+ELISA Brucella Spesimen
+16 150.000
+Spesimen
+17 RT. PCR 450.000
+Spesimen
+18 PCR Qualitative 150.000
+HaemaglutinasiInibisi Test (HI) Spesimen
+19 30.000
+Spesimen
+20 SerologisPullorum 5.000
 
 21 Serologis Mycoplasma Spesimen
 10.000
