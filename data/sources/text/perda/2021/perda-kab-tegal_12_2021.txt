@@ -2569,8 +2569,7 @@ a. Tangku Ukur Mobil bahan bakar minyak
 1. Kapasitas sampai dengan 5 KL buah 110.000 120.000 110.000 120.000|
 2. Lehih dari 5 KL sampai dengan 10 KL buah 170.000 180.000 170.000 180.000
 3. Lebih dari 10 KL sampai dengan 15 KL buah 250.000 260.000 250.000 260.000
-4. Lebih dari 15 KL buah 300.000 300.000
-310.000 310.000
+4. Lebih dari 15 KL buah 300.000 310.000 300.000 310.000
 b. Tangki Ukur Tongkang, Tangki Ukur kapal
 1. Kapasitas sampai dengan 50 KL buah 220.000 250.000
 2. Lebih dari 50 KL sampai dengan 75 KI. buah 270.000 300.000
@@ -2581,8 +2580,7 @@ b. Tangki Ukur Tongkang, Tangki Ukur kapal
 7. Lebih dari 1.000 KL sampai dengan 5.000 KL buah 科待林林林林林林林
 Tangki Ukur Gerak yang mempunyai dua kompartemen atau
 lebih, setiap kompartemen dihitung satu alat ukur
-6. METER TAKSI buah 60.000
-70.000 60.000 70.000
+6. METER TAKSI buah 60.000 70.000 60.000 70.000
 7. ALAT UKUR CAIRAN MINYAK
 a. Meter Bahan bakar Minyak
 a. 1. Meter Induk
@@ -2605,40 +2603,28 @@ a. Meter Induk
 2. Lebih dari 100 ma/h sampai dengan 500 ma/h buah 450,000 450.000
 3. Lebih dari 500 ma/h sampai dengan 1.000 ma/h buah 600.000 600.000
 4. Lebih dari 1.000 ma/h sampai dengan 2.000 m²/h buah 750.000 750.000
-5. Lebih dari 2.000 ma/h buah 1.000.000
-1.000.000
+5. Lebih dari 2.000 ma/h buah 1.000.000 1.000.000
 b. Meter Kerja
-1. Kapasitas sampai dengan 50 ma/h buah 150.000
-150.000
+1. Kapasitas sampai dengan 50 ma/h buah 150.000 150.000
 2. Lebih dari 50 ma/h sampai dengan 500 ma/h buah 250.000 250.000
 3. Lebih dari 500 ma/h sampai dengan 1.000 ma/h buah 350.000 350.000
-4. Lebih dari 1.000 ma/h sampai dengan 2.000 ma/h buah 450.000
-450.000
-5. Lebih dari 2.000 ma/h buah 750.000
-750.000
+4. Lebih dari 1.000 ma/h sampai dengan 2.000 ma/h buah 450.000 450.000
+5. Lebih dari 2.000 ma/h buah 750.000 750.000
 c. Meter gas oriffce dan sejenisnya (merupakan satu sistem / buah 300.000 300.000
 unit alat ukur )
-d. Perlengkapan meter gas oriffce (jika di uji tersendiri) buah 75.000
-75.000
+d. Perlengkapan meter gas oriffce (jika di uji tersendiri) buah 75.000 75.000
 setiap alat perlengkapan
 e. Pompa Ukur Bahan Bakar Gas (BBG) dan Elpiji
-untuk setiap bahan ukur buah 150.000
-150.000
+untuk setiap bahan ukur buah 150.000 150.000
 9. METER AK DIAMIER NOMINAL (DN) = 254 mm
 a. Meter Induk
-1. Kapasitas sampai dengan 15 ma/h buah 100.000 120.000 150.000
-175.000
-2. Lebih dari 15 ma/h sampai dengan 100 ma/h buah 150.000
-170.000 250.000 275.000
-3. Lebih dari 100 ma/h buah
-200.000 220.000 300.000 325.000
+1. Kapasitas sampai dengan 15 ma/h buah 100.000 120.000 150.000 175.000
+2. Lebih dari 15 ma/h sampai dengan 100 ma/h buah 150.000 170.000 250.000 275.000
+3. Lebih dari 100 ma/h buah 200.000 220.000 300.000 325.000
 b. Meter Kerja
-1. Kapasitas sampai dengan 10 ma/h buah 2.500
-4.000 5.000 7.500
-2. Lebih dari 10 ma/h sampai dengan 100 ma/h buah 10.000
-12.000 15.000 17.500
-3. Lebih dari 100 ma/h buah
-25.000 27.500 50.000 55.000
+1. Kapasitas sampai dengan 10 ma/h buah 2.500 4.000 5.000 7.500
+2. Lebih dari 10 ma/h sampai dengan 100 ma/h buah 10.000 12.000 15.000 17.500
+3. Lebih dari 100 ma/h buah 25.000 27.500 50.000 55.000
 10. METER ARUS MASSA
 
 TARIF
@@ -2653,7 +2639,8 @@ d. Lebih dari 500 kg/imin sampai dengan 1.000 kg/min buah 1.500.000 1.500.000
 e. Lebih dari 1.000 kg/min buah 2.250.000 2.250.000
 11. METER LISTRIK
 a. Kelas 0,2 atau kurang
-1. 3 (tiga) phasa buah 60.000 70.000 60.000 70.000
+buah 60.000 70.000 60.000 70.000
+1. 3 (tiga) phasa
 2. 1 (satu) phasa buah 20.000 30.000 20.000 30.000
 b. Kelas 0,5 atau kelas 1
 1. 3 (tiga) phasa buah 7.500 8.500 7.500 8.500
@@ -2686,64 +2673,43 @@ c. Sentisimal
 d. Desimal / Milisimal buah 8.000 28.000 22.500 42.500
 e. Bobot Ingsut
 1) Kapasitas sampai dengan 25 kg buah 6.500 26.500 17.500 37.500
-2) Lebih besar dari 25 kg sampai dengan 150 kg buah 7.500 27.500 20.000
-40.000
-3) Lebih besar dari 150 kg buah 11.500 31.500 25.000
-60.000
+2) Lebih besar dari 25 kg sampai dengan 150 kg buah 7.500 27.500 20.000 40.000
+3) Lebih besar dari 150 kg buah 11.500 31.500 25.000 60.000
 f. Meja Beranger buah 1.500 21.500 7.500 25.000
 g. Pegas
-1) Kapasitas sampai dengan 25 kg buah 6.500 26.500 12.500
-32.500
-2) Lebih besar dari 25 kg buah 10.000 30.000 22.500
-32.500
+1) Kapasitas sampai dengan 25 kg buah 6.500 26.500 12.500 32.500
+2) Lebih besar dari 25 kg buah 10.000 30.000 22.500 32.500
 h. Cepat
-1) Kapasitas sampai dengan 500 kg buah 20.000 40.000 40.000
-60.000
-2) Lebih besar dari 500 kg buah 25.000 50.000
-45.000 70.000
+1) Kapasitas sampai dengan 500 kg buah 20.000 40.000 40.000 60.000
+2) Lebih besar dari 500 kg buah 25.000 45.000 50.000 70.000
 i. Elektronik ( Kelas III dan IIII)
-1) Kapasitas sampai dengan 25 kg buah 27,500 47.600 27,500
-47.600
-2) Lebih besar dari 25 kg sampai dengan 150 kg buah 30.000 30.000
-50.000 50.000
-3) Lebih besar dari 150 kg sampai dengan 500 kg buah 35.000 35.000
-55.000 55.000
-4) lebih besar dari 500 kg sampai dengan 1000kg buah 50.000 50.000
-70.000 70.000
-5) Lebih besar dari 1000 kg buah 130.000 130.000
-150.000 150.000
+1) Kapasitas sampai dengan 25 kg buah 27,500 47.600 27,500 47.600
+2) Lebih besar dari 25 kg sampai dengan 150 kg buah 30.000 50.000 30.000 50.000
+3) Lebih besar dari 150 kg sampai dengan 500 kg buah 35.000 55.000 35.000 55.000
+4) lebih besar dari 500 kg sampai dengan 1000kg buah 50.000 70.000 50.000 70.000
+5) Lebih besar dari 1000 kg buah 130.000 150.000 130.000 150.000
 j. Elektronik ( Kelas II)
-1) Kapasitas sampai dengan 1 kg buah 50.000 50.000
-60.000 60.000
-2) Lebih besar dari 1 kg buah 60.000 60.000
-70.000 70.000
+1) Kapasitas sampai dengan 1 kg buah 50.000 60.000 50.000 60.000
+2) Lebih besar dari 1 kg buah 60.000 70.000 60.000 70.000
 k. Timbangan Jembatan
-1) Kapasitas sampai dengan 50 ton buah
-1.000.000 1.000.000
-2) Lebih besar dari 50 ton buah
-1.500.000 1.500.000
+1) Kapasitas sampai dengan 50 ton buah 1.000.000 1.000.000
+2) Lebih besar dari 50 ton buah 1.500.000 1.500.000
 1. Timbangan Ban Berjalan
-1) Kapasitas sampai dengan 100 ton/h buah
-400.000 400.000
-2) Lebih besar dari 100 ton/h sampai dengan 500 ton/h buah 550.000
-550.000
-3) Lebih besar dari 500 ton/h buah
-650.000 650.000
+1) Kapasitas sampai dengan 100 ton/h buah 400.000 400.000
+2) Lebih besar dari 100 ton/h sampai dengan 500 ton/h buah 550.000 550.000
+3) Lebih besar dari 500 ton/h buah 650.000 650.000
 14. METER KADAR AIR
-a. Untuk biji-bijian tidak mengandung minyak, setiap buah 25.000
-35.000 35.000 45.000
+a. Untuk biji-bijian tidak mengandung minyak, setiap buah 25.000 35.000 35.000 45.000
 komoditi
-b. Untuk kayu dan komoditi lain, setiap komoditi buah 50.000
-60.000 70.000 80.000
-c. Untuk biji-bijian mengandung minyak, kapas dan tekstil, buah 40.000
-50.000 60.000 70.000
+b. Untuk kayu dan komoditi lain, setiap komoditi buah 50.000 60.000 70.000 80.000
+c. Untuk biji-bijian mengandung minyak, kapas dan tekstil, buah 40.000 50.000 60.000 70.000
 setiap komoditi
-No JENIS SATUAN TARIF
+No TARIF
+JENIS SATUAN
 KANTOR (RP) TEMPAT PAKAI (Rp)
 B BIAYA PENGUJIAN BDKT
 (Barang Dalam Keadaan Terbungkus)
-Pengujian dilakukan per jenis BDKT per isi nominal Sampel
-25.000 25.000
+Pengujian dilakukan per jenis BDKT per isi nominal Sampel 25.000 25.000
 UM
 
 LAMPIRAN XII
@@ -3050,9 +3016,11 @@ TENTANG
 RETRIBUSI DAERAH
 TARIF RETRIBUSI TEMPAT REKREASI DAN OLAHRAGA
 SATUAN TARIF
-NO JENIS KETERANGAN
+JENIS KETERANGAN
+NO
 PEMAKAIAN (Rp)
-2 3 4 5
+3 4 5
+2
 1. Tarif Masuk DTW Guci Berlaku untuk
 Hari Biasa sekali masuk
 a. Dewasa Orang 9.400
@@ -3105,14 +3073,11 @@ Penggunaan selain Olahraga (tanpa karcis dan
 sponsor) 1 Jam 2.000.000
 Sewa Ruangan/Aula dan Kamar di Kantor UPTD
 Obyek Wisata Guci
-Untuk Dinas
-/hari 300.000
-untuk Umum
-/hari 500.000
+Untuk Dinas /hari 300.000
+untuk Umum /hari 500.000
 Gor Trisanja
 Klasifikasi I 1 Hari 600.000
-Klasifikasi II 1 Hari
-500.000
+Klasifikasi II 1 Hari 500.000
 Klasifikasi III 1 Hari 400.000
 Penggunaan halaman luar GOR (dengan Sponsor
 dan karcis) 1 Hari 500.000

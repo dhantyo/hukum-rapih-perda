@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/261422/perda-gowa-tahun-2011-nomor
 sha256: f4aac92e353f0545e1535b2251eaf1fd57f2018f0a2547c432d531016426aee2
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 11
+sheets: {3: 35, 4: 29, 5: 35, 6: 29, 7: 31, 8: 34, 9: 30, 10: 31}
 ocr:
   engine: indra
   version: 1

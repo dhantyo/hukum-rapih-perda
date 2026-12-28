@@ -6,8 +6,10 @@ bpk_url: https://peraturan.bpk.go.id/Download/200257/LD.%20KOTA%20CIREBON%20NO.%
 sha256: 54eed00edef9038cc6bc4b810bc559f13d6a532a67c43627c2adcfbae45fb7b4
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 15
+sheets: {1: 21, 2: 35, 3: 32, 4: 28, 5: 32, 6: 28, 7: 27, 8: 35, 9: 29, 10: 29, 11: 29, 12: 25, 13: 31,
+  14: 32}
 quality:
   words: 4228
   known: 0.997
