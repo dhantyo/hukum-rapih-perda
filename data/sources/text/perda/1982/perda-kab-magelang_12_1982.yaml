@@ -6,14 +6,8 @@ bpk_url: https://peraturan.bpk.go.id/Download/415828/Perda%2012%20Th%201982.pdf
 sha256: d11bc04d80b25807de67c67db433d32f3c0c227e56284a0755f483d14a0e4cff
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 5
-ocr:
-  engine: indra
-  version: 1
-  pages: [1, 2, 3, 4, 5]
-  head_cut: []
-  edge_rows: {}
 quality:
   words: 699
   known: 1.0

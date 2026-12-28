@@ -6,13 +6,13 @@ bpk_url: https://peraturan.bpk.go.id/Download/406098/Perda%2015%202000-OCR.pdf
 sha256: 3e27607a1b96c667b3e528c75770298eae75981ec967e4f5e9c5fb7a237ac4a8
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 39
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
-    27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39]
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 13, 14, 15, 16, 17, 18, 19, 20, 22, 23, 24, 25, 26, 27, 28,
+    29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39]
   head_cut: []
   edge_rows: {}
 quality:
