@@ -220,8 +220,8 @@ NO KELAS
 
 IV. RAWAT INAP
 A. KONSULTASI DAN PEMERIKSAAN
-NO TARIF
-JENIS PELAYANAN
+TARIF
+NO JENIS PELAYANAN
 (Rp)
 1 Kelas III
 Visite dokter spesialis 25,000
@@ -236,15 +236,15 @@ Askep I 15,000
 Askep II 17,500
 Askep III 20,000
 B. AKOMODASI
-NO TARIF
-KELAS
+TARIF
+NO KELAS
 (Rp)
 1 Kelas III 50,000
 2 |Kelas Isolasi 150,000
 V. PELAYANAN PERINATAL
 A. KONSULTASI DAN PEMERIKSAAN
-NO TARIF
-JENIS PELAYANAN
+TARIF
+NO JENIS PELAYANAN
 (Rp)
 1 Level I a (Rooming In/rawat gabung/perinatal bayi sehat)
 Visite dokter spesialis 25,000
@@ -328,17 +328,12 @@ NO JENIS TINDAKAN
 15,000
 42 Klisma
 18,000
-43 Lepas kateter
-30,000
-44 Lepas WSD
-50,000
-45 Lepas/aff drain
-75,000
-46 Lepas/aff ETT
-20,000
+43 Lepas kateter 30,000
+44 Lepas WSD 50,000
+45 Lepas/aff drain 75,000
+46 Lepas/aff ETT 20,000
 47 Lepas/aff Infus 20,000
-48 Lepas/aff NGT
-20,000
+48 Lepas/aff NGT 20,000
 49 Oral Hygiene Per Kali 20,000
 50 Pasang bidai/spalk 30,000
 51 Pasang ETT 25,000
@@ -374,8 +369,8 @@ NO JENIS TINDAKAN
 81 Salinan Legalisasi Surat Keterangan Bebas Narkoba 30,000
 82 Salinan Legalisasi Surat Keterangan Lainnya 30,000
 83 Salinan Legalisasi Surat Keterangan Sehat Jasmani 30,000
-84 Salinan Legalisasi Surat Rekomendasi Pemeriksaan Kesehatan
-30,000
+Salinan Legalisasi Surat Rekomendasi Pemeriksaan Kesehatan
+84 30,000
 Mental
 85 Salinan Legalisasi Resume Medis 30,000
 86 Sampling darah arteri bed side per kali 15,000
@@ -437,21 +432,15 @@ Pasang gips sedang (short leg cast, long arm cast, short arm
 |cast) per ekstremitas
 
 IV GIGI DAN MULUT
-1 Adjust Archwire
-60,000
-2 Full RA atau RB
-350,000
-3 Ganti Medikamen
-60,000
-4 Komposit besar dengan veneer
-300,000
+1 Adjust Archwire 60,000
+2 Full RA atau RB 350,000
+3 Ganti Medikamen 60,000
+4 Komposit besar dengan veneer 300,000
 5 Komposit sedang dengan veneer 200,000
 6 Lepas Pesawat Fixed Orthodonti 200,000
-7 Pasang Pesawat Fixed Orthodonti dengan penyulit
-350,000
+7 Pasang Pesawat Fixed Orthodonti dengan penyulit 350,000
 8 Miniscrew per buah 750,000
-9 Pasak Fiber
-250,000
+9 Pasak Fiber 250,000
 10Peninggian Gigitan Ortho 100,000
 11 Recontouring Gingiva per Regio 200,000
 12 Reimplantasi-Bone Graft Komplikasi per Gigi 100,000
@@ -496,8 +485,7 @@ IV GIGI DAN MULUT
 51 Retainer 1,500,000
 52 |Alveolektomi per regio 250,000
 
-53 Angkat wire/ rahang
-184,000
+53 Angkat wire/ rahang 184,000
 54 Apeks reseksi 250,000
 55 Aspirasi biopsi 50,000
 56 Buka jahitan per elemen 30,000
@@ -823,17 +811,13 @@ XV SARAF
 1 Blink Reflex 250,000
 2 EEG (Elektroensefalografi) 350,000
 
-3 |EMG (Elektromyelografi)
-350,000
-4 ENG/NCV (Elektroneurografi/ Neuro-Conduction Velocity]
-200,000
+3 |EMG (Elektromyelografi) 350,000
+4 ENG/NCV (Elektroneurografi/ Neuro-Conduction Velocity] 200,000
 5 Injeksi blok saraf panduan USG 400,000
 6 Injeksi lokal jaringan lunak panduan USG 400,000
-7 İnjeksi lokal steroid pada jaringan lunak
-200,000
+7 İnjeksi lokal steroid pada jaringan lunak 200,000
 8 Injeksi saraf tepi 200,000
-9 Injeksi spinal segmental
-125,000
+9 Injeksi spinal segmental 125,000
 10 Injeksi trigger zone 1-3 titik 125,000
 11 Injeksi trigger zone 4-6 titik 150,000
 12 Injeksi trigger zone > 6 titik 200,000
@@ -880,8 +864,7 @@ XVI TELINGA. HIDUNG, TENGGOROK
 32 Nasoendoskopi sudut 30° 100,000
 33 Nasoendoskopi sudut 70° 125,000
 
-34 Nose toilet
-70,000
+34 Nose toilet 70,000
 35 Polipectomi 100,000
 36 Polipectomi dengan penyulit 232,000
 37 Repair dan HT daun telinga dan sekitarnya < 5 cm 200,000
@@ -1079,32 +1062,19 @@ B BEDAH UMUM
 67 Radical neck dissection 8,000,000
 68 Rekontruksi pasca trauma 8,000,000
 
-69 Repair prolaps recti dengan Thiersch procedure
-6,000,000
-70 Sirkumsisi dalam narkose
-1,100,000
-71 Sirkumsisi fimosis
-1,500,000
-72 Skin graft keci!
-1,500,000
-73 Skin graft luas
-4,900,000
-74 Splenectomi (trauma)
-8,000,000
-75 Stripping Varices
-8,000,000
-76 Superfisial parotidectomy, Total Parotidectomy
-8,000,000
-77 Thoracotomy
-8,000,000
-78 Tiroidektomi
-5,700,000
-79 Torakostomia
-5,700,000
-80 Wide excision dengan graft
-6,000,000
-81 Aff Arch Barr
-2,964,000
+69 Repair prolaps recti dengan Thiersch procedure 6,000,000
+70 Sirkumsisi dalam narkose 1,100,000
+71 Sirkumsisi fimosis 1,500,000
+72 Skin graft keci! 1,500,000
+73 Skin graft luas 4,900,000
+74 Splenectomi (trauma) 8,000,000
+75 Stripping Varices 8,000,000
+76 Superfisial parotidectomy, Total Parotidectomy 8,000,000
+77 Thoracotomy 8,000,000
+78 Tiroidektomi 5,700,000
+79 Torakostomia 5,700,000
+80 Wide excision dengan graft 6,000,000
+81 Aff Arch Barr 2,964,000
 82 Aff Arch Barr dan suspensi maksila 3,900,000
 83 Amputasi Above Knee 4,836,000
 84 Amputasi Below Knee 4,836,000
@@ -1123,8 +1093,7 @@ B BEDAH UMUM
 97 Babcock 4,680,000
 98 Batu Saluran Kemih * 4,212,000
 99 Bilateral excision of ectopic breast tissue (mamma aberans) 4,836,000
-„nn Bilateral inguinal hernia repair with graft or prosthesis, not
-4,524,000
+„nn Bilateral inguinal hernia repair with graft or prosthesis, not 4,524,000
 otherwise specified
 101 Bilateral multipel excision of lesion of breast with narcose 4,836,000
 102 Bilateral Ovariectomy 5,928,000
@@ -1136,8 +1105,7 @@ otherwise specified
 108 Bilateral repair of indirect inguinal hernia with graft or prosthesis 4,524,000
 109 Bilateral repair of inguinal hernia, not otherwise specified 4,524,000
 110 Bilateral repair of inguinal hernia, one direct and one indirect 4,524,000
-,, Bilateral repair of inguinal hernia, one direct and one indirect, with
-4,524,000
+,, Bilateral repair of inguinal hernia, one direct and one indirect, with 4,524,000
 graft or prosthesis
 
 112 | Bilateral simple mastectomy 5,148,000
@@ -1190,12 +1158,9 @@ graft or prosthesis
 155.| Eksisi luas tumor ganas kulit tanpa rekonstruksi 4,836,000
 159 Eksisi luas tumor ganas rongga mulut dengan rekonstruksi fap
 lokal 6,708,000
-160 Eksisi pada bronkhus
-6,708,000
-161  Eksisi parsial+marsupialisasi Ranula
-4,212,000
-162 Eksisi Pseudoaneurisma
-4,836,000
+160 Eksisi pada bronkhus 6,708,000
+161  Eksisi parsial+marsupialisasi Ranula 4,212,000
+162 Eksisi Pseudoaneurisma 4,836,000
 163 Eksisi Tumor Dinding dada * 3,744,000
 164 Eksisi tumor ganas kulit dengan flap local atau graft kulit 5,460,000
 165 Eksisi tumor jinak dengan anastesi lokal 1,872,000
@@ -1212,10 +1177,12 @@ lokal 6,708,000
 176 Embolektomi (diluar alat) 4,368,000
 177 Embolektomi/trombektomi aorta 6,240,000
 120 Embolektomi/trombektomi pembuluh darah arteri ekstremitas
-bawah * 3,744,000
+3,744,000
+bawah *
 179 Embolektomi/trombektomi pembuluh darah arteri abdominal * 4,680,000
 100 Embolektomi/trombektomi pembuluh darah ekstremitas atas
-(diluar alat) * 3,744,000
+3,744,000
+(diluar alat) *
 181 Embolektomi/trombektomi pembuluh darah ekstremitas bawah
 3,744,000
 (diluar alat) *
@@ -1479,8 +1446,7 @@ Surgery (VATS)
 413 | Trakeostomi dengan penyulit tumor pada akses trakeg \times 4,368,000
 414 Trakeostomi temporary * 2,184,000
 415 Tumor dinak Kulit&Tumor Non Neoplastik Kulit  1,872,000
-416 Unilateral excision of ectopic breast tissue (mamma aberans)
-4,212,000
+416 Unilateral excision of ectopic breast tissue (mamma aberans) 4,212,000
 417 Unilateral radical mastectomy 6,396,000
 4 1g Unilateral repair of femoral/ inguinal hernia with/without graft or
 prosthesis 4,368,000
@@ -1522,12 +1488,9 @@ C BEDAH ORTHOPEDI
 29 Arthroscopy diagnostic 6,000,000
 30  Arthroscopy meniscectomy, arthroscopy synevectomy 8,000,000
 
-31 Arthroscopy meniscus repair
-8,000,000
-32 Arthroscopy remove loose body
-8,000,000
-33 Arthroscopy remove loose body
-8,000,000
+31 Arthroscopy meniscus repair 8,000,000
+32 Arthroscopy remove loose body 8,000,000
+33 Arthroscopy remove loose body 8,000,000
 34 Biopsy vertebra ( 1 level) 6,000,000
 35 Bonegraft yang sulit 4,700,000
 36  Carpus, delayed/non-union, rekonstruksi 6,000,000
@@ -1545,8 +1508,8 @@ C BEDAH ORTHOPEDI
 48 Decompression laminectomy for HNP, Tumor, and Spinal Stenosis 8,000,000
 49 Discograf multilevel 8,000,000
 50 Discograph (1 level) 6,000,000
-51 Eksisi tendon sheath (ekstremitas atas), ganglion/villo nobula
-6,000,000
+Eksisi tendon sheath (ekstremitas atas), ganglion/villo nobula
+51 6,000,000
 synovitis
 52 Eksisi tendon sheath dan jaringan subkutis, ganglion/small bursa 6,000,000
 53 Eksisi tumor jaringan lunak ukuran kecil (marginal excision) 6,000,000
@@ -1627,12 +1590,14 @@ n0Jari, fracture/dislocation, reduksi terbuka dan fiksasi internal
 graft 8,000,000
 111 Laminectomy (1 level) pada simple spine stenosis 8,000,000
 112 Limb ablation : above/below knee dan ekstremitas atas,
-synovectomy 8,000,000
+8,000,000
+synovectomy
 113 Limb ablation 1 jari (toe) 6,000,000
 114 Limb salvage procedure, hemipelvektomi, fore-quarter amputation 8,000,000
 115 Major desloughing, wound debridement of the spine 6,000,000
 116 Manipulation and reduction of simple fracture and dislocation with
-general anaesthesia 6,000,000
+6,000,000
+general anaesthesia
 117 Marginal excision bone tumor, open biopsy spine tumor 8,000,000
 118 Marginal excision of soft tissue 6,000,000
 119 Medial collateral reconstruction 8,000,000
@@ -1656,18 +1621,15 @@ general anaesthesia 6,000,000
 1„ Nerve (ekstremitas atas) entrapment syndrom (others),
 8,000,000
 decompression with nerve transposition/endoneurolysis
-1 nn Nerve (ekstremitas atas) Guyon's tunnel syndrom, release
-6,000,000
+1 nn Nerve (ekstremitas atas) Guyon's tunnel syndrom, release 6,000,000
 (unilateral)
 ,„0 Nerve (ekstremitas atas), carpal tunnel syndrome, release(bilateral
 8,000,000
 dengan endoneurolysis)
 140 Nerve (ekstremitas atas), entrapment syndrom (others) 6,000,000
-,3, Nerve (ekstremitas atas), entrapment syndrom (others),
-8,000,000
+,3, Nerve (ekstremitas atas), entrapment syndrom (others), 8,000,000
 decompression (bilateral)
-133 Nerve (ekstremitas atas), Guyon's tunnel syndrom release (bilateral
-8,000,000
+133 Nerve (ekstremitas atas), Guyon's tunnel syndrom release (bilateral 8,000,000
 with endoneurolysis)
 
 143 Nerve (ekstremitas atas), major, injury, microsurgical repair (single) 8,000,000
@@ -1729,7 +1691,8 @@ Stabilization
 193 Tendon sheath (ekstremitas atas) bowstinging/entrapment, pulley
 rekonstruksi 6,000,000
 194 Tendon sheath (ekstremitas atas), tenosynovitis (single dan
-multiple) drainage 6,000,000
+6,000,000
+multiple) drainage
 195 Tendon sheath (ekstremitas atas), trigger jari (multiple) release 6,000,000
 196 Tendon sheath (ekstremitas atas), trigger jari (single) release 6,000,000
 197 Tendon-flexor (ekstremitas atas) adhesion, tenolysis (multiple) 6,000,000

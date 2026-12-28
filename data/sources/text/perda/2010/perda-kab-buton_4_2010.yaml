@@ -6,12 +6,13 @@ bpk_url: https://peraturan.bpk.go.id/Download/2757/Perda%20Buton%20No.04%20Tahun
 sha256: ce101be184d2a85413f37ff9b562ed43c64afecbc5fe6c9ed50c3b6c5da54256
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 23
+sheets: {1: 30, 2: 30, 3: 36, 4: 32, 5: 27, 6: 29, 7: 29, 8: 31, 9: 29, 10: 28, 11: 33, 12: 33}
 ocr:
   engine: indra
   version: 1
-  pages: [13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23]
+  pages: [13, 14, 15]
   head_cut: []
   edge_rows: {}
 quality:
