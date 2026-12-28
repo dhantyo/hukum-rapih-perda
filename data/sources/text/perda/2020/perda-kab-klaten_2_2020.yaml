@@ -6,13 +6,19 @@ bpk_url: https://peraturan.bpk.go.id/Download/158570/PERDA-NOMOR-2-TAHUN-2020-TE
 sha256: 545c263cfe89888ebf9bea51581cbc11baf0870de92254f7e9f786b1d9671117
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 22
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22]
+  head_cut: []
+  edge_rows: {}
 quality:
-  words: 3228
-  known: 0.981
+  words: 3234
+  known: 0.98
   low_pages: []
-  doubtful_pages: []
+  doubtful_pages: [19]
   blank_pages: []
   maps: []
   languages: {}

@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/294989/PERBUP%20NOMOR%207%20TAHUN%
 sha256: 225fbfab02a0b578fd725610bf45dc3fe3ed4f55a150d2781e2f2142c3ca3bbd
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 37
 ocr:
   engine: indra

@@ -895,100 +895,92 @@ Belanja Operasi Belanja Modal Jumlah Belanja
 Terduga Transfer
 URUSAN
 PEMERINTAHAN
-2 16 3.466.528.407 1.444.164.779 0 4.910.693.186
-BIDANG KOMUNIKASI
+2 16 3.466.528.407
+BIDANG KOMUNIKASI 1.444.164.779 0 4.910.693.186
 DAN INFORMATIKA
 DINAS KOMUNIKASI,
 INFORMATIKA,
-2 16 2.16.2.21.2.20.01.0000 0 3.466.528.407 1.444.164.779 0 0 4.910.693.186
+2 16 2.16.2.21.2.20.01.0000 0 3.466.528.407 1.444.164.779
+0 0 4.910.693.186
 PERSANDIAN DAN
 STATISTIK
 URUSAN
 PEMERINTAHAN
-2 17 BIDANG KOPERASI, 1.926.444.900 o 1.926.444.900
+2 17 BIDANG KOPERASI, 1.926.444.900
+o 1.926.444.900
 USAHA KECIL, DAN
 MENENGAH
 DINAS
 PERDAGANGAN,
 PERINDUSTRIAN,
-2 17 3.30.3.31.2.17.01.0000 1.926.444.900 0 0 1.926.444.900
+2 17 3.30.3.31.2.17.01.0000 1.926.444.900
+0 0 1.926.444.900
 KOPERASI DAN
 USAHA KECIL
 MENENGAH
 URUSAN
 PEMERINTAHAN
-2 18 2.808.327.290 o 0 2.808.327.290
+2 18 2.808.327.290
+o 0 2.808.327.290
 BIDANG PENANAMAN
 MODAL
 DINAS PENANAMAN
 MODAL DAN
-2 18 2.18.0.00.0.00.01.0000 PELAYANAN 0 2.808.327.290 0 0 2.808.327.290
+2 18 2.18.0.00.0.00.01.0000 PELAYANAN 0 2.808.327.290 0 0
+2.808.327.290
 TERPADU SATU
 PINTU
 URUSAN
 PEMERINTAHAN
-2 19 BIDANG 0 3.891.814.976 0 3.891.814.976
+2 19 BIDANG 0 3.891.814.976
+0 3.891.814.976
 KEPEMUDAAN DAN
 OLAHRAGA
 DINAS
 2 19 2.19.0.00.0.00.01.0000 KEPEMUDAAN DAN 0 3.891.814.976 0 3.891.814.976
 OLAHRAGA
 URUSAN
-PEMERINTAHAN 69.823.845 0 0 69.823.845
-2 20
+2 20 PEMERINTAHAN 69.823.845 0 0 69.823.845
 BIDANG STATISTIK
 DINAS KOMUNIKASI,
-INFORMATIKA, 0 69.823.845
-69.823.845 0 0
-2 20 2.16.2.21.2.20.01.0000
+INFORMATIKA,
+2 20 2.16.2.21.2.20.01.0000 69.823.845 0 0 0 69.823.845
 PERSANDIAN DAN
 STATISTIK
 URUSAN
-PEMERINTAHAN 51.341.128 0 51.341.128
-2 21
+2 21 PEMERINTAHAN 51.341.128 0 51.341.128
 BIDANG PERSANDIAN
 DINAS KOMUNIKASI,
-INFORMATIKA, 0 51.341.128
-0 51.341.128 0
-2 21 2.16.2.21.2.20.01.0000
+INFORMATIKA,
+2 21 2.16.2.21.2.20.01.0000 0 51.341.128 0 0 51.341.128
 PERSANDIAN DAN
 STATISTIK
 URUSAN
-50.922.976 o 50.922.976
-2 22 PEMERINTAHAN 0
+2 22 PEMERINTAHAN 0 50.922.976 o 50.922.976
 BIDANG KEBUDAYAAN
-DINAS PENDIDIKAN 0 0 0 50.922.976
-2 22 1.01.2.22.0.00.01.0000 0 50.922.976
+DINAS PENDIDIKAN
+2 22 1.01.2.22.0.00.01.0000 0 50.922.976 0 0 0 50.922.976
 DAN KEBUDAYAAN
 URUSAN
-PEMERINTAHAN 819.130.050 o 2.204.231.609
-2 23 0 1.385.101.559
+PEMERINTAHAN
+2 23 0 1.385.101.559 819.130.050 o 2.204.231.609
 BIDANG
 PERPUSTAKAAN
 DINAS
-1.385.101.559 819.130.050 0 0 2.204.231.609
-PERPUSTAKAAN 0
-2 23 2.23.2.24.0.00.01.0000
+2 23 2.23.2.24.0.00.01.0000 PERPUSTAKAAN 0 1.385.101.559 819.130.050 0 0 2.204.231.609
 DAERAH
 URUSAN
-o o 0 6.852.378
-PEMERINTAHAN 0 6.852.378
-2 24
+2 24 PEMERINTAHAN 0 6.852.378 o o 0 6.852.378
 BIDANG KEARSIPAN
 DINAS
-6.852.378
-0 6.852.378 0
-2 24 2.23.2.24.0.00.01.0000 PERPUSTAKAAN
+2 24 2.23.2.24.0.00.01.0000 PERPUSTAKAAN 0 6.852.378 0 6.852.378
 DAERAH
 URUSAN
-16.532.376.387 127.064.809 0 16.659.441.196
-PEMERINTAHAN 250.000.000
-3
+3 PEMERINTAHAN 250.000.000 16.532.376.387 127.064.809 0 16.659.441.196
 PILIHAN
 URUSAN
-PEMERINTAHAN 0 0 3.020.620.299
-0 3.020.620.299
-3 25
+PEMERINTAHAN
+3 25 0 3.020.620.299 0 0 3.020.620.299
 BIDANG KELAUTAN
 DAN PERIKANAN
 
@@ -1001,34 +993,43 @@ RINGKASAN APBD YANG DIKLASIFIKASI MENURUT URUSAN PEMERINTAHAN DAERAH DAN ORGANIS
 TAHUN ANGGARAN 2023
 Belanja
 Urusan Pemerintahan
-Kode Pendapatan
-Daerah Belanja Operasi Belanja Modal Belanja Tak Belanja
-Jumlah Belanja
+Kode
+Pendapatan
+Daerah Belanja Tak Belanja
+Belanja Operasi Belanja Modal Jumlah Belanja
 Terduga Transfer
-3 25 3.25.0.00.0.00.01.0000 DINAS PERIKANAN 0 3.020.620.299 0 0 0 3.020.620.299
+3 25 3.25.0.00.0.00.01.0000 DINAS PERIKANAN 0 3.020.620.299
+0 0 0 3.020.620.299
 URUSAN
-3 26 PEMERINTAHAN 100.000.000 3.444.065.678 86.086.217 0 3.530.151.895
+3 26 PEMERINTAHAN 100.000.000
+3.444.065.678 86.086.217 0 3.530.151.895
 BIDANG PARIWISATA
-3 26 3.26.0.00.0.00.01.0000 DINAS PARIWISATA 100.000.000 3.444.065.678 86.086.217 0 0 3.530.151.895
+3 26 3.26.0.00.0.00.01.0000 DINAS PARIWISATA 100.000.000 3.444.065.678
+86.086.217 0 0 3.530.151.895
 URUSAN
-3 27 PEMERINTAHAN 0 7.190.994.577 40.978.592 0 o 7.231.973.169
+3 27 PEMERINTAHAN 0 7.190.994.577
+40.978.592 0 o 7.231.973.169
 BIDANG PERTANIAN
-3 27 3.27.0.00.0.00.01.0000 DINAS PERTANIAN 0 7.190.994.577 40.978.592 0 0 7.231.973.169
+3 27 3.27.0.00.0.00.01.0000 DINAS PERTANIAN 0 7.190.994.577
+40.978.592 0 0 7.231.973.169
 URUSAN
 PEMERINTAHAN
-3 30 150.000.000 386.558.247 0 0 0 386.558.247
+3 30 150.000.000 386.558.247
+0 0 0 386.558.247
 BIDANG
 PERDAGANGAN
 DINAS
 PERDAGANGAN,
 PERINDUSTRIAN,
-3 30 3.30.3.31.2.17.01.0000 150.000.000 386.558.247 0 0 386.558.247
+3 30 3.30.3.31.2.17.01.0000 150.000.000 386.558.247
+0 0 386.558.247
 KOPERASI DAN
 USAHA KECIL
 MENENGAH
 URUSAN
 PEMERINTAHAN
-3 31 200.750.744 o 0 200.750.744
+3 31 200.750.744
+o 0 200.750.744
 BIDANG
 PERINDUSTRIAN
 DINAS
@@ -1058,46 +1059,34 @@ PEMERINTAHAN
 BAGIAN
 4 01 4.01.0.00.0.00.01.0003 KESEJAHTERAAN 0 4.000.015.612 0 0 0 4.000.015.612
 RAKYAT
-BAGIAN HUKUM 0 429.999.859 0 0 0 429.999.859
-4 01 4.01.0.00.0.00.01.0004
+4 01 4.01.0.00.0.00.01.0004 BAGIAN HUKUM 0 429.999.859 0 0 0 429.999.859
 BAGIAN
-ADMINISTRASI 0 100.000.000 0. 0 0 100.000.000
-4 01 4.01.0.00.0.00.01.0005
+4 01 4.01.0.00.0.00.01.0005 ADMINISTRASI 0 100.000.000 0. 0 0 100.000.000
 PEMBANGUNAN
-BAGIAN 399.999.531
-0 399.999.531 0 0 0
-4 01 4.01.0.00.0.00.01.0006
+BAGIAN
+4 01 4.01.0.00.0.00.01.0006 0 399.999.531 0 0 0 399.999.531
 ORGANISASI
-BAGIAN UMUM 0 15.625.542.111 394.972.602 0. 0 16.020.514.713
-4 01 4.01.0.00.0.00.01.0007
+4 01 4.01.0.00.0.00.01.0007 BAGIAN UMUM 0 15.625.542.111 394.972.602 0. 0 16.020.514.713
 BAGIAN PROTOKOL
-DAN KOMUNIKASI 0 2.853.379.461 46.620.000 2.899.999.461
-4 01 4.01.0.00.0.00.01.0008
+4 01 4.01.0.00.0.00.01.0008 DAN KOMUNIKASI 0 2.853.379.461 46.620.000 2.899.999.461
 PIMPINAN
 BAGIAN
-697.303.920 0 0 697.303.920
-4 01 4.01.0.00.0.00.01.0009 PENGADAAN
+4 01 4.01.0.00.0.00.01.0009 PENGADAAN 697.303.920 0 0 697.303.920
 BARANG DAN JASA
 BAGIAN
-10.260.203.592 0 0 0 10.260.203.592
-4 01 4.01.0.00.0.00.01.0010 PERENCANAAN
+4 01 4.01.0.00.0.00.01.0010 PERENCANAAN 10.260.203.592 0 0 0 10.260.203.592
 DAN KEUANGAN
 BAGIAN
-PEREKONOMIAN 0 0 99.999.818
-99.999.818
-4 01 4.01.0.00.0.00.01.0011
+PEREKONOMIAN
+4 01 4.01.0.00.0.00.01.0011 99.999.818 0 0 99.999.818
 DAN SUMBER DAYA
 ALAM
-0 19.893.325.611 93.123.345 0 0 19.986.448.956
-4 02 SEKRETARIAT DPRD
-19.893.325.611 93.123.345 0 0 19.986.448.956
-4 02 4.02.0.00.0.00.01.0000 SEKRETARIAT DPRD 0
+4 02 SEKRETARIAT DPRD 0 19.893.325.611 93.123.345 0 0 19.986.448.956
+4 02 4.02.0.00.0.00.01.0000 SEKRETARIAT DPRD 0 19.893.325.611 93.123.345 0 0 19.986.448.956
 UNSUR PENUNJANG
-535.322.752.807 28.940.431.482 8 283.631 1.500.000.000 94.838.094.270 125.286.809.383
-URUSAN
+URUSAN 535.322.752.807 28.940.431.482 8 283.631 1.500.000.000 94.838.094.270 125.286.809.383
 PEMERINTAHAN
-o 3.599.790.006 0 0 0 3.599.790.006
-5 01 PERENCANAAN
+5 01 PERENCANAAN o 3.599.790.006 0 0 0 3.599.790.006
 
 Lampiran Il : Peraturan Daerah Kabupaten
 Bolaang Mongondow Timur
@@ -2667,23 +2656,23 @@ KESEHATAN MASYARAKAT
 Penyediaan Layanan Kesehatan untuk
 1 02 1.02.0.00.0.00.01.0005 02 2.02 00 UKM dan UKP Rujukan Tingkat 1.100.502.000
 Daerah Kabupaten/Kota
-Pengelolaan Pelayanan Kesehatan Ibu
-1 02 1.02.0.00.0.00.01.0005 02 2.02 01 67.200.000
+1 02 1.02.0.00.0.00.01.0005 02 2.02 01 Pengelolaan Pelayanan Kesehatan Ibu
+67.200.000
 Hamil
 1 02 1.02.0.00.0.00.01.0005 02 2.02 01 5 1 BELANJA OPERASI 67.200.000
 1 02 1.02.0.00.0.00.01.0005 02 2.02 01 5 1 02 Belanja Barang dan Jasa 67.200.000
-Pengelolaan Pelayanan Kesehatan Ibu
-1 02 1.02.0.00.0.00.01.0005 02 2.02 02 100.800.000
+1 02 1.02.0.00.0.00.01.0005 02 2.02 02 Pengelolaan Pelayanan Kesehatan Ibu
+100.800.000
 Bersalin
 1 02 1.02.0.00.0.00.01.0005 02 2.02 02 5 1 BELANJA OPERASI 100.800.000
 1 02 1.02.0.00.0.00.01.0005 02 2.02 02 5 1 02 Belanja Barang dan Jasa 100.800.000
-Pengelolaan Pelayanan Kesehatan
-1 02 1.02.0.00.0.00.01.0005 02 2.02 03 11.200.000
+1 02 1.02.0.00.0.00.01.0005 02 2.02 03 Pengelolaan Pelayanan Kesehatan
+11.200.000
 Bayi Baru Lahir
 1 02 1.02.0.00.0.00.01.0005 02 2.02 03 5 1 BELANJA OPERASI 11.200.000
 1 02 1.02.0.00.0.00.01.0005 02 2.02 03 5 1 02 Belanja Barang dan Jasa 11.200.000
-Pengelolaan Pelayanan Kesehatan
-1 02 1.02.0.00.0.00.01.0005 02 2.02 04 67.200.000
+1 02 1.02.0.00.0.00.01.0005 02 2.02 04 Pengelolaan Pelayanan Kesehatan
+67.200.000
 Balita
 1 02 1.02.0.00.0.00.01.0005 02 2.02 04 5 1 BELANJA OPERASI 67.200.000
 1 02 1.02.0.00.0.00.01.0005 02 2.02 04 5 1 02 Belanja Barang dan Jasa 67.200.000
@@ -2705,32 +2694,25 @@ pada Usia Lanjut
 Pengelolaan Pelayanan Kesehatan 15.000.000
 1 02 1.02.0.00.0.00.01.0005 02 2.02 10
 Orang dengan Gangguan Jiwa Berat
-02 2.02 10 5 1 BELANJA OPERASI 15.000.000
-1 02 1.02.0.00.0.00.01.0005
-02 2.02 10 5 1 02 Belanja Barang dan Jasa 15.000.000
-1 02 1.02.0.00.0.00.01.0005
+1 02 1.02.0.00.0.00.01.0005 02 2.02 10 5 1 BELANJA OPERASI 15.000.000
+1 02 1.02.0.00.0.00.01.0005 02 2.02 10 5 1 02 Belanja Barang dan Jasa 15.000.000
 Pengelolaan Pelayanan Kesehatan
-bagi Penduduk pada Kondisi Kejadian 44.800.000
-1 02 1.02.0.00.0.00.01.0005 02 2.02 13
+1 02 1.02.0.00.0.00.01.0005 02 2.02 13 bagi Penduduk pada Kondisi Kejadian 44.800.000
 Luar Biasa (KLB)
-02 2.02 13 5 1 BELANJA OPERASI 44.800.000
-1 02 1.02.0.00.0.00.01.0005
-Belanja Barang dan Jasa 44.800.000
-1 02 1.02.0.00.0.00.01.0005 02 2.02 13 5 1 02
+1 02 1.02.0.00.0.00.01.0005 02 2.02 13 5 1 BELANJA OPERASI 44.800.000
+1 02 1.02.0.00.0.00.01.0005 02 2.02 13 5 1 02 Belanja Barang dan Jasa 44.800.000
 Pengelolaan Pelayanan Kesehatan Gizi 110.855.370
 1 02 1.02.0.00.0.00.01.0005 02 2.02 15
 Masyarakat
-02 2.02 15 5 1 BELANJA OPERASI 110.855.370
-1 02 1.02.0.00.0.00.01.0005
-02 2.02 15 5 1 02 Belanja Barang dan Jasa 110.855.370
-1 02 1.02.0.00.0.00.01.0005
+1 02 1.02.0.00.0.00.01.0005 02 2.02 15 5 1 BELANJA OPERASI 110.855.370
+1 02 1.02.0.00.0.00.01.0005 02 2.02 15 5 1 02 Belanja Barang dan Jasa 110.855.370
 Pengelolaan Pelayanan Kesehatan 47.600.000
 1 02 1.02.0.00.0.00.01.0005 02 2.02 17
 Lingkungan
-BELANJA OPERASI 47.600.000
-1 02 1.02.0.00.0.00.01.0005 02 2.02 17 5 1
-Belanja Barang dan Jasa 47.600.000
-1 02 1.02.0.00.0.00.01.0005  02 2.02 17 5 1 02
+02 2.02 17 5 1 BELANJA OPERASI 47.600.000
+1 02 1.02.0.00.0.00.01.0005
+ 02 2.02 17 5 1 02 Belanja Barang dan Jasa 47.600.000
+1 02 1.02.0.00.0.00.01.0005
 Pengelolaan Pelayanan Promosi 28.600.000
 1 02 1.02.0.00.0.00.01.0005 02 2.02 18
 Kesehatan
@@ -2742,8 +2724,8 @@ Pengelolaan Surveilans Kesehatan 56.000.000
 1 02 1.02.0.00.0.00.01.0005 02 2.02 20
 BELANIJA OPERASI 56.000.000
 1 02 1.02.0.00.0.00.01.0005 02 2.02 20 5 1
-Belanja Barang dan Jasa 56,000.000
-1 02 1.02.0.00.0.00.01.0005 02 2.02 20 5 1 02
+02 2.02 20 5 1 02 Belanja Barang dan Jasa 56,000.000
+1 02 1.02.0.00.0.00.01.0005
 
 Lampiran III : Peraturan Daerah Kabupaten
 Bolaang Mongondow Timur
@@ -3461,24 +3443,21 @@ DINCIAN ADED MENURUT URUSAN PEMERINTAHAN DAERAH, ORGANISASI, PENDAPATAN, BELANJA
 TAHUN ANGGARAN 2023
 Urusan Pemerintahan - 102 URUSAN PEMERINTAHAN BIDANG KESEHATAN
 Organisasi • 1.02.0.00.0.00.01 RSUD BOLAANG MONGONDOW TIMUR
-Jumlah (Rp) Dasar Hukum
-Uraian
+Uraian Jumlah (Rp) Dasar Hukum
 Kode Rekening
 Jumlah Pendapatan 0
 6 00 1.02.0.00.0.00.01.0011 00 0.00 00 5 BELANJA
-URUSAN PEMERINTAHAN BIDANG 18.505.000.000
-1 02 1.02.0.00.0.00.01.0011 00 0.00 00
+URUSAN PEMERINTAHAN BIDANG
+1 02 1.02.0.00.0.00.01.0011 00 0.00 00 18.505.000.000
 KESEHATAN
 PROGRAM PEMENUHAN UPAYA
-KESEHATAN PERORANGAN DAN UPAYA 14.332.549.271
-1 02 1.02.0.00.0.00.01.0011 02 0.00 00
+1 02 1.02.0.00.0.00.01.0011 02 0.00 00 KESEHATAN PERORANGAN DAN UPAYA 14.332.549.271
 KESEHATAN MASYARAKAT
 Penyediaan Fasilitas Pelayanan
-Kesehatan untuk UKM dan UKP 13.242.593.088
-1 02 1.02.0.00.0.00.01.0011 02 2.01 00
+1 02 1.02.0.00.0.00.01.0011 02 2.01 00 Kesehatan untuk UKM dan UKP 13.242.593.088
 Kewenangan Daerah Kabupaten/Kota
-Pembangunan Rumah Sakit beserta 5.224.780.000
-1 02 1.02.0.00.0.00.01.0011 02 2.01 01
+Pembangunan Rumah Sakit beserta
+1 02 1.02.0.00.0.00.01.0011 02 2.01 01 5.224.780.000
 Sarana dan Prasarana Pendukungnya
 1 02 1.02.0.00.0.00.01.0011 02 2.01 01 5 1 BELANJA OPERASI 124.780.000
 1 02 1.02.0.00.0.00.01.0011 02 2.01 01 5 1 02 Belanja Barang dan Jasa 124.780.000
@@ -3493,15 +3472,15 @@ Bangunan
 1 02 1.02.0.00.0.00.01.0011 02 2.01 05 5 1 BELANJA OPERASI 124.780.000
 1. 02 1.02.0.00.0.00.01.0011 02 2.01 05 5 1 02 Belanja Barang dan Jasa 124.780.000
 1 02 1.02.0.00.0.00.01.0011 02 2.01 05 5 2 BELANJA MODAL 2.680.000.000
-Belanja Modal Gedung dan
-1 02 1.02.0.00.0.00.01.0011 02 2.01 05 5 2 03 2.680.000.000
+1 02 1.02.0.00.0.00.01.0011 02 2.01 05 5 2 03 Belanja Modal Gedung dan
+2.680.000.000
 Bangunan
 Pengadaan Alat Kesehatan/Alat
 1 02 1.02.0.00.0.00.01.0011 02 2.01 14 Penunjang Medik Fasilitas Pelayanan 5.000.000.000
 Kesehatan
 1 02 1.02.0.00.0.00.01.0011 02 2.01 14 5 2 BELANJA MODAL 5.000.000.000
-Belanja Modal Peralatan dan
-1 02 1.02.0.00.0.00.01.0011 02 2.01 14 5 2 02 5.000.000.000
+1 02 1.02.0.00.0.00.01.0011 02 2.01 14 5 2 02 Belanja Modal Peralatan dan
+5.000.000.000
 Mesin
 1 02 1.02.0.00.0.00.01.0011 02 2.01 17 Pengadaan Bahan Habis Pakai 213.033.088
 1 02 1.02.0.00.0.00.01.0011 02 2.01 17 5 1 BELANJA OPERASI 213.033.088
@@ -3521,31 +3500,27 @@ Pelaksanaan Akreditasi Fasilitas
 1 02 1.02.0.00.0.00.01.0011 02 2.02 35 115.708.099
 Kesehatan di Kabupaten/Kota
 1 02 1.02.0.00.0.00.01.0011 02 2.02 35 5 1 BELANJA OPERASI 115.708.099
-02 2.02 35 5 1 02 Belanja Barang dan Jasa 115.708.099
-1 02 1.02.0.00.0.00.01.0011
+1 02 1.02.0.00.0.00.01.0011 02 2.02 35 5 1 02 Belanja Barang dan Jasa 115.708.099
 PROGRAM PEMBERDAYAAN
 1 02 1.02.0.00.0.00.01.0011 05 0.00 00 18.500.000
 MASYARAKAT BIDANG KESEHATAN
 Advokasi, Pemberdayaan, Kemitraan,
-Peningkatan Peran serta Masyarakat 18.500.000
-1 02 1.02.0.00.0.00.01.0011 05 2.01 00
+Peningkatan Peran serta Masyarakat
+1 02 1.02.0.00.0.00.01.0011 05 2.01 00 18.500.000
 dan Lintas Sektor Tingkat Daerah
 Kabupaten/Kota
 Peningkatan Upaya Promosi
-Kesehatan, Advokasi, Kemitraan dan 18.500.000
-1 02 1.02.0.00.0.00.01.0011 05 2.01 01
+1 02 1.02.0.00.0.00.01.0011 05 2.01 01 Kesehatan, Advokasi, Kemitraan dan 18.500.000
 Pemberdayaan Masyarakat
-05 2.01 01 5 1 BELANJA OPERASI 18.500.000
-1 02 1.02.0.00.0.00.01.0011
-05 2.01 01 5 1 02 Belanja Barang dan Jasa 18.500.000
-1 02 1.02.0.00.0.00.01.0011
+1 02 1.02.0.00.0.00.01.0011 05 2.01 01 5 1 BELANJA OPERASI 18.500.000
+1 02 1.02.0.00.0.00.01.0011 05 2.01 01 5 1 02 Belanja Barang dan Jasa 18.500.000
 PROGRAM PENUNJANG URUSAN
 PEMERINTAHAN DAERAH 4.153.950.729
 1 02 1.02.0.00.0.00.01.0011 01 0.00 00
 KABUPATEN/KOTA
 Administrasi Kepegawaian Perangkat 448.687.000
-1 02 1.02.0.00.0.00.01.0011 01 2.05 00 1
-Dacrah
+1 02 1.02.0.00.0.00.01.0011 01 2.05 00
+Dacrah 1
 
 Lampiran III : Peraturan Daerah Kabupaten
 Bolaang Mongondow Timur
@@ -4492,8 +4467,8 @@ Pengembangan Potensi Sumber
 1 06 1.06.0.00.0.00.01.0000 02 2.03 00 Kesejahteraan Sosial Daerah 199.987.939
 Kabupaten/Kota
 Peningkatan Kemampuan Potensi
-Sumber Kesejahteraan Sosial
-1 06 1.06.0.00.0.00.01.0000 02 2.03 04 199.987.939
+1 06 1.06.0.00.0.00.01.0000 02 2.03 04 Sumber Kesejahteraan Sosial
+199.987.939
 Kelembagaan Masyarakat
 Kewenangan Kabupaten/Kota
 1 06 1.06.0.00.0.00.01.0000 02 2.03 04 5 1 BELANJA OPERASI 199.987.939
@@ -4511,16 +4486,16 @@ Sosial
 PROGRAM PERLINDUNGAN DAN
 1 06 1.06.0.00.0.00.01.0000 05 0.00 00 367.287.173
 JAMINAN SOSIAL
-Pengelolaan Data Fakir Miskin 367.287.173
-1 06 1.06.0.00.0.00.01.0000 05 2.02 00
+1 06 1.06.0.00.0.00.01.0000 05 2.02 00 Pengelolaan Data Fakir Miskin
+367.287.173
 Cakupan Daerah Kabupaten/Kota
-Fasilitasi Bantuan Sosial Kesejahteraan 31.303.765
-1 06 1.06.0.00.0.00.01.0000 05 2.02 03
+Fasilitasi Bantuan Sosial Kesejahteraan
+1 06 1.06.0.00.0.00.01.0000 05 2.02 03 31.303.765
 Keluarga
 1 06 1.06.0.00.0.00.01.0000 05 2.02 03 5 1 BELANJA OPERASI 31.303.765
 1 06 1.06.0.00.0.00.01.0000 05 2.02 03 5 1 02 Belanja Barang dan Jasa 31.303.765
-Fasilitasi Bantuan Pengembangan 335.983.408
-1 06 1.06.0.00.0.00.01.0000 05 2.02 04
+Fasilitasi Bantuan Pengembangan
+1 06 1.06.0.00.0.00.01.0000 05 2.02 04 335.983.408
 Ekonomi Masyarakat
 1 06 1.06.0.00.0.00.01.0000 05 2.02 04 5 1 BELANJA OPERASI 335.983.408
 1 06 1.06.0.00.0.00.01.0000 05 2.02 04 5 1 02 Belanja Barang dan Jasa 35.983.408
@@ -4540,30 +4515,23 @@ Administrasi Keuangan Perangkat
 Daerah
 1 06 1.06.0.00.0.00.01.0000 01 2.02 01 Penyediaan Gaji dan Tunjangan ASN 2.146.256.496
 1 06 1.06.0.00.0.00.01.0000 01 2.02 01 5 1 BELANJA OPERASI 2.146.256.496
-01 2.02 01 5 1 01 Belanja Pegawai 2.146.256.496
-1 06 1.06.0.00.0.00.01.0000
-Penyediaan Administrasi Pelaksanaan 37.460.504
-1 06 1.06.0.00.0.00.01.0000 01 2.02 02
+1 06 1.06.0.00.0.00.01.0000 01 2.02 01 5 1 01 Belanja Pegawai 2.146.256.496
+Penyediaan Administrasi Pelaksanaan
+1 06 1.06.0.00.0.00.01.0000 01 2.02 02 37.460.504
 Tugas ASN
-BELANJA OPERASI 37.460.504
-1 06 1.06.0.00.0.00.01.0000 01 2.02 02 5 1
-Belanja Barang dan Jasa 37.460.504
-1 06 1.06.0.00.0.00.01.0000 01 2.02 02 5 1 02
-Administrasi Umum Perangkat Daerah 63.246.308
-1 06 1.06.0.00.0.00.01.0000 01 2.06 00
-Penyediaan Barang Cetakan dan 17.008.308
-1 06 1.06.0.00.0.00.01.0000 01 2.06 05
+1 06 1.06.0.00.0.00.01.0000 01 2.02 02 5 1 BELANJA OPERASI 37.460.504
+1 06 1.06.0.00.0.00.01.0000 01 2.02 02 5 1 02 Belanja Barang dan Jasa 37.460.504
+1 06 1.06.0.00.0.00.01.0000 01 2.06 00 Administrasi Umum Perangkat Daerah 63.246.308
+Penyediaan Barang Cetakan dan
+1 06 1.06.0.00.0.00.01.0000 01 2.06 05 17.008.308
 Penggandaan
-BELANJA OPERASI 17.008.308
-1 06 1.06.0.00.0.00.01.0000 01 2.06 05 5 1
-Belanja Barang dan Jasa 17.008.308
-1 06 1.06.0.00.0.00.01.0000 01 2.06 05 5 1 02
-Penyelenggaraan Rapat Koordinasi 46.238.000
-1 06 1.06.0.00.0.00.01.0000 01 2.06 09 dan Konsultasi SKPD
-Belanja Operasi 46.238.000
-1 06 1.06.0.00.0.00.01.0000 01 2.06 09 5 1
-01 2.06 09 5 1 02 Belanja Barang dan Jasa 46.238.000
-1 06 1.06.0.00.0.00.01.0000
+1 06 1.06.0.00.0.00.01.0000 01 2.06 05 5 1 BELANJA OPERASI 17.008.308
+1 06 1.06.0.00.0.00.01.0000 01 2.06 05 5 1 02 Belanja Barang dan Jasa 17.008.308
+Penyelenggaraan Rapat Koordinasi
+1 06 1.06.0.00.0.00.01.0000 01 2.06 09 46.238.000
+dan Konsultasi SKPD
+1 06 1.06.0.00.0.00.01.0000 01 2.06 09 5 1 Belanja Operasi 46.238.000
+1 06 1.06.0.00.0.00.01.0000 01 2.06 09 5 1 02 Belanja Barang dan Jasa 46.238.000
 
 Lampiran III : Peraturan Daerah Kabupaten
 Bolaang Mongondow Timur
@@ -4655,8 +4623,8 @@ Kabupaten/Kota
 2 08 2.08.0.00.0.00.01.0000 03 2.01 01 5 1 BELANJA OPERASI 56.466.400
 2 08 2.08.0.00.0.00.01.0000 03 2.01 01 5 1 02 Belanja Barang dan Jasa 56.466.400
 Penyediaan Layanan Rujukan Lanjutan
-bagi Perempuan Korban Kekerasan
-2 08 2.08.0.00.0.00.01.0000 03 2.02 00 70.680.000
+2 08 2.08.0.00.0.00.01.0000 03 2.02 00 bagi Perempuan Korban Kekerasan
+70.680.000
 yang Memerlukan Koordinasi
 Kewenangan Kabupaten/Kota
 Koordinasi dan Sinkronisasi
@@ -4678,40 +4646,36 @@ Kewenangan Kabupaten/Kota
 2 08 2.08.0.00.0.00.01.0000 07 2.01 02 5 1 BELANJA OPERASI 93.033.600
 2 08 2.08.0.00.0.00.01.0000 07 2.01 02 5 1 02 Belanja Barang dan Jasa 93.033.600
 Penyediaan Layanan bagi Anak yang
-Memerlukan Perlindungan Khusus 276.160.000
-2 08 2.08.0.00.0.00.01.0000 07 2.02 00
+Memerlukan Perlindungan Khusus
+2 08 2.08.0.00.0.00.01.0000 07 2.02 00 276.160.000
 yang Memerlukan Koordinasi Tingkat
 Daerah Kabupaten/Kota
 Koordinasi dan Sinkronisasi
 Pelaksanaan Pendampingan Anak
-07 2.02 02 276.160.000
-2 08 2.08.0.00.0.00.01.0000 yang Memerlukan Perlindungan
+2 08 2.08.0.00.0.00.01.0000 07 2.02 02 276.160.000
+yang Memerlukan Perlindungan
 Khusus Kewenangan Kabupaten/Kota
 2 08 2.08.0.00.0.00.01.0000 07 2.02 02 5 1 BELANJA OPERASI 276.160.000
-07 2.02 02 5 1 02 Belanja Barang dan Jasa 276.160.000
-2 08 2.08.0.00.0.00.01.0000
+2 08 2.08.0.00.0.00.01.0000 07 2.02 02 5 1 02 Belanja Barang dan Jasa 276.160.000
 Penguatan dan Pengembangan
 Lembaga Penyedia Layanan bagi Anak
-yang Memerlukan Perlindungan 101.660.000
-2 08 2.08.0.00.0.00.01.0000 07 2.03 00
+2 08 2.08.0.00.0.00.01.0000 07 2.03 00 yang Memerlukan Perlindungan 101.660.000
 Khusus Tingkat Daerah
 Kabupaten/Kota
 Koordinasi dan Sinkronisasi
 Peningkatan Kapasitas Sumber Daya
-Lembaga Penyedia Layanan Anak 101.660.000
-2 08 2.08.0.00.0.00.01.0000 07 2.03 02
+Lembaga Penyedia Layanan Anak
+2 08 2.08.0.00.0.00.01.0000 07 2.03 02 101.660.000
 yang Memerlukan Perfindungan
 Khusus Tingkat Daerah
 Kabupaten/Kota
 2 08 2.08.0.00.0.00.01.0000 07 2.03 02 5 1 BELANJA OPERASI 101.660.000
-07 2.03 02 5 1 02 Belanja Barang dan Jasa 101.660.000
-2 08 2.08.0.00.0.00.01.0000
+2 08 2.08.0.00.0.00.01.0000 07 2.03 02 5 1 02 Belanja Barang dan Jasa 101.660.000
 PROGRAM PENUNJANG URUSAN
-PEMERINTAHAN DAERAH 1.825.147.072
-2 08 2.08.0.00.0.00.01.0000 01 0.00 00
+2 08 2.08.0.00.0.00.01.0000 01 0.00 00 PEMERINTAHAN DAERAH 1.825.147.072
 KABUPATEN/KOTA
-Administrasi Keuangan Perangkat 1.660.147.417
-2 68 2.08.0.00.0.00.01.0000 01 2.02 00
+Administrasi Keuangan Perangkat
+2 68 2.08.0.00.0.00.01.0000 01 2.02 00 1.660.147.417
 Daerah
 2 08 2.08.0.00.0.00.01.0000 01 2.02 01 Penyediaan Gaji dan Tunjangan ASN 1.627.147.417
 2 08 2.08.0.00.0.00.01.0000 01 2.02 01 5 1 belania operasi 1.627.147.417
@@ -4816,76 +4780,69 @@ Pokok atau Pangan Lainnya sesuai
 2 09 2.09.0.00.0.00.01.0000 03 2.01 00 dengan Kebutuhan Daerah 29.745.183
 Kabupaten/Kota dalam rangka
 Stabilisasi Pasokan dan Harga Pangan
-Penyediaan Informasi Harga Pangan
-2 09 2.09.0.00.0.00.01.0000 03 2.01 01 14.158.571
+2 09 2.09.0.00.0.00.01.0000 03 2.01 01 Penyediaan Informasi Harga Pangan
+14.158.571
 dan Neraca Bahan Makanan
 2 09 2.09.0.00.0.00.01.0000 03 2.01 01 5 1 BELANJA OPERASI 14.158.571
 2 09 2.09.0.00.0.00.01.0000 03 2.01 01 5 1 02 Belanja Barang dan Jasa 14.158.571
-Pemantauan Stok, Pasokan dan Harga
-2 09 2.09.0.00.0.00.01.0000 - 03 2.01 04 15.586.612
+2 09 2.09.0.00.0.00.01.0000 - 03 2.01 04 Pemantauan Stok, Pasokan dan Harga
+15.586.612
 Pangan
 2 09 2.09.0.00.0.00.01.0000 03 2.01 04 5 1 BELANJA OPERASI 15.586.612
 2 09 2.09.0.00.0.00.01.0000 03 2.01 04 5 1 02 Belanja Barang dan Jasa 15.586.612
-Pengelolaan dan Keseimbangan
-2 09 2.09.0.00.0.00.01.0000 03 2.02 00 119.971.034
+2 09 2.09.0.00.0.00.01.0000 03 2.02 00 Pengelolaan dan Keseimbangan
+119.971.034
 Cadangan Pangan Kabupaten/Kota
 Koordinasi dan Sinkronisasi
 2 09 2.09.0.00.0.00.01.0000 03 2.02 01 Pengendalian Cadangan Pangan 20.621.034
 Kabupaten/Kota
 2 09 2.09.0.00.0.00.01.0000 03 2.02 01 5 1 BELANJA OPERASI 20.621.034
 2 09 2.09.0.00.0.00.01.0000 03 2.02 01 5 1 02 Belanja Barang dan Jasa 20.621.034
-Pengadaan Cadangan Pangan 99.350.000
-2 09 2.09.0.00.0.00.01.0000 03 2.02 03
+2 09 2.09.0.00.0.00.01.0000 03 2.02 03 Pengadaan Cadangan Pangan
+99.350.000
 Pemerintah Kabupaten/Kota
 2 09 2.09.0.00.0.00.01.0000 03 2.02 03 5 1 BELANJA OPERASI 99.350.000
 2 09 2.09.0.00.0.00.01.0000 03 2.02 03 5 1 02 Belanja Barang dan Jasa 99.350.000
 Pelaksanaan Pencapaian Target
-Konsumsi Pangan Perkapita/Tahun 43.164.875
-2 09 2.09.0.00.0.00.01.0000 03 2.04 00
+2 09 2.09.0.00.0.00.01.0000 03 2.04 00 Konsumsi Pangan Perkapita/Tahun 43.164.875
 sesuai dengan Angka Kecukupan Gizi
 Pemberdayaan Masyarakat dalam
-03 2.04 02 Penganekaragaman Konsumsi Pangan 43.164.875
-2 09 2.09.0.00.0.00.01.0000
+2 09 2.09.0.00.0.00.01.0000 03 2.04 02 Penganekaragaman Konsumsi Pangan 43.164.875
 Berbasis Sumber Daya Lokal
 2 09 2.09.0.00.0.00.01.0000 03 2.04 02 5 1 BELANJA OPERASI 43.164.875
 2 09 2.09.0.00.0.00.01.0000 03 2.04 02 5 1 02 Belanja Barang dan Jasa 43.164.875
-PROGRAM PENANGANAN KERAWANAN 81.145.960
-2 09 2.09.0.00.0.00.01.0000 04 0.00 00
+PROGRAM PENANGANAN KERAWANAN
+2 09 2.09.0.00.0.00.01.0000 04 0.00 00 81.145.960
 PANGAN
-Penanganan Kerawanan Pangan 81.145.960
-2 09 2.09.0.00.0.00.01.0000 04 2.02 00 Kewenangan Kabupaten/Kota
+Penanganan Kerawanan Pangan
+2 09 2.09.0.00.0.00.01.0000 04 2.02 00 81.145.960
+Kewenangan Kabupaten/Kota
 Pelaksanaan Pengadaan, Pengelolaan,
 dan Penyaluran Cadangan Pangan
-pada Kerawanan Pangan yang 81.145.960
-2 09 2.09.0.00.0.00.01.0000 04 2.02 02
+2 09 2.09.0.00.0.00.01.0000 04 2.02 02 pada Kerawanan Pangan yang 81.145.960
 Mencakup dalam 1 (satu) Daerah
 Kabupaten/Kota
-04 2.02 02 5 1 BELANJA OPERASI 81.145.960
-2 09 2.09.0.00.0.00.01.0000
-04 2.02 02 5 1. 02 Belanja Barang dan Jasa 81.145.960
-2 09 2.09.0.00.0.00.01.0000
+2 09 2.09.0.00.0.00.01.0000 04 2.02 02 5 1 BELANJA OPERASI 81.145.960
+2 09 2.09.0.00.0.00.01.0000 04 2.02 02 5 1. 02 Belanja Barang dan Jasa 81.145.960
 PROGRAM PENGAWASAN KEAMANAN
-25.972.300
-2 09 2.09.0.00.0.00.01.0000 05 0.00 00
+2 09 2.09.0.00.0.00.01.0000 05 0.00 00 25.972.300
 PANGAN
-Pelaksanaan Pengawasan Keamanan 25.972.300
-2 09 2.09.0.00.0.00.01.0000 05 2.01 00 Pangan Segar Daerah Kabupaten/Kota
+Pelaksanaan Pengawasan Keamanan
+2 09 2.09.0.00.0.00.01.0000 05 2.01 00 25.972.300
+Pangan Segar Daerah Kabupaten/Kota
 Penyediaan Sarana dan Prasarana
-Pengujian Mutu dan Keamanan 25.972.300
-2 09 2.09.0.00.0.00.01.0000 05 2.01 05
+Pengujian Mutu dan Keamanan
+2 09 2.09.0.00.0.00.01.0000 05 2.01 05 25.972.300
 Pangan Segar Asal Tumbuhan Daerah
 Kabupaten/Kota
-05 2.01 05 5 1 BELANJA OPERASI 21.166.000
-2 09 2.09.0.00.0.00.01.0000
-05 2.01 05 5 1 02 Belanja Barang dan Jasa 21.166.000
-2 09 2.09.0.00.0.00.01.0000
+2 09 2.09.0.00.0.00.01.0000 05 2.01 05 5 1 BELANJA OPERASI 21.166.000
+2 09 2.09.0.00.0.00.01.0000 05 2.01 05 5 1 02 Belanja Barang dan Jasa 21.166.000
 2 09 2.09.0.00.0.00.01.0000 05 2.01 05 5 2 BELANJA MODAL 4.806.300
-Belanja Modal Peralatan dan 4.806.300
-2 09 2.09.0.00.0.00.01.0000 05 2.01 05 5 2 02
+Belanja Modal Peralatan dan
+2 09 2.09.0.00.0.00.01.0000 05 2.01 05 5 2 02 4.806.300
 Mesin
 PROGRAM PENUNJANG URUSAN
-PEMERINTAHAN DAERAH 2.223.909.162
-2 09 2.09.0.00.0.00.01.0000 01 0.00 00
+2 09 2.09.0.00.0.00.01.0000 01 0.00 00 PEMERINTAHAN DAERAH 2.223.909.162
 KABUPATEN/KOTA
 
 Lampiran III : Peraturan Daerah Kabupaten
@@ -5162,8 +5119,7 @@ RINCIAN APBD MENURUT URUSAN PEMERINTAHAN DAERAH, ORGANISASI, PENDAPATAN, BELANJA
 TAHUN ANGGARAN 2023
 Urusan Pemerintahan : 2.11 URUSAN PEMERINTAHAN BIDANG LINGKUNGAN HIDUP
 Organisasi : 2.11.0.00.0.00.01 DINAS LINGKUNGAN HIDUP
-Uraian Jumlah (Rp) Dasar Hukum
-Kode Rekening
+Kode Rekening Uraian Jumlah (Rp) Dasar Hukum
 Koordinasi dan Sinkronisasi
 2 11 2.11.0.00.0.00.01.0000 11 2.01 05 Penyediaan Prasarana dan Sarana 124.740
 Pengelolaan Persampahan
@@ -5172,11 +5128,11 @@ Pengelolaan Persampahan
 PROGRAM PENUNJANG URUSAN
 2 11 2.11.0.00.0.00.01.0000 01 0.00 00 PEMERINTAHAN DAERAH 1.858.485.882
 KABUPATEN/KOTA
-Perencanaan, Penganggaran, dan 7.671.313
-2 11 2.11.0.00.0.00.01.0000 01 2.01 00
+Perencanaan, Penganggaran, dan
+2 11 2.11.0.00.0.00.01.0000 01 2.01 00 7.671.313
 Evaluasi Kinerja Perangkat Daerah
-Penyusunan Dokumen Perencanaan 5.911.109
-2 11 2.11.0.00.0.00.01.0000 01 2.01 01
+Penyusunan Dokumen Perencanaan
+2 11 2.11.0.00.0.00.01.0000 01 2.01 01 5.911.109
 Perangkat Daerah
 2 11 2.11.0.00.0.00.01.0000 01 2.01 01 5 1 BELANJA OPERASI 5.911.109
 2 11 2.11.0.00.0.00.01.0000 01 2.01 01 5 1 02 Belanja Barang dan Jasa 5.911.109
@@ -5191,8 +5147,8 @@ Daerah
 2 11 2.11.0.00.0.00.01.0000 01 2.02 01 Penyediaan Gaji dan Tunjangan ASN 1.733.231.409
 2 11 2.11.0.00.0.00.01.0000 01 2.02 01 5 1 BELANJA OPERASI 1.733.231.409
 2 11 2.11.0.00.0.00.01.0000 01 2.02 01 5 1 01 Belanja Pegawai 1.733.231.409
-Penyediaan Administrasi Pelaksanaan 19.134.479
-2 11 2.11.0.00.0.00.01.0000 01 2.02 02
+Penyediaan Administrasi Pelaksanaan
+2 11 2.11.0.00.0.00.01.0000 01 2.02 02 19.134.479
 Tugas ASN
 2 11 2.11.0.00.0.00.01.0000 01 2.02 02 5 1 BELANJA OPERASI 19.134.479
 2 11 2.11.0.00.0.00.01.0000 01 2.02 02 5 1 02 Belanja Barang dan Jasa 19.134.479
@@ -5202,8 +5158,8 @@ Semesteran SKPD
 2 11 2.11.0.00.0.00.01.0000 01 2.02 07 5 1 BELANJA OPERASI 5.719.480
 2 11 2.11.0.00.0.00.01.0000 01 2.02 07 5 1 02 Belanja Barang dan Jasa 5.719.480
 2 11 2.11.0.00.0.00.01.0000 01 2.06 00 Administrasi Umum Perangkat Daerah 9.751.638
-Penyediaan Komponen Instalasi
-2 11 2.11.0.00.0.00.01.0000 01 2.06 01 1.386.279
+2 11 2.11.0.00.0.00.01.0000 01 2.06 01 Penyediaan Komponen Instalasi
+1.386.279
 Listrik/Penerangan Bangunan Kantor
 2 11 2.11.0.00.0.00.01.0000 01 2.06 01 5 1 BELANJA OPERASI 1.386.279
 2 11 2.11.0.00.0.00.01.0000 01 2.06 01 5 1 02 Belanja Barang dan Jasa 1.386.279
@@ -5212,8 +5168,8 @@ Penyediaan Peralatan dan
 Perlengkapan Kantor
 2 11 2.11.0.00.0.00.01.0000 01 2.06 02 5 1 BELANJA OPERASI 402.264
 2 11 2.11.0.00.0.00.01.0000 01 2.06 02 5 1 02 Belanja Barang dan Jasa 402.264
-Penyediaan Barang Cetakan dan
-2 11 2.11.0.00.0.00.01.0000 01 2.06 05 1.015.095
+2 11 2.11.0.00.0.00.01.0000 01 2.06 05 Penyediaan Barang Cetakan dan
+1.015.095
 Penggandaan
 2 11 2.11.0.00.0.00.01.0000 01 2.06 05 5 1 BELANJA OPERASI 1.015.095
 2 11 2.11.0.00.0.00.01.0000 01 2.06 05 5 1 02 Belanja Barang dan Jasa 1.015.095
@@ -5222,24 +5178,24 @@ Penyelenggaraan Rapat Koordinasi
 dan Konsultasi SKPD
 2 11 2.11.0.00.0.00.01.0000 01 2.06 09 5 1 BELANJA OPERASI 6.948.000
 2 11 2.11.0.00.0.00.01.0000 01 2.06 09 5 1 02 Belanja Barang dan Jasa 6.948.000
-Pengadaan Barang Milik Daerah
-2 11 2.11.0.00.0.00.01.0000 01 2.07 00 5.931.563
+2 11 2.11.0.00.0.00.01.0000 01 2.07 00 Pengadaan Barang Milik Daerah
+5.931.563
 Penunjang Urusan Pemerintah Daerah
-Pengadaan Peralatan dan Mesin
-2 11 2.11.0.00.0.00.01.0000 01 2.07 06 5.931.563
+2 11 2.11.0.00.0.00.01.0000 01 2.07 06 Pengadaan Peralatan dan Mesin
+5.931.563
 Lainnya
 2 11 2.11.0.00.0.00.01.0000 01 2.07 06 5 2 BELANJA MODAL 5.931.563
-Belanja Modal Peralatan dan
-2 11 2.11.0.00.0.00.01.0000 01 2.07 06 5 2 02 5.931.563
+2 11 2.11.0.00.0.00.01.0000 01 2.07 06 5 2 02 Belanja Modal Peralatan dan
+5.931.563
 Mesin
-Penyediaan Jasa Penunjang Urusan
-2 11 2.11.0.00.0.00.01.0000 01 2.08 00 36.423.700
+2 11 2.11.0.00.0.00.01.0000 01 2.08 00 Penyediaan Jasa Penunjang Urusan
+36.423.700
 Pemerintahan Daerah
 2 11 2.11.0.00.0.00.01.0000 01 2.08 01 Penyediaan Jasa Surat Menyurat 623.700
 2 11 2.11.0.00.0.00.01.0000 01 2.08 01 5 1 BELANJA OPERASI 623.700
 2 11 2.11.0.00.0.00.01.0000 01 2.08 01 5 1 02 Belanja Barang dan Jasa 623.700
-01 2.08 02 Penyediaan Jasa Komunikasi, Sumber
-2 11 2.11.0.00.0.00.01.0000 10.500.000
+2 11 2.11.0.00.0.00.01.0000 01 2.08 02 Penyediaan Jasa Komunikasi, Sumber
+10.500.000
 Daya Air dan Listrik
 
 Lampiran I|| : Peraturan Daerah Kabupaten
@@ -5658,8 +5614,8 @@ dalam rangka Pengendalian Kuantitas
 Penduduk
 Advokasi tentang Pemanfaatan Kajian
 Dampak Kependudukan Beserta
-Model Solusi Strategis Sebagai
-2 14 2.14.0.00.0.00.01.0000 02 2.01 12 16.250.000
+2 14 2.14.0.00.0.00.01.0000 02 2.01 12 Model Solusi Strategis Sebagai
+16.250.000
 Peringatan Dini Dampak
 Kependudukan kepada Pemangku
 Kepentingan
@@ -5707,21 +5663,17 @@ Stakeholders dan Mitra Kerja
 2 14 2.14.0.00.0.00.01.0000 03 2.01 01 5 1 BELANJA OPERASI 80.000.000
 2 14 2.14.0.00.0.00.01.0000 03 2.01 01 5 1 02 Belanja Barang dan Jasa 80.000.000
 Promosi dan KIE Program KKBPK
-03 2.01 04 Melalui Media Massa Cetak dan 150.000.000
-2 14 2.14.0.00.0.00.01.0000
+2 14 2.14.0.00.0.00.01.0000 03 2.01 04 Melalui Media Massa Cetak dan 150.000.000
 Elektronik serta Media Luar Ruang
 2 14 2.14.0.00.0.00.01.0000 03 2.01 04 5 1 BELANJA OPERASI 150.000.000
-03 2.01 04 5 1 02 Belanja Barang dan Jasa 150.000.000
-2 14 2.14.0.00.0.00.01.0000
+2 14 2.14.0.00.0.00.01.0000 03 2.01 04 5 1 02 Belanja Barang dan Jasa 150.000.000
 Pelaksanaan Mekanisme Operasional
 Program KKBPK Melalui Rapat
-03 2.01 06 Koordinasi Kecamatan (Rakorcam), 91.000.000
-2 14 2.14.0.00.0.00.01.0000
+2 14 2.14.0.00.0.00.01.0000 03 2.01 06 Koordinasi Kecamatan (Rakorcam), 91.000.000
 Rapat Koordinasi Desa (Rakordes),
 dan Mini Lokakarya (Minilok)
 2 14 2.14.0.00.0.00.01.0000 03 2.01 06 5 1 BELANJA OPERASI 91.000.000
-03 2.01 06 5 1 02 Belanja Barang dan Jasa 91.000.000
-2 14 2.14.0.00.0.00.01.0000
+2 14 2.14.0.00.0.00.01.0000 03 2.01 06 5 1 02 Belanja Barang dan Jasa 91.000.000
 
 Lampiran III : Peraturan Daerah Kabupaten
 Bolaang Mongondow Timur
@@ -8478,15 +8430,15 @@ Urusan Pemerintahan : 5.01 PERENCANAAN
 Organisasi 5.01.5.05.0.00.01 BADAN PERENCANAAN, PEMBANGUNAN, PENELITIAN DAN PENGEMBANGAN
 Kode Rekening Uraian Jumlah (Rp) Dasar Hukum
 Koordinasi Penyusunan Dokumen
-Perencanaan Pembangunan Daerah
-5 01 5.01.5.05.0.00.01.0000 03 2.01 05 17.284.447
+5 01 5.01.5.05.0.00.01.0000 03 2.01 05 Perencanaan Pembangunan Daerah
+17.284.447
 Bidang Pembangunan Manusia
 (RPJPD, RPJMD dan RKPD)
 5 01 5.01.5.05.0.00.01.0000 03 2.01 05 5 1 BELANJA OPERASI 17.284.447
 5 01 5.01.5.05.0.00.01.0000 03 2.01 05 5 1 02 Belanja Barang dan Jasa 17.284.447
 Asistensi Penyusunan Dokumen
-Perencanaan Pembangunan Perangkat
-5 01 5.01.5.05.0.00.01.0000 03 2.01 06 16.631.800
+5 01 5.01.5.05.0.00.01.0000 03 2.01 06 Perencanaan Pembangunan Perangkat
+16.631.800
 Daerah Bidang Pembangunan
 Manusia
 5 01 5.01.5.05.0.00.01.0000 03 201 06 5 1 BELANJA OPERASI 16.631.800
@@ -8534,21 +8486,22 @@ Koordinasi Perencanaan Bidang
 Infrastruktur dan Kewilayahan
 Koordinasi Penyusunan Dokumen
 Perencanaan Pembangunan Daerah
-03 2.03 01 29.998.382
-5 01 5.01.5.05.0.00.01.0000 Bidang Infrastruktur (RPJPD, RPJMD
+5 01 5.01.5.05.0.00.01.0000 03 2.03 01 29.998.382
+Bidang Infrastruktur (RPJPD, RPJMD
 dan RKPD)
 5 01 5.01.5.05.0.00.01.0000 03 203 01 5 1 BELANJA OPERASI 29.998.382
 5 01 5.01.5.05.0.00.01.0000 03 2.03 01 5 1 02 Belanja Barang dan Jasa 29.998.382
 Pelaksanaan Monitoring dan Evaluasi
-Penyusunan Dokumen Perencanaan 19.429.813
-5 01 5.01.5.05.0.00.01.0000 03 2.03 03
+Penyusunan Dokumen Perencanaan
+5 01 5.01.5.05.0.00.01.0000 03 2.03 03 19.429.813
 Pembangunan Perangkat Daerah
 Bidang Infrastruktur
 5 01 5.01.5.05.0.00.01.0000 03 203 03 5 1 BELANJA OPERASI 19.429.813
 5 01 5.01.5.05.0.00.01.0000  03 2.03 03 5 1 02 Belanja Barang dan Jasa 19.429.813
 Koordinasi Penyusunan Dokumen
-Perencanaan Pembangunan Daerah 29.762.240
-5 01 5.01.5.05.0.00.01.0000 03 2.03 05 Bidang Kewilayahan (RPJPD, RPJMD
+Perencanaan Pembangunan Daerah
+5 01 5.01.5.05.0.00.01.0000 03 2.03 05 29.762.240
+Bidang Kewilayahan (RPJPD, RPJMD
 dan RKPD)
 5 01 5.01.5.05.0.00.01.0000 03 203 05 5 1 BELANJA OPERASI 29.762.240
 5 01 5.01.5.05.0 00.01.0000 03 2.03 05 5 1 02 Belanja Barang dan Jasa 29.762.240
@@ -11004,47 +10957,43 @@ KELUARAN
 TAHUN ANGGARAN 2023
 Belanja
 Uraian Urusan, Organisasi, Program,
-Kode Belanja Tak Belanja
-Kegiatan, dan Sub Kegiatan Belanja Operasi Belanja Modal Jumlah Belanja
+Kode
+Kegiatan, dan Sub Kegiatan Belanja Tak Belanja
+Belanja Operasi Belanja Modal Jumlah Belanja
 Terduga Transfer
 Pemberian Izin Apotek, Toko Obat,
-Toko Alat Kesehatan dan Optikal, 59.233.950 4.200.000 0 0 63.433.950
-1 02 1.02.0.00.0.00.01.0000 04 2.01
+1 02 1.02.0.00.0.00.01.0000 04 2.01 Toko Alat Kesehatan dan Optikal, 59.233.950 4.200.000 0 0 63.433.950
 Usaha Mikro Obat Tradisional (UMOT)
 Pengendalian dan Pengawasan serta
 Tindak Lanjut Pengawasan Perizinan
-Apotek, Toko Obat, Toko Alat 59.233.950 4.200.000 0 0 63.433.950
-1 02 1.02.0.00.0.00.01.0000 04 2.01 01
+1 02 1.02.0.00.0.00.01.0000 04 2.01 01 Apotek, Toko Obat, Toko Alat 59.233.950 4.200.000 0 0 63.433.950
 Kesehatan, dan Optikal, Usaha Mikro
 Obat Tradisional (UMOT)
 Penerbitan Sertifikat Produksi Pangan
 Industri Rumah Tangga dan Nomor P-
-IRT sebagai Izin Produksi, untuk Produk 0 116.350.360
-116.350.360 0 0
-1 02 1.02.0.00.0.00.01.0000 04 2.03
+IRT sebagai Izin Produksi, untuk Produk
+1 02 1.02.0.00.0.00.01.0000 04 2.03 116.350.360 0 0 0 116.350.360
 Makanan Minuman Tertentu yang
 Dapat Diproduksi oleh Industri Rumah
 Tangga
 Pengendalian dan Pengawasan serta
 Tindak Lanjut Pengawasan Sertifikat
 Produksi Pangan Industri Rumah
-Tangga dan Nomor P-IRT sebagai Izin
-1 02 1.02.0.00.0.00.01.0000 04 2.03 01 116.350.360 0 116.350.360
+1 02 1.02.0.00.0.00.01.0000 04 2.03 01 Tangga dan Nomor P-IRT sebagai Izin
+116.350.360 0 116.350.360
 Produksi, untuk Produk Makanan
 Minuman Tertentu yang Dapat
 Diproduksi oleh Industri Rumah
 Tangga
 Penerbitan Sertifikat Laik Higiene
 Sanitasi Tempat Pengelolaan Makanan
-(TPM) antara lain Jasa Boga, Rumah 55.316.824 0 o 0 55.316.824
-1 02 1.02.0.00.0.00.01.0000 04 2.04
+1 02 1.02.0.00.0.00.01.0000 04 2.04 (TPM) antara lain Jasa Boga, Rumah 55.316.824 0 o 0 55.316.824
 Makan/Restoran dan Depot Air Minum
 (DAM)
 Pengendalian dan Pengawasan serta
 Tindak Lanjut Pengawasan Penerbitan
 Sertifikat Laik Higiene Sanitasi
-Tempat Pengelolaan Makanan (TPM) 55.316.824 0 0 0 55.316.824
-1 02 1.02.0.00.0.00.01.0000 04 2.04 01
+1 02 1.02.0.00.0.00.01.0000 04 2.04 01 Tempat Pengelolaan Makanan (TPM) 55.316.824 0 0 0 55.316.824
 antara lain Jasa Boga, Rumah
 Makan/Restoran dan Depot Air
 Minum (DAM)
@@ -11052,47 +11001,40 @@ Penerbitan Stiker Pembinaan pada
 1 02 1.02.0.00.0.00.01.0000 04 2.05 Makanan Jajanan dan Sentra Makanan 57.493.002 0 0 57.493.002
 Jajanan
 Pengendalian dan Pengawasan serta
-Tindak Lanjut Penerbitan Stiker 0 57.493.002
-1 02 1.02.0.00.0.00.01.0000 04 2.05 01 57.493.002
+Tindak Lanjut Penerbitan Stiker
+1 02 1.02.0.00.0.00.01.0000 04 2.05 01 57.493.002 0 57.493.002
 Pembinaan pada Makanan Jajanan
 dan Sentra Makanan Jajanan
 Pemeriksaan dan Tindak Lanjut Hasil
-Pemeriksaan Post Market pada 0 150.921.540
-150.921.540 0
-1 02 1.02.0.00.0.00.01.0000 04 2.06
+Pemeriksaan Post Market pada
+1 02 1.02.0.00.0.00.01.0000 04 2.06 150.921.540 0 0 150.921.540
 Produksi dan Produk Makanan
 Minuman Industri Rumah Tangga
 Pemeriksaan Post Market pada
 Produk Makanan-Minuman Industri
-Rumah Tangga yang Beredar dan 150.921.540 0 0 0 150.921.540
-1 02 1.02.0.00.0.00.01.0000 04 2.06 01
+1 02 1.02.0.00.0.00.01.0000 04 2.06 01 Rumah Tangga yang Beredar dan 150.921.540 0 0 0 150.921.540
 Pengawasan serta Tindak Lanjut
 Pengawasan
-PROGRAM PEMBERDAYAAN 71.646.100
-71.646.100 0. 0 0
-1 02 1.02.0.00.0.00.01.0000 05
+PROGRAM PEMBERDAYAAN
+1 02 1.02.0.00.0.00.01.0000 05 71.646.100 0. 0 0 71.646.100
 MASYARAKAT BIDANG KESEHATAN
 Advokasi, Pemberdayaan, Kemitraan,
-Peningkatan Peran serta Masyarakat 0 0 71.646.100
-71.646.100 0
-1 02 1.02.0.00.0.00.01.0000 05 2.01
+Peningkatan Peran serta Masyarakat
+1 02 1.02.0.00.0.00.01.0000 05 2.01 71.646.100 0 0 0 71.646.100
 dan Lintas Sektor Tingkat Daerah
 Kabupaten/Kota
 Peningkatan Upaya Promosi
-71.646.100 0 0 0 71.646.100
-1 02 1.02.0.00.0.00.01.0000 05 2.01 01 Kesehatan, Advokasi, Kemitraan dan
+1 02 1.02.0.00.0.00.01.0000 05 2.01 01 Kesehatan, Advokasi, Kemitraan dan 71.646.100 0 0 0 71.646.100
 Pemberdayaan Masyarakat
-UPTD PUSKESMAS KOTABUNAN 1.431.840.000 0 0 0 1.431.840.000
-1 02 1.02.0.00.0.00.01.0002
+1 02 1.02.0.00.0.00.01.0002 UPTD PUSKESMAS KOTABUNAN 1.431.840.000 0 0 0 1.431.840.000
 PROGRAM PENUNJANG URUSAN
-PEMERINTAHAN daerah 100.000.000 0 0 0 100.000.000
-1 02 1.02.0.00.0.00.01.0002 01
+1 02 1.02.0.00.0.00.01.0002 01 PEMERINTAHAN daerah 100.000.000 0 0 0 100.000.000
 KABUPATEN/KOTA
-Administrasi Umum Perangkat Daerah 17.192.000 0 0 0 17.192.000
-1 02 1.02.0.00.0.00.01.0002 01 2.06
-Penyelenggaraan Rapat Koordinasi 17.192.000
-1 02 1.02.0.00.0.00.01.0002 01 2.06 09 17.192.000 0
-dan Konsultasi SKPD 12
+1 02 1.02.0.00.0.00.01.0002 01 2.06 Administrasi Umum Perangkat Daerah 17.192.000 0 0 0 17.192.000
+Penyelenggaraan Rapat Koordinasi
+1 02 1.02.0.00.0.00.01.0002 01 2.06 09 17.192.000 0 17.192.000
+dan Konsultasi SKPD
+12
 
 Lampiran IV : Peraturan Daerah Kabupaten
 Bolaang Mongondow Timur
@@ -12619,46 +12561,37 @@ Uraian Urusan, Organisasi, Program,
 Kode Belanja Tak Belanja
 Kegiatan, dan Sub Kegiatan Belanja Operasi Belanja Modal Jumlah Belanja
 Terduga Transfer
-PROGRAM PERLINDUNGAN KHUSUS 93.033.600
-93.033.600 0 0.
-2 08 2.08.0.00.0.00.01.0000 07
+PROGRAM PERLINDUNGAN KHUSUS
+2 08 2.08.0.00.0.00.01.0000 07 93.033.600 0 0. 93.033.600
 ANAK
 Pencegahan Kekerasan Terhadap Anak
-93.033.600 0 0. 93.033.600
-2 08 2.08.0.00.0.00.01.0000 07 2.01 yang Melibatkan para Pihak Lingkup
+2 08 2.08.0.00.0.00.01.0000 07 2.01 yang Melibatkan para Pihak Lingkup 93.033.600 0 0. 93.033.600
 Daerah Kabupaten/Kota
 Koordinasi dan Sinkronisasi
-93.033.600 0 0 0 93.033.600
-2 08 2.08.0.00.0.00.01.0000 07 2.01 02 Pencegahan Kekerasan Terhadap
+2 08 2.08.0.00.0.00.01.0000 07 2.01 02 Pencegahan Kekerasan Terhadap 93.033.600 0 0 0 93.033.600
 Anak Kewenangan Kabupaten/Kota
-498,591.300 0 0 0 498.591.300
-2 08 2.08.0.00.0.00.01.0001 UPTD PEREMPUAN DAN ANAK
+2 08 2.08.0.00.0.00.01.0001 UPTD PEREMPUAN DAN ANAK 498,591.300 0 0 0 498.591.300
 PROGRAM PENUNJANG URUSAN
-50.091.300 0 0 0 50.091.300
-2 08 2.08.0.00.0.00.01.0001 01 PEMERINTAHAN DAERAH
+2 08 2.08.0.00.0.00.01.0001 01 PEMERINTAHAN DAERAH 50.091.300 0 0 0 50.091.300
 KABUPATEN/KOTA
-Administrasi Umum Perangkat Daerah 2.804.000 0 0 0 2.804.000
-2 08 2.08.0.00.0.00.01.0001 01 2.06
-Penyelenggaraan Rapat Koordinasi 0 0 2.804.000
-2.804.000 0
-2 08 2.08.0.00.0.00.01.0001 01 2.06 09
+2 08 2.08.0.00.0.00.01.0001 01 2.06 Administrasi Umum Perangkat Daerah 2.804.000 0 0 0 2.804.000
+Penyelenggaraan Rapat Koordinasi
+2 08 2.08.0.00.0.00.01.0001 01 2.06 09 2.804.000 0 0 0 2.804.000
 dan Konsultasi SKPD
 Pemeliharaan Barang Milik Daerah
-47.287.300 0 0 0 47.287.300
-2 08 2.08.0.00.0.00.01.0001 01 2.09 Penunjang Urusan Pemerintahan
+2 08 2.08.0.00.0.00.01.0001 01 2.09 Penunjang Urusan Pemerintahan 47.287.300 0 0 0 47.287.300
 Daerah
 Penyediaan Jasa Pemeliharaan, Biaya
-Pemeliharaan, Pajak dan Perizinan 47.287,300 0 0 0 47.287.300
-2 08 2.08.0.00.0.00.01.0001 01 2.09 02 Kendaraan Dinas Operasional atau
+Pemeliharaan, Pajak dan Perizinan
+2 08 2.08.0.00.0.00.01.0001 01 2.09 02 47.287,300 0 0 0 47.287.300
+Kendaraan Dinas Operasional atau
 Lapangan
-PROGRAM PERLINDUNGAN 70.680.000
-70.680.000 0 0 0
-2 08 2.08.0.00.0.00.01.0001 03
+PROGRAM PERLINDUNGAN
+2 08 2.08.0.00.0.00.01.0001 03 70.680.000 0 0 0 70.680.000
 PEREMPUAN
 Penyediaan Layanan Rujukan Lanjutan
-bagi Perempuan Korban Kekerasan 70.680.000
-70.680.000 0 0
-2 08 2.08.0.00.0.00.01.0001 03 2.02
+bagi Perempuan Korban Kekerasan
+2 08 2.08.0.00.0.00.01.0001 03 2.02 70.680.000 0 0 70.680.000
 yang Memerlukan Koordinasi
 Kewenangan Kabupaten/Kota
 Koordinasi dan Sinkronisasi
@@ -12686,8 +12619,8 @@ Khusus Tingkat Dserah
 Kabupaten/Kota
 Koordinasi dan Sinkronisasi
 Peningkatan Kapasitas Sumber Daya
-Lembaga Penyedia Layanan Anak 0 101.660.000
-2 08 2.08.0.00.0.00.01.0001 07 2.03 02 101.660.000
+2 08 2.08.0.00.0.00.01.0001 07 2.03 02 Lembaga Penyedia Layanan Anak
+101.660.000 0 101.660.000
 yang Memerlukan Perlindungan
 Khusus Tingkat Daerah
 Kabupaten/Kota
@@ -12698,8 +12631,8 @@ PANGAN
 PROGRAM PENUNJANG URUSAN
 2 09 2.09.0.00.0.00.01.0000 01 PEMERINTAHAN DAERAH 2.223.909.162 0 2.223.909.162
 KABUPATEN/KOTA
-Administrasi Keuangan Perangkat 2.039.007.151
-2 09 2.09.0.00.0.00.01.0000 01 2.02 2.039.007.151 0
+Administrasi Keuangan Perangkat
+2 09 2.09.0.00.0.00.01.0000 01 2.02 2.039.007.151 0 2.039.007.151
 Daerah
 2 09 2.09.0.00.0.00.01.0000 01 2.02 01 Penyediaan Gaji dan Tunjangan ASN 2.039.007.151 0 0 2.039.007.151
 2 09 2.09.0.00.0.00.01.0000 01 2.06 Administrasi Umum Perangkat Daerah 118.510.321 0 0 118.510.321
@@ -13004,89 +12937,86 @@ KELUARAN
 TAHUN ANGGARAN 2023
 Belanja
 Uraian Urusan, Organisasi, Program,
-Kode Belanja Tak Belanja Jumlah Belanja
-Kegiatan, dan Sub Kegiatan Belanja Operasi Belanja Modal
+Kode Belanja Tak Belanja
+Kegiatan, dan Sub Kegiatan Belanja Operasi Belanja Modal Jumlah Belanja
 Terduga Transfer
-Pengelolaan Pengaduan Masyarakat 0 0 0 400.000
-2 11 2.11.0.00.0.00.01.0000 10 2.01 01 400.000
+Pengelolaan Pengaduan Masyarakat 0 0 400.000
+2 11 2.11.0.00.0.00.01.0000 10 2.01 01 400.000 0
 Terhadap PPLH Kabupaten/Kota
 Koordinasi dan Sinkronisasi
 Penerapan Sanksi Administrasi,
-370.000 0 0 0 370.000
-2 11 2.11.0.00.0.00.01.0000 10 2.01 02 Penyelesaian Sengketa, dan/atau
+Penyelesaian Sengketa, dan/atau 370.000 0 0 0 370.000
+2 11 2.11.0.00.0.00.01.0000 10 2.01 02
 Penyidikan Lingkungan Hidup di Luar
 Pengadilan atau Melalui Pengadilan
-PROGRAM PENGELOLAAN 217.997.962 0 0 217.997.962
+PROGRAM PENGELOLAAN 217.997.962
+217.997.962 0 0
 2 11 2.11.0.00.0.00.01.0000 11
 PERSAMPAHAN
-217.997.962 0 0 217.997.962
-2 11 2.11.0.00.0.00.01.0000 11 2.01 Pengelolaan Sampah
+Pengelolaan Sampah 217.997.962 0 0 217.997.962
+2 11 2.11.0.00.0.00.01.0000 11 2.01
 Pengurangan Sampah dengan
-124.740 0 o 0 124.740
-2 11 2.11.0.00.0.00.01.0000 11 2.01 02 Melakukan Pembatasan, Pendauran
+Melakukan Pembatasan, Pendauran 124.740 0 o 0 124.740
+2 11 2.11.0.00.0.00.01.0000 11 2.01 02
 Ulang dan Pemanfaatan Kembali
 Penanganan Sampah dengan
 Melakukan Pemilahan, Pengumpulan,
-217.748.482 0 0 217.748.482
-2 11 2.11.0.00.0.00.01.0000 11 2.01 03 Pengangkutan, Pengolahan, dan
+2 11 2.11.0.00.0.00.01.0000 11 2.01 03 Pengangkutan, Pengolahan, dan 217.748.482 0 0 217.748.482
 Pemrosesan Akhir Sampah di
 TPA/TPST/SPA Kabupaten/Kota
 Koordinasi dan Sinkronisasi
-124.740 0 0 0 124.740
-2 11 2.11.0.00.0.00.01.0000 11 2.01 05 Penyediaan Prasarana dan Sarana
+2 11 2.11.0.00.0.00.01.0000 11 2.01 05 Penyediaan Prasarana dan Sarana 124.740 0 0 0 124.740
 Pengelolaan Persampahan
 URUSAN PEMERINTAHAN BIDANG
 ADMINISTRASI KEPENDUDUKAN DAN 2.519.077.036 9.789.733 o 0 2.528.866.769
 2 12
 PENCATATAN SIPIL
-DINAS KEPENDUDUKAN DAN 9.789.733 0 0 2.528.866.769
-2 12 2.12.0.00.0.00.01.0000 2.519.077.036
+DINAS KEPENDUDUKAN DAN
+2 12 2.12.0.00.0.00.01.0000 2.519.077.036 9.789.733 0 0 2.528.866.769
 PENCATATAN SIPIL
 PROGRAM PENUNJANG URUSAN
-PEMERINTAHAN DAERAH 2.386.337.171 9.789.733 0 0. 2.396.126.904
-2 12 2.12.0.00.0.00.01.0000 01
+2 12 2.12.0.00.0.00.01.0000 01 PEMERINTAHAN DAERAH 2.386.337.171 9.789.733 0 0. 2.396.126.904
 KABUPATEN/KOTA
-Administrasi Keuangan Perangkat 0 0 2.145.918.377
-2.145.918,377 0
-2 12 2.12.0.00.0.00.01.0000 01 2.02
+Administrasi Keuangan Perangkat 2.145.918.377
+2 12 2.12.0.00.0.00.01.0000 01 2.02 2.145.918,377 0 0 0
 Daerah
 2 12 2.12.0.00.0.00.01.0000 01 2.02 01 Penyediaan Gaji dan Tunjangan ASN 2.118.918.377 0 0 0 2.118.918.377
-Penyediaan Administrasi Pelaksanaan 0 27.000.000
-2 12 2.12.0.00.0.00.01.0000 01 2.02 02 27.000.000 0 0
+Penyediaan Administrasi Pelaksanaan
+2 12 2.12.0.00.0.00.01.0000 01 2.02 02 27.000.000 0 0 0 27.000.000
 Tugas ASN
 2 12 2.12.0.00.0.00.01.0000 01 2.06 Administrasi Umum Perangkat Daerah 120.078.691 0 0 0 120.078.691
-Penyediaan Komponen Instalasi 0 2.026.305
-2 12 2.12.0.00.0.00.01.0000 01 2.06 01 2.026.305 0
+Penyediaan Komponen Instalasi
+2 12 2.12.0.00.0.00.01.0000 01 2.06 01 2.026.305 0 0 2.026.305
 Listrik/Penerangan Bangunan Kantor
-Penyediaan Barang Cetakan dan 0 0 2.553.666
-2 12 2.12.0.00.0.00.01.0000 01 2.06 05 2.553.666 0
+Penyediaan Barang Cetakan dan
+2 12 2.12.0.00.0.00.01.0000 01 2.06 05 2.553.666 0 0 0 2.553.666
 Penggandaan
-Penyelenggaraan Rapat Koordinasi 0 115.498.720
-2 12 2.12.0.00.0.00.01.0000 01 2.06 09 115.498.720 0
+Penyelenggaraan Rapat Koordinasi
+2 12 2.12.0.00.0.00.01.0000 01 2.06 09 115.498.720 0 0 115.498.720
 dan Konsultasi SKPD
-Pengadaan Barang Milik Daerah 0 9.789.733
-2 12 2.120.00.0.00.01.0000 01 2.07 9.789.733 0
+2 12 2.120.00.0.00.01.0000 01 2.07 Pengadaan Barang Milik Daerah
+9.789.733 0 0 9.789.733
 Penunjang Urusan Pemerintah Daerah
 2 12 2.12.0.00.0.00.01.0000 01 2.07 05 Pengadaan Mebel 0 5.343.584 0 0 5.343.584
-Pengadaan Peralatan dan Mesin
-2 12 2.12.0.00.0.00.01.0000 01 2.07 06 4.446,149 0 0 4.446.149
+2 12 2.12.0.00.0.00.01.0000 01 2.07 06 Pengadaan Peralatan dan Mesin
+4.446,149 0 0 4.446.149
 Lainnya
-Penyediaan Jasa Penunjang Urusan
-2. 12 2.12.0.00.0.00.01.0000 01 2.08 85.148.603 0 0 85.148.603
+2. 12 2.12.0.00.0.00.01.0000 01 2.08 Penyediaan Jasa Penunjang Urusan
+85.148.603 0 0 85.148.603
 Pemerintahan Daerah
 2 12 2.12.0.00.0.00.01.0000 01 2.08 01 Penyediaan Jasa Surat Menyurat 3.031.182 0 0 0 3.031.182
-Penyediaan Jasa Komunikasi, Sumber 54.120.000
-2 12 2.12.0.00.0.00.01.0000 01 2.08 02 54.120.000 0 0 0
+2 12 2.12.0.00.0.00.01.0000 01 2.08 02 Penyediaan Jasa Komunikasi, Sumber
+54.120.000 0 0 0 54.120.000
 Daya Air dan Listrik
-Penyediaan Jasa Peralatan dan
-2 12 2.12.0.00.0.00.01.0000 01 2.08 03 27.997.421 0 0 0 27.997.421
+2 12 2.12.0.00.0.00.01.0000 01 2.08 03 Penyediaan Jasa Peralatan dan
+27.997.421 0 0 0 27.997.421
 Perlengkapan Kantor
 Pemeliharaan Barang Milik Daerah
 2 12 2.12.0.00.0.00.01.0000 01 2.09 Penunjang Urusan Pemerintahan 35.191.500 0 0 0 35.191.500
 Daerah
 Penyediaan Jasa Pemeliharaan, Biaya
-Pemeliharaan, Pajak dan Perizinan
-2 12 2.12.0.00.0.00.01.0000 01 2.09 02 23.925.000 0 0 0 23.925.000
+2 12 2.12.0.00.0.00.01.0000 01 2.09 02 Pemeliharaan, Pajak dan Perizinan
+23.925.000 0 0 0 23.925.000
 Kendaraan Dinas Operasional atau
 Lapangan
 Pemeliharaan/Rehabilitasi Sarana dan
@@ -13197,19 +13127,16 @@ Kode Belanija Tak Belanja
 Kegiatan, dan Sub Kegiatan Belanja Operasi Belanja Modal Jumlah Belanja
 Terduga Transfer
 Fasilitasi Evaluasi Perkembangan
-Desa serta Lomba Desa dan 17.918.600 0 0 17.918.600
-2 13 2.13.0.00.0.00.01.0000 04 2.01 18
+2 13 2.13.0.00.0.00.01.0000 04 2.01 18 Desa serta Lomba Desa dan 17.918.600 0 0 17.918.600
 Kelurahan
 PROGRAM PEMBERDAYAAN LEMBAGA
-KEMASYARAKATAN, LEMBAGA ADAT 628.697.970 0 0 0 628.697.970
-2 13 2.13.0.00.0.00.01.0000 05
+2 13 2.13.0.00.0.00.01.0000 05 KEMASYARAKATAN, LEMBAGA ADAT 628.697.970 0 0 0 628.697.970
 DAN MASYARAKAT HUKUM ADAT
 Pemberdayaan Lembaga
 Kemasyarakatan yang Bergerak di
 Bidang Pemberdayaan Desa dan
 Lembaga Adat Tingkat Daerah
-628.697.970 0. 0 628.697.970
-2 13 2.13.0.00.0.00.01.0000 05 2.01 Kabupaten/Kota serta Pemberdayaan
+2 13 2.13.0.00.0.00.01.0000 05 2.01 Kabupaten/Kota serta Pemberdayaan 628.697.970 0. 0 628.697.970
 Masyarakat Hukum Adat yang
 Masyarakat Pelakunya Hukum Adat
 yang Sama dalam Daerah
@@ -13217,52 +13144,48 @@ Kabupaten/Kota
 Fasilitasi Penataan, Pemberdayaan
 dan Pendayagunaan Kelembagaan
 Lembaga Kemasyarakatan
-4.147.600 0 4.147.600
-2 13 2.13.0.00.0.00.01.0000 05 2.01 02 Desa/Kelurahan (RT, RW, PKK,
+2 13 2.13.0.00.0.00.01.0000 05 2.01 02 Desa/Kelurahan (RT, RW, PKK, 4.147.600 0 4.147.600
 Posyandu, LPM, dan Karang Taruna),
 Lembaga Adat Desa/Kelurahan dan
 Masyarakat Hukum Adat
-Fasilitasi Pemerintah Desa dalam 0 16.244.000
-16.244.000 0 0.
-2 13 2.13.0.00.0.00.01.0000 05 2.01 06
+Fasilitasi Pemerintah Desa dalam
+2 13 2.13.0.00.0.00.01.0000 05 2.01 06 16.244.000 0 0. 0 16.244.000
 Pemanfaatan Teknologi Tepat Guna
 Fasilitasi Tim Penggerak PKK dalam
-Penyelenggaraan Gerakan 0 608.306.370
-608.306.370 0
-2 13 2.13.0.00.0.00.01.0000 05 2.01 09 Pemberdayaan Masyarakat dan
+Penyelenggaraan Gerakan 608.306.370
+2 13 2.13.0.00.0.00.01.0000 05 2.01 09 608.306.370 0 0
+Pemberdayaan Masyarakat dan
 Kesejahteraan Keluarga
 URUSAN PEMERINTAHAN BIDANG
 2 14 PENGENDALIAN PENDUDUK DAN 4.904.157.784 0 0 0 4.904.157.784
 KELUARGA BERENCANA
-DINAS PENGENDALIAN PENDUDUK DAN 4.904.157.784
-2 14 2.14.0.00.0.00.01.0000 4.904.157.784 0 0 0
+DINAS PENGENDALIAN PENDUDUK DAN
+2 14 2.14.0.00.0.00.01.0000 4.904.157.784 0 0 0 4.904.157.784
 KELUARGA BERENCANA
 PROGRAM PENUNJANG URUSAN
-PEMERINTAHAN DAERAH 2.304.084.764 0 0 0 2.304.084.784
-2 14 2.14.0.00.0.00.01.0000 01
+2 14 2.14.0.00.0.00.01.0000 01 PEMERINTAHAN DAERAH 2.304.084.764 0 0 0 2.304.084.784
 KABUPATEN/KOTA
-Administrasi Keuangan Perangkat 0 2.179.684.784
-2.179.684.784 0 0
-2 14 2.14.0.00.0.00.01.0000 01 2.02
+Administrasi Keuangan Perangkat
+2 14 2.14.0.00.0.00.01.0000 01 2.02 2.179.684.784 0 0 0 2.179.684.784
 Daerah
 2 14 2.14.0.00.0.00.01.0000 01 2.02 01 Penyediaan Gaji dan Tunjangan ASN 2.173.684.784 0 0 0 2.173.684.784
-Penyediaan Administrasi Pelaksanaan 6.000.000
-2 14 2.14.0.00.0.00.01.0000 01 2.02 02 6.000.000 0 0 0
+Penyediaan Administrasi Pelaksanaan
+2 14 2.14.0.00.0.00.01.0000 01 2.02 02 6.000.000 0 0 0 6.000.000
 Tugas ASN
 2 14 2.14.0.00.0.00.01.0000 01 2.06 Administrasi Umum Perangkat Daerah 34.250.000 0 0 34.250.000
-Penyediaan Barang Cetakan dan
-2 14 2.14.0.00.0.00.01.0000 01 2.06 05 2.000.000 0. 0 0 2.000.000
+2 14 2.14.0.00.0.00.01.0000 01 2.06 05 Penyediaan Barang Cetakan dan
+2.000.000 0. 0 0 2.000.000
 Penggandaan
 2 14 2.14.0.00.0.00.01.0000 01 2.06 08 Fasilitasi Kunjungan Tamu 3.000.000 0 0 0 3.000.000
-Penyelenggaraan Rapat Koordinasi
-2 14 2.14.0.00.0.00.01.0000 01 2.06 09 29.250.000 0 0 29.250.000
+2 14 2.14.0.00.0.00.01.0000 01 2.06 09 Penyelenggaraan Rapat Koordinasi
+29.250.000 0 0 29.250.000
 dan Konsultasi SKPD
-Penyediaan Jasa Penunjang Urusan
-2 14 2.14.0.00.0.00.01.0000 01 2.08 66.000.000 0 66.000.000
+2 14 2.14.0.00.0.00.01.0000 01 2.08 Penyediaan Jasa Penunjang Urusan
+66.000.000 0 66.000.000
 Pemerintahan Daerah
 2 14 2.14.0.00.0.00.01.0000 01 2.08 01 Penyediaan Jasa Surat Menyurat 3.000.000 0 0 3.000.000
-Penyediaan Jasa Pelayanan Umum 63.000.000
-2 14 2.14.0.00.0.00.01.0000 01 2.08 04 63.000.000 0 0 0
+2 14 2.14.0.00.0.00.01.0000 01 2.08 04 Penyediaan Jasa Pelayanan Umum
+63.000.000 0 0 0 63.000.000
 Kantor
 Pemeliharaan Barang Milik Daerah
 2 14 2.14.0.00.0.00.01.0000 01 2.09 Penunjang Urusan Pemerintahan 24.150.000 0 0 24.150.000
@@ -13289,8 +13212,9 @@ KELUARAN
 TAHUN ANGGARAN 2023
 Belanja
 Uraian Urusan, Organisasi, Program,
-Kode Belanja Tak Belanja
-Kegiatan, dan Sub Kegiatan Belanja Operasi Belanja Modal Jumlah Belanja
+Kode
+Kegiatan, dan Sub Kegiatan Belanja Tak Belanja
+Belanja Operasi Belanja Modal Jumlah Belanja
 Terduga Transfer
 Advokasi tentang Pemanfaatan Kajian
 Dampak Kependudukan Beserta
@@ -13312,12 +13236,11 @@ Kabupaten/Kota
 Pembinaan dan Pengawasan
 2 14 2.14.0.00.0.00.01.0000 02 2.02 09 Penyelenggaraan Sistem Informasi 64.200.000 0 64.200.000
 Keluarga
-Pencatatan dan Pengumpulan Data 59.400.000
-2 14 2.14.0.00.0.00.01.0000 02 2.02 12 59.400.000 0 o 0
+2 14 2.14.0.00.0.00.01.0000 02 2.02 12 Pencatatan dan Pengumpulan Data
+59.400.000 0 o 0 59.400.000
 Keluarga
 Pengolahan dan Pelaporan Data
-Pengendalian Lapangan dan 42.000.000 0 0 0 42.000.000
-2 14 2.14.0.00.0.00.01.0000 02 2.02 13
+2 14 2.14.0.00.0.00.01.0000 02 2.02 13 Pengendalian Lapangan dan 42.000.000 0 0 0 42.000.000
 Pelayanan KB
 PROGRAM PEMBINAAN KELUARGA
 2 14 2.14.0.00.0.00.01.0000 03 1.507.673.000 0 0 0 1.507.673.000
@@ -13327,51 +13250,47 @@ Informasi dan Edukasi (KIE)
 2 14 2.14.0.00.0.00.01.0000 03 2.01 738.050.000 0 0 0 738.050.000
 Pengendalian Penduduk dan KB Sesuai
 Kearifan Budaya Lokal
-Advokasi Program KKBPK kepada 80.000.000
-2 14 2.14.0.00.0.00.01.0000 03 2.01 01 80.000.000 0 0
+2 14 2.14.0.00.0.00.01.0000 03 2.01 01 Advokasi Program KKBPK kepada
+80.000.000 0 0 80.000.000
 Stakeholders dan Mitra Kerja
 Promosi dan KIE Program KKBPK
 2 14 2.14.0.00.0.00.01.0000 03 2.01 04 Melalui Media Massa Cetak dan 150.000.000 0 0 150.000.000
 Elektronik serta Media Luar Ruang
 Pelaksanaan Mekanisme Operasional
 Program KKBPK Melalui Rapat
-Koordinasi Kecamatan (Rakorcam), 91.000.000 0 0 0 91.000.000
-2 14 2.14.0.00.0.00.01.0000 03 2.01 06
+2 14 2.14.0.00.0.00.01.0000 03 2.01 06 Koordinasi Kecamatan (Rakorcam), 91.000.000 0 0 0 91.000.000
 Rapat Koordinasi Desa (Rakordes),
 dan Mini Lokakarya (Minilok)
-Pengelolaan Operasional dan Sarana 337.050.000
-2 14 2.14.0.00.0.00.01.0000 03 2.01 07 337.050.000 0 0 0
+Pengelolaan Operasional dan Sarana
+2 14 2.14.0.00.0.00.01.0000 03 2.01 07 337.050.000 0 0 0 337.050.000
 di Balal Penyuluhan KKBPK
 2 14 2.14.0.00.0.00.01.0000 03 2.01 08 Pengendalian Program KKBPK 80.000.000 0 0 0 80.000.000
-Pendayagunaan Tenaga Penyuluh 0 0 274.000.000
-2 14 2.14.0.00.0.00.01.0000 03 2.02 274.000.000 0
+Pendayagunaan Tenaga Penyuluh
+2 14 2.14.0.00.0.00.01.0000 03 2.02 274.000.000 0 0 0 274.000.000
 KB/Petugas Lapangan KB (PKB/PLKB)
-Pembinaan IMP dan Program KKBPK 0 112.000.000
-2 14 2.14.0.00.0.00.01.0000 03 2.02 01 112.000.000 0
+Pembinaan IMP dan Program KKBPK
+2 14 2.14.0.00.0.00.01.0000 03 2.02 01 112.000.000 0 0 112.000.000
 di Lini Lapangan oleh PKB/PLKB
-Penggerakan Kader Institusi 0 0 162.000.000
-2 14 2.14.0.00.0.00.01.0000 03 2.02 04 162.000.000
+Penggerakan Kader Institusi
+2 14 2.14.0.00.0.00.01.0000 03 2.02 04 162.000.000 0 0 162.000.000
 Masyarakat Pedesaan (IMP)
 Pengendalian dan Pendistribusian
-Kebutuhan Alat dan Obat Kontrasepsi 0 0 285.123.000
-285.123.000 0
-2 14 2.14.0.00.0.00.01.0000 03 2.03
+Kebutuhan Alat dan Obat Kontrasepsi
+2 14 2.14.0.00.0.00.01.0000 03 2.03 285.123.000 0 0 0 285.123.000
 serta Pelaksanaan Pelayanan KB di
 Daerah Kabupaten/Kota
 Pengendalian Pendistribusian Alat
 dan Obat Kontrasepsi dan Sarana
-Penunjang Pelayanan KB ke Fasilitas 7.200.000 0 0 0 7.200.000
-2 14 2.14.0.00.0.00.01.0000 03 2.03 01
+2 14 2.14.0.00.0.00.01.0000 03 2.03 01 Penunjang Pelayanan KB ke Fasilitas 7.200.000 0 0 0 7.200.000
 Kesehatan Termasuk Jaringan dan
 Jejaringnya
 Peningkatan Kesertaan Penggunaan
-Metode Kontrasepsi Jangka Panjang 242.173.000 0 0 242.173.000
-2 14 2.14.0.00.0.00.01.0000 03 2.03 03
+2 14 2.14.0.00.0.00.01.0000 03 2.03 03 Metode Kontrasepsi Jangka Panjang 242.173.000 0 0 242.173.000
 (MKJP)
 Pembinaan Pelayanan Keluarga
-Berencana dan Kesehatan Reproduksi 0 35.750.000
-35.750.000 o o
-2 14 2.14.0.00.0.00.01.0000 03 2.03 08 di Fasilitas Kesehatan Termasuk
+Berencana dan Kesehatan Reproduksi
+2 14 2.14.0.00.0.00.01.0000 03 2.03 08 35.750.000 o o 0 35.750.000
+di Fasilitas Kesehatan Termasuk
 Jaringan dan Jejaringnya 3
 
 Lampiran IV : Peraturan Daerah Kabupaten
@@ -16139,41 +16058,35 @@ Terduga Transfer
 Pelaksanaan Kebijakan di Bidang
 Pendidikan Politik, Etika Budaya
 Politik, Peningkatan Demokrasi,
-Fasilitasi Kelembagaan Pemerintahan, 0 1.472.276.020
-1.472.276.020 0
-8 01 8.01.0.00.0.00.01.0000 03 2.01 03
+Fasilitasi Kelembagaan Pemerintahan,
+8 01 8.01.0.00.0.00.01.0000 03 2.01 03 1.472.276.020 0 0 1.472.276.020
 Perwakilan dan Partai Politik,
 Pemilihan Umum/Pemilihan Umum
 Kepala Daerah, serta Pemantauan
 Situasi Politik di Daerah
 PROGRAM PEMBERDAYAAN DAN
-PENGAWASAN ORGANISASI 3.000.000 0 0 3.000.000
-8 01 8.01.0.00.0.00.01.0000 04
+8 01 8.01.0.00.0.00.01.0000 04 PENGAWASAN ORGANISASI 3.000.000 0 0 3.000.000
 KEMASYARAKATAN
 Perumusan Kebijakan Teknis dan
-Pemantapan Pelaksanaan Bidang 0 0 3.000.000
-3.000.000 0
-8 01 8.01.0.00.0.00.01.0000 04 2.01 Pemberdayaan dan Pengawasan
+Pemantapan Pelaksanaan Bidang
+8 01 8.01.0.00.0.00.01.0000 04 2.01 3.000.000 0 0 0 3.000.000
+Pemberdayaan dan Pengawasan
 Organisasi Kemasyarakatan
 Pelaksanaan Koordinasi di Bidang
 Pendaftaran Ormas, Pemberdayaan
-Ormas, Evaluasi dan Mediasi 3.000.000 0 0 3.000.000
-8 01 8.01.0.00.0.00.01.0000 04 2.01 04
+8 01 8.01.0.00.0.00.01.0000 04 2.01 04 Ormas, Evaluasi dan Mediasi 3.000.000 0 0 3.000.000
 Sengketa Ormas, Pengawasan Ormas
 dan Ormas Asing di Daerah
 PROGRAM PEMBINAAN DAN
-PENGEMBANGAN KETAHANAN 59.723.980 0 0 0 59.723.980
-8 01 8.01.0.00.0.00.01.0000 05
+8 01 8.01.0.00.0.00.01.0000 05 PENGEMBANGAN KETAHANAN 59.723.980 0 0 0 59.723.980
 EKONOMI, SOSIAL, DAN BUDAYA
 Perumusan Kebijakan Teknis dan
-Pemantapan Pelaksanaan Bidang 59.723.980 0 0 0 59.723.980
-8 01 8.01.0.00.0.00.01.0000 05 2.01
+8 01 8.01.0.00.0.00.01.0000 05 2.01 Pemantapan Pelaksanaan Bidang 59.723.980 0 0 0 59.723.980
 Ketahanan Ekonomi, Sosial dan Budaya
 Penyusunan Program Kerja di Bidang
 Ketahanan Ekonomi, Sosial, Budaya
-dan Fasilitasi Pencegahan 0 59.723.980
-59.723.980 0
-8 01 8.01.0.00.0.00.01.0000 05 2.01 01
+dan Fasilitasi Pencegahan
+8 01 8.01.0.00.0.00.01.0000 05 2.01 01 59.723.980 0 0 59.723.980
 Penyalagunaan Narkotika, Fasilitasi
 Kerukunan Umat Beragama dan
 Penghayat Kepercayaan di Daerah
@@ -16183,21 +16096,21 @@ KEWASPADAAN NASIONAL DAN
 FASILITASI PENANGANAN KONFLIK
 SOSIAL
 Perumusan Kebijakan Teknis dan
-Pelaksanaan Pemantapan
-8 01 8.01.0.00.0.00.01.0000 06 2.01 357.980.000 0 0. 0 357.980.000
+8 01 8.01.0.00.0.00.01.0000 06 2.01 Pelaksanaan Pemantapan
+357.980.000 0 0. 0 357.980.000
 Kewaspadaan Nasional dan
 Penanganan Konflik Sosial
 Penyusunan Program Kerja di Bidang
 Kewaspadaan Dini, Kerja Sama
 Intelijen, Pemantauan Orang Asing,
-Tenaga Kerja Asing dan Lembaga
-8 01 8.01.0.00.0.00.01.0000 06 2.01 01 333.000.000 0. 0 0 333.000.000
+8 01 8.01.0.00.0.00.01.0000 06 2.01 01 Tenaga Kerja Asing dan Lembaga
+333.000.000 0. 0 0 333.000.000
 Asing, Kewaspadaan Perbatasan
 antar Negara, Fasilitasi Kelembagaan
 Bidang Kewaspadaan, serta
 Penanganan Konflik di Daerah
-Pelaksanaan Forum Koordinasi
-8 01 8.01.0.00.0.00.01.0000 06 2.01 06 24.980.000 0. 0 0 24.980.000
+8 01 8.01.0.00.0.00.01.0000 06 2.01 06 Pelaksanaan Forum Koordinasi
+24.980.000 0. 0 0 24.980.000
 Pimpinan Daerah Kabupaten/Kota
 TOTAL 370.341.161.698 78.878.416.113 1.500.000.000 94.838.094.270 545.557.672.081
 Q/ BUPATI BOLAANG MONGONDOW TIMUR 
@@ -16357,7 +16270,8 @@ PEMERINTAHAN
 BIDANG
 PERPUSTAKAAN
 URUSAN
-01 19 2 24 PEMERINTAHAN 6.852.378 0 0 0 6.852.378
+01 19 2 24 PEMERINTAHAN 6.852.378 0 0
+0 6.852.378
 BIDANG
 
 Lampiran V : Peraturan Daerah Kabupaten
@@ -16456,8 +16370,7 @@ URUSAN
 BIDANG PANGAN
 URUSAN
 PEMERINTAHAN
-0 0 0 0 0
-04 03 2 15
+04 03 2 15 0 0 0 0 0
 BIDANG
 PERHUBUNGAN
 URUSAN
@@ -16476,31 +16389,34 @@ USAHA KECIL,
 DAN MENENGAH
 URUSAN
 PEMERINTAHAN
-04 06 2 18 BIDANG 650.931.477 0 0 0 650.931.477
+04 06 2 18 BIDANG 650.931.477 0
+0 0 650.931.477
 PENANAMAN
 MODAL
 URUSAN
 PEMERINTAHAN
-04 07 2 21 51.341.128 0 0 0 51.341.128
-BIDANG
+04 07 2 21 51.341.128
+0 0 0
+BIDANG 51.341.128
 PERSANDIAN
 URUSAN
 PEMERINTAHAN
-04 08 3 25 BIDANG 751.737.110 0
-0 0 751.737.110
+04 08 3 25 BIDANG 751.737.110
+0 0 0
+751.737.110
 KELAUTAN DAN
 PERIKANAN
 URUSAN
 PEMERINTAHAN
-04 09 3 27 1.438.051.798 23.397.413
-0 0 1.461.449.211
-BIDANG
+04 09 3 27 1.438.051.798
+BIDANG 23.397.413 0 0
+1.461.449.211
 PERTANIAN
 URUSAN
 PEMERINTAHAN
-04 10 3 30 386.558.247 0
-0 0 386.558.247
-BIDANG
+04 10 3 30 386.558.247
+BIDANG 0 0 0
+386.558.247
 PERDAGANGAN
 
 Lampiran V ; Peraturan Daerah Kabupaten
@@ -16581,20 +16497,17 @@ Nomor : 07 Tahun 2022
 Tanggal : 30 Desember 2022
 KABUPATEN BOLAANG MONGONDOW TIMUR
 REKAPITULASI BELANJA DAERAH UNTUK KESELARASAN DAN KETERPADUAN
-PEMERINTAHAN DAERAH DAN FUNGSI DALAM KERANGKA PENGELOLAAN KEUANGAN NEGARA
-URUSAN
+URUSAN PEMERINTAHAN DAERAH DAN FUNGSI DALAM KERANGKA PENGELOLAAN KEUANGAN NEGARA
 TAHUN ANGGARAN 2023
 Kelompok Belanja
-Uraian Belanja Tak Belanja Jumlah Belanja
-Kode
-Belanja Operasi Belanja Modal Transfer
-Terduga
+Kode Uraian Belanja Tak Belanja Jumlah Belanja
+Belanja Operasi Belanja Modal
+Terduga Transfer
 PARIWISATA
 10 PENDIDIKAN
 URUSAN
-PEMERINTAHAN 0 32.934.803.774
-22.380.423.525 10.554.380.249 0
-10 01 1 01
+PEMERINTAHAN
+10 01 1 01 22.380.423.525 10.554.380.249 0 0 32.934.803.774
 BIDANG
 PENDIDIKAN
 URUSAN
@@ -16603,8 +16516,8 @@ PEMERINTAHAN
 KEPEMUDAAN
 DAN OLAHRAGA
 URUSAN
-PEMERINTAHAN 50.922.976
-10 03 2 22 50.922.976 0 0 0
+PEMERINTAHAN
+10 03 2 22 50.922.976 0 0 0 50.922.976
 BIDANG
 KEBUDAYAAN
 URUSAN
@@ -16622,8 +16535,8 @@ URUSAN
 PEMERINTAHAN
 BIDANG
 PEMBERDAYAAN
-11 02 2 08 598.000.000 0 0 0 598.000.000
-PEREMPUAN
+11 02 2 08 598.000.000 0 0
+PEREMPUAN 0 598.000.000
 DAN
 PERLINDUNGAN
 ANAK
@@ -17710,16 +17623,14 @@ Pembangunan Sarana,
 1.01.2.22.0.00.01.0000 1 01 02 2.03 02 Prasarana dan Utilitas 70.000.000 70.000.000 2.395.754.000
 PAUD
 Rehabilitasi Sedang/Berat
-115.000.000 115.000.000 0
-1.01.2.22.0.00.01.0000 1 01 02 2.03 03 Gedung/Ruang
+1.01.2.22.0.00.01.0000 1 01 02 2.03 03 Gedung/Ruang 115.000.000 115.000.000 0
 Kelas/Ruang Guru PAUD
 Rehabilitasi Sedang/Berat
 1.01.2.22.000.01.0000 1 01 02 2.03 04 000000002000a 50.000.000 50.000.000 0
 Prasarana dan Utilitas
 PAUD
 1.01.2.2000.01.0000 1 01 02 2.03 11  105.000.000 105.000.000 0
-120.000.000 120.000.000 0
-1.01.2.22.0.00.01.0000 1 01 02 2.03 12 2
+1.01.2.22.0.00.01.0000 1 01 02 2.03 12 2 120.000.000 120.000.000 0
 1.01.2.2.000.01.0000 1 01 02 203 13 000  160.000.000 160.000.000 0
 Penyediaan Pendidik dan
 1.01.2.22.0.00.01.0000 1 01 02 2.03 15 Tenaga Kependidikan bagi 852.000.000 852.000.000 204.000.000
@@ -17827,22 +17738,19 @@ DENGAN PERATURAN DAERAH TENTANG APBD
 TAHUN ANGGARAN 2023
 Kode Uraian RKPD (Rp) PPAS (Rp) APBD (Rp)
 PROGRAM PENDIDIK DAN
-0 0 0
-1.01.2.22.0.00.01.0000 1 01 04
+1.01.2.22.0.00.01.0000 1 01 04 0 0 0
 TENAGA KEPENDIDIKAN
 Pemerataan Kuantitas dan
 Kualitas Pendidik dan
-Tenaga Kependidikan bagi 0
-0 0
-1.01.2.22.0.00.01.0000 1 01 04 2.01
+Tenaga Kependidikan bagi
+1.01.2.22.0.00.01.0000 1 01 04 2.01 0 0 0
 Satuan Pendidikan Dasar,
 PAUD, dan Pendidikan
 Nonformal/Kesetaraan
 Perhitungan dan
 Pemetaan Pendidik dan
-Tenaga Kependidikan 0
-0 0
-1.01.2.22.0.00.01.0000 1 01 04 2.01 01
+Tenaga Kependidikan
+1.01.2.22.0.00.01.0000 1 01 04 2.01 01 0 0 0
 Satuan Pendidikan Dasar,
 PAUD, dan Pendidikan
 Nonformal/Kesetaraan
@@ -18099,17 +18007,15 @@ KABUPATEN BOLAANG MONGONDOW TIMUR
 SINKRONISASI PROGRAM, KEGIATAN DAN SUB KEGIATAN PADA RKPD DAN PPAS
 DENGAN PERATURAN DAERAH TENTANG APBD
 TAHUN ANGGARAN 2023
-Uraian RKPD (Rp) PPAS (Rp) APBD (Rp)
-Kode
+Kode Uraian RKPD (Rp) PPAS (Rp) APBD (Rp)
 Rehabilitasi dan
-0 0
-1.02.0.00.0.00.01.0000 1 02 02 2.01 11 Pemeliharaan Rumah 150.000.000
+150.000.000 0 0
+1.02.0.00.0.00.01.0000 1 02 02 2.01 11 Pemeliharaan Rumah
 Dinas Tenaga Kesehatan
-0 0
-1.02.0.00.0.00.01.0000 1 02 02 2.01 12  250.000.000
+250.000.000 0 0
+1.02.0.00.0.00.01.0000 1 02 02 2.01 12 
 Pengadaan Prasarana dan
-520.000.000 667.252.080 5.191.527.080
-1.02.0.00.0.00.01.0000 1 02 02 2.01 13 Pendukung Fasilitas
+1.02.0.00.0.00.01.0000 1 02 02 2.01 13 Pendukung Fasilitas 520.000.000 667.252.080 5.191.527.080
 Pelayanan Kesehatan
 Pengadaan Alat
 1.02.0.00.000.01.0000 1 02 02 2.01 14 Kesehatan Alat frenunjang 5.066.540.480 5.066.540.480 5.719.328.000
@@ -18119,22 +18025,17 @@ Pengadaan dan
 10.000.000 0 0
 1.02.0.00.0.00.01.0000 1 02 02 2.01 15 Pemeliharaan Alat
 Kalibrasi
-2.270.000.000 2.584.187.372 2.584.187.333
-1.02.0.00.0.00.01.0000 1 02 02 2.01 16 Pengadaan Obat, Vaksin
-2.063.663.303 1.251.457.050 1.973.146.465
-1.020.000.00.01.0000 1 02 02 2.01 17 dan 80 100*
+1.02.0.00.0.00.01.0000 1 02 02 2.01 16 Pengadaan Obat, Vaksin 2.270.000.000 2.584.187.372 2.584.187.333
+1.020.000.00.01.0000 1 02 02 2.01 17 dan 80 100* 2.063.663.303 1.251.457.050 1.973.146.465
 Pemeliharaan Sarana
-10.000.000 0 500.000.000
-1.02.0.00.0.00.01.0000 1 02 02 2.01 18 Fasilitas Pelayanan
+1.02.0.00.0.00.01.0000 1 02 02 2.01 18 Fasilitas Pelayanan 10.000.000 0 500.000.000
 Kesehatan
 Pemeliharaan Prasarana
-10.000.000 0 0
-1.02.0.00.0.00.01.0000 1 02 02 2.01 19 dan Pendukung Fasilitas
+1.02.0.00.0.00.01.0000 1 02 02 2.01 19 dan Pendukung Fasilitas 10.000.000 0 0
 Pelayanan Kesehatan
 Pemeliharaan Rutin dan
 Berkala Alat
-10.000.000 0 0
-1.02.0.00.0.00.01.0000 1 02 02 2.01 20 Kesehatan/Alat Penunjang
+1.02.0.00.0.00.01.0000 1 02 02 2.01 20 Kesehatan/Alat Penunjang 10.000.000 0 0
 Medik Fasilitas Pelayanan
 Kesehatan
 Penyediaan Layanan
@@ -18167,8 +18068,8 @@ KABUPATEN BOLAANG MONGONDOW TIMUR
 SINKRONISASI PROGRAM, KEGIATAN DAN SUB KEGIATAN PADA RKPD DAN PPAS
 DENGAN PERATURAN DAERAH TENTANG APBD
 TAHUN ANGGARAN 2023
-RKPD (Rp) PPAS (Rp) APBD (Rp)
-Kode Uraian
+Uraian RKPD (Rp) PPAS (Rp) APBD (Rp)
+Kode
 Pengelolaan Pelayanan
 32.000.000 31.950.000 18.730.000
 1.02.0.00.0.00.01.0000 1 02 02 2.02 09 Kesehatan Penderita
@@ -18191,15 +18092,15 @@ Kesehatan bagi Penduduk 931.291.645 885.300.454 208.962.000
 Luar Biasa (KLB)
 Pengelolaan Pelayanan
 Kesehatan bagi Penduduk
-Terdampak Krisis 10.000.000 0 0
-1.02.0.00.0.00.01.0000 1 02 02 2.02 14 Kesehatan Akibat Bencana
+Terdampak Krisis 0 0
+1.02.0.00.0.00.01.0000 1 02 02 2.02 14 10.000.000
+Kesehatan Akibat Bencana
 dan/atau Berpotensi
 Bencana
 1.02.000.000.01.0000 1 02 02 2.02 15 Fengelolaan relayanan 1.141.568.622 1.125.568.622 2.268.911.236
 Kesehatan Gizi Masyarakat
 Pengelolaan Pelayanan
-137.800.000 139.800.000 66.400.000
-1.02.0.00.0.00.01.0000 1 02 02 2.02 16 Kesehatan Kerja dan
+1.02.0.00.0.00.01.0000 1 02 02 2.02 16 Kesehatan Kerja dan 137.800.000 139.800.000 66.400.000
 Olahraga
 1.02.0.00.0.00.01.0000 1 02 02 2.02 17 Fengeiciaan Felayanan 509.001.911 500.601.911 246.000.000
 Kesehatan Lingkungan
@@ -18220,8 +18121,8 @@ Pengelolaan Pelayanan
 NAPZA
 1.02.0.00.0.00.01.0000 1 02 02 2.02 23 " 9 Clean Upaya 525.740.000 1.025.696.500 653.327.611
 Pengelolaan Upaya
-Pengurangan Risiko Krisis
-1.02.0.00.0.00.01.0000 1 02 02 2.02 24 10.000.000 0. 0
+1.02.0.00.0.00.01.0000 1 02 02 2.02 24 Pengurangan Risiko Krisis
+10.000.000 0. 0
 Kesehatan dan Pasca Krisis
 Kesehatan
 Pelayanan Kesehatan
@@ -18371,16 +18272,14 @@ TAHUN ANGGARAN 2023
 Kode Uraian RKPD (Rp) PPAS (Rp) APBD (Rp)
 Pemberian Izin Apotek,
 Toko Obat, Toko Alat
-Kesehatan dan Optikal, 30.000.000 0 63.433.950
-1.02.0.00.0.00.01.0000 1 02 04 2.01
+1.02.0.00.0.00.01.0000 1 02 04 2.01 Kesehatan dan Optikal, 30.000.000 0 63.433.950
 Usaha Mikro Obat
 Tradisional (UMOT)
 Pengendalian dan
 Pengawasan serta Tindak
 Lanjut Pengawasan
-Perizinan Apotek, Toko 63.433.950
-10.000.000 0
-1.02.0.00.0.00.01.0000 1 02 04 2.01 01
+Perizinan Apotek, Toko
+1.02.0.00.0.00.01.0000 1 02 04 2.01 01 10.000.000 0 63.433.950
 Obat, Toko Alat
 Kesehatan, dan Optikal,
 Usaha Mikro Obat
@@ -18389,16 +18288,15 @@ Penyediaan dan
 Pengelolaan Data
 Perizinan dan Tindak
 Lanjut Pengawasan Izin
-10.000.000 0 0
-1.02.0.00.0.00.01.0000 1 02 04 2.01 02
+1.02.0.00.0.00.01.0000 1 02 04 2.01 02 10.000.000 0 0
 Apotek, Toko Obat, Toko
 Alat Kesehatan, dan
 Optikal, Usaha Mikro Obat
 Tradisional (UMOT)
 Fasilitasi Pemenuhan
 Komitmen Izin Apotek,
-Toko Obat, Toko Alat
-1.02.0.00.0.00.01.0000 1 02 04 2.01 03 3 10.000.000 0 0
+3 Toko Obat, Toko Alat
+1.02.0.00.0.00.01.0000 1 02 04 2.01 03 10.000.000 0 0
 Kesehatan, dan Optikal,
 Usaha Mikro Obat
 Tradisional (UMOT)
@@ -18414,8 +18312,8 @@ Rumah Tangga
 Pengendalian dan
 Pengawasan serta Tindak
 Lanjut Pengawasan
-Sertifikat Produksi Alat
-1.02.0.00.0.00.01.0000 1 02 04 2.02 01 10.000.000 0 0
+1.02.0.00.0.00.01.0000 1 02 04 2.02 01 Sertifikat Produksi Alat
+10.000.000 0 0
 Kesehatan Kelas 1 Tertentu
 dan PKRT Kelas 1 Tertentu
 Perusahaan Rumah
@@ -18435,7 +18333,8 @@ Nomor P-IRT sebagai Izin
 Produksi, untuk Produk
 Makanan Minuman
 Tertentu yang Dapat
-Diproduksi oleh Industri fe
+Diproduksi oleh Industri
+fe
 
 Lampiran VIII : Peraturan Daerah Kabupaten
 Bolaang Mongondow Timur
@@ -18661,11 +18560,10 @@ DENGAN PERATURAN DAERAH TENTANG APBD
 TAHUN ANGGARAN 2023
 Kode Uraian RKPD (Rp) PPAS (Rp) APBD (Rp)
 Pemeliharaan/Rehabilitasi
-100.000.000 101.565.000 0
-1.03.1.04.0.00.01.0000 1 03 01 2.09 09 Gedung Kantor dan
+1.03.1.04.0.00.01.0000 1 03 01 2.09 09 Gedung Kantor dan 100.000.000 101.565.000 0
 Bangunan Lainnya
-PROGRAM PENGELOLAAN 1.279.447.883
-1.03.1.04.0.00.01.0000 1 03 02 2.700.000.000 2.700.000.000
+PROGRAM PENGELOLAAN
+1.03.1.04.0.00.01.0000 1 03 02 2.700.000.000 2.700.000.000 1.279.447.883
 SUMBER DAYA AIR (SDA)
 Pengelolaan SDA dan
 Bangunan Pengaman
@@ -18726,14 +18624,12 @@ TAHUN ANGGARAN 2023
 Kode Uraian RKPD (Rp) PPAS (Rp) APBD (Rp)
 PROGRAM
 PENGEMBANGAN SISTEM
-DAN PENGELOLAAN 510.000.000 0 600.000.000
-1.03.1.04.0.00.01.0000 1 03 04
+1.03.1.04.0.00.01.0000 1 03 04 DAN PENGELOLAAN 510.000.000 0 600.000.000
 PERSAMPAHAN
 REGIONAL
 Pengembangan Sistem
-dan Pengelolaan 600.000.000
-510.000.000 0
-1.03.1.04.0.00.01.0000 1 03 04 2.01
+dan Pengelolaan
+1.03.1.04.0.00.01.0000 1 03 04 2.01 510.000.000 0 600.000.000
 Persampahan di Daerah
 Kabupaten/Kota
 Penyusunan Rencana,
@@ -18743,24 +18639,22 @@ Teknis Sistem Pengelolaan
 /SPA/TPS-3R/TPS
 Kewenangan
 Kabupaten/Kota
-400.000.000 0 0
-1.03.1.04.000.01.0000 1 03 04 2.01 03 
+1.03.1.04.000.01.0000 1 03 04 2.01 03  400.000.000 0 0
 Pembinaan Teknik
-10.000.000 0 0
-1.03.1.04.0.00.01.0000 1 03 04 2.01 07 Pengelolaan Infrastruktur
+1.03.1.04.0.00.01.0000 1 03 04 2.01 07 Pengelolaan Infrastruktur 10.000.000 0 0
 Persampahan
 PROGRAM PENGELOLAAN
 1.03.1.04.0.00.01.0000 1 03 05 DAN PENGEMBANGAN 3.300.000.000 3.300.000.000 1.243.000.000
 SISTEM AIR LIMBAH
 Pengelolaan dan
-Pengembangan Sistem Air 1.243.000.000
-1.03.1.04.0.00.01.0000 1 03 05 2.01 3.300.000.000 3.300.000.000
+Pengembangan Sistem Air
+1.03.1.04.0.00.01.0000 1 03 05 2.01 3.300.000.000 3.300.000.000 1.243.000.000
 Limbah Domestik dalam
 Daerah Kabupaten/Kota
 Penyusunan Rencana,
 Kebijakan, Strategi dan
-Teknis Sistem Pengelolaan
-1.03.1.04.0.00.01.0000 1 03 05 2.01 01 200.000.000 200.000.000 0
+1.03.1.04.0.00.01.0000 1 03 05 2.01 01 Teknis Sistem Pengelolaan
+200.000.000 200.000.000 0
 Air Limbah Domestik
 dalam Daerah
 Kabupaten/Kota
@@ -18780,7 +18674,8 @@ Kabupaten/Kota
 1.03.1.04.0.00.01.0000 1 03 06 2.01 05  500.000.000 910.200.000 250.000.000
 1.03.1.04.0.00.01.0000 1 03 06 2.01.09 GP 300 feet ran 500.000.000 500.000.000 200.000.000
 PROGRAM PENATAAN
-1.03.1.04.0.00.01.0000 1 03 08 0 0 0
+1.03.1.04.0.00.01.0000 1 03 08 0 0
+0
 BANGUNAN GEDUNG
 
 Lampiran VIII : Peraturan Daerah Kabupaten
@@ -18865,13 +18760,11 @@ Konstruksi
 1.03.1.04.0.00.01.0000 1 03 11 2.01 06  10.000.000 6.570.000 0
 Penyelenggaraan Sistem
 Informasi Jasa Konstruksi
-20.000.000 24.600.000 0
-1.03.1.04.0.00.01.0000 1 03 11 2.02
+1.03.1.04.0.00.01.0000 1 03 11 2.02 20.000.000 24.600.000 0
 Cakupan Daerah
 Kabupaten/Kota
 Penyusunan Data dan
-20.000.000 24.600.000 0
-1.03.1.04.0.00.01.0000 1 03 11 2.02 06 Informasi Tenaga Kerja
+1.03.1.04.0.00.01.0000 1 03 11 2.02 06 Informasi Tenaga Kerja 20.000.000 24.600.000 0
 dan Badan Usaha
 PROGRAM
 1.03.1.04.0.00.01.0000 1 03 12 PENYELENGGARAAN 800.000.000 800.000.000 800.000.000
@@ -18883,8 +18776,7 @@ Ruang (RRTR)
 Kabupaten/Kota
 Pelaksanaan Persetujuan
 Substansi, Evaluasi,
-50.000.000 225.290.128 225.290.128
-1.03.1.04.0.00.01.0000 1 03 12 2.01 01 Konsultasi Evaluasi dan
+1.03.1.04.0.00.01.0000 1 03 12 2.01 01 Konsultasi Evaluasi dan 50.000.000 225.290.128 225.290.128
 Penetapan RTRW
 Kabupaten/Kota
 Pelaksanaan Persetujuan
@@ -18893,8 +18785,8 @@ Substansi, Evaluasi,
 Penetapan RRTR
 Kabupaten/Kota
 Sosialisasi Kebijakan dan
-Peraturan Perundang- 95.187.935 95.187.935
-1.03.1.04.0.00.01.0000 1 03 12 2.01 04 50.000.000
+Peraturan Perundang-
+1.03.1.04.0.00.01.0000 1 03 12 2.01 04 50.000.000 95.187.935 95.187.935
 undangan Bidang
 Penataan Ruang
 Koordinasi dan
@@ -18933,23 +18825,20 @@ Kode Uraian RKPD (Rp) PPAS (Rp) APBD (Rp)
 Penataan Ruang
 URUSAN PEMERINTAHAN
 BIDANG PERUMAHAN
-1.630.819.695 1.630.819.695 1.320.106.243
-1.03.1.04.0.00.01.0000 1 04
+1.03.1.04.0.00.01.0000 1 04 1.630.819.695 1.630.819.695 1.320.106.243
 DAN KAWASAN
 PERMUKIMAN
 PROGRAM
-PENGEMBANGAN 225.819.695 365.819.695 135.819.000
-1.03.1.04.0.00.01.0000 1 04 02
+1.03.1.04.0.00.01.0000 1 04 02 PENGEMBANGAN 225.819.695 365.819.695 135.819.000
 PERUMAHAN
 Pendataan Penyediaan
 dan Rehabilitasi Rumah
-Korban Bencana atau 40.819.695 230.819.695 35.819.000
-1.03.1.04.0.00.01.0000 1 04 02 2.01
+1.03.1.04.0.00.01.0000 1 04 02 2.01 Korban Bencana atau 40.819.695 230.819.695 35.819.000
 Relokasi Program
 Kabupaten/Kota
 Identifikasi Perumahan di
-Lokasi Rawan Bencana 195.000.000 0
-1.03.1.04.0.00.01.0000 1 04 02 2.01 01 10.819.695
+Lokasi Rawan Bencana
+1.03.1.04.0.00.01.0000 1 04 02 2.01 01 10.819.695 195.000.000 0
 atau Terkena Relokasi
 Program Kabupaten/Kota
 Identifikasi Lahan-Lahan
@@ -18969,8 +18858,8 @@ Penerbitan Sertifikat
 1.03.1.04.0.00.01.0000 1 04 02 2.07 Kepemilikan Bangunan 10.000.000 0 0
 Gedung (SKGB)
 Koordinasi dan
-Sinkronisasi Penerbitan
-1.03.1.04.0.00.01.0000 1 04 02 2.07 01 10.000.000 0 0
+1.03.1.04.0.00.01.0000 1 04 02 2.07 01 Sinkronisasi Penerbitan
+10.000.000 0 0
 Sertifikat Kepemilikan
 Bangunan Gedung (SKGB)
 PROGRAM KAWASAN
@@ -18983,8 +18872,8 @@ Pengembangan Kawasan
 Permukiman
 Penyusunan dan/atau
 Review serta Legalisasi
-Rencana Pembangunan
-1.03.1.04.0.00.01.0000 1 04 03 2.01 02 50.000.000 0 0
+1.03.1.04.0.00.01.0000 1 04 03 2.01 02 Rencana Pembangunan
+50.000.000 0 0
 dan Pengembangan
 Kawasan Permukiman dan
 Permukiman Kumuh
@@ -19022,8 +18911,8 @@ Pembentukan/Pembinaan
 Masyarakat di
 Permukiman Kumuh
 Penyadaran Publik
-Pencegahan Tumbuh dan 0
-1.03.1.04.0.00.01.0000 1 04 03 2.02 04 15.000.000 0
+Pencegahan Tumbuh dan
+1.03.1.04.0.00.01.0000 1 04 03 2.02 04 15.000.000 0 0
 Berkembangnya
 Permukiman Kumuh
 Koordinasi dan
@@ -19032,8 +18921,7 @@ Sinkronisasi Pengendalian
 Pemugaran/Peremajaan
 Permukiman Kumuh
 Penyusunan/Review
-50.000.000 0 0
-1.03.1.04.0.00.01.0000 1 04 03 2.02 08 /Legalisasi Kebijakan
+1.03.1.04.0.00.01.0000 1 04 03 2.02 08 /Legalisasi Kebijakan 50.000.000 0 0
 Bidang PKP
 Peningkatan Kualitas
 Kawasan Permukiman
@@ -19044,8 +18932,7 @@ Bawah 10 (Sepuluh) Ha
 Layak Huni
 Koordinasi dan
 Sinkronisasi Pengendalian
-30.000.000 0 0
-1.03.1.04.0.00.01.0000 1 04 03 2.03 04 Penyelenggaraan
+1.03.1.04.0.00.01.0000 1 04 03 2.03 04 Penyelenggaraan 30.000.000 0 0
 Pemugaran/Peremajaan
 Permukiman Kumuh
 PROGRAM PERUMAHAN
@@ -19059,8 +18946,8 @@ Kabupaten/Kota
 Perbaikan Rumah Tidak
 Layak Huni untuk
 Pencegahan Terhadap
-Tumbuh dan 200.000.000 100.000.000
-1.03.1.04.0.00.01.0000 1 04 04 2.01 01 420.000.000
+Tumbuh dan
+1.03.1.04.0.00.01.0000 1 04 04 2.01 01 420.000.000 200.000.000 100.000.000
 Berkembangnya
 Permukiman Kumuh di
 Luar Kawasan Permukiman
@@ -19113,8 +19000,8 @@ URUSAN PEMERINTAHAN
 DAERAH
 KABUPATEN/KOTA
 Perencanaan,
-Penganggaran, dan 10.357.238
-1.05.0.00.0.00.01.0000 1 05 01 2.01 20.000.000 20.000.000
+Penganggaran, dan
+1.05.0.00.0.00.01.0000 1 05 01 2.01 20.000.000 20.000.000 10.357.238
 Evaluasi Kinerja Perangkat
 Daerah
 Penyusunan Dokumen
@@ -19122,12 +19009,11 @@ Penyusunan Dokumen
 Daerah
 Koordinasi dan
 Penyusunan Laporan
-10.000.000 10.000.000 0
-1.05.0.00.0.00.01.0000 1 05 01 2.01 06 Capaian Kinerja dan
+1.05.0.00.0.00.01.0000 1 05 01 2.01 06 Capaian Kinerja dan 10.000.000 10.000.000 0
 Ikhtisar Realisasi Kinerja
 SKPD
-Administrasi Keuangan 1.635.947.803
-1.05.0.00.0.00.01.0000 1 05 01 2.02 2.275.894.781 2.607.251.044
+Administrasi Keuangan
+1.05.0.00.0.00.01.0000 1 05 01 2.02 2.275.894.781 2.607.251.044 1.635.947.803
 Perangkat Daerah
 1.05.0.00.0.00.01.0000 1 05 01 2.02 01 00 1 000 2.178.894.781 2.546.121.844 1.623.947.803
 Tunjangan ASN
@@ -19297,25 +19183,22 @@ Respon Cepat Bencana
 1.05.0.00.0.00.01.0000 1 05 03 2.03 06 Non Alam Epidemi/Wabah 134.857.000 16.500.000 0
 Penyakit
 Penataan Sistem Dasar
-102.000.000 122.960.337 0
-1.05.0.00.0.00.01.0000 1 05 03 2.04
+1.05.0.00.0.00.01.0000 1 05 03 2.04 102.000.000 122.960.337 0
 Penanggulangan Bencana
 Penyusunan Regulasi
-20.000.000 29.325.457 0
-1.05.0.00.0.00.01.0000 1 05 03 2.04 01 Penanggulangan Bencana
+1.05.0.00.0.00.01.0000 1 05 03 2.04 01 Penanggulangan Bencana 20.000.000 29.325.457 0
 Kabupaten/Kota
 Kerja Sama antar Lembaga
-dan Kemitraan dalam 0
-1.05.0.00.0.00.01.0000 1 05 03 2.04 03 30.000.000 22.240.000
+dan Kemitraan dalam
+1.05.0.00.0.00.01.0000 1 05 03 2.04 03 30.000.000 22.240.000 0
 Penanggulangan Bencana
 Kabupaten/Kota
 Pengelolaan dan
-12.000.000 37.296.000 0
-1.05.0.00.0.00.01.0000 1 05 03 2.04 04 Pemanfaatan Sistem
+1.05.0.00.0.00.01.0000 1 05 03 2.04 04 Pemanfaatan Sistem 12.000.000 37.296.000 0
 Informasi Kebencanaan
 Pembinaan dan
-Pengawasan 13.000.000 0
-1.05.0.00.0.00.01.0000 1 05 03 2.04 05 20.000.000
+Pengawasan
+1.05.0.00.0.00.01.0000 1 05 03 2.04 05 20.000.000 13.000.000 0
 Penyelenggaraan
 Penanggulangan Bencana
 Penanganan
@@ -19415,8 +19298,8 @@ Kode Uraian RKPD (Rp) PPAS (Rp) APBD (Rp)
 Pencegahan Gangguan
 Ketenteraman dan
 Ketertiban Umum Melalui
-Deteksi Dini dan Cegah 2.250.000.000
-1.05.0.00.0.00.02.0000 1 05 02 2.01 01 1.550.546.143 1.550.000.000
+Deteksi Dini dan Cegah
+1.05.0.00.0.00.02.0000 1 05 02 2.01 01 1.550.546.143 1.550.000.000 2.250.000.000
 Dini, Pembinaan dan
 Penyuluhan, Pelaksanaan
 Patroli, Pengamanan, dan
@@ -19424,8 +19307,8 @@ Pengawalan
 Penindakan Atas
 Gangguan Ketenteraman
 dan Ketertiban Umum
-berdasarkan Perda dan 6.068.000
-1.05.0.00.0.00.02.0000 1 05 02 2.01 02 6.069.300 6.068.000
+berdasarkan Perda dan
+1.05.0.00.0.00.02.0000 1 05 02 2.01 02 6.069.300 6.068.000 6.068.000
 Perkada Melalui
 Penertiban dan
 Penanganan Unjuk Rasa
@@ -19517,8 +19400,7 @@ Kebakaran dalam Daerah
 Kabupaten/Kota
 Pengadaan Sarana dan
 Prasarana Pencegahan,
-300.000.000 299.953.857 0
-1.05.0.00.0.00.02.0000 1 05 04 2.01 06 Penanggulangan
+1.05.0.00.0.00.02.0000 1 05 04 2.01 06 Penanggulangan 300.000.000 299.953.857 0
 Kebakaran dan Alat
 Pelindung Diri
 Pemberdayaan
@@ -19627,7 +19509,8 @@ Kode Uraian RKPD (Rp) PPAS (Rp) APBD (Rp)
 Dinas Jabatan
 Penyediaan Jasa
 Pemeliharaan, Biaya
-1.06.0.00.000.01.0000 1 06 01 2.09 02 e area Faar can 100.000.000 166.770.000 0
+1.06.0.00.000.01.0000 1 06 01 2.09 02 e area Faar can 100.000.000 166.770.000
+0
 Perizinan Kendaraan Dinas
 Operasional atau
 Lapangan
@@ -19640,20 +19523,18 @@ PROGRAM
 1.06.0.00.0.00.01.0000 1 06 02 485.000.000 500.226.121 199.987.939
 PEMBERDAYAAN SOSIAL
 Pengumpulan Sumbangan
-dalam Daerah 25.000.000 25.000.106 0
-1.06.0.00.0.00.01.0000 1 06 02 2.02
+1.06.0.00.0.00.01.0000 1 06 02 2.02 dalam Daerah 25.000.000 25.000.106 0
 Kabupaten/Kota
 Koordinasi dan
 Sinkronisasi Penerbitan
 Izin Undian Gratis
-25.000.000 25.000.106 0
-1.06.0.00.0.00.01.0000 1 06 02 2.02 01
+1.06.0.00.0.00.01.0000 1 06 02 2.02 01 25.000.000 25.000.106 0
 Berhadiah dan
 Pengumpulan Uang atau
 Barang
 Pengembangan Potensi
-Sumber Kesejahteraan 199.987.939
-1.06.0.00.0.00.01.0000 1 06 02 2.03 460.000.000 475.226.015
+Sumber Kesejahteraan
+1.06.0.00.0.00.01.0000 1 06 02 2.03 460.000.000 475.226.015 199.987.939
 Sosial Daerah
 Kabupaten/Kota
 Peningkatan Kemampuan
@@ -19837,18 +19718,17 @@ Pemeliharaan, Pajak dan
 Perizinan Kendaraan Dinas
 Operasional atau
 Lapangan
-2.08.000.000.01.0000 2 08 01 2.09 06 meneraan realelan 10.000.000 0 0
+2.08.000.000.01.0000 2 08 01 2.09 06 meneraan realelan 10.000.000 0
+0
 dan Mesin Lainnya
 PROGRAM
 PENGARUSUTAMAAN
-GENDER DAN 60.000.000 85.110.053 0
-2.08.0.00.0.00.01.0000 2 08 02
+2.08.0.00.0.00.01.0000 2 08 02 GENDER DAN 60.000.000 85.110.053 0
 PEMBERDAYAAN
 PEREMPUAN
 Pelembagaan
 Pengarusutamaan Gender
-45.000.000 70.143.126 0
-2.08.0.00.0.00.01.0000 2 08 02 2.01 (PUG) pada Lembaga
+2.08.0.00.0.00.01.0000 2 08 02 2.01 (PUG) pada Lembaga 45.000.000 70.143.126 0
 Pemerintah Kewenangan
 Kabupaten/Kota
 Koordinasi dan
@@ -19862,22 +19742,21 @@ termasuk PPRG
 Pemberdayaan
 Perempuan Bidang Politik,
 Hukum, Sosial, dan
-Ekonomi pada Organisasi 15.000.000 14.966.927 0
-2.08.0.00.0.00.01.0000 2 08 02 2.02
+2.08.0.00.0.00.01.0000 2 08 02 2.02 Ekonomi pada Organisasi 15.000.000 14.966.927 0
 Kemasyarakatan
 Kewenangan
 Kabupaten/Kota
 Sosialisasi Peningkatan
-Partisipasi Perempuan di 0
-2.08.0.00.0.00.01.0000 2 08 02 2.02 01 1 15.000.000 14.966.927
+Partisipasi Perempuan di
+2.08.0.00.0.00.01.0000 2 08 02 2.02 01 1 15.000.000 14.966.927 0
 Bidang Politik, Hukum,
 Sosial dan Ekonomi
 PROGRAM
 2.08.0.00.0.00.01.0000 2 08 03 PERLINDUNGAN 222.461.055 203.902.436 127.146.400
 PEREMPUAN
 Pencegahan Kekerasan
-Terhadap Perempuan 56.466.400
-2.08.0.00.0.00.01.0000 2 08 03 2.01 32.920.390 32.798.846
+Terhadap Perempuan
+2.08.0.00.0.00.01.0000 2 08 03 2.01 32.920.390 32.798.846 56.466.400
 Lingkup Daerah
 Kabupaten/Kota
 Koordinasi dan
@@ -19923,8 +19802,8 @@ Kekerasan Kewenangan
 Kabupaten/Kota
 Penguatan dan
 Pengembangan Lembaga
-Penyedia Layanan 99.992.590 0
-2.08.0.00.0.00.01.0000 2 08 03 2.03 100.000.000
+Penyedia Layanan
+2.08.0.00.0.00.01.0000 2 08 03 2.03 100.000.000 99.992.590 0
 Perlindungan Perempuan
 Tingkat Daerah
 Kabupaten/Kota
@@ -19937,8 +19816,7 @@ Kekerasan Kewenangan
 Kabupaten/Kota
 Penguatan Jejaring antar
 Lembaga Penyedia
-50.000.000 50.000.000 0.
-2.08.0.00.0.00.01.0000 2 08 03 2.03 04 Layanan Perlindungan
+2.08.0.00.0.00.01.0000 2 08 03 2.03 04 Layanan Perlindungan 50.000.000 50.000.000 0.
 Perempuan Kewenangan
 Kabupaten/Kota
 PROGRAM PENINGKATAN
@@ -19982,14 +19860,12 @@ Peningkatan Kualitas
 Keluarga Tingkat Daerah
 Kabupaten/Kota
 PROGRAM PENGELOLAAN
-SISTEM DATA GENDER 38.000.000 37.927.800 0
-2.08.0.00.0.00.01.0000 2 08 05
+2.08.0.00.0.00.01.0000 2 08 05 SISTEM DATA GENDER 38.000.000 37.927.800 0
 DAN ANAK
 Pengumpulan, Pengolahan
 Analisis dan Penyajian
 Data Gender dan Anak
-38.000.000 37.927.800 0
-2.08.0.00.0.00.01.0000 2 08 05 2.01
+2.08.0.00.0.00.01.0000 2 08 05 2.01 38.000.000 37.927.800 0
 Dalam Kelembagaan Data
 di Tingkat Daerah
 Kabupaten/Kota
@@ -20050,15 +19926,15 @@ Tingkat Daerah
 Kabupaten/Kota
 Penyediaan Layanan
 Pengaduan Masyarakat
-bagi Anak yang 0
-2.08.0.00.0.00.01.0000 2 08 07 2.02 01 56.000.000 56.930.000
+bagi Anak yang
+2.08.0.00.0.00.01.0000 2 08 07 2.02 01 56.000.000 56.930.000 0
 Memerlukan Perlindungan
 Khusus Tingkat Daerah
 Kabupaten/Kota
 Koordinasi dan
 Sinkronisasi Pelaksanaan
-Pendampingan Anak yang 276.160.000
-2.08.0.00.0.00.01.0000 2 08 07 2.02 02 215.104.633 215.104.633
+Pendampingan Anak yang
+2.08.0.00.0.00.01.0000 2 08 07 2.02 02 215.104.633 215.104.633 276.160.000
 Memerlukan Perlindungan
 Khusus Kewenangan
 Kabupaten/Kota
@@ -20072,8 +19948,8 @@ Kabupaten/Kota
 Koordinasi dan
 Sinkronisasi Peningkatan
 Kapasitas Sumber Daya
-Lembaga Penyedia 101.660.000
-2.08.0.00.0.00.01.0000 2 08 07 2.03 02 102.161.536 83.510.512
+Lembaga Penyedia
+2.08.0.00.0.00.01.0000 2 08 07 2.03 02 102.161.536 83.510.512 101.660.000
 Layanan Anak yang
 Memerlukan Perlindungan
 Khusus Tingkat Daerah
@@ -20170,38 +20046,33 @@ KABUPATEN BOLAANG MONGONDOW TIMUR
 SINKRONISASI PROGRAM, KEGIATAN DAN SUB KEGIATAN PADA RKPD DAN PPAS
 DENGAN PERATURAN DAERAH TENTANG APBD
 TAHUN ANGGARAN 2023
-Uraian RKPD (Rp) PPAS (Rp) APBD (Rp)
-Kode
+Kode Uraian RKPD (Rp) PPAS (Rp) APBD (Rp)
 Koordinasi dan
-8.000.000 0 0
-2.09.0.00.0.00.01.0000 2 09 02 2.01 04 Sinkronisasi Penyediaan
+2.09.0.00.0.00.01.0000 2 09 02 2.01 04 Sinkronisasi Penyediaan 8.000.000 0 0
 Infrastruktur Logistik
 PROGRAM PENINGKATAN
-DIVERSIFIKASI DAN 192.881.092
-506.977.750 118.759.947
-2.09.0.00.0.00.01.0000 2 09 03
+DIVERSIFIKASI DAN
+2.09.0.00.0.00.01.0000 2 09 03 506.977.750 118.759.947 192.881.092
 KETAHANAN PANGAN
 MASYARAKAT
 Penyediaan dan
 Penyaluran Pangan Pokok
 atau Pangan Lainnya
-sesuai dengan Kebutuhan 26.899.947 29.745.183
-2.09.0.00.0.00.01.0000 2 09 03 2.01 105.477.750
+sesuai dengan Kebutuhan
+2.09.0.00.0.00.01.0000 2 09 03 2.01 105.477.750 26.899.947 29.745.183
 Daerah Kabupaten/Kota
 dalam rangka Stabilisasi
 Pasokan dan Harga
 Pangan
 Penyediaan Informasi
-10.000.000 13.072.402 14.158.571
-2.09.0.00.0.00.01.0000 2 09 03 2.01 01 Harga Pangan dan Neraca
+2.09.0.00.0.00.01.0000 2 09 03 2.01 01 Harga Pangan dan Neraca 10.000.000 13.072.402 14.158.571
 Bahan Makanan
 Penyediaan Pangan
 2.09.0.00.0.00.01.0000 2 09 03 2.01 02 Berbasis Sumber Daya 50.000.000 0 0
 Lokal
 Koordinasi, Sinkronisasi
 dan Pelaksanaan Distribusi
-12.000.000 3.750.000 0
-2.09.0.00.0.00.01.0000 2 09 03 2.01 03
+2.09.0.00.0.00.01.0000 2 09 03 2.01 03 12.000.000 3.750.000 0
 Pangan Pokok dan Pangan
 Lainnya
 2.09.000.000.01.0000 2 09 03 2.01 04 Femantaan 310 Farran 18.477.750 10.077.545 15.586.612
@@ -20230,8 +20101,8 @@ Target Konsumsi Pangan
 dengan Angka Kecukupan
 Gizi
 Penyusunan dan
-Penetapan Target
-2.09.0.00.0.00.01.0000 2 09 03 2.04 01 16.500.000 0 0
+2.09.0.00.0.00.01.0000 2 09 03 2.04 01 Penetapan Target
+16.500.000 0 0
 Konsumsi Pangan Per
 Kapita Per Tahun
 
@@ -20455,14 +20326,12 @@ Kode Uraian RKPD (Rp) PPAS (Rp) APBD (Rp)
 BERBAHAYA DAN
 BERACUN (LIMBAH B3)
 Pengumpulan Limbah B3
-dalam 1 (Satu) Daerah 10.000.000 10.092.000 1.000.000
-2.11.0.00.0.00.01.0000 2 11 05 2.02
+2.11.0.00.0.00.01.0000 2 11 05 2.02 dalam 1 (Satu) Daerah 10.000.000 10.092.000 1.000.000
 Kabupaten/Kota
 Koordinasi dan
 Sinkronisasi Pengelolaan
 Limbah B3 dengan
-10.000.000 10.092.000 1.000.000
-2.11.0.00.0.00.01.0000 2 11 05 2.02 02 Pemerintah Provinsi dalam
+2.11.0.00.0.00.01.0000 2 11 05 2.02 02 Pemerintah Provinsi dalam 10.000.000 10.092.000 1.000.000
 rangka Pengangkutan,
 Pemanfaatan, Pengolahan,
 dan/atau Penimbunan
@@ -20470,8 +20339,7 @@ PROGRAM PEMBINAAN
 DAN PENGAWASAN
 TERHADAP IZIN
 LINGKUNGAN DAN IZIN
-20.000.000 20.385.000 1.240.000
-2.11.0.00.0.00.01.0000 2 11 06
+2.11.0.00.0.00.01.0000 2 11 06 20.000.000 20.385.000 1.240.000
 PERLINDUNGAN DAN
 PENGELOLAAN
 LINGKUNGAN HIDUP
@@ -20494,8 +20362,8 @@ Izin PPLH yang Diterbitkan
 oleh Pemerintah Daerah
 Kabupaten/Kota
 Koordinasi dan
-Sinkronisasi Pengawasan
-2.11.0.00.0.00.01.0000 2 11 06 2.01 04 10.000.000 9.991.000 370.000
+2.11.0.00.0.00.01.0000 2 11 06 2.01 04 Sinkronisasi Pengawasan
+10.000.000 9.991.000 370.000
 dan Penerapan Sanksi
 Upaya dan Rencana PPLH
 PROGRAM
@@ -20526,26 +20394,23 @@ DENGAN PERATURAN DAERAH TENTANG APBD
 TAHUN ANGGARAN 2023
 Kode Uraian RKPD (Rp) PPAS (Rp) APBD (Rp)
 PROGRAM PENANGANAN
-PENGADUAN 10.000.000 8.836.000 770.000
-2.11.0.00.0.00.01.0000 2 11 10
+2.11.0.00.0.00.01.0000 2 11 10 PENGADUAN 10.000.000 8.836.000 770.000
 LINGKUNGAN HIDUP
 Penyelesaian Pengaduan
 Masyarakat di Bidang
-Perlindungan dan 770.000
-10.000.000 8.836.000
-2.11.0.00.0.00.01.0000 2 11 10 2.01
+Perlindungan dan
+2.11.0.00.0.00.01.0000 2 11 10 2.01 10.000.000 8.836.000 770.000
 Pengelolaan Lingkungan
 Hidup (PPLH)
 Kabupaten/Kota
 Pengelolaan Pengaduan
-5.000.000 4.650.000 400.000
-2.11.0.00.0.00.01.0000 2 11 10 2.01 01 Masyarakat Terhadap
+2.11.0.00.0.00.01.0000 2 11 10 2.01 01 Masyarakat Terhadap 5.000.000 4.650.000 400.000
 PPLH Kabupaten/Kota
 Koordinasi dan
 Sinkronisasi Penerapan
 Sanksi Administrasi,
-Penyelesaian Sengketa, 4.186.000 370.000
-2.11.0.00.0.00.01.0000 2 11 10 2.01 02 5.000.000
+Penyelesaian Sengketa,
+2.11.0.00.0.00.01.0000 2 11 10 2.01 02 5.000.000 4.186.000 370.000
 dan/atau Penyidikan
 Lingkungan Hidup di Luar
 Pengadilan atau Melalui
@@ -20601,8 +20466,8 @@ SINKRONISASI pROGRAM, KEGIATAN DAN SUB KEGIATAN PADA RKPD DAN PPAS
 DENGAN PERATURAN DAERAH TENTANG APBD
 TAHUN ANGGARAN 2023
 Kode Uraian RKPD (Rp) PPAS (Rp) APBD (Rp)
-Administrasi Keuangan 2.395.663.909 2.145.918.377
-2.12.0.00.0.00.01.0000 2 12 01 2.02 2.177.836.000
+Administrasi Keuangan
+2.12.0.00.0.00.01.0000 2 12 01 2.02 2.177.836.000 2.395.663.909 2.145.918.377
 Perangkat Daerah
 2.12.000.000.01.0000 2 12 01 2.02 01 2 " 2.081.836.000 2.313.394.380 2.118.918.377
 2.120.000.00.01.0000 2 12 01 2.02 02 0 25 90.000.000 79.269.529 27.000.000
@@ -20611,11 +20476,10 @@ Koordinasi dan
 Keuangan Akhir Tahun
 SKPD
 Penyusunan Pelaporan
-3.000.000 0 0
-2.12.0.00.0.00.01.0000 2 12 01 2.02 08 dan Analisis Prognosis
+2.12.0.00.0.00.01.0000 2 12 01 2.02 08 dan Analisis Prognosis 3.000.000 0 0
 Realisasi Anggaran
-Administrasi Umum 89.263.206 120.078.691
-2.12.0.00.0.00.01.0000 2 12 01 2.06 89.837.686
+Administrasi Umum
+2.12.0.00.0.00.01.0000 2 12 01 2.06 89.837.686 89.263.206 120.078.691
 Perangkat Daerah
 Penyediaan Komponen
 2.12.000.0.00.01.0000 2 12 01 2.06 01  2.020.000 1.932.420 2.026.305
@@ -20640,8 +20504,8 @@ Pengadaan Gedung
 2.12.0.00.0.00.01.0000 2 12 01 2.07 09 Kantor atau Bangunan 10.337.900 0 0
 Lainnya
 Pengadaan Sarana dan
-Prasarana Pendukung
-2.12.0.00.0.00.01.0000 2 12 01 2.07 11 7.500.000 7.672.338 0
+2.12.0.00.0.00.01.0000 2 12 01 2.07 11 Prasarana Pendukung
+7.500.000 7.672.338 0
 Gedung Kantor atau
 Bangunan Lainnya
 Penyediaan Jasa
@@ -20668,21 +20532,21 @@ Pemeliharaan Barang Milik
 Pemerintahan Daerah
 Penyediaan Jasa
 Pemeliharaan, Biaya
-Pemeliharaan, Pajak dan 7.900.000 23.925.000
-2.12.0.00.0.00.01.0000 2 12 01 2.09 02 5.752.630
+Pemeliharaan, Pajak dan
+2.12.0.00.0.00.01.0000 2 12 01 2.09 02 5.752.630 7.900.000 23.925.000
 Perizinan Kendaraan Dinas
 Operasional atau
 Lapangan
 Pemeliharaan/Rehabilitasi
-Sarana dan Prasarana 8.103.000 11.266.500
-2.12.0.00.0.00.01.0000 2 12 01 2.09 10 7.611.180
+Sarana dan Prasarana
+2.12.0.00.0.00.01.0000 2 12 01 2.09 10 7.611.180 8.103.000 11.266.500
 Gedung Kantor atau
 Bangunan Lainnya
 PROGRAM PENDAFTARAN
 2.12.0.00.0.00.01.0000 2 12 02 225.806.377 224.974.392 132.739.865
 PENDUDUK
-Pelayanan Pendaftaran 6.000.000
-2.12.0.00.0.00.01.0000 2 12, 02 2.01 62.000.000 49.041.389
+Pelayanan Pendaftaran
+2.12.0.00.0.00.01.0000 2 12, 02 2.01 62.000.000 49.041.389 6.000.000
 Penduduk
 Pendataan Penduduk Non
 Permanen dan Rentan
@@ -20808,14 +20672,12 @@ TAHUN ANGGARAN 2023
 Kode Uraian RKPD (Rp) PPAS (Rp) APBD (Rp)
 Pembinaan dan
 Pengawasan Pengelolaan
-27.000.000 16.640.750 0
-2.12.0.00.0.00.01.0000 2 12 04 2.04
+2.12.0.00.0.00.01.0000 2 12 04 2.04 27.000.000 16.640.750 0
 Informasi Administrasi
 Kependudukan
 Pembinaan dan
 Pengawasan Terkait
-7.000.000 5.998.750 0
-2.12.0.00.0.00.01.0000 2 12 04 2.04 01 Pengelolaan Informasi
+2.12.0.00.0.00.01.0000 2 12 04 2.04 01 Pengelolaan Informasi 7.000.000 5.998.750 0
 Administrasi
 Kependudukan
 Supervisi Bersama dengan
@@ -20825,8 +20687,7 @@ Urusan Pemerintahan di
 Bidang Agama
 Kabupaten/Kota dan
 Pengadilan Agama
-10.000.000 0 0
-2.12.0.00.0.00.01.0000 2 12 04 2.04 02
+2.12.0.00.0.00.01.0000 2 12 04 2.04 02 10.000.000 0 0
 Mengenai Pelaporan
 Pencatatan Nikah, Talak,
 Cerai, dan Rujuk bagi
@@ -20885,18 +20746,14 @@ DENGAN PERATURAN DAERAH TENTANG APBD
 TAHUN ANGGARAN 2023
 Kode Uraian RKPD (Rp) PPAS (Rp) APBD (Rp)
 Koordinasi dan
-2.000.000 0 0
-2.13.0.00.0.00.01.0000 2 13 01 2.01 02 Penyusunan Dokumen
+2.13.0.00.0.00.01.0000 2 13 01 2.01 02 Penyusunan Dokumen 2.000.000 0 0
 RKA-SKPD
 Koordinasi dan
-2.000.000 0 0
-2.13.0.00.0.00.01.0000 2 13 01 2.01 03 Penyusunan Dokumen
+2.13.0.00.0.00.01.0000 2 13 01 2.01 03 Penyusunan Dokumen 2.000.000 0 0
 Perubahan RKA-SKPD
-2.000.000 0 0
-2.13.000.000.01.0000 2 13 01 201 04 0
+2.13.000.000.01.0000 2 13 01 201 04 0 2.000.000 0 0
 Koordinasi dan
-2.000.000 0 0
-2.13.0.00.0.00.01.0000 2 13 01 2.01 05 Penyusunan Perubahan
+2.13.0.00.0.00.01.0000 2 13 01 2.01 05 Penyusunan Perubahan 2.000.000 0 0
 DPA- SKPD
 Koordinasi dan
 Penyusunan Laporan
@@ -20904,8 +20761,8 @@ Penyusunan Laporan
 Ikhtisar Realisasi Kinerja
 SKPD
 2.13.000.000.01.0000 2 13 01 2.01.07 50 00 Fransal 3.000.000 0 0
-Administrasi Keuangan 1.598.883.113
-2.13.0.000.00.01.0000 2 13 01 2.02 1.451.567.396 1.968.352.853
+Administrasi Keuangan
+2.13.0.000.00.01.0000 2 13 01 2.02 1.451.567.396 1.968.352.853 1.598.883.113
 Perangkat Daerah
 2.13. 0.000.00.01.0000 2 13 01 2.02 01 0 1.319.567.396 1.968.352.853 1.598.883.113
 2.13.0.00.0.00.01.0000 2 13 01 2.02 02  108.000.000 0 0
@@ -21086,8 +20943,7 @@ Pembangunan Desa
 Pembinaan Peningkatan
 2.13.0.00.0.00.01.0000 2 13 04 2.01 05 Kapasitas Aparatur 37.240.000 1.118.188.000 1.175.278.935
 Pemerintah Desa
-0 35.100.000 35.100.000 0
-2.13.0.00.0.00.01.0000 2 13 04 2.01 06
+2.13.0.00.0.00.01.0000 2 13 04 2.01 06 0 35.100.000 35.100.000 0
 2.13.0.00.0.00.01.0000 2 13 04 2.01 07 0 00 30.100.000 16.990.000 0
 Pembinaan dan
 2.13.0.00.0.00.01.0000 2 13 04 2.01 08  47.500.000 47.316.351 332.756.040
@@ -21117,8 +20973,8 @@ Kemasyarakatan yang
 Bergerak di Bidang
 Pemberdayaan Desa dan
 Lembaga Adat Tingkat
-Daerah Kabupaten/Kota
-2.13.0.00.0.00.01.0000 2 13 05 2.01 262.955.000 684.750.369 628.697.970
+2.13.0.00.0.00.01.0000 2 13 05 2.01 Daerah Kabupaten/Kota
+262.955.000 684.750.369 628.697.970
 serta Pemberdayaan
 Masyarakat Hukum Adat
 yang Masyarakat
@@ -21140,8 +20996,8 @@ Fasilitasi Penataan,
 Pemberdayaan dan
 Pendayagunaan
 Kelembagaan Lembaga
-Kemasyarakatan 23.850.000 4.147.600
-2.13.0.00.0.00.01.0000 2 13 05 2.01 02 23.850.000
+Kemasyarakatan
+2.13.0.00.0.00.01.0000 2 13 05 2.01 02 23.850.000 23.850.000 4.147.600
 Desa/Kelurahan (RT, RW,
 PKK, Posyandu, LPM, dan
 Karang Taruna), Lembaga
@@ -21151,17 +21007,15 @@ Fasilitasi Penyediaan
 Sarana dan Prasarana
 Kelembagaan Lembaga
 Kemasyarakatan
-17.500.000 3.250.000 0
-2.13.0.00.0.00.01.0000 2 13 05 2.01 04 Desa/Kelurahan (RT, RW.
+2.13.0.00.0.00.01.0000 2 13 05 2.01 04 Desa/Kelurahan (RT, RW. 17.500.000 3.250.000 0
 PKK, Posyandu, LPM, dan
 Karang Taruna), Lembaga
 Adat Desa/Kelurahan dan
 Masyarakat Hukum Adat
 Fasilitasi Pengembangan
 Usaha Ekonomi
-Masyarakat dan 0
-40.200.000 0
-2.13.0.00.0.00.01.0000 2 13 05 2.01 05
+Masyarakat dan
+2.13.0.00.0.00.01.0000 2 13 05 2.01 05 40.200.000 0 0
 Pemerintah Desa dalam
 Meningkatkan
 Pendapatan Asli Desa
@@ -21173,8 +21027,8 @@ Fasilitasi Bulan Bhakti
 Masyarakat
 Fasilitasi Tim Penggerak
 PKK dalam
-Penyelenggaraan Gerakan 608.306.370
-2.13.0.00.0.00.01.0000 2 13 05 2.01 09 67.600.000 600.962.370
+Penyelenggaraan Gerakan
+2.13.0.00.0.00.01.0000 2 13 05 2.01 09 67.600.000 600.962.370 608.306.370
 Pemberdayaan
 Masyarakat dan
 Kesejahteraan Keluarga
@@ -21199,7 +21053,8 @@ KABUPATEN/KOTA
 Administrasi Keuangan
 2.14.0.00.0.00.01.0000 2 14 01 2.02 2.974.536.041 2.757.188.113 2.179.684.784
 Perangkat Daerah
-2.14.0.0.0.00.01.0000 2 14 01 2.02 01 Penyediaan Col dan 2.963.536.041 2.744.188.113 2.173.684.784
+2.14.0.0.0.00.01.0000 2 14 01 2.02 01 Penyediaan Col dan 2.963.536.041
+2.744.188.113 2.173.684.784
 Tunjangan ASN
 
 Lampiran VIII : Peraturan Daerah Kabupaten
@@ -21401,8 +21256,8 @@ Elektronik serta Media
 Luar Ruang
 Penggunaan Media Massa
 Cetak, Elektronik dan
-Media Lainnya Sesuai
-2.14.0.00.0.00.01.0000 2 14 03 2.01 05 1.000.000 1.000.000 0
+2.14.0.00.0.00.01.0000 2 14 03 2.01 05 Media Lainnya Sesuai
+1.000.000 1.000.000 0
 Kearifan Budaya Lokal
 dalam Pencitraan Program
 KKPK 10
@@ -21442,8 +21297,7 @@ Penguatan Pelaksanaan
 Penyuluhan, Penggerakan,
 Pelayanan dan
 Pengembangan Program
-2.000.000 2.000.000 0
-2.14.0.00.0.00.01.0000 2 14 03 2.02 03 KKBPK untuk Petugas
+2.14.0.00.0.00.01.0000 2 14 03 2.02 03 KKBPK untuk Petugas 2.000.000 2.000.000 0
 Keluarga
 Berencana/Penyuluh
 Lapangan Keluarga
@@ -21471,8 +21325,8 @@ Pengelola dan Petugas
 Kontrasepsi serta Sarana
 Penunjang Pelayanan KB
 Peningkatan Kesertaan
-Penggunaan Metode
-2.14.0.00.0.00.01.0000 2 14 03 2.03 03 91.000.000 90.998.516 242.173.000
+2.14.0.00.0.00.01.0000 2 14 03 2.03 03 Penggunaan Metode
+91.000.000 90.998.516 242.173.000
 Kontrasepsi Jangka
 Panjang (MKJP)
 
@@ -21491,8 +21345,7 @@ dan Kegagalan
 Penggunaan MKJP
 Penyusunan Rencana
 Kebutuhan Alat dan Obat
-2.000.000 2.000.000 0
-2.14.0.00.0.00.01.0000 2 14 03 2.03 05 Kontrasepsi (Alokon) dan
+2.14.0.00.0.00.01.0000 2 14 03 2.03 05 Kontrasepsi (Alokon) dan 2.000.000 2.000.000 0
 Sarana Penunjang
 Pelayanan KB
 2.14.000.000.01.0000 2 14 03 2.03 06  937.000.000 937.000.000 0
@@ -21500,8 +21353,8 @@ Pelayanan KB
 Pelayanan bagi Peserta KB
 Pembinaan Pelayanan
 Keluarga Berencana dan
-Kesehatan Reproduksi di 35.750.000
-2.14.0.00.0.00.01.0000 2 14 03 2.03 08 5.000.000 5.000.000
+Kesehatan Reproduksi di
+2.14.0.00.0.00.01.0000 2 14 03 2.03 08 5.000.000 5.000.000 35.750.000
 Fasilitas Kesehatan
 Termasuk Jaringan dan
 Jejaringnya
@@ -21656,8 +21509,7 @@ Pelaksanaan dan
 Peningkatan Peran Serta
 Organisasi
 Kemasyarakatan Tingkat
-Daerah Kabupaten/ Kota 5.000.000 4.999.482 12.000.000
-2.14.0.00.0.00.01.0000 2 14 04 2.02
+2.14.0.00.0.00.01.0000 2 14 04 2.02 Daerah Kabupaten/ Kota 5.000.000 4.999.482 12.000.000
 dalam Pembangunan
 Keluarga Melalui
 Pembinaan Ketahanan dan
@@ -21667,8 +21519,8 @@ Daerah dalam rangka
 Pemberdayaan dan
 Peningkatan Peran Serta
 Organisasi
-Kemasyarakatan dan Mitra 12.000.000
-2.14.0.00.0.00.01.0000 2 14 04 2.02 01 2.000.000 1.999.566
+Kemasyarakatan dan Mitra
+2.14.0.00.0.00.01.0000 2 14 04 2.02 01 2.000.000 1.999.566 12.000.000
 Kerja Lainnya dalam
 Pembinaan Ketahanan dan
 Kesejahteraan Keluarga
@@ -21677,8 +21529,8 @@ PIK-R dan Pemberdayaan
 Ekonomi Keluarga/UPPKS)
 Pelaksanaan Peningkatan
 Kapasitas Mitra dan
-Organisasi 0
-2.14.0.00.0.00.01.0000 2 14 04 2.02 03 3.000.000 2.999.916
+Organisasi
+2.14.0.00.0.00.01.0000 2 14 04 2.02 03 3.000.000 2.999.916 0
 Kemasyarakatan dalam
 Pengelolaan Program
 Ketahanan dan
@@ -21770,43 +21622,37 @@ Dinas atau Kendaraan
 Dinas Jabatan
 PROGRAM
 PENYELENGGARAAN
-212.172.501 212.489.495 0
-2.15.0.00.0.00.01.0000 2 15 02
+2.15.0.00.0.00.01.0000 2 15 02 212.172.501 212.489.495 0
 LALU LINTAS DAN
 ANGKUTAN JALAN (LLAJ)
 Penyediaan Perlengkapan
-Jalan di Jalan 100.000.000 99.995.100 0
-2.15.0.00.0.00.01.0000 2 15 02 2.02
+2.15.0.00.0.00.01.0000 2 15 02 2.02 Jalan di Jalan 100.000.000 99.995.100 0
 Kabupaten/Kota
 Penyediaan Perlengkapan
 2.15.0.00.0.00.01.0000 2 15 02 2.02 02 Jalan di Jalan 100.000.000 99.995.100 0
 Kabupaten/Kota
 Pengujian Berkala
-50.000.000 50.332.595 0
-2.15.0.00.0.00.01.0000 2 15 02 2.05
+2.15.0.00.0.00.01.0000 2 15 02 2.05 50.000.000 50.332.595 0
 Kendaraan Bermotor
 Penyediaan Sarana dan
-Prasarana Pengujian 0
-2.15.0.00.0.00.01.0000 2 15 02 2.05 01 50.000.000 50.332.595
+Prasarana Pengujian
+2.15.0.00.0.00.01.0000 2 15 02 2.05 01 50.000.000 50.332.595 0
 Berkala Kendaraan
 Bermotor
 Pelaksanaan Manajemen
 dan Rekayasa Lalu Lintas
-62.172.501 62.161.800 0
-2.15.0.00.0.00.01.0000 2 15 02 2.06
+2.15.0.00.0.00.01.0000 2 15 02 2.06 62.172.501 62.161.800 0
 untuk Jaringan Jalan
 Kabupaten/Kota
 Pengadaan, Pemasangan,
 Perbaikan dan
 Pemeliharaan
-62.172.501 62.161.800 0
-2.15.0.00.0.00.01.0000 2 15 02 2.06 02
+2.15.0.00.0.00.01.0000 2 15 02 2.06 02 62.172.501 62.161.800 0
 Perlengkapan Jalan dalam
 rangka Manajemen dan
 Rekayasa Lalu Lintas
 PROGRAM PENGELOLAAN
-50.000.000 50.000.000 0
-2.15.0.00.0.00.01.0000 2 15 03
+2.15.0.00.0.00.01.0000 2 15 03 50.000.000 50.000.000 0
 PELAYARAN
 Penetapan Lintas
 Penyeberangan dan
@@ -21824,7 +21670,8 @@ Informasi Jaringan Lintas
 Penyeberangan dan
 Persetujuan
 Pengoperasian Kapal
-2.15.0.00.0.00.01.0000 2 15 03 2.06 01 dalam Paran 50.000.000 50.000.000 0
+2.15.0.00.0.00.01.0000 2 15 03 2.06 01 dalam Paran 50.000.000 50.000.000
+0
 Kabupaten/Kota yang
 Terletak pada Jaringan
 Jalan Kabupaten/Kota
@@ -21958,8 +21805,8 @@ Penyelenggaraan Sistem
 2.16.2.21.2.20.01.0000 2 16 03 2.01 03 Jaringan Intra Pemerintah 805.979.186 807.094.200 1.782.889.901
 Daerah
 Pengelolaan
-E-government di Lingkup
-2.16.2.21.2.20.01.0000 2 16 03 2.02 349.000.000 421.956.888 300.939.448
+2.16.2.21.2.20.01.0000 2 16 03 2.02 E-government di Lingkup
+349.000.000 421.956.888 300.939.448
 Pemerintah Daerah
 Kabupaten/Kota 10
 
@@ -21980,15 +21827,15 @@ Penyelenggaraan
 Pemerintahan Daerah
 Kabupaten/Kota
 Sinkronisasi Pengelolaan
-Rencana Induk dan 100.000.000
-2.16.2.21.2.20.01.0000 2 16 03 2.02 02 10.000.000 100.000.000
+Rencana Induk dan
+2.16.2.21.2.20.01.0000 2 16 03 2.02 02 10.000.000 100.000.000 100.000.000
 Anggaran Pemerintahan
 Berbasis Elektronik
-2.16.221.2.20.01.0000 2 16. 03 2.02 03 009001000 at Cala 36.500.000 34.670.282 28.935.617
-Pemerintahan Daerah har
+2.16.221.2.20.01.0000 2 16. 03 2.02 03 009001000 har at Cala 36.500.000 34.670.282 28.935.617
+Pemerintahan Daerah
 Pengembangan Aplikasi
- dan Proses Bisnis 135.991.634 36.998.773
-2.16.2.21.2.20.01.0000 2 16 03 2.02 07 136.000.000
+ dan Proses Bisnis
+2.16.2.21.2.20.01.0000 2 16 03 2.02 07 136.000.000 135.991.634 36.998.773
 Pemerintahan Berbasis
 Elektronik
 Penyelenggaraan Sistem
@@ -22000,8 +21847,7 @@ Pengelolaan Sumber Daya
 Komunikasi Pemerintah
 Daerah
 Monitoring, Evaluasi dan
-18.500.000 18.459.093 14.997.366
-2.16.2.21.2.20.01.0000 2 16 03 2.02 12 Pelaporan Pengembangan
+2.16.2.21.2.20.01.0000 2 16 03 2.02 12 Pelaporan Pengembangan 18.500.000 18.459.093 14.997.366
 Ekosistem SPBE
 URUSAN PEMERINTAHAN
 2.16.2.21.2.20.01.0000 2 20 144.500.000 140.173.941 69.823.845
@@ -22055,8 +21901,8 @@ Informasi Pemerintahan
 Berbasis Elektronik dan
 Non Elektronik
 Penyediaan Layanan
-Keamanan Informasi 34.999.865 22.719.865
-2.16.2.21.2.20.01.0000 2 21 02 2.01 04 35.000.000
+Keamanan Informasi
+2.16.2.21.2.20.01.0000 2 21 02 2.01 04 35.000.000 34.999.865 22.719.865
 Pemerintah Daerah
 Kabupaten/Kota
 Penetapan Pola Hubungan
@@ -22174,23 +22020,19 @@ DENGAN PERATURAN DAERAH TENTANG APBD
 TAHUN ANGGARAN 2023
 Kode Uraian RKPD (Rp) PPAS (Rp) APBD (Rp)
 Pemeliharaan/Rehabilitasi
-15.000.000 0 0
-2.18.0.00.0.00.01.0000 2 18 01 2.09 09 Gedung Kantor dan
+2.18.0.00.0.00.01.0000 2 18 01 2.09 09 Gedung Kantor dan 15.000.000 0 0
 Bangunan Lainnya
 Pemeliharaan/Rehabilitasi
 Sarana dan Prasarana
-10.000.000 21.645.000 0
-2.18.0.00.0.00.01.0000 2 18 01 2.09 10
+2.18.0.00.0.00.01.0000 2 18 01 2.09 10 10.000.000 21.645.000 0
 Gedung Kantor atau
 Bangunan Lainnya
 PROGRAM
-PENGEMBANGAN IKLIM 50.000.000 50.000.000 0
-2.18.0.00.0.00.01.0000 2 18 02
+2.18.0.00.0.00.01.0000 2 18 02 PENGEMBANGAN IKLIM 50.000.000 50.000.000 0
 PENANAMAN MODAL
 Penetapan Pemberian
 Fasilitas/Insentif Dibidang
-30.000.000 0 0
-2.18.0.00.0.00.01.0000 2 18 02 2.01 Penanaman Modal yang
+2.18.0.00.0.00.01.0000 2 18 02 2.01 Penanaman Modal yang 30.000.000 0 0
 Menjadi Kewenangan
 Daerah Kabupaten/Kota
 Penetapan Kebijakan
@@ -22294,13 +22136,12 @@ Koordinasi dan
 Pelaksanaan Penanaman
 Modal
 Koordinasi dan
-Sinkronisasi Pengawasan 10.000.000 10.000.000 150.000.000
-2.18.0.00.0.00.01.0000 2 18 05 2.01 03 p p
+Sinkronisasi Pengawasan 10.000.000 150.000.000
+2.18.0.00.0.00.01.0000 2 18 05 2.01 03 p p 10.000.000
 Modal
 PROGRAM PENGELOLAAN
 DATA DAN SISTEM
-12.567.594 12.710.342 0
-2.18.0.00.0.00.01.0000 2 18 06
+2.18.0.00.0.00.01.0000 2 18 06 12.567.594 12.710.342 0
 INFORMASI PENANAMAN
 MODAL
 Pengelolaan Data dan
@@ -22342,20 +22183,18 @@ URUSAN PEMERINTAHAN
 2.19.0.00.0.00.01.0000 2 19 01 3.139.913.030 3.353.515.547 2.141.871.273
 DAERAH
 KABUPATEN/KOTA
-Administrasi Keuangan 1.976.815.080
-2.19.0.00.0.00.01.0000 2 19 01 2.02 2.707.772.644 2.667.583.085
+Administrasi Keuangan
+2.19.0.00.0.00.01.0000 2 19 01 2.02 2.707.772.644 2.667.583.085 1.976.815.080
 Perangkat Daerah
 2.19.0.0.0.00.01.0000 2 19. 01 2.02 01 00 00 00 000 2.605.763.113 2.565.573.554 1.952.815.080
 Tunjangan ASN
 2.19.0.0.0.00.01.0000 2 19. 01 2.02 02 000 0 0 102.009.531 102.009.531 24.000.000
 Pelaksanaan Tugas ASN
 Administrasi Kepegawaian
-33.000.000 32.450.000 0
-2.19.0.00.0.00.01.0000 2 19 01 2.05
+2.19.0.00.0.00.01.0000 2 19 01 2.05 33.000.000 32.450.000 0
 Perangkat Daerah
 Pengadaan Pakaian Dinas
-18.000.000 17.600.000 0
-2.19.0.00.0.00.01.0000 2 19 01 2.05 02 beserta Atribut
+2.19.0.00.0.00.01.0000 2 19 01 2.05 02 beserta Atribut 18.000.000 17.600.000 0
 Kelengkapannya
 Pendidikan dan Pelatihan
 2.19.0.00.0.00.01.0000 2 19 01 2.05 09 Pegawai Berdasarkan 15.000.000 14.850.000 0
@@ -22371,15 +22210,18 @@ Bangunan Kantor
 2.19.0.0.0.00.01.0000 2 19 01 2.06 02 feet aan Faralatan dan 22.819.260 22.806.531 19.123.290
 Perlengkapan Kantor
 2.19.0.00.0.00.01.000 2 19 01 2.06 03 000 10.000.000 9.965.314 0
-2.19.0.0.0.00.01.0000 2 19. 01 2.06 04 Fenyegiaan Sahan Logistik 5.000.000 4.997.031 0
+2.19.0.0.0.00.01.0000 2 19. 01 2.06 04 Fenyegiaan Sahan Logistik 5.000.000 4.997.031
+0
 Penyediaan Barang
 2.19.0.00.0.00.01.0000 2 19 01 2.06 05 Cetakan dan 9.500.000 9.486.876 5.970.024
 Penggandaan
 Penyediaan Bahan Bacaan
 2.19.0.00.0.00.01.0000 2 19 01 2.06 06 dan Peraturan Perundang- 4.500.000 4.000.000 0
 undangan
-2.19.0.00.0.00.01.0000 2 19 01 2.06 07  5.000.000 5.331.975 0
-2.19.0.00.0.00.01.0000 2 19 01 /2.06 08 Fasilitasi Kunjungan Tamu 14.500.000 14.430.000 4.100.000
+2.19.0.00.0.00.01.0000 2 19 01 2.06 07  5.000.000 5.331.975
+0
+2.19.0.00.0.00.01.0000 2 19 01 /2.06 08 Fasilitasi Kunjungan Tamu 14.500.000
+14.430.000 4.100.000
 
 Lampiran VIII : Peraturan Daerah Kabupaten
 Bolaang Mongondow Timur
@@ -22492,15 +22334,13 @@ Usaha
 Koordinasi, Sinkronisasi
 dan Pelaksanaan
 Pemberdayaan
-5.000.000 5.000.000 0
-2.19.0.00.0.00.01.0000 2 19 03 2.01 02 Perkumpulan Olahraga
+2.19.0.00.0.00.01.0000 2 19 03 2.01 02 Perkumpulan Olahraga 5.000.000 5.000.000 0
 dan Penyelenggaraan
 Kompetisi oleh Satuan
 Pendidikan Dasar
 Koordinasi, Sinkronisasi
 dan Pelaksanaan
-5.000.000 5.000.000 0
-2.19.0.00.0.00.01.0000 2 19 03 2.01 03 Penyediaan Sarana dan
+2.19.0.00.0.00.01.0000 2 19 03 2.01 03 Penyediaan Sarana dan 5.000.000 5.000.000 0
 Prasarana Olahraga
 Kabupaten/Kota
 Penyelenggaraan
@@ -22509,8 +22349,8 @@ Kejuaraan Olahraga
 Tingkat Daerah
 Kabupaten/Kota
 Penyelenggaraan
-Kejuaraan Olahraga Multi
-2.19.0.00.0.00.01.0000 2 19 03 2.02 01 5.000.000 5.000.000 0
+2.19.0.00.0.00.01.0000 2 19 03 2.02 01 Kejuaraan Olahraga Multi
+5.000.000 5.000.000 0
 Event dan Single Event
 Tingkat Kabupaten/Kota
 
@@ -22622,17 +22462,14 @@ Pengembangan Kapasitas
 Tingkat Daerah
 Penyediaan Pusat
 Pendidikan dan Pelatihan
-5.000.000 5.000.000 0
-2.19.0.00.0.00.01.0000 2 19 04 2.01 04
+2.19.0.00.0.00.01.0000 2 19 04 2.01 04 5.000.000 5.000.000 0
 Kepramukaan di Daerah
 Kabupaten/Kota
 Penyelenggaraan Kegiatan
-5.000.000 5.000.000 0
-2.19.0.00.0.00.01.0000 2 19 04 2.01 05 Kepramukaan Tingkat
+2.19.0.00.0.00.01.0000 2 19 04 2.01 05 Kepramukaan Tingkat 5.000.000 5.000.000 0
 Daerah
 Penyediaan Prasarana dan
-5.000.000 5.000.000 0
-2.19.0.00.0.00.01.0000 2 19 04 2.01 06 Sarana Kepramukaan
+2.19.0.00.0.00.01.0000 2 19 04 2.01 06 Sarana Kepramukaan 5.000.000 5.000.000 0
 Tingkat Daerah
 Perencanaan, Pengadaan,
 Pemanfaatan,
@@ -23008,20 +22845,18 @@ Kabupaten/Kota
 Pengadaan/Pemeliharaan
 /Rehabilitasi Sarana dan
 Prasarana dalam
-150.000.000 161.050.500 0
-3.26.0.00.0.00.01.0000 3 26 02 2.02 04
+3.26.0.00.0.00.01.0000 3 26 02 2.02 04 150.000.000 161.050.500 0
 Pengelolaan Kawasan
 Wisata Strategis Pariwisata
 Kabupaten/Kota
 Monitoring dan Evaluasi
-Pengelolaan Kawasan 9.900.000
-3.26.0.00.0.00.01.0000 3 26 02 2.02 05 10.000.000 9.900.000
+Pengelolaan Kawasan
+3.26.0.00.0.00.01.0000 3 26 02 2.02 05 10.000.000 9.900.000 9.900.000
 Strategis Pariwisata
 Kabupaten/Kota
 Pemberdayaan
 Masyarakat dalam
-120.000.000 34.258.335 0
-3.26.0.00.0.00.01.0000 3 26 02 2.02 06 Pengelolaan Kawasan
+3.26.0.00.0.00.01.0000 3 26 02 2.02 06 Pengelolaan Kawasan 120.000.000 34.258.335 0
 Strategis Pariwisata
 Kabupaten/Kota
 Pengelolaan Destinasi
@@ -23038,7 +22873,8 @@ Pengelolaan Destinasi
 Pariwisata
 Kabupaten/Kota
 Monitoring dan Evaluasi
-3.26.0.00.0.00.01.0000 3 26 02 2.03 05 00 Olean Deslinas 5.000.000 4.950.000 0
+3.26.0.00.0.00.01.0000 3 26 02 2.03 05 00 Olean Deslinas 5.000.000 4.950.000
+0
 Pariwisata
 Kabupaten/Kota
 Penetapan Tanda Daftar
@@ -23064,8 +22900,8 @@ PROGRAM PEMASARAN
 PARIWISATA
 Pemasaran Pariwisata
 Dalam dan Luar Negeri
-Daya Tarik, Destinasi dan 1.128.915.094
-3.26.0.00.0.00.01.0000 3 26 03 2.01 782.161.378 1.600.801.430
+Daya Tarik, Destinasi dan
+3.26.0.00.0.00.01.0000 3 26 03 2.01 782.161.378 1.600.801.430 1.128.915.094
 Kawasan Strategis
 Pariwisata
 Kabupaten/Kota
@@ -23195,8 +23031,7 @@ DENGAN PERATURAN DAERAH TENTANG APBD
 TAHUN ANGGARAN 2023
 Kode Uraian RKPD (Rp) PPAS (Rp) APBD (Rp)
 Penyediaan Jasa
-Penunjang Urusan 0 17.891.600 75.000.000
-3.27.0.00.0.00.01.0000 3 27 01 2.08
+3.27.0.00.0.00.01.0000 3 27 01 2.08 Penunjang Urusan 0 17.891.600 75.000.000
 Pemerintahan Daerah
 Penyediaan Jasa
 3.27.0.00.0.00.01.0000 3 27 01 2.08 02 Komunikasi, Sumber Daya 0 13.695.800 30.000.000
@@ -23208,17 +23043,16 @@ Pemeliharaan Barang Milik
 Pemerintahan Daerah
 Penyediaan Jasa
 Pemeliharaan, Biaya
-Pemeliharaan, Pajak dan 81.530.000 71.819.105
-3.27.0.00.0.00.01.0000 3 27 01 2.09 02 110.000.000
+Pemeliharaan, Pajak dan
+3.27.0.00.0.00.01.0000 3 27 01 2.09 02 110.000.000 81.530.000 71.819.105
 Perizinan Kendaraan Dinas
 Operasional atau
 Lapangan
 PROGRAM PENYEDIAAN
-DAN PENGEMBANGAN 468.086.858 594.215.996 742.592.558
-3.27.0.00.0.00.01.0000 3 27 02
+3.27.0.00.0.00.01.0000 3 27 02 DAN PENGEMBANGAN 468.086.858 594.215.996 742.592.558
 SARANA PERTANIAN
-Pengawasan Penggunaan 60.000.000 0
-3.27.0.00.0.00.01.0000 3 27 02 2.01 60.000.000
+Pengawasan Penggunaan
+3.27.0.00.0.00.01.0000 3 27 02 2.01 60.000.000 60.000.000 0
 Sarana Pertanian
 Pendampingan
 3.27.0.00.0.00.01.0000 3 27 02 2.01 02 Penggunaan Sarana 60.000.000 60.000.000 0
@@ -23238,20 +23072,20 @@ Pakan Ternak serta Pakan
 dalam Daerah
 Kabupaten/Kota
 Pengawasan Mutu
-Benih/Bibit Ternak, Bahan
-3.27.0.00.0.00.01.0000 3 27 02 2.03 01 10.000.000 10.000.000 0.
+3.27.0.00.0.00.01.0000 3 27 02 2.03 01 Benih/Bibit Ternak, Bahan
+10.000.000 10.000.000 0.
 Pakan/Pakan/Tanaman
 Skala Kecil
 PROGRAM PENYEDIAAN
 3.27.0.00.0.00.01.0000 3 27 03 DAN PENGEMBANGAN 1.180.000.000 1.029.794.371 638.356.653
 PRASARANA PERTANIAN
-Pengembangan Prasarana
-3.27.0.00.0.00.01.0000 3 27 03 2.01 330.000.000 179.922.935 44.985.840
+3.27.0.00.0.00.01.0000 3 27 03 2.01 Pengembangan Prasarana
+330.000.000 179.922.935 44.985.840
 Pertanian
 Pengelolaan Lahan
 Pertanian Pangan
-Berkelanjutan/LP2B,
-3.27.0.00.0.00.01.0000 3 27 03 2.01 01 50.000.000 49.868.000 44.985.840
+3.27.0.00.0.00.01.0000 3 27 03 2.01 01 Berkelanjutan/LP2B,
+50.000.000 49.868.000 44.985.840
 Kawasan Pertanian Pangan
 Berkelanjutan/KP2B dan
 Lahan Cadangan Pertanian
@@ -23425,14 +23259,11 @@ Penyelenggaraan Rapat
 3.30.3.31.2.17.01.0000 2 17 01 2.06 09 Koordinasi dan Konsultasi 142.000.000 142.447.000 110.790.000
 SKPD
 Pengadaan Barang Milik
-Daerah Penunjang Urusan 2.750.000.000 2.761.202.730 0
-3.30.3.31.2.17.01.0000 2 17 01 2.07
+3.30.3.31.2.17.01.0000 2 17 01 2.07 Daerah Penunjang Urusan 2.750.000.000 2.761.202.730 0
 Pemerintah Daerah
-250.000.000 261.202.730 0
-3.30.3.31.2.17.01.0000 2 17 01 2.07 05 Pengadaan Mebel
+3.30.3.31.2.17.01.0000 2 17 01 2.07 05 Pengadaan Mebel 250.000.000 261.202.730 0
 Pengadaan Gedung
-2.500.000.000 2.500.000.000 0
-3.30.3.31.2.17.01.0000 2 17 01 2.07 09 Kantor atau Bangunan
+3.30.3.31.2.17.01.0000 2 17 01 2.07 09 Kantor atau Bangunan 2.500.000.000 2.500.000.000 0
 Lainnya
 Penyediaan Jasa
 3.30.3.31.2.17.01.0000 2 17 01 2.08 Penunjang Urusan 126.000.000 125.999.994 33.972.360
@@ -23482,22 +23313,24 @@ Fasilitasi Pemenuhan Izin
 Usaha Simpan Pinjam dan
 Pembukaan Kantor
 Cabang, Cabang
-Pembantu dan Kantor Kas 5.000.000 0
-3.30.3.31.2.17.01.0000 2 17 02 2.01 01 5.000.000
+Pembantu dan Kantor Kas
+5.000.000 5.000.000 0
+3.30.3.31.2.17.01.0000 2 17 02 2.01 01
 Koperasi Simpan Pinjam
 untuk Koperasi dengan
 Wilayah Keanggotaan
 dalam Daerah
 Kabupaten/Kota
 PROGRAM PENGAWASAN
-20.000.000 19.997.910 0
-3.30.3.31.2.17.01.0000 2 17 03 DAN PEMERIKSAAN
+DAN PEMERIKSAAN 20.000.000 19.997.910 0
+3.30.3.31.2.17.01.0000 2 17 03
 KOPERASI
 Pemeriksaan dan
 Pengawasan Koperasi,
 Koperasi Simpan
-Pinjam/Unit Simpan 19.997.910 0
-3.30.3.31.2.17.01.0000 2 17 03 2.01 20.000.000
+Pinjam/Unit Simpan
+20.000.000 19.997.910 0
+3.30.3.31.2.17.01.0000 2 17 03 2.01
 Pinjam Koperasi yang
 Wilayah Keanggotaannya
 dalam Daerah Kabupaten/
@@ -23505,8 +23338,7 @@ Kota
 Pengawasan Kekuatan,
 Kesehatan, Kemandirian,
 Ketangguhan, serta
-20.000.000 19.997.910 0
-3.30.3.31.2.17.01.0000 2 17 03 2.01 01
+3.30.3.31.2.17.01.0000 2 17 03 2.01 01 20.000.000 19.997.910 0
 Akuntabilitas Koperasi
 Kewenangan
 Kabupaten/Kota
@@ -23551,35 +23383,36 @@ KABUPATEN BOLAANG MONGONDOW TIMUR
 SINKRONISASI PROGRAM, KEGIATAN DAN SUB KEGIATAN PADA RKPD DAN PPAS
 DENGAN PERATURAN DAERAH TENTANG APBD
 TAHUN ANGGARAN 2023
-Uraian RKPD (Rp) PPAS (Rp) APBD (Rp)
-Kode
+RKPD (Rp) PPAS (Rp) APBD (Rp)
+Kode Uraian
 Restrukturisasi Usaha
 Koperasi Kewenangan
 Kabupaten/Kota
 PROGRAM
 PEMBERDAYAAN USAHA
-15.000.000 15.000.000 0
-3.30.3.31.2.17.01.0000 2 17 07 MENENGAH, USAHA
+15.000.000 0
+MENENGAH, USAHA 15.000.000
+3.30.3.31.2.17.01.0000 2 17 07
 KECIL, DAN USAHA
 MIKRO (UMKM)
 Pemberdayaan Usaha
 Mikro yang Dilakukan
 Melalui Pendataan,
-Kemitraan, Kemudahan 15.000.000 0
-3.30.3.31.2.17.01.0000 2 17 07 2.01 15.000.000
-Perizinan, Penguatan
+Kemitraan, Kemudahan 15.000.000 15.000.000 0
+3.30.3.31.2.17.01.0000 2 17 07 2.01 Perizinan, Penguatan
 Kelembagaan dan
 Koordinasi dengan Para
 Pemangku Kepentingan
 Pendataan Potensi dan
-3.30.3.31.2.17.01.0000 2 17 07 2.01 01 Pengembangan Usaha 15.000.000 15.000.000 0
+15.000.000 15.000.000 0
+3.30.3.31.2.17.01.0000 2 17 07 2.01 01 Pengembangan Usaha
 Mikro
-PROGRAM
-3.30.3.31.2.17.01.0000 2 17 08 29.999.000 38.080.061 44.340.060
-PENGEMBANGAN UMKM
+PROGRAM 38.080.061 44.340.060
+29.999.000
+3.30.3.31.2.17.01.0000 2 17 08 PENGEMBANGAN UMKM
 Pengembangan Usaha
-Mikro dengan Orientasi
-3.30.3.31.2.17.01.0000 2 17 08 2.01 29.999.000 38.080.061 44.340.060
+Mikro dengan Orientasi 38.080.061 44.340.060
+3.30.3.31.2.17.01.0000 2 17 08 2.01 29.999.000
 Peningkatan Skala Usaha
 Menjadi Usaha Kecil
 Fasilitasi Usaha Mikro
@@ -23606,13 +23439,12 @@ Fasilitasi Pengelolaan
 Perdagangan
 Pembinaan Terhadap
 Pengelola Sarana
-3.30.3.31.2.17.01.0000 3 30 03 2.02 Distribusi Perdagangan 180.000.000 192.416.823
-21.000.000
+3.30.3.31.2.17.01.0000 3 30 03 2.02 Distribusi Perdagangan 180.000.000 192.416.823 21.000.000
 Masyarakat di Wilayah
 Kerjanya
 Pembinaan dan
-3.30.3.31.2.17.01.0000 3 30 03 2.02 01 Pengendalian Pengelola
-120.000.000 132.223.823 0
+3.30.3.31.2.17.01.0000 3 30 03 2.02 01 Pengendalian Pengelola 120.000.000 132.223.823
+0
 Sarana Distribusi
 Perdagangan
 
@@ -23844,13 +23676,12 @@ TAHUN ANGGARAN 2023
 Kode Uraian RKPD (Rp) PPAS (Rp) APBD (Rp)
 Koordinasi dan
 Penyusunan Laporan
-30.000.000 29.842.004 0
-4.01.0.00.0.00.01.0000 4 01 01 2.01 06 Capaian Kinerja dan
+4.01.0.00.0.00.01.0000 4 01 01 2.01 06 Capaian Kinerja dan 30.000.000 29.842.004 0
 Ikhtisar Realisasi Kinerja
 SKPD
 4.01.000.000.01.0000 4 01 01 2.01.07 00 00 0000 74.000.000 73.999.928 24.276.364
-Administrasi Keuangan 13.901.065.267 9.821.219.510
-4.01.0.00.0.00.01.0000 4 01 01 2.02 14.428.414.041
+Administrasi Keuangan 9.821.219.510
+4.01.0.00.0.00.01.0000 4 01 01 2.02 14.428.414.041 13.901.065.267
 Perangkat Daerah
 4.01.000.000.01.0000 4 01 01 2020  14.032.414.041 13.505.205.123 9.510.204.197
 4.01.0000.00.01.0000 4 01 01 2.02 02 0 25 186.000.000 186.000.000 180.000.000
@@ -23903,13 +23734,11 @@ DENGAN PERATURAN DAERAH TENTANG APBD
 TAHUN ANGGARAN 2023
 Kode Uraian RKPD (Rp) PPAS (Rp) APBD (Rp)
 Pengadaan Sarana dan
-226.510.400 64.661.385 0
-4.01.0.00.0.00.01.0000 4 01 01 2.07 10 Prasarana Gedung Kantor
+4.01.0.00.0.00.01.0000 4 01 01 2.07 10 Prasarana Gedung Kantor 226.510.400 64.661.385 0
 atau Bangunan Lainnya
 Pengadaan Sarana dan
-Prasarana Pendukung 0
-350.000.000 0
-4.01.0.00.0.00.01.0000 4 01 01 2.07 11
+Prasarana Pendukung
+4.01.0.00.0.00.01.0000 4 01 01 2.07 11 350.000.000 0 0
 Gedung Kantor atau
 Bangunan Lainnya
 Penyediaan Jasa
@@ -23927,15 +23756,15 @@ Pemeliharaan Barang Milik
 Pemerintahan Daerah
 Penyediaan Jasa
 Pemeliharaan, Biaya
-Pemeliharaan, dan Pajak 839.905.600
-4.01.0.00.0.00.01.0000 4 01 01 2.09 01 547.630.001 1.269.234.000
+Pemeliharaan, dan Pajak
+4.01.0.00.0.00.01.0000 4 01 01 2.09 01 547.630.001 1.269.234.000 839.905.600
 Kendaraan Perorangan
 Dinas atau Kendaraan
 Dinas Jabatan
 Penyediaan Jasa
 Pemeliharaan, Biaya
-Pemeliharaan, Pajak dan 803.942.000
-4.01.0.00.0.00.01.0000 4 01 01 2.09 02 555.952.001 711.692.000
+Pemeliharaan, Pajak dan
+4.01.0.00.0.00.01.0000 4 01 01 2.09 02 555.952.001 711.692.000 803.942.000
 Perizinan Kendaraan Dinas
 Operasional atau
 Lapangan
@@ -23951,12 +23780,13 @@ Sarana dan Prasarana
 Gedung Kantor atau
 Bangunan Lainnya
 Administrasi Keuangan
-dan Operasional Kepala
-4.01.0.00.0.00.01.0000 4 01 01 2.11 366.984.820 525.725.000 386.430.000
+4.01.0.00.0.00.01.0000 4 01 01 2.11 dan Operasional Kepala
+366.984.820 525.725.000 386.430.000
 Daerah dan Wakil Kepala
 Daerah
 Penyediaan Pakaian Dinas
-4.01.0.00.000.01.0000 4 01 01 2.11 02 dan Atribut Kelengkapan 216.984.820 385.725.000 236.430.000
+4.01.0.00.000.01.0000 4 01 01 2.11 02 dan Atribut Kelengkapan 216.984.820
+385.725.000 236.430.000
 Kepala Daerah dan Wakil
 Kepala Daerah
 
@@ -24201,8 +24031,8 @@ Pemeliharaan Barang Milik
 Pemerintahan Daerah
 Penyediaan Jasa
 Pemeliharaan, Biaya
-Pemeliharaan, dan Pajak
-4.02.0.00.0.00.01.0000 4 02 01 2.09 01 268.618.000 268.602.845 186.185.345
+4.02.0.00.0.00.01.0000 4 02 01 2.09 01 Pemeliharaan, dan Pajak
+268.618.000 268.602.845 186.185.345
 Kendaraan Perorangan
 Dinas atau Kendaraan
 Dinas Jabatan
@@ -24348,15 +24178,13 @@ DENGAN PERATURAN DAERAH TENTANG APBD
 TAHUN ANGGARAN 2023
 Kode Uraian RKPD (Rp) PPAS (Rp) APBD (Rp)
 4.02.0.00.0.00.01.0000 4 02 02 2.08 Fasilitasi Tugas DPRD 2.201.482.800 2.201.473.356 1.615.451.523
-0 0 0
-4.020.000.00.01.00 4 02 02 2.06 01 
+4.020.000.00.01.00 4 02 02 2.06 01  0 0 0
 4.02.0.000.0001.0000 4 02 02 2.08 02  0 0 0
-201.482.800 201.473.356 197.974.828
-4.02.0.00.0.00.01.0000 4 02 02 2.08 03 
+4.02.0.00.0.00.01.0000 4 02 02 2.08 03  201.482.800 201.473.356 197.974.828
 4.02.0.0.0.00.01.0000 4. 02. 02. 2. 08 04 00 1907 Fran 2.000.000.000 2.000.000.000 1.417.476.695
 BADAN PERENCANAAN,
-PEMBANGUNAN, 3.664.240.218
-5.01.5.05.0.00.01.0000 7.984.609.330 7.749.110.081
+PEMBANGUNAN,
+5.01.5.05.0.00.01.0000 7.984.609.330 7.749.110.081 3.664.240.218
 PENELITIAN DAN
 PENGEMBANGAN
 UNSUR PENUNJANG
@@ -24489,8 +24317,8 @@ PERENCANAAN,
 5.01.5.05.0.00.01.0000 5 01 02 PENGENDALIAN DAN 790.000.000 789.981.050 335.541.876
 EVALUASI
 PEMBANGUNAN DAERAH
-Penyusunan Perencanaan 305.631.383
-5.01.5.05.0.00.01.0000 5 01 02 2.01 515.000.000 514.998.658
+Penyusunan Perencanaan
+5.01.5.05.0.00.01.0000 5 01 02 2.01 515.000.000 514.998.658 305.631.383
 dan Pendanaan
 5.01.5.05.0.00.01.0000 5 01 02 2.01.03 00000 000 35.000.000 34.999.507 34.503.889
 Koordinasi Pelaksanaan
@@ -24528,7 +24356,8 @@ PROGRAM KOORDINASI
 DAN SINKRONISASI
 5.01.5.05.0.00.01.0000 5 01 03 1.155.000.000 1.154.831.383 424.814.750
 PERENCANAAN
-PEMBANGUNAN DAERAH 3
+PEMBANGUNAN DAERAH
+3
 
 Lampiran VIII : Peraturan Daerah Kabupaten
 Bolaang Mongondow Timur
@@ -24662,13 +24491,13 @@ Pengembangan Inovasi
 5.01.5.05.0.00.01.0000 5 05 02 2.04 375.000.000 374.998.730 64.450.212
 dan Teknologi
 Penelitian,
-Pengembangan, dan 64.450.212
-5.01.5.05.0.00.01.0000 5 05 02 2.04 01 225.000.000 224.999.672
+Pengembangan, dan
+5.01.5.05.0.00.01.0000 5 05 02 2.04 01 225.000.000 224.999.672 64.450.212
 Perekayasaan di Bidang
 Teknologi dan Inovasi
 Diseminasi Jenis, Prosedur
-dan Metode
-5.01.5.05.0.00.01.0000 5 05 02 2.04 03 150.000.000 149.999.058 0
+5.01.5.05.0.00.01.0000 5 05 02 2.04 03 dan Metode
+150.000.000 149.999.058 0
 Penyelenggaraan
 Pemerintahan Daerah
 
@@ -24753,8 +24582,8 @@ Pengadaan Barang Milik
 5.02.0.00.0.00.01.0000 5 02 01 2.07 Daerah Penunjang Urusan 275.000.000 532.736.113 8.283.631
 Pemerintah Daerah
 Pengadaan Sarana dan
-Prasarana Pendukung 8.283.631
-5.02.0.00.0.00.01.0000 5 02 01 2.07 11 275.000.000 532.736.113
+Prasarana Pendukung
+5.02.0.00.0.00.01.0000 5 02 01 2.07 11 275.000.000 532.736.113 8.283.631
 Gedung Kantor atau
 Bangunan Lainnya
 Penyediaan Jasa
@@ -24822,8 +24651,7 @@ Anggaran
 Koordinasi dan
 5.02.0.00.0.00.01.0000 5 02 02 2.02 Pengelolaan 104.893.088.820 104.892.058.820 95.116.965.270
 Perbendaharaan Daerah
-5.02.0.00.0.00.01.0000 5 02 02 2.02 01  104.001.406.790 104.001.406.790 94.838.094.270
-01
+5.02.0.00.0.00.01.0000 5 02 02 2.02 01  01 104.001.406.790 104.001.406.790 94.838.094.270
 Koordinasi, Fasilitasi,
 Asistensi, Sinkronisasi,
 5.02.0.0.0.00.01.0000 5 02 02 2.02 05 Peris, Mentering an 300.000.000 300.000.000 69.401.000
@@ -25148,45 +24976,45 @@ KABUPATEN BOLAANG MONGONDOW TIMUR
 SINKRONISASI PROGRAM, KEGIATAN DAN SUB KEGIATAN PADA RKPD DAN PPAS
 DENGAN PERATURAN DAERAH TENTANG APBD
 TAHUN ANGGARAN 2023
-Kode Uraian RKPD (Rp) PPAS (Rp) APBD (Rp)
+Kode Uraian RKPD (Rp)
+PPAS (Rp) APBD (Rp)
 Pelaksanaan Pengadaan
 ASN
 5.03.5.04.0.00.01.00 5 03 02 2.01 03 p 50.000.000 39.537.538 0
-5.03.5.04.000.01.00 5 03 02. 2.01.04 0 0 350.000.000 349.987.902 393.997.837
+5.03.5.04.000.01.00 5 03 02. 2.01.04 0 0 350.000.000 349.987.902
+393.997.837
 Perumusan Bahan
-5.03.5.04.0.00.01.00 5 03 02 2.01 05 Kebijakan Pemberhentian 15.000.000 14.962.000 0
+5.03.5.04.0.00.01.00 5 03 02 2.01 05 Kebijakan Pemberhentian 15.000.000 14.962.000
+0
 ASN
 Koordinasi Pelaksanaan
-5.03.5.04.0.00.01.00 5 03 02 2.01 06 Administrasi 15.000.000 14.984.856 0
+5.03.5.04.0.00.01.00 5 03 02 2.01 06 Administrasi 15.000.000 14.984.856
+0
 Pemberhentian
-5.03.5.04.000.01.00 5 03 02 2.01.07 Calan Fembermantian 15.000.000 14.975.309 0
-5.03.5.04.000.01.00 5 03 02 2.01 00 d mm cd 20.000.000 13.477.000 0
+5.03.5.04.000.01.00 5 03 02 2.01.07 Calan Fembermantian 15.000.000 14.975.309
+0
+5.03.5.04.000.01.00 5 03 02 2.01 00 d mm cd 20.000.000 13.477.000
+0
 Perumusan Bahan
 5.03.5.04.0.00.01.00 5 03 02 2.01 09 Kebijakan Pengelolaan 15.000.000 14.925.712 0
 Data dan Informasi ASN
 5.03.5.04.0.00.01.00 5 03 02 2.01 10  30.000.000 29.902.301 0
 5.03.5.040.00.01.00 5 03 02 2.01 11 2 ** 30.000.000 29.987.673 0
 Evaluasi Data, Informasi
-20.000.000 19.994.500 0
-5.03.5.04.0.00.01.00 5 03 02 2.01 12 dan Sistem Informasi
+5.03.5.04.0.00.01.00 5 03 02 2.01 12 dan Sistem Informasi 20.000.000 19.994.500 0
 Kepegawaian
-Mutasi dan Promosi ASN 100.000.000 72.815.310 0
-5.03.5.04.0.00.01.00 5 03 02 2.02
+5.03.5.04.0.00.01.00 5 03 02 2.02 Mutasi dan Promosi ASN 100.000.000 72.815.310 0
 5.03.5.04.0.00.01.00 5 03 02 2.02 01 Pengelolaan Mutasi ASN 30.000.000 21.201.136 0
 5.03.5.040.0001.00 5 03 02 2.02 02 2 2***” 35.000.000 24.885.759 0
 5.03.5.04.0.00.01.00 5 03 02 2.02 03 Pengelolaan Promosi ASN 35.000.000 26.728.415 0
-Pengembangan 115.000.000 112.781.576 743.243.332
-5.03.5.04.0.00.01.00 5 03 02 2.03
+Pengembangan
+5.03.5.04.0.00.01.00 5 03 02 2.03 115.000.000 112.781.576 743.243.332
 Kompetensi ASN
-10.000.000 6.660.000 0
-5.03.5.04.000.01.00 5 03 02 2.03 01 
+5.03.5.04.000.01.00 5 03 02 2.03 01  10.000.000 6.660.000 0
 5.03.504.000.01.00 5 03 02 203 04  10.000.000 9.823.937 560.940.000
-10.000.000 9.990.000 0
-5.03.504.000.01.00 5 03 02 203 05 
-10.000.000 9.990.000 0
-5.035.04.000.01.00 5 03 02 203 06 00 00
-5.000.000 4.999.867 182.303.332
-5.03.504.000.01.00 5 03.02.2.03 07 ii Jabaton ASN
+5.03.504.000.01.00 5 03 02 203 05  10.000.000 9.990.000 0
+5.035.04.000.01.00 5 03 02 203 06 00 00 10.000.000 9.990.000 0
+5.03.504.000.01.00 5 03.02.2.03 07 ii Jabaton ASN 5.000.000 4.999.867 182.303.332
 Penyusunan Administrasi
 5.000.000 4.990.515 0
 5.03.5.04.000.01.00 5 03 02 2.03 08 Diklat dan Sertifikasi
@@ -25195,8 +25023,8 @@ Koordinasi dan Kerja Sama
 5.000.000 4.948.200 0
 5,.03.5.04.0.00.01.00 5 03 02 2.03 09 Pelaksanaan Diklat
 Jabatan Fungsional
-5.000.000 6.500.000 0
-5.03.5.01.000.01.00 5 03 02 2.03 10  9
+5.03.5.01.000.01.00 5 03 02 2.03 10  5.000.000 6.500.000 0
+9
 
 Lampiran VIII : Peraturan Daerah Kabupaten
 Bolaang Mongondow Timur
@@ -25268,21 +25096,19 @@ KABUPATEN BOLAANG MONGONDOW TIMUR
 SINKRONISASI PROGRAM, KEGIATAN DAN SUB KEGIATAN PADA RKPD DAN PPAS
 DENGAN PERATURAN DAERAH TENTANG APBD
 TAHUN ANGGARAN 2023
-Kode Uraian RKPD (Rp)
-PPAS (Rp) APBD (Rp)
+Kode Uraian RKPD (Rp) PPAS (Rp) APBD (Rp)
 PROGRAM
-5.03.5.04.0.00.01.00 5 04 02 PENGEMBANGAN 285.604.500 195.212.625
-4.157.986.089
+5.03.5.04.0.00.01.00 5 04 02 PENGEMBANGAN 285.604.500 195.212.625 4.157.986.089
 SUMBER DAYA MANUSIA
-5.03.5.04.0.00.01.00 5 04 02 2.01 Pengembangan
-30.604.500 28.706.000 382.101.014
+Pengembangan
+5.03.5.04.0.00.01.00 5 04 02 2.01 30.604.500 28.706.000 382.101.014
 Kompetensi Teknis
 Penyelenggaraan
 Pengembangan
 Kompetensi Teknis Umum,
 Inti, dan Pilihan bagi
-5.03.5.04.0.00.01.00 5 04 02 2.01 03 Jabatan Administrasi
-13.604.500 12.216.000 382.101.014
+Jabatan Administrasi
+5.03.5.04.0.00.01.00 5 04 02 2.01 03 13.604.500 12.216.000 382.101.014
 Penyelenggara Urusan
 Pemerintahan Konkuren,
 Perangkat Daerah
@@ -25293,8 +25119,8 @@ Pengoordinasian, Fasilitasi,
 Pemantauan, Evaluasi, dan
 Pelaporan Pengembangan
 Kompetensi Teknis Umum,
-5.03.5.04.0.00.01.00 5 04 02 2.01 04 Inti, dan Pilihan bagi
-17.000.000 16.490.000 0
+Inti, dan Pilihan bagi
+5.03.5.04.0.00.01.00 5 04 02 2.01 04 17.000.000 16.490.000 0
 Jabatan Administrasi
 Penyelenggara Urusan
 Pemerintahan Konkuren,
@@ -25302,9 +25128,8 @@ Perangkat Daerah
 Penunjang, dan Urusan
 Pemerintahan Umum
 Sertifikasi, Kelembagaan,
-Pengembangan
-5.03.5.04.0.00.01.00 5 04 02 2.02 255.000.000 166.506.625 3.775.885.075
-Kompetensi Manajerial
+Pengembangan 255.000.000 166.506.625 3.775.885.075
+5.03.5.04.0.00.01.00 5 04 02 2.02 Kompetensi Manajerial
 dan Fungsional
 Penyusunan Kebijakan
 Teknis dan Rencana
@@ -25312,14 +25137,16 @@ Sertifikasi Kompetensi,
 Pengelolaan
 Kelembagaan, Tenaga
 Pengembang Kompetensi,
-5.03.5.04.0.00.01.00 5 04 02 2.02 01 Sumber Belajar, Kerja 20.000.000 19.980.000 0
+20.000.000 19.980.000 0
+5.03.5.04.0.00.01.00 5 04 02 2.02 01 Sumber Belajar, Kerja
 Sama, Pengembangan
 Kompetensi Pimpinan
 Daerah, Jabatan Pimpinan
 Tinggi, Kepemimpinan
 dan Prajabatan, serta
 Jabatan Fungsional
-5.035.04.000.01.00 5 04 02 2.02 05  15.000.000 14.430.000 72.193.559
+15.000.000 14.430.000 72.193.559
+5.035.04.000.01.00 5 04 02 2.02 05 
 Penyelenggaraan
 Pengembangan
 Kompetensi bagi
@@ -25329,8 +25156,8 @@ Fungsional,
 Kepemimpinan, dan
 Prajabatan
 Pembinaan,
-20.000.000 19,995.505 0
-5 00 50 000.01.00 5 00 02 2.02 00 Pengocina, 
+19,995.505 0
+5 00 50 000.01.00 5 00 02 2.02 00 Pengocina,  20.000.000
 Pemantauan, Evaluasi, dan
 
 Lampiran VIII - : Peraturan Daerah Kabupaten
@@ -25749,31 +25576,35 @@ KABUPATEN BOLAANG MONGONDOW TIMUR
 SINKRONISASI PROGRAM, KEGIATAN DAN SUB KEGIATAN PADA RKPD DAN PPAS
 DENGAN PERATURAN DAERAH TENTANG APBD
 TAHUN ANGGARAN 2023
-Kode Uraian RKPD (Rp) PPAS (Rp) APBD (Rp)
+Kode Uraian
+RKPD (Rp) PPAS (Rp) APBD (Rp)
 Pemeliharaan Barang Milik
-7.01.0.00.0.00.03.0000 7 01 01 2.09 Daerah Penunjang Urusan 40.323.000 47.116.540 21.081.150
+7.01.0.00.0.00.03.0000 7 01 01 2.09 Daerah Penunjang Urusan 40.323.000 47.116.540
+21.081.150
 Pemerintahan Daerah
 Penyediaan Jasa
 Pemeliharaan, Biaya
-Pemeliharaan, dan Pajak
-7.01.0.00.0.00.03.0000 7 01 01 2.09 01 37.323.000 44.137.300 21.081.150
+7.01.0.00.0.00.03.0000 7 01 01 2.09 01 Pemeliharaan, dan Pajak
+37.323.000 44.137.300 21.081.150
 Kendaraan Perorangan
 Dinas atau Kendaraan
 Dinas Jabatan
 Pemeliharaan/Rehabilitasi
-7.01.0.00.0.00.03.0000 7 01 01 2.09 09 Gedung Kantor dan 3.000.000 2.979.240 0
+7.01.0.00.0.00.03.0000 7 01 01 2.09 09 Gedung Kantor dan 3.000.000 2.979.240
+0
 Bangunan Lainnya
 PROGRAM
 PEMBERDAYAAN
-7.01.0.00.0.00.03.0000 7 01 03 24.002.000 23.990.000 0
+7.01.0.00.0.00.03.0000 7 01 03 24.002.000 23.990.000
+0
 MASYARAKAT DESA DAN
 KELURAHAN
-Koordinasi Kegiatan
-7.01.0.00.0.00.03.0000 7 01 03 2.01 9.002.000 8.990.000 0
+7.01.0.00.0.00.03.0000 7 01 03 2.01 Koordinasi Kegiatan
+9.002.000 8.990.000 0
 Pemberdayaan Desa
 Peningkatan Partisipasi
-Masyarakat dalam Forum
-7.01.0.00.0.00.03.0000 7 01 03 2.01 01 9.002.000 8.990.000 0
+7.01.0.00.0.00.03.0000 7 01 03 2.01 01 Masyarakat dalam Forum
+9.002.000 8.990.000 0
 Musyawarah Perencanaan
 Pembangunan di Desa
 Koordinasi dan
@@ -25790,33 +25621,26 @@ dan Kelurahan
 KECAMATAN
 7.01.0.00.0.00.04.0000 1.667.503.601 1.675.249.898 1.336.164.384
 MOTONGKAD
-UNSUR KEWILAYAHAN 1.667.503.601 1.675.249.898 1.336.164.384
-7.01.0.00.0.00.04.0000 7
-KECAMATAN 1.667.503.601 1.675.249.898 1.336.164.384
-7.01.0.00.0.00.04.0000 7 01
+7.01.0.00.0.00.04.0000 7 UNSUR KEWILAYAHAN 1.667.503.601 1.675.249.898 1.336.164.384
+7.01.0.00.0.00.04.0000 7 01 KECAMATAN 1.667.503.601 1.675.249.898 1.336.164.384
 PROGRAM PENUNJANG
 URUSAN PEMERINTAHAN
-1.657.503.601 1.667.111.672 1.332.566.422
-7.01.0.00.0.00.04.0000 7 01 01
+7.01.0.00.0.00.04.0000 7 01 01 1.657.503.601 1.667.111.672 1.332.566.422
 DAERAH
 KABUPATEN/KOTA
-Administrasi Keuangan 1.441.358.023 1.225.664.683
-7.01.0.00.0.00.04.0000 7 01 01 2.02 1.247.417.999
+Administrasi Keuangan
+7.01.0.00.0.00.04.0000 7 01 01 2.02 1.247.417.999 1.441.358.023 1.225.664.683
 Perangkat Daerah
-1.221.417.999 1.441.358.023 1.225.664.683
-7.01.000.000.04.0000 7 01 01 202 01 . 
-26.000.000 0 0
-7.01.0000.00.04.0000 7 01 01 202 02 0 1
-Administrasi Kepegawaian 6.660.000 0
-7.01.000.0.00.04.0000 7 01 01 2.05 24.000.000
+7.01.000.000.04.0000 7 01 01 202 01 .  1.221.417.999 1.441.358.023 1.225.664.683
+7.01.0000.00.04.0000 7 01 01 202 02 0 1 26.000.000 0 0
+Administrasi Kepegawaian
+7.01.000.0.00.04.0000 7 01 01 2.05 24.000.000 6.660.000 0
 Perangkat Daerah
 Pengadaan Pakaian Dinas
-24.000.000 6.660.000 0
-7.01.0.00.0.00.04.0000 7 01 01 2.05 02 beserta Atribut
+7.01.0.00.0.00.04.0000 7 01 01 2.05 02 beserta Atribut 24.000.000 6.660.000 0
 Kelengkapannya
-Administrasi Umum 81.280.276 66.205.782
-232.942.614
-7.01.0.00.0.00.04.0000 7 01 01 2.06
+Administrasi Umum
+7.01.0.00.0.00.04.0000 7 01 01 2.06 232.942.614 81.280.276 66.205.782
 Perangkat Daerah
 
 Lampiran VIII : Peraturan Daerah Kabupaten
@@ -26504,49 +26328,38 @@ LAMPIRAN XII
 DAFTAR PENYERTAAN MODAL DAERAH
 DAN INVESTASI DAERAH LAINNYA
 
-LAMPIRAN XII : Peraturan Daerah Kab. Bolaang Mongondow Timur
+LAMPIRAN XII
+: Peraturan Daerah Kab. Bolaang Mongondow Timur
 NOMOR : 07 Tahun 2022
 TANGGAL : 30 Desember 2022
 PEMERINTAH KABUPATEN BOLAANG MONGONDOW TIMUR
 DAFTAR PENYERTAAN MODAL (INVESTASI) DAERAH
 TAHUN ANGGARAN 2023
-nasi
-Jumiah modal Penyer Jumlah Modal
-Dasar hukum Penyertaan Jumlah sisa modal
-Bentuk penyertaan Jumlah yang telah taan yang telah Sisa yang Jumlah modal
-Nama Penyertaan Modal (investasi) yang
-Tahun disertakan Modal disertakan belum (investasi) yang
-modal modal (investasi) penyertaan modal
-NO Penyertaa Badan/Lembaga/ (investasi) disertakan sampai
-(investasi) Daerah sampai tahun tahun sampai dengan disertakan akan di terima
-(investasi) Daerah Daerah Tahun dengan tahun ini
-n Modal Pihak Ketiga
-anggaran lalu lalu tahun ini
-Daerah ini
-6 7 8 9 = 7 + 8 10 = 6. 9 11 12 13 = 9· 12
-4 5
-1 2 ३
-1.000.000
-Bank SulutGo Perda No 3
-1 2013
-Perda No 3 1.000.000.000
-2 2014 Bank SulutGo
-7.000.000.000
-2015 Bank SulutGo Perda No 3
-3
-Saham Bonus 100.000
-2014 Bank SulutGo
-Saham Bonus 100.000
-2015 Bank SulutGo
-Kapitalisasi Deviden 100.000
-4 2016 Bank SulutGo
-Saham Bonus 100.000
-5 2019 Bank SulutGo
-Uang 1.000.000.000
-6 2022 PT. JAMKRIDA
+Dasar hukum Jumiah modal Penyer Jumlah Modal nasi
+Tahun Nama Penyertaan Bentuk penyertaan Jumlah yang telah taan yang telah Penyertaan
+Sisa yang Jumlah sisa modal
+Jumlah modal
+NO Penyertaa Badan/Lembaga/ modal modal (investasi) penyertaan modal disertakan Modal disertakan Modal
+belum (investasi) yang
+Daerah (investasi) (investasi) yang
+n Modal Pihak Ketiga (investasi) (investasi) Daerah sampai tahun tahun sampai dengan disertakan disertakan sampai
+akan di terima
+Daerah anggaran lalu lalu tahun ini Daerah Tahun
+dengan tahun ini
+ini
+1 2 ३ 4 5 6 7 8 9 = 7 + 8
+10 = 6. 9 11
+12 13 = 9· 12
+1 2013 Bank SulutGo Perda No 3 1.000.000
+2 2014 Bank SulutGo Perda No 3 1.000.000.000
+3 2015 Bank SulutGo Perda No 3 7.000.000.000
+2014 Bank SulutGo Saham Bonus 100.000
+2015 Bank SulutGo Saham Bonus 100.000
+4 2016 Bank SulutGo Kapitalisasi Deviden 100.000
+5 2019 Bank SulutGo Saham Bonus 100.000
+6 2022 PT. JAMKRIDA Uang 1.000.000.000
 Dst
-9.001.400.000
-JUMLAH
+JUMLAH 9.001.400.000
  BUFATI BOLAANG MONGONDOW TIMURG
 AM SACHRUL MAMONTO
 
@@ -26763,8 +26576,8 @@ Desa (Rakordes), dan Mini Lokakarya Kecamatan (Rakorcam), Rapat Koerdinasi
 65.425.000
 
 BELANJA
-NO PRIORITAS OPD PELAKSANA/PROGRAM INDIKATOR
-BELANJA BELANJA BELANJA
+NO PRIORITAS OPD PELAKSANA/PROGRAM INDIKATOR BELANJA BELANJA
+BELANJA
 BTT JUMLAH
 OPERASI MODAL TRANSFER
 Koordinasi Perencanaan Bidang Jumlah Rembuk Stunting Kabupaten yang
@@ -26772,20 +26585,17 @@ Pemerintahan dan Pembangunan Manusia terlaksana 13.650.000
 13.650.000
 Koordinasi Perencanaan Bidang Jumlah kegiatan pelaksanaan aksi
 Pemerintahan dan Pembangunan Manusia konvergensi dan penyusunan dokumen
-perencanaan pembangunan daerah bidang 51.775.000
+51.775.000
+perencanaan pembangunan daerah bidang
 pembangunan manusia 51.775.000
-3 DINAS PEKERJAAN UMUM 2.043.000.000
-2.043.000.000
+3 DINAS PEKERJAAN UMUM 2.043.000.000 2.043.000.000
 Pengelolaan dan Pengembargan Sistem
-Penyediaan Air Minum(SPAM) di Daerah Jumlah Sambungan Rumah 800.000.000,00
-800.000.000
+Penyediaan Air Minum(SPAM) di Daerah Jumlah Sambungan Rumah 800.000.000,00 800.000.000
 Kabupaten/Kota
 Pengelolaan dan Pengembargan Sistem
-Air Limbah Domestik dalam Daerah Rumah Tinggal Layak Bersanitasi 1.243.000.000,00
-1.243.000.000
+Air Limbah Domestik dalam Daerah Rumah Tinggal Layak Bersanitasi 1.243.000.000,00 1.243.000.000
 Kabupateni/Kota
-4 DINAS KESEHATAN 1.583.939.948
-1.583.939.948
+4 DINAS KESEHATAN 1.583.939.948 1.583.939.948
 Pengelolaan Pelayanan Kesehatan Gizi Cakupan remaja mendapat tablet tambah
 Masyarakat darah
 Pengelolaan Pelayanan Kesehatan Gizi Presentase ibu hamil kekurangan gizi
@@ -26799,8 +26609,7 @@ Masyarakat makaan tambahan
 Pengelolaan Pelayanan Kesehatan
 Presentase Desa Stop BABS
 Lingkungan
-Pengelolaan Pelayanan Promosi Kesehatan Jumlah Desa ynag melaksanakan PHBS 365.864.948,00
-365.864.948
+Pengelolaan Pelayanan Promosi Kesehatan Jumlah Desa ynag melaksanakan PHBS 365.864.948,00 365.864.948
 Jumlah Keluarga yang Mengikuti
 Penumbuhan Kesadaran Keluarga dalam
 Pengelolaan Pelayanan Kesehatan
@@ -26816,12 +26625,11 @@ Penyelenggaraan Promosi Kesehatan dan
 Promosi Kesehatan dan Gezakan Hidup
 Gerakan Hidup Bersih dan Sehat
 Bersih dan Sehat
-5 DINAS PERTANIAN 1.178.335.198
-1.178.335.198
+5 DINAS PERTANIAN 1.178.335.198 1.178.335.198
 Pelaksanaan Pencapaian Aspek Konsumsi
 Jumlah Keluarga yang Mengikuti
-Pangan Perkapita/tahun sesuai dengan 1.178.335.198 27.133.340,00
-Peningkatan Ketahanan Pangan Keluarga 1.205.468.538
+Pangan Perkapita/tahun sesuai dengan 1.178.335.198 27.133.340,00 1.205.468.538
+Peningkatan Ketahanan Pangan Keluarga
 BUPATI BOLAANG MONGONDOW TIMUR 
 SAM SA MONTO
 ONDO

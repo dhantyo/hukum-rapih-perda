@@ -614,10 +614,8 @@ Ha % Ha % Ha Ha % Ha % Ha
 62,7604
 2 Bergas Kidul - 25,80 8,3083 2,44 2,1830 0,64 0,1950 0,06 98,5800 28,94 340,6398
 87,8937
-3 Karangjati 25,75 4,0917 1,32 10,4500 3,37 3,2687 1,05 91,5330 29.49 310,4099
-73,7226
-4 Klepu 21,73 6,3330 7,65 0,6667 0,14 0,0750 0,02 108,2000 23,25 465,3376
-101,1253
+3 Karangjati 73,7226 25,75 4,0917 1,32 10,4500 3,37 3,2687 1,05 91,5330 29.49 310,4099
+4 Klepu 101,1253 21,73 6,3330 7,65 0,6667 0,14 0,0750 0,02 108,2000 23,25 465,3376
 5 Ngempon 21,78 13,4500 1,36 0,9687 0,56 0,1250 0,07 52,8200 30,06 175,7049
 38,2763
 6 Wujit 33,24 1,9750 1,6583 1,14 57,9600 35,74 145,3960
@@ -730,8 +728,7 @@ paten
 5. Ngempon 1,070 2,335 515 2,210 - 3,120 9,250
 6. Wujil 400 5,975 700 7,075
 7. Diwak 1,620 2,920 4,540
-3.385 6.440 18.115 515 2 27.385 4.320 16.085 76,245
-Jumlah
+Jumlah 3.385 6.440 18.115 515 2 27.385 4.320 16.085 76,245
 Sumber : Perhitungan Curvimeter dalam Peta Skala 1 : 20.000 dan Monografi Desa
 desa Tahun 1988
 Keterangan: Ratio diperoleh dari hasil bagi antara panjang jalan ( Km ) dengan luas
@@ -784,14 +781,11 @@ TABEL NO. 9 : Fasililtas Kesehatan di Wilayah Pengamatan Penatapan Batas
 Wilayah Kota Kecamatan Klepu tahun 1988.
 No. Desa Puskesmas Rumah Dokter Bidan Perawat Dukun Bayi
 Bersalin
-4
-1. Bergas Lor
-5 3
-2. Bergas Kidul
+1. Bergas Lor 4
+2. Bergas Kidul 5 3
 3. Karangjati 1 2 1 3 3
 4. Klepu 3
-1 1
-- 5. Ngempon
+- 5. Ngempon 1 1
 6. Wujil
 7. Diwak
 Jumlah 1 1 2 9 14
@@ -904,8 +898,7 @@ Perincian Kepadatan Penduduk dapat dilihat pada Tabel 12, 13 berikut ini :
 TABEL NO. 12 : Kepadatan Kotor Penduduk Wilayah Pengamatan Penetapan Batas
 Wilayah Kota Kecamatan Klepu Tahun 1988 .
 LUAS
-KELURAHAN/ JUMLAH PENDUDUK KEPADATAN PENDUDUK
-WILAYAH
+KELURAHAN/ WILAYAH JUMLAH PENDUDUK KEPADATAN PENDUDUK
 NO DESA JIWA JIWA / HA
 (Ha)
 1. Bergas Lor 206,78 3.250 16
@@ -943,34 +936,26 @@ Untuk melihat komposisi penduduk menurut kelompok umur dapat dilihat pada tabe!
 
 TABELNO, 14 : Perbandingan antara jumiah penduduk Usia Produktif
 Jumlah Penduduk Desa
-No. Kelompok Umur Bergas Lor
-Bergas Kidul Karangjati Klepu Ngempon Wujil Diwak
-L/P L/P L/P LP LP
-LIP L/P
-1. 0 - 4 456 636 710 445
-573 336 166
-2. 5 - 9 487 596 497 267
-449 270 90
-3. 10 - 14 333 456 372 258
-624 268 77
-4. 15 - 19 379 375 380
-487 311 271 56
-5. 20 - 24 342 304 391 273
-780 264 55
-6. 25 - 29 349. 272 383 276
-550 230 102
-7. 30 - 39 291 292 628 280
-414 274 54
-8. 40 - 49 267 308 462 187
-438 227 44
-9. 50 - 59 331 293 280 163 194
-252 28
-10. 60 104 303 107 97
-214 116 12
-Jumlah 3,250 3,835 4,210 4,781. 2,557 2,452
-684
-25
-Sumber : Monografi Desa - desa Tahun 1988
+No. Kelompok Umur Bergas Lor Bergas Kidul Karangjati Klepu Ngempon Wujil Diwak
+L/P L/P L/P LP LP LIP L/P
+1. 0 - 4 456 636 710 445 336 166
+573
+2. 5 - 9 487 596 497 267 270 90
+449
+3. 10 - 14 333 456 372 258 268 77
+624
+4. 15 - 19 379 375 380 487 311 271 56
+5. 20 - 24 342 304 391 273 264 55
+780
+6. 25 - 29 349. 272 383 550 276 230 102
+7. 30 - 39 291 292 628 280 274 54
+414
+8. 40 - 49 267 308 462 187 227 44
+438
+9. 50 - 59 331 293 280 252 163 194 28
+10. 60 104 303 107 214 97 116 12
+Jumlah 3,250 3,835 4,210 4,781. 2,557 2,452 684
+25 Sumber : Monografi Desa - desa Tahun 1988
 
 Pada Tabel 14 tersebut diatas dapat diketahui perbedaan antara usia produktif dengan
 usia non produklif sebagaimana Tabel 15 berikut ini :

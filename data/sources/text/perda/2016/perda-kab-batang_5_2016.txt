@@ -2121,10 +2121,8 @@ Utama 161.280 40.720 202.000
 VIP 167.040 41.960 209.000
 VVIP 82.800 43.200 126.000
 47. 74
-112.000 28.000 140.000
-Kelas ill
-116.480 29.520 146.000
-Kelas li
+Kelas ill 112.000 28.000 140.000
+Kelas li 116.480 29.520 146.000
 2
 
 Kelas | 120.960 30.540 151.500
@@ -2321,8 +2319,7 @@ VVIP 11.660 3.340 15.000
 Kelas ili 33.550 10.950 44.500
 Kelas il 79.920 12.080 92.000
 Kelas i 46.290 13.710 60.000
-53.360 14.140 67.500
-Utama
+Utama 53.360 14.140 67.500
 VIP 60.430 15.070 75.500
 VVIP 67.500 15.500 83.000
 75. N51
@@ -2639,8 +2636,7 @@ VIP 79.200 52.800 132.000
 IVVIP 88.800  59.200 148.000
 C. Sedang
 Kelas ill 73.500 49.000 122.500
-75.900 50.600 126.500
-Kelas li
+Kelas li 75.900 50.600 126.500
 Kelas i 102.000 68.000 170.000
 Utama 116.400 77.600 194.000
 ViP 130.500  87.000 217.500
@@ -2649,22 +2645,16 @@ D. Besar
 Kelas Ill 102.900 68.600 171.500
 Kelas li 106.800 71.200 178.000
 Kelas i 143.400 95.600 239.000
-163.800 109.200 273.000
-|Utama
-183.900 122.600 306.500
-VIP
+|Utama 163.800 109.200 273.000
+VIP 183.900 122.600 306.500
 VVIP 205.800 137.200 343.000
 E. |Khusus
 Kelas III 132.600 88.400 221.000
 Kelas it 137.100 91.400  228.500
-184.200 122.800 307.000
-Kelas !
-210.600 140.400 351.000
-Utama
-236.700 157.800 394.500
-VIP
-265.200 176.800  442.000
-VVIP
+Kelas ! 184.200 122.800 307.000
+Utama 210.600 140.400 351.000
+VIP 236.700 157.800 394.500
+VVIP 265.200 176.800  442.000
 F ICanggih
 
 Kelas III 383.700 255.800 639.500
@@ -2791,8 +2781,7 @@ B. Mediko Legal
 Pembongkaran Jenazah, tambahan per km untuk Jarak >
 10 km 8.750 3.750 12.500
 Surat Keterangan Rumah Sakit 2.500 21.500 24.000
-34.300 23.200 57.500
-|Visum et Repertum
+|Visum et Repertum 34.300 23.200 57.500
 |Keterangan;
 
 1. Tarif per kali tindakan, kecuali penitipan jenazah adalah tarif penitipan jenazah per hari
@@ -3500,8 +3489,7 @@ Non-kelas 35.000 35.000 70.000
 PERINATOLOGI
 Kelas ill 2.000 5.000 7.000
 Kelas Il 3.000 8.000 11.000
-5.000 16.000 21.000
-Kelas I
+Kelas I 5.000 16.000 21.000
 ८ ทา ไ 10 กก 1 25 ՈՈ I
 
 11
@@ -3983,8 +3971,7 @@ Utama 28.000 30.000 58.000
 VIP 28.000 34.000 62.000
 VVIP 28.000 38.000 66.000
 D. Prosedur Terapi Ringan
-42.000 33.000 75.000
-non-rawat inap
+non-rawat inap 42.000 33.000 75.000
 Kelas III 42.000 28.000 70.000
 42.000 | 33.000  75.000 
 
@@ -4618,8 +4605,7 @@ VVIP 17.000 4.000 21.000
 Kelas III 122.000 31.000 153.000
 Kelas il 134.000 33.000 167.000
 Kelas I 145.000 36.000 181.000
-157.000 39.000 196.000
-Utama
+Utama 157.000 39.000 196.000
 VIP 168.000 42.000 210.000
 VVIP 180.000 45.000 225.000
 | 69. LPASE
@@ -4685,18 +4671,14 @@ Utama 20.000 5.000 25.000
 VIP 21.000 5.000 26.000
 VVIP 23.000 6.000 29.000
 78. PEWARNAAN JAMUR
-12.000 4.000 16.000
-Kelas III
+Kelas III 12.000 4.000 16.000
 Kelas li 12.000 5.000 17.000
 Kelas I 13.000 6.000 19.000
-13.000 7.000 20.000
-Utama
+Utama 13.000 7.000 20.000
 VIP 14.000 8.000 22.000
-14.000 9.000 23.000
-VVIP
+VVIP 14.000 9.000 23.000
 79. PREPARAT MALARIA
-32.000 8.000 40.000
-Kelas III
+Kelas III 32.000 8.000 40.000
 |Kelas il 33.000 8.000 41.000
 
 2
@@ -4761,8 +4743,7 @@ VVIP 10.000 4.000 14.000
 Kelas III 48.000 12.000 60.000
 Kelas I 50.000 13.000 63.000
 Kelas i 52.000 13.000 65.000
-54.000 13.000 67.000
-Utama
+Utama 54.000 13.000 67.000
 VIP 56.000 14.000 70.000
 IVVIP 58.000 14.000 72.000
 89. Secret telinga
@@ -5153,8 +5134,7 @@ Stik Warna 900 300 1.200
 Stik Putih 900 300 1.200
 Karden Besar 6.300 2.200 8.500
 Perlak 4.700 1.600 6.300
-Khusus (per kg) 3.200  1.100  4.300
-I
+Khusus (per kg) I 3.200  1.100  4.300
 1. Tarif per lembar jenis cucian, kecuali jenis barang cucian yang belum tercantum di atas menggunakan tarif
 khusus per kilogram berat cucian kotor kering
 2. Layanan Laundry di atas adalah untuk umum dan pasien RS
@@ -5210,75 +5190,54 @@ STRUKTUR DAN BESARNYA TARIF RETRIBUSI PELAYANAN KESEHATAN DI PUSKESMAS
 JASA JASA TARIP
 NO JENIS PELAYANAN
 SARANA PELAYANAN (Rp)
-2 3
-1
+1 2 3
 I. PELAYANAN KESEHATAN DASAR DI PUSKESMAS
 A . Non Tindakan
 1. Umum 5.000 5.000 10.000
-15.000 15.000 30.000
-2. Spesialis (BLUD)
+2. Spesialis (BLUD) 15.000 15.000 30.000
 B. Tindakan
 1 Pelayanan Gawat darurat 12.500 12.500 25.000
 II. PELAYANAN RAWAT INAP PUSKESMAS
 <Tidak termasuk obat kecuali obat dari UPTD kefarmasian>
-12.500 12.500 25.000
-A. Pelayanan Gawat darurat
+A. Pelayanan Gawat darurat 12.500 12.500 25.000
 B. Zaal 30.000 20.000 50.000
 C. Kelas II 36.000 24.000 60.000
 D Kelas I 45.000 30.000 75.000
 III. PELAYANAN TINDAKAN KHUSUS
 A. Pertolongan pertama pada Kecelakaan
 1 Jahit luka :
-10.000 15.000 25.000
-a. 1-5 jahitan
+a. 1-5 jahitan 10.000 15.000 25.000
 b. Jahitan > 5 (dihitung per jahitan) 3.000 7.000 10.000
 2 Pemasangan Bidai 10.000 20.000 30.000
-10.000 10.000 20.000
-3 Pelepasan Bidai
+3 Pelepasan Bidai 10.000 10.000 20.000
 B. Tindakan Medik Ringan
-5.000 5.000 10.000
-1 Tindik daun telinga (perlubang tindik)
+1 Tindik daun telinga (perlubang tindik) 5.000 5.000 10.000
 2 Incisi 10.000 10.000 20.000
-Pengambilan Corpus Alineum 12.500 12.500 25.000
-3
-7.500 7.500 15.000
-4 Pengambilan Serumen per telinga
-5.000 5.000 10.000
-5 Pelepasan Jahitan
+3 Pengambilan Corpus Alineum 12.500 12.500 25.000
+4 Pengambilan Serumen per telinga 7.500 7.500 15.000
+5 Pelepasan Jahitan 5.000 5.000 10.000
 5 Pemasangan atau Pelepasan Catheter (tidak termasuk alat 10.000 10.000 20.000
 6 Pemasangan infus :
-5.000 10.000 15.000
-a. Dewasa
+a. Dewasa 5.000 10.000 15.000
 b. Anak 7.500 12.500 20.000
-5.000 5.000 10.000
-7 Pergantian Verban / medikasi ringan
-10.000 20.000 30.000
-8 Punksi
-15.000 15.000 30.000
-9 Biopsi
-15.000 25.000 40.000
-10 Nebulizer
-10.000 30.000 40.000
-11 Debridement / medikasi luka dengan penyulit
-5.000 10.000 15.000
-12 Aspirasi Bula
+7 Pergantian Verban / medikasi ringan 5.000 5.000 10.000
+8 Punksi 10.000 20.000 30.000
+9 Biopsi 15.000 15.000 30.000
+10 Nebulizer 15.000 25.000 40.000
+11 Debridement / medikasi luka dengan penyulit 10.000 30.000 40.000
+12 Aspirasi Bula 5.000 10.000 15.000
 C. Tindakan Medik Sedang
-60.000 115.000 175.000
-1 Tindakan pengambilan benjolan (tumor) bawah kulit
+1 Tindakan pengambilan benjolan (tumor) bawah kulit 60.000 115.000 175.000
 (lypoma, kista, ganglion, klavus, dll)
 2 Sunat/Sirkumsisi
-75.000 175.000 250.000
-a. Oleh dokter
-75.000 100.000 175.000
-b. Oleh paramedis
-15.000 25.000 40.000
-3 Exterpasi kuku
+a. Oleh dokter 75.000 175.000 250.000
+b. Oleh paramedis 75.000 100.000 175.000
+3 Exterpasi kuku 15.000 25.000 40.000
 
 JASA JASA TARIP
 INO JENIS PELAYANAN
 SARANA PELAYANAN (Rp)
-2 3
-1
+1 2 3
 D. Tindakan Medik Berat
 1 tindakan vena Sectie 40.000 60.000 100.000
 2 Operasi Katarak (berikut lensa) 1.500.000 500.000 2.000.000
@@ -5291,83 +5250,48 @@ E. Tindakan Pelayanan Gigi
 4 grinding 10.000 10.000 20.000
 5 Pencabutan gigi sulung dengan topical anasthesi 12.500 12.500 25.000
 6 Pencabutan gigi sulung dengan Injeksi 17.500 17.500 35.000
-25.000 25.000 50.000
-7 Pencabutan gigi tetap
+7 Pencabutan gigi tetap 25.000 25.000 50.000
 8 Pencabutan gigi tetap dengan komplikasi fraktur 40.000 60.000 100.000
-80.000 120.000 200.000
-9 Incisi Intra/Extra Oral
-17.500 17.500 35.000
-10 Kuretase Dry Socket
-20.000 40.000 60.000
-11 Splinting
-20.000 40.000 60.000
-12 Pembongkaran gigi palsu
+9 Incisi Intra/Extra Oral 80.000 120.000 200.000
+10 Kuretase Dry Socket 17.500 17.500 35.000
+11 Splinting 20.000 40.000 60.000
+12 Pembongkaran gigi palsu 20.000 40.000 60.000
 F. Tindakan Pelayanan Mata
 1 Hordeollum 40.000 40.000 80.000
-125.000 125.000 250.000
-2 Pterigium
-5.000 10.000 15.000
-3 Ganti Verban, cuci mata
-15.000 15.000 30.000
-4 Epilasi Cillia
+2 Pterigium 125.000 125.000 250.000
+3 Ganti Verban, cuci mata 5.000 10.000 15.000
+4 Epilasi Cillia 15.000 15.000 30.000
 5 Fluorosenci test 7.500 7.500 15.000
-7.500 7.500 15.000
-6 Hecting off
-7.500 7.500 15.000
-7 Irigasi
-15.000 15.000 30.000
-8 Corpus Allineum
+6 Hecting off 7.500 7.500 15.000
+7 Irigasi 7.500 7.500 15.000
+8 Corpus Allineum 15.000 15.000 30.000
 9 Koreksi Visus 15.000 15.000 30.000
 G. Tindakan Penunjang Diagnostik
-27.500 12.500 40.000
-1 Darah rutin
-10.000 5.000 15.000
-2 Urine rutin
-10.000 10.000 20.000
-3 Bakteri Tahan Asam (BTA)
-12.500 7.500 20.000
-4 Faeces rutin
-28.000 7.000 35.000
-5 Kultur test tahan asam
-28.000 7.000 35.000
-6 Biakan non tahan asam
-17.500 7.500 25.000
-7 Faal Paru
-100.000 50.000 150.000
-8 Mantoux
-7.000 3.000 10.000
-9 Hb Sahli
-20.000 5.000 25.000
-10 Hb Photometer
-17.500 7.500 25.000
-11 Haematokrit
-7.000 3.000 10.000
-12 Mallaria
-7.000 3.000 10.000
-13 Fillaria
-7.000 3.000 10.000
-14 Golongan darah
+1 Darah rutin 27.500 12.500 40.000
+2 Urine rutin 10.000 5.000 15.000
+3 Bakteri Tahan Asam (BTA) 10.000 10.000 20.000
+4 Faeces rutin 12.500 7.500 20.000
+5 Kultur test tahan asam 28.000 7.000 35.000
+6 Biakan non tahan asam 28.000 7.000 35.000
+7 Faal Paru 17.500 7.500 25.000
+8 Mantoux 100.000 50.000 150.000
+9 Hb Sahli 7.000 3.000 10.000
+10 Hb Photometer 20.000 5.000 25.000
+11 Haematokrit 17.500 7.500 25.000
+12 Mallaria 7.000 3.000 10.000
+13 Fillaria 7.000 3.000 10.000
+14 Golongan darah 7.000 3.000 10.000
 15 faal Hati
-10.000 5.000 15.000
-a. SGOT
-10.000 5.000 15.000
-b. SGPT
-10.000 5.000 15.000
-16 Faal Ginjal/Protein total
-15.000 5.000 20.000
-17 Asam Urat
-10.000 5.000 15.000
-18 Gula Darah
-20.000  5.000 25.000
-19 Cholesterol Total
-40.000 10.000 50.000
-20 HDL
-40.000 10.000 50.000
-21 LDL
-16.000 9.000 25.000
-22 Trigliseride
-10.000 5.000 15.000
-23 Ureum
+a. SGOT 10.000 5.000 15.000
+b. SGPT 10.000 5.000 15.000
+16 Faal Ginjal/Protein total 10.000 5.000 15.000
+17 Asam Urat 15.000 5.000 20.000
+18 Gula Darah 10.000 5.000 15.000
+19 Cholesterol Total 20.000  5.000 25.000
+20 HDL 40.000 10.000 50.000
+21 LDL 40.000 10.000 50.000
+22 Trigliseride 16.000 9.000 25.000
+23 Ureum 10.000 5.000 15.000
 
 JASA JASA TARIP
 INO JENIS PELAYANAN
@@ -5391,11 +5315,9 @@ SARANA PELAYANAN (Rp)
 39 Protein Urin 5.000 5.000 10.000
 H. Tindakan KIA
 1 Pemasangan IUD 25.000 75.000 100.000
-25.000 75.000 100.000
-2 Pelepasan IUD
+2 Pelepasan IUD 25.000 75.000 100.000
 3 Kontrol IUD 5.000 15.000 20.000
-25.000 75.000 100.000
-4 Pemasangan Implant
+4 Pemasangan Implant 25.000 75.000 100.000
 5 Pencabutan Implant 25.000 75.000 100.000
 6 Pap Smear 35.000 65.000 100.000
 7 IVA Test 10.000 40.000 50.000
@@ -5407,32 +5329,22 @@ I. Tindakan Persalinan
 4 Pelayanan tindakan pasca persalinana di Puskesmas 8.750 166.250 175.000
 5 pelayanan pra rujukan pada komplikasi kebidanan dan 6.250 118.750 125.000
 neonatal
-6.250 118.750 125.000
-6 Kegawatan Neonatal
+6 Kegawatan Neonatal 6.250 118.750 125.000
 IV. PELAYANAN LAIN-LAIN
 A. Penggunaan Oxygen
-25.000 5.000 30.000
-1 Penggunaan O2 per strip (liter)
+1 Penggunaan O2 per strip (liter) 25.000 5.000 30.000
 B. Visum et Repertum
-20.000 30.000 50.000
-1 Untuk Visum Luar
+1 Untuk Visum Luar 20.000 30.000 50.000
 C. Pengurusan Jenazah
-50.000 50.000 100.000
-1 Perawatan Jenazah
+1 Perawatan Jenazah 50.000 50.000 100.000
 D. Pelayanan Sewa Ambulance/Mobil Pusling
-30.000 30.000 60.000
-1 Jarak s/d. 10 km
-5.000 5.000 10.000
-2 Jarak > 10 km (per kilometer)
-5.000 5.000 10.000
-3 Biaya tunggu kendaraan (dihitung bila lebih dari 2 jam)
-50.000 50.000 100.000
-4 Pelayanan sewa mobil jenazah dalam Kota
-500.000 500.000 1.000.000
-5 Pelayanan sewa mobil jenazah luar kota s/d 100km
+1 Jarak s/d. 10 km 30.000 30.000 60.000
+2 Jarak > 10 km (per kilometer) 5.000 5.000 10.000
+3 Biaya tunggu kendaraan (dihitung bila lebih dari 2 jam) 5.000 5.000 10.000
+4 Pelayanan sewa mobil jenazah dalam Kota 50.000 50.000 100.000
+5 Pelayanan sewa mobil jenazah luar kota s/d 100km 500.000 500.000 1.000.000
 E. Pengujian Kesehatan
-3.000 7.000 10.000
-1 Kir Kesehatan Umum
+1 Kir Kesehatan Umum 3.000 7.000 10.000
 2 Kir Kesehatan Calon Haji di Puskesmas 7.500 22.500 30.000
 
 JASA JASA TARIP
@@ -5447,8 +5359,7 @@ F. Visite
 G. Surat keterangan cuti hamil 3.000 7.000 10.000
 H. Home Visite
 1 Dokter 100.000 100.000
-70.000 70.000
-2 Perawat/Bidan
+2 Perawat/Bidan 70.000 70.000
 BUPATI BATANG,
 YOYOK RIYO SUDIBYO
 
