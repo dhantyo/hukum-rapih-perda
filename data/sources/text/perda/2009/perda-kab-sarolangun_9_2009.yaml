@@ -6,13 +6,13 @@ bpk_url: https://peraturan.bpk.go.id/Download/255492/499.%20perda-no-09-tahun-20
 sha256: 96c9d649c5913bed4a7ad5405704eb4236c9a98426841cd1b80129950c64b88d
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 33
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
-    27, 28, 29, 30, 31, 32, 33]
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 21, 23, 24, 25, 26, 27, 28,
+    29, 30, 31, 32, 33]
   head_cut: []
   edge_rows: {}
 quality:

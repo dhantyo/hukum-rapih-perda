@@ -6,15 +6,21 @@ bpk_url: https://peraturan.bpk.go.id/Download/79558/Perda%204%20tahun%202005.pdf
 sha256: ab30ad16725d86589c0f2e3451ef1d9ad9ccad22d5502aa2aca47f3ad53f5e05
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7]
+  head_cut: []
+  edge_rows: {}
 quality:
-  words: 0
-  known: 0.0
+  words: 1623
+  known: 0.978
   low_pages: []
   doubtful_pages: []
   blank_pages: []
   maps: []
   languages: {}
-verdict: bad
-problems: [no text read]
+verdict: ok
+problems: []

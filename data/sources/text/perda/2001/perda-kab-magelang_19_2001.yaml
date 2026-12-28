@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/405955/Perda%2019%202001-OCR.pdf
 sha256: e345fc4c261295afe42910856adba651939c967f01430cd0d22bc9ab9adf0345
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 25
 ocr:
   engine: indra

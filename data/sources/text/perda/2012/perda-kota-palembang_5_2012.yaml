@@ -6,13 +6,19 @@ bpk_url: https://peraturan.bpk.go.id/Download/1144/PERDA-KOTA-PALEMBANG-NO.5-TH-
 sha256: 1864682551f68a035ea1dab7d14a95a2d5b16894ffac932cf222728fc46c6191
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 16
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+  head_cut: []
+  edge_rows: {}
 quality:
-  words: 32
-  known: 1.0
+  words: 3238
+  known: 0.983
   low_pages: []
-  doubtful_pages: []
+  doubtful_pages: [15]
   blank_pages: []
   maps: []
   languages: {}
