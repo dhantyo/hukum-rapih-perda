@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/85873/Perda%20No.%2015%20Tahun%202
 sha256: 4b3e50f0918d963d7b6c4be8c93ee2602adbd6f22b6933544d717d56d0a1b6f1
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 8
+sheets: {1: 37, 2: 51, 3: 57, 4: 47, 5: 47, 6: 46, 7: 36, 8: 45}
 quality:
   words: 3716
   known: 0.993

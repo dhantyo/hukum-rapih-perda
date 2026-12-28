@@ -6,8 +6,10 @@ bpk_url: https://peraturan.bpk.go.id/Download/140753/PERDA%20NO%2006%20TAHUN%202
 sha256: b5a8dd39a0218357644a902b0107d0dcdd69922123957ac75a8aa75095cbc983
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 17
+sheets: {1: 46, 2: 43, 3: 23, 5: 41, 6: 46, 7: 49, 8: 39, 10: 41, 11: 44, 12: 49, 13: 29, 15: 42, 16: 43,
+  17: 42}
 ocr:
   engine: indra
   version: 1

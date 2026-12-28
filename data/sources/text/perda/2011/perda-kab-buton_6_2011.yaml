@@ -6,8 +6,10 @@ bpk_url: https://peraturan.bpk.go.id/Download/1833/Perda%20Buton%20No.06%20Tahun
 sha256: 3655cabd0d6b40be986df2713a53c42e531dacaa657996f6781900d0d1d768e1
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 19
+sheets: {1: 26, 2: 34, 3: 25, 4: 36, 5: 35, 6: 33, 7: 29, 8: 27, 9: 30, 10: 32, 11: 33, 12: 31, 13: 34,
+  14: 31, 15: 28, 16: 29, 17: 22, 18: 17, 19: 17}
 quality:
   words: 5903
   known: 0.993

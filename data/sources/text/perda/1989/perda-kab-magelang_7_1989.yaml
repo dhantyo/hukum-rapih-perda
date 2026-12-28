@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/415972/Perda%209%20Th%201989.pdf
 sha256: 109c1ed465a770053ab61ac5208200880036403a37fdd7beff608152fb1e26b4
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 11
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11]
+  pages: [2, 4, 5, 7, 11]
   head_cut: []
   edge_rows: {}
 quality:

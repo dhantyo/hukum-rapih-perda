@@ -6,13 +6,19 @@ bpk_url: https://peraturan.bpk.go.id/Download/102894/RAPERDA%20LAGU%20MARS%20DAE
 sha256: 0d819f0a2e2f20fb95b8982dba118d1067b3629239d569170fef095cda7bb480
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 7
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 5, 7]
+  head_cut: []
+  edge_rows: {}
 quality:
-  words: 541
-  known: 0.939
-  low_pages: []
-  doubtful_pages: []
+  words: 549
+  known: 0.931
+  low_pages: [7]
+  doubtful_pages: [1, 7]
   blank_pages: []
   maps: []
   languages: {}
@@ -23,5 +29,5 @@ checked:
   read: [2, 3, 4, 6]
   unreadable: []
   edge_rows: {}
-verdict: ok
-problems: []
+verdict: poor
+problems: ['page 7: under 70% of its words known']

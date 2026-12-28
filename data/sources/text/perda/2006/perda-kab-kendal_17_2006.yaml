@@ -6,8 +6,10 @@ bpk_url: https://peraturan.bpk.go.id/Download/289319/PERDA%20NO.%2017%20TAHUN%20
 sha256: 765eb22002f3dc87027c7767a340b6e80c7b701e78ea4c2d222501f740270f4a
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 23
+sheets: {2: 28, 3: 29, 4: 24, 5: 28, 6: 28, 7: 25, 8: 22, 9: 24, 10: 29, 11: 27, 13: 26, 14: 26, 15: 24,
+  16: 25, 17: 26, 18: 27, 20: 22, 21: 27, 22: 26}
 ocr:
   engine: indra
   version: 1

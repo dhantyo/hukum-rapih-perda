@@ -622,23 +622,17 @@ Ke 2 ..
 PPTK
 ..]
 NIP.
-II. Tiba di Berangkat dari
-1..
+II. Tiba di Berangkat dari 1..
 Pada Tanggal Ke :.
-Kepala, Pada Tanggal
-:...
+Kepala, Pada Tanggal :...
 Kepala
 III. Tiba di 1.. Berangkat dari
 Pada Tanggal Ke
-Kepala, Pada Tanggal
-:.
+Kepala, Pada Tanggal :.
 Kepala
-IV. Tiba di Berangkat dari
-:.
-Pada Tanggal :.. Ke
-1...
-Kepala, Pada Tanggal
-1..
+IV. Tiba di Berangkat dari :.
+Pada Tanggal :.. Ke 1...
+Kepala, Pada Tanggal 1..
 Kepala
 V. Tiba kembali di :
 Pada Tanggal
@@ -813,23 +807,17 @@ Ke 2 ..
 PPTK
 ..]
 NIP.
-II. Tiba di Berangkat dari
-1..
+II. Tiba di Berangkat dari 1..
 Pada Tanggal Ke :.
-Kepala, Pada Tanggal
-:...
+Kepala, Pada Tanggal :...
 Kepala
 III. Tiba di 1.. Berangkat dari
 Pada Tanggal Ke
-Kepala, Pada Tanggal
-:.
+Kepala, Pada Tanggal :.
 Kepala
-IV. Tiba di Berangkat dari
-:.
-Pada Tanggal :.. Ke
-1...
-Kepala, Pada Tanggal
-1..
+IV. Tiba di Berangkat dari :.
+Pada Tanggal :.. Ke 1...
+Kepala, Pada Tanggal 1..
 Kepala
 V. Tiba kembali di :
 Pada Tanggal
@@ -944,85 +932,49 @@ RINCIAN BIAYA PERJALANAN DINAS LUAR NEGERI
 GOLONGAN
 NO NEGARA
 GOL. A GOL. B GOL. C GOL. D
-1 2 3
-4 5 6
+1 2 3 4 5 6
 AMERIKA UTARA
-1 Amerika Serikat 527 473
-417 343
-2 Kanada 447 404
-368 307
+1 Amerika Serikat 527 473 417 343
+2 Kanada 447 404 368 307
 AMERIKA SELATAN
-3 Argentina 395 277
-242 243
-4 Venezuela 464
-323 287 286
-5 Brazil 436 341
-291 241
-6 Chile 415
-316 270 222
-7 Columbia 386 281
-240 221
-8 Peru 383
-277 237 221
-9 Sauriname 398
-295 252 207
-10 Eakuador 273
-242 241
+3 Argentina 395 277 242 243
+4 Venezuela 464 323 287 286
+5 Brazil 436 341 291 241
+6 Chile 415 316 270 222
+7 Columbia 386 281 240 221
+8 Peru 383 277 237 221
+9 Sauriname 398 295 252 207
+10 Eakuador 273 242 241
 AMERIKA TENGAH
-11 Mexico 429 318
-282 281
-12 Kuba 406
-305 261 221
-13 Panama 414
-307 272 271
+11 Mexico 429 318 282 281
+12 Kuba 406 305 261 221
+13 Panama 414 307 272 271
 EROPA BARAT
-14 Austria 504
-453 318 317
-15 Belgia 466 419
-282 281
-16 Perancis 512 464
-382 381
-17 Rep. Federasi Jerman 443 411
-282 281
-18 Belanda 463 416
-272 271
-19 Swiss 509
-456 322 321
+14 Austria 504 453 318 317
+15 Belgia 466 419 282 281
+16 Perancis 512 464 382 381
+17 Rep. Federasi Jerman 443 411 282 281
+18 Belanda 463 416 272 271
+19 Swiss 509 456 322 321
 EROPA UTARA
-20 Denmark 472 427
-275 241
-21 Finlandia 453 409
-354 313
-22 Norwegia 517 465
-288 286
-23 Swedia 466 436
-342 341
-24 Kerajaan Inggris 587 534
-432 431
+20 Denmark 472 427 275 241
+21 Finlandia 453 409 354 313
+22 Norwegia 517 465 288 286
+23 Swedia 466 436 342 341
+24 Kerajaan Inggris 587 534 432 431
 EROPA SELATAN
-25 Bosnia Herzegovina 456 420
-334 333
-26 Kroasia 483 444
-353 352
-27 Spanyol 457 413
-287 286
-28 Yunani 422 397 242
-241
-29 Italia 520 472
-372 371
-30 Portugal 425 382 242
-241
-31 Serbia 401 361 313
-272
+25 Bosnia Herzegovina 456 420 334 333
+26 Kroasia 483 444 353 352
+27 Spanyol 457 413 287 286
+28 Yunani 422 397 242 241
+29 Italia 520 472 372 371
+30 Portugal 425 382 242 241
+31 Serbia 401 361 313 272
 EROPA TIMUR
-32 Bulgaria 406 367
-320 284
-33 Czech 426 390 331
-293
-34 Hongaria 421 381 339
-300
-35 Polandia 401 361 313
-277
+32 Bulgaria 406 367 320 284
+33 Czech 426 390 331 293
+34 Hongaria 421 381 339 300
+35 Polandia 401 361 313 277
 36 Rumania 416 381 313 277
 37 Rusia 556 512 407 406
 22
@@ -1040,42 +992,29 @@ AFRIKA TIMUR
 46 Zimbabwe 285 244 216 215
 47 Mozambique 319 263 212 211
 AFRIKA SELATAN
-48 Namibia 300 247 185
-161
-49 Afrika Selatan 304 251 202
-201
+48 Namibia 300 247 185 161
+49 Afrika Selatan 304 251 202 201
 AFRIKA UTARA
 50 Aljazair 342 308 287 286
-51 Mesir 368 273 212
-190
+51 Mesir 368 273 212 190
 52 Maroko 304 251 192 191
 53 Tunisia 293 241 187 186
-54 Sudan 342 282 210
-184
+54 Sudan 342 282 210 184
 55 Libya 308 254 189 165
 ASIA BARAT
 56 Azerbaijan 498 459 365 364
-57 Bahrain 405 286 222
-208
-58 Irak 397 283 220
-201
-59 Yordania 365 254 197
-196
-60 Kuwait 406 283 257
-256
-61 Libanon 357 267 207
-186
-62 Qatar 386 276 215
-196
-63 Arab Suriah 358 257 200
-196
-64 Turki 365 270 210
-188
+57 Bahrain 405 286 222 208
+58 Irak 397 283 220 201
+59 Yordania 365 254 197 196
+60 Kuwait 406 283 257 256
+61 Libanon 357 267 207 186
+62 Qatar 386 276 215 196
+63 Arab Suriah 358 257 200 196
+64 Turki 365 270 210 188
 65 Pst. Arab Emirat 459 323 302 301
 66 Yaman 353 241 197 196
 67 Saudi Arabiah 391 276 215 201
-68 Kesultanan Oman 359 254 197
-185
+68 Kesultanan Oman 359 254 197 185
 ASIA TIMUR
 69 Rep. Rakyat Cina 378 238 207 206
 70 Hongkong 472 320 287 286
@@ -1104,42 +1043,29 @@ AFRIKA TIMUR
 46 Zimbabwe 285 244 216 215
 47 Mozambique 319 263 212 211
 AFRIKA SELATAN
-48 Namibia 300 247 185
-161
-49 Afrika Selatan 304 251 202
-201
+48 Namibia 300 247 185 161
+49 Afrika Selatan 304 251 202 201
 AFRIKA UTARA
 50 Aljazair 342 308 287 286
-51 Mesir 368 273 212
-190
+51 Mesir 368 273 212 190
 52 Maroko 304 251 192 191
 53 Tunisia 293 241 187 186
-54 Sudan 342 282 210
-184
+54 Sudan 342 282 210 184
 55 Libya 308 254 189 165
 ASIA BARAT
 56 Azerbaijan 498 459 365 364
-57 Bahrain 405 286 222
-208
-58 Irak 397 283 220
-201
-59 Yordania 365 254 197
-196
-60 Kuwait 406 283 257
-256
-61 Libanon 357 267 207
-186
-62 Qatar 386 276 215
-196
-63 Arab Suriah 358 257 200
-196
-64 Turki 365 270 210
-188
+57 Bahrain 405 286 222 208
+58 Irak 397 283 220 201
+59 Yordania 365 254 197 196
+60 Kuwait 406 283 257 256
+61 Libanon 357 267 207 186
+62 Qatar 386 276 215 196
+63 Arab Suriah 358 257 200 196
+64 Turki 365 270 210 188
 65 Pst. Arab Emirat 459 323 302 301
 66 Yaman 353 241 197 196
 67 Saudi Arabiah 391 276 215 201
-68 Kesultanan Oman 359 254 197
-185
+68 Kesultanan Oman 359 254 197 185
 ASIA TIMUR
 69 Rep. Rakyat Cina 378 238 207 206
 70 Hongkong 472 320 287 286

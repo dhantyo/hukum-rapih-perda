@@ -2309,30 +2309,27 @@ Kelurahan/Desa
 RT-RW
 Tanggal Pendataan
 A.2 KELAYAKAN BANGUNAN HUNIAN
-Luas lantai Jenis lantai
-Jumlah penghuni Kondisi atap Kondisi dinding
-Luas bangunan hunian bangunan hunian / terluas terluas terluas SKOR
-bangunan hunian
-jiwa SKOR KONDISI SKOR
-7 8 KELAYAKA 9 10 11
-6 ATAP. KONDISI
-NAMA KEPALA N LANTAI b b a b
-NO b d a b a b a a LANTAI KELAYAKAN
-a c
-RUMAH TANGGA BANGUNAN
-Jumlah DINDING BANGUNAN
-Luas (8,9,10,11)
-Panjan penghuni > 7,2 < 7,2 Bukan
-Jumlah Tidak Boco
-Lebar bangunan (8) Baik Rusak Tanah
-g jiwa bangunan meter2 meter2/ Tanah (9,10,11)
-Lantai hunian Bocor r
-(meter) jiwa
-(meter) hunian / jiwa
+Luas lantai
+Jumlah penghuni Kondisi atap Kondisi dinding Jenis lantai
+Luas bangunan hunian bangunan hunian /
+bangunan hunian terluas terluas terluas SKOR
+jiwa SKOR
+KONDISI SKOR
+6 7 8 KELAYAKA 9 10 11
+NAMA KEPALA ATAP. KONDISI
+NO b d b b N LANTAI b b b
+RUMAH TANGGA a c a a a a a LANTAI KELAYAKAN
+Jumlah BANGUNAN
+Luas DINDING BANGUNAN
+Panjan penghuni > 7,2 < 7,2 (8,9,10,11)
+Lebar Jumlah bangunan Tidak Boco Bukan
+g jiwa bangunan meter2 meter2/ (8) Baik Rusak Tanah
+(meter) Lantai hunian Bocor r Tanah (9,10,11)
+(meter) hunian / jiwa jiwa
 (m2)
 (m2/jiwa)
-[6]=[3x4x5 [10] [11] [12] [13] [14] [15] [16] [17] [18] [19]
-[1] [2] [3] [4] [5] (7) [8]=[6/7] [9]
+[6]=[3x4x5
+[1] [2] [3] [4] [5] (7) [8]=[6/7] [9] [10] [11] [12] [13] [14] [15] [16] [17] [18] [19]
 Sub - Total
 Jumlah TOTAL
 PERSENTASE
@@ -2358,30 +2355,27 @@ A.3 AIR MINUM
 Jarak sumur bor, sumur
 terlindung atau mata air
 terlindung ke Kecukupan air minum,
-Sumber utama AIR MINUM, MANDI, CUCI (jika jawaban c, d, e, maka lanjut ke no. 13 jika selain itu lanjut ke no penampungan mandi, cuci sepanjang
-SKOR
-14) tinja/kotoran terdekat SKOR tahun
-PEMENUH
-NAMA (termasuk milik AKSES
-AN
-KEPALA tetangga) AIR KEBUTUH
-NO
-RUMAH 13 14
-12 AN AIR
-TANGGA k b (12,13 a b c
-d f h i j a
-a b C e g
-) tercuku tidak (14)
-Air
-Sumur Mata Air Sungai tangki/ pi perna
-Ledeng Ledeng Sumur Sumur Mata Air Air Kemasa Tercuk
-tak tak /Dana mobil/ bulan h
-2 10 m < 10 m
-Meteran/ Tanpa Bor/P Terlindu Terlindu Huja n/ air gerobak upi
-terlindu Terlindu u/Kola tertent cuku
-SR Meteran ompa ng ng n isi air
-ngi ng m u p
-ulang
+Sumber utama AIR MINUM, MANDI, CUCI (jika jawaban c, d, e, maka lanjut ke no. 13 jika selain itu lanjut ke no
+penampungan mandi, cuci sepanjang
+14) SKOR
+tinja/kotoran terdekat SKOR tahun
+NAMA PEMENUH
+(termasuk milik AKSES
+KEPALA AN
+NO tetangga) AIR
+RUMAH KEBUTUH
+12 13 14
+TANGGA AN AIR
+a b C d e f g h i j k a b (12,13 a b c
+Air ) tercuku tidak
+Sumur Mata Air Sungai tangki/ (14)
+Ledeng Ledeng Sumur Sumur Mata Air Air Kemasa pi perna
+tak tak /Dana mobil/ Tercuk
+Meteran/ Tanpa Bor/P Terlindu Terlindu Huja n/ air 2 10 m < 10 m bulan h
+terlindu Terlindu u/Kola gerobak upi
+SR Meteran ompa ng ng n isi tertent cuku
+ngi ng m air
+ulang u p
 Sub - Total
 Jumlah
 TOTAL
@@ -2413,22 +2407,22 @@ Kelurahan/Desa
 RT-RW
 Tanggal Pendataan
 A.4 PENGELOLAAN AIR LIMBAH/SANITASI
-Tempat Buang Air Besar (jika jawaban c, maka lanjut Jenis kloset yang digunakan Pembuangan limbah tinja SKOR
-ke nomor 18) SKOR KELAYAKAN
+Tempat Buang Air Besar (jika jawaban c, maka lanjut
+Jenis kloset yang digunakan Pembuangan limbah tinja SKOR
+ke nomor 18) SKOR
+KELAYAKAN
 15 AKSES 16 17
 TEKNIS SARANA
-No NAMA KEPALA RUMAH TANGGA b SARANA a b a b BAB
-a C
+No NAMA KEPALA RUMAH TANGGA a b SARANA b a b
+C a BAB
 Jamban umum (jika BAB Bukan Leher Angsa
 Jamban Sendiri/ Septictank Bukan Septictank
 digunakan >5 KK Tidak di Leher (plengsengan/ (16,17)
 bersama (< 5 KK / pribadi/komunal/ pribadi/komunal/
 dan/atau jamban (15) Angsa cemplung/
-IPAL IPAL
-jamban bersama) cubluk/dll)
-membayar)
-[4] [5] [6] (7] [8] [9] [10] [11]
-[1] [2] [3]
+jamban bersama) IPAL IPAL
+membayar) cubluk/dll)
+[1] [2] [3] [4] [5] [6] (7] [8] [9] [10] [11]
 Sub - Total
 Jumlah TOTAL
 PERSENTASE
@@ -2453,13 +2447,14 @@ RT-RW
 Tanggal Pendataan
 A.5 PENGELOLAAN SAMPAH RUMAH TANGGA
 Pengangkutan sampah dari rumah
-Pembuangan sampah rumah tangga (jika jawaban c, d, e maka lanjut ke no. 20) ke TPS / TPA
+Pembuangan sampah rumah tangga (jika jawaban c, d, e maka lanjut ke no. 20)
+ke TPS / TPA
 SKOR
-19
-NO NAMA KEPALA RUMAH TANGGA 18 A.5
-d e a b
-a b C
-Tempat Tempat sampah Dalam Lubang/ ruang terbuka/ lahan Sungai/ Saluran Irigasi/ Danau/ \geq 2x seminggu < 1x seminggu
+NO NAMA KEPALA RUMAH TANGGA 18 19
+A.5
+a b C d e a b
+Tempat Tempat sampah Dalam Lubang/ ruang terbuka/ lahan Sungai/ Saluran Irigasi/ Danau/
+\geq 2x seminggu < 1x seminggu
 sampah pribadi komunal/ TPS/TPS-3R dibakar kosong/ jalan Laut/ Drainase (Got/ Selokan)
 Sub - Total
 Jumlah TOTAL
@@ -2482,33 +2477,31 @@ Kecamatan
 Kelurahan/Desa
 RT-RW
 Tanggal Pendataan
-Jumla
-A.6 PENDAPATAN RUMAH TANGGA
-Status h JUMLAH ANGGOTA RUMAH
-Rumah Kepala TANGGA/JUMLAH PENDUDUK
-Mata pencaharian utama rumah tangga Daya Listrik yang digunakan (Watt) Tangga Keluar
+A.6 PENDAPATAN RUMAH TANGGA Jumla
+Status h
+JUMLAH ANGGOTA RUMAH
+Rumah Kepala
+Mata pencaharian utama rumah tangga Daya Listrik yang digunakan (Watt) TANGGA/JUMLAH PENDUDUK
+Tangga Keluar
 Jumla
 ga (KK)
 h
 20 21
 NAMA Kepal
-f b c d e a b
-a b C d e g a
-KEPALA a
-NO Perdaga menumpa Ruma
-RUMAH
-ngan/ ng ke b
-TANGGA pertanian, Lak Jumlah
-jasa tetangga/ Tangg Perempu Difab
-Industr Konstruk Pegawai Non Laki2+Peremp
-perkebunan Pertamb tidak MB 1-
-Perikanan (guru, an el
-900 1300 >2200 a MB
-a ngan/ i/ si/ pemerint <450 R laki uan
-/ nelayan tenaga punya R
-kehutanan, galian pabrik bangunan ah
+KEPALA a b C d e f g a b c d e a b
+NO a
+RUMAH Perdaga menumpa Ruma
+TANGGA ngan/ ng ke b
+pertanian,
+jasa tetangga/ Lak Jumlah
+perkebunan Pertamb Industr Konstruk Pegawai Tangg Non Perempu Difab
+Perikanan (guru, tidak MB 1- Laki2+Peremp
+a ngan/ i/ si/ pemerint <450 900 1300 >2200 a MB an el
+/ nelayan tenaga punya R laki uan
+kehutanan, galian pabrik bangunan ah R
 kesehata meteran
-peternakan n, hotel, sendiri/dl
+peternakan
+n, hotel, sendiri/dl
 dll) 1
 Sub - Total
 Jumlah
@@ -2538,26 +2531,23 @@ RT-RW
 Tanggal Pendataan
 A.7 PELAYANAN FASILITAS SOSIAL
 Lokasi fasilitas kesehatan Jika ada anggota rumah tangga usia wajib belajar (9
-paling sering digunakan rumah tahun):
-Jenis fasilitas kesehatan paling sering digunakan rumah tangga
+Jenis fasilitas kesehatan paling sering digunakan rumah tangga paling sering digunakan rumah tahun):
 tangga Lokasi SD/SMP sederajat yang digunakan
-23 24
-22
-f b c a b c d e
-NO NAMA KEPALA RUMAH TANGGA a b C d e a
+22 23 24
+NO NAMA KEPALA RUMAH TANGGA b d f b b c d e
+a C e a c a
 tidak ada
-dalam dalam di anggota
-Prakter Dukun/ luar kota luar Tidak
-Rumah Puskesmas/ Bidan/ Tidak kota rumah
-Dokter/ pengobatan kel/ kec kel/ kec sekolah
-mantri Pernah kecamatan lain kecamatan
-Sakit Pustu lain tangga usia
-Poliklinik tradisional yg sama yg sama
+Prakter Dukun/ dalam dalam di anggota
+Rumah Puskesmas/ Bidan/ Tidak luar kota luar Tidak
+Dokter/ pengobatan kel/ kec kel/ kec kota rumah
+Sakit Pustu mantri Pernah kecamatan lain kecamatan sekolah
+Poliklinik tradisional yg sama yg sama lain tangga usia
 wajib belajar
 Sub - Total
 Jumlah TOTAL
 PERSENTASE
-% Fasilitas kesehatan tertinggi OKE
+% Fasilitas kesehatan tertinggi
+OKE
 Jenis fasilitas kesehatan tertinggi
 Keterangan Penilaian/Analisis:
 % Fasilitas kesehatan Tertinggi yang sering dipergunakan diisi: Nilai prosentase tertinggi diantara alternatif pilihan pelayanan kesehatan (Nilai tertinggi diantara Kolom
@@ -2580,20 +2570,16 @@ Kelurahan/Desa
 RT-RW
 Tanggal Pendataan
 A.6.3 ASPEK PENGUASAAN BANGUNAN DAN LAHAN
-Status Legalitas Status penguasaan lahan bangunan Status legalitas lahan bangunan hunian
-Status penguasaan bangunan hunian bangunan hunian hunian
-26 27 28
-25
-b c d
-b a b C a
-a b c a
-NAMA KEPALA RUMAH TANGGA Milik pihak
-NO
+Status Legalitas Status penguasaan lahan bangunan
+Status penguasaan bangunan hunian Status legalitas lahan bangunan hunian
+bangunan hunian hunian
+25 26 27 28
+a b c a b a b C a b c d
+NO NAMA KEPALA RUMAH TANGGA
+Milik pihak
 SHM/ HGB/ lain/ surat Milik pihak Tidak
-Numpang/milik Surat yang perjanjian lain tanpa ada /
-Milik Sewa Numpang/milik Memiliki Tidak/belum Milik Sewa/
-diakui lainnya surat tidak
-sendiri Kontrak pihak lain IMB memiliki IMB sendiri Kontrak pihak lain
+Milik Sewa Numpang/milik Memiliki Tidak/belum Milik Sewa/ Numpang/milik Surat yang perjanjian lain tanpa ada /
+sendiri Kontrak pihak lain IMB memiliki IMB sendiri Kontrak pihak lain diakui lainnya surat tidak
 pemerintah (termasuk perjanjian tahu
 surat adat)
 Sub - Total
@@ -3005,50 +2991,47 @@ prasarana/sarana umum persyaratan teknis
 • kesehatan bangunan gedung lokasi tidak memenuhi
 
 - 2-
-INDIKATOR PARAMETER NILAI SUMBER DATA
-SPEK KRITERIA
+SPEK KRITERIA INDIKATOR PARAMETER NILAI SUMBER DATA
 • kenyamanan bangunan gedung persyaratan teknis
 • kemudahan bangunan gedung
-Sebagian lokasi perumahan atau permukiman tidak • 76% - 100% area tidak terlayani 5
-a. Jaringan jalan
+a. Jaringan jalan Sebagian lokasi perumahan atau permukiman tidak • 76% - 100% area tidak terlayani 5
 lingkungan tidak terlayani dengan jalan lingkungan yang sesuai oleh jaringan jalan lingkungan
-Wawancara, Format
-melayani seluruh dengan ketentuan teknis • 51% - 75% area tidak terlayani Isian, Peta Lokasi,
-3
-lingkungan oleh jaringan jalan lingkungan Observasi
+melayani seluruh dengan ketentuan teknis Wawancara, Format
+• 51% - 75% area tidak terlayani
+3 Isian, Peta Lokasi,
+lingkungan oleh jaringan jalan lingkungan
+Observasi
 perumahan atau • 25% - 50% area tidak terlayani
 permukiman oleh jaringan jalan lingkungan
 Kualitas Permukaan Sebagian atau seluruh jalan lingkungan terjadi • 76% - 100% area memiliki
-2. KONDISI JALAN  kualitas permukaan jalan yang 5
-Jalan Lingkungan kerusakan permukaan jalan pada lokasi perumahan
-LINGKUNGAN buruk
-yang buruk atau permukiman
+2. KONDISI JALAN 
+Jalan Lingkungan kerusakan permukaan jalan pada lokasi perumahan kualitas permukaan jalan yang 5
+LINGKUNGAN
+yang buruk atau permukiman buruk
 • 51% - 75% area memiliki Wawancara, Format
 kualitas permukaan jalan yang 3 Isian, Peta Lokasi,
 buruk Observasi
 • 25% - 50% area memiliki
 kualitas permukaan jalan yang 1
 buruk
-lokasi perumahan dan • 76% - 100% populasi tidak 5
-3. KONDISI a. akses aman air Masyarakat pada
-minum tidak tersedia permukiman tidak dapat mengakses air minum dapat mengakses air minum
-PENYEDIAAN AIR
-yang memiliki kualitas tidak berwarna, tidak yang aman
-MINUM
+3. KONDISI a. akses aman air Masyarakat pada lokasi perumahan dan • 76% - 100% populasi tidak 5
+PENYEDIAAN AIR minum tidak tersedia permukiman tidak dapat mengakses air minum dapat mengakses air minum
+MINUM yang memiliki kualitas tidak berwarna, tidak yang aman
 berbau, dan tidak berasa • 51% - 75% populasi tidak dapat 3
 Wawancara, Format
-mengakses air minum yang Isian, Observasi
+mengakses air minum yang
+Isian, Observasi
 aman
 • 25% - 50% populasi tidak dapat 1
 mengakses air minum yang
 aman
-minum masyarakat ◦padalokasi • 76% - 100% populasi tidak 5
-b. kebutuhan air Kebutuhan air
+b. kebutuhan air Kebutuhan air minum masyarakat ◦padalokasi • 76% - 100% populasi tidak 5
 minum minimal perumahan atau permukiman tidak mencapai terpenuhi kebutuhan air
 setiap individu tidak minimal sebanyak 60 liter/orang/hari minum minimalnya
-• 51% - 75% populasi tidak 3
-terpenuhi Wawancara, Format
-terpenuhi kebutuhan air Isian, Observasi
+terpenuhi • 51% - 75% populasi tidak 3
+Wawancara, Format
+terpenuhi kebutuhan air
+Isian, Observasi
 minum minimalnya
 • 25% - 50% populasi tidak
 terpenuhi kebutuhan air
@@ -3181,15 +3164,11 @@ C. IDENTIFIKASI PERTIMBANGAN LAIN
 1. PERTIMBANGAN a. Nilai Strategis Pertimbangan letak lokasi perumahan atau • Lokasi terletak pada fungsi 5 Wawancara, Format
 
 - 6 -
-INDIKATOR PARAMETER NILAI SUMBER DATA
-ASPEK KRITERIA
-strategis kabupaten/kota Isian, RTRW, RDTR,
-LAIN Lokasi permukiman pada:
-Observasi
-1. fungsi strategis kabupaten/kota; atau • Lokasi tidak terletak pada
+ASPEK KRITERIA INDIKATOR PARAMETER NILAI SUMBER DATA
+LAIN Lokasi permukiman pada: strategis kabupaten/kota Isian, RTRW, RDTR,
+1. fungsi strategis kabupaten/kota; atau • Lokasi tidak terletak pada Observasi
 2. bukan fungsi strategis kabupaten/kota fungsi strategis kabupaten/kota
-penduduk pada lokasi Untuk Metropolitan& Kota Besar 5
-b. Kependudukan Pertimbangan kepadatan
+b. Kependudukan Pertimbangan kepadatan penduduk pada lokasi Untuk Metropolitan& Kota Besar 5
 perumahan atau permukiman dengan klasifikasi: • Kepadatan Penduduk pada
 1. rendah yaitu kepadatan penduduk di bawah Lokasi sebesar >400 Jiwa/Ha
 150 jiwa/ha; Untuk Kota Sedang & Kota Kecil
@@ -3202,12 +3181,10 @@ atas 400 jiwa/ha; • Kepadatan Penduduk pada
 1
 Lokasi sebesar <150 Jiwa/Ha
 c. Kondisi Sosial, Pertimbangan potensi yang dimiliki lokasi • Lokasi memiliki potensi sosial,
-ekonomi dan budaya untuk 5
-Ekonomi, dan perumahan atau permukiman berupa:
+Ekonomi, dan perumahan atau permukiman berupa: ekonomi dan budaya untuk 5
 Budaya 1. potensi sosial yaitu tingkat partisipasi dikembangkan atau dipelihara
 masyarakat dalam mendukung pembangunan; • Lokasi tidak memiliki potensi
-yaitu adanya  kegiatan sosial, ekonomi dan budaya Wawancara, Format
-2. potensi ekonomi
+2. potensi ekonomi yaitu adanya  kegiatan sosial, ekonomi dan budaya Wawancara, Format
 ekonomi tertentu yang bersifat strategis bagi tinggi untuk dikembangkan Isian, Observasi
 masyarakat setempat; atau dipelihara
 3. potensi budaya yaitu adanya kegiatan atau
@@ -3449,11 +3426,11 @@ REMERINTAM KALUPATENTARIA
 4.4 FORMAT PROFIL
 SEBARAN LOKASI/ KAMASAN KUMUM
 PROFIL PERUMAHAN DAN PERMUKIMAN KUMUH
-Kelt Recam atory KAWASAN RANAI KOTA
+Kelt Recam atory
+KAWASAN RANAI KOTA
 ONOS AOWENOMI (19)
 Provinsi : KEPULAUAN RIAU
-Kabupaten : NATUNA
-உபத்துகலம் சிற்ப்ப த்தல்
+உபத்துகலம் சிற்ப்ப த்தல் Kabupaten : NATUNA
 Tipologi : Permukiman kumuh di atas
 air, di tepi air dan
 dataran rendah
@@ -3461,39 +3438,31 @@ Jumlah KK : 524 KK
 1. Anton Certies
 2. Mensestifies farbon
 TINGKAT KEKUMUMAN t
-Kumuh Ringan : 17,91 Ha
-RC Arbosetaspepe) laneerends: Sຄາງນ(ລນ
+RC Arbosetaspepe) laneerends: Sຄາງນ(ລນ Kumuh Ringan : 17,91 Ha
 Kumuh Sedang : 2,76 Ha
 •
-Dews/fisette..
-DIAGRAM PERMASALAHAN T ASPER KUNIH
+DIAGRAM PERMASALAHAN T ASPER KUNIH Dews/fisette..
 24 Antran 38.
-Canons ___ (len ___ Syeyaeng: sapidsace yeang totort leteerter,
-875 88
+875 88 Canons ___ (len ___ Syeyaeng: sapidsace yeang totort leteerter,
 furess Tre Ennol
-TINGKAT KEKUMUHAN D - a se de 2
-Averydanti 12
-25 | Katie/ince 42 aritagin there Copirige UXiten
-23,
-பால்ந 14ოდილი
-SEBARAN LOKAST/ KANASAN KUPUM
+TINGKAT KEKUMUHAN D -
+a se de 2
+23, 25 | Katie/ince 42 aritagin there Copirige UXiten Averydanti 12
+SEBARAN LOKAST/ KANASAN பால்ந 14ოდილი
+KUPUM
 •
 3
-an a s e
-45. Wompanion Blanche Mayes -
+45. Wompanion Blanche Mayes an a s e
 KONEELER SEMAND
 -
-2.2.
-Anna a in
+-
+Anna a in 2.2.
 85 3864-80230 Vane, ISomnighetat friser
 1. 00
 Muit
 Bat
-870
-tatis
-se e
-BORAL 22 87
-6482,00
+se e tatis 870
+6482,00 BORAL 22 87
 TOTAI
 perdi
 S BUPATI NATUNA

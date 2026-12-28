@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/190226/NOMOR%2013-PERUSAHAAN%20PER
 sha256: 1b3538acc7873aa5fa3894c97230351696cbde8953ca34612fb151c06e77c293
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 25
 ocr:
   engine: indra
