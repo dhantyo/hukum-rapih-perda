@@ -1331,10 +1331,9 @@ II - 10
 jdih.pemalangkab.go.id
 Luas Lahan Bukan Sawah (Ha]
 Bangun Kehuta Jumlah
-Tahun an dan Tegalag Ladang Tambak nan/ Perke
-Lahan
-Sekitar /Kebun /Huma Lainnya
-/Kolam Hutan bunan Bukan
+Tahun an dan Tegalag Ladang Tambak nan/ Perke Lahan
+Lainnya
+Sekitar /Kebun /Huma /Kolam Hutan bunan Bukan
 nya Rakyat Sawah
 2015 28.081 15.912 1.083 2.955 669 24.545 73.245
 2016 19.393 15.866 1.112 2.815 1.098 33.657 73.941
@@ -1359,13 +1358,12 @@ Luas Penggunaan Lahan
 76.002,44
 Tahun 201
  35.527,56
-Tahun 201
- 36,335 75.195
+Tahun 201 75.195
+ 36,335
 Tahun 2017
  36.594 74.936
  73,941
-Tahun 2016
- 37.589
+Tahun 2016  37.589
 73.245
 Tahun 2015
  38.285
@@ -1458,8 +1456,8 @@ II - 13
 jdih.pemalangkab.go.id!
 Tabel 2.10. Perkiraan Luas Kerusakan Hutan Berdasarkan
 Penyebabnya
-No Kabupaten Tahun (Ha)
-Penyebab Kerusakan
+Tahun (Ha)
+No Kabupaten Penyebab Kerusakan
 2015 2016 2017 2018 2019
 1 Pemalang Kebakaran & Pengarapan lahan 7,97 79,51 57,20 28,10 20,80
 Becek 5,20
@@ -1862,38 +1860,38 @@ Green Belt Tambak Jenis Tanaman
 No Kecamatan Desa
 Bagus (Ha) Rusak (Ha) Luas (Ha) (Ha) Balan Cemara
 Il Pemalang
-Lawangrejo 3.214,57 cemara
-79.896,30 80.110,87 13.731,23
+cemara
+Lawangrejo 3.214,57 79.896,30 80.110,87 13.731,23
 Rhyzophora laut
-Sugihwaras 31.386,59 145.478,88 Comara
-176.865,47
+Comara
+Sugihwaras 31.386,59 145.478,88 176.865,47
 laut
-Widuri 82.384,94 156.066,57 Cemara
-188.451,51 8.408,72
+Cemara
+Widuri 82.384,94 156.066,57 188.451,51 8.408,72
 laut
-Danasari 15.199,88 204.042,58 Cemura
-219,242,46 8.209,29
+Cemura
+Danasari 15.199,88 204.042,58 219,242,46 8.209,29
 laut
 2 Taman
-Asendoyong 15.772,01 Cemara
-346,664,06 362.436,07 71.763,84
+Cemara
+Asendoyong 15.772,01 346,664,06 362.436,07 71.763,84
 Rhyzophora Jaut
 3 Petarukan
-Nyamplungsari 75.482,64 290.627,69 Cermara
-366.110,33 60.950,27
+Cermara
+Nyamplungsari 75.482,64 290.627,69 366.110,33 60.950,27
 Rhyzophora laut
-Klarean Cemara
-23,304,12 56.462,00 89.766,12 23.062,06
+Cemara
+Klarean 23,304,12 56.462,00 89.766,12 23.062,06
 Rhyzophora laut
-Kendalrejo Cermara
-63.220,57 76.820,03 140.040,70 43.013,56
+Cermara
+Kendalrejo 63.220,57 76.820,03 140.040,70 43.013,56
 Rhyzophora laut
 Ulujami
-Pesantren 75.686,36 200.004,00 275.690,36 Rhyzophor, Cernara
-163,414,53
+Rhyzophor, Cernara
+Pesantren 75.686,36 200.004,00 275.690,36 163,414,53
 Avicenia laut
-Mojo 92.124,06 224.021,02 316.145,08 Rhyzophor,
-13.481,58
+Rhyzophor,
+Mojo 92.124,06 224.021,02 316.145,08 13.481,58
 Avicenin
 Limbangan 9.049,19 320.746,21 329.795,40 191.629,54 Rhysophoes
 Cermana
@@ -2004,55 +2002,35 @@ III.A SUNGAI KECIL (b = < 10 meter)
 II-23
 
 Kondisi (M)
-Nama Sungai / Sungai Panjang
-Rusak Rusak Wilayah Yang Dilalui
+Panjang
+Nama Sungai / Sungai Rusak Rusak Wilayah Yang Dilalui
 (Km)
 Baik Ringan Berat
 6 Sungai Siwakung 25,000 5,000 9,000 11,000 Kec. Belik
 7 Sungai Arus 17,000 4,000 3,000 10,000 Kec, Belik
-8 Sungai Bunta Pahe 5,000 1,000 3,000
-1,000 Kec. Watukumpul
-9 Sungai Bawang 3,000 1,000 1,000
-1,000 Kec. Watukumpul
-10 Sungai Srengseng 5,000 2,000 2,000 1,000
-Kec. Watukumpul
-11 Sungai Gugur 4,000 1,000 2,000 1,000
-Kec. Watukumpul
-12 Sungai Urung 4,500 2,000 2,500
-Kec. Watukumpul
-13 Sungai Jaran 6,250 1,250 3,000 2,000
-Kec. Watukumpul
-14 Sungai Pucang 3,500 0,500 2,000 1,000
-Kec. Watukumpul
-15 Sungai Petoragan 3,250 1,250 1,000 1,000
-Kec. Watukumpul
-16 Sungai Jumbleng 3,000 1,000 1,000 1,000
-Kec. Watukumpul
-17 Sungai Tembreh 7,000 2,000 2,500
-2,500 Kec. Watukumpul
-18 Sungai Gintung (Bodas) 3,000 1,000
-1,000 1,000 Kec. Watukumpul
-19 Sungai Kalong 3,000
-3,000 Kec. Watukumpul
-20 Sungai Sapi 3,000
-3,000 Kec. Watukumpul
-21 Sungai Balak 3,000
-3,000 Kec. Watukumpul
-22 Sungai Salak 2,500
-2,500 Kec. Watukumpul
-23 Sungai Batur 2,000 0,500 0,500 1,000
-Kec. Watukumpul
-24 Sungai Sutajiwa (Tundagan) 3,000 0,500 0,500 2,000
-Kec. Watukumpul
-25 Sungai Duren 3,000 0,500 0,500 2,000
-Kec. Watukumpul
+8 Sungai Bunta Pahe 5,000 1,000 3,000 1,000 Kec. Watukumpul
+9 Sungai Bawang 3,000 1,000 1,000 1,000 Kec. Watukumpul
+10 Sungai Srengseng 5,000 2,000 2,000 1,000 Kec. Watukumpul
+11 Sungai Gugur 4,000 1,000 2,000 1,000 Kec. Watukumpul
+12 Sungai Urung 4,500 2,000 2,500 Kec. Watukumpul
+13 Sungai Jaran 6,250 1,250 3,000 2,000 Kec. Watukumpul
+14 Sungai Pucang 3,500 0,500 2,000 1,000 Kec. Watukumpul
+15 Sungai Petoragan 3,250 1,250 1,000 1,000 Kec. Watukumpul
+16 Sungai Jumbleng 3,000 1,000 1,000 1,000 Kec. Watukumpul
+17 Sungai Tembreh 7,000 2,000 2,500 2,500 Kec. Watukumpul
+18 Sungai Gintung (Bodas) 3,000 1,000 1,000 1,000 Kec. Watukumpul
+19 Sungai Kalong 3,000 3,000 Kec. Watukumpul
+20 Sungai Sapi 3,000 3,000 Kec. Watukumpul
+21 Sungai Balak 3,000 3,000 Kec. Watukumpul
+22 Sungai Salak 2,500 2,500 Kec. Watukumpul
+23 Sungai Batur 2,000 0,500 0,500 1,000 Kec. Watukumpul
+24 Sungai Sutajiwa (Tundagan) 3,000 0,500 0,500 2,000 Kec. Watukumpul
+25 Sungai Duren 3,000 0,500 0,500 2,000 Kec. Watukumpul
 26 Sungai Sungin 4,000 1,000 1,000 3,000 Kec. Pulosari
-5 27 Sungaí Sasa
-5,000 1,000 1,000 3,000 Kec. Pulosari
-O 28 Sungai Akur
-8,000 1,000 3,500 3,500 Kec. Pulosari
-29 Sungai Granggang 9,000 2,000
-(5) 3,000 5,000 Kec. Moga
+5 27 Sungaí Sasa 5,000 1,000 1,000 3,000 Kec. Pulosari
+O 28 Sungai Akur 8,000 1,000 3,500 3,500 Kec. Pulosari
+29 Sungai Granggang 9,000 2,000 3,000 5,000 Kec. Moga
+(5)
 II-24
 D
 
@@ -3572,61 +3550,45 @@ pelayanan kesehatan (rumah sakit, puskesmas,
 klinik), aktivitas industri dn lainnya.
 Tabel 2.43. Jumlah Limbah Padat B3 berdasarkan Sumbernya
 Jumlah
-Type/ Limbah B3
-Sumber Jenis/
-No. Lokasi Padat
-Pencemaran Klasifikasi
+Type/
+Sumber Limbah B3
+No. Lokasi Jenis/
+Pencemaran Padat
+Klasifikasi
 (ton/tahun)
-Fasyankes Puskesmas Puskesmas 466,30
-1
+1 Fasyankes Puskesmas Puskesmas 466,30
 Kebondalem
 2. Fasyankes Puskesmas Puskesmas 1.312,68
 Petarukan
-Fasyankes Puskesmas Puskesmas 3.144,64
-3
+3 Fasyankes Puskesmas Puskesmas 3.144,64
 Mulyoharjo
-Fasyankes Puskesmas Puskesmas 173,43
-4
+4 Fasyankes Puskesmas Puskesmas 173,43
 Kabunan
-Fasyankes Puskesmas Puskesmas
-5
+5 Fasyankes Puskesmas Puskesmas
 Banjardawa
-Fasyankes Puskesmas Puskesmas 478,46
-6
+6 Fasyankes Puskesmas Puskesmas 478,46
 Klareyan
-Fasyankes Puskesmas Puskesmas 380,32
-7
+7 Fasyankes Puskesmas Puskesmas 380,32
 Banyumudal
-Fasyankes Puskesmas Mojo Puskesmas 100,00
-8
-Fasyankes Puskesmas Puskesmas 123,70
-9
+8 Fasyankes Puskesmas Mojo Puskesmas 100,00
+9 Fasyankes Puskesmas Puskesmas 123,70
 Rowosari
-Fasyankcs Puskesmas Puskesmas 200,00
-10
+10 Fasyankcs Puskesmas Puskesmas 200,00
 Warungpring
-Fasyankes Puskesmas Puskesmas 232,46
-11
+11 Fasyankes Puskesmas Puskesmas 232,46
 Sarwodadi
-Fasyankes Puskesmas Puskesmas 1,679,34
-12
+12 Fasyankes Puskesmas Puskesmas 1,679,34
 Purwoharjo
-Puskesmas Puskesmas 1.562.25
-13 Fasyankes
+13 Fasyankes Puskesmas Puskesmas 1.562.25
 Kebandaran
-Fasyankes Puskesmas Puskesmas 216,85
-14
+14 Fasyankes Puskesmas Puskesmas 216,85
 Kalimas
-Puskesmas Puskesmas 302,44
-15 Fasyankes
+15 Fasyankes Puskesmas Puskesmas 302,44
 Paduraksa
-Puskesmas Belik Puskesmas 364,32
-16 Fasyankes
-Puskesmas Puskesmas 266,82
-17 Fasyankes
+16 Fasyankes Puskesmas Belik Puskesmas 364,32
+17 Fasyankes Puskesmas Puskesmas 266,82
 Pulosari
-Puskesmas Puskesmas 573,98
-18 Fasyankes
+18 Fasyankes Puskesmas Puskesmas 573,98
 Watukumpul
 II - 59
 
@@ -3693,14 +3655,10 @@ jdih. pemalangkab.go.idi
 Tabel 2.44. Perusahaan Yang Memiliki Izin Mengelola
 Limbah B3
 No Tahun Jumlah Perusahaan
-1 2015
-5
-2 2016
-7
-3 2017
-10
-4 2018
-7
+1 2015 5
+2 2016 7
+3 2017 10
+4 2018 7
 5 2019 31
 Sumber : Dinas Lingkungan Hidup Kabupaten Pemalang,
 Tahun 2020
@@ -4262,8 +4220,7 @@ Bencana
 II - 73
 
 jdih, pemalangkab.go.id
-No
-Program/ Kegiatan
+No Program/ Kegiatan
 19 Penyusunan dan Inventarisasi Data Kajian Kebutuhan Rehabilitasi
 dan Rekonstruksi Akibat Bencana
 20 Penyediaan Sarana Prasarana Air Limbah
@@ -4822,18 +4779,12 @@ jdih. pemalangkab.go.idi
 Tahun
 No Nama Penyakit Tidak Menular
 2015 2016 2017 2018 2019
-4 Kanker 890 980
-583 812 1.255
-5 Diabetes Melitus 15.897 11.827
-15.214 27,153 49.886
-6 Penyakit Jantung 1.767 1.908 3.053 3.296
-4.069
-7 Penyakit Paru Obstruktif Kronis 1.855 2.981 3.982
-4.209 8.024
-8 Asma Bronkial 6.779 5.517
-6.942 6.278 8.536
-9 Psikosis/ Gangguan Jiwa 2.798 2.046 979 2.643
-1.963
+4 Kanker 890 980 583 812 1.255
+5 Diabetes Melitus 15.897 11.827 15.214 27,153 49.886
+6 Penyakit Jantung 1.767 1.908 3.053 3.296 4.069
+7 Penyakit Paru Obstruktif Kronis 1.855 2.981 3.982 4.209 8.024
+8 Asma Bronkial 6.779 5.517 6.942 6.278 8.536
+9 Psikosis/ Gangguan Jiwa 2.798 2.046 979 2.643 1.963
 Sumber : Dinas Kesehatan Kabupaten Pemalang Tahun 2020
 Air merupakan kebutuhan pokok bagi manusia.
 Penduduk di Kabupaten Pemalang memanfaatkan air
@@ -4851,8 +4802,7 @@ Minum dan RT Ber PHBS Tahun 2015-2019
 Tahun
 No Indikator
 2015 2016 2017 2018 2019
-1 Cakupan Kualitas Air
-70,59 77,17 83,86 86,69 75,20
+1 Cakupan Kualitas Air 70,59 77,17 83,86 86,69 75,20
 Penyelenggara Air Minum
 2 Cakupan RT Ber PHBS 66,43 80,50 78,93 80,60 74,18
 Sumber : Dinas Kesehatan Kabupaten Pemalang Tahun 2020
@@ -6555,8 +6505,7 @@ Luas Luas Luas
 6 Luas (Ha) % Luas (Ha) 6 6 Luas (Ha)
 (Ha) (Ha) (Ha)
 1 Moga 0 % 3.402,69 3,00% 723,21 0,64% 36,25 0,03% 4.162,15 3,67%
-Warungpring 0 % 2.422,93 2,14% 112,55 0,10% 3,81 0,003% 2.539,29 2,24%
-2 -
+2 Warungpring - 0 % 2.422,93 2,14% 112,55 0,10% 3,81 0,003% 2.539,29 2,24%
 3 Pulosari 0 % 3.612,63 3,19% 5.487,63 4,84% 34,10 0,03% 9.134,36 8,06%
 4 Belik 8,90 0,01% 7.191,90 6,35% 4.675,27 4,13% 751,75 0,66% 12.627,81 11,15%
 5 Watukumpul 17,42 0,02% 8.909,95 7,87% 3.893,53 3,44% 8,66 0,01% 12.829,56 11,33%
@@ -6568,8 +6517,7 @@ Warungpring 0 % 2.422,93 2,14% 112,55 0,10% 3,81 0,003% 2.539,29 2,24%
 11 Petarukan 118,44 0,10% 1.860,08 1,64% 5.946,84 5,25% 18,70 0,02% 7.944,06 7,01%
 12 Ampelgading 75,34 0,07% 2.326,80 2,05% 3.037,82 2,68% 116,28 0,10% 5.556,23 4,90%
 13 Comal 84,79 0,07% 1.075,27 0,95% 1.421,60 1,25% 52,41 0,05% 2.634,06 2.33%
-14 Ulujami 0 % 3.482,79 3,07% 3.139,73 2,77% 144,31 0,13% 6.766,83 5,97%
-O
+O 14 Ulujami 0 % 3.482,79 3,07% 3.139,73 2,77% 144,31 0,13% 6.766,83 5,97%
 Total 558,06 0,49% 63.279,49 55,86% 48.002,49 42,38% 1,439,30 1,27% 113.279,34 100%
 Sumber : Dokumen D3TLH Kabupaten Pemalang Tahun 2020
 I-165
@@ -7626,7 +7574,8 @@ No KRITERIA 2021 - 2025 2026 - 2030
 1 JE penyediaan pangan Meningkatkan JE Mempertahankan JE
 dengan klas JE dengan klas JE tinggi
 2 JE penyediaan air rendah dan sangat dan sangat tinggi
-bersih rendah
+rendah
+bersih
 3 JE penyediaan serat
 (fiber)
 4 JE penycdiaan bahan
@@ -8231,10 +8180,9 @@ D
 O
 
 WAKTU PELAKSANAAN
-ISU INDIKASI
-STRATEGI KEBIJAKAN PJM 1 PELAKSANA LOKASI
-РОКОК PROGRAM
-PJM2 PJM3 PJM 4 PJM 5 PJM 6
+ISU INDIKASI PELAKSANA LOKASI
+STRATEGI KEBIJAKAN PJM 1
+РОКОК PROGRAM PJM2 PJM3 PJM 4 PJM 5 PJM 6
 1 2 3 4 5
 E
 pengaturan
@@ -8267,10 +8215,9 @@ pemanfaatan perencanaan perencanaan dan
 IV-10
 
 WAKTU PELAKSANAAN
-ISU INDIKASI
-STRATEGI KEBIJAKAN PJM 1 PELAKSANA LOKASI
-РОКОК PROGRAM
-PJM 2 PJM 3 PJM 4 PJM 5 PJM 6
+ISU INDIKASI PELAKSANA LOKASI
+STRATEGI KEBIJAKAN PJM 1
+РОКОК PROGRAM PJM 2 PJM 3 PJM 4 PJM 5 PJM 6
 1 2 3 4 5
 dan pembangunan daerah pembangunan
 pencadangan
@@ -8307,10 +8254,9 @@ IV-11
 (D)
 
 WAKTU PELAKSANAAN
-ISU INDIKASI
-STRATEGI KEBIJAKAN PJM 1 PELAKSANA LOKASI
-POKOK PROGRAM
-PJM2 PJM3 PJM 4 PJM 5 PJM 6
+ISU INDIKASI PELAKSANA LOKASI
+STRATEGI KEBIJAKAN PJM 1
+POKOK PROGRAM PJM2 PJM3 PJM 4 PJM 5 PJM 6
 1 2 3 4 5
 pertanian dan ruang tinggi dan
 Pembatasan sangat tinggi
@@ -8441,8 +8387,8 @@ wilayah dengan khususnya hutan Hidup
 IV-15
 
 WAKTU PELAKSANAAN
-ISU INDIKASI PELAKSANA LOKASI
-STRATEGI KEBIJAKAN PJM 1
+ISU INDIKASI PJM 1 PELAKSANA LOKASI
+STRATEGI KEBIJAKAN
 РОКОК PROGRAM PJM2 PJM3 PJM4 PJMS PJM6
 1 2 3 4 5
 sumber daya Menyebarluaskan Pengelolaan OPD yang Seluruh
