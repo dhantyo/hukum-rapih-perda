@@ -6,7 +6,7 @@ bpk_url: https://peraturan.bpk.go.id/Download/140070/PERBUP%20NOMOR%2011%20TAHUN
 sha256: 24b2358b5cec732c49e44ed8b0ad81409f17e031942ef6130ea81aba127a8c76
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 7
 ocr:
   engine: indra

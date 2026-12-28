@@ -6886,7 +6886,8 @@ No Macam Kegiatan Jasa Jasa
 Jumlah
 Sarana Pelayanan
 1 2 3 4 5
-15 Pasang Spal Tanpa Fraktur/ 30.000 15.000 45.000
+Pasang Spal Tanpa Fraktur/
+15 30.000 15.000 45.000
 Dislokasi
 16 Spololing Cateter 30.000 15.000 45.000
 17 Ektrasi Kuku 10.000 5.000 15.000
@@ -6897,8 +6898,8 @@ Dislokasi
 22 Spooling 20.000 10.000 30.000
 23 RJP 120.000 60.000 180.000
 24 Pemasangan ETT 30.000 15.000 45.000
-Penanganan Nyeri Hebat, Konsul 15.000 45.000
-25 30.000
+25 Penanganan Nyeri Hebat, Konsul
+30.000 15.000 45.000
 Anestesi
 26 Konsul Pemasangan Infus yang Sulit 30.000 15.000 45.000
 27 Spooling NGT 30.000 15.000 45.000
@@ -6907,11 +6908,11 @@ Anestesi
 IV TINDAKAN MEDIK SEDERHANA
 1 Debridement Luka 10.000 5.000 15.000
 2 Insisi/Eksisi/Exterpasi 10.000 5.000 15.000
-Luka Bakar dibawah 10% Tanpa
-3 20.000 10.000 30.000
+3 Luka Bakar dibawah 10% Tanpa
+20.000 10.000 30.000
 komplikasi
-Reposisi Fraktur Tertutup/Dislokasi
-4 30.000 15.000 45.000
+4 Reposisi Fraktur Tertutup/Dislokasi
+30.000 15.000 45.000
 Sederhana
 5 Perawatan Luka Ulkus Dekubitus 20.000 10.000 30.000
 6 Buka Jahitan 10.000 5.000 15.000
@@ -6925,8 +6926,8 @@ Telinga
 Cavumnasi
 4 Kaustie Conca 10.000 5.000 15.000
 5 Biopsi Hidung dengan Anastesi Lokal 10.000 5.000 15.000
-Ekstraksi Corpus Alineum
-6 10.000 5.000 15.000
+6 Ekstraksi Corpus Alineum
+10.000 5.000 15.000
 Tenggorokan
 7 Kumbah Lambung Keracunan 50.000 25.000 75.000
 8 Corpus Alineum pada Mata 10.000 5.000 15.000
@@ -8046,19 +8047,16 @@ lantai kios/los per tahun sebagai berikut:
 Klasiifikasi Pasar Jenis Tempat Tarif Retribusi
 1 2 3
 a. Pasar Kelas I Kios Lantai I
-Rp.250.000,-/m²
-- Kategori I
-Kategori II Rp.190.000,-/m²
--
-Kategori III Rp.125.000,-/m²
--
-Rp. 75.000,-/m²
-- Los
+- Kategori I Rp.250.000,-/m²
+- Kategori II Rp.190.000,-/m²
+- Kategori III Rp.125.000,-/m²
+- Los Rp. 75.000,-/m²
 Kios Lantai II
 Rp.190.000,-/m²
 - Kategori I
 Rp.125.000,-/m²
-- Kategori II Rp.80.000,-/m²
+- Kategori II
+Rp.80.000,-/m²
 - Los
 b. Pasar Kelas II - Kios Kategori I Rp. 75.000,-/m²/tahun
 - Kios Kategori II Rp. 55.000,-/m²/tahun

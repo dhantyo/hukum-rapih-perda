@@ -6,8 +6,10 @@ bpk_url: https://peraturan.bpk.go.id/Download/52751/LEMDA%20NOMOR%203%20TAHUN%20
 sha256: c609ff3c7ec3bf80c0a66a42372be914fa08b3733e5e21345707eea637527bbf
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 24
+sheets: {1: 23, 2: 36, 3: 36, 4: 36, 5: 36, 6: 36, 7: 30, 8: 36, 9: 36, 10: 32, 11: 34, 12: 31, 13: 30,
+  14: 27, 15: 34, 16: 32, 17: 32, 18: 28, 19: 33, 20: 26, 21: 30, 22: 33, 23: 33, 24: 26}
 quality:
   words: 5381
   known: 0.995

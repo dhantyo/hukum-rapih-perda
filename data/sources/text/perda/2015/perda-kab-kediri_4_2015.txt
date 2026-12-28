@@ -319,8 +319,7 @@ usaha
 c Untuk kolam 1.000 meter/tahun
 
 B PEMAKAIAN LAPANGAN OLAHRAGA, GEDUNG / BANGUNAN
-No JENIS PELAYANAN TARIF LAMA PEMAKAIAN
-SKPD PENGELOLA
+No JENIS PELAYANAN TARIF LAMA PEMAKAIAN SKPD PENGELOLA
 1 2 5 6 7
 1 A Lapangan Canda Bhirawa Bagian Umum
 1) untuk keperluan pertunjukan dengan Rp 2.000.000 (sehari semalam)
@@ -358,13 +357,13 @@ yang bersifat umum pada waktu
 siang atau malam hari :
 a) pertunjukan tanpa memungut
 biaya perkawinan dan pesta :
-i gedung, air dan listrik Rp 1.250.000 kapasitas listrik maks.
+1.250.000 kapasitas listrik maks.
+i gedung, air dan listrik Rp
 7700 watt
 ii kursi lipat (per buah) Rp 2.500
 iii pengeras suara sound
 -  800 watt Rp 400.000 - Rapat
-n - 1.600 watt Rp 500.000
-- elekton
+n - 1.600 watt Rp 500.000 - elekton
 - 3.200 watt Rp 1.500.000 - karawitan/band
 iv lampu panggung Rp 125.000
 b) pertunjukan dengan memungut
@@ -447,17 +446,15 @@ b) sound
 1.600 watt Rp 500.000 - elekton
 3.200 watt Rp 1.500.000 - karawitan/band
 
-1 2
-5 6 7
-2 Gedung Serbaguna Pare
-Kelurahan Pare
+1 2 5 6 7
+2 Gedung Serbaguna Pare Kelurahan Pare
 A Untuk keperluan rapat-rapat, pertemuan
 resmi, hari nasional, dan pertemuan
 yang bersifat umum
 1) siang atau malam hari dengan waktu
-paling lama 5 (lima) jam Rp 75.000
-2) sehari semalam Rp
-150.000
+Rp 75.000
+paling lama 5 (lima) jam
+2) sehari semalam Rp 150.000
 B Untuk keperluan pertunjukan, pesta
 yang bersifat umum pada waktu siang
 atau malam hari
@@ -469,13 +466,13 @@ b) air dan listrik Rp 100.000
 dengan memungut biaya :
 a) gedung utama Rp 200.000
 b) air dan listrik Rp 150.000
-3 Sanggar Budaya Pare
-Kecamatan Pare
+3 Sanggar Budaya Pare Kecamatan Pare
 A Untuk keperluan rapat-rapat, pertemuan
 resmi, har nasional, dan pertemuan
 yang bersifat umum
 1) siang atau malam hari dengan waktu
-paling lama 5 (lima) jam Rp 50.000
+Rp 50.000
+paling lama 5 (lima) jam
 2) sehari semalam Rp 100.000
 B Untuk keperluan pertunjukan, pesta
 yang bersifat umum pada waktu siang
@@ -489,114 +486,70 @@ a) gedung utama Rp 200.000
 b) air dan listrik Rp 150.000
 
 C PEMAKAIAN ALAT BERAT
-NO JENIS PELAYANAN KAPASITAS TAHUN PEMAKAIAN/
-TON PEMBUATAN TARIF (Rp) JAM/HARI/
-1 2 BULAN
-3 4 6
-5
-1 WALLS PU III (SAKAI)
-8- 10 1971
-2 WALLS PU IV (SAKAI) 125.000,00 HARI
-8 - 10 1973
-3 125.000,00 HARI
-WALLS PU V (SAKAI)
-4-5 1973
-4 100.000,00 HARI
-WALLS PU VI (BARATA) 6-8
-1974 100.000,00
-5 HARI
-WALLS PU VII (BARATA) 6-8
-1975 100.000,00 HARI
-6 WALLS PU VIII (BARATA)
-6-8 1976
-7 WALLS PU IX (BARATA) 100.000,00 HARI
-6-8 1977
-8 WALLS PU X (BARATA) 100.000,00 HARI
-2.5 1980
-9 WALLS PU XI (BARATA) 75.000,00 HARI
-2.5 1981
-10 WALLS PU XIII (BARATA) 75.000,00 HARI
-6-8 1983
-11 WALLS PU XIV (BARATA) 100.000,00 HARI
-6 - 8 2008
-12 WALLS PU XV (BARATA) 125.000,00 HARI
-6-8 2008
-125.000,00 HARI
-13 FLAT BED TRUCK (IZUSU) 3.5
-1995 150.000,00 HARI
-14 MESIN PEMECAH BATU 10
-1989 6.250.000,00 TAHUN
-15 WHEEL LOADER
-1.8 2008
-100.000,00 JAM
-16 EXCAVATOR (KOBELCO) 0.8
-2009 250.000,00 JAM
- COMPRESOR
-2008 200.000,00 HARI
-18 TANDEM ROLLER MGD 1000 0.98
-2008 200.000,00 HARI
+PEMAKAIAN/
+KAPASITAS TAHUN
+NO JENIS PELAYANAN TARIF (Rp) JAM/HARI/
+TON PEMBUATAN
+BULAN
+1 2 3 4 5 6
+1 WALLS PU III (SAKAI) 8- 10 1971 125.000,00 HARI
+2 WALLS PU IV (SAKAI) 8 - 10 1973 125.000,00 HARI
+3 WALLS PU V (SAKAI) 4-5 1973 100.000,00 HARI
+4 WALLS PU VI (BARATA) 6-8 1974 100.000,00 HARI
+5 WALLS PU VII (BARATA) 6-8 1975 100.000,00 HARI
+6 WALLS PU VIII (BARATA) 6-8 1976 100.000,00 HARI
+7 WALLS PU IX (BARATA) 6-8 1977 100.000,00 HARI
+8 WALLS PU X (BARATA) 2.5 1980 75.000,00 HARI
+9 WALLS PU XI (BARATA) 2.5 1981 75.000,00 HARI
+10 WALLS PU XIII (BARATA) 6-8 1983 100.000,00 HARI
+11 WALLS PU XIV (BARATA) 6 - 8 2008 125.000,00 HARI
+12 WALLS PU XV (BARATA) 6-8 2008 125.000,00 HARI
+13 FLAT BED TRUCK (IZUSU) 3.5 1995 150.000,00 HARI
+14 MESIN PEMECAH BATU 10 1989 6.250.000,00 TAHUN
+15 WHEEL LOADER 1.8 2008 100.000,00 JAM
+16 EXCAVATOR (KOBELCO) 0.8 2009 250.000,00 JAM
+ COMPRESOR 2008 200.000,00 HARI
+18 TANDEM ROLLER MGD 1000 0.98 2008 200.000,00 HARI
 D PEMAKAIAN ALAT PENELITIAN LABORATORIUM
-1
-Pemakaian alat penelitian laboratorium jalan bidang PU
-NO JENIS PENGUJIAN TARIF SEWA SKPD
-VOLUME
+1 Pemakaian alat penelitian laboratorium jalan bidang PU
+TARIF SEWA SKPD
+NO JENIS PENGUJIAN VOLUME
 ALAT (Rp) PENGELOLA
-1 2
-3 4 5
-1 Laboratorium tanah (GEOTEKHNIK)
-DPU
-a Kadar air tanah 1 sample
-4.000
-b Atteberg limit (batas cair)
-1 sample 7.000
-c Analisa saringan
-1 sample 6.000
+1 2 3 4 5
+1 Laboratorium tanah (GEOTEKHNIK) DPU
+a Kadar air tanah 1 sample 4.000
+b Atteberg limit (batas cair) 1 sample 7.000
+c Analisa saringan 1 sample 6.000
 2 Pengambilan contoh aspal keras
-dari drum
-1 sample 29.000
+dari drum 1 sample 29.000
 3 Aggregate (Bahan/Material)
-a Gradasi (analisa saringan) 1 sample
-5.000
-b Beratjenis
-1 sample 11.000
-c Berat isi
-1 sample 6.000
+a Gradasi (analisa saringan) 1 sample 5.000
+b Beratjenis 1 sample 11.000
+c Berat isi 1 sample 6.000
 4 Benda uji (Kubus silinder beton)
-3 Kuat tekan beton 1 biji
-4.000
-b Kubus beton
-1 biji 3.000
-c Silinder beton
-1 biji 3.000
+3 Kuat tekan beton 1 biji 4.000
+b Kubus beton 1 biji 3.000
+c Silinder beton 1 biji 3.000
 5 Kepadatan lapangan
-a DPC (dynamic cone penetration) 1 sample
-4.000
-b Sand cone
-1 sample 6.000
+a DPC (dynamic cone penetration) 1 sample 4.000
+b Sand cone 1 sample 6.000
 
 2 Pemakaian Laboratorium Kesehatan Hewan
-NO PEMERIKSAAN BIAYA/SAMPLE SKPD
-JENIS PENGUJIAN JENIS SAMPLE
+BIAYA/SAMPLE SKPD
+NO PEMERIKSAAN JENIS PENGUJIAN JENIS SAMPLE
 (Rp) PENGELOLA
-1 2
-3 4 5 6
-1 Brucellosis MRT Dinas Peternakan
-Susu 6.000
+1 2 3 4 5 6
+Dinas Peternakan
+1 Brucellosis MRT Susu 6.000
 dan Perikanan
 RBT Serum Darah 9.000
-2 Mastitis Mastitis Test
-Susu 7.500
-3 ND HA-HI Test
-Serum Darah 2.000
-4 Al HA-HI Test
-Serum Darah 3.000
-5 Identifikasi Cacing Natif/Apung
-Feses 2.000
-6 Bedah bangkai
-Unggas, ikan 25.000
+2 Mastitis Mastitis Test Susu 7.500
+3 ND HA-HI Test Serum Darah 2.000
+4 Al HA-HI Test Serum Darah 3.000
+5 Identifikasi Cacing Natif/Apung Feses 2.000
+6 Bedah bangkai Unggas, ikan 25.000
 7 Bidang Kesmavet :
-A Mutu Susu Segar Organoleptis Susu Segar
-10.000
+A Mutu Susu Segar Organoleptis Susu Segar 10.000
 Kadar Lemak 30.000
 Kadar Protein 30.000
 Uji Alkohol 10.000
@@ -604,8 +557,8 @@ Uji Didih 10.000
 Angka Reduktase 20.000
 Angka Katalase 20.000
 Uji Lactoscan 30.000
-B Cemaran Mikroba Bahan Asal
-Total Kuman 40.000
+Bahan Asal
+B Cemaran Mikroba Total Kuman 40.000
 Hewan (BAH)
 E. Coli 75.000
 Coliform 60.000
@@ -613,8 +566,8 @@ Hasil Bahan Asal
 Staphylococcus 75.000
 Hewan (HBAH)
 Salmonella 80.000
-C Residu Bahan Asal
-Residu Antibiotik 100.000
+Bahan Asal
+C Residu Residu Antibiotik 100.000
 Hewan (BAH)
 Residu Pestisida 100.000
 Hasil Bahan Asal
@@ -625,27 +578,25 @@ Daging sapi,
 Pemeriksaan Daging Fisik kambing, ayam, 20.000
 babi, ikan
 Kimiawi 40.000
-E Pemeriksaan Telur Organoleptis
-Telur Unggas 20.000
+E Pemeriksaan Telur Organoleptis Telur Unggas 20.000
 3 Pemakaian Sarana Laboratorium Perikanan :
-NO PEMERIKSAAN BIAYA/SAMPLE SKPD
-JENIS PENGUJIAN JENIS SAMPLE
+BIAYA/SAMPLE SKPD
+NO PEMERIKSAAN JENIS PENGUJIAN JENIS SAMPLE
 (Rp) PENGELOLA
-1 2 3
-4 5 6
-1 Pemeriksaan Ikan Dinas Petenakan
-Organoleptik Ikan 20.000
+1 2 3 4 5 6
+Dinas Petenakan
+1 Pemeriksaan Ikan Organoleptik Ikan 20.000
 dan Perikanan
 Parasit 50.000
-2 Kwalitas Air Derajad Asam Air
-10.000
+2 Kwalitas Air Derajad Asam Air 10.000
 
 4 Pemakaian Klinik Hewan
-NO JENIS PELAYANAN BIAYA/SAMPLE SKPD
+BIAYA/SAMPLE SKPD
+NO JENIS PELAYANAN
 (Rp) PENGELOLA
-1 2
-3 4
-1 Pelayanan Umum : Dinas Petemakan
+1 2 3 4
+Dinas Petemakan
+1 Pelayanan Umum :
 dan Perikanan
 a Obat suntik umum 25.000
 b Obat suntik spesifik 30.000

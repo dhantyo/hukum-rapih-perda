@@ -1343,8 +1343,7 @@ I. FORMAT BUKU ADMINISTRASI BPD
 NO TANGGAL SURAT KELUAR KET
 NOMOR TANGGAL HAL & ISI TUJUAN
 SINGKAT
-I 2 3 4 5 6
-7
+I 2 3 4 5 6 7
 Mengetahui …,Tgl BulanTahun
 Ketua BPD ... Sekretaris BPD.
 Cara Pengisian :
@@ -1358,13 +1357,11 @@ Kolom 6 diisi dengan nama instansi yang dituju
 Kolom 7 diisi dengan keterangan lain jika diperlukan
 
 2. Buku Agenda Surat Masuk
-NO TANGGAL SURAT KELUAR
-KET
+NO TANGGAL SURAT KELUAR KET
 NOMOR TANGGAL NAMA HAL & ISI
 INSTANSI SINGKAT
 PENGIRIM
-1 2 3 4 5
-6 7
+1 2 3 4 5 6 7
 Cara Pengisian :
 Kolom 1 diisi dengan nomor secara berturut sesuai dengan urutan surat
 masuk yang diterima
@@ -1393,19 +1390,15 @@ Kolom 6 diisi dengan penjelasan atau catatan lain jika ada
 
 4. Buku Data Inventaris BPD
 KEADAAN KEADAAN
-JENIS ASAL BARANG/BANGUNAN BARANG/
-TANGGAL PENGHAPUSAN BARANG KET
-NO BARANG BANGUNAN
-/BANGUNAN
+JENIS ASAL BARANG/BANGUNAN BARANG/ TANGGAL PENGHAPUSAN BARANG KET
+NO BARANG BANGUNAN /BANGUNAN
 AWAL TAHUN AKHIR
-BANGUN
-TAHUN
+BANGUN TAHUN
 AN BANTUAN
 APBDesa PEMERIN- PROV KAB SUMBANG BAIK RUSAK RUSAK DIJUAL DISUMBA TGL BAIK RUSAK
 TAH AN NGKAN PENGHAPU
 SAN
-1 2 3 4 5 6 7 8 9 10 11 12 13 14
-15 16
+1 2 3 4 5 6 7 8 9 10 11 12 13 14 15 16
 Mengetahui …,Tgl BulanTahun
 Ketua BPD. Sekretaris BPD..
 Cara Pengisian :
@@ -1419,11 +1412,9 @@ Cara Pengisian :
 16. Diisi dengan penjelasan atau catatan lain jika ada
 
 5. Buku Laporan Keuangan BPD
-NO TGL URAIAN PENERIMA
-PENGELUARAN
+NO TGL URAIAN PENERIMA PENGELUARAN
 (Rp.) (Rp.)
-1 2 3 4
-5
+1 2 3 4 5
 JUMLAH
 Mengetahui …,Tgl Bulan Tahun
 Ketua BPD Sekretaris BPD..
@@ -1449,13 +1440,10 @@ Cara Pengisian :
 
 7. Buku Data Anggota BPD
 NOMOR DAN NOMOR DAN
-NO NAMA NIP JENIS TEMPAT,
-AGAMA JABATAN PENDIDIKAN TANGGAL TANGGAL KET
-LENGKAP KELAMIN TANGGAL
-TERAKHIR KEPUTUSAN KEPUTUSAN
+NO NAMA NIP JENIS TEMPAT, AGAMA JABATAN PENDIDIKAN TANGGAL TANGGAL KET
+LENGKAP KELAMIN TANGGAL TERAKHIR KEPUTUSAN KEPUTUSAN
 LAHIR PENGANGKATAN PEMBERHENTIAN
-2 3 4 5 6 7
-8 9 10 11
+2 3 4 5 6 7 8 9 10 11
 Cara Pengisian Kolom:
 1. Diisi dengan nomor secara berurut sesuai dengan jabatan pada Badan Permusyawaratan Desa
 2. Diisi dengan nama lengkap anggota
@@ -1502,10 +1490,8 @@ Cara Pengisian :
 menindaklanjuti aspirasi
 
 10. Buku Daftar Hadir Rapat BPD
-NO NAMA JABATAN TANDA TANGAN
-KET
-1 2 3 4
-5
+NO NAMA JABATAN TANDA TANGAN KET
+1 2 3 4 5
 Mengetahui .,Tgl Bulan Tahun
 Ketua BPD... Sekretaris BPD..
 Cara Pengisian Kolom :
@@ -1515,8 +1501,8 @@ Cara Pengisian Kolom :
 4. Diisi dengan tanda tangan
 5. Diisi dengan keterangan/informasi lain jika diperlukan
 11. BUKU NOTULEN RAPAT BPD
-NO HARI/ RINGKASAN
-MATERI RAPAT PESERTA
+HARI/ RINGKASAN
+NO MATERI RAPAT PESERTA
 TANGGAL PEMBAHASAN
 1 2 3 4 5
 Mengetahui .,Tgl Bulan Tahun
@@ -1529,12 +1515,10 @@ Cara Pengisian :
 5. Diisi dengan ringkasan pembahasan materi rapat.
 
 12. Buku Data Peraturan/Keputusan BPD
-NO NOMOR, TANGGAL TENTANG URAIAN
-KET
+NO NOMOR, TANGGAL TENTANG URAIAN KET
 PERATURAN/KEPUTUSAN SINGKAT
 BPD
-1 2 3
-4 5
+1 2 3 4 5
 Mengetahui .,Tgl Bulan Tahun
 Ketua BPD.. Sekretaris BPD..
 Cara Pengisian Kolom :
@@ -1569,8 +1553,8 @@ Peraturan/Keputusan BPD
 
 14. Buku Keputusan Musyawarah Desa
 N HARI/TANG TENTANG/HAL POKOK-POKOK
-O GAL KET
-STRATEGIS KEPUTUSAN
+KET
+O GAL STRATEGIS KEPUTUSAN
 1 2 3 5 6
 Mengetahui .,Tgl Bulan Tahun
 Ketua BPD. Sekretaris BPD

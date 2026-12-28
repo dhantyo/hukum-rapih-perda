@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/3165/Perda%20Provinsi%20Sultra%20N
 sha256: 8e910042d99c3693e640031e272dd708b43474bc2c40deec765da07dadd827c0
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 10
+sheets: {3: 26, 4: 24, 5: 30, 6: 31, 7: 20, 8: 29, 9: 32}
 ocr:
   engine: indra
   version: 1

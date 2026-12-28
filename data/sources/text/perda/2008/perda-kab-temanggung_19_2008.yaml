@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/334712/PERDA_kab__No_19_Tahun_2008
 sha256: 76463de17b0db0954353924aef3409474a5f02d8fcbe78d152737c74af8b75f2
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 6
+sheets: {2: 39, 3: 31, 4: 34, 5: 29, 6: 33}
 quality:
   words: 1628
   known: 0.986
