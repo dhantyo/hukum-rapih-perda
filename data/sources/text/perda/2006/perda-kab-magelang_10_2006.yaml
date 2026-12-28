@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/214456/851354166-perda-10-tahun-20
 sha256: 011fe3fb531281f4973a34686b97690435c750d9205718426fe3810a4745c2d7
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 12
+sheets: {2: 30, 3: 27, 4: 23, 5: 26, 6: 25, 7: 25, 8: 32, 9: 24, 10: 25, 11: 26}
 quality:
   words: 2497
   known: 0.99

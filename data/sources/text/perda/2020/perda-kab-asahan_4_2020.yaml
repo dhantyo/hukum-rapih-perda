@@ -6,8 +6,10 @@ bpk_url: https://peraturan.bpk.go.id/Download/167138/Perbup-4-Tahun-2020.pdf
 sha256: 425bade0a74dda4c3518cbc056981ccd379c3356430568a9cf21a602fc4c8a11
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 39
+sheets: {8: 21, 9: 26, 10: 20, 11: 27, 12: 19, 13: 9, 14: 9, 15: 14, 16: 29, 17: 24, 18: 22, 20: 21, 24: 18,
+  25: 30, 27: 23, 28: 27, 29: 22, 30: 18, 31: 20, 32: 22, 33: 23, 34: 24, 35: 14, 36: 27, 38: 19}
 quality:
   words: 6308
   known: 0.985

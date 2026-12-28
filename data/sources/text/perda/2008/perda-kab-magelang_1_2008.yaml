@@ -6,8 +6,10 @@ bpk_url: https://peraturan.bpk.go.id/Download/214535/1311255626-peraturan-daerah
 sha256: a42c92e67a880f5f9887817cfc92c56e1da78f5eea619434bb41ad908195147e
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 19
+sheets: {2: 30, 3: 32, 4: 31, 5: 26, 6: 29, 7: 27, 8: 30, 9: 27, 10: 27, 11: 26, 12: 25, 13: 25, 14: 22,
+  15: 25, 16: 25, 17: 17, 18: 27, 19: 30}
 quality:
   words: 4440
   known: 0.991

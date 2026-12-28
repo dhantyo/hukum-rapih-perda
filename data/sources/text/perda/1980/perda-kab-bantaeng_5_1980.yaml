@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/401322/PERDA%20NO%205%20TH%201980%
 sha256: 5ffc07c05579a014e6c048cecdc7b707f51a80798515b6a0878b02751960f3cc
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 3
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3]
+  pages: [1, 2]
   head_cut: []
   edge_rows: {}
 quality:
