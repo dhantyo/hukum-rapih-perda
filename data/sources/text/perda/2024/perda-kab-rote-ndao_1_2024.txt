@@ -4332,23 +4332,22 @@ tahun dengan Keputusan Bupati.
 b) Indeks Lokalitas (Ilo)
 Ilo ditetapkan sebagai berikut:
 Indeks Lokalitas
-Fungsi Keterangan Jalan
-Jalan Jalan Jalan
+Fungsi Keterangan
+Jalan Jalan Jalan Jalan
 Bangunan
 Nasional Provinsi Kabupaten Lingkungan
 Sederhana 0.5 0.5 0.5 0.4
 Hunian Tidak 0.5 0.5 0.5 0.4
 sederhana
 Mikro 0.4 0.4 0.4 0.3
-Usaha 0.5 0.5
-Non mikro 0.5 0.5
+Usaha
+Non mikro 0.5 0.5 0.5 0.5
 PAUD s/d 0.1 0.1 0.1 0.1
 Sosial SLTA
 Budaya Perguruan 0.2 0.2 0.2 0.2
 Tinggi
 Lainnya 0.3 0.3 0.3 0.3
-0.5 0.5 0.5 0.5
-Khusus
+Khusus 0.5 0.5 0.5 0.5
 1 1
 
 Indeks Terintegrasi (It)

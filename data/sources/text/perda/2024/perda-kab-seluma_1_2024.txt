@@ -3642,7 +3642,8 @@ Uretrocystografi Per Pemeriksaan 432.000 288.000 720.000
 HSG Per Pemeriksaan 468.000 312.000 780.000
 9 Khusus C
 Colon inloop Per Pemeriksaan 468.000 312.000 780.000
-OMD Per Pemeriksaan 468.000 312.000 780.000
+OMD Per Pemeriksaan 468.000 312.000
+780.000
 |BNO IVP Per Pemeriksaan 468.000 312.000 780.000
 2. Tarif Layanan USG
 NO JENIS PELAYANAN SATUAN JASA JASA TARIF
@@ -3656,44 +3657,26 @@ USG Kebidanan
 USG (Radiologi)
 1 USG Abdomen atas Per Pemeriksaan 138.000 92.000 230.000
 2 USG Abdomen bawah Per Pemeriksaan 138.000 92.000 230.000
-USG Ankle Per Pemeriksaan 90.000 60.000 150.000
-3
-USG Ankle bilateral Per Pemeriksaan 120.000 80.000 200.000
-4
-USG Appendiks Per Pemeriksaan 126.000 84.000 210.000
-5
-USG Bahu Per Pemeriksaan 150.000 100.000 250.000
-6
+3 USG Ankle Per Pemeriksaan 90.000 60.000 150.000
+4 USG Ankle bilateral Per Pemeriksaan 120.000 80.000 200.000
+5 USG Appendiks Per Pemeriksaan 126.000 84.000 210.000
+6 USG Bahu Per Pemeriksaan 150.000 100.000 250.000
 7 USG Bahu Bilateral Per Pemeriksaan 150.000 100.000 250.000
-USG Colour Doppler 3D Per Pemeriksaan 240.000 160.000 400.000
-8
-USG Cimino Per Pemeriksaan 210.000 140.000 350.000
-9
-USG Cardio Per Pemeriksaan 210.000 140.000 350.000
-10
-Per Pemeriksaan 450.000 300.000 750.000
-11 USG Doppler Abdomen
-USG Dppler Extremitas Per Pemeriksaan 450.000 300.000 750.000
-12
-USG Doppler Testis Per Pemeriksaan 210.000 140.000 350.000
-13
-USG Elbow Per Pemeriksaan 210.000 140.000 350.000
-14
-Per Pemeriksaan 300.000 200.000 500.000
-15 USG Elbow bilateral
-USG Penyakit dalam tanpa film Per Pemeriksaan 60.000 40.000 100.000
-16
-Per Pemeriksaan 60.000 40.000 100.000
-17 USG Mata tanpa film
-USG Mamae Per Pemeriksaan 180.000 120.000 300.000
-18
+8 USG Colour Doppler 3D Per Pemeriksaan 240.000 160.000 400.000
+9 USG Cimino Per Pemeriksaan 210.000 140.000 350.000
+10 USG Cardio Per Pemeriksaan 210.000 140.000 350.000
+11 USG Doppler Abdomen Per Pemeriksaan 450.000 300.000 750.000
+12 USG Dppler Extremitas Per Pemeriksaan 450.000 300.000 750.000
+13 USG Doppler Testis Per Pemeriksaan 210.000 140.000 350.000
+14 USG Elbow Per Pemeriksaan 210.000 140.000 350.000
+15 USG Elbow bilateral Per Pemeriksaan 300.000 200.000 500.000
+16 USG Penyakit dalam tanpa film Per Pemeriksaan 60.000 40.000 100.000
+17 USG Mata tanpa film Per Pemeriksaan 60.000 40.000 100.000
+18 USG Mamae Per Pemeriksaan 180.000 120.000 300.000
 19 USG Prostat Per Pemeriksaan 180.000 120.000 300.000
-Per Pemeriksaan 180.000 120.000 300.000
-20 USG Testis
-Per Pemeriksaan 180.000 120.000 300.000
-21 USG Tyroid
-USG Thorax Per Pemeriksaan 180.000 120.000 300.000
-22
+20 USG Testis Per Pemeriksaan 180.000 120.000 300.000
+21 USG Tyroid Per Pemeriksaan 180.000 120.000 300.000
+22 USG Thorax Per Pemeriksaan 180.000 120.000 300.000
 23 USG Paru Per Pemeriksaan 120.000 80.000 200.000
 24 USGAnak Per Pemeriksaan 138.000 92.000 230.000
 3. Tarif Layanan Diagnostik Elektromedik Lainnya
@@ -4607,24 +4590,24 @@ Ilo ditetapkan sebesar (paling tinggi 0,5% (nol koma lima
 persen).
 Atau:
 Indeks Lokalitas
-Fungsi Jalan
-Keterangan Jalan Jalan Jalan
+Fungsi
+Keterangan Jalan Jalan Jalan Jalan
 Bangunan
 Nasional Provinsi Kabupaten Lingkungan
 Hunian Sederhana 0,5 0,5 0,5 0,4
-Tidak 0,4
-0,5 0,5 0,5
+Tidak
+0,5 0,5 0,5 0,4
 Sederhana
 Usaha Mikro 0,4 0,4 0,4 0,3
 Non Mikro 0,5 0,5 0,5 0,5
 Sosial PAUD s/d
 0,1 0,1 0,1 0,1
 Budaya SLTA
-Perguruan 0,2 0,2
-0,2 0,2
+Perguruan
+0,2 0,2 0,2 0,2
 Tinggi
-Sosial 0,3
-0,3 0,3 0,3
+Sosial
+0,3 0,3 0,3 0,3
 Budaya
 Khusus 0,5 0,5 0,5 0,5
 2. SHST yang dipakai dalam perhitungan layanan, merupakan
@@ -4642,7 +4625,8 @@ Pemerintah Daerah, dengan nilai paling tinggi
 87
  Dipindai dengan CamScanner
 
-It :  Indeks Terintegrasi
+It
+:  Indeks Terintegrasi
 lbg : Indeks Bangunan Gedung Terbangun
 LLi : Luas Lantai ke-i
 LBi Luas Besemen ke-i
@@ -4668,16 +4652,14 @@ Seder-
 hana 2
 Usaha 0,5 Perma- a. Non
 (UMKM- nensi 0,2 Perma-
-nen 1
-Prototipe)
+Prototipe) nen 1
 b.Perma-
 nen 2
 Hunian Ketinggian 0,5 *)mengi- *)mengi-
 a. <100m2 kuti Tabel kuti Tabel
 dan <2 Koefisien Koefisien
 Lantai 0,15 Jumlah Jumlah
-Lantai Lantai
-b.>100
+b.>100 Lantai Lantai
 m2 dan
 >2
 Lantai 0,17
@@ -4685,8 +4667,7 @@ Keagama 0
 an
 Fungsi 1
 Khusus
-Faktor a. Negara 0
-Sosial
+Sosial Faktor a. Negara 0
 Budaya 0,3 Kepemilikan (Fm) b. Perora-
 ngan/
 88

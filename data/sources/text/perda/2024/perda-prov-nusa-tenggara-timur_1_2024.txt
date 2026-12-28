@@ -2677,8 +2677,7 @@ OMBDH39 Eksis Mamae Aberans Tindakan 6,246,000
 OMBDH40 Eksisi Tindakan 917,460
 OMBDH41 Eksisi Artroplasti Dari Sendi Kecil Tindakan 6,246,000
 OMBDH42 Eksisi Major Dari Tumor Ganas Tindakan 10,104,000
-Tindakan 8,175,500
-OMBDH43 Eksisi Tumor Jinak (Hamatoma Osteochondroma)
+OMBDH43 Eksisi Tumor Jinak (Hamatoma Osteochondroma) Tindakan 8,175,500
 OMBDH44 Eksterapi Tumor-Tumor Jinak Tindakan 917,400
 OMBDH45 Ekstirpasi Tindakan 917,400
 OMBOH46 Ekstraksi Tindaƙan 917,400
@@ -2754,8 +2753,7 @@ OMBDH113 Microsurgery Tndakan 10,104,000
 OMBDH114 Miles Tindakan 10,104,000
 OMBDH115 Nefrostomi Tindakan 8,175,000
 OMBDH116 Nevegrafting, Interfascicular Repair Dan Neuromuscular Transfer
-Tindakan 10,104,000
-(Branchial Plexues Injury)
+(Branchial Plexues Injury) Tindakan 10,104,000
 OMBDH117 Op Minsed Sprung : Duhame (Hirschprung) Tin lakan 10,104,000
 OMBDH118 Op Minsed Sprung : Rehbeinromualdi Tindakan 10,104,000
 OMBDH119 Op Minsed Sprung : Swenson Tn da kan 10,104,00ơ
@@ -2786,8 +2784,7 @@ OMBDH143 Ops. Rekonstruksi Defek/Kelainan Muka Tindakan 10,104,000
 OMBDH144 Ops. Rekonstruksi Dislokasi Patella Habitual / Rekuren Tindakan 10,104,000
 OMBDH145 Ops. Rek Defak / Kelainan Tubuh Yang Lain Tindakan 10,104,000
 OMBDH146 Orchidektomi Tindakan 6,246,000
-Tindakan 10,104,000
-OMBDH147 Orchidopexi
+OMBDH147 Orchidopexi Tindakan 10,104,000
 9
 
 OMBDH148 Orif (Plate-Screw, Nail) Tndakan 8,175,000
@@ -4863,15 +4860,14 @@ PUPJZ13 Pemulazaran jenasah Non Infeksius Tindaƙan 150,000
 PUPJZ14 Pemulazaran Jenasah Infeksius Tindakan 250,000
 PUPJZ1S Pemulazaran jenasah dari Luar RS Tindakan 250,000
 Ringan: 100.000
-Tindakan Sedang: 250.000
-PUPJZ18 Pelayanan Rekontruksi Jenazah (Ringan-Blerat)
+PUPJZ18 Pelayanan Rekontruksi Jenazah (Ringan-Blerat) Tindakan Sedang: 250.000
 Berat: 500.000
 PUPI221 Pemer ksaan Diatom untuk Kasus Tenggelam Tindakan 350,000
 PUP|Z22 Pemeriksaan Forensık Sederhana Sperma /Bercak/Swab Tindakan 250,000
 PUPJZ23 Visum Klinik Tindakan 150,000
 B. PELAYANAN PARKIR DI TEPI JALAN UMUM
-SATUAN
-NO URAIAN TARIF (Rp)
+NO SATUAN
+URAIAN TARIF (Rp)
 PEMAKAIAN
 1. DINAS PERHUBUNGAN
 Pelayanan Parkir di Tepi Jalan Umum pada Ruas Jalan Prıjvinsi
@@ -4879,8 +4875,8 @@ a. Kendaraan Roda Dua/Motor Sekali Parkir 2,000
 b. Kendaraan Roda Empat/Mobil Sekali Parkir 3,000
 c. Kendaraan di atas roda Empat Sekali Parkir 5,000
 C. PELAYANAN KEBERSIHAN
-SATUAN
-NO URAIAN TARIF (Rp)
+NO SATUAN
+URAIAN TARIF (Rp)
 PEMAKALAN
 1. |DINAS LINGKUANGN HIDUP DAN KEHUTANAN
 Pelayanan Kebersihan Limbah B3 (Insenerator) Per Kg/ 27,000

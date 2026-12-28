@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/2750/Perda%20Buton%20No.42%20Tahun
 sha256: e68ee54c7707f12bf8aad662be636d843fa6a1943ec9d3e307fe0587afcc5db3
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 5
+sheets: {1: 20, 2: 23, 3: 20, 4: 17}
 quality:
   words: 817
   known: 0.95

@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/299244/20200713115427_sukoharjo.pd
 sha256: 6d496c6e7c7ab4974cc05522d89a6f393cea9ac8df4775b521c7fde99d5dd3d2
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 7
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7]
+  pages: [1, 2, 3, 4, 5, 6]
   head_cut: []
   edge_rows: {}
 quality:

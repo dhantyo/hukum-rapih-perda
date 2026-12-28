@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/215360/perda32.pdf
 sha256: ab387cf47d78ca1d159dfa7e5995395db684bed08b69fb9880d39c43769d942a
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 11
+sheets: {1: 14, 2: 22, 3: 21, 4: 22, 5: 14, 8: 15, 9: 21, 10: 17}
 quality:
   words: 1315
   known: 0.978
