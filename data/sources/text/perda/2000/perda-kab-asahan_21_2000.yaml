@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/252812/No.%2021.2000_ok.pdf
 sha256: 12620ba1d6ee9ef9ec6f80ecb35a93075dc09c342e232e6912a82be091970478
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 13
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13]
+  pages: [2, 4, 5, 6, 7, 10, 11, 12]
   head_cut: []
   edge_rows: {}
 quality:

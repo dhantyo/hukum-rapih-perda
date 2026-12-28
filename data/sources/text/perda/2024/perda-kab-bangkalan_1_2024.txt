@@ -5575,11 +5575,13 @@ No Objek Pelayanan Tarif (Rp) Keterangan
 6 Counter 7.000 Per Bulan
 7 Hotel Melati 50.000 Per Bulan
 8 Rumah Sakit Pemerintah 15.000 Per Bulan
-9 Rumah Sakit Swasta 15.000 Per Bulan
+9 Rumah Sakit Swasta 15.000
+Per Bulan
 10 Puskesmas 15.000 Per Bulan
 11 Apotik/ Toko Obat 11.500 Per Bulan
 12 Pergudangan 15.000 Per Bulan
-13 Salon Kecantikan 7.000 Per Bulan
+13 Salon Kecantikan 7.000
+Per Bulan
 14 Gedung Olahraga / Pertemuan 11.500 Per Bulan
 15 Tempat Rekreasi 25.000 Per Bulan
 16 Kolam Renang 25.000 Per Bulan
@@ -6652,14 +6654,12 @@ Basemen 1 lapis 1,197 34 1,713
 6 1,197 40 1,761
 7 1,236 41 1,768
 8 1,265 42 1,775
-9 1,299 43
-1,782
+9 1,299 43 1,782
 10 1,333 44 1,789
 11 1,364 45 1,795
 12 1,393 46 1,801
 13 1,420 47 1,807
-14 1,445 48
-1,813
+14 1,445 48 1,813
 15 1,468 49 1,818
 16 1,489 50 1,823
 17 1,508 51 1,828

@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/415859/Perda%208%20Th%201986.pdf
 sha256: e52d177f3e77d8476963deb99f039f9877a8d0b8c2b95d6c84f4c4edca9b8cf5
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 6
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6]
+  pages: [5]
   head_cut: []
   edge_rows: {}
 quality:

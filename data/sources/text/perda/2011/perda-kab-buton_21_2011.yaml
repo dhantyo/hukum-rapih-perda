@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/2720/Perda%20Buton%20No.21%20Tahun
 sha256: 7322b512a6b431ffad6da0bc8076325245dabed2c23d2dbac8ed190b9e3abb80
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 5
+sheets: {1: 22, 2: 23, 3: 17, 4: 21}
 quality:
   words: 703
   known: 0.984

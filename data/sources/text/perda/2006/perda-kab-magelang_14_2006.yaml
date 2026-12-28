@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/214465/1403522229-perda-14-tahun-2
 sha256: 0a31d751f5b9f7d1a059dd1fb620a13aad5517dba4c16f005f7a8a733916ce10
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 13
+sheets: {2: 26, 3: 29, 4: 28, 5: 25, 6: 24, 7: 24, 8: 23, 9: 25, 10: 28, 11: 17, 12: 25}
 quality:
   words: 2022
   known: 0.995
