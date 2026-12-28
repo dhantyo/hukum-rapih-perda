@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/214424/900411335-perda-6-tahun-200
 sha256: 12cb8afacc1e35795a7f656368c0c73aa1ee2039f350ea7152b54d205945b23d
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 13
+sheets: {2: 30, 3: 30, 4: 25, 5: 28, 6: 29, 7: 31, 8: 19, 9: 30, 10: 30, 11: 23, 12: 20}
 quality:
   words: 2533
   known: 0.989

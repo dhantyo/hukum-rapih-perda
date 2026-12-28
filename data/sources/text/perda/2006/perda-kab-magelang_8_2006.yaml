@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/214449/817103378-perda-8-tahun-200
 sha256: f47a8a634df2ac90842e5db2db233f18b29bf9d31561be628c543a76f958ec9f
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 12
+sheets: {2: 28, 3: 30, 4: 27, 5: 22, 6: 24, 7: 23, 8: 15, 10: 20, 11: 13}
 quality:
   words: 1837
   known: 0.991

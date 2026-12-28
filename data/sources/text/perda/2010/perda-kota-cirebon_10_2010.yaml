@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/199414/LD.%20NOMOR%2010%20TH.%2020
 sha256: e34e0ff8044b49c3e30b1c09a10c946d9331ce7f5cd38a126a00881f3f03f010
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 9
+sheets: {1: 18, 2: 29, 3: 33, 4: 28, 5: 30, 6: 25, 7: 21, 8: 25, 9: 28}
 quality:
   words: 1952
   known: 0.999

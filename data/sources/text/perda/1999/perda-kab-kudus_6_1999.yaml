@@ -6,13 +6,13 @@ bpk_url: https://peraturan.bpk.go.id/Download/294870/perda_nomor_6_tahun_1999.pd
 sha256: e65b13f2346a92ce32aeaf84d2f460523cf1ef521904360821f01751a95d9d5e
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 30
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26,
-    27, 28, 29, 30]
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27,
+    28, 29, 30]
   head_cut: []
   edge_rows: {}
 quality:
