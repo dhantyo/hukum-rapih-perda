@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/396176/PERDA%20NOMOR%2007%20TAHUN%
 sha256: 75e91d763d287ffdde5d9b12275c5b618ce84859b2692116ad45cacda1bfa8a6
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 4
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4]
+  pages: [1, 2, 3]
   head_cut: []
   edge_rows: {}
 quality:

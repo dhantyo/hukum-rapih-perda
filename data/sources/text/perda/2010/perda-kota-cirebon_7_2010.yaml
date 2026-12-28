@@ -6,8 +6,9 @@ bpk_url: https://peraturan.bpk.go.id/Download/199272/LD.%20NOMOR%207%20TH.%20201
 sha256: c7e715aa773616a2a133fec4ac5589182145cb717ccefed4a44d86a3e6b8a407
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 12
+sheets: {1: 20, 2: 35, 3: 34, 4: 36, 5: 34, 6: 33, 7: 35, 8: 29, 9: 28, 10: 26, 11: 25, 12: 20}
 quality:
   words: 2879
   known: 0.999

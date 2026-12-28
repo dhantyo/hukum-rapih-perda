@@ -382,8 +382,7 @@ V - > 8-12 ton 1 jam 100,000
 - Babby roller 1 ton 1 hari 40,000
 D
 
-3 4 5 6
-1 2
+1 2 3 4 5 6
 b. Compresor
 - Compresor & sprayer 1 hari 60,000
 - Compresor & Jackhammer 1 hari 70,000
@@ -414,12 +413,12 @@ d. RCR Beton Struktur 750.000/RCR
 e. Sieve Analysis 25.000/sampel
 f. Sandcone 25.000/titik
 g. RCR LPA/LPB ( Modified/ 1.000.000/RCR
-O 25.000/sampel
-Standar
-h. Sieve Analysis 50.000/sampel
-6
+O
+Standar 25.000/sampel
+6 h. Sieve Analysis 50.000/sampel
 i. Extrasi Aspal 25.000/sampel
-V 1. Core Drill 50.000/sampel
+V
+1. Core Drill 50.000/sampel
 5)
 m. Kuat Tekan Mortar 15.000/sampel
 p. RCR Tanah ( Modieffied/ 1.000.000 /sampel
@@ -465,8 +464,7 @@ a. Fisika Kimia
 (d
 D
 
-3 4 5 6
-1 2
+1 2 3 4 5 6
 b. Mikrobiologi
 1. Fecal Coliform 14 Hari 70,000 per sampel
 2. Total Coliform 14 Hari 70,000 per sampel
@@ -491,11 +489,9 @@ Klorida, Nitrat, Nitrit, Sulfat,
 Fluorida, Detergen, Sianida
 V. Tarif Pengujian Air Limbah Per Paket/menurut
 jenis industri
-1. Paket 1 ( parameter kunci ) 14 Hari 170,000 Suhu, BOD5, COD, TSS, pH
-o
-O 14 Hari 245,000 Suhu, BOD5, COD, TSS, pH,
-2. Paket 2
-ත
+o 1. Paket 1 ( parameter kunci ) 14 Hari 170,000 Suhu, BOD5, COD, TSS, pH
+O
+ත 2. Paket 2 14 Hari 245,000 Suhu, BOD5, COD, TSS, pH,
 Minyak dan Lemak
 3. Industri Bihun dan Soun 14 Hari 170,000 Suhu, BOD5, COD, TSS, pH
 4. Industri Bir dan minuman beralkohol 14 Hari 170,000 Suhu, BOD5, COD, TSS, pH

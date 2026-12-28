@@ -6,12 +6,12 @@ bpk_url: https://peraturan.bpk.go.id/Download/277725/PERDA-NO-1-TAHUN-2008-TTG-L
 sha256: 55f0060ad156a753104a2ffb4be6aff13012b96b4a801ebad4044c8999ea6f2f
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 15
 ocr:
   engine: indra
   version: 1
-  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15]
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14]
   head_cut: []
   edge_rows: {}
 quality:
