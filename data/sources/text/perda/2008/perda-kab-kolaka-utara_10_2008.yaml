@@ -6,8 +6,10 @@ bpk_url: https://peraturan.bpk.go.id/Download/4621/Perda%20Kolaka%20Utara%20No.1
 sha256: 942d967111353b82a946de279c6c4cf0550198c7f836d6251603ef53b21ba460
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-25'
+read_on: '2026-12-28'
 pages: 21
+sheets: {1: 25, 2: 34, 3: 27, 4: 30, 5: 31, 6: 27, 7: 28, 8: 27, 9: 28, 10: 27, 11: 28, 12: 28, 13: 27,
+  14: 28, 15: 28, 16: 28, 17: 26, 18: 28, 19: 33, 20: 29}
 quality:
   words: 5828
   known: 0.995
