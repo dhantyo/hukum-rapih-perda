@@ -254,452 +254,743 @@ Enzim 2.04.01 Alkali Fosfatase 15.000 9,000 6.000
 2.04.09 Glukosa 6 fosfodehidrogenase 85.000 51.000 34.000
 Taif slavanan 2
 
-KELOMPOK KODE JENIS PEMERIKSAAN TARIF BARU (Rp) JASA SARANA (Rp). JASA PELAYANAN (Rp)
-BIDANG
-4 5 7
-1 2 3
-2.04.11 Glutamat Oksaloasetik Transaminase/GOT= Aspartat Amino Trasferase 14.000 8.400 5.600
-Glutamat Piruvat Transaminase/GPT= Alanin Amino Trasferase 14.000 8.400 5.600
-2.04.12
-90.000 54.000 36.000
+BIDANG KELOMPOK KODE JENIS PEMERIKSAAN
+1 2 3 4
+2.04.11 Glutamat Oksaloasetik Transaminase/GOT= Aspartat Amino Trasferase
+2.04.12 Glutamat Piruvat Transaminase/GPT= Alanin Amino Trasferase
 2.04.15 Laktat Dehidrogenase/LDH
-2.04.99 200,000 120.000 80,000
-Heart fatty acid binding protein / H-FABP
-2.05.02 Asam Folat 335.000 201.000 134.000
-Mikronutrien dan
-65.000 39.000 26.000
+2.04.99 Heart fatty acid binding protein / H-FABP
+Mikronutrien dan 2.05.02 Asam Folat
 Monitoring kadar Terapi 2.05.03 Serum Iron (Fe)
-85.000 51.000 34.000
 Obat 2.05.04 Besi, TIBG
-325.000 195.000 130.000
 2.05.21 Vitamin B12
-115.000 69.000 46.000
 2.05.99 Transferrin
-70.000 42,000 28.000
 Elektrolit 2.06.02 Kalium.
-2.06.03 70.000 42.000 28.000
-Kalsium
-70.000 42.000 28.000
+2.06.03 Kalsium
 2.06.04 Klorida
-Natrium 70.000 42,000 28.000
-2.06.06
-70.000 42.000 28.000
+2.06.06 Natrium
 2.06.07 Magnesium
-50.000 30.000 20.000
 Fungsi Organ 2,07.08 Creatinin clereance
-150.000 90.000 60.000
 2.07.99 Tes Kekuatan Otot dan Sendi / Tulang
-150.000 90.000 60.000
 Hormon dan Fungsi 2.08.11 Estradiol, 17 Beta
-184.000 110.400 73.600
 Endokrin 2.08.12 Follicle Stimulating Hormon / FSH
-110.000 66.000 44.000
 2.08.19 Hb glikosilat/HbA1c
-2.08.21 Human Chorionic Gonadotropin (hCG) 184.000 110,400 73.600
-2.08.28 Luteinizing Hormon /LH 184.000 110.400 73.600
-323.000 193.800 129.200
+2.08.21 Human Chorionic Gonadotropin (hCG)
+2.08.28 Luteinizing Hormon /LH
 2.08.32 Progesteron
-200.000 120,000 80.000
 2.08.33 Prolaktin
-187.000 112,200 74.800
 2,08.35 Testosterone
-2.08:38 141.000 84.600 56.400
-Thyroxin dalam serum / T4
-135.000 81.000 54.000
+2.08:38 Thyroxin dalam serum / T4
 2.08.39 Thyroid Stimulating Hormon/TSH
-2.08.99 Triiodotironin dalam serum / T3 142.000 85,200 56,800
-240.000 144.000 96.000
+2.08.99 Triiodotironin dalam serum / T3
 2.08.100 Free Thyroxin dalam serum / FT4
-Free Triiodotironin dalam serum / FT3 212.000 127.200 84.800
-2.08.101
-TSH3 252.000 151.200 100,800
-2.08.102
+2.08.101 Free Triiodotironin dalam serum / FT3
+2.08.102 TSH3
 Tarif Palayanari 3
-
-BIDANG KELOMPOK KODE JENIS PEMERIKSAAN TARIF BARU (Rp) JASA SARANA (Rp) JASA PELAYANAN (Rp)
-1 2 3 4 5 6 7
-2.08.103 Anti-TPA 274.000 164.400 109.600
-2.08.104 Anti-Tg 274,000 164.400 109.600
-2.08.105 Estradiol Il 176.000 105.600 70.400
-2.08.106 Cortisol s 240.000 144,000 96,000
-2.08.107 Ferritin 184.000 110.400 73.600
-2.08,108 B2 Microglobulin 233,000 139.800 93.200
-2.08.109 WF 170.000 102.000 68.000
-2.08.110 25 OH Vitamin D Total 475,000 285.000 190.000
-2.08.111 Chiostridium Dificiale A/B 472.000 283.200 188.800
-2.08.112 H. pylory 170.000 102.000 68.000
-2.08.113 Free Human Serum 75.000 45.000 30.000
-2.08.114 Myoglobin 181.000 108.600 72.400
-2.08,115 CK-MB 193.000 115.800 77.200
-2.08.116 Digoxin 500,000 300.000 200.000
-2.08.117 Troponin | Ultra 413.000 247.800 165.200
-2.08.118 NT-ProBNP 792.000 475.200 316,800
-2.08.119 NT-ProBNP-2 829.000 497.400 331.600
-2.08.120 BRAHMS Procalcitonin (PCT) 810.000 486.000 324,000
-2.08.121 Testosteron Il 187.000 112.200 74.800
-Analisa Sperma, volume, bau, warna, liquefaksi, viskositas, mortilitas, jumlah,
-Pemeriksaan Lain 2.09.05 25.000 15,000 10.000
-morfologi
-2.09.06 Analisa Tinja : Sel darah, lemak, sisa makanan 15.000 9.000 6.000
-2.09.14 Tes Kehamilan 15,000 9.000 6,000
-2,09.16 Urine lengkap / Urinalisis 11.000 7.700 3.300
-2.09.99 Reduksi 3.000 1.800 1.200
-2.09.100 Sedimen Urin 11.000 6.600 4.400
-2.09.101 Troponin T/I 250.000 150.000 100.000
-Tes Darah Samar (FOB) 35.000 21.000 14.000
-2.09.102
-2.09,103 Pemeriksaan IVA 25.000 15.000 10.000
-Mikrobilogi Mikroskopi 3,01.03 Mycobacterium leprae / Pewarnaan differential 9.000 5.400 3.600
-3.01.03 Mycobacterium tuberculosa (BTA) / Pewanaan differential 9.000 5.400 3.600
-3.01.99 Cross Check BTA 5.000 3.000 2.000
-3.01.100 Pewarnaan Gram Negatif / Positif 10.000 6.000 4.000
-3.01.101 Pemeriksaan sediaan hapusan Papsmear 60.000 42.000 18.000
-Taif Malayanan 4
-
-BIDANG KELOMPOK KODE JENIS PEMERIKSAAN TARIF BARU (Rp) JASA SARANA (Rp) JASA PELAYANAN (Rp)
-2 3 4 5 6
-Isolasi dan Identifikasi 3.02,99 Biakan Mycobacterium tuberculosa (BTA) 100,000 60.000 40.000
-Hitung Koloni 3.03.99 MPN Coliform Air Bersih/sumur- 60.000 42.000 18,000
-3.03,100 MPN Coli Tinja Air Bersih/sumur 60.000 42.000 18.000
-3.03.101 MPN Coliform Air Minum 40.000 28.000 12.000
-3.03.102 MPN Coli Tinja Air Minum 40.000 28.000 12.000
-3.03.103 MPN Coliform Air Kolam Renang 60.000 42.000 18.000
-3.03.104 MPN Coli Tinja Air Kolam Renang 60.000 42.000 18.000
-3.03,105 MPN Coliform Air Limbah 150.000 105.000 45.000
-3.03,106 MPN Coli Tinja Air Limbah 150.000 105.000 45.000
-3.03.107 Total Plate Count (TPC) 60.000 42.000 18.000
-3.03.108 Produk air minum kemasan 140.000 98.000 42.000
-3.03.109 Minuman ringan / sari buah 180.000 126.000 54.000
-3.03.110 Makanan (kecap/saus bumbu) 100.000 70.000 30.000
-3.03,111 Makanan Jadi 125.000 87.500 37.500
-3.03.112 Usap alat /tangan 60.000 42.000 18.000
-3.03.113 Usap dubur penjamah makanan 60.000 42,000 18.000
-3.03.114 Kuman aerob / setiap parameter 50.000 35.000 15.000
-3.03.115 Eschereria coli (E.coli) 60.000 42.000 18.000
-3.03.116 Coliform 40.000 28.000 12.000
-3.03.117 Salmonella 40.000 28.000 12.000
-3.03.118 Clostridium 50.000 35.000 15,000
-3.03.119 Pseudomonas 40.000 28.000 12.000
-3.03.120 Shigella 50.000 35.000 15,000
-3.03.121 Staphylococcus 50.000 35.000 15.000
-3.03,122 Vibrio 50.000 35.000 15.000
-3.03.123 Total Bakteri 73.000 51.100 21.900
-Parasit 3.06.01 Amuba spp 9.000 5.400 3.600
-3.06.02 Cacing / Telur Cacing 9.000 5.400 3.600
-3.06.04 Filaria, spp- 9.000 5.400 3.600
-3.06.05 Plasmodium spp 9.000 5.400 3.600
-3.06.08 Trichomonas vaginalis 15.000 9.000 6.000
-3.06.99 Plasmodium spp (Rapid) 60.000 42.000 18.000
-13
-
-JENIS PEMERIKSAAN TARIF BARU (Rp) JASA SARANA (Rp) JASA PELAYANAN (Rp)
-BIDANG KELOMPOK KODE
-4 5 6 7
-1 2 3
-10.000 6.000 4.000
-Jamur 3.07.01 Candida
-10.000 6.000 4.000
-3,07.02 Jamur Sistemik
-10.000 6.000 4,000
-3.07.03 Jamur Subkutan/dībawah kulit
-75.000 45.000 30.000
-Imunologi Penilalaian Status 4.01.01 Seluler, CD4
-Imunitas 211.000 126,600 84.400
-4.01.07 Humoral, Total/Kadar IgE
+TARIF BARU (Rp) JASA SARANA (Rp). JASA PELAYANAN (Rp)
+5 7
+14.000 8.400 5.600
+14.000 8.400 5.600
 90.000 54.000 36.000
-4.01.09 Humoral,hsCRP
-105.000 63.000 42.000
-4.01.22 Humoral, Anti Nuclear Antigen/ANA
-85.000 51,000 34,000
-4.01.27 Humoral, C Reaktive Protein
-38.000 22.800 15.200
-4,01.39 Hurmoral Rhematoid Faktor/RF
-201.000 120,600 80.400
-4.01.42 Tumor marker, Alfa Feto Protein/AFP
-205.000 123,000 82.000
-4.01,43 Tumor marker, Beta HCG, penanda lumor
-202.000 121.200 80,800
-4.01,44 Tumor marker, CA 15-3 R
-209.000 125.400 83.600
-4.01.45 Tumar marker, CA 19-9 TM
-485,000 291.000 194.000
-4.01.46 Tumor marker, CA 72-4
-140.000 84.000 56.000
-4.01.47 Tumor marker, CA 125 TM
-310.000 186.000 124.000
-4.01.48 Tumor marker, Carcino Embrionik Antigen/CEA
-270,000 162.000 108.000
-4,01.52 Tumor marker, Total Prostat Spesifik Antigen/TPSA/PSA
-255.000 153.000 102.000
-4.01.53 Tumor marker, SCC
-305.000 183.000 122.000
-4,01.100 Neuron Specific Enolase / NSE
-470.000 282.000 188.000
-4.01.101 Tumor marker, Free Prostat Spesifik Antigen/F-PSA
-355.000 213.000 142.000
-4.01.102 CYFRA 21.1
-100.000 60.000 40.000
-4.01,103 HIV Duo Ultra
+200,000 120.000 80,000
+335.000 201.000 134.000
+65.000 39.000 26.000
+85.000 51.000 34.000
+325.000 195.000 130.000
+115.000 69.000 46.000
+70.000 42,000 28.000
+70.000 42.000 28.000
+70.000 42.000 28.000
+70.000 42,000 28.000
+70.000 42.000 28.000
+50.000 30.000 20.000
+150.000 90.000 60.000
+150.000 90.000 60.000
+184.000 110.400 73.600
+110.000 66.000 44.000
+184.000 110,400 73.600
+184.000 110.400 73.600
+323.000 193.800 129.200
+200.000 120,000 80.000
+187.000 112,200 74.800
+141.000 84.600 56.400
 135.000 81.000 54.000
+142.000 85,200 56,800
+240.000 144.000 96.000
+212.000 127.200 84.800
+252.000 151.200 100,800
+
+BIDANG KELOMPOK KODE JENIS PEMERIKSAAN
+1 2 3 4
+2.08.103 Anti-TPA
+2.08.104 Anti-Tg
+2.08.105 Estradiol Il
+2.08.106 Cortisol s
+2.08.107 Ferritin
+2.08,108 B2 Microglobulin
+2.08.109 WF
+2.08.110 25 OH Vitamin D Total
+2.08.111 Chiostridium Dificiale A/B
+2.08.112 H. pylory
+2.08.113 Free Human Serum
+2.08.114 Myoglobin
+2.08,115 CK-MB
+2.08.116 Digoxin
+2.08.117 Troponin | Ultra
+2.08.118 NT-ProBNP
+2.08.119 NT-ProBNP-2
+2.08.120 BRAHMS Procalcitonin (PCT)
+2.08.121 Testosteron Il
+Analisa Sperma, volume, bau, warna, liquefaksi, viskositas, mortilitas, jumlah,
+Pemeriksaan Lain 2.09.05
+morfologi
+2.09.06 Analisa Tinja : Sel darah, lemak, sisa makanan
+2.09.14 Tes Kehamilan
+2,09.16 Urine lengkap / Urinalisis
+2.09.99 Reduksi
+2.09.100 Sedimen Urin
+2.09.101 Troponin T/I
+2.09.102 Tes Darah Samar (FOB)
+2.09,103 Pemeriksaan IVA
+Mikrobilogi Mikroskopi 3,01.03 Mycobacterium leprae / Pewarnaan differential
+3.01.03 Mycobacterium tuberculosa (BTA) / Pewanaan differential
+3.01.99 Cross Check BTA
+3.01.100 Pewarnaan Gram Negatif / Positif
+3.01.101 Pemeriksaan sediaan hapusan Papsmear
+Taif Malayanan 4
+TARIF BARU (Rp) JASA SARANA (Rp) JASA PELAYANAN (Rp)
+5 6 7
+274.000 164.400 109.600
+274,000 164.400 109.600
+176.000 105.600 70.400
+240.000 144,000 96,000
+184.000 110.400 73.600
+233,000 139.800 93.200
+170.000 102.000 68.000
+475,000 285.000 190.000
+472.000 283.200 188.800
+170.000 102.000 68.000
+75.000 45.000 30.000
+181.000 108.600 72.400
+193.000 115.800 77.200
+500,000 300.000 200.000
+413.000 247.800 165.200
+792.000 475.200 316,800
+829.000 497.400 331.600
+810.000 486.000 324,000
+187.000 112.200 74.800
+25.000 15,000 10.000
+15.000 9.000 6.000
+15,000 9.000 6,000
+11.000 7.700 3.300
+3.000 1.800 1.200
+11.000 6.600 4.400
+250.000 150.000 100.000
+35.000 21.000 14.000
+25.000 15.000 10.000
+9.000 5.400 3.600
+9.000 5.400 3.600
+5.000 3.000 2.000
+10.000 6.000 4.000
+60.000 42.000 18.000
+
+BIDANG KELOMPOK KODE JENIS PEMERIKSAAN
+2 3 4
+Isolasi dan Identifikasi 3.02,99 Biakan Mycobacterium tuberculosa (BTA)
+Hitung Koloni 3.03.99 MPN Coliform Air Bersih/sumur-
+3.03,100 MPN Coli Tinja Air Bersih/sumur
+3.03.101 MPN Coliform Air Minum
+3.03.102 MPN Coli Tinja Air Minum
+3.03.103 MPN Coliform Air Kolam Renang
+3.03.104 MPN Coli Tinja Air Kolam Renang
+3.03,105 MPN Coliform Air Limbah
+3.03,106 MPN Coli Tinja Air Limbah
+3.03.107 Total Plate Count (TPC)
+3.03.108 Produk air minum kemasan
+3.03.109 Minuman ringan / sari buah
+3.03.110 Makanan (kecap/saus bumbu)
+3.03,111 Makanan Jadi
+3.03.112 Usap alat /tangan
+3.03.113 Usap dubur penjamah makanan
+3.03.114 Kuman aerob / setiap parameter
+3.03.115 Eschereria coli (E.coli)
+3.03.116 Coliform
+3.03.117 Salmonella
+3.03.118 Clostridium
+3.03.119 Pseudomonas
+3.03.120 Shigella
+3.03.121 Staphylococcus
+3.03,122 Vibrio
+3.03.123 Total Bakteri
+Parasit 3.06.01 Amuba spp
+3.06.02 Cacing / Telur Cacing
+3.06.04 Filaria, spp-
+3.06.05 Plasmodium spp
+3.06.08 Trichomonas vaginalis
+3.06.99 Plasmodium spp (Rapid)
+13
+TARIF BARU (Rp) JASA SARANA (Rp) JASA PELAYANAN (Rp)
+5 6
+100,000 60.000 40.000
+60.000 42.000 18,000
+60.000 42.000 18.000
+40.000 28.000 12.000
+40.000 28.000 12.000
+60.000 42.000 18.000
+60.000 42.000 18.000
+150.000 105.000 45.000
+150.000 105.000 45.000
+60.000 42.000 18.000
+140.000 98.000 42.000
+180.000 126.000 54.000
+100.000 70.000 30.000
+125.000 87.500 37.500
+60.000 42.000 18.000
+60.000 42,000 18.000
+50.000 35.000 15.000
+60.000 42.000 18.000
+40.000 28.000 12.000
+40.000 28.000 12.000
+50.000 35.000 15,000
+40.000 28.000 12.000
+50.000 35.000 15,000
+50.000 35.000 15.000
+50.000 35.000 15.000
+73.000 51.100 21.900
+9.000 5.400 3.600
+9.000 5.400 3.600
+9.000 5.400 3.600
+9.000 5.400 3.600
+15.000 9.000 6.000
+60.000 42.000 18.000
+
+BIDANG KELOMPOK KODE JENIS PEMERIKSAAN
+2 3 4
+1
+Jamur 3.07.01 Candida
+3,07.02 Jamur Sistemik
+3.07.03 Jamur Subkutan/dībawah kulit
+Imunologi Penilalaian Status 4.01.01 Seluler, CD4
+Imunitas
+4.01.07 Humoral, Total/Kadar IgE
+4.01.09 Humoral,hsCRP
+4.01.22 Humoral, Anti Nuclear Antigen/ANA
+4.01.27 Humoral, C Reaktive Protein
+4,01.39 Hurmoral Rhematoid Faktor/RF
+4.01.42 Tumor marker, Alfa Feto Protein/AFP
+4.01,43 Tumor marker, Beta HCG, penanda lumor
+4.01,44 Tumor marker, CA 15-3 R
+4.01.45 Tumar marker, CA 19-9 TM
+4.01.46 Tumor marker, CA 72-4
+4.01.47 Tumor marker, CA 125 TM
+4.01.48 Tumor marker, Carcino Embrionik Antigen/CEA
+4,01.52 Tumor marker, Total Prostat Spesifik Antigen/TPSA/PSA
+4.01.53 Tumor marker, SCC
+4,01.100 Neuron Specific Enolase / NSE
+4.01.101 Tumor marker, Free Prostat Spesifik Antigen/F-PSA
+4.01.102 CYFRA 21.1
+4.01,103 HIV Duo Ultra
 4.01.104 CMV igM
-176.000 105,600 70.400
 4.01.105 CMV IgG
-52,000 31.200 20.800
 4.01.106 CMV IgG Avidity
-75.000 45,000 30.000
 4.01.107 CMV IgG Avidity II
-176,000 105,600 70 400
 4.01.108 Rub IgG II
-135,000 81.000 54.000
 4.01.109 Rub IgM
-176.000 105.600 70.400
 4.01.110 Toxo IgG II
-171,000 102,600 58.400
 4.01.111 Toxo lgG Avidity
-176.000 105.600 70.400
 4,01.112 Toxo IgM
-211.000 126.600 84.400
 4.01.113 Total IgE
 Tarif Pelavanen E
+TARIF BARU (Rp) JASA SARANA (Rp) JASA PELAYANAN (Rp)
+5 6 7
+10.000 6.000 4.000
+10.000 6.000 4.000
+10.000 6.000 4,000
+75.000 45.000 30.000
+211.000 126,600 84.400
+90.000 54.000 36.000
+105.000 63.000 42.000
+85.000 51,000 34,000
+38.000 22.800 15.200
+201.000 120,600 80.400
+205.000 123,000 82.000
+202.000 121.200 80,800
+209.000 125.400 83.600
+485,000 291.000 194.000
+140.000 84.000 56.000
+310.000 186.000 124.000
+270,000 162.000 108.000
+255.000 153.000 102.000
+305.000 183.000 122.000
+470.000 282.000 188.000
+355.000 213.000 142.000
+100.000 60.000 40.000
+135.000 81.000 54.000
+176.000 105,600 70.400
+52,000 31.200 20.800
+75.000 45,000 30.000
+176,000 105,600 70 400
+135,000 81.000 54.000
+176.000 105.600 70.400
+171,000 102,600 58.400
+176.000 105.600 70.400
+211.000 126.600 84.400
 
-BIDANG KELOMPOK KODE JENIS PEMERIKSAAN TARIF BARU (Rp) JASA SARANA (Rp) JASA PELAYANAN (Rp)
-1 2 3 4 5 6 7
-Penilaian respon imun 4.02.02 Anti Streptolysin Titer O/ASTO 95.000 57.000 38.000
-terhadap Bakteri, 4.02.03 Clamydia, IgM/IgG 250.000 150.000 100.000
-Mikroplasma, Ricketsia 4.02,05 Leptospira 80.000 48.000 32.000
-4.02.07 Mycobacterium tuberculosa 100.000 60.000 40.000
-4.02.08 Samonella typhy, Samonella paratyphi A, B, dan C/ Widal 23.000 13.800 9.200
-4.02.10 Treponema TPHA 49.000 29.400 19.600
-4.02.11 Treponema VDRL RPR 40.000 24.000 16.000
-4.02.99 Trephonema (Rapid) 40.000 24,000 16.000
-4.02.100 Neisseria gonorrhoe 20.000 12.000 8.000
-4.02.101 Tes Tuberkulin 80.000 48.000 32.000
-4.02.102 DHF-HI 45.000 27.000 18.000
-Parasit 4.03.05 Toxoplasma, Anti Toxo lgG 120,000 72,000 48.000
-4.03,06 Toxoplasma, Anti Toxo IgM 120.000 72.000 48.000
-Virus 4.05.01 Campak Jermań/Rubella anti IgG Aviditas 175.000 105.000 70.000
-4.05.03 Campak Jerman/Rubella IgG 130.000 78.000 52.000
-4.05.04 Campak Jerman/Rubella IgM 120.000 72.000 48.000
-4.05.06 Cytomegaio virus 165.000 99.000 66.000
-4.05.07 IgG/IgM anti Denguee (Rapid) 60.000 42.000 18,000
-4.05.13 HBV, Anti HBc. 160.000 96.000 64.000
-4,05.14 HBV, Anti HBc IgG 145.000 87,000 58.000
-4.05,15 HBV, Anti HBc IgM 145.000 87,000 58.000
-4.05.16 HBV, Anti HBe/HBeAg 160.000 96.000 64.000
-4.05.17 HBV, Anti Hbs (Rapid ) 33.000 23.100 9.900
-4.05.19 HBV, Anti Hbs Ag (Rapid) 25.000 17.500 7.500
-4.05.20 HCV, Anti HCV (Rapid) 55.000 38.500 16.500
-4.05.23 HIV, Anti HIV (Rapid) 35.000 24,500 10.500
-4,05.25 HSV), Anti HSV I IgG Harpes 175.000 105.000 70.000
-4.05.25 HSV), Anti HSV | IgM Herpes 175.000 105.000 70.000
-4.05.27 HSV II, Anti HSV II IgG Herpes 150.000 90.000 60,000
-4.05.28 HSV II, Anti HSV IT igM Herpes 150.000 90.000 60.000
-4.05.99 Chikhungunya (Rapid) 60.000 42.000 18,000
-4.05.100 Typhi dan Paratyphi ( Rapid Tes ) 60.000 42.000 18.000
-4.05.101 Ns1 Antigen 80.000 48.000 32.000
-4.05.102 Antigenemia CMV 200.000 120.000 80.000
+BIDANG KELOMPOK KODE JENIS PEMERIKSAAN
+1 2 3 4
+Penilaian respon imun 4.02.02 Anti Streptolysin Titer O/ASTO
+terhadap Bakteri, 4.02.03 Clamydia, IgM/IgG
+Mikroplasma, Ricketsia 4.02,05 Leptospira
+4.02.07 Mycobacterium tuberculosa
+4.02.08 Samonella typhy, Samonella paratyphi A, B, dan C/ Widal
+4.02.10 Treponema TPHA
+4.02.11 Treponema VDRL RPR
+4.02.99 Trephonema (Rapid)
+4.02.100 Neisseria gonorrhoe
+4.02.101 Tes Tuberkulin
+4.02.102 DHF-HI
+Parasit 4.03.05 Toxoplasma, Anti Toxo lgG
+4.03,06 Toxoplasma, Anti Toxo IgM
+Virus 4.05.01 Campak Jermań/Rubella anti IgG Aviditas
+4.05.03 Campak Jerman/Rubella IgG
+4.05.04 Campak Jerman/Rubella IgM
+4.05.06 Cytomegaio virus
+4.05.07 IgG/IgM anti Denguee (Rapid)
+4.05.13 HBV, Anti HBc.
+4,05.14 HBV, Anti HBc IgG
+4.05,15 HBV, Anti HBc IgM
+4.05.16 HBV, Anti HBe/HBeAg
+4.05.17 HBV, Anti Hbs (Rapid )
+4.05.19 HBV, Anti Hbs Ag (Rapid)
+4.05.20 HCV, Anti HCV (Rapid)
+4.05.23 HIV, Anti HIV (Rapid)
+4,05.25 HSV), Anti HSV I IgG Harpes
+4.05.25 HSV), Anti HSV | IgM Herpes
+4.05.27 HSV II, Anti HSV II IgG Herpes
+4.05.28 HSV II, Anti HSV IT igM Herpes
+4.05.99 Chikhungunya (Rapid)
+4.05.100 Typhi dan Paratyphi ( Rapid Tes )
+4.05.101 Ns1 Antigen
+4.05.102 Antigenemia CMV
 Tarif Pelayani I
+TARIF BARU (Rp) JASA SARANA (Rp) JASA PELAYANAN (Rp)
+5 6 7
+95.000 57.000 38.000
+250.000 150.000 100.000
+80.000 48.000 32.000
+100.000 60.000 40.000
+23.000 13.800 9.200
+49.000 29.400 19.600
+40.000 24.000 16.000
+40.000 24,000 16.000
+20.000 12.000 8.000
+80.000 48.000 32.000
+45.000 27.000 18.000
+120,000 72,000 48.000
+120.000 72.000 48.000
+175.000 105.000 70.000
+130.000 78.000 52.000
+120.000 72.000 48.000
+165.000 99.000 66.000
+60.000 42.000 18,000
+160.000 96.000 64.000
+145.000 87,000 58.000
+145.000 87,000 58.000
+160.000 96.000 64.000
+33.000 23.100 9.900
+25.000 17.500 7.500
+55.000 38.500 16.500
+35.000 24,500 10.500
+175.000 105.000 70.000
+175.000 105.000 70.000
+150.000 90.000 60,000
+150.000 90.000 60.000
+60.000 42.000 18,000
+60.000 42.000 18.000
+80.000 48.000 32.000
+200.000 120.000 80.000
 
-BIDANG KELOMPOK KODE JENIS PEMERIKSAAN TARIF BARU (Rp) JASA SARANA (Rp) JASA PELAYANAN (Rp)
-1 2 3 4 5 6 7
-4.05,103 Chikungunya 150.000 90.000 60.000
-4.05.104 HBsAg Ultra 121.000 72.600 48.400
-4.05.105 HBsAg Ultra Confirmation 150.000 90.000 60.000
-4.05,106 Anti HBs Total Il 238.000 142.800 95.200
-4.05.107 Anti HBc Total 205.000 123.000 82.000
-4.05.108 HBc IgM 203.000 121.800 81.200
-4.05.109 Anti HBe/HBeAg 156.000 93.600 62.400
-4.05.110 Anti HAV IgM 176.000 105.600 70.400
-4.05.111 Anti HAV Total 184.000 110.400 73.600
-4.05.112 Anti HCV 310.000 186.000 124,000
-Toksikologi Bahan Napza 5.02,01 Amphetamine 28.000 19,600 8.400
-5.02.02 Alkohol 28.000 19.600 8.400
-5.02.04 Benzodiazepin 28.000 19.600 8.400
-5.02.05 Canabinoid / THC 28.000 19,600 8.400
-5,02,06 Cocaina 28.000 19.600 8.400
-5.02.22 Morphin 28.000 19,600 8,400
-5.02.25 Methamphetamine 28.000 19,600 8.400
+BIDANG KELOMPOK KODE JENIS PEMERIKSAAN
+1 2 3 4
+4.05,103 Chikungunya
+4.05.104 HBsAg Ultra
+4.05.105 HBsAg Ultra Confirmation
+4.05,106 Anti HBs Total Il
+4.05.107 Anti HBc Total
+4.05.108 HBc IgM
+4.05.109 Anti HBe/HBeAg
+4.05.110 Anti HAV IgM
+4.05.111 Anti HAV Total
+4.05.112 Anti HCV
+Toksikologi Bahan Napza 5.02,01 Amphetamine
+5.02.02 Alkohol
+5.02.04 Benzodiazepin
+5.02.05 Canabinoid / THC
+5,02,06 Cocaina
+5.02.22 Morphin
+5.02.25 Methamphetamine
 Paket Napza (Amphetamine, Benzodiazepin, Canabinoid / THC, Cocain, Morphin,
-5.02.99 150.000 105.000 45.000
+5.02.99
 Methampetamine)
-Organik Lain 5.06.01 Etanol 90.000 63.000 27.000
-5.06.02 Fenol 90.000 63.000 27.000
-5,06.03 Metil alkoho| 90.000 63.000 27,000
-Anorganik Logam 5,07.01 Arsen 60.000 42.000 18.000
-5.07.02 Kadmium 60.000 42.000 18.000
-5.07.03 Krom 60,000 42.000 18.000
-5.07,04 Raksa 60.000 42,000 18,000
-5.07.05 Seng 60.000 42.000 18.000
-5.07.06 Tembaga 60.000 42.000 18.000
-5,07.07 Timah 60.000 42,000 18.000
-5.07.08 Timbal 60.000 42.000 18.000
-5.07.09 Karbon monoksida 60.000 42.000 18.000
-5.07.10 Nitrat 60.000 42.000 18.000
-5.07.11 Nitrit 60.000 42.000 18.000
+Organik Lain 5.06.01 Etanol
+5.06.02 Fenol
+5,06.03 Metil alkoho|
+Anorganik Logam 5,07.01 Arsen
+5.07.02 Kadmium
+5.07.03 Krom
+5.07,04 Raksa
+5.07.05 Seng
+5.07.06 Tembaga
+5,07.07 Timah
+5.07.08 Timbal
+5.07.09 Karbon monoksida
+5.07.10 Nitrat
+5.07.11 Nitrit
 Tarif Pelayanani E
+TARIF BARU (Rp) JASA SARANA (Rp) JASA PELAYANAN (Rp)
+5 6 7
+150.000 90.000 60.000
+121.000 72.600 48.400
+150.000 90.000 60.000
+238.000 142.800 95.200
+205.000 123.000 82.000
+203.000 121.800 81.200
+156.000 93.600 62.400
+176.000 105.600 70.400
+184.000 110.400 73.600
+310.000 186.000 124,000
+28.000 19,600 8.400
+28.000 19.600 8.400
+28.000 19.600 8.400
+28.000 19,600 8.400
+28.000 19.600 8.400
+28.000 19,600 8,400
+28.000 19,600 8.400
+150.000 105.000 45.000
+90.000 63.000 27.000
+90.000 63.000 27.000
+90.000 63.000 27,000
+60.000 42.000 18.000
+60.000 42.000 18.000
+60,000 42.000 18.000
+60.000 42,000 18,000
+60.000 42.000 18.000
+60.000 42.000 18.000
+60.000 42,000 18.000
+60.000 42.000 18.000
+60.000 42.000 18.000
+60.000 42.000 18.000
+60.000 42.000 18.000
 
-BIDANG KELOMPOK KODE JENIS PEMERIKSAAN TARIF BARU (Rp) JASA SARANA (Rp) JASA PELAYANAN (Rp)
-1 2 3 4 5 6 7
-5.07.12 Sianida 60.000 42.000 18.000
-5.07.13 Sulfida 60.000 42.000 18.000
-5.07.99 Jenis pemeriksaan lain 60.000 42.000 18.000
-Kimia Kesehatan Fisika 6.01.03 Suhu 4.000 2.800 1.200
-6.01.04 Warna 15.000 10.500 4.500
-6.01.05 Benda Terapung 20.000 14.000 6.000
-6.01.06 Daya Hantar Listrik 20.000 14,000 6.000
-6.01.10 Kekeruhan 30.000 21.000 9.000
-6.01,11 Lapisan Lemak 80.000 56.000 24.000
-6.01.12 Padatan Tersuspensi / Zat Tersuspensi (TSS) 40.000 28.000 12.000
-6.01.13 Padatan Terlarut /Zat Padat Terlarut (TDS) 30.000 21.000 9.000
-Anorganik Logam 6.02.01 Alumunium 40.000 28.000 12.000
-6.02.03 Arsen 40.000 28.000 12.000
-6.02.04 Barium 37.000 25.900 11.100
-6.02.05 Besi 40.000 28,000 12.000
-6.02.06 Boron 61.000 42.700 18.300
-6.02.07 Kadmium 37.000 25.900 11.100
-6.02.08 Kesadahan CaCo3 20.000 14.000 6.000
-6.02.09 Kobalt 39.000 27.300 11.700
-6,02.10 Krom Jumiah 98,000 68.600 29.400
-6.02,11 Krom Valensi 6 50.000 35.000 15,000
-6.02.12 Mangan 50.000 35,000 15.000
-6.02.13 Natrium 46.000 32.200 13.800
-6.02.14 Nikel 39.000 27.300 11.700
-6.02.15 Perak 48.000 33.600 14.400
-6.02.16 Raksa 85.000 59.500 25.500
-6.02.18 Selenium 56.000 46.200 19,800
-6.02.19 Seng 50,000 35.000 15,000
-6.02.22 Tembaga 50.000 35.000 15.000
-6.02.23 Timah 50.000 35.000 15.000
-6.02.24 Timbal 50.000 35.000 15.000
-6.02.99 Calcium 30.000 21.000 9.000
-6.02.100 Magnesium 28.000 19.600 8.400
+BIDANG KELOMPOK KODE JENIS PEMERIKSAAN
+1 2 3 4
+5.07.12 Sianida
+5.07.13 Sulfida
+5.07.99 Jenis pemeriksaan lain
+Kimia Kesehatan Fisika 6.01.03 Suhu
+6.01.04 Warna
+6.01.05 Benda Terapung
+6.01.06 Daya Hantar Listrik
+6.01.10 Kekeruhan
+6.01,11 Lapisan Lemak
+6.01.12 Padatan Tersuspensi / Zat Tersuspensi (TSS)
+6.01.13 Padatan Terlarut /Zat Padat Terlarut (TDS)
+Anorganik Logam 6.02.01 Alumunium
+6.02.03 Arsen
+6.02.04 Barium
+6.02.05 Besi
+6.02.06 Boron
+6.02.07 Kadmium
+6.02.08 Kesadahan CaCo3
+6.02.09 Kobalt
+6,02.10 Krom Jumiah
+6.02,11 Krom Valensi 6
+6.02.12 Mangan
+6.02.13 Natrium
+6.02.14 Nikel
+6.02.15 Perak
+6.02.16 Raksa
+6.02.18 Selenium
+6.02.19 Seng
+6.02.22 Tembaga
+6.02.23 Timah
+6.02.24 Timbal
+6.02.99 Calcium
+6.02.100 Magnesium
 Tarif Pelayanan 9
+TARIF BARU (Rp) JASA SARANA (Rp) JASA PELAYANAN (Rp)
+5 6 7
+60.000 42.000 18.000
+60.000 42.000 18.000
+60.000 42.000 18.000
+4.000 2.800 1.200
+15.000 10.500 4.500
+20.000 14.000 6.000
+20.000 14,000 6.000
+30.000 21.000 9.000
+80.000 56.000 24.000
+40.000 28.000 12.000
+30.000 21.000 9.000
+40.000 28.000 12.000
+40.000 28.000 12.000
+37.000 25.900 11.100
+40.000 28,000 12.000
+61.000 42.700 18.300
+37.000 25.900 11.100
+20.000 14.000 6.000
+39.000 27.300 11.700
+98,000 68.600 29.400
+50.000 35.000 15,000
+50.000 35,000 15.000
+46.000 32.200 13.800
+39.000 27.300 11.700
+48.000 33.600 14.400
+85.000 59.500 25.500
+56.000 46.200 19,800
+50,000 35.000 15,000
+50.000 35.000 15.000
+50.000 35.000 15.000
+50.000 35.000 15.000
+30.000 21.000 9.000
+28.000 19.600 8.400
 
-BIDANG KELOMPOK KODE JENIS PEMERIKSAAN TARIF BARU (Rp) JASA SARANA (Rp) JASA PELAYANAN (Rp)
-1 2 3 4 5 6
-Anorganik Non Logam 6.03.01 Amoniak Bebas 40.000 28.000 12.000
-6.03.06 Derajat Keasaman / pH 5.000 3.500 1.500
-6.03,07 Flourida 50.000 35.000 15.000
-6.03.08 Fosfat 38,000 26.600 11.400
-6.03.11 Kabasaan CaCO3 70.000 49.000 21.000
-6.03.12 Kebutuhan Biologi Oksigen 5 hari pada 20°C sebagal O2/BOD 50.000 35.000 15.000
-6.03.13 Kebutuhan Kimiawi akan Oksigan / COD 50.000 35.000 15.000
-6.03.14 Klor Bebas 37.000 25.900 11.100
-6.03.15 Klorida 37.000 25.900 11.100
-6.03.16 Nitrat 47.000 32.900 14.100
-6.03.17 Nitrit 42.000 29.400 12.600
-6,03.20 Oksigen Terabsorbsi 30.000 21.000 9.000
-6.03.21 Oksigen Terlarut 30.000 21.000 9.000
-6.03.22 Salinitas 15.000 10.500 4.500
-6.03.23 Sianida 37.000 25.900 11.100
-6.03.24 Sisa Klor 37.000 25.900 11.100
-6.03,25 Sulfat 45.000 31.500 13.500
-6.03.27 Sulfida sebagai H2S 45.000 31,500 13.500
-6.03.28 Zat Pengawet, Natrium Nitrit 35.000 24.500 10.500
-6.03,29 Zat Pengawet, Natrium Nitrat 35.000 24.500 10.500
-6.03.30 Zat Yang Teroksidasi dengan KMnO4 35.000 24,500 10,500
-6,03.99 N-Total 44.000 30.800 13.200
-Pestisida 6.04.08 Bipiridil, Paraquant 90.000 63.000 27.000
-6.04.09 Bipiridil Lain 90.000 63.000 27.000
-6,04.10 Karbamat, Aldikarb 90.000 63,000 27.000
-6.04.11 Karbamat, BPMC 90.000 63.000 27.000
-6.04.12 Karbamat, Karbaril 90.000 63.000 27.000
-6.04.13 Karbamat, Karbofuran 90.000 63,000 27 000
-6.04.14 Karbamat, MIPC 90.000 63.000 27.000
-6.04.15 Karbamat, Propoksur 90.000 63.000 27,000
-6.04.16 Karbamat Lain 90.000 63.000 27.000
-6.04.17 Organofosfat, Diazinon 90.000 63,000 27.000
-6.04.18 Organofosfat, Diklorvos /DDVP 90.000 63.000 27.000
-6.04.19 Organofosfat, Dikrotofos 90.000 63.000 27.000
-6.04.20 Organofosfat, Dimetoat 90.000 63.000 27.000
+BIDANG KELOMPOK KODE JENIS PEMERIKSAAN
+1 2 3 4
+Anorganik Non Logam 6.03.01 Amoniak Bebas
+6.03.06 Derajat Keasaman / pH
+6.03,07 Flourida
+6.03.08 Fosfat
+6.03.11 Kabasaan CaCO3
+6.03.12 Kebutuhan Biologi Oksigen 5 hari pada 20°C sebagal O2/BOD
+6.03.13 Kebutuhan Kimiawi akan Oksigan / COD
+6.03.14 Klor Bebas
+6.03.15 Klorida
+6.03.16 Nitrat
+6.03.17 Nitrit
+6,03.20 Oksigen Terabsorbsi
+6.03.21 Oksigen Terlarut
+6.03.22 Salinitas
+6.03.23 Sianida
+6.03.24 Sisa Klor
+6.03,25 Sulfat
+6.03.27 Sulfida sebagai H2S
+6.03.28 Zat Pengawet, Natrium Nitrit
+6.03,29 Zat Pengawet, Natrium Nitrat
+6.03.30 Zat Yang Teroksidasi dengan KMnO4
+6,03.99 N-Total
+Pestisida 6.04.08 Bipiridil, Paraquant
+6.04.09 Bipiridil Lain
+6,04.10 Karbamat, Aldikarb
+6.04.11 Karbamat, BPMC
+6.04.12 Karbamat, Karbaril
+6.04.13 Karbamat, Karbofuran
+6.04.14 Karbamat, MIPC
+6.04.15 Karbamat, Propoksur
+6.04.16 Karbamat Lain
+6.04.17 Organofosfat, Diazinon
+6.04.18 Organofosfat, Diklorvos /DDVP
+6.04.19 Organofosfat, Dikrotofos
+6.04.20 Organofosfat, Dimetoat
 Tart Paavanen
+TARIF BARU (Rp) JASA SARANA (Rp) JASA PELAYANAN (Rp)
+5 6
+40.000 28.000 12.000
+5.000 3.500 1.500
+50.000 35.000 15.000
+38,000 26.600 11.400
+70.000 49.000 21.000
+50.000 35.000 15.000
+50.000 35.000 15.000
+37.000 25.900 11.100
+37.000 25.900 11.100
+47.000 32.900 14.100
+42.000 29.400 12.600
+30.000 21.000 9.000
+30.000 21.000 9.000
+15.000 10.500 4.500
+37.000 25.900 11.100
+37.000 25.900 11.100
+45.000 31.500 13.500
+45.000 31,500 13.500
+35.000 24.500 10.500
+35.000 24.500 10.500
+35.000 24,500 10,500
+44.000 30.800 13.200
+90.000 63.000 27.000
+90.000 63.000 27.000
+90.000 63,000 27.000
+90.000 63.000 27.000
+90.000 63.000 27.000
+90.000 63,000 27 000
+90.000 63.000 27.000
+90.000 63.000 27,000
+90.000 63.000 27.000
+90.000 63,000 27.000
+90.000 63.000 27.000
+90.000 63.000 27.000
+90.000 63.000 27.000
+
+BIDANG KELOMPOK KODE JENIS PEMERIKSAAN
+1 2 3 4
+6.04.21 Organofosfat, Fenitrorion
+6.04.22 Organofosfat, Fention
+6.04.23 Organofosfat, Fentoat
+6.04.24 Organofosfat, Karbofenotion
+6.04.25 Organofosfat, Klorpirifos
+6.04.26 Organofosfat, Kuinalfos
+6.04.27 Organofosfat, Leptofos
+6.04.28 Organofosfat, Malation
+6.04.29 Organofosfat, Metil Pirimifos
+6.04.30 Organofosfat, Monokrotofos
+6.04,31 Organofosfat, Termofos
+6.04.32 Organofosfat Lain
+6.04.33 Organoklorin, Aldrin
+6.04.34 Organoklorin, BHC / Gamma HCH / Lindan
+6.04.35 Organoklorin, DDT
+6.04.36 Organoklorin, Dieldrin
+6.04,37 Organoklorin, Endosulfan
+6.04.38 Organoklorin, Endrin
+6.04.39 Organoklorin, Heptaktor / Heptaktor Epoksid
+6.04.40 Organoklorin, Klordan
+6.04.41 Organokiorin, Metoksiklor
+6.04,42 Organoklorin, PCP
+6.04.43 Organoklorin, Toksafen
+6.04.44 Organoklorin Lain
+Organik Lain 6.05.01 Asam Formiat
+6.05.02 Asam Salisilat
+6.05.03 Benzene
+6,05.04 Benzol (a) pyrene
+6.05.05 Detergen
+6.05,06 Diklöretän
+6.05.07 Fenol
+6.05.08 Formaidehid, Formalin
+6.05,09 Heksa Klorobenzen
+6.05.10 Hidrokarbon
+6.05.11 Karbon Kloroform Ekstrak
+6.05.12 Kloroform
+Tarif Pelayanan 11
+TARIF BARU (Rp) JASA SARANA (Rp) JASA PELAYANAN (Rp)
+5 6 7
+90.000 63.000 27,000
+90.000 63.000 27.000
+90.000 63.000 27.000
+90.000 63.000 27.000
+90.000 63.000 27.000
+90.000 63.000 27.000
+90.000 63.000 27.000
+90.000 63.000 27.000
+90,000 63.000 27,000
+90.000 63.000 27.000
+90.000 63.000 27.000
+90.000 63.000 27.000
+90.000 63.000 27.000
+90.000 63,000 27.000
+90.000 63.000 27.000
+90.000 63.000 27.000
+90.000 63,000 27,000
+90.000 53.000 27.000
+90.000 63,000 27.000
+90.000 63.000 27.000
+90.000 63.000 27.000
+90.000 63.000 27.000
+90.000 63.000 27.000
+90.000 63.000 27.000
+55.000 38.500 16.500
+55.000 38.500 16.500
+55.000 38.500 16.500
+60,000 42.000 18.000
+36.000 25.200 10.800
+35.000 24.500 10.500
+25.000 17.500 7.500
+30.000 21,000 9.000
+35.000 24.500 10.500
+35.000 24.500 10.500
+35.000 24.500 10.500
+35.000 24.500 10.500
+
+BIDANG KELOMPOK KODE JENIS PEMERIKSAAN
+1 2 3 4
+6.05.13. Metil Alkohoi
+6,05.14 Minyak Bumi
+6.05.15 Minyak dan Lemak
+6.05.18 Minyak Minerai
+6.05,17 Minyak Nabali
+6.05.18 P C B
+6.05.19 2,4,6 - Triklofenol
+6.05.20 Zat Organik (KMnO4)
+6.05.21 Zat Pemanis, Sakarin
+6.05.22 Zat Pemanis, Siklamat
+6.05.23 Zat Pemanis, Sorbitol
+6.05.24 Zat Pengawet, Asam Benzoat
+6.05.25 Zat Pengawet, Asam Sorbat
+6.05.26 Pengawet dilarang, Boraks
+6.05.27 Zat Pengawet, Metil p - hidroksi benzoat
+6.05.28 Zat Pangawet, Profil p - hidroksi benzoat
+6.05.29 Zat Pengawet, Profil p - hidraesl
+6.05.30 Zat Warna Asing, Auramine (C| Basic Yellow 2)
+6.05.31 Zat Warna Asing, Alkanet
+6.05.32 Zat Warna Asing, Butter Yellow (Ci Basic Yellow 2)
+6.05,33 Zat Warna Asing, Black 7984 (Food Black 2)
+6.05.34 Zat Warna Asing, Burn Umber (Pigment Brown 7)
+6.05.35 Zat Wana Asing, Chrysoidine (CI Basic Orange 2)
+6.05,36 Zat Warna Asing, Chrysoidine S (CI Basic Yellow E)
+6.05.37 Zat Wana Asing, Citrus Red No.2
+6.05.39 Zat Warna Asing, Fast Red E (Cl Food Red 4)
+6.05.40 Zat Warna Asing, Fast Yellow AB (CI Food Yellow 2)
+6.05.41 Zat Warna Asing, Guinea Greer B (CI Acid Green 3)
+€.05.42 Zat Warna Asing, Indhathene Blue RS (CI Food Blue No 4)
+6.05.43 Zat Warna Asing, Magenta (Ci Gasic Violet 14)
+$05.44 Zat Warna Asing, Metil Yellow | Ext, & C Yellow No 11
+6,05.45 Zat Waa Asnig, Oil Orange S5 (Cl Solvenl Grange 2)
+605.46 Zat Warna Asing, Oil Orange XO (CI Sovent Orange 7)
+6.05.47 Zat Warna Asing, Oil Yellow AB (C) Solvent Yellow 5)
+6,05.46 Zat Warns Asing, Oil Yellow OB (CI Solvent Yellow 6)
+6.05.49 Zat Warna Asing, Orange G (CI Food Orange 4)
+6.05.50 Zat Warna Asing, Orange GGN (CI Food Orange 2)
+6.05.51 Zat Warna Asing, Orange RN (Food Orange 1)
+TARIF BARU (Rp) JASA SARANA (Rp) JASA PELAYANAN (Rp)
+5 6
+55.000 38.500 16,500
+55.000 38.500 16.500
+100.000 70,000 30.000
+55.000 38,500 16.500
+25.000 17.500 7.500
+20.000 14.000 6.000
+40.000 28.000 12.000
+40.000 28.000 12.000
+30.000 21.000 9,000
+30.000 21.000 9.000
+30.000 21.000 9.000
+30.000 21.000 9.000
+80,000 56.000 24.000
+25.000 17.500 7.500
+80,000 56.000 24.000
+80,000 56.000 24.000
+80.000 56.000 24,000
+80.000 56.000 24.000
+80.000 56.000 24.000
+80.000 56.000 24.000
+80.000 56.000 24.000
+80.000 56.000 24.000
+80.000 56.000 24.000
+80,000 56.000 24.000
+80.000 56.000 24.000
+80.000 56.000 24.000
+80,000 56.000 24.000
+80.000 56,000 24,000
+80.000 56,000 24.000
+80.000 56.000 24,000
+80.000 55,000 24,000
+80.000 56.000 24,000
+80.000 56.000 24.000
+80.000 56.000 24.000
+80.000 56.000 24.000
+80.000 56.000 24.000
+80.000 56.000 24.000
+80.000 56.000 24.000
 
 BIDANG KELOMPOK KODE JENIS PEMERIKSAAN TARIF BARU (Rp) JASA SARANA (Rp) JASA PELAYANAN (Rp)
 1 2 3 4 5 6 7
-6.04.21 Organofosfat, Fenitrorion 90.000 63.000 27,000
-6.04.22 Organofosfat, Fention 90.000 63.000 27.000
-6.04.23 Organofosfat, Fentoat 90.000 63.000 27.000
-6.04.24 Organofosfat, Karbofenotion 90.000 63.000 27.000
-6.04.25 Organofosfat, Klorpirifos 90.000 63.000 27.000
-6.04.26 Organofosfat, Kuinalfos 90.000 63.000 27.000
-6.04.27 Organofosfat, Leptofos 90.000 63.000 27.000
-6.04.28 Organofosfat, Malation 90.000 63.000 27.000
-6.04.29 Organofosfat, Metil Pirimifos 90,000 63.000 27,000
-6.04.30 Organofosfat, Monokrotofos 90.000 63.000 27.000
-6.04,31 Organofosfat, Termofos 90.000 63.000 27.000
-6.04.32 Organofosfat Lain 90.000 63.000 27.000
-6.04.33 Organoklorin, Aldrin 90.000 63.000 27.000
-6.04.34 Organoklorin, BHC / Gamma HCH / Lindan 90.000 63,000 27.000
-6.04.35 Organoklorin, DDT 90.000 63.000 27.000
-6.04.36 Organoklorin, Dieldrin 90.000 63.000 27.000
-6.04,37 Organoklorin, Endosulfan 90.000 63,000 27,000
-6.04.38 Organoklorin, Endrin 90.000 53.000 27.000
-6.04.39 Organoklorin, Heptaktor / Heptaktor Epoksid 90.000 63,000 27.000
-6.04.40 Organoklorin, Klordan 90.000 63.000 27.000
-6.04.41 Organokiorin, Metoksiklor 90.000 63.000 27.000
-6.04,42 Organoklorin, PCP 90.000 63.000 27.000
-6.04.43 Organoklorin, Toksafen 90.000 63.000 27.000
-6.04.44 Organoklorin Lain 90.000 63.000 27.000
-Organik Lain 6.05.01 Asam Formiat 55.000 38.500 16.500
-6.05.02 Asam Salisilat 55.000 38.500 16.500
-6.05.03 Benzene 55.000 38.500 16.500
-6,05.04 Benzol (a) pyrene 60,000 42.000 18.000
-6.05.05 Detergen 36.000 25.200 10.800
-6.05,06 Diklöretän 35.000 24.500 10.500
-6.05.07 Fenol 25.000 17.500 7.500
-6.05.08 Formaidehid, Formalin 30.000 21,000 9.000
-6.05,09 Heksa Klorobenzen 35.000 24.500 10.500
-6.05.10 Hidrokarbon 35.000 24.500 10.500
-6.05.11 Karbon Kloroform Ekstrak 35.000 24.500 10.500
-6.05.12 Kloroform 35.000 24.500 10.500
-Tarif Pelayanan 11
-
-KELOMPOK KODE JENIS PEMERIKSAAN TARIF BARU (Rp) JASA SARANA (Rp) JASA PELAYANAN (Rp)
-BIDANG
-3 4 5 6
-1 2
-6.05.13. Metil Alkohoi 55.000 38.500 16,500
-6,05.14 Minyak Bumi 55.000 38.500 16.500
-6.05.15 Minyak dan Lemak 100.000 70,000 30.000
-6.05.18 Minyak Minerai 55.000 38,500 16.500
-6.05,17 Minyak Nabali 25.000 17.500 7.500
-6.05.18 P C B 20.000 14.000 6.000
-6.05.19 2,4,6 - Triklofenol 40.000 28.000 12.000
-6.05.20 Zat Organik (KMnO4) 40.000 28.000 12.000
-6.05.21 Zat Pemanis, Sakarin 30.000 21.000 9,000
-6.05.22 Zat Pemanis, Siklamat 30.000 21.000 9.000
-6.05.23 Zat Pemanis, Sorbitol 30.000 21.000 9.000
-6.05.24 Zat Pengawet, Asam Benzoat 30.000 21.000 9.000
-6.05.25 Zat Pengawet, Asam Sorbat 80,000 56.000 24.000
-6.05.26 Pengawet dilarang, Boraks 25.000 17.500 7.500
-6.05.27 Zat Pengawet, Metil p - hidroksi benzoat 80,000 56.000 24.000
-6.05.28 Zat Pangawet, Profil p - hidroksi benzoat 80,000 56.000 24.000
-6.05.29 Zat Pengawet, Profil p - hidraesl 80.000 56.000 24,000
-6.05.30 Zat Warna Asing, Auramine (C| Basic Yellow 2) 80.000 56.000 24.000
-6.05.31 Zat Warna Asing, Alkanet 80.000 56.000 24.000
-6.05.32 Zat Warna Asing, Butter Yellow (Ci Basic Yellow 2) 80.000 56.000 24.000
-6.05,33 Zat Warna Asing, Black 7984 (Food Black 2) 80.000 56.000 24.000
-6.05.34 Zat Warna Asing, Burn Umber (Pigment Brown 7) 80.000 56.000 24.000
-6.05.35 Zat Wana Asing, Chrysoidine (CI Basic Orange 2) 80.000 56.000 24.000
-6.05,36 Zat Warna Asing, Chrysoidine S (CI Basic Yellow E) 80,000 56.000 24.000
-6.05.37 Zat Wana Asing, Citrus Red No.2 80.000 56.000 24.000
-6.05.39 Zat Warna Asing, Fast Red E (Cl Food Red 4) 80.000 56.000 24.000
-6.05.40 Zat Warna Asing, Fast Yellow AB (CI Food Yellow 2) 80,000 56.000 24.000
-6.05.41 Zat Warna Asing, Guinea Greer B (CI Acid Green 3) 80.000 56,000 24,000
-€.05.42 Zat Warna Asing, Indhathene Blue RS (CI Food Blue No 4) 80.000 56,000 24.000
-6.05.43 Zat Warna Asing, Magenta (Ci Gasic Violet 14) 80.000 56.000 24,000
-$05.44 Zat Warna Asing, Metil Yellow | Ext, & C Yellow No 11 80.000 55,000 24,000
-6,05.45 Zat Waa Asnig, Oil Orange S5 (Cl Solvenl Grange 2) 80.000 56.000 24,000
-605.46 Zat Warna Asing, Oil Orange XO (CI Sovent Orange 7) 80.000 56.000 24.000
-6.05.47 Zat Warna Asing, Oil Yellow AB (C) Solvent Yellow 5) 80.000 56.000 24.000
-6,05.46 Zat Warns Asing, Oil Yellow OB (CI Solvent Yellow 6) 80.000 56.000 24.000
-6.05.49 Zat Warna Asing, Orange G (CI Food Orange 4) 80.000 56.000 24.000
-6.05.50 Zat Warna Asing, Orange GGN (CI Food Orange 2) 80.000 56.000 24.000
-6.05.51 Zat Warna Asing, Orange RN (Food Orange 1) 80.000 56.000 24.000
-
-BIDANG KELOMPOK KODE JENIS PEMERIKSAAN TARIF BARU (Rp) JASA SARANA (Rp) JASA PELAYANAN (Rp)
-3 4 5 6 7
-1 2
 6.05.52 Zat Warna Asing, Orchil dan Orcein 80.000 56.000 24.000
 6,05.53 Zat Warna Asing, Ponceau 3 R (CI Red 6) 80.000 56.000 24.000
 6.05.54 Zat Warna Asing, Ponceau Sx (CI Food Red 1) 80.000 56.000 24.000
