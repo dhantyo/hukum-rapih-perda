@@ -6,13 +6,19 @@ bpk_url: https://peraturan.bpk.go.id/Download/160794/Perda_No_6_Tahun_2020.pdf
 sha256: 4ec8699963bd4e384160bba8538320d9fbc0b41be59883f1e13f7d8e64c0f5c0
 extract_version: 1
 judge_version: 4
-read_on: '2026-12-26'
+read_on: '2026-12-28'
 pages: 21
+ocr:
+  engine: indra
+  version: 1
+  pages: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21]
+  head_cut: []
+  edge_rows: {}
 quality:
-  words: 3643
-  known: 0.836
+  words: 3641
+  known: 0.837
   low_pages: [18, 19, 20, 21]
-  doubtful_pages: []
+  doubtful_pages: [10, 13, 15, 16, 17, 18, 19, 20, 21]
   blank_pages: []
   maps: []
   languages: {}
